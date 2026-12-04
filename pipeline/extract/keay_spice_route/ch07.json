@@ -1,0 +1,2965 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 7,
+    "label": "Chapter 7",
+    "title": "The World Travellers",
+    "pdf_pages": [
+      137,
+      156
+    ],
+    "printed_pages": "105-124",
+    "summary": "Keay follows spices through the medieval Near Eastern war zone: from the Gulf up the Tigris to Baghdad, then either up-river to Mosul and across Anatolia to Trebizond and Constantinople, or by caravan across the Syrian desert to Ayas, Tyre, Acre or Alexandria, with Venetian and Genoese ships carrying them on; the Cairo geniza shows the Red Sea route via Qulzum and Cairo also thriving, and spices spread across Europe (Po tolls at Pavia, pepper taxes in London, al-Kazwini's Mainz). Under the pax Mongolica the Silk Road had a last golden age (270 days Levant-Beijing), but the sea route from Hormuz via Cambay and Quilon to China was as quick. Marco Polo and Ibn Battuta, at first wary of stitched Indo-Arab ships, became converts to Chinese junks, and their accounts describe the eastern section: junk routes along Vietnam and Malaya, north Sumatran entrepots, Java as the presumed spice source, Chinese voyages to the Spice Islands, and the interlocking of the Arab (Aden/Gulf) and Chinese arms of the route at Kayal and the Malabar ports. The chapter closes with Srivijaya's decline after the Chola raid, the spread of Islam through north Sumatra and Melaka, and Muslim ascendancy along India's west coast.",
+    "period_label": "10th-14th c. CE (to Melaka c.1409)",
+    "period_start": 950,
+    "period_end": 1409
+  },
+  "places": [
+    {
+      "key": "basra",
+      "name": "Basra",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "port",
+      "lat": 30.51,
+      "lon": 47.81,
+      "coord_confidence": "exact",
+      "role": "Gulf port from which spices went up the Tigris to Baghdad; on the Polos' outward arc.",
+      "spices": [],
+      "pages": [
+        "p.105",
+        "p.114"
+      ],
+      "quote": {
+        "text": "From the ports of the Gulf, spices approached this seismic region by way of the Tigris to Baghdad.",
+        "page": "p.105"
+      }
+    },
+    {
+      "key": "baghdad",
+      "name": "Baghdad",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "inland_city",
+      "lat": 33.31,
+      "lon": 44.36,
+      "coord_confidence": "exact",
+      "role": "Hub from which spices continued up-river to Mosul and Anatolia or by caravan across the Syrian desert; toppled by the Mongols in 1258.",
+      "spices": [],
+      "pages": [
+        "p.105-106",
+        "p.113-114"
+      ],
+      "quote": {
+        "text": "From there several options offered.",
+        "page": "p.105"
+      }
+    },
+    {
+      "key": "samarra",
+      "name": "Samarra",
+      "historical_names": [],
+      "modern_location": "Samarra, Iraq",
+      "type": "inland_city",
+      "lat": 34.2,
+      "lon": 43.87,
+      "coord_confidence": "exact",
+      "role": "Tigris town on the up-river spice route (where Ibn Khurdadhbih compiled his information).",
+      "spices": [],
+      "pages": [
+        "p.105"
+      ],
+      "quote": {
+        "text": "Consignments might continue up-river through Samarra (where Ibn Khurdadhbih amassed his information on the East) to Mosul",
+        "page": "p.105"
+      }
+    },
+    {
+      "key": "mosul",
+      "name": "Mosul",
+      "historical_names": [],
+      "modern_location": "Mosul, Iraq",
+      "type": "inland_city",
+      "lat": 36.34,
+      "lon": 43.13,
+      "coord_confidence": "exact",
+      "role": "Upper Tigris city on the route to Anatolia and Trebizond; on the Polos' arc.",
+      "spices": [],
+      "pages": [
+        "p.105",
+        "p.114"
+      ],
+      "quote": {
+        "text": "to Mosul and then slip across the religious divide somewhere in the mountains of Anatolia.",
+        "page": "p.105"
+      }
+    },
+    {
+      "key": "trebizond",
+      "name": "Trebizond",
+      "historical_names": [],
+      "modern_location": "Trabzon, Turkey",
+      "type": "port",
+      "lat": 41.0,
+      "lon": 39.72,
+      "coord_confidence": "exact",
+      "role": "Christian Black Sea port where spices from Mesopotamia were shipped by Venetian and Genoese marines to Constantinople.",
+      "spices": [],
+      "pages": [
+        "p.105-106",
+        "p.114"
+      ],
+      "quote": {
+        "text": "There followed a rugged descent to the Christian port of Trebizond at the eastern end of the Black Sea",
+        "page": "p.105"
+      }
+    },
+    {
+      "key": "constantinople",
+      "name": "Constantinople",
+      "historical_names": [
+        "Rum"
+      ],
+      "modern_location": "Istanbul, Turkey",
+      "type": "port",
+      "lat": 41.01,
+      "lon": 28.98,
+      "coord_confidence": "exact",
+      "role": "Byzantine capital and destination of spices shipped from Trebizond; centre of the Polo family's business.",
+      "spices": [],
+      "pages": [
+        "p.105-107"
+      ],
+      "quote": {
+        "text": "their business interests centred on Byzantine Constantinople",
+        "page": "p.107"
+      }
+    },
+    {
+      "key": "ayas",
+      "name": "Ayas",
+      "historical_names": [
+        "Ayas"
+      ],
+      "modern_location": "Yumurtalık, Turkey",
+      "type": "port",
+      "lat": 36.77,
+      "lon": 35.79,
+      "coord_confidence": "exact",
+      "role": "Mediterranean port north of Antioch reached by caravans from Baghdad.",
+      "spices": [],
+      "pages": [
+        "p.106"
+      ],
+      "quote": {
+        "text": "Mediterranean ports, usually Ayas (north of Antioch), Tyre, Acre or Alexandria.",
+        "page": "p.106"
+      }
+    },
+    {
+      "key": "damascus",
+      "name": "Damascus",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 33.51,
+      "lon": 36.29,
+      "coord_confidence": "exact",
+      "role": "Area where spices crossed from Islamic to Christian hands when the Levant was under the Crusader kingdom.",
+      "spices": [],
+      "pages": [
+        "p.106"
+      ],
+      "quote": {
+        "text": "the transition might be in the vicinity of Damascus or anywhere along the fringes of the southern-stretching desert",
+        "page": "p.106"
+      }
+    },
+    {
+      "key": "acre",
+      "name": "Acre",
+      "historical_names": [],
+      "modern_location": "Akko, Israel",
+      "type": "port",
+      "lat": 32.92,
+      "lon": 35.07,
+      "coord_confidence": "exact",
+      "role": "Levantine port for desert caravans; the Christian port from which the Polos set out.",
+      "spices": [],
+      "pages": [
+        "p.106",
+        "p.114"
+      ],
+      "quote": {
+        "text": "started from the then Christian port of Acre in the Levant",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "tyre",
+      "name": "Tyre",
+      "historical_names": [],
+      "modern_location": "Lebanon",
+      "type": "port",
+      "lat": 33.27,
+      "lon": 35.2,
+      "coord_confidence": "exact",
+      "role": "Levantine port for desert caravans from Baghdad; Crusader city.",
+      "spices": [],
+      "pages": [
+        "p.106",
+        "p.109"
+      ],
+      "quote": {
+        "text": "Mediterranean ports, usually Ayas (north of Antioch), Tyre, Acre or Alexandria.",
+        "page": "p.106"
+      }
+    },
+    {
+      "key": "aden",
+      "name": "Aden",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "port",
+      "lat": 12.79,
+      "lon": 45.03,
+      "coord_confidence": "exact",
+      "role": "Its vessels, with those of the Gulf, came as far east as Kayal.",
+      "spices": [],
+      "pages": [
+        "p.122"
+      ],
+      "quote": {
+        "text": "Vessels from Aden and the Gulf came as far east as Kayal",
+        "page": "p.122"
+      }
+    },
+    {
+      "key": "hadramawt",
+      "name": "Arabia (frankincense lands)",
+      "historical_names": [],
+      "modern_location": "Southern Arabia",
+      "type": "region",
+      "lat": 15.5,
+      "lon": 48.5,
+      "coord_confidence": "region",
+      "role": "Source of the Arabian gum-resins, especially frankincense, re-exported to China.",
+      "spices": [
+        "frankincense"
+      ],
+      "pages": [
+        "p.123"
+      ],
+      "quote": {
+        "text": "of Arabian gum-resins, especially frankincense, to China",
+        "page": "p.123"
+      }
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "historical_names": [],
+      "modern_location": "Between Yemen and Djibouti",
+      "type": "strait",
+      "lat": 12.6,
+      "lon": 43.35,
+      "coord_confidence": "exact",
+      "role": "Mouth of the Red Sea (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "strait_of_hormuz",
+      "name": "Strait of Hormuz",
+      "historical_names": [],
+      "modern_location": "Between Iran and Oman",
+      "type": "strait",
+      "lat": 26.57,
+      "lon": 56.25,
+      "coord_confidence": "exact",
+      "role": "Mouth of the Gulf (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Strait of Malacca",
+      "historical_names": [],
+      "modern_location": "Between Sumatra and the Malay Peninsula",
+      "type": "strait",
+      "lat": 2.5,
+      "lon": 101.3,
+      "coord_confidence": "exact",
+      "role": "The 'Malaccan sea-way', control of which was contested by the Cholas and later by north Sumatran port-cities.",
+      "spices": [],
+      "pages": [
+        "p.120-121"
+      ],
+      "quote": {
+        "text": "Arguably this campaign was also about wresting from Srivijaya its control of the Malaccan sea-way",
+        "page": "p.121"
+      }
+    },
+    {
+      "key": "singapore_strait",
+      "name": "Singapore Strait",
+      "historical_names": [],
+      "modern_location": "Singapore / Riau Islands",
+      "type": "strait",
+      "lat": 1.2,
+      "lon": 104.0,
+      "coord_confidence": "exact",
+      "role": "Southern entrance to the Malacca Strait (added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cape_comorin",
+      "name": "Cape Comorin",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "cape",
+      "lat": 8.08,
+      "lon": 77.55,
+      "coord_confidence": "exact",
+      "role": "Apex of the Indian peninsula where the western and eastern arms of the spice route interlocked.",
+      "spices": [],
+      "pages": [
+        "p.122"
+      ],
+      "quote": {
+        "text": "a port on the Gulf of Mannar between Cape Comorin and Sri Lanka",
+        "page": "p.122"
+      }
+    },
+    {
+      "key": "suez",
+      "name": "Qulzum (Suez)",
+      "historical_names": [
+        "Qulzum"
+      ],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 29.97,
+      "lon": 32.53,
+      "coord_confidence": "exact",
+      "role": "Red Sea terminus from which a caravan of 500 camels carried spices to Cairo.",
+      "spices": [],
+      "pages": [
+        "p.107-108"
+      ],
+      "quote": {
+        "text": "‘A caravan of five hundred camels carrying oriental spices from Qulzum [Suez] to Cairo’ is mentioned.",
+        "page": "p.107-108"
+      }
+    },
+    {
+      "key": "cairo",
+      "name": "Cairo",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04,
+      "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "Spice market flocked to by European merchants; the Cairo geniza documents the 10th-11th c. spice trade.",
+      "spices": [],
+      "pages": [
+        "p.107-108"
+      ],
+      "quote": {
+        "text": "European merchants flocked to Alexandria and Cairo for the spice sales.",
+        "page": "p.108"
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Spice mart frequented by European, especially Venetian, merchants; also an outlet for caravans from Baghdad.",
+      "spices": [],
+      "pages": [
+        "p.106",
+        "p.108"
+      ],
+      "quote": {
+        "text": "European merchants flocked to Alexandria and Cairo for the spice sales.",
+        "page": "p.108"
+      }
+    },
+    {
+      "key": "venice",
+      "name": "Venice",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 45.44,
+      "lon": 12.33,
+      "coord_confidence": "exact",
+      "role": "Leading Italian carrier aspiring to control Mediterranean maritime trade and become 'the spice emporium of Europe'; its trans-Europe trade ran up the Po; home of the Polos.",
+      "spices": [
+        "pepper",
+        "cinnamon",
+        "galanga",
+        "ginger"
+      ],
+      "pages": [
+        "p.106-108",
+        "p.110"
+      ],
+      "quote": {
+        "text": "with Venice, in particular, aspiring to control the maritime trade of the Mediterranean and become the spice emporium of Europe.",
+        "page": "p.106"
+      }
+    },
+    {
+      "key": "genoa",
+      "name": "Genoa",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 44.41,
+      "lon": 8.93,
+      "coord_confidence": "exact",
+      "role": "Italian city-state whose merchant marine shipped spices from Trebizond and the Levant.",
+      "spices": [],
+      "pages": [
+        "p.106"
+      ],
+      "quote": {
+        "text": "the onward voyage to Italy, France or the Byzantine territories was again entrusted to Venetian or Genoan shipping",
+        "page": "p.106"
+      }
+    },
+    {
+      "key": "pavia",
+      "name": "Pavia",
+      "historical_names": [],
+      "modern_location": "Pavia, Italy",
+      "type": "inland_city",
+      "lat": 45.19,
+      "lon": 9.16,
+      "coord_confidence": "exact",
+      "role": "Treasury levying a pound each of pepper, cinnamon, galanga and ginger on Venetian consignments up the Po (10th c.).",
+      "spices": [
+        "pepper",
+        "cinnamon",
+        "galanga",
+        "ginger"
+      ],
+      "pages": [
+        "p.108"
+      ],
+      "quote": {
+        "text": "Venetian consignments passing up the Po valley were liable for a payment to the Pavia treasury of a pound (500g) each of ‘pepper...cinnamon...galanga...and ginger’.",
+        "page": "p.108"
+      }
+    },
+    {
+      "key": "london",
+      "name": "London",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "port",
+      "lat": 51.51,
+      "lon": -0.08,
+      "coord_confidence": "exact",
+      "role": "Esterling ships paid part of a tax in pepper under Aethelred; London's pepperers formed a guild by 1180.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.108",
+        "p.111"
+      ],
+      "quote": {
+        "text": "By 1180 London’s ‘pepperers’ had constituted themselves as a guild that would emerge as one of the city’s earliest livery companies.",
+        "page": "p.108"
+      }
+    },
+    {
+      "key": "esterling_ports",
+      "name": "'Esterling' home ports (north Germany/Baltic)",
+      "historical_names": [
+        "Esterling"
+      ],
+      "modern_location": "North German / Baltic coast",
+      "type": "region",
+      "lat": 54.0,
+      "lon": 10.7,
+      "coord_confidence": "region",
+      "role": "Home of the 'Esterling' (probably Hanseatic) ships that brought pepper to London.",
+      "spices": [],
+      "pages": [
+        "p.108"
+      ],
+      "quote": {
+        "text": "‘Esterling’ (probably Hanseatic) ships arriving in London at Christmas or Easter must produce 10 pounds (4.5kg) of pepper",
+        "page": "p.108"
+      }
+    },
+    {
+      "key": "mainz",
+      "name": "Mainz",
+      "historical_names": [
+        "city on the Rayn"
+      ],
+      "modern_location": "Mainz, Germany",
+      "type": "inland_city",
+      "lat": 50.0,
+      "lon": 8.27,
+      "coord_confidence": "approximate",
+      "role": "Rhineland city (probably Mainz) where al-Kazwini marvelled at spices 'in enormous quantities'.",
+      "spices": [
+        "pepper",
+        "ginger",
+        "cloves",
+        "spikenard",
+        "costus",
+        "galanga"
+      ],
+      "pages": [
+        "p.108-109"
+      ],
+      "quote": {
+        "text": "‘It is astonishing that although this place is in the Far West, there are spices there which are to be found only in the Far East — pepper, ginger, cloves, spikenard, costus and galanga, all in enormous quantities.’",
+        "page": "p.108"
+      }
+    },
+    {
+      "key": "levant",
+      "name": "The Levant",
+      "historical_names": [],
+      "modern_location": "Syria / Lebanon / Israel coast",
+      "type": "region",
+      "lat": 34.5,
+      "lon": 35.9,
+      "coord_confidence": "region",
+      "role": "Contested zone between Islam and the Crusaders; western starting point of Pegolotti's overland route to China.",
+      "spices": [],
+      "pages": [
+        "p.105-106",
+        "p.114"
+      ],
+      "quote": {
+        "text": "it was about 270 days travelling from the Levant to Beying",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "beijing",
+      "name": "Beying (Beijing)",
+      "historical_names": [
+        "Beying",
+        "Cathay"
+      ],
+      "modern_location": "Beijing, China",
+      "type": "inland_city",
+      "lat": 39.9,
+      "lon": 116.4,
+      "coord_confidence": "exact",
+      "role": "Mongol capital at the end of Pegolotti's overland route.",
+      "spices": [],
+      "pages": [
+        "p.114"
+      ],
+      "quote": {
+        "text": "from the Levant to Beying",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "hangzhou",
+      "name": "Hangzhou",
+      "historical_names": [
+        "Hangchenfu"
+      ],
+      "modern_location": "China",
+      "type": "inland_city",
+      "lat": 30.27,
+      "lon": 120.15,
+      "coord_confidence": "exact",
+      "role": "Where Pegolotti advised changing coin into Chinese paper money.",
+      "spices": [],
+      "pages": [
+        "p.114"
+      ],
+      "quote": {
+        "text": "coin should be changed into the paper money current in China at Hangchenfu",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "tabriz",
+      "name": "Tabriz",
+      "historical_names": [],
+      "modern_location": "Tabriz, Iran",
+      "type": "inland_city",
+      "lat": 38.08,
+      "lon": 46.29,
+      "coord_confidence": "exact",
+      "role": "On the Polos' outward arc.",
+      "spices": [],
+      "pages": [
+        "p.114"
+      ],
+      "quote": {
+        "text": "a long arc through Anatolia to Trebizond, Tabriz, Mosul, Baghdad, Basra and Hormuz",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "hormuz",
+      "name": "Hormuz",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "port",
+      "lat": 27.1,
+      "lon": 56.45,
+      "coord_confidence": "exact",
+      "role": "Island port at the Gulf mouth that replaced Siraf (damaged by earthquake) as the Gulf's main port of embarkation; the Polos reached it but turned back.",
+      "spices": [],
+      "pages": [
+        "p.114-115"
+      ],
+      "quote": {
+        "text": "Hormuz had replaced Siraf (following the latter’s partial destruction by an earthquake) as the main port of embarkation for merchandise and passengers heading from and to the Gulf.",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "kerman",
+      "name": "Kerman",
+      "historical_names": [],
+      "modern_location": "Kerman, Iran",
+      "type": "inland_city",
+      "lat": 30.28,
+      "lon": 57.08,
+      "coord_confidence": "exact",
+      "role": "On the Polos' overland route after Hormuz.",
+      "spices": [],
+      "pages": [
+        "p.115"
+      ],
+      "quote": {
+        "text": "Instead they headed sketchily north for Kerman, Khorasan, the Oxus and the Gobi.",
+        "page": "p.115"
+      }
+    },
+    {
+      "key": "khorasan",
+      "name": "Khorasan",
+      "historical_names": [],
+      "modern_location": "NE Iran / Afghanistan",
+      "type": "region",
+      "lat": 36.3,
+      "lon": 59.6,
+      "coord_confidence": "region",
+      "role": "On the Polos' overland route.",
+      "spices": [],
+      "pages": [
+        "p.115"
+      ],
+      "quote": {
+        "text": "Kerman, Khorasan, the Oxus and the Gobi",
+        "page": "p.115"
+      }
+    },
+    {
+      "key": "oxus",
+      "name": "The Oxus",
+      "historical_names": [],
+      "modern_location": "Amu Darya, Afghanistan/Uzbekistan",
+      "type": "region",
+      "lat": 37.2,
+      "lon": 67.3,
+      "coord_confidence": "region",
+      "role": "On the Polos' overland route.",
+      "spices": [],
+      "pages": [
+        "p.115"
+      ],
+      "quote": {
+        "text": "Kerman, Khorasan, the Oxus and the Gobi",
+        "page": "p.115"
+      }
+    },
+    {
+      "key": "gobi",
+      "name": "The Gobi",
+      "historical_names": [],
+      "modern_location": "Gobi Desert, Mongolia/China",
+      "type": "region",
+      "lat": 42.5,
+      "lon": 103.0,
+      "coord_confidence": "region",
+      "role": "On the Polos' overland route to Mongol China.",
+      "spices": [],
+      "pages": [
+        "p.115"
+      ],
+      "quote": {
+        "text": "Kerman, Khorasan, the Oxus and the Gobi",
+        "page": "p.115"
+      }
+    },
+    {
+      "key": "cambay",
+      "name": "Cambay (Khambhat)",
+      "historical_names": [
+        "Gujerat"
+      ],
+      "modern_location": "Gujarat, India",
+      "type": "port",
+      "lat": 22.31,
+      "lon": 72.62,
+      "coord_confidence": "exact",
+      "role": "Gujarat port two to three weeks' sail from Hormuz; Ibn Battuta sailed down the coast from it; Arab and African Muslim communities settled in Gujarat.",
+      "spices": [],
+      "pages": [
+        "p.114",
+        "p.117",
+        "p.123-124"
+      ],
+      "quote": {
+        "text": "From there, two to three weeks’ sailing took one to Cambay in Gujerat",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "goa",
+      "name": "Goa",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "port",
+      "lat": 15.5,
+      "lon": 73.83,
+      "coord_confidence": "exact",
+      "role": "No Chinese junks were seen north of Goa in Ibn Battuta's day; the Honavar sultans ruled nearby.",
+      "spices": [],
+      "pages": [
+        "p.117",
+        "p.123"
+      ],
+      "quote": {
+        "text": "None were as yet seen north of Goa",
+        "page": "p.117"
+      }
+    },
+    {
+      "key": "quilon",
+      "name": "Quilon (Kollam)",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 8.89,
+      "lon": 76.59,
+      "coord_confidence": "exact",
+      "role": "Malabar port where Chinese junks loaded pepper and where travellers boarded junks for China.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.114",
+        "p.117"
+      ],
+      "quote": {
+        "text": "At Quilon they were loading pepper; they were of three sizes, the largest being now even bigger than in Polo’s day.",
+        "page": "p.117"
+      }
+    },
+    {
+      "key": "calicut",
+      "name": "Calicut (Kozhikode)",
+      "historical_names": [
+        "Qaliqut"
+      ],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 11.25,
+      "lon": 75.78,
+      "coord_confidence": "exact",
+      "role": "Emerging as a major Malabar port by Ibn Battuta's time, with pepper weighed by the bushel.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.123"
+      ],
+      "quote": {
+        "text": "Commercial activity had spread further up the Malabar coast with ‘Qaliqut’ (Calicut) emerging as a major port. Here the Moroccan witnessed pepper being weighed by the bushel.",
+        "page": "p.123"
+      }
+    },
+    {
+      "key": "malabar",
+      "name": "Malabar Coast",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "production_region",
+      "lat": 10.8,
+      "lon": 76.1,
+      "coord_confidence": "exact",
+      "role": "Pepper coast where China and south-east Asia vessels terminated; minarets increasingly rose along it.",
+      "spices": [
+        "pepper",
+        "ginger",
+        "cassia",
+        "brazil-wood"
+      ],
+      "pages": [
+        "p.116-117",
+        "p.122-124"
+      ],
+      "quote": {
+        "text": "Minarets were poking above the coconut palms all down the Malabar coast",
+        "page": "p.123-124"
+      }
+    },
+    {
+      "key": "kayal",
+      "name": "Kayal",
+      "historical_names": [
+        "Kayal"
+      ],
+      "modern_location": "Kayalpatnam, Tamil Nadu, India",
+      "type": "port",
+      "lat": 8.57,
+      "lon": 78.12,
+      "coord_confidence": "approximate",
+      "role": "Gulf of Mannar port, the furthest east reached by vessels from Aden and the Gulf; where the two arms of the spice route interlocked.",
+      "spices": [],
+      "pages": [
+        "p.122"
+      ],
+      "quote": {
+        "text": "Vessels from Aden and the Gulf came as far east as Kayal, a port on the Gulf of Mannar between Cape Comorin and Sri Lanka",
+        "page": "p.122"
+      }
+    },
+    {
+      "key": "coromandel_coast",
+      "name": "Coromandel coast / Tamil Nadu",
+      "historical_names": [],
+      "modern_location": "Tamil Nadu coast, India",
+      "type": "region",
+      "lat": 11.0,
+      "lon": 79.8,
+      "coord_confidence": "region",
+      "role": "Chola homeland whose seaborne forces attacked Srivijaya; its ports played a pivotal role in moving spices east and west.",
+      "spices": [],
+      "pages": [
+        "p.120-122"
+      ],
+      "quote": {
+        "text": "His observations on the Coromandel and Malabar ports provide copious confirmation of the pivotal role played by India’s peninsular kingdoms in the movement of spices both eastward and westward.",
+        "page": "p.122"
+      }
+    },
+    {
+      "key": "thanjavur",
+      "name": "Tanjore (Thanjavur)",
+      "historical_names": [],
+      "modern_location": "Thanjavur, Tamil Nadu, India",
+      "type": "inland_city",
+      "lat": 10.79,
+      "lon": 79.14,
+      "coord_confidence": "exact",
+      "role": "Temple inscription records the Chola overseas campaign.",
+      "spices": [],
+      "pages": [
+        "p.120"
+      ],
+      "quote": {
+        "text": "A much-quoted inscription in the great temple of Tanjore (Thanjavur, in Tamil Nadu) records this rare example of Indian overseas aggression",
+        "page": "p.120"
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Sri Lanka (Taprobane/Ceylon)",
+      "historical_names": [],
+      "modern_location": "Sri Lanka",
+      "type": "production_region",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "exact",
+      "role": "Visited by Polo's junk and by Ibn Battuta.",
+      "spices": [],
+      "pages": [
+        "p.120",
+        "p.122"
+      ],
+      "quote": {
+        "text": "An excursion to Sri Lanka followed",
+        "page": "p.120"
+      }
+    },
+    {
+      "key": "maldives",
+      "name": "Maldive Islands",
+      "historical_names": [],
+      "modern_location": "Maldives",
+      "type": "island",
+      "lat": 4.17,
+      "lon": 73.5,
+      "coord_confidence": "region",
+      "role": "Where Ibn Battuta spent a self-imposed exile as a judge.",
+      "spices": [],
+      "pages": [
+        "p.119-120"
+      ],
+      "quote": {
+        "text": "Ibn Batuta had preferred a long self-imposed exile in the Maldive Islands.",
+        "page": "p.119"
+      }
+    },
+    {
+      "key": "chittagong",
+      "name": "Chittagong",
+      "historical_names": [],
+      "modern_location": "Bangladesh",
+      "type": "port",
+      "lat": 22.33,
+      "lon": 91.83,
+      "coord_confidence": "exact",
+      "role": "Probably where Ibn Battuta found a junk for Sumatra, Java and China.",
+      "spices": [],
+      "pages": [
+        "p.120"
+      ],
+      "quote": {
+        "text": "Then, probably at Chittagong, he had found a junk and, without further explanation, taken passage to Sumatra, Java and China.",
+        "page": "p.120"
+      }
+    },
+    {
+      "key": "nicobar",
+      "name": "Nicobar Islands",
+      "historical_names": [],
+      "modern_location": "Nicobar Islands, India",
+      "type": "island",
+      "lat": 8.0,
+      "lon": 93.5,
+      "coord_confidence": "region",
+      "role": "Listed in the Chola inscription; on Polo's route from Sumatra to India.",
+      "spices": [],
+      "pages": [
+        "p.120",
+        "p.122"
+      ],
+      "quote": {
+        "text": "From Sumatra, Polo’s junk sailed on via the Nicobar Islands to southern India and Sri Lanka.",
+        "page": "p.122"
+      }
+    },
+    {
+      "key": "kedah",
+      "name": "Kadaram (Kedah)",
+      "historical_names": [
+        "Kadaram"
+      ],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 5.85,
+      "lon": 100.36,
+      "coord_confidence": "exact",
+      "role": "Source of 'heaped treasures' seized by the Chola raid; perhaps the successor of Ptolemy's Takola Emporion.",
+      "spices": [],
+      "pages": [
+        "p.120"
+      ],
+      "quote": {
+        "text": "prominence being given to the ‘heaped treasures’ obtained at ‘Kadaram’, or Kedah",
+        "page": "p.120"
+      }
+    },
+    {
+      "key": "palembang",
+      "name": "Srivijaya (Palembang)",
+      "historical_names": [
+        "Srivijaya"
+      ],
+      "modern_location": "South Sumatra, Indonesia",
+      "type": "port",
+      "lat": -2.99,
+      "lon": 104.76,
+      "coord_confidence": "exact",
+      "role": "Srivijaya, whose 'jewelled gates' were seized by the Cholas; its hegemony ended and Jambi briefly succeeded Palembang.",
+      "spices": [],
+      "pages": [
+        "p.120-121"
+      ],
+      "quote": {
+        "text": "Srivijaya itself, whose ‘jewelled gates’ were wrenched from their posts to swell the Chola hoard.",
+        "page": "p.120"
+      }
+    },
+    {
+      "key": "jambi",
+      "name": "Malaiur (Jambi)",
+      "historical_names": [
+        "Malaiur",
+        "Melayu"
+      ],
+      "modern_location": "Jambi, Sumatra",
+      "type": "port",
+      "lat": -1.6,
+      "lon": 103.61,
+      "coord_confidence": "exact",
+      "role": "Polo's 'fine and noble city' with 'all kinds of spicerie' and 'a great trade', probably Jambi, briefly the Srivijayan seat.",
+      "spices": [],
+      "pages": [
+        "p.120"
+      ],
+      "quote": {
+        "text": "mentions thereabouts a ‘fine and noble city’ named ‘Malaiur’. It has ‘all kinds of spicerie’ and ‘a great trade is carried on there’.",
+        "page": "p.120"
+      }
+    },
+    {
+      "key": "ferlec",
+      "name": "Ferlec (Perlak)",
+      "historical_names": [
+        "Ferlec"
+      ],
+      "modern_location": "Peureulak, east of Aceh, Sumatra",
+      "type": "port",
+      "lat": 4.8,
+      "lon": 97.9,
+      "coord_confidence": "approximate",
+      "role": "North Sumatran kingdom frequented by 'Saracen merchants' who converted the townspeople - the first mention of Islam in the archipelago.",
+      "spices": [],
+      "pages": [
+        "p.121"
+      ],
+      "quote": {
+        "text": "‘this kingdom [Ferlec], you must know, is so much frequented by Saracen merchants that they have converted the natives to the Law of Mahomet — I mean the townspeople only.’",
+        "page": "p.121"
+      }
+    },
+    {
+      "key": "pasai",
+      "name": "Samudra-Pasai",
+      "historical_names": [
+        "Basma",
+        "Samudra"
+      ],
+      "modern_location": "Aceh, Sumatra",
+      "type": "port",
+      "lat": 5.15,
+      "lon": 97.25,
+      "coord_confidence": "exact",
+      "role": "Polo's 'Basma', probably Pasai; its twin Samudra was Muslim by Ibn Battuta's arrival in 1346; north Sumatran entrepots contested the strait.",
+      "spices": [],
+      "pages": [
+        "p.121-122"
+      ],
+      "quote": {
+        "text": "In its place several north Sumatran port-cities contested control of the strait and rose to prominence as both international entrepots and outlets for Sumatra’s produce.",
+        "page": "p.121"
+      }
+    },
+    {
+      "key": "aceh",
+      "name": "Aceh",
+      "historical_names": [],
+      "modern_location": "Banda Aceh, Sumatra",
+      "type": "port",
+      "lat": 5.55,
+      "lon": 95.32,
+      "coord_confidence": "exact",
+      "role": "North-east tip of Sumatra; its ruler converted to Islam in the mid-13th c.",
+      "spices": [],
+      "pages": [
+        "p.121"
+      ],
+      "quote": {
+        "text": "the conversion of Aceh’s ruler in the mid-thirteenth century",
+        "page": "p.121"
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Founded c.1400 by a fugitive prince; predominantly Muslim and commercially active by 1409, when Cheng-ho raised it to a city.",
+      "spices": [],
+      "pages": [
+        "p.120",
+        "p.122"
+      ],
+      "quote": {
+        "text": "By 1409 Melaka was predominantly Muslim, commercially active, and already well known to the Chinese.",
+        "page": "p.122"
+      }
+    },
+    {
+      "key": "java",
+      "name": "Java",
+      "historical_names": [
+        "Java Major"
+      ],
+      "modern_location": "Java, Indonesia",
+      "type": "region",
+      "lat": -7.5,
+      "lon": 110.5,
+      "coord_confidence": "region",
+      "role": "Treated by Polo, Chau Ju-kua and Ibn Battuta as the source of the rarest spices, though they were grown in distant dependent islands; vast numbers of ships came to trade.",
+      "spices": [
+        "pepper",
+        "nutmeg",
+        "cloves",
+        "cubebs",
+        "galingale",
+        "spikenard"
+      ],
+      "pages": [
+        "p.112",
+        "p.118-119"
+      ],
+      "quote": {
+        "text": "It produces ‘black pepper, nutmegs, spikenard, galingale, cubebs, cloves and all other kinds of spice’. Vast numbers of ships come to trade for these precious commodities",
+        "page": "p.118"
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "Probably among Polo's 7,459 islands of the 'Eastern Sea of Chin' to which Chinese vessels voyaged - possibly the first European reference to the Spice Islands.",
+      "spices": [
+        "cloves",
+        "nutmeg",
+        "mace",
+        "aloes-wood"
+      ],
+      "pages": [
+        "p.118"
+      ],
+      "quote": {
+        "text": "Here, then, may be the first reference in European literature, however geographically imprecise, to the existence of what became known as the Spice Islands.",
+        "page": "p.118"
+      }
+    },
+    {
+      "key": "quanzhou",
+      "name": "Quanzhou (Zayton)",
+      "historical_names": [
+        "Zayton"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 24.87,
+      "lon": 118.68,
+      "coord_confidence": "exact",
+      "role": "Chinese port where Polo saw ocean-going junks; Chau Ju-kua, inspector of foreign trade there, listed nutmegs and cloves as imports from Java.",
+      "spices": [
+        "nutmeg",
+        "cloves"
+      ],
+      "pages": [
+        "p.116",
+        "p.118"
+      ],
+      "quote": {
+        "text": "Chau Ju-Kua, the inspector of foreign trade in Quanzhou (Fujian province), was writing his Description of Barbarous Peoples at about the time that Polo was travelling.",
+        "page": "p.118"
+      }
+    },
+    {
+      "key": "fuzhou",
+      "name": "Fuju (Fuzhou)",
+      "historical_names": [
+        "Fuju"
+      ],
+      "modern_location": "Fuzhou, China",
+      "type": "port",
+      "lat": 26.07,
+      "lon": 119.3,
+      "coord_confidence": "exact",
+      "role": "One of the ports where Polo may have first seen ocean-going junks.",
+      "spices": [],
+      "pages": [
+        "p.116"
+      ],
+      "quote": {
+        "text": "On seeing his first ocean-going junks, either at Fuju (Fuzhou) or Zayton (Quanzhou)",
+        "page": "p.116"
+      }
+    },
+    {
+      "key": "champa",
+      "name": "Vietnam coast (Champa)",
+      "historical_names": [],
+      "modern_location": "Vietnam",
+      "type": "region",
+      "lat": 15.88,
+      "lon": 108.33,
+      "coord_confidence": "region",
+      "role": "Coast hugged by Polo's junk route from southern China.",
+      "spices": [],
+      "pages": [
+        "p.119"
+      ],
+      "quote": {
+        "text": "His routing from southern China appears to have hugged the coasts of Vietnam and Malaya to the Malacca Strait, so bypassing Java completely.",
+        "page": "p.119"
+      }
+    },
+    {
+      "key": "malay_coast",
+      "name": "Malay coast",
+      "historical_names": [],
+      "modern_location": "Malay Peninsula",
+      "type": "region",
+      "lat": 3.5,
+      "lon": 101.2,
+      "coord_confidence": "region",
+      "role": "Coast hugged by Polo's junk route.",
+      "spices": [],
+      "pages": [
+        "p.119"
+      ],
+      "quote": {
+        "text": "hugged the coasts of Vietnam and Malaya to the Malacca Strait",
+        "page": "p.119"
+      }
+    },
+    {
+      "key": "east_africa_coast",
+      "name": "African coast",
+      "historical_names": [],
+      "modern_location": "East African coast",
+      "type": "region",
+      "lat": -4.0,
+      "lon": 39.7,
+      "coord_confidence": "region",
+      "role": "Chinese sources suggest junks were already voyaging there in Ibn Battuta's day.",
+      "spices": [],
+      "pages": [
+        "p.117"
+      ],
+      "quote": {
+        "text": "from Chinese sources it would appear that they were already voyaging west to the African coast.",
+        "page": "p.117"
+      }
+    },
+    {
+      "key": "delhi",
+      "name": "Delhi",
+      "historical_names": [],
+      "modern_location": "Delhi, India",
+      "type": "inland_city",
+      "lat": 28.65,
+      "lon": 77.23,
+      "coord_confidence": "exact",
+      "role": "Seat of Sultan Muhammad Tughluq, who sent Ibn Battuta to China with a palatial present; the Delhi sultanate's conquests (1296-1311) spread Muslim influence through the peninsula.",
+      "spices": [],
+      "pages": [
+        "p.116-117",
+        "p.123"
+      ],
+      "quote": {
+        "text": "He had been despatched to China by Muhammad Tughluq",
+        "page": "p.116"
+      }
+    },
+    {
+      "key": "zafar",
+      "name": "Zafar (Dhofar)",
+      "historical_names": [
+        "Zafar"
+      ],
+      "modern_location": "Dhofar coast, Oman",
+      "type": "port",
+      "lat": 17.0,
+      "lon": 54.1,
+      "coord_confidence": "approximate",
+      "role": "Arabian port where Ibn Battuta completed his Indian Ocean crossing westward.",
+      "spices": [],
+      "pages": [
+        "p.116"
+      ],
+      "quote": {
+        "text": "continuing west across the Arabian Sea to Zafar in Oman",
+        "page": "p.116"
+      }
+    },
+    {
+      "key": "jeddah",
+      "name": "Jeddah",
+      "historical_names": [
+        "Jiddah"
+      ],
+      "modern_location": "Saudi Arabia",
+      "type": "port",
+      "lat": 21.49,
+      "lon": 39.19,
+      "coord_confidence": "exact",
+      "role": "Red Sea port where Ibn Battuta (1332) sought a ship to India but abandoned the attempt.",
+      "spices": [],
+      "pages": [
+        "p.115"
+      ],
+      "quote": {
+        "text": "On completing the haj to Mecca in 1332, he made for the Red Sea port of Jiddah and sought passage on a ship to India.",
+        "page": "p.115"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch07_tigris_trebizond_constantinople",
+      "name": "Gulf-Tigris-Mosul-Trebizond-Constantinople",
+      "route_kind": "trade",
+      "waypoints": [
+        "basra",
+        "baghdad",
+        "samarra",
+        "mosul",
+        "trebizond",
+        "constantinople"
+      ],
+      "legs": [
+        {
+          "from": "basra",
+          "to": "baghdad",
+          "mode": "river",
+          "note": "Tigris"
+        },
+        {
+          "from": "baghdad",
+          "to": "samarra",
+          "mode": "river",
+          "note": "up the Tigris"
+        },
+        {
+          "from": "samarra",
+          "to": "mosul",
+          "mode": "river",
+          "note": "up the Tigris"
+        },
+        {
+          "from": "mosul",
+          "to": "trebizond",
+          "mode": "land",
+          "note": "across the Anatolian mountains, crossing the religious divide"
+        },
+        {
+          "from": "trebizond",
+          "to": "constantinople",
+          "mode": "sea_coastal",
+          "note": "Black Sea, in Venetian and Genoese ships"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Muslim merchants",
+        "Venetian and Genoese merchant marines"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Up-river carriage, overland across the confessional frontier, then Italian shipping.",
+      "period_label": "11th-14th c. CE",
+      "period_start": 1050,
+      "period_end": 1400,
+      "summary": "Spices from the Gulf went up the Tigris to Baghdad; one option then continued up-river via Samarra to Mosul, crossed the religious divide in the mountains of Anatolia, descended to Christian Trebizond, and went by Venetian or Genoese ship to Constantinople. The whole zone was repeatedly ravaged by Seljuks and Mongols.",
+      "evidence": "explicit",
+      "pages": [
+        "p.105-106"
+      ],
+      "quotes": [
+        {
+          "text": "Consignments might continue up-river through Samarra (where Ibn Khurdadhbih amassed his information on the East) to Mosul and then slip across the religious divide somewhere in the mountains of Anatolia.",
+          "page": "p.105"
+        },
+        {
+          "text": "There followed a rugged descent to the Christian port of Trebizond at the eastern end of the Black Sea, with the onward journey to Constantinople being made by ship courtesy of the merchant marines operated by the Italian city-states of Venice and Genoa.",
+          "page": "p.105-106"
+        }
+      ]
+    },
+    {
+      "key": "ch07_baghdad_ayas_italy",
+      "name": "Baghdad caravans across the Syrian desert to Ayas and on to Italy",
+      "route_kind": "trade",
+      "waypoints": [
+        "baghdad",
+        "ayas",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "baghdad",
+          "to": "ayas",
+          "mode": "land",
+          "note": "caravan routes across the Syrian desert"
+        },
+        {
+          "from": "ayas",
+          "to": "venice",
+          "mode": "sea_open",
+          "note": "Venetian or Genoese shipping to Italy, France or Byzantium"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "caravan merchants",
+        "Venetian and Genoese shippers"
+      ],
+      "vessels": [
+        "camel caravans",
+        "Italian ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Caravan then Italian shipping; crossing point between Islamic and Christian hands varied with the Levant's status.",
+      "period_label": "11th-14th c. CE",
+      "period_start": 1050,
+      "period_end": 1400,
+      "summary": "From Baghdad spices could take the old caravan routes across the Syrian desert to Mediterranean ports, usually Ayas north of Antioch, with onward voyages entrusted to Venetian or Genoese ships.",
+      "evidence": "explicit",
+      "pages": [
+        "p.106"
+      ],
+      "quotes": [
+        {
+          "text": "Mediterranean ports, usually Ayas (north of Antioch), Tyre, Acre or Alexandria.",
+          "page": "p.106"
+        },
+        {
+          "text": "the onward voyage to Italy, France or the Byzantine territories was again entrusted to Venetian or Genoan shipping, with Venice, in particular, aspiring to control the maritime trade of the Mediterranean and become the spice emporium of Europe.",
+          "page": "p.106"
+        }
+      ]
+    },
+    {
+      "key": "ch07_baghdad_damascus_acre",
+      "name": "Baghdad caravans via Damascus to Acre and Tyre",
+      "route_kind": "trade",
+      "waypoints": [
+        "baghdad",
+        "damascus",
+        "acre",
+        "tyre",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "baghdad",
+          "to": "damascus",
+          "mode": "land",
+          "note": "Syrian desert caravan"
+        },
+        {
+          "from": "damascus",
+          "to": "acre",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "acre",
+          "to": "tyre",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "tyre",
+          "to": "venice",
+          "mode": "sea_open",
+          "note": "Venetian or Genoese shipping"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "caravan merchants",
+        "Venetian and Genoese shippers"
+      ],
+      "vessels": [
+        "camel caravans",
+        "Italian ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "When the Levant was Crusader-held the Islamic-Christian transition might occur near Damascus; when Muslim-held, only on the Aegean voyage; in wartime impassable.",
+      "period_label": "1099-1291 CE (Crusader period) and after",
+      "period_start": 1099,
+      "period_end": 1400,
+      "summary": "Caravans from Baghdad reached Tyre and Acre; under the Crusader kingdom the hand-over from Muslim to Christian merchants might take place near Damascus or along the desert fringe, and hostilities could close the route altogether. Crusading upheavals boosted rather than depressed the trade.",
+      "evidence": "explicit",
+      "pages": [
+        "p.106",
+        "p.109"
+      ],
+      "quotes": [
+        {
+          "text": "the transition might be in the vicinity of Damascus or anywhere along the fringes of the southern-stretching desert; while hostilities actually raged, of course, it might not be traversable at all.",
+          "page": "p.106"
+        },
+        {
+          "text": "crusading upheavals, far from depressing the trade, had boosted it.",
+          "page": "p.109"
+        }
+      ]
+    },
+    {
+      "key": "ch07_red_sea_qulzum_cairo",
+      "name": "Red Sea route via Qulzum and Cairo to Alexandria and Europe",
+      "route_kind": "trade",
+      "waypoints": [
+        "aden",
+        "bab_el_mandeb",
+        "suez",
+        "cairo",
+        "alexandria",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "aden",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": "origin port not named here"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "suez",
+          "mode": "sea_coastal",
+          "note": "up the Red Sea"
+        },
+        {
+          "from": "suez",
+          "to": "cairo",
+          "mode": "land",
+          "note": "caravan of 500 camels"
+        },
+        {
+          "from": "cairo",
+          "to": "alexandria",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "alexandria",
+          "to": "venice",
+          "mode": "sea_open",
+          "note": "European, especially Venetian, merchants"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "oriental spices",
+          "pepper",
+          "cinnamon",
+          "galanga",
+          "ginger"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Jewish merchants (Cairo geniza)",
+        "Venetians and other Europeans"
+      ],
+      "vessels": [
+        "camel caravans"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Spice sales at Alexandria and Cairo; caravan accompanying the returning haj (exceptional).",
+      "period_label": "10th-11th c. CE",
+      "period_start": 950,
+      "period_end": 1100,
+      "summary": "The Cairo geniza shows the pre-eminence of spices in the 10th-11th c. and the prominent role of Jewish merchants; a caravan of 500 camels carried spices from Qulzum to Cairo, showing the Red Sea route was not in abeyance before the Crusades. European, notably Venetian, merchants flocked to Alexandria and Cairo for the spice sales.",
+      "evidence": "explicit",
+      "pages": [
+        "p.107-108"
+      ],
+      "quotes": [
+        {
+          "text": "by the eleventh century merchants were moving spices from both the Gulf and the Red Sea to the Mediterranean for onward shipment to Italy, Spain and northern Europe in quantities not seen since the heyday of the Roman Empire.",
+          "page": "p.107"
+        },
+        {
+          "text": "‘A caravan of five hundred camels carrying oriental spices from Qulzum [Suez] to Cairo’ is mentioned.",
+          "page": "p.107-108"
+        },
+        {
+          "text": "European merchants flocked to Alexandria and Cairo for the spice sales.",
+          "page": "p.108"
+        }
+      ]
+    },
+    {
+      "key": "ch07_venice_po_pavia",
+      "name": "Venetian trans-European trade up the Po valley",
+      "route_kind": "trade",
+      "waypoints": [
+        "venice",
+        "pavia"
+      ],
+      "legs": [
+        {
+          "from": "venice",
+          "to": "pavia",
+          "mode": "river",
+          "note": "up the Po valley"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "cinnamon",
+          "galanga",
+          "ginger"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Venetians"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Toll paid in kind (a pound of each spice) to the Pavia treasury.",
+      "period_label": "10th c. CE",
+      "period_start": 900,
+      "period_end": 1000,
+      "summary": "Venetian consignments passing up the Po in the 10th century paid the Pavia treasury a pound each of pepper, cinnamon, galanga and ginger - evidence of an established Venetian trans-Europe trade.",
+      "evidence": "explicit",
+      "pages": [
+        "p.108"
+      ],
+      "quotes": [
+        {
+          "text": "In the tenth century Venetian consignments passing up the Po valley were liable for a payment to the Pavia treasury of a pound (500g) each of ‘pepper...cinnamon...galanga...and ginger’.",
+          "page": "p.108"
+        }
+      ]
+    },
+    {
+      "key": "ch07_esterling_london_pepper",
+      "name": "'Esterling' ships bringing pepper to London",
+      "route_kind": "trade",
+      "waypoints": [
+        "esterling_ports",
+        "london"
+      ],
+      "legs": [
+        {
+          "from": "esterling_ports",
+          "to": "london",
+          "mode": "sea_open",
+          "note": "North Sea"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "'Esterling' (probably Hanseatic) merchants"
+      ],
+      "vessels": [
+        "ships"
+      ],
+      "seasonality": "Arrivals at Christmas or Easter",
+      "duration": "",
+      "method": "Tax paid partly in pepper.",
+      "period_label": "c. 1000 CE",
+      "period_start": 990,
+      "period_end": 1016,
+      "summary": "Under Aethelred, 'Esterling' ships arriving in London at Christmas or Easter paid part of a tax in pepper; by 1180 London's pepperers had formed a guild. Spices circulated across Europe by barge, buss, cart and pack 'from Catalonia to Caledonia'.",
+      "evidence": "explicit",
+      "pages": [
+        "p.108",
+        "p.110"
+      ],
+      "quotes": [
+        {
+          "text": "‘Esterling’ (probably Hanseatic) ships arriving in London at Christmas or Easter must produce 10 pounds (4.5kg) of pepper in part payment of a tax",
+          "page": "p.108"
+        },
+        {
+          "text": "By barge and buss (a North Sea coaster), in cart and pack, from Catalonia to Caledonia, they spawned a nexus of trails linking cities and serving the seasonal fairs held in market towns.",
+          "page": "p.110"
+        }
+      ]
+    },
+    {
+      "key": "ch07_silk_road_pax_mongolica",
+      "name": "Silk Road under the pax Mongolica (Pegolotti's route)",
+      "route_kind": "trade",
+      "waypoints": [
+        "levant",
+        "beijing"
+      ],
+      "legs": [
+        {
+          "from": "levant",
+          "to": "beijing",
+          "mode": "land",
+          "note": "overland by Pegolotti's recommended stages"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "silver ingots",
+          "merchandise worth 25,000 florins"
+        ]
+      },
+      "carriers": [
+        "Italian merchants",
+        "missionaries and envoys"
+      ],
+      "vessels": [
+        "camels and donkeys"
+      ],
+      "seasonality": "",
+      "duration": "about 270 days from the Levant to Beying",
+      "method": "Overland caravan; coin changed into Chinese paper money at Hangchenfu; 60-80 sommi of silver for a one-way trip.",
+      "period_label": "13th-14th c. CE",
+      "period_start": 1250,
+      "period_end": 1350,
+      "summary": "Under Mongol rule the Silk Road enjoyed its last golden age; Pegolotti's 'rough guide' put the journey from the Levant to Beijing at about 270 days. The Polos, Friar Odoric and papal missions took this inland route, and merchants followed the missionaries.",
+      "evidence": "explicit",
+      "pages": [
+        "p.113-115"
+      ],
+      "quotes": [
+        {
+          "text": "Thanks to Mongol rule, the Silk Road was enjoying its last golden age.",
+          "page": "p.114"
+        },
+        {
+          "text": "by following Pegolotti’s recommended stages it was about 270 days travelling from the Levant to Beying.",
+          "page": "p.114"
+        },
+        {
+          "text": "Where missions and missionaries trod, merchants quickly followed.",
+          "page": "p.113"
+        }
+      ]
+    },
+    {
+      "key": "ch07_polos_outward",
+      "name": "The Polos' outward journey: Acre to Hormuz and overland to China",
+      "route_kind": "voyage",
+      "waypoints": [
+        "acre",
+        "trebizond",
+        "tabriz",
+        "mosul",
+        "baghdad",
+        "basra",
+        "hormuz",
+        "kerman",
+        "khorasan",
+        "oxus",
+        "gobi",
+        "beijing"
+      ],
+      "legs": [
+        {
+          "from": "acre",
+          "to": "trebizond",
+          "mode": "land",
+          "note": "through Anatolia"
+        },
+        {
+          "from": "trebizond",
+          "to": "tabriz",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "tabriz",
+          "to": "mosul",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "mosul",
+          "to": "baghdad",
+          "mode": "river",
+          "note": "Tigris (implied)"
+        },
+        {
+          "from": "baghdad",
+          "to": "basra",
+          "mode": "river",
+          "note": "Tigris (implied)"
+        },
+        {
+          "from": "basra",
+          "to": "hormuz",
+          "mode": "sea_coastal",
+          "note": "down the Gulf"
+        },
+        {
+          "from": "hormuz",
+          "to": "kerman",
+          "mode": "land",
+          "note": "turned back at Hormuz"
+        },
+        {
+          "from": "kerman",
+          "to": "khorasan",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "khorasan",
+          "to": "oxus",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "oxus",
+          "to": "gobi",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "gobi",
+          "to": "beijing",
+          "mode": "land",
+          "note": "to the Mongol court (implied)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Nicolo, Maffeo and Marco Polo"
+      ],
+      "vessels": [],
+      "seasonality": "Possibly mistimed for the outward sailing season (not stated)",
+      "duration": "",
+      "method": "Overland travel after abandoning a planned sea passage.",
+      "period_label": "c. 1271-1275 CE",
+      "period_start": 1271,
+      "period_end": 1275,
+      "summary": "The Polos set out from Acre on a long arc via Trebizond, Tabriz, Mosul, Baghdad and Basra to Hormuz, evidently intending to sail across the Indian Ocean, but turned back - Marco blaming the flimsy stitched Indo-Arab ships - and went overland via Kerman, Khorasan, the Oxus and the Gobi. Keay notes grave doubts about this leg.",
+      "evidence": "explicit",
+      "pages": [
+        "p.114-115"
+      ],
+      "quotes": [
+        {
+          "text": "started from the then Christian port of Acre in the Levant and described a long arc through Anatolia to Trebizond, Tabriz, Mosul, Baghdad, Basra and Hormuz at the mouth of the Gulf.",
+          "page": "p.114"
+        },
+        {
+          "text": "But the Polos took one look at Hormuz, took another look around the harbour, and turned back. Instead they headed sketchily north for Kerman, Khorasan, the Oxus and the Gobi.",
+          "page": "p.115"
+        }
+      ]
+    },
+    {
+      "key": "ch07_hormuz_cambay_quilon_china",
+      "name": "Sea route from Hormuz via Cambay and Quilon to China",
+      "route_kind": "trade",
+      "waypoints": [
+        "hormuz",
+        "cambay",
+        "quilon",
+        "cape_comorin",
+        "strait_of_malacca",
+        "quanzhou"
+      ],
+      "legs": [
+        {
+          "from": "hormuz",
+          "to": "cambay",
+          "mode": "sea_open",
+          "note": "two to three weeks"
+        },
+        {
+          "from": "cambay",
+          "to": "quilon",
+          "mode": "sea_coastal",
+          "note": "two to three weeks with the winter north-easterlies"
+        },
+        {
+          "from": "quilon",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": "transfer to a Chinese junk at Quilon"
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "quanzhou",
+          "mode": "sea_open",
+          "note": "onward to China (port not named here)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "merchandise",
+          "passengers"
+        ]
+      },
+      "carriers": [
+        "Indo-Arab ships",
+        "Chinese junks"
+      ],
+      "vessels": [
+        "stitched Indo-Arab ships",
+        "Chinese junks"
+      ],
+      "seasonality": "North-easterlies of winter for the Cambay-Quilon leg",
+      "duration": "Hormuz-Cambay 2-3 weeks; Cambay-Quilon 2-3 weeks; overall no longer than the 270-day overland route",
+      "method": "Transshipment to a Chinese junk at Quilon.",
+      "period_label": "late 13th-14th c. CE",
+      "period_start": 1270,
+      "period_end": 1350,
+      "summary": "Hormuz had replaced Siraf as the Gulf's main embarkation port. From there it was two to three weeks to Cambay, and another two to three weeks with the winter north-easterlies to Quilon, where travellers boarded a Chinese junk for China - quicker and cheaper than the 270-day overland trek.",
+      "evidence": "explicit",
+      "pages": [
+        "p.114-115"
+      ],
+      "quotes": [
+        {
+          "text": "From there, two to three weeks’ sailing took one to Cambay in Gujerat and, with the north-easterlies of winter, another two to three weeks could see one boarding a Chinese junk in Quilon for the onward voyage to China.",
+          "page": "p.114"
+        },
+        {
+          "text": "Hormuz had replaced Siraf (following the latter’s partial destruction by an earthquake) as the main port of embarkation for merchandise and passengers heading from and to the Gulf.",
+          "page": "p.114"
+        }
+      ]
+    },
+    {
+      "key": "ch07_gulf_horses_to_india_kayal",
+      "name": "Gulf ships carrying horses to India and Kayal (western arm)",
+      "route_kind": "trade",
+      "waypoints": [
+        "hormuz",
+        "strait_of_hormuz",
+        "malabar",
+        "cape_comorin",
+        "kayal"
+      ],
+      "legs": [
+        {
+          "from": "hormuz",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "malabar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "malabar",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "kayal",
+          "mode": "sea_coastal",
+          "note": "Gulf of Mannar"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper (return)",
+          "ginger (return)",
+          "cassia (return)",
+          "Far Eastern spices (re-export westward)"
+        ],
+        "other": [
+          "horses",
+          "treasure",
+          "brazil-wood (return)"
+        ]
+      },
+      "carriers": [
+        "Arab and Persian shippers"
+      ],
+      "vessels": [
+        "stitched Indo-Arab ships with one mast, no deck, hides over the cargo"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Horses carried on deck covers for sale in India; exchange at the peninsular ports.",
+      "period_label": "late 13th-14th c. CE",
+      "period_start": 1270,
+      "period_end": 1350,
+      "summary": "Polo's Indo-Arab ships, stitched with coir and undecked, carried horses for sale in India; from the west the peninsula's main imports were horses and treasure. Gulf vessels came as far east as Kayal, where the western arm of the spice route interlocked with the Chinese.",
+      "evidence": "explicit",
+      "pages": [
+        "p.115",
+        "p.122"
+      ],
+      "quotes": [
+        {
+          "text": "This cover consists of hides, and on top they put the horses which they carry to India for sale",
+          "page": "p.115"
+        },
+        {
+          "text": "Vessels from Aden and the Gulf came as far east as Kayal, a port on the Gulf of Mannar between Cape Comorin and Sri Lanka",
+          "page": "p.122"
+        }
+      ]
+    },
+    {
+      "key": "ch07_aden_to_kayal",
+      "name": "Aden vessels to Malabar and Kayal",
+      "route_kind": "trade",
+      "waypoints": [
+        "aden",
+        "malabar",
+        "cape_comorin",
+        "kayal"
+      ],
+      "legs": [
+        {
+          "from": "aden",
+          "to": "malabar",
+          "mode": "sea_open",
+          "note": "Arabian Sea"
+        },
+        {
+          "from": "malabar",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "kayal",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper (return)",
+          "ginger (return)",
+          "cassia (return)",
+          "Far Eastern spices (re-export westward)"
+        ],
+        "other": [
+          "horses",
+          "treasure"
+        ]
+      },
+      "carriers": [
+        "Arab shippers"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Exchange at the peninsular ports.",
+      "period_label": "late 13th-14th c. CE",
+      "period_start": 1270,
+      "period_end": 1350,
+      "summary": "Vessels from Aden reached as far east as Kayal on the Gulf of Mannar; local pepper, ginger, cassia and brazil-wood dominated the trade, with a re-export of Far Eastern spices westward.",
+      "evidence": "explicit",
+      "pages": [
+        "p.122-123"
+      ],
+      "quotes": [
+        {
+          "text": "Vessels from Aden and the Gulf came as far east as Kayal, a port on the Gulf of Mannar between Cape Comorin and Sri Lanka",
+          "page": "p.122"
+        },
+        {
+          "text": "There was also a re-export trade in Far Eastern spices to the west",
+          "page": "p.122-123"
+        }
+      ]
+    },
+    {
+      "key": "ch07_chinese_junks_to_malabar",
+      "name": "Chinese junks to Kayal and the Malabar ports (eastern arm)",
+      "route_kind": "trade",
+      "waypoints": [
+        "quanzhou",
+        "strait_of_malacca",
+        "nicobar",
+        "kayal",
+        "cape_comorin",
+        "quilon",
+        "calicut"
+      ],
+      "legs": [
+        {
+          "from": "quanzhou",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "nicobar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "nicobar",
+          "to": "kayal",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "kayal",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "quilon",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "quilon",
+          "to": "calicut",
+          "mode": "sea_coastal",
+          "note": "no junks seen north of Goa"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger",
+          "cassia",
+          "brazil-wood (sappan)"
+        ],
+        "other": [
+          "silks",
+          "porcelain",
+          "treasure",
+          "Chinese manufactures"
+        ]
+      },
+      "carriers": [
+        "Chinese (outnumbering Arab shipments ten to one)",
+        "south-east Asian shippers"
+      ],
+      "vessels": [
+        "junks with four masts, watertight bulkheads and nailed hulls"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Exchange at the interlocking peninsular ports; Chinese owners sent factors abroad on their ships.",
+      "period_label": "late 13th-14th c. CE",
+      "period_start": 1270,
+      "period_end": 1350,
+      "summary": "China and south-east Asia vessels came no further north-west than the Malabar ports; Chinese shipments outnumbered Arab ones ten to one. At Quilon junks loaded pepper and Calicut emerged as a major port; the two arms of the spice route interlocked along some 200 miles of beach at India's apex. Polo and Ibn Battuta admired the junks' size, cabins, bulkheads and lifeboats.",
+      "evidence": "explicit",
+      "pages": [
+        "p.116-117",
+        "p.122-123"
+      ],
+      "quotes": [
+        {
+          "text": "The two great arms of the spice route were thus here interlocked in a cluster of estuarine anchorages dotted along some 200 miles (300km) of beach at the apex of the Indian peninsula.",
+          "page": "p.122"
+        },
+        {
+          "text": "Local spices, especially black pepper but including ginger, cassia and brazil-wood (or sappan, from which a red dye was obtained), dominated the trade. From the west the main imports were horses and treasure, from the east Chinese manufactures, especially silks and porcelain, and more treasure.",
+          "page": "p.122"
+        },
+        {
+          "text": "‘Each of their great ships requires at least 200 mariners, some of them 300. They are indeed of great size, for one ship shall carry 5000 or 6000 baskets of pepper.’",
+          "page": "p.116"
+        }
+      ]
+    },
+    {
+      "key": "ch07_frankincense_to_china",
+      "name": "Arabian frankincense re-exported to China",
+      "route_kind": "trade",
+      "waypoints": [
+        "hadramawt",
+        "kayal",
+        "strait_of_malacca",
+        "quanzhou"
+      ],
+      "legs": [
+        {
+          "from": "hadramawt",
+          "to": "kayal",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "kayal",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "via the peninsular exchange ports"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "quanzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "frankincense",
+          "Arabian gum-resins"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Re-export via the Indian peninsular ports.",
+      "period_label": "late 13th c. CE",
+      "period_start": 1270,
+      "period_end": 1300,
+      "summary": "Keay adds that, though Polo is silent on it, Arabian gum-resins, especially frankincense, were re-exported via the peninsular ports to China.",
+      "evidence": "implied",
+      "pages": [
+        "p.122-123"
+      ],
+      "quotes": [
+        {
+          "text": "There was also a re-export trade in Far Eastern spices to the west and, though Polo is silent on the matter, of Arabian gum-resins, especially frankincense, to China.",
+          "page": "p.122-123"
+        }
+      ]
+    },
+    {
+      "key": "ch07_polo_voyage_china_to_persia",
+      "name": "Marco Polo's voyage from China via Sumatra and India to Persia",
+      "route_kind": "voyage",
+      "waypoints": [
+        "quanzhou",
+        "champa",
+        "malay_coast",
+        "singapore_strait",
+        "jambi",
+        "strait_of_malacca",
+        "ferlec",
+        "pasai",
+        "nicobar",
+        "sri_lanka",
+        "kayal",
+        "quilon",
+        "cambay",
+        "hormuz"
+      ],
+      "legs": [
+        {
+          "from": "quanzhou",
+          "to": "champa",
+          "mode": "sea_coastal",
+          "note": "hugging the Vietnam coast"
+        },
+        {
+          "from": "champa",
+          "to": "malay_coast",
+          "mode": "sea_coastal",
+          "note": "hugging the Malay coast"
+        },
+        {
+          "from": "malay_coast",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "jambi",
+          "mode": "sea_coastal",
+          "note": "'Malaiur'"
+        },
+        {
+          "from": "jambi",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "ferlec",
+          "mode": "sea_coastal",
+          "note": "north Sumatran kingdoms"
+        },
+        {
+          "from": "ferlec",
+          "to": "pasai",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "pasai",
+          "to": "nicobar",
+          "mode": "sea_open",
+          "note": "via the Nicobars"
+        },
+        {
+          "from": "nicobar",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "sri_lanka",
+          "to": "kayal",
+          "mode": "sea_coastal",
+          "note": "Gulf of Mannar"
+        },
+        {
+          "from": "kayal",
+          "to": "quilon",
+          "mode": "sea_coastal",
+          "note": "Malabar"
+        },
+        {
+          "from": "quilon",
+          "to": "cambay",
+          "mode": "sea_coastal",
+          "note": "Gujarat"
+        },
+        {
+          "from": "cambay",
+          "to": "hormuz",
+          "mode": "sea_open",
+          "note": "to Persia"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "aloes-wood",
+          "camphor"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "Chinese junks"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Passage in Chinese ships.",
+      "period_label": "c. 1290-1295 CE",
+      "period_start": 1290,
+      "period_end": 1295,
+      "summary": "In Mongol service Polo sailed south to 'Java', west to India and back, possibly more than once, before all three Polos sailed the whole route to Persia in Chinese junks. His routing hugged the Vietnam and Malay coasts to the Malacca Strait (bypassing Java), noted 'Malaiur' (probably Jambi) and the north Sumatran kingdoms of Ferlec and Basma, then went via the Nicobars to Sri Lanka and the Coromandel and Malabar ports and round India towards Persia. Waypoints after Malabar are schematic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.116",
+        "p.118-123"
+      ],
+      "quotes": [
+        {
+          "text": "Marco Polo sailed south to Java, west to India, and then back to China — and possibly did so more than once — before all three Polos sailed the entire route to Persia.",
+          "page": "p.116"
+        },
+        {
+          "text": "His routing from southern China appears to have hugged the coasts of Vietnam and Malaya to the Malacca Strait, so bypassing Java completely.",
+          "page": "p.119"
+        },
+        {
+          "text": "From Sumatra, Polo’s junk sailed on via the Nicobar Islands to southern India and Sri Lanka.",
+          "page": "p.122"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ibn_battuta_outward",
+      "name": "Ibn Battuta's journey from Delhi via Malabar, the Maldives and Chittagong to Sumatra, Java and China",
+      "route_kind": "voyage",
+      "waypoints": [
+        "delhi",
+        "cambay",
+        "goa",
+        "calicut",
+        "quilon",
+        "maldives",
+        "sri_lanka",
+        "coromandel_coast",
+        "chittagong",
+        "pasai",
+        "java",
+        "quanzhou"
+      ],
+      "legs": [
+        {
+          "from": "delhi",
+          "to": "cambay",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "cambay",
+          "to": "goa",
+          "mode": "sea_coastal",
+          "note": "down India's west coast"
+        },
+        {
+          "from": "goa",
+          "to": "calicut",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "calicut",
+          "to": "quilon",
+          "mode": "sea_coastal",
+          "note": "junk carrying the sultan's gifts wrecked on the Malabar coast"
+        },
+        {
+          "from": "quilon",
+          "to": "maldives",
+          "mode": "sea_open",
+          "note": "exile in the Maldives"
+        },
+        {
+          "from": "maldives",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": "excursion to Sri Lanka"
+        },
+        {
+          "from": "sri_lanka",
+          "to": "coromandel_coast",
+          "mode": "sea_coastal",
+          "note": "Tamil Nadu"
+        },
+        {
+          "from": "coromandel_coast",
+          "to": "chittagong",
+          "mode": "sea_coastal",
+          "note": "up the Bay of Bengal"
+        },
+        {
+          "from": "chittagong",
+          "to": "pasai",
+          "mode": "sea_open",
+          "note": "by junk to Sumatra (Samudra, 1346)"
+        },
+        {
+          "from": "pasai",
+          "to": "java",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "java",
+          "to": "quanzhou",
+          "mode": "sea_open",
+          "note": "north to China"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "camphor",
+          "cloves"
+        ],
+        "other": [
+          "sultan's present: pavilions, slaves, dancing girls, gold and silver ewers, textiles"
+        ]
+      },
+      "carriers": [
+        "Ibn Battuta (envoy of Muhammad Tughluq)"
+      ],
+      "vessels": [
+        "Chinese junks"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Embassy carrying a royal present; passage on Chinese junks.",
+      "period_label": "c. 1342-1346 CE",
+      "period_start": 1342,
+      "period_end": 1346,
+      "summary": "Sent by Muhammad Tughluq to the Mongol emperor, Ibn Battuta sailed down the west coast from Cambay, saw junks loading pepper at Quilon, lost the gifts in a junk wreck on the Malabar coast, spent years in the Maldives, visited Sri Lanka and Tamil Nadu, then from probably Chittagong took a junk to Sumatra (Samudra, Muslim by 1346), Java and China. Keay finds his Far Eastern narrative thin and his botany wrong. Coastal waypoints between Cambay and Calicut are schematic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.116-122"
+      ],
+      "quotes": [
+        {
+          "text": "he sailed down India’s west coast from Cambay. He saw his first junks in the Malabar ports. At Quilon they were loading pepper",
+          "page": "p.117"
+        },
+        {
+          "text": "Then, probably at Chittagong, he had found a junk and, without further explanation, taken passage to Sumatra, Java and China.",
+          "page": "p.120"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ibn_battuta_return",
+      "name": "Ibn Battuta's return from China via India to Zafar",
+      "route_kind": "voyage",
+      "waypoints": [
+        "quanzhou",
+        "strait_of_malacca",
+        "calicut",
+        "zafar"
+      ],
+      "legs": [
+        {
+          "from": "quanzhou",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "calicut",
+          "mode": "sea_open",
+          "note": "back to India"
+        },
+        {
+          "from": "calicut",
+          "to": "zafar",
+          "mode": "sea_open",
+          "note": "west across the Arabian Sea"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [
+        "Chinese ships (for the more ambitious legs)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "c. 1346-1347 CE",
+      "period_start": 1346,
+      "period_end": 1347,
+      "summary": "Ibn Battuta returned from China to India and completed the Indian Ocean spice route by crossing the Arabian Sea to Zafar in Oman; the more ambitious legs of both travellers' voyages were made in Chinese ships. Indian landfall is schematic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.116"
+      ],
+      "quotes": [
+        {
+          "text": "he sailed east to Java, north to China and then back to India, before he too completed the Indian Ocean spice route by continuing west across the Arabian Sea to Zafar in Oman.",
+          "page": "p.116"
+        },
+        {
+          "text": "the more ambitious sections of these voyages were invariably made in Chinese ships — and without camels.",
+          "page": "p.116"
+        }
+      ]
+    },
+    {
+      "key": "ch07_chinese_junks_to_africa",
+      "name": "Chinese junks voyaging west to the African coast",
+      "route_kind": "trade",
+      "waypoints": [
+        "quanzhou",
+        "strait_of_malacca",
+        "cape_comorin",
+        "east_africa_coast"
+      ],
+      "legs": [
+        {
+          "from": "quanzhou",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "cape_comorin",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "east_africa_coast",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junks"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "14th c. CE",
+      "period_start": 1300,
+      "period_end": 1350,
+      "summary": "Although no junks were seen north of Goa, Chinese sources suggest they were already voyaging to the African coast; Keay credits Ibn Battuta with foreseeing that China could soon control the entire spice route.",
+      "evidence": "explicit",
+      "pages": [
+        "p.117"
+      ],
+      "quotes": [
+        {
+          "text": "None were as yet seen north of Goa, although from Chinese sources it would appear that they were already voyaging west to the African coast.",
+          "page": "p.117"
+        }
+      ]
+    },
+    {
+      "key": "ch07_chinese_ships_to_spice_islands",
+      "name": "Chinese vessels to the islands of the 'Eastern Sea of Chin'",
+      "route_kind": "trade",
+      "waypoints": [
+        "quanzhou",
+        "moluccas"
+      ],
+      "legs": [
+        {
+          "from": "quanzhou",
+          "to": "moluccas",
+          "mode": "sea_open",
+          "note": "via the Philippines/Borneo/Sulawesi region (Keay's presumption)"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "aloes-wood",
+          "pepper",
+          "all manner of spices (cloves, nutmeg implied)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Chinese merchants"
+      ],
+      "vessels": [
+        "Chinese vessels"
+      ],
+      "seasonality": "",
+      "duration": "a round trip takes a full year",
+      "method": "Long-haul voyage with 'vast profits'.",
+      "period_label": "late 13th c. CE",
+      "period_start": 1270,
+      "period_end": 1300,
+      "summary": "Polo reports 7,459 islands in the 'Eastern Sea of Chin' producing aloes-wood and 'a great variety of spices', to which Chinese vessels voyaged on a year-long round trip for vast profits - consistent with the Moluccas and Bandas and perhaps the first European reference to the Spice Islands.",
+      "evidence": "explicit",
+      "pages": [
+        "p.118"
+      ],
+      "quotes": [
+        {
+          "text": "Although the islands are remote and hard to get to, Chinese vessels ‘do voyage thither’; a round trip takes a full year; and the merchants concerned ‘make vast profits’.",
+          "page": "p.118"
+        }
+      ]
+    },
+    {
+      "key": "ch07_java_cloves_nutmeg_to_quanzhou",
+      "name": "Nutmeg and cloves via Java to Quanzhou (Chau Ju-kua)",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "java",
+        "quanzhou"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "java",
+          "mode": "sea_open",
+          "note": "from distant islands dependent on Java"
+        },
+        {
+          "from": "java",
+          "to": "quanzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "nutmeg",
+          "mace",
+          "cloves",
+          "pepper",
+          "cubebs",
+          "galingale",
+          "spikenard"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "many ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Java as entrepot for spices grown in distant dependent islands.",
+      "period_label": "13th c. CE",
+      "period_start": 1200,
+      "period_end": 1300,
+      "summary": "Chau Ju-kua, inspector of foreign trade at Quanzhou, lists nutmegs and cloves as imports from Java, while hinting they grew in distant islands dependent on it. Polo likewise treats Java as the spice island par excellence, visited by vast numbers of ships.",
+      "evidence": "explicit",
+      "pages": [
+        "p.118"
+      ],
+      "quotes": [
+        {
+          "text": "He lists both nutmegs and cloves as foreign imports and says they come from Java. But elsewhere he hints that they are in fact grown not in Java itself but in islands dependent on it though distant from it.",
+          "page": "p.118"
+        },
+        {
+          "text": "Vast numbers of ships come to trade for these precious commodities",
+          "page": "p.118"
+        }
+      ]
+    },
+    {
+      "key": "ch07_chola_raid_srivijaya",
+      "name": "Chola naval expedition against Srivijaya (11th c.)",
+      "route_kind": "military",
+      "waypoints": [
+        "coromandel_coast",
+        "nicobar",
+        "kedah",
+        "strait_of_malacca",
+        "palembang"
+      ],
+      "legs": [
+        {
+          "from": "coromandel_coast",
+          "to": "nicobar",
+          "mode": "sea_open",
+          "note": "Bay of Bengal"
+        },
+        {
+          "from": "nicobar",
+          "to": "kedah",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "kedah",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "palembang",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "'heaped treasures'",
+          "Srivijaya's 'jewelled gates'"
+        ]
+      },
+      "carriers": [
+        "Chola forces of Tamil Nadu"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Seaborne raid, perhaps to wrest control of the Malacca sea-way.",
+      "period_label": "11th c. CE",
+      "period_start": 1000,
+      "period_end": 1100,
+      "summary": "The Tanjore inscription records a Chola seaborne assault on Srivijaya's domain, taking treasure at Kadaram (Kedah), touching the Nicobars and Srivijaya itself. Keay suggests it aimed at control of the Malacca sea-way; Srivijaya declined and north Sumatran port-cities rose in its place.",
+      "evidence": "explicit",
+      "pages": [
+        "p.120-121"
+      ],
+      "quotes": [
+        {
+          "text": "In the eleventh century its domain had been assailed by the sea-borne forces of the Chola kingdom of Tamil Nadu.",
+          "page": "p.120"
+        },
+        {
+          "text": "Arguably this campaign was also about wresting from Srivijaya its control of the Malaccan sea-way",
+          "page": "p.121"
+        }
+      ]
+    },
+    {
+      "key": "ch07_south_india_sea_contacts",
+      "name": "South Indian maritime trade with south-east Asia and China after the Chola raid",
+      "route_kind": "trade",
+      "waypoints": [
+        "coromandel_coast",
+        "strait_of_malacca",
+        "quanzhou"
+      ],
+      "legs": [
+        {
+          "from": "coromandel_coast",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "quanzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "South Indian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "11th-13th c. CE",
+      "period_start": 1050,
+      "period_end": 1300,
+      "summary": "After the Chola campaign, south Indian maritime contacts with south-east Asia and China flourished. The book gives no ports; the China terminus is schematic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.121"
+      ],
+      "quotes": [
+        {
+          "text": "South Indian maritime contacts with south-east Asia and China had subsequently flourished, while the great pelagic realm of Srivijaya slipped slowly back into a watery oblivion.",
+          "page": "p.121"
+        }
+      ]
+    },
+    {
+      "key": "ch07_saracen_merchants_north_sumatra",
+      "name": "Muslim ('Saracen') merchants to the north Sumatran ports",
+      "route_kind": "trade",
+      "waypoints": [
+        "cambay",
+        "nicobar",
+        "pasai",
+        "ferlec"
+      ],
+      "legs": [
+        {
+          "from": "cambay",
+          "to": "nicobar",
+          "mode": "sea_open",
+          "note": "origin of the merchants not stated (Gujarat used as representative)"
+        },
+        {
+          "from": "nicobar",
+          "to": "pasai",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "pasai",
+          "to": "ferlec",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "'Saracen' (Muslim) merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Merchant residence leading to conversion of port towns.",
+      "period_label": "mid-13th-14th c. CE",
+      "period_start": 1250,
+      "period_end": 1350,
+      "summary": "Polo reports Ferlec so frequented by Saracen merchants that its townspeople had converted - the first mention of Islam in the archipelago; Aceh's ruler converted in the mid-13th c. and Samudra was Muslim by 1346. North Sumatran port-cities rose as entrepots and outlets for Sumatra's produce. The merchants' origin is not given; Gujarat (where Arab and African Muslim communities were settling) is used only as a representative start.",
+      "evidence": "implied",
+      "pages": [
+        "p.121-124"
+      ],
+      "quotes": [
+        {
+          "text": "‘this kingdom [Ferlec], you must know, is so much frequented by Saracen merchants that they have converted the natives to the Law of Mahomet — I mean the townspeople only.’",
+          "page": "p.121"
+        },
+        {
+          "text": "In its place several north Sumatran port-cities contested control of the strait and rose to prominence as both international entrepots and outlets for Sumatra’s produce.",
+          "page": "p.121"
+        }
+      ]
+    }
+  ]
+}

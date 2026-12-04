@@ -1,0 +1,3621 @@
+{
+  "book_id": "freedman_out_of_east",
+  "chapter": {
+    "number": 4,
+    "label": "Chapter 4",
+    "title": "Trade and Prices",
+    "pdf_pages": [
+      111,
+      135
+    ],
+    "printed_pages": "",
+    "summary": "This is the book's main chapter on supply routes and prices. Freedman places Europe at the periphery of an India-centered trade, Abu-Lughod's India 'on the way to everywhere'. Moluccan nutmeg, mace and cloves went by Javanese and Malay traders to Malacca and by Indian vessels to the Coromandel Coast, which also traded with Ceylon and China. Malabar pepper was exported through Gujarat to Persia and Iraq and shipped from Quilon, Cochin and Calicut in all directions. Arab intermediaries carried most westbound spices to the Persian Gulf (Siraf, Ormuz, then overland to Baghdad and Asia Minor) and through Aden and the Red Sea to Alexandria, after several stages of transshipment. Europeans bought at Levantine entrepôts: Constantinople (9th-12th c.), Crusader Acre (1099-1291, supplied via Persia or the Red Sea), Black Sea and Silk Road links through Trebizond and Genoese Caffa under the Mongols, and above all Alexandria and Beirut, where Venetian, Genoese, Catalan and Provençal fondaci operated despite the post-1291 church embargo. Venice imported 400+ tons of pepper a year from Alexandria. Spices then passed through distribution centers (Montpellier, Nuremberg, London's grocers) to retail shops, with markups up to a hundredfold for cloves between the Moluccas and Venice. The chapter closes with prices, adulteration and garbling, and asks why Europeans risked ocean voyages when spices were already available in Alexandria.",
+    "period_label": "9th c.-1500 (focus 13th-15th c.)",
+    "period_start": 800,
+    "period_end": 1502
+  },
+  "places": [
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "The only source of nutmeg, mace and cloves, the most expensive edible spices. Around 1496-98 Venetian clove prices were about a hundred times the Moluccan price. Arab writings first mention the islands only around 1460.",
+      "spices": [
+        "cloves",
+        "nutmeg",
+        "mace"
+      ],
+      "pages": [
+        "PDF 112",
+        "PDF 115",
+        "PDF 122",
+        "PDF 135"
+      ],
+      "quote": {
+        "text": "For cloves in 1496–98, it has been estimated that the Venetian price was about one hundred times what traders paid for them in the Moluccas",
+        "page": "PDF 122"
+      }
+    },
+    {
+      "key": "java",
+      "name": "Java",
+      "historical_names": [],
+      "modern_location": "Java, Indonesia",
+      "type": "island",
+      "lat": -7.3,
+      "lon": 110.0,
+      "coord_confidence": "region",
+      "role": "Known in Islam as a source of spices while Europe still credited India alone. Javanese traders carried Moluccan spices to Malacca.",
+      "spices": [],
+      "pages": [
+        "PDF 112",
+        "PDF 115"
+      ],
+      "quote": {
+        "text": "Java, Sumatra, and Ceylon were known in Islam as sources of spices at a time when Europe still thought of India as their sole country of origin.",
+        "page": "PDF 115"
+      }
+    },
+    {
+      "key": "sumatra",
+      "name": "Sumatra",
+      "historical_names": [],
+      "modern_location": "Sumatra, Indonesia",
+      "type": "island",
+      "lat": 0.0,
+      "lon": 101.5,
+      "coord_confidence": "region",
+      "role": "Known in Islam as a source of spices.",
+      "spices": [],
+      "pages": [
+        "PDF 115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [
+        "Malacca"
+      ],
+      "modern_location": "Malaysia",
+      "type": "emporium",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "The main intermediate port where Javanese and Malay traders brought Moluccan spices, which Indian vessels then carried on to India.",
+      "spices": [
+        "nutmeg",
+        "mace",
+        "cloves"
+      ],
+      "pages": [
+        "PDF 112"
+      ],
+      "quote": {
+        "text": "These spices were brought to intermediate ports, notably Malacca (in modern Malaysia), by Javanese and Malay traders and thence carried to India largely by Indian vessels.",
+        "page": "PDF 112"
+      }
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Strait of Malacca",
+      "historical_names": [],
+      "modern_location": "Between Malaysia and Sumatra",
+      "type": "strait",
+      "lat": 2.5,
+      "lon": 101.2,
+      "coord_confidence": "exact",
+      "role": "Chokepoint between Malacca and the Bay of Bengal. Not named in the text.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "coromandel",
+      "name": "Coromandel Coast",
+      "historical_names": [],
+      "modern_location": "Tamil Nadu / Andhra coast, India",
+      "type": "region",
+      "lat": 12.0,
+      "lon": 79.9,
+      "coord_confidence": "region",
+      "role": "Southeast India's coast. It traded with Ceylon and the East Indies, imported Moluccan spices via Malacca, and supplied China with pepper, Indonesian spices and jewels for silk and porcelain.",
+      "spices": [
+        "nutmeg",
+        "mace",
+        "cloves",
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112"
+      ],
+      "quote": {
+        "text": "The Coromandel Coast of southeast India maintained a substantial trade with Ceylon and the East Indies, importing nutmeg, mace, and cloves that grew only in the Molucca Islands of what is now eastern Indonesia.",
+        "page": "PDF 112"
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Sri Lanka (Taprobane/Ceylon)",
+      "historical_names": [
+        "Ceylon"
+      ],
+      "modern_location": "Sri Lanka",
+      "type": "production_region",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "exact",
+      "role": "A trading partner of the Coromandel Coast and known in Islam as a source of spices. In Rutebeuf's poem the fantastical 'isle of Lincorinde' is sometimes identified with Ceylon.",
+      "spices": [],
+      "pages": [
+        "PDF 112",
+        "PDF 115",
+        "PDF 128"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "china",
+      "name": "China (southern coast)",
+      "historical_names": [],
+      "modern_location": "South China coast",
+      "type": "region",
+      "lat": 24.0,
+      "lon": 116.0,
+      "coord_confidence": "region",
+      "role": "The eastern market of an India-centered trade. China bought Indian and Indonesian spices with silk and porcelain and sent ships to Malabar. Western merchants reached it in the Mongol era.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112-113"
+      ],
+      "quote": {
+        "text": "The Coromandel region also traded with China, supplying it with Indian spices (pepper notably), Indonesian spices, and jewels in return for silk and porcelain.",
+        "page": "PDF 112"
+      }
+    },
+    {
+      "key": "quanzhou",
+      "name": "Quanzhou (Zayton)",
+      "historical_names": [
+        "Zaiton"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 24.87,
+      "lon": 118.68,
+      "coord_confidence": "exact",
+      "role": "Marco Polo's Zaiton. He claimed that for every shipload of pepper Europeans took from Alexandria, a hundred were unloaded here.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 121"
+      ],
+      "quote": {
+        "text": "Marco Polo claimed that for every shipload of pepper taken by European merchants from Alexandria, one hundred were off-loaded in the southern Chinese port of Zaiton (modern Quanzhou).",
+        "page": "PDF 121"
+      }
+    },
+    {
+      "key": "indochina",
+      "name": "Indochina",
+      "historical_names": [],
+      "modern_location": "Mainland Southeast Asia",
+      "type": "region",
+      "lat": 13.0,
+      "lon": 106.0,
+      "coord_confidence": "region",
+      "role": "With Indonesia, a supply region for India's spice trade.",
+      "spices": [],
+      "pages": [
+        "PDF 112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "india",
+      "name": "India",
+      "historical_names": [],
+      "modern_location": "Indian subcontinent",
+      "type": "region",
+      "lat": 15.0,
+      "lon": 77.0,
+      "coord_confidence": "region",
+      "role": "The center of the world spice trade, 'on the way to everywhere' (Abu-Lughod). Freedman calls Europe 'a peripheral player'.",
+      "spices": [
+        "pepper",
+        "ginger"
+      ],
+      "pages": [
+        "PDF 112"
+      ],
+      "quote": {
+        "text": "Europe was a peripheral player and India was the center of a trade that reached eastward to China for sales and to Indonesia and Indochina for supply, and westward toward Persia, the Persian Gulf, the Red Sea, and Egypt",
+        "page": "PDF 112"
+      }
+    },
+    {
+      "key": "malabar",
+      "name": "Malabar Coast",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "production_region",
+      "lat": 10.8,
+      "lon": 76.1,
+      "coord_confidence": "exact",
+      "role": "Where pepper grew. Its ports welcomed ships from China, the Persian Gulf and the Red Sea, and its pepper was shipped in all directions. Two Europeans were living there when João de Nova arrived in 1502.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112-113"
+      ],
+      "quote": {
+        "text": "Malabar and its ports, including Quilon, Cochin, and Calicut, welcomed ships from China, the Persian Gulf, and the Red Sea. India’s large pepper crop was shipped out of Malabar in all directions.",
+        "page": "PDF 112"
+      }
+    },
+    {
+      "key": "quilon",
+      "name": "Quilon (Kollam)",
+      "historical_names": [
+        "Cail",
+        "Polomb"
+      ],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 8.89,
+      "lon": 76.59,
+      "coord_confidence": "exact",
+      "role": "A Malabar pepper port, Marco Polo's 'Cail' and Mandeville's 'Polomb'. Illustrations show pepper brought to a Muslim merchant.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112-113"
+      ],
+      "quote": {
+        "text": "One, accompanying Marco Polo’s account of “Cail” (Quilon), shows small black-skinned men bringing pepper to a Muslim merchant who is tasting or sniffing a sample.",
+        "page": "PDF 113"
+      }
+    },
+    {
+      "key": "cochin",
+      "name": "Cochin (Kochi)",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 9.96,
+      "lon": 76.24,
+      "coord_confidence": "exact",
+      "role": "A Malabar pepper port.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "calicut",
+      "name": "Calicut (Kozhikode)",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 11.25,
+      "lon": 75.78,
+      "coord_confidence": "exact",
+      "role": "A Malabar pepper port. When Cabral seized two Muslim ships there in 1500, perhaps fifteen thousand Muslim merchants lived in the city.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112-113"
+      ],
+      "quote": {
+        "text": "When the Portuguese commander Pedro Álvares Cabral confiscated two Muslim ships at Calicut in 1500, there were perhaps as many as fifteen thousand Muslim merchants resident in that city.",
+        "page": "PDF 113"
+      }
+    },
+    {
+      "key": "gujarat",
+      "name": "Gujarat",
+      "historical_names": [],
+      "modern_location": "Gujarat, India",
+      "type": "emporium",
+      "lat": 22.3,
+      "lon": 71.8,
+      "coord_confidence": "region",
+      "role": "The entrepôt for exporting Malabar pepper. It had been in direct contact with Rome and in the Middle Ages supplied Persia and Iraq with spices and bulk goods, through Baghdadi buyers and Gujarati traders.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112"
+      ],
+      "quote": {
+        "text": "Gujarat had been in direct contact with the Roman Empire and was the entrepôt for the export trade in pepper, which grew in Malabar.",
+        "page": "PDF 112"
+      }
+    },
+    {
+      "key": "strait_of_hormuz",
+      "name": "Strait of Hormuz",
+      "historical_names": [],
+      "modern_location": "Between Iran and Oman",
+      "type": "strait",
+      "lat": 26.57,
+      "lon": 56.25,
+      "coord_confidence": "exact",
+      "role": "Chokepoint into the Persian Gulf.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "persian_gulf",
+      "name": "Persian Gulf",
+      "historical_names": [],
+      "modern_location": "Persian Gulf",
+      "type": "region",
+      "lat": 27.0,
+      "lon": 51.5,
+      "coord_confidence": "region",
+      "role": "Western terminus for Gujarati traders and one of the three main destinations of the Arab trade from India.",
+      "spices": [],
+      "pages": [
+        "PDF 112",
+        "PDF 115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hormuz",
+      "name": "Hormuz",
+      "historical_names": [
+        "Ormuz"
+      ],
+      "modern_location": "Iran",
+      "type": "port",
+      "lat": 27.1,
+      "lon": 56.45,
+      "coord_confidence": "exact",
+      "role": "Fra Mauro's 1450 map notes that ships from India brought pearls, pepper and ginger to Ormuz, from where they went overland to Baghdad and Asia Minor.",
+      "spices": [
+        "pepper",
+        "ginger"
+      ],
+      "pages": [
+        "PDF 113"
+      ],
+      "quote": {
+        "text": "the port of Ormuz on the Persian Gulf, where ships come from India with pearls, pepper, ginger, and other spices.",
+        "page": "PDF 113"
+      }
+    },
+    {
+      "key": "siraf",
+      "name": "Siraf",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "port",
+      "lat": 27.66,
+      "lon": 52.34,
+      "coord_confidence": "exact",
+      "role": "A Persian Gulf port given as an example of where the Arab trade brought Indian spices.",
+      "spices": [],
+      "pages": [
+        "PDF 115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "baghdad",
+      "name": "Baghdad",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "inland_city",
+      "lat": 33.31,
+      "lon": 44.36,
+      "coord_confidence": "exact",
+      "role": "Its merchants bought spices in Gujarat. Spices from Ormuz went overland to Baghdad.",
+      "spices": [],
+      "pages": [
+        "PDF 112-113"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "anatolia",
+      "name": "Asia Minor",
+      "historical_names": [
+        "Asia Minor"
+      ],
+      "modern_location": "Anatolia, Turkey",
+      "type": "region",
+      "lat": 39.0,
+      "lon": 32.0,
+      "coord_confidence": "region",
+      "role": "Destination of the overland trade from Ormuz, per Fra Mauro.",
+      "spices": [],
+      "pages": [
+        "PDF 113"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "persia",
+      "name": "Persia",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "region",
+      "lat": 32.5,
+      "lon": 53.7,
+      "coord_confidence": "region",
+      "role": "A destination for Gujarati spices and an overland route for spices reaching the Crusader ports.",
+      "spices": [],
+      "pages": [
+        "PDF 112",
+        "PDF 116"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aden",
+      "name": "Aden",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "port",
+      "lat": 12.79,
+      "lon": 45.03,
+      "coord_confidence": "exact",
+      "role": "The most important transfer point of the Arab spice trade in the Red Sea.",
+      "spices": [],
+      "pages": [
+        "PDF 115"
+      ],
+      "quote": {
+        "text": "the bulk of the Arab trade drew spices from India to the Persian Gulf (the port of Siraf, for example), the Red Sea (where Aden was the most important transfer point), and Alexandria.",
+        "page": "PDF 115"
+      }
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "historical_names": [],
+      "modern_location": "Strait between Yemen and Djibouti",
+      "type": "strait",
+      "lat": 12.58,
+      "lon": 43.33,
+      "coord_confidence": "exact",
+      "role": "Chokepoint at the mouth of the Red Sea.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "red_sea",
+      "name": "Red Sea",
+      "historical_names": [],
+      "modern_location": "Red Sea",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 38.5,
+      "coord_confidence": "region",
+      "role": "A main channel of the Arab trade from India, and one way spices reached the Crusader ports.",
+      "spices": [],
+      "pages": [
+        "PDF 112",
+        "PDF 115-116"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "emporium",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "The chief eastern Mediterranean spice market for Europeans. It had Venetian, Genoese, Catalan and Provençal fondaci, and Venetians took at least 400 tons of pepper a year from it in the fifteenth century. Cypriot crusaders plundered it in 1365.",
+      "spices": [
+        "pepper",
+        "ginger",
+        "sugar",
+        "cinnamon",
+        "cloves",
+        "musk",
+        "ambergris",
+        "frankincense"
+      ],
+      "pages": [
+        "PDF 111",
+        "PDF 115",
+        "PDF 119-122",
+        "PDF 130",
+        "PDF 135"
+      ],
+      "quote": {
+        "text": "Each merchant community had a separate facility, the Catalans from Barcelona, Valencia, and Majorca; the Provençaux from Marseilles; the Venetians; and the Genoese.",
+        "page": "PDF 120"
+      }
+    },
+    {
+      "key": "beirut",
+      "name": "Beirut",
+      "historical_names": [],
+      "modern_location": "Lebanon",
+      "type": "emporium",
+      "lat": 33.9,
+      "lon": 35.5,
+      "coord_confidence": "exact",
+      "role": "Wholesale spice market. Venetians bought about 104 tons of pepper a year here in the fifteenth century.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 111",
+        "PDF 120",
+        "PDF 122",
+        "PDF 130"
+      ],
+      "quote": {
+        "text": "In an average year during the fifteenth century, Venetian merchants obtained at least 400 tons of pepper from Alexandria and another 104 tons from Beirut.",
+        "page": "PDF 122"
+      }
+    },
+    {
+      "key": "damascus",
+      "name": "Damascus",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "emporium",
+      "lat": 33.51,
+      "lon": 36.29,
+      "coord_confidence": "exact",
+      "role": "A Near Eastern spice market for European merchants. A Catalan consul there lost property in 1405.",
+      "spices": [],
+      "pages": [
+        "PDF 120"
+      ],
+      "quote": {
+        "text": "European merchants at the markets in Alexandria, Beirut, Damascus, or other Near Eastern cities had to know how to judge the freshness, aromatic properties, and possible adulteration of spices.",
+        "page": "PDF 120"
+      }
+    },
+    {
+      "key": "acre",
+      "name": "Acre",
+      "historical_names": [],
+      "modern_location": "Akko, Israel",
+      "type": "emporium",
+      "lat": 32.92,
+      "lon": 35.07,
+      "coord_confidence": "exact",
+      "role": "While the Crusaders held it (1099-1291), it was a Christian-controlled entrepôt where Westerners bought spices that came overland via Persia or through the Red Sea. Its fall in 1291 triggered church bans on trade with Islam.",
+      "spices": [
+        "spices"
+      ],
+      "pages": [
+        "PDF 111",
+        "PDF 116",
+        "PDF 118"
+      ],
+      "quote": {
+        "text": "When Europeans held territory in Syria and Palestine that the Crusaders had wrested out of Muslim hands (from 1099 to 1291), spices and other Eastern luxuries were marketed in Acre and other ports.",
+        "page": "PDF 116"
+      }
+    },
+    {
+      "key": "famagusta",
+      "name": "Famagusta",
+      "historical_names": [],
+      "modern_location": "Cyprus",
+      "type": "emporium",
+      "lat": 35.12,
+      "lon": 33.94,
+      "coord_confidence": "exact",
+      "role": "Cypriot wholesale port where import-export merchants bought spices for distribution to Europe.",
+      "spices": [],
+      "pages": [
+        "PDF 111"
+      ],
+      "quote": {
+        "text": "at such ports as Alexandria, Beirut, Acre (in what is now Israel), or Famagusta (Cyprus) where spices were bought in large quantities by import and export merchants for distribution to Europe.",
+        "page": "PDF 111"
+      }
+    },
+    {
+      "key": "cyprus",
+      "name": "Cyprus",
+      "historical_names": [],
+      "modern_location": "Cyprus",
+      "type": "island",
+      "lat": 35.0,
+      "lon": 33.2,
+      "coord_confidence": "region",
+      "role": "Barcelona merchants bought spices here in 1343. The 1365 raid on Alexandria was launched from here.",
+      "spices": [
+        "pepper",
+        "cinnamon",
+        "cloves"
+      ],
+      "pages": [
+        "PDF 119",
+        "PDF 122"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "constantinople",
+      "name": "Constantinople",
+      "historical_names": [],
+      "modern_location": "Istanbul, Turkey",
+      "type": "port",
+      "lat": 41.01,
+      "lon": 28.98,
+      "coord_confidence": "exact",
+      "role": "The great supplier of Asian products to the West from the ninth to the twelfth century. Later the hub linking Black Sea routes to Western Europe, commercially controlled by Venice for much of the thirteenth century. Its perfumers' guild (c. 900) sold spices, incense and dyes.",
+      "spices": [
+        "pepper",
+        "spikenard",
+        "cinnamon",
+        "aloe wood",
+        "ambergris",
+        "musk",
+        "frankincense",
+        "myrrh",
+        "balsam",
+        "storax"
+      ],
+      "pages": [
+        "PDF 116-117",
+        "PDF 126-127"
+      ],
+      "quote": {
+        "text": "Before this, from the ninth to the twelfth centuries, Constantinople had been the great supplier of Asian products.",
+        "page": "PDF 116"
+      }
+    },
+    {
+      "key": "trebizond",
+      "name": "Trebizond",
+      "historical_names": [],
+      "modern_location": "Trabzon, Turkey",
+      "type": "port",
+      "lat": 41.0,
+      "lon": 39.72,
+      "coord_confidence": "exact",
+      "role": "A port on the northern coast of Asia Minor linking Constantinople and Western Europe with Tabriz and the Silk Road.",
+      "spices": [],
+      "pages": [
+        "PDF 117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "caffa",
+      "name": "Caffa",
+      "historical_names": [],
+      "modern_location": "Feodosia, Crimea",
+      "type": "port",
+      "lat": 45.03,
+      "lon": 35.38,
+      "coord_confidence": "exact",
+      "role": "The Genoese base in the Crimea in the fourteenth century, trading with Silk Road merchants and the Mongol rulers of Persia.",
+      "spices": [],
+      "pages": [
+        "PDF 117"
+      ],
+      "quote": {
+        "text": "The Genoese had obtained privileges in Constantinople as early as 1155 and in the fourteenth century established a strong presence in the Crimea from their base at Caffa",
+        "page": "PDF 117"
+      }
+    },
+    {
+      "key": "tabriz",
+      "name": "Tabriz",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "inland_city",
+      "lat": 38.08,
+      "lon": 46.29,
+      "coord_confidence": "exact",
+      "role": "A western Central Asian commercial city where Western merchants were active in the Mongol era. It was linked via Trebizond to Constantinople.",
+      "spices": [],
+      "pages": [
+        "PDF 113",
+        "PDF 117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sultaniyeh",
+      "name": "Sultaniyeh",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "inland_city",
+      "lat": 36.43,
+      "lon": 48.79,
+      "coord_confidence": "exact",
+      "role": "A city in modern Iran where Western merchants were active in the Mongol era.",
+      "spices": [],
+      "pages": [
+        "PDF 113"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "urgench",
+      "name": "Urgenj (Urgench)",
+      "historical_names": [
+        "Urgenj"
+      ],
+      "modern_location": "Konye-Urgench, Turkmenistan",
+      "type": "inland_city",
+      "lat": 42.33,
+      "lon": 59.15,
+      "coord_confidence": "exact",
+      "role": "A Central Asian town (origin of the word 'organdy') where Western merchants traded. Venetian Loredano merchants went through it to Delhi in 1338.",
+      "spices": [],
+      "pages": [
+        "PDF 113"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "delhi",
+      "name": "Delhi",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "inland_city",
+      "lat": 28.65,
+      "lon": 77.23,
+      "coord_confidence": "exact",
+      "role": "Reached by Venetian merchants of the Loredano family via Urgenj in 1338, one of the very few known Western trade ventures to India before da Gama.",
+      "spices": [],
+      "pages": [
+        "PDF 113"
+      ],
+      "quote": {
+        "text": "A group of Venetian merchants belonging to the Loredano family visited Delhi by way of Urgenj in 1338",
+        "page": "PDF 113"
+      }
+    },
+    {
+      "key": "bukhara",
+      "name": "Bokhara",
+      "historical_names": [
+        "Bokhara"
+      ],
+      "modern_location": "Uzbekistan",
+      "type": "inland_city",
+      "lat": 39.77,
+      "lon": 64.42,
+      "coord_confidence": "exact",
+      "role": "A Silk Road city connected via Tabriz and Trebizond to the Black Sea.",
+      "spices": [],
+      "pages": [
+        "PDF 117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "samarkand",
+      "name": "Samarkand",
+      "historical_names": [],
+      "modern_location": "Uzbekistan",
+      "type": "inland_city",
+      "lat": 39.65,
+      "lon": 66.96,
+      "coord_confidence": "exact",
+      "role": "A Silk Road city.",
+      "spices": [],
+      "pages": [
+        "PDF 117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kashgar",
+      "name": "Kashgar",
+      "historical_names": [],
+      "modern_location": "Xinjiang, China",
+      "type": "inland_city",
+      "lat": 39.47,
+      "lon": 75.99,
+      "coord_confidence": "exact",
+      "role": "A Silk Road city in western China.",
+      "spices": [],
+      "pages": [
+        "PDF 117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "venice",
+      "name": "Venice",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 45.44,
+      "lon": 12.33,
+      "coord_confidence": "exact",
+      "role": "The principal European importer of spices from Alexandria and Beirut. In November 1496 four galleys from Alexandria may have brought four million pounds of spices. It distributed spices to the rest of Europe at further markup.",
+      "spices": [
+        "pepper",
+        "cloves",
+        "nutmeg"
+      ],
+      "pages": [
+        "PDF 117",
+        "PDF 119",
+        "PDF 122-123"
+      ],
+      "quote": {
+        "text": "In November 1496, on the eve of the Portuguese discovery of the sea route to India, four galleys arrived in Venice from Alexandria carrying, according to one estimate, what might have been four million pounds of spices",
+        "page": "PDF 122"
+      }
+    },
+    {
+      "key": "genoa",
+      "name": "Genoa",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 44.41,
+      "lon": 8.93,
+      "coord_confidence": "exact",
+      "role": "A major Mediterranean spice-importing city with a fondaco in Alexandria. Its Black Sea network was centered on Caffa.",
+      "spices": [],
+      "pages": [
+        "PDF 117-118",
+        "PDF 120",
+        "PDF 123"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "barcelona",
+      "name": "Barcelona",
+      "historical_names": [],
+      "modern_location": "Catalonia, Spain",
+      "type": "port",
+      "lat": 41.38,
+      "lon": 2.18,
+      "coord_confidence": "exact",
+      "role": "Its merchants traded with Muslim ports. The municipality appointed the Catalan consul in Alexandria. In 1343 its merchants resold Cypriot spices at 20-41 percent profit. Its shops included Francesc ses Canes's (1378-81) and 115 especiers in the late fourteenth century.",
+      "spices": [
+        "pepper",
+        "cinnamon",
+        "cloves",
+        "saffron",
+        "ginger",
+        "camphor"
+      ],
+      "pages": [
+        "PDF 118-120",
+        "PDF 122",
+        "PDF 124",
+        "PDF 126-127",
+        "PDF 134"
+      ],
+      "quote": {
+        "text": "In 1343, Barcelona merchants bought spices in Cyprus and sold them in Barcelona at a 25 percent profit for pepper, 41 percent for cinnamon, and 20 percent for cloves.",
+        "page": "PDF 122"
+      }
+    },
+    {
+      "key": "valencia",
+      "name": "Valencia",
+      "historical_names": [],
+      "modern_location": "Spain",
+      "type": "port",
+      "lat": 39.47,
+      "lon": -0.38,
+      "coord_confidence": "exact",
+      "role": "Its Catalan merchants shared the Catalan fondaco in Alexandria.",
+      "spices": [],
+      "pages": [
+        "PDF 120"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "majorca",
+      "name": "Majorca",
+      "historical_names": [],
+      "modern_location": "Balearic Islands, Spain",
+      "type": "island",
+      "lat": 39.6,
+      "lon": 2.9,
+      "coord_confidence": "region",
+      "role": "Its Catalan merchants shared the Catalan fondaco in Alexandria.",
+      "spices": [],
+      "pages": [
+        "PDF 120"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "marseille",
+      "name": "Marseille",
+      "historical_names": [],
+      "modern_location": "France",
+      "type": "port",
+      "lat": 43.3,
+      "lon": 5.37,
+      "coord_confidence": "exact",
+      "role": "Home of the Provençal merchants, who had their own fondaco in Alexandria.",
+      "spices": [],
+      "pages": [
+        "PDF 118",
+        "PDF 120"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "northern_europe",
+      "name": "Northern Europe (retail markets)",
+      "historical_names": [],
+      "modern_location": "Low Countries / Germany / England",
+      "type": "region",
+      "lat": 51.0,
+      "lon": 5.0,
+      "coord_confidence": "region",
+      "role": "Spices bought in Venice were marked up again when taken to northern Europe for retail sale.",
+      "spices": [],
+      "pages": [
+        "PDF 122"
+      ],
+      "quote": {
+        "text": "The price in Venice, it should be kept in mind, was itself greatly increased when the goods were then brought to northern Europe and sold at retail shops.",
+        "page": "PDF 122"
+      }
+    },
+    {
+      "key": "montpellier",
+      "name": "Montpellier",
+      "historical_names": [],
+      "modern_location": "Hérault, France",
+      "type": "emporium",
+      "lat": 43.61,
+      "lon": 3.88,
+      "coord_confidence": "exact",
+      "role": "An intermediate wholesale and retail market supplying spice merchants across southern France. Its theriac, gingerbread and preserved ginger sold at double the price of others. Site of a mid-fourteenth-century saffron-adulteration case.",
+      "spices": [
+        "ginger",
+        "saffron",
+        "theriac"
+      ],
+      "pages": [
+        "PDF 123",
+        "PDF 132"
+      ],
+      "quote": {
+        "text": "Intermediate markets, such as Montpellier, served as regional suppliers, so that spice merchants from all over southern France would obtain their spices from what functioned as both a wholesale and retail market.",
+        "page": "PDF 123"
+      }
+    },
+    {
+      "key": "southern_france",
+      "name": "Southern France",
+      "historical_names": [],
+      "modern_location": "Languedoc / Provence, France",
+      "type": "region",
+      "lat": 43.8,
+      "lon": 3.0,
+      "coord_confidence": "region",
+      "role": "Supplied with spices by spice merchants who bought at Montpellier.",
+      "spices": [],
+      "pages": [
+        "PDF 123"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "historical_names": [],
+      "modern_location": "France",
+      "type": "region",
+      "lat": 47.0,
+      "lon": 2.5,
+      "coord_confidence": "region",
+      "role": "Montpellier gingerbread and preserved ginger were sold throughout France and beyond.",
+      "spices": [
+        "ginger"
+      ],
+      "pages": [
+        "PDF 123"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nuremberg",
+      "name": "Nuremberg",
+      "historical_names": [],
+      "modern_location": "Bavaria, Germany",
+      "type": "emporium",
+      "lat": 49.45,
+      "lon": 11.08,
+      "coord_confidence": "exact",
+      "role": "The distribution center for spices to central Europe. Adulterated saffron was publicly burned here in 1441, 1447 and 1449.",
+      "spices": [
+        "saffron"
+      ],
+      "pages": [
+        "PDF 123",
+        "PDF 132"
+      ],
+      "quote": {
+        "text": "Nuremberg was another center for the distribution of spices, in this case for central Europe.",
+        "page": "PDF 123"
+      }
+    },
+    {
+      "key": "central_europe",
+      "name": "Central Europe",
+      "historical_names": [],
+      "modern_location": "Germany / Bohemia / Austria",
+      "type": "region",
+      "lat": 49.5,
+      "lon": 15.0,
+      "coord_confidence": "region",
+      "role": "Supplied with spices through Nuremberg.",
+      "spices": [],
+      "pages": [
+        "PDF 123"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cologne",
+      "name": "Cologne",
+      "historical_names": [],
+      "modern_location": "Germany",
+      "type": "inland_city",
+      "lat": 50.94,
+      "lon": 6.96,
+      "coord_confidence": "exact",
+      "role": "Fifteenth-century records show punishments for selling illegitimate saffron.",
+      "spices": [
+        "saffron"
+      ],
+      "pages": [
+        "PDF 132"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "london",
+      "name": "London",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "port",
+      "lat": 51.51,
+      "lon": -0.08,
+      "coord_confidence": "exact",
+      "role": "Pepperers (first mentioned 1180), spicers, apothecaries and, by 1400, the Grocers' Company handled spices. Spices were garbled in Sopers Lane. Grocers redistributed imported spices to provincial merchants and exported wool. In 1439 a pound of saffron cost a craftsman a month's wages.",
+      "spices": [
+        "pepper",
+        "saffron",
+        "cloves",
+        "ginger",
+        "cinnamon",
+        "sugar",
+        "grains of paradise"
+      ],
+      "pages": [
+        "PDF 122",
+        "PDF 124",
+        "PDF 126-127",
+        "PDF 129-131",
+        "PDF 133-134"
+      ],
+      "quote": {
+        "text": "The guild of Pepperers of Sopers Lane, the spice street in the City of London, appointed garblers to inspect and certify purity before spices were weighed.",
+        "page": "PDF 130"
+      }
+    },
+    {
+      "key": "england",
+      "name": "England",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "region",
+      "lat": 52.5,
+      "lon": -1.5,
+      "coord_confidence": "region",
+      "role": "English provincial merchants who bought spices from London grocers.",
+      "spices": [],
+      "pages": [
+        "PDF 126-127"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "catalonia",
+      "name": "Catalonia / Crown of Aragon",
+      "historical_names": [],
+      "modern_location": "Catalonia, Spain",
+      "type": "region",
+      "lat": 41.6,
+      "lon": 1.5,
+      "coord_confidence": "region",
+      "role": "By the fifteenth century a leading exporter of saffron, with regulations against saffron adulteration.",
+      "spices": [
+        "saffron"
+      ],
+      "pages": [
+        "PDF 132"
+      ],
+      "quote": {
+        "text": "By the fifteenth century, Catalonia was a leading exporter of the spice and Spain as a whole was thought to produce the best-quality saffron.",
+        "page": "PDF 132"
+      }
+    },
+    {
+      "key": "europe",
+      "name": "Europe (consumer markets)",
+      "historical_names": [],
+      "modern_location": "Western and southern Europe",
+      "type": "region",
+      "lat": 47.0,
+      "lon": 6.0,
+      "coord_confidence": "region",
+      "role": "The consumer markets beyond the Mediterranean importing cities.",
+      "spices": [],
+      "pages": [
+        "PDF 111",
+        "PDF 123"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "perugia",
+      "name": "Perugia",
+      "historical_names": [],
+      "modern_location": "Umbria, Italy",
+      "type": "inland_city",
+      "lat": 43.11,
+      "lon": 12.39,
+      "coord_confidence": "exact",
+      "role": "A spice merchant who died here in 1431 stocked pepper, ginger, dragon's blood, aloe wood, mastic oil, coral and Indian myrobolans.",
+      "spices": [
+        "pepper",
+        "ginger",
+        "aloe wood",
+        "myrobolans"
+      ],
+      "pages": [
+        "PDF 126"
+      ],
+      "quote": {
+        "text": "This merchant also dealt in “myrobolans,” a type of small dried plum imported in several varieties from India",
+        "page": "PDF 126"
+      }
+    },
+    {
+      "key": "dijon",
+      "name": "Dijon",
+      "historical_names": [],
+      "modern_location": "Burgundy, France",
+      "type": "inland_city",
+      "lat": 47.32,
+      "lon": 5.04,
+      "coord_confidence": "exact",
+      "role": "A pharmacist's 1439 inventory lists twenty-four 'spices' with prices; musk cost twenty-five times as much as pepper.",
+      "spices": [
+        "pepper",
+        "myrobolans",
+        "camphor",
+        "ambergris",
+        "musk",
+        "frankincense",
+        "aloe wood"
+      ],
+      "pages": [
+        "PDF 126"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "arles",
+      "name": "Arles",
+      "historical_names": [],
+      "modern_location": "Provence, France",
+      "type": "inland_city",
+      "lat": 43.68,
+      "lon": 4.63,
+      "coord_confidence": "exact",
+      "role": "Apothecary Raymond de Tarascon (mid-fifteenth century) sold edible spices mainly in the fall.",
+      "spices": [],
+      "pages": [
+        "PDF 128"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "manresa",
+      "name": "Manresa",
+      "historical_names": [],
+      "modern_location": "Catalonia, Spain",
+      "type": "inland_city",
+      "lat": 41.73,
+      "lon": 1.83,
+      "coord_confidence": "exact",
+      "role": "The shop of a pharmacist who died here in 1348 held 133 medicines. Its pepper price matched Barcelona's.",
+      "spices": [
+        "pepper",
+        "saffron"
+      ],
+      "pages": [
+        "PDF 128",
+        "PDF 134"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "navarre",
+      "name": "Kingdom of Navarre",
+      "historical_names": [],
+      "modern_location": "Navarre, Spain/France",
+      "type": "region",
+      "lat": 42.8,
+      "lon": -1.65,
+      "coord_confidence": "region",
+      "role": "Royal household accounts show pepper prices doubling between 1408 and 1412.",
+      "spices": [
+        "pepper",
+        "ginger",
+        "cloves"
+      ],
+      "pages": [
+        "PDF 134"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mecca",
+      "name": "Mecca",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "inland_city",
+      "lat": 21.42,
+      "lon": 39.83,
+      "coord_confidence": "exact",
+      "role": "Origin-name of the cheaper 'Mecca' grade of ginger sold in Barcelona.",
+      "spices": [
+        "ginger"
+      ],
+      "pages": [
+        "PDF 134"
+      ],
+      "quote": {
+        "text": "Ginger in its various grades ranged from an economical four sous, four pence per pound for “Mecca” ginger, to seven sous, ten pence for the whiter “Belledi” variety.",
+        "page": "PDF 134"
+      }
+    },
+    {
+      "key": "salerno",
+      "name": "Salerno",
+      "historical_names": [],
+      "modern_location": "Campania, Italy",
+      "type": "port",
+      "lat": 40.68,
+      "lon": 14.77,
+      "coord_confidence": "exact",
+      "role": "The medical center a peddler-herbalist in Rutebeuf's poem claims as a source of his herbs, alongside Sicily.",
+      "spices": [],
+      "pages": [
+        "PDF 128"
+      ],
+      "quote": {
+        "text": "the self-described “doctor” has herbs that purport to be from Sicily and southern Italy (including the medical center Salerno), but also exotic plants “from the Indian deserts and the isle of Lincorinde.”",
+        "page": "PDF 128"
+      }
+    },
+    {
+      "key": "amalfi",
+      "name": "Amalfi (mountains of)",
+      "historical_names": [],
+      "modern_location": "Campania, Italy",
+      "type": "region",
+      "lat": 40.63,
+      "lon": 14.6,
+      "coord_confidence": "region",
+      "role": "Where, according to the Livre des simples médecines, aloe was counterfeited.",
+      "spices": [
+        "aloe (counterfeit)"
+      ],
+      "pages": [
+        "PDF 132"
+      ],
+      "quote": {
+        "text": "Aloe is counterfeited in the mountains of Amalfi.",
+        "page": "PDF 132"
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Home port of the Portuguese India expeditions (Cabral 1500, João de Nova 1502). The book does not name Lisbon.",
+      "spices": [],
+      "pages": [
+        "PDF 113"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cape_of_good_hope",
+      "name": "Cape of Good Hope",
+      "historical_names": [],
+      "modern_location": "South Africa",
+      "type": "cape",
+      "lat": -34.36,
+      "lon": 18.47,
+      "coord_confidence": "exact",
+      "role": "Chokepoint on the Portuguese route to India. Not named in this chapter.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "egypt",
+      "name": "Egypt",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "region",
+      "lat": 27.0,
+      "lon": 31.0,
+      "coord_confidence": "region",
+      "role": "The western end of the multi-stage relay from Indonesia.",
+      "spices": [],
+      "pages": [
+        "PDF 112",
+        "PDF 115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "rome",
+      "name": "Rome / Ostia",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 41.75,
+      "lon": 12.29,
+      "coord_confidence": "exact",
+      "role": "The Roman Empire was in direct contact with Gujarat.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch04_moluccas_malacca_coromandel",
+      "name": "Moluccan spices via Malacca to the Coromandel Coast",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "melaka",
+        "strait_of_malacca",
+        "coromandel"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": "Javanese and Malay traders"
+        },
+        {
+          "from": "melaka",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "coromandel",
+          "mode": "sea_open",
+          "note": "Indian vessels across the Bay of Bengal"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "nutmeg",
+          "mace",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Javanese",
+        "Malay",
+        "Indian (vessels from Malacca to India)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Relay: Javanese and Malay traders to intermediate ports (notably Malacca), then Indian vessels to India",
+      "period_label": "Middle Ages (to c. 1500)",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "Nutmeg, mace and cloves grew only in the Moluccas. Javanese and Malay traders brought them to intermediate ports, above all Malacca, and Indian vessels carried them on to the Coromandel Coast.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112"
+      ],
+      "quotes": [
+        {
+          "text": "The Coromandel Coast of southeast India maintained a substantial trade with Ceylon and the East Indies, importing nutmeg, mace, and cloves that grew only in the Molucca Islands of what is now eastern Indonesia.",
+          "page": "PDF 112"
+        },
+        {
+          "text": "These spices were brought to intermediate ports, notably Malacca (in modern Malaysia), by Javanese and Malay traders and thence carried to India largely by Indian vessels.",
+          "page": "PDF 112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_coromandel_ceylon",
+      "name": "Coromandel-Ceylon trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "coromandel",
+        "sri_lanka"
+      ],
+      "legs": [
+        {
+          "from": "coromandel",
+          "to": "sri_lanka",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regional coastal trade",
+      "period_label": "Middle Ages",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "The Coromandel Coast maintained a substantial trade with Ceylon as well as with the East Indies.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112"
+      ],
+      "quotes": [
+        {
+          "text": "The Coromandel Coast of southeast India maintained a substantial trade with Ceylon and the East Indies",
+          "page": "PDF 112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_coromandel_china",
+      "name": "Coromandel supplies China with spices for silk and porcelain",
+      "route_kind": "trade",
+      "waypoints": [
+        "coromandel",
+        "strait_of_malacca",
+        "china"
+      ],
+      "legs": [
+        {
+          "from": "coromandel",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "chokepoint inferred from geography"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "china",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "Indonesian spices (nutmeg, mace, cloves)"
+        ],
+        "other": [
+          "jewels (outbound)",
+          "silk and porcelain (return)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Exchange of spices and jewels for Chinese silk and porcelain",
+      "period_label": "Middle Ages",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "The Coromandel region sold China Indian pepper, Indonesian spices and jewels in return for silk and porcelain. China was the eastward sales market of a trade centered on India.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112"
+      ],
+      "quotes": [
+        {
+          "text": "The Coromandel region also traded with China, supplying it with Indian spices (pepper notably), Indonesian spices, and jewels in return for silk and porcelain.",
+          "page": "PDF 112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_indochina_supply_india",
+      "name": "Indonesia and Indochina supply India's spice hub",
+      "route_kind": "trade",
+      "waypoints": [
+        "indochina",
+        "strait_of_malacca",
+        "india"
+      ],
+      "legs": [
+        {
+          "from": "indochina",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "india",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Supply side of an India-centered trade",
+      "period_label": "Middle Ages",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "Freedman, following Abu-Lughod, describes India as the center of a trade that drew supply from Indonesia and Indochina, sold to China, and distributed westward to Persia, the Gulf, the Red Sea and Egypt. Europe was a peripheral player.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112"
+      ],
+      "quotes": [
+        {
+          "text": "Europe was a peripheral player and India was the center of a trade that reached eastward to China for sales and to Indonesia and Indochina for supply, and westward toward Persia, the Persian Gulf, the Red Sea, and Egypt",
+          "page": "PDF 112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_malabar_gujarat_persia_iraq",
+      "name": "Malabar pepper via Gujarat to Persia and Iraq",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar",
+        "gujarat",
+        "strait_of_hormuz",
+        "persian_gulf",
+        "baghdad"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "gujarat",
+          "mode": "sea_coastal",
+          "note": "Malabar pepper to the Gujarat entrepôt (implied)"
+        },
+        {
+          "from": "gujarat",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "persian_gulf",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "persian_gulf",
+          "to": "baghdad",
+          "mode": "unknown",
+          "note": "head of the Gulf to Baghdad not described"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "spices"
+        ],
+        "other": [
+          "cotton",
+          "metal utensils",
+          "textiles",
+          "dried food"
+        ]
+      },
+      "carriers": [
+        "Gujarati traders",
+        "merchants of Baghdad"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Gujarat as entrepôt. Baghdadi merchants bought there, and Gujarati traders carried spices as far as the Persian Gulf.",
+      "period_label": "Middle Ages",
+      "period_start": 800,
+      "period_end": 1500,
+      "summary": "Pepper grew in Malabar but Gujarat was the entrepôt for its export. Medieval Gujarat supplied Persia and Iraq with spices and bulk goods. Some spices that reached Europe came this way, bought in Gujarat by merchants of Baghdad or carried to the Persian Gulf by Gujarati traders.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112"
+      ],
+      "quotes": [
+        {
+          "text": "Gujarat had been in direct contact with the Roman Empire and was the entrepôt for the export trade in pepper, which grew in Malabar.",
+          "page": "PDF 112"
+        },
+        {
+          "text": "Some of the spices that reached Europe were brought by merchants of such cities as Baghdad who had made their purchases in Gujarat, or by Gujarati traders who brought spices as far west as the Persian Gulf.",
+          "page": "PDF 112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_gujarat_rome",
+      "name": "Gujarat in direct contact with the Roman Empire",
+      "route_kind": "trade",
+      "waypoints": [
+        "gujarat",
+        "bab_el_mandeb",
+        "egypt",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "gujarat",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": "inferred"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "egypt",
+          "mode": "unknown",
+          "note": "inferred"
+        },
+        {
+          "from": "egypt",
+          "to": "rome",
+          "mode": "sea_open",
+          "note": "inferred"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct contact. No route details are given.",
+      "period_label": "Roman Empire",
+      "period_start": -30,
+      "period_end": 300,
+      "summary": "Gujarat 'had been in direct contact with the Roman Empire' as the pepper entrepôt. The Red Sea-Egypt path is inferred from Chapter 1's account of the Roman Red Sea trade and is not stated here.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 112"
+      ],
+      "quotes": [
+        {
+          "text": "Gujarat had been in direct contact with the Roman Empire and was the entrepôt for the export trade in pepper, which grew in Malabar.",
+          "page": "PDF 112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_malabar_china",
+      "name": "Chinese ships at the Malabar ports",
+      "route_kind": "trade",
+      "waypoints": [
+        "china",
+        "strait_of_malacca",
+        "malabar"
+      ],
+      "legs": [
+        {
+          "from": "china",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "malabar",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Chinese ships"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct shipping to the pepper ports of Quilon, Cochin and Calicut",
+      "period_label": "Middle Ages",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "The Malabar ports welcomed ships from China, among others, and India's pepper crop was shipped out of Malabar in all directions.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112"
+      ],
+      "quotes": [
+        {
+          "text": "Malabar and its ports, including Quilon, Cochin, and Calicut, welcomed ships from China, the Persian Gulf, and the Red Sea. India’s large pepper crop was shipped out of Malabar in all directions.",
+          "page": "PDF 112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_pepper_to_zaiton",
+      "name": "Pepper to Zaiton (Marco Polo's comparison)",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar",
+        "strait_of_malacca",
+        "quanzhou"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "origin implied"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "quanzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bulk shipment to the Chinese market",
+      "period_label": "late 13th c. (Marco Polo)",
+      "period_start": 1270,
+      "period_end": 1300,
+      "summary": "Marco Polo claimed that for every shipload of pepper Europeans took from Alexandria, a hundred were unloaded at Zaiton (Quanzhou). Freedman calls this likely exaggerated but evidence of how small Europe's share was. The Indian origin is implied.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 121"
+      ],
+      "quotes": [
+        {
+          "text": "Marco Polo claimed that for every shipload of pepper taken by European merchants from Alexandria, one hundred were off-loaded in the southern Chinese port of Zaiton (modern Quanzhou).",
+          "page": "PDF 121"
+        }
+      ]
+    },
+    {
+      "key": "ch04_fra_mauro_ormuz",
+      "name": "India to Ormuz, then overland to Baghdad and Asia Minor (Fra Mauro, 1450)",
+      "route_kind": "trade",
+      "waypoints": [
+        "india",
+        "strait_of_hormuz",
+        "hormuz",
+        "baghdad",
+        "anatolia"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "hormuz",
+          "to": "baghdad",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "baghdad",
+          "to": "anatolia",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger",
+          "other spices"
+        ],
+        "other": [
+          "pearls"
+        ]
+      },
+      "carriers": [
+        "Arab entrepreneurs (direct trade with the West)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Sea to Ormuz, then overland transport",
+      "period_label": "mid-15th c.",
+      "period_start": 1400,
+      "period_end": 1450,
+      "summary": "Fra Mauro's Venetian map of 1450 notes that ships from India brought pearls, pepper and ginger to Ormuz, from where they were carried overland to Baghdad and Asia Minor. Freedman says the direct trade with the West was largely in Arab hands.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 113"
+      ],
+      "quotes": [
+        {
+          "text": "A Venetian map from 1450 designed by Fra Mauro has an annotation about the port of Ormuz on the Persian Gulf, where ships come from India with pearls, pepper, ginger, and other spices. These are then transported by land to Baghdad and Asia Minor.",
+          "page": "PDF 113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_arab_india_siraf",
+      "name": "Arab trade from India to the Persian Gulf (Siraf)",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar",
+        "strait_of_hormuz",
+        "siraf"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "siraf",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "spices"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Arab traders"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Arab merchants as the main intermediaries between India and the West",
+      "period_label": "Middle Ages",
+      "period_start": 800,
+      "period_end": 1500,
+      "summary": "The bulk of the Arab trade carried Indian spices to three destinations, one being the Persian Gulf, with Siraf as the example. Malabar is used as the Indian origin because the same section says Malabar ports received Gulf ships.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112",
+        "PDF 115"
+      ],
+      "quotes": [
+        {
+          "text": "The major commercial intermediaries between Europe and the real India were the Arabs",
+          "page": "PDF 115"
+        },
+        {
+          "text": "the bulk of the Arab trade drew spices from India to the Persian Gulf (the port of Siraf, for example), the Red Sea (where Aden was the most important transfer point), and Alexandria.",
+          "page": "PDF 115"
+        }
+      ]
+    },
+    {
+      "key": "ch04_arab_india_aden_alexandria",
+      "name": "Arab trade from India via Aden and the Red Sea to Alexandria",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar",
+        "aden",
+        "bab_el_mandeb",
+        "red_sea",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "aden",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "aden",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "red_sea",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "red_sea",
+          "to": "alexandria",
+          "mode": "unknown",
+          "note": "Red Sea to Alexandria not described"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger",
+          "cinnamon",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Arab traders"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transfer at Aden, then onward through the Red Sea to Alexandria",
+      "period_label": "Middle Ages (esp. 13th-15th c.)",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "The other main branch of the Arab trade ran from India into the Red Sea, where Aden was the key transfer point, and on to Alexandria, the main market where Europeans bought. How goods crossed from the Red Sea to Alexandria is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 112",
+        "PDF 115"
+      ],
+      "quotes": [
+        {
+          "text": "the bulk of the Arab trade drew spices from India to the Persian Gulf (the port of Siraf, for example), the Red Sea (where Aden was the most important transfer point), and Alexandria.",
+          "page": "PDF 115"
+        }
+      ]
+    },
+    {
+      "key": "ch04_indonesia_egypt_venice_relay",
+      "name": "Multi-stage relay from the Moluccas to Venice (price markup c. 100x)",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "melaka",
+        "india",
+        "aden",
+        "alexandria",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "melaka",
+          "to": "india",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "india",
+          "to": "aden",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "aden",
+          "to": "alexandria",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "alexandria",
+          "to": "venice",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "nutmeg",
+          "mace"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Javanese and Malay",
+        "Indian",
+        "Arab",
+        "Venetian"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "Voyages in stages that might take several years",
+      "method": "Several stages of off-loading, division and consolidation. No single carrier knew the whole chain, and producers had no idea of the end user.",
+      "period_label": "late 15th c. (cloves priced 1496-98)",
+      "period_start": 1400,
+      "period_end": 1498,
+      "summary": "Freedman stresses that spices passed through several stages between Indonesia and Egypt and took years to reach Europe, arriving in less than ideal condition. Around 1496-98 the Venetian clove price was about a hundred times the Moluccan price. This route assembles the chain from the chapter's separate statements.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 112",
+        "PDF 114-115",
+        "PDF 122",
+        "PDF 129-130"
+      ],
+      "quotes": [
+        {
+          "text": "There were several different stages of off-loading, division, and consolidation from Indonesia to Egypt",
+          "page": "PDF 115"
+        },
+        {
+          "text": "For cloves in 1496–98, it has been estimated that the Venetian price was about one hundred times what traders paid for them in the Moluccas",
+          "page": "PDF 122"
+        },
+        {
+          "text": "After a series of voyages in stages from India or Indonesia to Europe that might have consumed several years, the condition of the spice cargoes was not ideal.",
+          "page": "PDF 129-130"
+        }
+      ]
+    },
+    {
+      "key": "ch04_crusader_acre_overland_persia",
+      "name": "Spices overland via Persia to Crusader Acre",
+      "route_kind": "trade",
+      "waypoints": [
+        "india",
+        "persia",
+        "acre"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "persia",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "persia",
+          "to": "acre",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices"
+        ],
+        "other": [
+          "oriental carpets",
+          "gold",
+          "jewels"
+        ]
+      },
+      "carriers": [
+        "Muslim intermediaries"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland caravan supply to Christian-controlled Levantine ports",
+      "period_label": "1099-1291",
+      "period_start": 1099,
+      "period_end": 1291,
+      "summary": "While the Crusaders held Syria and Palestine, spices were sold in Acre and other ports under Christian control. They arrived overland via Persia, carried by Muslim intermediaries.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 116"
+      ],
+      "quotes": [
+        {
+          "text": "When Europeans held territory in Syria and Palestine that the Crusaders had wrested out of Muslim hands (from 1099 to 1291), spices and other Eastern luxuries were marketed in Acre and other ports.",
+          "page": "PDF 116"
+        },
+        {
+          "text": "Spices picked up in this manner in Christian outposts came overland via Persia or through the Red Sea.",
+          "page": "PDF 116"
+        }
+      ]
+    },
+    {
+      "key": "ch04_crusader_acre_red_sea",
+      "name": "Spices through the Red Sea to Crusader Acre",
+      "route_kind": "trade",
+      "waypoints": [
+        "india",
+        "bab_el_mandeb",
+        "red_sea",
+        "acre"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "red_sea",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "red_sea",
+          "to": "acre",
+          "mode": "unknown",
+          "note": "Red Sea to Acre not described"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Muslim intermediaries"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Red Sea route to Christian-controlled entrepôts",
+      "period_label": "1099-1291",
+      "period_start": 1099,
+      "period_end": 1291,
+      "summary": "The alternative supply to the Crusader ports came through the Red Sea. The book does not describe the leg from the Red Sea to Acre.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 116"
+      ],
+      "quotes": [
+        {
+          "text": "Spices picked up in this manner in Christian outposts came overland via Persia or through the Red Sea.",
+          "page": "PDF 116"
+        }
+      ]
+    },
+    {
+      "key": "ch04_acre_europe_cantigas",
+      "name": "Western merchants' voyages to Acre (Cantigas de Santa María)",
+      "route_kind": "trade",
+      "waypoints": [
+        "acre",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "acre",
+          "to": "europe",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices"
+        ],
+        "other": [
+          "oriental carpets",
+          "gold",
+          "jewels"
+        ]
+      },
+      "carriers": [
+        "Western (European) merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Western merchants bought at Christian-controlled entrepôts",
+      "period_label": "1099-1291 (Cantigas mid-13th c.)",
+      "period_start": 1099,
+      "period_end": 1291,
+      "summary": "Alfonso X's Cantigas shows a merchant's commercial voyage to Acre, where he looks over spices, carpets, gold and jewels. The intermediaries were Muslim, but the entrepôts were under Christian control.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 116",
+        "PDF 118"
+      ],
+      "quotes": [
+        {
+          "text": "shows a commercial voyage to Acre and depicts merchants looking over spices along with oriental carpets, gold, jewels, and other luxuries.",
+          "page": "PDF 116"
+        }
+      ]
+    },
+    {
+      "key": "ch04_constantinople_west",
+      "name": "Constantinople as supplier of Asian products to the West",
+      "route_kind": "trade",
+      "waypoints": [
+        "constantinople",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "constantinople",
+          "to": "europe",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "Asian spices and aromatics"
+        ],
+        "other": [
+          "silk (purple silk confiscated from Liutprand, 968)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Byzantine market supplying Western buyers",
+      "period_label": "9th-12th c.",
+      "period_start": 800,
+      "period_end": 1200,
+      "summary": "Before the Crusader ports, Constantinople had been the great supplier of Asian products to the West from the ninth to the twelfth century. Its perfumers' guild (c. 900) stocked pepper, cinnamon, aloe wood, ambergris, musk, frankincense, balsam and more.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 116-117",
+        "PDF 127"
+      ],
+      "quotes": [
+        {
+          "text": "Before this, from the ninth to the twelfth centuries, Constantinople had been the great supplier of Asian products.",
+          "page": "PDF 116"
+        },
+        {
+          "text": "They are to sell pepper, spikenard, cinnamon, aloe wood, ambergris, musk, frankincense, myrrh, balsam, indigo, dyers’ herbs, lapis lazuli, fustic, storax",
+          "page": "PDF 127"
+        }
+      ]
+    },
+    {
+      "key": "ch04_silk_road_trebizond",
+      "name": "Silk Road via Tabriz and Trebizond to Constantinople and the West",
+      "route_kind": "trade",
+      "waypoints": [
+        "kashgar",
+        "samarkand",
+        "bukhara",
+        "tabriz",
+        "trebizond",
+        "constantinople",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "kashgar",
+          "to": "samarkand",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "samarkand",
+          "to": "bukhara",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "bukhara",
+          "to": "tabriz",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "tabriz",
+          "to": "trebizond",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "trebizond",
+          "to": "constantinople",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "constantinople",
+          "to": "europe",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "Asian goods (spices not specified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Silk Road merchants",
+        "Genoese",
+        "Venetians"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland caravan route to Black Sea ports, then by sea",
+      "period_label": "Mongol era (c. 1260-1350)",
+      "period_start": 1250,
+      "period_end": 1350,
+      "summary": "After Byzantium's eclipse, the Black Sea became important for trade and for journeys to Central Asia and China under the Mongols. Trebizond and the Crimean ports connected Constantinople and Western Europe with Tabriz, Bokhara, Samarkand and Kashgar. The book does not say which goods moved this way.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 117"
+      ],
+      "quotes": [
+        {
+          "text": "Trebizond on the northern coast of Asia Minor and various ports on the Crimean Peninsula connected Constantinople and Western Europe with Tabriz in Persia and with Bokhara, Samarkand, and Kashgar on the famed Silk Road",
+          "page": "PDF 117"
+        }
+      ]
+    },
+    {
+      "key": "ch04_genoese_caffa",
+      "name": "Genoese Black Sea trade from Caffa",
+      "route_kind": "trade",
+      "waypoints": [
+        "caffa",
+        "constantinople",
+        "genoa"
+      ],
+      "legs": [
+        {
+          "from": "caffa",
+          "to": "constantinople",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "constantinople",
+          "to": "genoa",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "Asian goods (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Genoese",
+        "Silk Road merchants",
+        "Mongol rulers of Persia (trading partners)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Genoese colony trading with Silk Road merchants and the Mongols",
+      "period_label": "1155-14th c.",
+      "period_start": 1155,
+      "period_end": 1400,
+      "summary": "The Genoese gained privileges in Constantinople in 1155 and in the fourteenth century built a strong Crimean presence from Caffa, trading with Silk Road merchants and the Mongol rulers of Persia. Venice controlled Constantinople commercially for much of the thirteenth century, but its eastern ventures were less sustained.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 117"
+      ],
+      "quotes": [
+        {
+          "text": "The Genoese had obtained privileges in Constantinople as early as 1155 and in the fourteenth century established a strong presence in the Crimea from their base at Caffa, trading with Silk Road merchants and with the Mongol rulers of Persia.",
+          "page": "PDF 117"
+        }
+      ]
+    },
+    {
+      "key": "ch04_loredano_delhi_1338",
+      "name": "Venetian Loredano merchants to Delhi via Urgenj (1338)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "venice",
+        "constantinople",
+        "urgench",
+        "delhi"
+      ],
+      "legs": [
+        {
+          "from": "venice",
+          "to": "constantinople",
+          "mode": "sea_open",
+          "note": "assumed"
+        },
+        {
+          "from": "constantinople",
+          "to": "urgench",
+          "mode": "unknown",
+          "note": "assumed (Black Sea/Central Asia)"
+        },
+        {
+          "from": "urgench",
+          "to": "delhi",
+          "mode": "land",
+          "note": "explicit: 'by way of Urgenj'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Venetian merchants (Loredano family)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland merchant venture through Central Asia",
+      "period_label": "1338",
+      "period_start": 1338,
+      "period_end": 1338,
+      "summary": "In the Mongol era Western merchants reached China and traded in Tabriz, Sultaniyeh and Urgenj. A group of Venetian Loredano merchants reached Delhi via Urgenj in 1338. Before da Gama, though, most Western visitors to India were missionaries. Venice to Urgenj via Constantinople is an assumption; the book gives only 'by way of Urgenj'.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 113"
+      ],
+      "quotes": [
+        {
+          "text": "A group of Venetian merchants belonging to the Loredano family visited Delhi by way of Urgenj in 1338, but before da Gama most visitors to India from the West were missionaries, and there were very few trade ventures.",
+          "page": "PDF 113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_alexandria_venice",
+      "name": "Alexandria to Venice: the Venetian pepper galleys",
+      "route_kind": "trade",
+      "waypoints": [
+        "alexandria",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "venice",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger",
+          "sugar",
+          "cinnamon",
+          "cloves",
+          "nutmeg",
+          "musk",
+          "ambergris"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Venetian merchants"
+      ],
+      "vessels": [
+        "galleys"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bulk purchase at the Alexandria fondaci, packed in sacks, boxes, jars and small metal boxes, then shipped by galley convoy",
+      "period_label": "14th-15th c. (to 1496)",
+      "period_start": 1300,
+      "period_end": 1500,
+      "summary": "In an average fifteenth-century year Venetians took at least 400 tons of pepper from Alexandria. In November 1496 four galleys from Alexandria may have brought four million pounds of spices to Venice, and another convoy that year about two million. Venetians resold cloves at 72 percent and nutmegs at up to 400 percent above the Levantine price.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 120-122",
+        "PDF 135"
+      ],
+      "quotes": [
+        {
+          "text": "In an average year during the fifteenth century, Venetian merchants obtained at least 400 tons of pepper from Alexandria and another 104 tons from Beirut.",
+          "page": "PDF 122"
+        },
+        {
+          "text": "In November 1496, on the eve of the Portuguese discovery of the sea route to India, four galleys arrived in Venice from Alexandria carrying, according to one estimate, what might have been four million pounds of spices",
+          "page": "PDF 122"
+        },
+        {
+          "text": "Relatively inexpensive spices like pepper, ginger, and sugar were shipped in large sacks weighing a hundred pounds or so.",
+          "page": "PDF 120"
+        }
+      ]
+    },
+    {
+      "key": "ch04_beirut_venice",
+      "name": "Beirut to Venice pepper trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "beirut",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "beirut",
+          "to": "venice",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "cloves",
+          "nutmeg"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Venetian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Wholesale purchase at Levantine markets",
+      "period_label": "15th c.",
+      "period_start": 1400,
+      "period_end": 1500,
+      "summary": "Beirut was the second Levantine source for Venetian pepper, about 104 tons a year in the fifteenth century. Freshness was already a problem at the Alexandria and Beirut markets before the further sea and overland journeys.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 111",
+        "PDF 122",
+        "PDF 130"
+      ],
+      "quotes": [
+        {
+          "text": "In an average year during the fifteenth century, Venetian merchants obtained at least 400 tons of pepper from Alexandria and another 104 tons from Beirut.",
+          "page": "PDF 122"
+        },
+        {
+          "text": "Freshness and intrinsic quality were already issues at the wholesale stage in the markets of Alexandria and Beirut, and these deficiencies would hardly have been helped by a further sea voyage and overland transport.",
+          "page": "PDF 130"
+        }
+      ]
+    },
+    {
+      "key": "ch04_alexandria_genoa",
+      "name": "Alexandria to Genoa",
+      "route_kind": "trade",
+      "waypoints": [
+        "alexandria",
+        "genoa"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "genoa",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "spices"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Genoese merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Trade through the Genoese fondaco in Alexandria",
+      "period_label": "13th-15th c.",
+      "period_start": 1250,
+      "period_end": 1500,
+      "summary": "The Genoese had their own fondaco in Alexandria and, with the Venetians, picked up spices there in large quantities for distribution to Europe.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 118",
+        "PDF 120",
+        "PDF 123",
+        "PDF 135"
+      ],
+      "quotes": [
+        {
+          "text": "If spices in reasonably large quantities were being picked up in Alexandria by the Venetians and Genoese, why run the terrible risks of disease, shipwreck, and almost every other kind of danger to sail to the Indies?",
+          "page": "PDF 135"
+        }
+      ]
+    },
+    {
+      "key": "ch04_alexandria_catalonia",
+      "name": "Alexandria to Barcelona, Valencia and Majorca (Catalan fondaco)",
+      "route_kind": "trade",
+      "waypoints": [
+        "alexandria",
+        "majorca",
+        "barcelona"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "majorca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "majorca",
+          "to": "barcelona",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "spices"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Catalan merchants (Barcelona, Valencia, Majorca)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Catalan fondaco and consul in Alexandria. The consul was appointed by Barcelona for three years and was present at weighing.",
+      "period_label": "14th-15th c.",
+      "period_start": 1300,
+      "period_end": 1500,
+      "summary": "Catalans from Barcelona, Valencia and Majorca shared a fondaco in Alexandria where goods waited for ships to Europe. Their consul, appointed by Barcelona, regulated the community and represented it before the sultan; around 1415 he was beaten after Catalan piracy. The Majorca waypoint stands for the Catalan merchant cities. Valencia is a further destination not drawn.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 118-120"
+      ],
+      "quotes": [
+        {
+          "text": "The Catalan consul in Alexandria, for example, was appointed by the municipality of Barcelona for a three-year term.",
+          "page": "PDF 119-120"
+        },
+        {
+          "text": "Each merchant community had a separate facility, the Catalans from Barcelona, Valencia, and Majorca; the Provençaux from Marseilles; the Venetians; and the Genoese.",
+          "page": "PDF 120"
+        }
+      ]
+    },
+    {
+      "key": "ch04_alexandria_marseille",
+      "name": "Alexandria to Marseilles (Provençal fondaco)",
+      "route_kind": "trade",
+      "waypoints": [
+        "alexandria",
+        "marseille"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "marseille",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "spices"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Provençal merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Provençal fondaco in Alexandria",
+      "period_label": "13th-15th c.",
+      "period_start": 1250,
+      "period_end": 1500,
+      "summary": "Marseilles merchants traded regularly with Muslim ports and had their own fondaco in Alexandria. The Provençaux were among those who distributed the spices to the rest of Europe.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 118",
+        "PDF 120",
+        "PDF 123"
+      ],
+      "quotes": [
+        {
+          "text": "Each merchant community had a separate facility, the Catalans from Barcelona, Valencia, and Majorca; the Provençaux from Marseilles; the Venetians; and the Genoese.",
+          "page": "PDF 120"
+        }
+      ]
+    },
+    {
+      "key": "ch04_cyprus_barcelona_1343",
+      "name": "Barcelona merchants buy spices in Cyprus (1343)",
+      "route_kind": "trade",
+      "waypoints": [
+        "famagusta",
+        "barcelona"
+      ],
+      "legs": [
+        {
+          "from": "famagusta",
+          "to": "barcelona",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "cinnamon",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Barcelona merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchase in Cyprus and resale in Barcelona at a markup",
+      "period_label": "1343",
+      "period_start": 1343,
+      "period_end": 1343,
+      "summary": "In 1343 Barcelona merchants bought spices in Cyprus and resold them at home for 25 percent profit on pepper, 41 percent on cinnamon and 20 percent on cloves. The text says 'Cyprus'; Famagusta, named earlier as a wholesale port, is used as the point.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 111",
+        "PDF 122"
+      ],
+      "quotes": [
+        {
+          "text": "In 1343, Barcelona merchants bought spices in Cyprus and sold them in Barcelona at a 25 percent profit for pepper, 41 percent for cinnamon, and 20 percent for cloves.",
+          "page": "PDF 122"
+        },
+        {
+          "text": "at such ports as Alexandria, Beirut, Acre (in what is now Israel), or Famagusta (Cyprus) where spices were bought in large quantities by import and export merchants for distribution to Europe.",
+          "page": "PDF 111"
+        }
+      ]
+    },
+    {
+      "key": "ch04_church_embargo_1291",
+      "name": "Church embargo on trade with Muslim ports after the fall of Acre",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "alexandria",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "venice",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "spices"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Venetian, Genoese, Barcelona and Marseilles merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Papal prohibition of trade with Islam, widely evaded through exemptions and in practice a source of revenue",
+      "period_label": "1291-mid-14th c.",
+      "period_start": 1291,
+      "period_end": 1350,
+      "summary": "After Acre fell in 1291 the church banned trade with Muslim ports. Venice, Genoa, Barcelona, Marseilles and others kept trading regularly with the eastern and southern Mediterranean. The papacy and rulers granted exceptions, so by the mid-fourteenth century the embargo was merely a way of extorting money from merchants. Alexandria-Venice is a representative line.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 118-119"
+      ],
+      "quotes": [
+        {
+          "text": "Traders from Venice, Genoa, Barcelona, Marseilles, and a few other commercial cities of Mediterranean Europe traded regularly with Muslim ports in the eastern and southern Mediterranean despite prohibitions of the church enacted after the fall of Acre, the last mainland Crusader fortress in 1291.",
+          "page": "PDF 118"
+        }
+      ]
+    },
+    {
+      "key": "ch04_cyprus_alexandria_raid_1365",
+      "name": "Crusader sack of Alexandria launched from Cyprus (1365)",
+      "route_kind": "military",
+      "waypoints": [
+        "cyprus",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "cyprus",
+          "to": "alexandria",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Cypriot crusaders"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Brief conquest and plundering",
+      "period_label": "1365",
+      "period_start": 1365,
+      "period_end": 1365,
+      "summary": "A brief Christian conquest and plundering of Alexandria, launched from Cyprus in 1365, illustrates the risks of trading with Egypt. Long-term stability nonetheless gave experienced merchants reliable profits.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 119"
+      ],
+      "quotes": [
+        {
+          "text": "such as a brief Christian conquest and plundering of Alexandria launched from Cyprus in 1365",
+          "page": "PDF 119"
+        }
+      ]
+    },
+    {
+      "key": "ch04_venice_northern_europe",
+      "name": "Venice to northern European retail markets",
+      "route_kind": "trade",
+      "waypoints": [
+        "venice",
+        "northern_europe"
+      ],
+      "legs": [
+        {
+          "from": "venice",
+          "to": "northern_europe",
+          "mode": "land",
+          "note": "mode assumed overland; text mentions 'overland transport' generally"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "cloves",
+          "nutmeg",
+          "spices"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Italian and other merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Onward distribution with further markup at retail",
+      "period_label": "14th-15th c.",
+      "period_start": 1300,
+      "period_end": 1500,
+      "summary": "The Venetians, Genoese, Catalans and Provençaux distributed Levantine spices to the rest of Europe. The Venice price rose again when goods went to northern Europe for retail sale. The mode is not stated; overland transport is mentioned generally.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 122-123",
+        "PDF 130"
+      ],
+      "quotes": [
+        {
+          "text": "The price in Venice, it should be kept in mind, was itself greatly increased when the goods were then brought to northern Europe and sold at retail shops.",
+          "page": "PDF 122"
+        },
+        {
+          "text": "The Venetians, Genoese, Catalans, and Provençaux distributed to the rest of Europe the spices they acquired in Alexandria and other eastern Mediterranean ports.",
+          "page": "PDF 123"
+        }
+      ]
+    },
+    {
+      "key": "ch04_montpellier_southern_france",
+      "name": "Montpellier supplies southern France and beyond",
+      "route_kind": "trade",
+      "waypoints": [
+        "montpellier",
+        "southern_france",
+        "france"
+      ],
+      "legs": [
+        {
+          "from": "montpellier",
+          "to": "southern_france",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "southern_france",
+          "to": "france",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices",
+          "gingerbread",
+          "preserved ginger",
+          "theriac"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "spice merchants of southern France"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "An intermediate wholesale and retail market acting as regional supplier and selling its own spiced products",
+      "period_label": "13th-15th c.",
+      "period_start": 1200,
+      "period_end": 1500,
+      "summary": "Montpellier bought spices from international merchants and acted as regional supplier, wholesale and retail, for spice merchants across southern France. Its gingerbread and preserved ginger sold throughout France and beyond at double the price of rivals.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 123"
+      ],
+      "quotes": [
+        {
+          "text": "Intermediate markets, such as Montpellier, served as regional suppliers, so that spice merchants from all over southern France would obtain their spices from what functioned as both a wholesale and retail market.",
+          "page": "PDF 123"
+        },
+        {
+          "text": "Medieval gingerbread and preserved ginger from Montpellier were sold throughout France and beyond its borders, commanding prices twice as high as comparable confections made anywhere else.",
+          "page": "PDF 123"
+        }
+      ]
+    },
+    {
+      "key": "ch04_nuremberg_central_europe",
+      "name": "Nuremberg distributes spices to central Europe",
+      "route_kind": "trade",
+      "waypoints": [
+        "venice",
+        "nuremberg",
+        "central_europe"
+      ],
+      "legs": [
+        {
+          "from": "venice",
+          "to": "nuremberg",
+          "mode": "land",
+          "note": "source inferred"
+        },
+        {
+          "from": "nuremberg",
+          "to": "central_europe",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices",
+          "saffron"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regional distribution center",
+      "period_label": "14th-15th c.",
+      "period_start": 1300,
+      "period_end": 1500,
+      "summary": "Nuremberg was a distribution center for central Europe and is still famous for spiced gingerbread. Venice as its source is inferred from the statement that Italian importers distributed to the rest of Europe; the book does not name Nuremberg's supplier.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 123",
+        "PDF 132"
+      ],
+      "quotes": [
+        {
+          "text": "Nuremberg was another center for the distribution of spices, in this case for central Europe.",
+          "page": "PDF 123"
+        }
+      ]
+    },
+    {
+      "key": "ch04_london_grocers_provinces",
+      "name": "London grocers redistribute imported spices to provincial merchants",
+      "route_kind": "trade",
+      "waypoints": [
+        "london",
+        "england"
+      ],
+      "legs": [
+        {
+          "from": "london",
+          "to": "england",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "saffron",
+          "cloves",
+          "ginger",
+          "spices"
+        ],
+        "other": [
+          "wool (export trade)"
+        ]
+      },
+      "carriers": [
+        "London pepperers, spicers and grocers"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import, garbling in Sopers Lane, and distribution to provincial merchants",
+      "period_label": "1180-1400 (Grocers' Company by 1400)",
+      "period_start": 1180,
+      "period_end": 1400,
+      "summary": "London spice dealers organized as pepperers (first mentioned 1180), spicers and apothecaries, absorbed into the Grocers' Company by 1400. They garbled spices in Sopers Lane and both imported spices for sale to provincial merchants and exported wool.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 124",
+        "PDF 126-127",
+        "PDF 130"
+      ],
+      "quotes": [
+        {
+          "text": "In London spice merchants organized into guilds, initially as “pepperers” (first mentioned in 1180), slightly later as “spicers” and “apothecaries.”",
+          "page": "PDF 124"
+        },
+        {
+          "text": "importing spices to be sold to provincial merchants) and an export trade in wool",
+          "page": "PDF 126-127"
+        }
+      ]
+    },
+    {
+      "key": "ch04_india_myrobolans_perugia",
+      "name": "Indian myrobolans to an Italian spice shop (Perugia, 1431)",
+      "route_kind": "trade",
+      "waypoints": [
+        "india",
+        "perugia"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "perugia",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "myrobolans"
+        ],
+        "other": [
+          "dragon's blood",
+          "aloe wood",
+          "mastic oil",
+          "coral"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import of medicinal dried plums 'in several varieties'",
+      "period_label": "early 15th c.",
+      "period_start": 1400,
+      "period_end": 1431,
+      "summary": "A Perugia spice merchant's 1431 estate included myrobolans, small dried plums imported in several varieties from India and used as laxatives and stomach warmers. Perugia is the documented destination; the route is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 126"
+      ],
+      "quotes": [
+        {
+          "text": "This merchant also dealt in “myrobolans,” a type of small dried plum imported in several varieties from India",
+          "page": "PDF 126"
+        }
+      ]
+    },
+    {
+      "key": "ch04_mecca_ginger_barcelona",
+      "name": "'Mecca' ginger sold in Barcelona",
+      "route_kind": "trade",
+      "waypoints": [
+        "mecca",
+        "barcelona"
+      ],
+      "legs": [
+        {
+          "from": "mecca",
+          "to": "barcelona",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "ginger ('Mecca' grade)"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import implied by the commercial grade name",
+      "period_label": "1378-1381",
+      "period_start": 1378,
+      "period_end": 1381,
+      "summary": "Francesc ses Canes's Barcelona accounts price a cheap 'Mecca' ginger and a whiter 'Belledi' grade. The name implies a commercial association with Mecca or the Red Sea, but the book does not discuss provenance.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 134"
+      ],
+      "quotes": [
+        {
+          "text": "Ginger in its various grades ranged from an economical four sous, four pence per pound for “Mecca” ginger, to seven sous, ten pence for the whiter “Belledi” variety.",
+          "page": "PDF 134"
+        }
+      ]
+    },
+    {
+      "key": "ch04_catalan_saffron_export",
+      "name": "Catalan saffron exports",
+      "route_kind": "trade",
+      "waypoints": [
+        "catalonia",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "catalonia",
+          "to": "europe",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "saffron"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Export of a European-grown spice, regulated against adulteration",
+      "period_label": "15th c.",
+      "period_start": 1400,
+      "period_end": 1500,
+      "summary": "By the fifteenth century Catalonia was a leading saffron exporter and Spain was thought to produce the best. Rulers and merchant bodies guarded its reputation, yet fraud was rife, as shown by prosecutions in Nuremberg, Cologne and Montpellier. Destinations are not specified.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 132"
+      ],
+      "quotes": [
+        {
+          "text": "By the fifteenth century, Catalonia was a leading exporter of the spice and Spain as a whole was thought to produce the best-quality saffron.",
+          "page": "PDF 132"
+        },
+        {
+          "text": "Records for Nuremberg and Cologne in the fifteenth century show many instances of punishment for selling illegitimate saffron.",
+          "page": "PDF 132"
+        }
+      ]
+    },
+    {
+      "key": "ch04_herbalist_claimed_sources",
+      "name": "A peddler-herbalist's claimed sources: Sicily, Salerno, 'the Indian deserts'",
+      "route_kind": "trade",
+      "waypoints": [
+        "salerno",
+        "france"
+      ],
+      "legs": [
+        {
+          "from": "salerno",
+          "to": "france",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "medicinal herbs",
+          "exotic plants (claimed)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "itinerant peddler / quack"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Itinerant peddling, with exaggerated or fantastical claims of origin",
+      "period_label": "13th c. (Rutebeuf)",
+      "period_start": 1250,
+      "period_end": 1285,
+      "summary": "In Rutebeuf's 'Dit de l'Herberie' a travelling quack claims herbs from Sicily and southern Italy (including Salerno) and exotic plants 'from the Indian deserts and the isle of Lincorinde', a fantasy place sometimes identified with Ceylon. Itinerant peddlers did carry spices and herbs to rural customers.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 128"
+      ],
+      "quotes": [
+        {
+          "text": "the self-described “doctor” has herbs that purport to be from Sicily and southern Italy (including the medical center Salerno), but also exotic plants “from the Indian deserts and the isle of Lincorinde.”",
+          "page": "PDF 128"
+        }
+      ]
+    },
+    {
+      "key": "ch04_cabral_calicut_1500",
+      "name": "Cabral's expedition to Calicut (1500)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "lisbon",
+        "cape_of_good_hope",
+        "calicut"
+      ],
+      "legs": [
+        {
+          "from": "lisbon",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "calicut",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese (Pedro Álvares Cabral)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Armed expedition; confiscated two Muslim ships at Calicut",
+      "period_label": "1500",
+      "period_start": 1500,
+      "period_end": 1501,
+      "summary": "Freedman cites Cabral's seizure of two Muslim ships at Calicut in 1500 to show the scale of the Muslim merchant community there, perhaps fifteen thousand residents. The voyage path is not described.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 113"
+      ],
+      "quotes": [
+        {
+          "text": "When the Portuguese commander Pedro Álvares Cabral confiscated two Muslim ships at Calicut in 1500, there were perhaps as many as fifteen thousand Muslim merchants resident in that city.",
+          "page": "PDF 113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_joao_de_nova_1502",
+      "name": "João de Nova's expedition returns from Malabar with two European residents (1502)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "malabar",
+        "cape_of_good_hope",
+        "lisbon"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "lisbon",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese (third expedition to India)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Portuguese India expedition",
+      "period_label": "1501-1502",
+      "period_start": 1501,
+      "period_end": 1502,
+      "summary": "The third Portuguese expedition, under João de Nova, brought back two Europeans long resident on the Malabar Coast: Benvenuto d'Albano, a Venetian who had been there twenty-five years, and Antão Lopes from Valencia, fifteen years. Their presence hints at unrecorded European contacts before da Gama.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 113"
+      ],
+      "quotes": [
+        {
+          "text": "The third Portuguese expedition to India, led by João de Nova, in 1502 brought back two Europeans living on the Malabar Coast",
+          "page": "PDF 113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_pepys_dutch_east_indiaman",
+      "name": "Captured Dutch East Indiaman unloaded at London (Pepys, 1665)",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "cape_of_good_hope",
+        "london"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "origin given only as 'East Indies'"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "london",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "cloves",
+          "nutmeg"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Dutch (captured by the English)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Ocean shipping of the Dutch era; a prize cargo examined by Pepys as customs officer",
+      "period_label": "1665 (comparison)",
+      "period_start": 1665,
+      "period_end": 1665,
+      "summary": "To picture the 1496 galley cargoes, Freedman quotes Pepys walking knee-deep in cloves and nutmegs in the hold of a captured Dutch ship from the East Indies in 1665. The book gives only 'East Indies' as the origin; the Moluccas and the Cape are inferred.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 122-123"
+      ],
+      "quotes": [
+        {
+          "text": "the hold of a captured Dutch vessel from the East Indies filled with “pepper scatter[ed] through every chink, you trod on it; and in cloves and nutmegs, I walked above the knees—whole rooms Full.”",
+          "page": "PDF 122"
+        }
+      ]
+    }
+  ]
+}

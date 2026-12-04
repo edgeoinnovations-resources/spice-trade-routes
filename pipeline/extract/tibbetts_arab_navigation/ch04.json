@@ -1,0 +1,1488 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 3,
+  "label": "Third Fā'ida",
+  "title": "Lunar Mansions: the 28 mansions of the moon, their bāshī and their use in star-altitude (qiyās) latitude measurement",
+  "pdf_pages": [
+   109,
+   150
+  ],
+  "printed_pages": "79-120",
+  "summary": "Ibn Majid runs through the 28 lunar mansions (from al-Sharatan to Batn al-Hut), giving for each its dawn-rising day after Nairuz, its bāshī (the Pole Star correction) and the star pairs used for latitude measurement in isba‘ at the time of its culmination, with values for landmarks such as Ra's al-Hadd, Diu, Dahrawi, Maskat, Kaffini (Kalpeni), Guardafui and Hili. Embedded in this astronomy are sailing directions: the course out of the Gulf of Berbera from Bab al-Mandab to Malabar, Gujarat, Qalhat, Zafar, Makran and Hormuz, steered between E by N (Thurayya) and ENE by the Eagles and al-Dhira‘an in the Damani season; and the need for exact bāshī corrections on east-west runs such as Fartak-Aden and Jask-Sind. The mansion al-Shula is the occasion for a sailing calendar: at the 'Qiran' of Vega and Altair (the break of the Azyab, around the 90th-100th day, end of February) small boats leave the Tihama for Berbera, the Hijaz for Yemen and Abyssinia, Aden for Shihr, and light boats for Hormuz, Gujarat and Konkan, avoiding rainy Malabar. A verse on Kaffini 'a road for ships' marks the channel south of Kalpeni which Tibbetts identifies as the Malabar-Africa passage. No spices are named in this chapter.",
+  "period_label": "c. 1489-90 (Ibn Majid's Fawa'id), citing earlier pilots and Abbasid-era authorities",
+  "period_start": 1400,
+  "period_end": 1500
+ },
+ "places": [
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab",
+   "historical_names": [
+    "Bab al-Mandab"
+   ],
+   "modern_location": "Strait between Yemen and Djibouti/Eritrea",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.35,
+   "coord_confidence": "exact",
+   "role": "Exit from the Red Sea into the Gulf of Berbera; the starting point of the E by N/ENE course to India, Oman, Makran and Hormuz.",
+   "spices": [],
+   "pages": [
+    "p.90"
+   ],
+   "quote": {
+    "text": "when one sets out across the Gulf of Berbera from Bab al-Mandab coming into the Great Sea",
+    "page": "p.90"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [
+    "Munaibar",
+    "Mulaibar"
+   ],
+   "modern_location": "Kerala and coastal Karnataka, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Destination of the Gulf of Berbera course; its heavy rains mean light boats sailing at the Qiran go to Gujarat and Konkan instead. Tibbetts glosses Munaibar as the Malabar coast south of Goa (p.450).",
+   "spices": [],
+   "pages": [
+    "p.90",
+    "p.111"
+   ],
+   "quote": {
+    "text": "those bound for Gujerat and Konkan travel with this Qiran because the rains there are less than those of Mulaibar.",
+    "page": "p.111"
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [
+    "Gujerat",
+    "Juzurat"
+   ],
+   "modern_location": "Gujarat coast, India",
+   "type": "region",
+   "lat": 21.6,
+   "lon": 72.3,
+   "coord_confidence": "region",
+   "role": "Destination of ships leaving Bab al-Mandab in the Damani season and of light boats sailing at the Qiran because its rains are lighter than Malabar's.",
+   "spices": [],
+   "pages": [
+    "p.90",
+    "p.111"
+   ],
+   "quote": {
+    "text": "Some of the small and light boats travel with this Qiran to India and Hormuz and those bound for Gujerat and Konkan travel with this Qiran",
+    "page": "p.110-111"
+   }
+  },
+  {
+   "key": "konkan",
+   "name": "Konkan coast",
+   "historical_names": [
+    "Konkan"
+   ],
+   "modern_location": "Konkan coast, Maharashtra, India",
+   "type": "region",
+   "lat": 17.5,
+   "lon": 73.2,
+   "coord_confidence": "region",
+   "role": "Destination for light boats sailing at the Qiran, its rains being lighter than Malabar's.",
+   "spices": [],
+   "pages": [
+    "p.111"
+   ],
+   "quote": {
+    "text": "those bound for Gujerat and Konkan travel with this Qiran because the rains there are less than those of Mulaibar.",
+    "page": "p.111"
+   }
+  },
+  {
+   "key": "qalhat",
+   "name": "Qalhat",
+   "historical_names": [
+    "Qalhat"
+   ],
+   "modern_location": "Qalhat, Oman",
+   "type": "port",
+   "lat": 22.7,
+   "lon": 59.37,
+   "coord_confidence": "exact",
+   "role": "Omani port named as a destination of the course out of the Gulf of Berbera.",
+   "spices": [],
+   "pages": [
+    "p.90"
+   ],
+   "quote": {
+    "text": "wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz",
+    "page": "p.90"
+   }
+  },
+  {
+   "key": "zafar",
+   "name": "Zafar (Dhofar)",
+   "historical_names": [
+    "Zafar"
+   ],
+   "modern_location": "Dhofar coast near Salalah (al-Balid), Oman",
+   "type": "port",
+   "lat": 17.0,
+   "lon": 54.08,
+   "coord_confidence": "approximate",
+   "role": "Destination of the course out of the Gulf of Berbera.",
+   "spices": [],
+   "pages": [
+    "p.90"
+   ],
+   "quote": {
+    "text": "wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz",
+    "page": "p.90"
+   }
+  },
+  {
+   "key": "makran",
+   "name": "Makran coast",
+   "historical_names": [
+    "Makran"
+   ],
+   "modern_location": "Makran coast, Pakistan/Iran",
+   "type": "region",
+   "lat": 25.2,
+   "lon": 62.3,
+   "coord_confidence": "region",
+   "role": "Destination of the course out of the Gulf of Berbera.",
+   "spices": [],
+   "pages": [
+    "p.90"
+   ],
+   "quote": {
+    "text": "wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz",
+    "page": "p.90"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [
+    "Hormuz"
+   ],
+   "modern_location": "Hormuz Island, Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Destination both of the Damani-season course from Bab al-Mandab and of light boats sailing at the Qiran.",
+   "spices": [],
+   "pages": [
+    "p.90",
+    "p.111"
+   ],
+   "quote": {
+    "text": "Some of the small and light boats travel with this Qiran to India and Hormuz",
+    "page": "p.110-111"
+   }
+  },
+  {
+   "key": "fartak",
+   "name": "Ra's Fartak",
+   "historical_names": [
+    "Fartak"
+   ],
+   "modern_location": "Ras Fartak, Mahra, Yemen",
+   "type": "cape",
+   "lat": 15.63,
+   "lon": 52.23,
+   "coord_confidence": "exact",
+   "role": "End of a near due east-west route to Aden on which landfalls need exact bāshī corrections. Tibbetts gives its latitude as 6½° P.S. and calls it the Syagros of the Periplus (p.441).",
+   "spices": [],
+   "pages": [
+    "p.93"
+   ],
+   "quote": {
+    "text": "making landfalls on routes which are almost due east and west such as those from Fartak to Aden",
+    "page": "p.93"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Aden"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Western end of the Fartak-Aden east-west route; at the Qiran small boats sail from Aden to Shihr.",
+   "spices": [],
+   "pages": [
+    "p.93",
+    "p.110"
+   ],
+   "quote": {
+    "text": "and from Aden to Shihr",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "jask",
+   "name": "Jask (Karri)",
+   "historical_names": [
+    "Karri"
+   ],
+   "modern_location": "Jask, Hormozgan, Iran",
+   "type": "port",
+   "lat": 25.64,
+   "lon": 57.77,
+   "coord_confidence": "approximate",
+   "role": "Start of the near due east-west run to Sind; the text itself glosses Karri as Jask.",
+   "spices": [],
+   "pages": [
+    "p.93"
+   ],
+   "quote": {
+    "text": "or from Karri (i.e. Jask) to Sind and similar routes.",
+    "page": "p.93"
+   }
+  },
+  {
+   "key": "sind",
+   "name": "Sind",
+   "historical_names": [
+    "Sind"
+   ],
+   "modern_location": "Indus delta coast, Sindh, Pakistan",
+   "type": "region",
+   "lat": 24.7,
+   "lon": 67.4,
+   "coord_confidence": "region",
+   "role": "Destination of the east-west run from Jask.",
+   "spices": [],
+   "pages": [
+    "p.93"
+   ],
+   "quote": {
+    "text": "or from Karri (i.e. Jask) to Sind and similar routes.",
+    "page": "p.93"
+   }
+  },
+  {
+   "key": "tihama_yemen",
+   "name": "Tihama of Yemen",
+   "historical_names": [
+    "Tihamah",
+    "Tihama of Yemen"
+   ],
+   "modern_location": "Red Sea coastal plain of Yemen",
+   "type": "region",
+   "lat": 14.8,
+   "lon": 42.95,
+   "coord_confidence": "region",
+   "role": "Home of the small boats that set out for Berbera when Vega and Altair are in 'Qiran'.",
+   "spices": [],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "When the small boats in the Tihamah see it they set out for the land of Berbera",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Land of Berbera",
+   "historical_names": [
+    "Berbera",
+    "land of Berbera"
+   ],
+   "modern_location": "Berbera and the Somali coast of the Gulf of Aden, Somaliland",
+   "type": "region",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "region",
+   "role": "Destination of small Tihama boats at the Qiran; also gives its name to the Gulf of Berbera (Gulf of Aden).",
+   "spices": [],
+   "pages": [
+    "p.90",
+    "p.110"
+   ],
+   "quote": {
+    "text": "When the small boats in the Tihamah see it they set out for the land of Berbera",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "hijaz",
+   "name": "Hijaz",
+   "historical_names": [
+    "Hijaz"
+   ],
+   "modern_location": "Red Sea coast of western Saudi Arabia (Jeddah area)",
+   "type": "region",
+   "lat": 21.5,
+   "lon": 39.15,
+   "coord_confidence": "region",
+   "role": "Departure region for boats sailing to Yemen and Abyssinia at the Qiran.",
+   "spices": [],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "and from Hijaz and Syria to Yemen and the land of the Abyssinians",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "yemen",
+   "name": "Yemen",
+   "historical_names": [
+    "Yemen"
+   ],
+   "modern_location": "Red Sea coast of Yemen",
+   "type": "region",
+   "lat": 13.6,
+   "lon": 43.3,
+   "coord_confidence": "region",
+   "role": "Destination of boats from the Hijaz (and Syria) at the Qiran; breaks in the Azyab wind appear here in late winter.",
+   "spices": [],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "The break of the Azyab in Yemen and the Hijaz is from the 90th day, till when the sea is closed at the 100th day (end of Feb.).",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "abyssinia_coast",
+   "name": "Land of the Abyssinians",
+   "historical_names": [
+    "land of the Abyssinians"
+   ],
+   "modern_location": "African Red Sea coast (Eritrea)",
+   "type": "region",
+   "lat": 15.6,
+   "lon": 39.45,
+   "coord_confidence": "region",
+   "role": "Destination of boats from the Hijaz at the Qiran.",
+   "spices": [],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "and from Hijaz and Syria to Yemen and the land of the Abyssinians",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "al-Shihr",
+   "historical_names": [
+    "Shihr"
+   ],
+   "modern_location": "Ash-Shihr, Hadramawt, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.61,
+   "coord_confidence": "exact",
+   "role": "Destination of small boats from Aden at the Qiran.",
+   "spices": [],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "and from Aden to Shihr",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "kaffini",
+   "name": "Kaffini (Kalpeni)",
+   "historical_names": [
+    "Kaffini",
+    "Kalpini"
+   ],
+   "modern_location": "Kalpeni Island, Lakshadweep, India",
+   "type": "island",
+   "lat": 10.08,
+   "lon": 73.64,
+   "coord_confidence": "exact",
+   "role": "Laccadive island where the Pole Star is a little over 3 isba‘; a ship road runs south of it within sight of the island. Tibbetts identifies Kaffini as Kalpeni and the road as the Nine Degree Channel used by the African fleet from Malabar (p.460).",
+   "spices": [],
+   "pages": [
+    "p.92",
+    "p.460"
+   ],
+   "quote": {
+    "text": "We have said in the poem al-Dhahabiya which this author wrote, “In Kaffini is a road for ships.” There the Pole Star is a little more than 3 isba‘.",
+    "page": "p.92"
+   }
+  },
+  {
+   "key": "kaffini_channel",
+   "name": "Road south of Kaffini (Nine Degree Channel)",
+   "historical_names": [
+    "road which is south of Kaffini"
+   ],
+   "modern_location": "Nine Degree Channel, Lakshadweep Sea",
+   "type": "strait",
+   "lat": 9.5,
+   "lon": 73.3,
+   "coord_confidence": "approximate",
+   "role": "Ship passage south of Kalpeni, sailed within sight of the island; star pairs read 6 isba‘ there.",
+   "spices": [],
+   "pages": [
+    "p.92",
+    "p.460"
+   ],
+   "quote": {
+    "text": "These are 6°, on the road which is south of Kaffini, when you can see the island, so that in the island their height is a little more.",
+    "page": "p.92"
+   }
+  },
+  {
+   "key": "zanj",
+   "name": "Zanj (East African coast)",
+   "historical_names": [
+    "Zanj",
+    "al-Zanj"
+   ],
+   "modern_location": "Swahili coast, Kenya/Tanzania",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 39.6,
+   "coord_confidence": "region",
+   "role": "Southern-hemisphere coast where special star pairs are used for latitude; destination of the African fleet from Malabar (per Tibbetts).",
+   "spices": [],
+   "pages": [
+    "p.93",
+    "p.114"
+   ],
+   "quote": {
+    "text": "these are used on the equator and into the southern climates and “under the wind” as for example in Java and that neighbourhood and in Madagascar and Zanj.",
+    "page": "p.93"
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ra's al-Hadd",
+   "historical_names": [
+    "Ra's al-Hadd",
+    "Ra's al-Jumjuma"
+   ],
+   "modern_location": "Ras al-Hadd, Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "The key reference point for star-altitude values in this chapter (e.g. Farqad 7 isba‘, lower Murabba‘ 4, two middle Murabba‘ 5, Farqadan 8 at the culmination of al-Mikh).",
+   "spices": [],
+   "pages": [
+    "p.86",
+    "p.89",
+    "p.95",
+    "p.99",
+    "p.118"
+   ],
+   "quote": {
+    "text": "Then you can use the two middle Murabba‘s when they are at equal height. They show five isba‘ at Ra’s al-Hadd.",
+    "page": "p.95"
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu",
+   "historical_names": [
+    "al-Diu"
+   ],
+   "modern_location": "Diu, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "Reference landfall for latitude values (Farqad a little under 6 isba‘; Suhail readings).",
+   "spices": [],
+   "pages": [
+    "p.82",
+    "p.89"
+   ],
+   "quote": {
+    "text": "it is 7° at Ra’s al-Hadd or a little less and appears to be a little under 6° in the land of al-Diu and a little under 5° in Dahrawi",
+    "page": "p.89"
+   }
+  },
+  {
+   "key": "dahrawi",
+   "name": "Dahrawi (Dharavi Island)",
+   "historical_names": [
+    "Dahrawi"
+   ],
+   "modern_location": "Dharavi Island, north of Mumbai, India",
+   "type": "island",
+   "lat": 19.22,
+   "lon": 72.79,
+   "coord_confidence": "approximate",
+   "role": "Landfall near Bombay whose latitude value is 'well established'. Tibbetts identifies it as Dharavi island, seaward of Salsette (p.453).",
+   "spices": [],
+   "pages": [
+    "p.89",
+    "p.453"
+   ],
+   "quote": {
+    "text": "a little under 5° in Dahrawi and the latitude of landfall [in the latter place] is well established.",
+    "page": "p.89"
+   }
+  },
+  {
+   "key": "thana",
+   "name": "Tana (Thane)",
+   "historical_names": [
+    "Tana",
+    "Tana (Thane)"
+   ],
+   "modern_location": "Thane, Maharashtra, India",
+   "type": "port",
+   "lat": 19.2,
+   "lon": 72.97,
+   "coord_confidence": "approximate",
+   "role": "Reference point for Suhail altitude (2 isba‘). Tibbetts places it on the river behind Salsette and says Maha'im (Mahim) was its port (p.453).",
+   "spices": [],
+   "pages": [
+    "p.82",
+    "p.453"
+   ],
+   "quote": {
+    "text": "at Tana it is 2 isba‘",
+    "page": "p.82"
+   }
+  },
+  {
+   "key": "masira",
+   "name": "Masira Island",
+   "historical_names": [
+    "Masira"
+   ],
+   "modern_location": "Masirah Island, Oman",
+   "type": "island",
+   "lat": 20.42,
+   "lon": 58.8,
+   "coord_confidence": "exact",
+   "role": "Reference point for Suhail latitude readings, together with Diu.",
+   "spices": [],
+   "pages": [
+    "p.82"
+   ],
+   "quote": {
+    "text": "at Diu and Masira at the culmination of al-Butain",
+    "page": "p.82"
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [
+    "Guardafui"
+   ],
+   "modern_location": "Cape Guardafui, Puntland, Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Reference landfall for southern-star latitude readings (Suhail with al-Ma‘qal and al-Zalim; al-Hut and al-Far‘).",
+   "spices": [],
+   "pages": [
+    "p.95",
+    "p.112-113"
+   ],
+   "quote": {
+    "text": "It is thought that this also applies to ‘Abd al-Kuri and Guardafui, but this is not so.",
+    "page": "p.112"
+   }
+  },
+  {
+   "key": "murr_al_kabir",
+   "name": "al-Murr al-Kabir",
+   "historical_names": [
+    "al-Murr al-Kabir",
+    "Murucabir",
+    "Moro Cabir"
+   ],
+   "modern_location": "Somali coast between Bender Beila and Bender Agoa (exact feature uncertain), Somalia",
+   "type": "region",
+   "lat": 8.8,
+   "lon": 50.6,
+   "coord_confidence": "approximate",
+   "role": "Somali-coast landfall (Pole Star 3 isba‘) where Suhail with the lower Murabba‘ reads 8 isba‘ for heavily laden ships. Tibbetts's emended reading; he places it on the Somali coast below Hafun (p.425).",
+   "spices": [],
+   "pages": [
+    "p.94-95",
+    "p.425"
+   ],
+   "quote": {
+    "text": "they being at eight isba‘ when the Pole Star is at 3° in al-Murr al-Kabir for the heavily laden ships",
+    "page": "p.94"
+   }
+  },
+  {
+   "key": "mount_delly",
+   "name": "Hili (Mount Eli / Mount Delly)",
+   "historical_names": [
+    "Hili",
+    "Hili Ra's",
+    "Hili (Mount Eli / Mount Delly)"
+   ],
+   "modern_location": "Ezhimala (Mount Delly), Kannur district, Kerala, India",
+   "type": "cape",
+   "lat": 12.03,
+   "lon": 75.21,
+   "coord_confidence": "exact",
+   "role": "Malabar landmark; star combinations read 4½ isba‘ over Hili, the same as on Samha, Darza and Socotra in the Kaws wind. Tibbetts identifies it as Mount Delly, 'a most important cape and landmark on the Malabar coast' (p.457).",
+   "spices": [],
+   "pages": [
+    "p.112",
+    "p.457"
+   ],
+   "quote": {
+    "text": "together over Hili and they are 4½ isba‘ for anyone who travels to Hili or its neighbourhood, or for he who falls in the Kaws wind upon Samha and Darza and Soqotra and that neighbourhood.",
+    "page": "p.112"
+   }
+  },
+  {
+   "key": "samha_darza",
+   "name": "Samha and Darza (The Brothers)",
+   "historical_names": [
+    "Samha",
+    "Darza"
+   ],
+   "modern_location": "Samhah and Darsah islands, Socotra archipelago, Yemen",
+   "type": "island",
+   "lat": 12.15,
+   "lon": 53.15,
+   "coord_confidence": "approximate",
+   "role": "Islands west of Socotra where ships arrive in the Kaws (SW) wind; on the same 4½ isba‘ latitude as Hili.",
+   "spices": [],
+   "pages": [
+    "p.112",
+    "p.444"
+   ],
+   "quote": {
+    "text": "for he who falls in the Kaws wind upon Samha and Darza and Soqotra and that neighbourhood.",
+    "page": "p.112"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Socotra",
+   "historical_names": [
+    "Soqotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "region",
+   "role": "Landfall reached in the Kaws (SW) wind, on the same 4½ isba‘ latitude as Hili. Ibn Majid denies that this reading also holds at ‘Abd al-Kuri and Guardafui.",
+   "spices": [],
+   "pages": [
+    "p.112"
+   ],
+   "quote": {
+    "text": "for he who falls in the Kaws wind upon Samha and Darza and Soqotra and that neighbourhood.",
+    "page": "p.112"
+   }
+  },
+  {
+   "key": "al_ahqaf",
+   "name": "al-Ahqaf coast",
+   "historical_names": [
+    "al-Ahqaf"
+   ],
+   "modern_location": "South Arabian coast from Masirah to Ras Fartak, Oman/Yemen",
+   "type": "region",
+   "lat": 17.8,
+   "lon": 55.8,
+   "coord_confidence": "region",
+   "role": "Coast where measurements with the two Zalims are used at the start and end of the Kaws wind. Tibbetts defines it as the coast from Masira to Fartak (p.439).",
+   "spices": [],
+   "pages": [
+    "p.109",
+    "p.112",
+    "p.439"
+   ],
+   "quote": {
+    "text": "they are both used at the end of the night in the beginning of the Kaws in al-Ahqaf, but the man who sails with the Damani wind uses them at the beginning of the night",
+    "page": "p.112"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [
+    "Java"
+   ],
+   "modern_location": "Java, Indonesia",
+   "type": "island",
+   "lat": -7.3,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Named as a region 'under the wind' (south of the equator) where al-Qa'id with al-‘Aiyuq is used for latitude.",
+   "spices": [],
+   "pages": [
+    "p.93"
+   ],
+   "quote": {
+    "text": "“under the wind” as for example in Java and that neighbourhood and in Madagascar and Zanj.",
+    "page": "p.93"
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [
+    "Madagascar"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Southern-hemisphere region where particular star pairs are used for latitude.",
+   "spices": [],
+   "pages": [
+    "p.93"
+   ],
+   "quote": {
+    "text": "“under the wind” as for example in Java and that neighbourhood and in Madagascar and Zanj.",
+    "page": "p.93"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch04_babmandab_munaibar",
+   "name": "Bab al-Mandab across the Gulf of Berbera to Munaibar (Malabar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "out through the Gulf of Berbera (Gulf of Aden) into the 'Great Sea', then across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Damani season: prow on the two Eagles at the beginning of the night at the start of the season, on al-Dhira‘an at the end of the night at the end of the season (Tibbetts elsewhere dates the Damani mid-August to end of September, p.133)",
+   "duration": "",
+   "method": "Course between E by N (rhumb of Thurayya) and ENE (rhumb of Simak). Steering stars: the two Eagles (Vega, Altair) early in the night, al-Dhira‘an (Pollux, Procyon) late in the night. The luff (jawsh) is on the starboard side and pulls the ship E by N. Ibn Majid sets the course on Thurayya (E by N) to counteract waves that would throw the ship onto the coast. Tibbetts: the general direction in the Gulf of Aden is E by N tending to ENE and needs constant correction.",
+   "period_label": "late 15th c. (Ibn Majid's practice)",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ibn Majid explains a verse of his own poem as sailing directions for ships leaving the Red Sea at Bab al-Mandab for India. Through the Gulf of Berbera the course is held between E by N and ENE, steering by the Eagles at dusk and al-Dhira‘an before dawn in the Damani season. The same instructions cover Gujarat, Qalhat, Zafar, Makran and Hormuz (separate routes below).",
+   "evidence": "explicit",
+   "pages": [
+    "p.89-90"
+   ],
+   "quotes": [
+    {
+     "text": "when one sets out across the Gulf of Berbera from Bab al-Mandab coming into the Great Sea and wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz, then one must set the prow of the ship",
+     "page": "p.90"
+    },
+    {
+     "text": "meaning between the two Eagles and the Dhira‘an which is a course between E by N and ENE",
+     "page": "p.90"
+    },
+    {
+     "text": "But we have said “I will set my course on Thurayya (E by N)”, because this counteracts the action of the waves so that they do not throw it upon the coast",
+     "page": "p.90"
+    },
+    {
+     "text": "The general direction sailed in the Gulf of Aden would be E by N with a tendency to ENE, which needs constantly correcting.",
+     "page": "p.89"
+    }
+   ]
+  },
+  {
+   "key": "ch04_babmandab_gujarat",
+   "name": "Bab al-Mandab across the Gulf of Berbera to Gujarat",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": "out of the Gulf of Berbera, then across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Damani season (beginning of the night at the start of the season, end of the night at its end)",
+   "duration": "",
+   "method": "Same Gulf of Berbera course: between E by N (Thurayya) and ENE (Simak), steering on the Eagles early in the night and al-Dhira‘an late in the night.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Gujarat is one of the destinations Ibn Majid names for ships leaving Bab al-Mandab, using the same star-steered course through the Gulf of Berbera.",
+   "evidence": "explicit",
+   "pages": [
+    "p.90"
+   ],
+   "quotes": [
+    {
+     "text": "when one sets out across the Gulf of Berbera from Bab al-Mandab coming into the Great Sea and wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz, then one must set the prow of the ship",
+     "page": "p.90"
+    },
+    {
+     "text": "and at the end of the night at the end of the Damani season the prow aims towards al-Dhira‘an and the mast appears between the two Eagles",
+     "page": "p.90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_babmandab_qalhat",
+   "name": "Bab al-Mandab across the Gulf of Berbera to Qalhat",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "qalhat"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "qalhat",
+     "mode": "sea_open",
+     "note": "out of the Gulf of Berbera, then north-east past the South Arabian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Damani season",
+   "duration": "",
+   "method": "Gulf of Berbera course between E by N and ENE by the Eagles and al-Dhira‘an. The text gives nothing beyond the Gulf.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Qalhat in Oman is listed among the destinations reached by the Damani-season course out of Bab al-Mandab.",
+   "evidence": "explicit",
+   "pages": [
+    "p.90"
+   ],
+   "quotes": [
+    {
+     "text": "wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz",
+     "page": "p.90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_babmandab_zafar",
+   "name": "Bab al-Mandab across the Gulf of Berbera to Zafar (Dhofar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "zafar"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "zafar",
+     "mode": "sea_open",
+     "note": "through the Gulf of Berbera, keeping off the Arabian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Damani season",
+   "duration": "",
+   "method": "Course between E by N and ENE. The ship is held up to E by N (Thurayya) so that the waves do not throw it onto the coast.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Zafar is one of the destinations of the course out of Bab al-Mandab. Ibn Majid's warning about waves throwing the ship 'upon the coast' applies to this run along South Arabia.",
+   "evidence": "explicit",
+   "pages": [
+    "p.90"
+   ],
+   "quotes": [
+    {
+     "text": "wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz",
+     "page": "p.90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_babmandab_makran",
+   "name": "Bab al-Mandab across the Gulf of Berbera to Makran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "makran"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "makran",
+     "mode": "sea_open",
+     "note": "out of the Gulf of Berbera, then across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Damani season",
+   "duration": "",
+   "method": "Gulf of Berbera course between E by N and ENE, steered by the Eagles and al-Dhira‘an.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The Makran coast is listed as a destination of the Damani-season course from Bab al-Mandab.",
+   "evidence": "explicit",
+   "pages": [
+    "p.90"
+   ],
+   "quotes": [
+    {
+     "text": "wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz",
+     "page": "p.90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_babmandab_hormuz",
+   "name": "Bab al-Mandab across the Gulf of Berbera to Hormuz",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "hormuz",
+     "mode": "sea_open",
+     "note": "out of the Gulf of Berbera, round Oman into the Gulf of Oman"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Damani season",
+   "duration": "",
+   "method": "Gulf of Berbera course between E by N and ENE, steered by the Eagles and al-Dhira‘an.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Hormuz is the farthest of the destinations Ibn Majid names for the Damani-season course out of the Red Sea.",
+   "evidence": "explicit",
+   "pages": [
+    "p.90"
+   ],
+   "quotes": [
+    {
+     "text": "wishing to go to Munaibar or Gujerat, Qalhat, Zafar, Makran or Hormuz",
+     "page": "p.90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_fartak_aden",
+   "name": "Fartak to Aden (east-west landfall run)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "fartak",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "fartak",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": "almost due east-west along the South Arabian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Landfall by latitude on a near east-west course. Ibn Majid insists the Pole Star bāshī correction be applied exactly (e.g. about ½ isba‘ at al-Nathra), rejecting the pilots' tolerance of a ¼ isba‘ error on such routes.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Fartak-Aden is Ibn Majid's example of a route where landfalls depend on very fine latitude differences. On it, ignoring fractions of the Pole Star's bāshī is 'a disgrace'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.93"
+   ],
+   "quotes": [
+    {
+     "text": "But this is a disgrace especially when making landfalls on routes which are almost due east and west such as those from Fartak to Aden or from Karri (i.e. Jask) to Sind and similar routes.",
+     "page": "p.93"
+    }
+   ]
+  },
+  {
+   "key": "ch04_jask_sind",
+   "name": "Karri (Jask) to Sind (east-west landfall run)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jask",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "jask",
+     "to": "sind",
+     "mode": "sea_coastal",
+     "note": "almost due east along the Makran coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Latitude landfall on a near east-west course, needing exact bāshī corrections to the Pole Star altitude.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The second of Ibn Majid's two examples of near east-west routes where landfalls need exact Pole Star corrections. The text glosses Karri as Jask.",
+   "evidence": "explicit",
+   "pages": [
+    "p.93"
+   ],
+   "quotes": [
+    {
+     "text": "But this is a disgrace especially when making landfalls on routes which are almost due east and west such as those from Fartak to Aden or from Karri (i.e. Jask) to Sind and similar routes.",
+     "page": "p.93"
+    }
+   ]
+  },
+  {
+   "key": "ch04_tihama_berbera_qiran",
+   "name": "Tihama of Yemen to the land of Berbera at the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "tihama_yemen",
+    "bab_el_mandeb",
+    "berbera"
+   ],
+   "legs": [
+    {
+     "from": "tihama_yemen",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Yemeni Red Sea coast"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berbera",
+     "mode": "sea_coastal",
+     "note": "across to the Somali coast of the Gulf of Aden"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Tihama small-boat sailors"
+   ],
+   "vessels": [
+    "small boats"
+   ],
+   "seasonality": "At the 'Qiran', when Vega and Altair stand together overhead at dawn: the spring Tirmah after the Arab/Indian New Year, when the Azyab breaks in Yemen (90th-100th day, end of February)",
+   "duration": "",
+   "method": "Seasonal departure timed by a star sign (the Qiran of the two Eagles at the zenith at dawn)",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "When the two Eagles meet overhead at dawn (the 'Qiran'), the small boats of the Yemeni Tihama sail for the Berbera coast. This is one of a group of short-haul departures timed to the late-winter break in the north-east (Azyab) wind.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "When the small boats in the Tihamah see it they set out for the land of Berbera and from Hijaz and Syria to Yemen and the land of the Abyssinians and from Aden to Shihr.",
+     "page": "p.110"
+    },
+    {
+     "text": "The break of the Azyab in Yemen and the Hijaz is from the 90th day, till when the sea is closed at the 100th day (end of Feb.).",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch04_hijaz_yemen_qiran",
+   "name": "Hijaz (and Syria) to Yemen at the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hijaz",
+    "yemen"
+   ],
+   "legs": [
+    {
+     "from": "hijaz",
+     "to": "yemen",
+     "mode": "sea_coastal",
+     "note": "south down the Red Sea. The text also names Syria as an origin but gives no route from it"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small boats"
+   ],
+   "seasonality": "At the Qiran of Vega and Altair (break of the Azyab, c. 90th-100th day, end of February)",
+   "duration": "",
+   "method": "Seasonal departure timed by the Qiran star sign",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "At the Qiran, boats leave the Hijaz (and, the text adds, Syria) for Yemen. The sailing comes in the gap before 'the sea is closed' at the 100th day.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "When the small boats in the Tihamah see it they set out for the land of Berbera and from Hijaz and Syria to Yemen and the land of the Abyssinians and from Aden to Shihr.",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch04_hijaz_abyssinia_qiran",
+   "name": "Hijaz to the land of the Abyssinians at the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hijaz",
+    "abyssinia_coast"
+   ],
+   "legs": [
+    {
+     "from": "hijaz",
+     "to": "abyssinia_coast",
+     "mode": "sea_open",
+     "note": "across the Red Sea to the African shore"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small boats"
+   ],
+   "seasonality": "At the Qiran of Vega and Altair (break of the Azyab, end of February)",
+   "duration": "",
+   "method": "Seasonal departure timed by the Qiran star sign",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Another of the Qiran departures: from the Hijaz across to the Abyssinian coast of the Red Sea.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "and from Hijaz and Syria to Yemen and the land of the Abyssinians",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch04_aden_shihr_qiran",
+   "name": "Aden to Shihr at the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "shihr"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": "east along the South Arabian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small boats"
+   ],
+   "seasonality": "At the Qiran of Vega and Altair (break of the Azyab, end of February)",
+   "duration": "",
+   "method": "Seasonal coastal run timed by the Qiran star sign",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Small boats from Aden sail east to al-Shihr in Hadramawt at the Qiran.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "and the land of the Abyssinians and from Aden to Shihr.",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch04_yemen_hormuz_qiran",
+   "name": "Yemen to Hormuz by light boats at the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "hormuz",
+     "mode": "sea_open",
+     "note": "origin implied (the Yemeni/Red Sea ports of the passage); Aden used as representative"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small and light boats"
+   ],
+   "seasonality": "At the Qiran of Vega and Altair (late February)",
+   "duration": "",
+   "method": "Seasonal departure timed by the Qiran star sign",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Some small, light boats also sail at the Qiran to India and Hormuz. The port of departure is implied by context (Yemen and the Red Sea), not named.",
+   "evidence": "implied",
+   "pages": [
+    "p.110-111"
+   ],
+   "quotes": [
+    {
+     "text": "Some of the small and light boats travel with this Qiran to India and Hormuz",
+     "page": "p.110-111"
+    }
+   ]
+  },
+  {
+   "key": "ch04_yemen_gujarat_qiran",
+   "name": "Yemen to Gujarat by light boats at the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": "origin implied; Aden used as representative Yemeni port"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small and light boats"
+   ],
+   "seasonality": "At the Qiran of Vega and Altair (late February). Chosen over Malabar because Gujarat's rains are lighter",
+   "duration": "",
+   "method": "Seasonal departure timed by the Qiran star sign. The destination is chosen for its weather",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Boats sailing to India at the Qiran go to Gujarat (and Konkan) because these coasts have less rain than Malabar at that time of year.",
+   "evidence": "implied",
+   "pages": [
+    "p.111"
+   ],
+   "quotes": [
+    {
+     "text": "those bound for Gujerat and Konkan travel with this Qiran because the rains there are less than those of Mulaibar.",
+     "page": "p.111"
+    }
+   ]
+  },
+  {
+   "key": "ch04_yemen_konkan_qiran",
+   "name": "Yemen to Konkan by light boats at the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "konkan"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "konkan",
+     "mode": "sea_open",
+     "note": "origin implied; Aden used as representative Yemeni port"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small and light boats"
+   ],
+   "seasonality": "At the Qiran of Vega and Altair (late February). Konkan has lighter rains than Malabar",
+   "duration": "",
+   "method": "Seasonal departure timed by the Qiran star sign",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The Konkan coast, like Gujarat, is a Qiran-season destination because it is drier than Malabar.",
+   "evidence": "implied",
+   "pages": [
+    "p.111"
+   ],
+   "quotes": [
+    {
+     "text": "those bound for Gujerat and Konkan travel with this Qiran because the rains there are less than those of Mulaibar.",
+     "page": "p.111"
+    }
+   ]
+  },
+  {
+   "key": "ch04_malabar_kaffini_africa",
+   "name": "Malabar to Africa by the road south of Kaffini (Kalpeni)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "kaffini_channel",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "kaffini_channel",
+     "mode": "sea_open",
+     "note": "west through the Laccadives, keeping Kaffini (Kalpeni) in sight to the north"
+    },
+    {
+     "from": "kaffini_channel",
+     "to": "zanj",
+     "mode": "sea_open",
+     "note": "onward to the African coast (Tibbetts's statement, p.460)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "the 'African fleet' (Tibbetts)"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Pole Star a little over 3 isba‘ at Kaffini. On the road south of the island, within sight of it, al-Zil‘ with al-Ramih (Arcturus) read 6 isba‘, a little more on the island itself. al-Sharatan with the sixth of the Plough and al-Zil‘ with al-Qa'id are also given for Kaffini.",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Ibn Majid quotes his own line 'In Kaffini is a road for ships' and gives star altitudes for the passage south of the island. Tibbetts identifies Kaffini as Kalpeni and the road as the Nine Degree Channel, 'through which the African fleet went from Malabar'. The African end comes from Tibbetts's commentary, not from this chapter.",
+   "evidence": "implied",
+   "pages": [
+    "p.92",
+    "p.460"
+   ],
+   "quotes": [
+    {
+     "text": "We have said in the poem al-Dhahabiya which this author wrote, “In Kaffini is a road for ships.” There the Pole Star is a little more than 3 isba‘.",
+     "page": "p.92"
+    },
+    {
+     "text": "These are 6°, on the road which is south of Kaffini, when you can see the island",
+     "page": "p.92"
+    },
+    {
+     "text": "The latter is most important for south of this ran the channel (Nine degree channel) through which the African fleet went from Malabar.",
+     "page": "p.460"
+    }
+   ]
+  }
+ ]
+}

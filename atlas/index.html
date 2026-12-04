@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spice Routes Atlas — routes book by book, chapter by chapter</title>
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="sidebar">
+  <header class="brand">
+    <h1>Spice Routes Atlas</h1>
+    <p>The trade routes discussed in each book, mapped chapter by chapter.</p>
+  </header>
+  <div id="panel"></div>
+</aside>
+
+<main id="mapwrap">
+  <div id="map"></div>
+
+  <div id="chapterbar" hidden>
+    <button id="prevch" aria-label="Previous chapter">&#8249;</button>
+    <div id="chapterbar-text"></div>
+    <button id="nextch" aria-label="Next chapter">&#8250;</button>
+  </div>
+
+  <div id="spicepanel" hidden></div>
+
+  <div id="legend">
+    <div class="lg-title">Routes</div>
+    <div class="lg-row"><svg width="34" height="12"><line x1="3" y1="6" x2="31" y2="6" class="lg glow"/><line x1="3" y1="6" x2="31" y2="6" class="lg spice"/></svg>Spice route</div>
+    <div class="lg-row"><svg width="34" height="8"><line x1="1" y1="4" x2="33" y2="4" class="lg ctx"/></svg>Other trade</div>
+    <div class="lg-title lg-gap">How goods moved</div>
+    <div class="lg-row"><svg width="34" height="8"><line x1="1" y1="4" x2="33" y2="4" class="lg sea_coastal"/></svg>Coastal sailing</div>
+    <div class="lg-row"><svg width="34" height="8"><line x1="1" y1="4" x2="33" y2="4" class="lg sea_open"/></svg>Open-sea crossing</div>
+    <div class="lg-row"><svg width="34" height="8"><line x1="1" y1="4" x2="33" y2="4" class="lg land"/></svg>Overland / caravan</div>
+    <div class="lg-row"><svg width="34" height="8"><line x1="1" y1="4" x2="33" y2="4" class="lg river"/></svg>River</div>
+    <div class="lg-row"><svg width="34" height="8"><line x1="1" y1="4" x2="33" y2="4" class="lg unknown"/></svg>Not specified</div>
+    <div class="lg-title lg-gap">Places</div>
+    <div class="lg-row"><span class="dot production_region"></span>Where spices grow</div>
+    <div class="lg-row"><span class="dot port"></span>Port / market</div>
+    <div class="lg-row"><span class="dot inland_city"></span>Inland city</div>
+    <div class="lg-row"><span class="dot strait"></span>Strait / cape</div>
+  </div>
+
+  <aside id="detail" hidden>
+    <button id="detail-close" aria-label="Close details">&times;</button>
+    <div id="detail-body"></div>
+  </aside>
+
+  <div id="timeline" hidden></div>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

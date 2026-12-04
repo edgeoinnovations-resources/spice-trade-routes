@@ -1,0 +1,5946 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 11,
+  "label": "Eleventh Fā'ida",
+  "title": "Monsoons and connected matters: the sailing seasons of the Indian Ocean",
+  "pdf_pages": [
+   255,
+   272
+  ],
+  "printed_pages": "225-242",
+  "summary": "Ibn Majid's sailing calendar for the whole Indian Ocean, dated by days of the Nayruz year, which Tibbetts converts to Gregorian dates (day 40 = 1 Jan, day 100 = 2 Mar, day 340 = 28 Oct). It sets the opening and closing dates for each run: Yemen, Jidda and Aden to India, Hormuz and Qalhat in the Kaws (SW monsoon); the Atwah coast of Oman to Malabar, Konkan, Gujarat and Sind; the return from Hormuz, Gujarat and Malabar to Yemen and Jidda in the Saba (NE monsoon); the tricky seasons for Soqotra, al-Shihr, Hairij, Fartak and Zafar; the Bay of Bengal, Malacca, Champa and China; and runs to the Zanj coast and Madagascar. It links Malacca with the Calicut fleet and with ships from Hormuz and Mecca, and adds Ibn Majid's own voyages to Jidda, including one under the Mamluk sultan Qaitbay (c. 1471), and the earlier seasons of the Karimi merchants' time. It ends with danger spots for landfalls (Jamis Fila, Fashash, Arakan, Soqotra, Ra’s al-Hadd) and a seasonal poem.",
+  "period_label": "c. 1490, with recollections of the Karimi era (before c. 1454)",
+  "period_start": 1300,
+  "period_end": 1500
+ },
+ "places": [
+  {
+   "key": "jeddah",
+   "name": "Jidda",
+   "historical_names": [
+    "Jidda"
+   ],
+   "modern_location": "Jeddah, Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Red Sea port for Mecca; season for India opens with the Dabur wind; the goal of Ibn Majid's late-season voyages, where the Turkish (Mamluk) authorities took tithes.",
+   "spices": [],
+   "pages": [
+    "p.225",
+    "p.228-233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab",
+   "historical_names": [
+    "al-Bab",
+    "Bab al-Mandam",
+    "Bab al-Mandab"
+   ],
+   "modern_location": "Strait of Bab-el-Mandeb",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Al-Bab: departure point for India and Hormuz; a ship one zam inside the Bab with a south wind will not get out.",
+   "spices": [],
+   "pages": [
+    "p.225-226",
+    "p.232",
+    "p.240"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Aden"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Departure port for India (from 22 May only for Gujarat), Soqotra and the Zanj coast; refuge of ships driven back by the Kaws.",
+   "spices": [],
+   "pages": [
+    "p.226",
+    "p.229",
+    "p.234",
+    "p.237-238"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hudaida",
+   "name": "al-Hudaida",
+   "historical_names": [
+    "al-Hudaida",
+    "Hudaida"
+   ],
+   "modern_location": "Al Hudaydah, Yemen",
+   "type": "port",
+   "lat": 14.8,
+   "lon": 42.95,
+   "coord_confidence": "exact",
+   "role": "Yemeni port of departure and a monsoon mooring in July-August.",
+   "spices": [],
+   "pages": [
+    "p.226-227"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mocha",
+   "name": "Mocha",
+   "historical_names": [
+    "Mukha"
+   ],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 13.32,
+   "lon": 43.25,
+   "coord_confidence": "exact",
+   "role": "Mooring here gets a ship nowhere when bound for India.",
+   "spices": [],
+   "pages": [
+    "p.226"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "al-Shihr",
+   "historical_names": [
+    "al-Shihr",
+    "Shihr"
+   ],
+   "modern_location": "Ash Shihr, Hadramawt, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.6,
+   "coord_confidence": "exact",
+   "role": "Key port beyond the Azyab, under the Kaws; ships held there by the Azyab wait four months; seasons for Soqotra and Zanj.",
+   "spices": [],
+   "pages": [
+    "p.226-230",
+    "p.234",
+    "p.240"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "fartak",
+   "name": "Fartak",
+   "historical_names": [
+    "Fartak"
+   ],
+   "modern_location": "Ras Fartak, Mahra, Yemen",
+   "type": "cape",
+   "lat": 15.6,
+   "lon": 52.23,
+   "coord_confidence": "exact",
+   "role": "'A place where ships go both ways'; the boundary between Ahl Kathir/Ahl Zafar and Ba Dujanah/Sultans of al-Shihr; closed six months, open six.",
+   "spices": [],
+   "pages": [
+    "p.226-230"
+   ],
+   "quote": {
+    "text": "Now Fartak is a place where ships go both ways; if you pass it by on the 320th day (8th Oct) then you will reach Hormuz, Qalhat and India",
+    "page": "p.226"
+   }
+  },
+  {
+   "key": "hairij",
+   "name": "Hairij",
+   "historical_names": [
+    "Hairij"
+   ],
+   "modern_location": "west side of the Wadi Masila mouth, Yemen (Tibbetts after Serjeant)",
+   "type": "port",
+   "lat": 15.18,
+   "lon": 51.15,
+   "coord_confidence": "approximate",
+   "role": "Port near Soqotra (Tibbetts: west side of the Wadi Masila mouth) reached by the Azyab around 7 Nov.",
+   "spices": [],
+   "pages": [
+    "p.229-230"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zafar",
+   "name": "Zafar (Dhofar)",
+   "historical_names": [
+    "Zafar"
+   ],
+   "modern_location": "Dhofar (al-Balid, Salalah), Oman",
+   "type": "port",
+   "lat": 17.0,
+   "lon": 54.1,
+   "coord_confidence": "approximate",
+   "role": "Its winds are the Kaws all year except 40 days (12 Dec-21 Jan); 'the source of the Kaws'; ships may go twice a year to India.",
+   "spices": [],
+   "pages": [
+    "p.226-227",
+    "p.229-230",
+    "p.234",
+    "p.237",
+    "p.241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Soqotra",
+   "historical_names": [
+    "Soqotra",
+    "Sogotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "exact",
+   "role": "Pivot of the western Arabian Sea routes: elaborate seasons to and from it, with warnings about its currents and the zuhun north of it.",
+   "spices": [],
+   "pages": [
+    "p.229-230",
+    "p.236-238"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "qalhat",
+   "name": "Qalhat",
+   "historical_names": [
+    "Qalhat"
+   ],
+   "modern_location": "Qalhat, Oman",
+   "type": "port",
+   "lat": 22.7,
+   "lon": 59.37,
+   "coord_confidence": "exact",
+   "role": "Omani port: run to Makran several times a year and to Gujarat year round; landfall to be made by the 130th day.",
+   "spices": [],
+   "pages": [
+    "p.225",
+    "p.227",
+    "p.236-237",
+    "p.240"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Maskat",
+   "historical_names": [
+    "Maskat",
+    "Masqat"
+   ],
+   "modern_location": "Muscat, Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "With Qalhat, the departure for Makran and Gujarat.",
+   "spices": [],
+   "pages": [
+    "p.227",
+    "p.236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ra’s al-Hadd",
+   "historical_names": [
+    "Ra’s al-Hadd",
+    "Ra’s al-Jumjuma",
+    "al-Hadd",
+    "al-Atwah coast"
+   ],
+   "modern_location": "Ras al-Hadd, Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "The Atwah coast: departure for India and Sind; a dangerous landfall from India in the 'days of the Banat'.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.233",
+    "p.236-237",
+    "p.240"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz (Jurun)",
+   "historical_names": [
+    "Hormuz",
+    "Jurun",
+    "Jurun Hormuz"
+   ],
+   "modern_location": "Hormuz Island, Iran",
+   "type": "emporium",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Departure for Yemen, the Hijaz, Sind, Konkan and Zanj; its ships meet the Chinese and Champa traffic at Malacca.",
+   "spices": [],
+   "pages": [
+    "p.225",
+    "p.228-229",
+    "p.232-234",
+    "p.241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [
+    "Gujerat"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 21.6,
+   "lon": 72.2,
+   "coord_confidence": "region",
+   "role": "Departure for Arabia from 18 Oct and for Bengal and the east from 11 April; reachable from Oman year round.",
+   "spices": [],
+   "pages": [
+    "p.226-227",
+    "p.228",
+    "p.230-231",
+    "p.234",
+    "p.237"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "konkan",
+   "name": "Konkan",
+   "historical_names": [
+    "Konkan"
+   ],
+   "modern_location": "Konkan coast, Maharashtra/Goa, India",
+   "type": "region",
+   "lat": 17.0,
+   "lon": 73.3,
+   "coord_confidence": "region",
+   "role": "Departure for Arabia from 18 Oct; small ships can run to Kanbaya even when the sea is closed.",
+   "spices": [],
+   "pages": [
+    "p.226",
+    "p.228",
+    "p.230-231",
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar coast",
+   "historical_names": [
+    "Mulaibar",
+    "Munaibar"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Mulaibar: its heavy rains delay departures for Arabia; the best day for Mecca is the 100th (2 Mar).",
+   "spices": [],
+   "pages": [
+    "p.226",
+    "p.228",
+    "p.230-231",
+    "p.233-234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [
+    "Kalikit"
+   ],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "emporium",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Kalikit: the fleet for Calicut leaves Malacca before the Champa ships arrive; from Calicut one can sail to Gujarat; Sidqa Chelebi's voyage started here.",
+   "spices": [],
+   "pages": [
+    "p.231-233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "India (west coast, unspecified)",
+   "historical_names": [
+    "India",
+    "al-Hind"
+   ],
+   "modern_location": "west coast of India (generic 'India' of the text)",
+   "type": "region",
+   "lat": 15.5,
+   "lon": 73.8,
+   "coord_confidence": "region",
+   "role": "Generic 'India' of the text.",
+   "spices": [],
+   "pages": [
+    "p.225-238"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sind",
+   "name": "Sind",
+   "historical_names": [
+    "Sind"
+   ],
+   "modern_location": "Sindh / Indus delta, Pakistan",
+   "type": "region",
+   "lat": 24.6,
+   "lon": 67.4,
+   "coord_confidence": "region",
+   "role": "Entered from Malabar via Soqotra/Masira and the Makran coast, from Yemen and from Hormuz; shallow bay.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "makran",
+   "name": "Makran",
+   "historical_names": [
+    "Makran",
+    "Mekran"
+   ],
+   "modern_location": "Makran coast, Pakistan/Iran",
+   "type": "region",
+   "lat": 25.3,
+   "lon": 62.0,
+   "coord_confidence": "region",
+   "role": "Mekran: reached from Qalhat and Maskat several times a year; ships overshooting Ra’s al-Hadd end up there.",
+   "spices": [],
+   "pages": [
+    "p.227",
+    "p.231",
+    "p.236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal",
+   "historical_names": [
+    "Bengal",
+    "Banjala",
+    "the two Bengals"
+   ],
+   "modern_location": "Bengal (West Bengal and Bangladesh)",
+   "type": "region",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "region",
+   "role": "Season for leaving Bengal 1-31 Jan; for reaching it from Gujarat and Malabar April-October.",
+   "spices": [],
+   "pages": [
+    "p.232-234",
+    "p.235",
+    "p.238"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Silan",
+    "Sirandib"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Ceylon: reachable from Bengal until the 70th-80th day.",
+   "spices": [],
+   "pages": [
+    "p.233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "maldives",
+   "name": "Maldives (al-Dib)",
+   "historical_names": [
+    "al-Dib",
+    "Dibajat"
+   ],
+   "modern_location": "Maldives",
+   "type": "island",
+   "lat": 4.17,
+   "lon": 73.51,
+   "coord_confidence": "region",
+   "role": "Al-Dib: voyages start when the Bishkali rains cease; island-hopping possible in bad weather 'from island to island'.",
+   "spices": [],
+   "pages": [
+    "p.233-234",
+    "p.241"
+   ],
+   "quote": {
+    "text": "the voyage among the Maldives need not be interrupted if there is a strong south wind and a lot of rain, for you can go from island to island",
+    "page": "p.234"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malacca",
+    "Mal‘aqa",
+    "Mala‘qa"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Hub where ships from Champa and China meet ships from Hormuz and Mecca, after the fleet for Calicut has left.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.233-235",
+    "p.242"
+   ],
+   "quote": {
+    "text": "They meet the ships coming from Hormuz and Mecca in Malacca and the latest ships reach Malacca [from Sanf] on the 120th (22nd March).",
+    "page": "p.233"
+   }
+  },
+  {
+   "key": "champa",
+   "name": "Champa (Sanf)",
+   "historical_names": [
+    "Sanf",
+    "al-Sif",
+    "al-Sinf"
+   ],
+   "modern_location": "central Vietnam",
+   "type": "region",
+   "lat": 15.88,
+   "lon": 108.33,
+   "coord_confidence": "region",
+   "role": "Sanf: ships sail from Champa and China to Malacca, Java, Sumatra and Palembang in the Tirma (first 100 days of the year).",
+   "spices": [],
+   "pages": [
+    "p.233",
+    "p.242"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "china_coast",
+   "name": "China",
+   "historical_names": [
+    "al-Sin",
+    "China"
+   ],
+   "modern_location": "South China coast",
+   "type": "region",
+   "lat": 23.1,
+   "lon": 113.3,
+   "coord_confidence": "region",
+   "role": "With Champa, origin of the spring sailing to Malacca and Java.",
+   "spices": [],
+   "pages": [
+    "p.233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palembang",
+   "name": "Palembang",
+   "historical_names": [
+    "Palibang"
+   ],
+   "modern_location": "South Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "exact",
+   "role": "Palibang, a destination of the Champa and China ships.",
+   "spices": [],
+   "pages": [
+    "p.233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java (Jawa)",
+   "historical_names": [
+    "Jawa",
+    "Jawa"
+   ],
+   "modern_location": "Java, Indonesia",
+   "type": "island",
+   "lat": -7.0,
+   "lon": 110.4,
+   "coord_confidence": "region",
+   "role": "Departure for Malacca and Sumatra; Sunda bari and Lasem for the African coast.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.233-235",
+    "p.242"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [
+    "Shumatra",
+    "Sumatra"
+   ],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "island",
+   "lat": 0.0,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "Ships sail from it to Bengal Feb-April; its ocean side to Africa from 21 Jan.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.233-234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tenasserim",
+   "name": "Tanasari (Tenasserim)",
+   "historical_names": [
+    "Tanasari",
+    "al-Tanasari"
+   ],
+   "modern_location": "Tenasserim (Tanintharyi), Myanmar",
+   "type": "port",
+   "lat": 12.08,
+   "lon": 98.98,
+   "coord_confidence": "approximate",
+   "role": "Tenasserim: sails to Bengal Feb-April; a destination from Diu and Dilwara.",
+   "spices": [],
+   "pages": [
+    "p.233-234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pegu",
+   "name": "Pegu",
+   "historical_names": [
+    "Pegu"
+   ],
+   "modern_location": "Bago, Myanmar",
+   "type": "port",
+   "lat": 17.33,
+   "lon": 96.48,
+   "coord_confidence": "exact",
+   "role": "Ships leave it westwards on the Bengal dates; destination from Diu.",
+   "spices": [],
+   "pages": [
+    "p.233-234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ayutthaya",
+   "name": "Siam",
+   "historical_names": [
+    "Siam"
+   ],
+   "modern_location": "Ayutthaya, Thailand",
+   "type": "region",
+   "lat": 14.36,
+   "lon": 100.57,
+   "coord_confidence": "region",
+   "role": "Siam: like Pegu and Malacca for westward sailing; a destination from Diu.",
+   "spices": [],
+   "pages": [
+    "p.233-234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "martaban",
+   "name": "Martaban",
+   "historical_names": [
+    "Martaban"
+   ],
+   "modern_location": "Mottama, Myanmar",
+   "type": "port",
+   "lat": 16.53,
+   "lon": 97.62,
+   "coord_confidence": "exact",
+   "role": "Destination from Diu and Dilwara.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu",
+   "historical_names": [
+    "Diu",
+    "Dib"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "With Dilwara, departure for Bengal, Siam, Pegu, Tenasserim, Martaban and Malacca.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dilwara",
+   "name": "Dilwara",
+   "historical_names": [
+    "Dilwara",
+    "Balwara"
+   ],
+   "modern_location": "Delvada (Daliwala), near Diu, Gujarat, India",
+   "type": "port",
+   "lat": 20.77,
+   "lon": 71.05,
+   "coord_confidence": "approximate",
+   "role": "Port near Diu, sharing its seasons for the east.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Gulf of Cambay (Kanbaya)",
+   "historical_names": [
+    "Kanbaya",
+    "Zahar Kanbaya"
+   ],
+   "modern_location": "Gulf of Khambhat, Gujarat, India",
+   "type": "region",
+   "lat": 22.0,
+   "lon": 72.4,
+   "coord_confidence": "region",
+   "role": "Kanbaya, reachable from Konkan by small ships even in the closed season.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barus",
+   "name": "Fansur (Barus)",
+   "historical_names": [
+    "Fansur"
+   ],
+   "modern_location": "North Sumatra, Indonesia",
+   "type": "port",
+   "lat": 2.01,
+   "lon": 98.4,
+   "coord_confidence": "approximate",
+   "role": "Fansur, on the ocean side of Sumatra; departure for the African coast on the 60th day (21 Jan).",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "minangkabau",
+   "name": "Manaqabu (Minangkabau)",
+   "historical_names": [
+    "Manaqabu"
+   ],
+   "modern_location": "Minangkabau (west coast), Sumatra, Indonesia",
+   "type": "region",
+   "lat": -0.95,
+   "lon": 100.35,
+   "coord_confidence": "region",
+   "role": "Manaqabu, on the ocean (west) side of Sumatra; departure for Africa with Fansur.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lasem",
+   "name": "Lasem",
+   "historical_names": [
+    "Lasem"
+   ],
+   "modern_location": "Lasem, Central Java, Indonesia",
+   "type": "port",
+   "lat": -6.69,
+   "lon": 111.44,
+   "coord_confidence": "exact",
+   "role": "Javanese port, like Sunda bari, a departure for the African coast on 21 Jan.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait (Sunda bari)",
+   "historical_names": [
+    "Sunda bari"
+   ],
+   "modern_location": "Sunda Strait, Indonesia",
+   "type": "strait",
+   "lat": -5.9,
+   "lon": 105.8,
+   "coord_confidence": "exact",
+   "role": "Sunda bari: departure point, with Lasem, for the African coast.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanj",
+   "name": "al-Zanj (Swahili coast)",
+   "historical_names": [
+    "al-Zanj",
+    "Zanj coast"
+   ],
+   "modern_location": "East African (Swahili) coast",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 39.4,
+   "coord_confidence": "region",
+   "role": "The Zanj (Swahili) coast: reached from India by 10 Feb, from Aden 8-18 Oct, from Shihr 20 days later, from Zafar and Hormuz in the Saba.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.233-235",
+    "p.237",
+    "p.241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "al_rim",
+   "name": "al-Rim (Mrima coast)",
+   "historical_names": [
+    "al-Rim"
+   ],
+   "modern_location": "Mrima coast of Tanzania opposite Zanzibar",
+   "type": "region",
+   "lat": -6.5,
+   "lon": 39.0,
+   "coord_confidence": "region",
+   "role": "Al-Rim, the Mrima coast (Tibbetts, Part IV): a destination from Madagascar and a starting coast for the Zanj run.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.237"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mogadishu",
+   "name": "Mogadishu",
+   "historical_names": [
+    "Mogadisht"
+   ],
+   "modern_location": "Somalia",
+   "type": "port",
+   "lat": 2.04,
+   "lon": 45.34,
+   "coord_confidence": "exact",
+   "role": "With the Rim coast, starting point for Zanj and Madagascar just before New Year.",
+   "spices": [],
+   "pages": [
+    "p.237"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [
+    "al-Qumr"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Crossings to the African coast at the beginning and end of the Kaws, and to Zanj, Hormuz and India.",
+   "spices": [],
+   "pages": [
+    "p.228",
+    "p.234",
+    "p.237",
+    "p.241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [
+    "Sofala"
+   ],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "With al-Akhwar, sails for the Zanj coast at the end of the Damani wind.",
+   "spices": [],
+   "pages": [
+    "p.234-235"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "akhwar",
+   "name": "al-Akhwar (the estuaries)",
+   "historical_names": [
+    "al-Akhwar"
+   ],
+   "modern_location": "Mozambique coast from Mozambique Island to Beira",
+   "type": "region",
+   "lat": -17.5,
+   "lon": 37.0,
+   "coord_confidence": "region",
+   "role": "The estuaries coast of Mozambique, sailing to Zanj with Sofala.",
+   "spices": [],
+   "pages": [
+    "p.234"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [
+    "Zanzibar"
+   ],
+   "modern_location": "Tanzania",
+   "type": "island",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Origin of runs to Zafar in the Kaws, passing near Soqotra.",
+   "spices": [],
+   "pages": [
+    "p.237"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "timor",
+   "name": "Timor (Timor Shashi)",
+   "historical_names": [
+    "Timor",
+    "Timor Shashi"
+   ],
+   "modern_location": "Timor and neighbouring islands, Lesser Sunda Islands",
+   "type": "island",
+   "lat": -9.3,
+   "lon": 124.5,
+   "coord_confidence": "region",
+   "role": "Timor (Timor Shashi): ships sail to Java at the end of the Damani, and to Malacca and Champa.",
+   "spices": [],
+   "pages": [
+    "p.235",
+    "p.242"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Maliku (Moluccas)",
+   "historical_names": [
+    "Maliku"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Maliku: like al-Ghur and Java, sails only at the end of the Damani wind.",
+   "spices": [],
+   "pages": [
+    "p.235"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "masira",
+   "name": "Masira",
+   "historical_names": [
+    "Masira"
+   ],
+   "modern_location": "Masirah Island, Oman",
+   "type": "island",
+   "lat": 20.45,
+   "lon": 58.75,
+   "coord_confidence": "exact",
+   "role": "Landfall for ships from Malabar bound for Sind; approaches from the 150th day.",
+   "spices": [],
+   "pages": [
+    "p.233",
+    "p.236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ormara",
+   "name": "‘Aruba (Ormara)",
+   "historical_names": [
+    "‘Aruba",
+    "‘Arubapatan"
+   ],
+   "modern_location": "Ormara peninsula, Makran coast, Pakistan",
+   "type": "cape",
+   "lat": 25.21,
+   "lon": 64.64,
+   "coord_confidence": "approximate",
+   "role": "‘Aruba (Ormara): landfall on the Makran coast after the NE by E crossing.",
+   "spices": [],
+   "pages": [
+    "p.233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_monze",
+   "name": "Bali Suraik",
+   "historical_names": [
+    "Bali Suraik",
+    "Bali Shuraik"
+   ],
+   "modern_location": "a feature between the Hingol river and Cape Monze, Pakistan (Tibbetts)",
+   "type": "cape",
+   "lat": 25.3,
+   "lon": 66.3,
+   "coord_confidence": "approximate",
+   "role": "Entrance to Sind, a shallow bay covered only at high tide (OCR: '1? fathoms'), closed by the west wind from the 170th day.",
+   "spices": [],
+   "pages": [
+    "p.233"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Guardafui",
+   "historical_names": [
+    "Guardafui"
+   ],
+   "modern_location": "Cape Guardafui, Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Landfall from the 140th day; approached about the 120th day.",
+   "spices": [],
+   "pages": [
+    "p.236-238"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hafun",
+   "name": "Hafuni (Ras Hafun)",
+   "historical_names": [
+    "Hafuni",
+    "Cape Hafuni"
+   ],
+   "modern_location": "Ras Hafun, Somalia",
+   "type": "cape",
+   "lat": 10.42,
+   "lon": 51.4,
+   "coord_confidence": "exact",
+   "role": "Hafuni: landfall from the 150th day; Ibn Majid struck it on the 175th day (14 May) bound for Jidda.",
+   "spices": [],
+   "pages": [
+    "p.232",
+    "p.236-237"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "samha_darza",
+   "name": "Samha and Darza (the Brothers)",
+   "historical_names": [
+    "Samha",
+    "Darza"
+   ],
+   "modern_location": "The Brothers, Socotra archipelago, Yemen",
+   "type": "island",
+   "lat": 12.15,
+   "lon": 53.15,
+   "coord_confidence": "exact",
+   "role": "Samha and Darza (the Brothers): to be approached around the 120th day.",
+   "spices": [],
+   "pages": [
+    "p.237"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jask",
+   "name": "Jash (Jask)",
+   "historical_names": [
+    "Jash",
+    "Jawashik"
+   ],
+   "modern_location": "Jask, Iran",
+   "type": "port",
+   "lat": 25.64,
+   "lon": 57.77,
+   "coord_confidence": "exact",
+   "role": "Jash: landfall for Hormuz possible from the 100th day.",
+   "spices": [],
+   "pages": [
+    "p.237"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "al_lith",
+   "name": "al-Riyada (al-Lith)",
+   "historical_names": [
+    "al-Riyada"
+   ],
+   "modern_location": "Al Lith, Saudi Arabia",
+   "type": "port",
+   "lat": 20.15,
+   "lon": 40.27,
+   "coord_confidence": "approximate",
+   "role": "Al-Riyada (al-Lith, per Tibbetts Part IV): reached after 40 days on Ibn Majid's late voyage to Jidda.",
+   "spices": [],
+   "pages": [
+    "p.232"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jamis_fila",
+   "name": "Jamis Fila (Pulau Breueh)",
+   "historical_names": [
+    "Jamis Fila",
+    "Jamis Fula",
+    "Gauenispola"
+   ],
+   "modern_location": "Pulau Breueh, off Aceh, Sumatra",
+   "type": "island",
+   "lat": 5.7,
+   "lon": 95.07,
+   "coord_confidence": "approximate",
+   "role": "Landfall when making for Sumatra or Malacca; on the 170th day ships tend to fall towards Mahkapang.",
+   "spices": [],
+   "pages": [
+    "p.235"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palmyras_point",
+   "name": "Fashash (Palmyras Point)",
+   "historical_names": [
+    "Fashash",
+    "al-Fashashain",
+    "Fashash (Palmyras Point)"
+   ],
+   "modern_location": "Palmyras Point, Odisha, India",
+   "type": "cape",
+   "lat": 20.75,
+   "lon": 87.03,
+   "coord_confidence": "approximate",
+   "role": "Shoals (Palmyras Point, Tibbetts Part IV; a note here suggests the Mahanadi mouth) to avoid when approaching Bengal about the 180th day.",
+   "spices": [],
+   "pages": [
+    "p.235-236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "akyab",
+   "name": "Rakang (Arakan)",
+   "historical_names": [
+    "Rakang",
+    "Rakang (Arakan)"
+   ],
+   "modern_location": "Arakan estuary (Sittwe), Rakhine, Myanmar",
+   "type": "port",
+   "lat": 20.15,
+   "lon": 92.9,
+   "coord_confidence": "approximate",
+   "role": "Rakang: approached inside the Hayumayu reef.",
+   "spices": [],
+   "pages": [
+    "p.236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hayumayu_reef",
+   "name": "Hayumayu reef",
+   "historical_names": [
+    "Hayumayu"
+   ],
+   "modern_location": "reef off the Arakan estuary (possibly Oyster Reef), Myanmar",
+   "type": "region",
+   "lat": 20.2,
+   "lon": 92.7,
+   "coord_confidence": "approximate",
+   "role": "Reef two-thirds of a fathom deep; the route runs between it and the mainland.",
+   "spices": [],
+   "pages": [
+    "p.236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Berbera",
+   "historical_names": [
+    "Barabir",
+    "Barbara"
+   ],
+   "modern_location": "Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "exact",
+   "role": "Origin of the NNW course past Jebel al-Miss (Tibbetts: towards Aden or the Bab).",
+   "spices": [],
+   "pages": [
+    "p.235"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jebel_al_miss",
+   "name": "Jebel al-Miss (Quriat al-Shaikh)",
+   "historical_names": [
+    "al-Mass",
+    "Jebel al-Miss",
+    "Quriat al-Shaikh"
+   ],
+   "modern_location": "Jebel Elmis, NW of Bulhar, Somaliland",
+   "type": "cape",
+   "lat": 10.4,
+   "lon": 44.4,
+   "coord_confidence": "approximate",
+   "role": "Between Berbera and Zaila‘; a strong ENE Azyab breeze strikes ships on a NNW course broadside.",
+   "spices": [],
+   "pages": [
+    "p.235"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zaila",
+   "name": "Zaila‘",
+   "historical_names": [
+    "Zaila‘"
+   ],
+   "modern_location": "Zeila, Somaliland",
+   "type": "port",
+   "lat": 11.35,
+   "lon": 43.47,
+   "coord_confidence": "exact",
+   "role": "Port to take when Simak rises at the Bab (early Oct); its season differs from Siyara's.",
+   "spices": [],
+   "pages": [
+    "p.225",
+    "p.240"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "siyara",
+   "name": "Siyara",
+   "historical_names": [
+    "Siyara"
+   ],
+   "modern_location": "ruined town c. 18 miles east of Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.5,
+   "lon": 45.27,
+   "coord_confidence": "approximate",
+   "role": "Somali port near Berbera to avoid when Simak rises at the Bab.",
+   "spices": [],
+   "pages": [
+    "p.240"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "al_husaib",
+   "name": "al-Husaib",
+   "historical_names": [
+    "al-Husaib"
+   ],
+   "modern_location": "Tihama coast opposite Zabid, Yemen",
+   "type": "region",
+   "lat": 14.2,
+   "lon": 43.1,
+   "coord_confidence": "approximate",
+   "role": "The coast opposite Zabid, from which small craft reach Shihr in October.",
+   "spices": [],
+   "pages": [
+    "p.240-241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chittagong",
+   "name": "Shatijam (Chittagong)",
+   "historical_names": [
+    "Shatijam"
+   ],
+   "modern_location": "Chittagong, Bangladesh",
+   "type": "port",
+   "lat": 22.33,
+   "lon": 91.83,
+   "coord_confidence": "exact",
+   "role": "Shatijam: late travellers from India and the Maldives enter it.",
+   "spices": [],
+   "pages": [
+    "p.241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bahrain",
+   "name": "Bahrain (Awal)",
+   "historical_names": [
+    "Bahrain",
+    "Awal",
+    "Awail"
+   ],
+   "modern_location": "Bahrain",
+   "type": "island",
+   "lat": 26.07,
+   "lon": 50.55,
+   "coord_confidence": "exact",
+   "role": "In the October season only its own people sail, as the pearl diving has ceased.",
+   "spices": [],
+   "pages": [
+    "p.241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "basra",
+   "name": "al-Basra",
+   "historical_names": [
+    "al-Basra the Extensive",
+    "Shatt al-Furat"
+   ],
+   "modern_location": "Basra, Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "exact",
+   "role": "Shatt al-Furat: some sail from there out of necessity with cargoes.",
+   "spices": [],
+   "pages": [
+    "p.241"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Chokepoint passed on the routes of this chapter.",
+   "spices": [],
+   "pages": [
+    "p.232",
+    "p.233",
+    "p.234",
+    "p.238"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Strait of Malacca",
+   "type": "strait",
+   "lat": 3.0,
+   "lon": 100.5,
+   "coord_confidence": "region",
+   "role": "Chokepoint passed on the routes of this chapter.",
+   "spices": [],
+   "pages": [
+    "p.233",
+    "p.234",
+    "p.235"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch12_red_sea_india_dabur",
+   "name": "Jidda, Yemen and Zaila‘ to India at the start of the Dabur wind",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "aden",
+    "shihr",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "shihr",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Depart at the beginning of the Dabur wind, when Simak rises in the evening (end of March-beginning of April); the season ends on the 170th day (c. 11 May), when storms begin as far as Hormuz and Qalhat. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "All these ports share one season, governed by conditions in the 'Great Sea' (Red Sea).",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from Jidda, Yemen, Bab al-Mandab, the Zaila‘ coast and the Tihamah leave for India at the beginning of the Dabur wind. The season closes about 11 May.",
+   "evidence": "explicit",
+   "pages": [
+    "p.225"
+   ],
+   "quotes": [
+    {
+     "text": "We will begin with the departures from the Arabian coasts, i.e. from Yemen and Jidda and neighbouring places like Bab al-Mandam and the coasts of Zaila‘ and the Tihamah",
+     "page": "p.225"
+    },
+    {
+     "text": "People depart [from all these places] at the beginning of the Dabur wind. The season ends in the 170th day of the year (ca. May 11) in these places",
+     "page": "p.225"
+    }
+   ]
+  },
+  {
+   "key": "ch12_yemen_hormuz_coastal_june",
+   "name": "Yemen along the coast to Qalhat and Hormuz (late spring)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "shihr",
+    "fartak",
+    "ras_al_hadd",
+    "qalhat",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "shihr",
+     "to": "fartak",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "fartak",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "qalhat",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qalhat",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "‘Aikar with light rigging"
+   ],
+   "seasonality": "Still possible a little after the 170th day (c. 11 May) for coastal sailing to Hormuz, though not to India; around the 200th day (beginning of June) it is safe, especially in an ‘Aikar with light rigging, but no good later. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Coastal route, keeping to the shore of south Arabia and Oman.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "After the India season closes, a ship can still coast from Yemen to Hormuz and Qalhat; Ibn Majid recommends leaving around early June in a lightly rigged ‘Aikar.",
+   "evidence": "explicit",
+   "pages": [
+    "p.225-226"
+   ],
+   "quotes": [
+    {
+     "text": "However a little later in the season is still possible for the man who would sail along the coast to Hormuz; but not for India.",
+     "page": "p.225"
+    },
+    {
+     "text": "those who depart, around the 200th day of the year for the coasts of Hormuz and Qalhat, will find it safe especially in al-‘Aikar with light rigging",
+     "page": "p.225-226"
+    }
+   ]
+  },
+  {
+   "key": "ch12_yemen_malabar_closed",
+   "name": "Bab al-Mandab, al-Hudaida and Aden to Malabar or Konkan (closes 22 May)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hudaida",
+    "bab_el_mandeb",
+    "aden",
+    "shihr",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "hudaida",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "shihr",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "Konkan is the alternative destination"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Departure from al-Bab, al-Hudaida and Aden is usual from the 180th day (22 May), but by then the coast of Malabar and Konkan is closed by rain and strong winds; ships for these coasts must leave earlier (see the al-Shihr route). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "A ship that moors near Mukha gets nowhere; only al-Shihr, beyond the Azyab and under the Kaws, lets a ship reach India before the ocean closes.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Late May departures from the Yemeni ports are useless for Malabar and Konkan, which are closed by the monsoon rains by then.",
+   "evidence": "explicit",
+   "pages": [
+    "p.226"
+   ],
+   "quotes": [
+    {
+     "text": "if one is bound for Mulaibar or Konkan then the coast of India will be closed, for one will meet much rain and strong winds and will reap no benefit.",
+     "page": "p.226"
+    }
+   ]
+  },
+  {
+   "key": "ch12_yemen_gujarat_qiran",
+   "name": "Yemen to Gujarat, leaving in the Qiran",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "aden",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Gujarat can still be reached by a ship leaving Yemen in the Qiran (a position of Vega and Altair marking the end of the winter season), even when Malabar and Konkan are closed after the 180th day (22 May). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Gujarat stays open longer than the southern Indian coasts: a ship leaving Yemen in the Qiran will still reach it.",
+   "evidence": "explicit",
+   "pages": [
+    "p.226"
+   ],
+   "quotes": [
+    {
+     "text": "But he who is bound for Gujerat will reach [it] if he comes out in the Qiran from Yemen.",
+     "page": "p.226"
+    }
+   ]
+  },
+  {
+   "key": "ch12_yemen_india_via_shihr",
+   "name": "Yemen to India via al-Shihr and Fartak (early Kaws)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "shihr",
+    "fartak",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": "out of the Berbera Gulf"
+    },
+    {
+     "from": "shihr",
+     "to": "fartak",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "fartak",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Leave on the 150th day (22 April), the 120th (22 March) or the 110th (12 March); even with only two or three days of north wind to Shihr, a ship leaving on the 120th still reaches India. This first part of the Kaws is called 'the end of the sailing season'. A ship held at al-Shihr or Fartak by the Azyab waits four months for India, Hormuz, Qalhat or Sind; one held in Yemen waits a whole year for India or seven months for Hormuz (winter moorings at Juhf and Kamaran, monsoon moorings at Hudaida, Kamaran and Aden). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Get beyond the reach of the Azyab to al-Shihr, under the influence of the Kaws, before the Indian Ocean closes. When coming from Mecca or Yemen do not leave Soqotra to the north (i.e. do not pass south of it) after the 120th day (22 March); near the south of Soqotra about the 150th day keep off at about 4½ isba‘ (OCR '43°') because of strong currents.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ibn Majid's advice for reaching India from Yemen early in the SW monsoon: get out of the Gulf of Berbera to al-Shihr and Fartak, the only good waiting places, then cross. Mooring near Mukha means missing the season.",
+   "evidence": "explicit",
+   "pages": [
+    "p.226-227",
+    "p.235-236"
+   ],
+   "quotes": [
+    {
+     "text": "Even if he only has a north wind for two or three days on the way to Shihr, [when he leaves as early as] the 120th day (22nd March) he will still reach India.",
+     "page": "p.226"
+    },
+    {
+     "text": "He who moors however on the Arabian coast near Mukha will get nowhere, nor if he moors anywhere except in al-Shihr",
+     "page": "p.226"
+    }
+   ]
+  },
+  {
+   "key": "ch12_aden_hormuz_late_kaws",
+   "name": "Aden past Fartak to Qalhat and Hormuz (late Kaws)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "fartak",
+    "ras_al_hadd",
+    "qalhat",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "fartak",
+     "mode": "sea_open",
+     "note": "deep sea, away from the zuhun off the Ahqaf coast"
+    },
+    {
+     "from": "fartak",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "qalhat",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qalhat",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Start from Yemen and Aden from the 280th to the 300th day (29 Aug-18 Sept); pass Fartak by the 320th day (8 Oct). The seasonal poem also has travellers from Aden (and Zanj) bound for Hormuz in October. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Keep to the deep sea away from the zuhun (cross-swells) of the Ahqaf coast near al-Shihr. A ship leaving al-Bab with a south wind reaches India and Hormuz, but one only a zam inside the Bab will not.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The 'latter part of the Kaws' gives a second departure from Yemen in late August-September, reaching Qalhat and Hormuz (and India) if the ship stays in deep water.",
+   "evidence": "explicit",
+   "pages": [
+    "p.226",
+    "p.240-241"
+   ],
+   "quotes": [
+    {
+     "text": "As for the latter part of the Kaws in Yemen and Aden you should start out from the 280th day of the year until the 300th day (29th Aug-18th Sept)",
+     "page": "p.226"
+    },
+    {
+     "text": "Also he who sets out from al-Bab with a southern wind for India and Hormuz, will reach it, but he who is a zam inside al-Bab will never do it.",
+     "page": "p.240"
+    }
+   ]
+  },
+  {
+   "key": "ch12_aden_india_late_kaws",
+   "name": "Aden past Fartak to India (late Kaws)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "fartak",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "fartak",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "fartak",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Leave Yemen/Aden 280th-300th day (29 Aug-18 Sept); past Fartak by the 320th (8 Oct). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Deep-sea route away from the zuhun of the Ahqaf/Shihr coast.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The same late-Kaws departure also reaches India, provided Fartak is passed by early October in deep water.",
+   "evidence": "explicit",
+   "pages": [
+    "p.226"
+   ],
+   "quotes": [
+    {
+     "text": "if you pass it by on the 320th day (8th Oct) then you will reach Hormuz, Qalhat and India if you keep to the deep sea away from the zuhun.",
+     "page": "p.226"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zafar_india",
+   "name": "Zafar (Dhofar) to India, twice a year",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zafar",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "zafar",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Zafar's winds are the Kaws all year except 40 days (20th-60th day, 12 Dec-21 Jan); some ships make the run twice a year. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Because Zafar lies in the Kaws almost all year, some ships manage two voyages a year from Zafar to India.",
+   "evidence": "explicit",
+   "pages": [
+    "p.226-227"
+   ],
+   "quotes": [
+    {
+     "text": "Some ships have travelled twice in one year from Zafar to India",
+     "page": "p.227"
+    }
+   ]
+  },
+  {
+   "key": "ch12_qalhat_makran",
+   "name": "Qalhat and Maskat to Makran, several times a year",
+   "route_kind": "navigation",
+   "waypoints": [
+    "qalhat",
+    "muscat",
+    "makran"
+   ],
+   "legs": [
+    {
+     "from": "qalhat",
+     "to": "muscat",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "muscat",
+     "to": "makran",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Two to five round trips a year are possible. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The short crossing from Qalhat and Maskat to Makran can be made two, three, four or five times a year.",
+   "evidence": "explicit",
+   "pages": [
+    "p.227"
+   ],
+   "quotes": [
+    {
+     "text": "from Qalhat and Maskat for Makran they can travel twice or three, four or five times",
+     "page": "p.227"
+    }
+   ]
+  },
+  {
+   "key": "ch12_oman_gujarat",
+   "name": "Qalhat and Maskat to Gujarat, open all year except the 90 Dabur days",
+   "route_kind": "navigation",
+   "waypoints": [
+    "muscat",
+    "qalhat",
+    "ras_al_hadd",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "qalhat",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qalhat",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "reliable ‘Aikar"
+   ],
+   "seasonality": "Never closed, with a reliable ‘Aikar and a good navigator, except for the 3 months (90 days) when the Dabur wind is at full strength. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "The only difficulty is making the landfall, and anchoring depends on the strength of the Dabur. Ibn Majid quotes his Hawiya: 'For these ninety days the sea is closed'.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Oman to Gujarat can be sailed almost year-round in small reliable craft, if one does not linger in port, except during the height of the SW monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.227"
+   ],
+   "quotes": [
+    {
+     "text": "The sea is not closed for any part of the year from Qalhat and Masqat to Gujerat if you use a reliable ‘Aikar when you have a good navigator",
+     "page": "p.227"
+    },
+    {
+     "text": "For these ninety days the sea is closed and he who would cross then deserves to be unhappy",
+     "page": "p.227"
+    }
+   ]
+  },
+  {
+   "key": "ch12_atwah_malabar",
+   "name": "Atwah coast (Ra’s al-Hadd) to Malabar (Munaibar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Last departure the 140th day (11 April); also the correct crossing season at the beginning of the Saba and end of the Damani wind (from the Atwah coast or Hormuz, but not from Yemen). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From the Atwah coast of Oman the spring season for Malabar (Munaibar) closes on the 140th day (11 April). Ibn Majid staggers the closing dates north along the Indian coast, Malabar first and Sind last.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228"
+   ],
+   "quotes": [
+    {
+     "text": "he who travels from the Atwah coast to Munaibar, then the end of his season is the 140th day (11th April)",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_atwah_konkan",
+   "name": "Atwah coast (Ra’s al-Hadd) to Konkan",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "konkan"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "konkan",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Last departure the 150th day (21 April); also the correct crossing season at the beginning of the Saba and end of the Damani wind (from the Atwah coast or Hormuz, but not from Yemen). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From the Atwah coast of Oman the spring season for Konkan closes on the 150th day (21 April). Ibn Majid staggers the closing dates north along the Indian coast, Malabar first and Sind last.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228"
+   ],
+   "quotes": [
+    {
+     "text": "when bound for Konkan the end of the monsoon from the Atwah coast is the 150th day (21st April).",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_atwah_gujarat",
+   "name": "Atwah coast (Ra’s al-Hadd) to Gujarat",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Last departure the 160th day (c. 1 May); also the correct crossing season at the beginning of the Saba and end of the Damani wind (from the Atwah coast or Hormuz, but not from Yemen). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From the Atwah coast of Oman the spring season for Gujarat closes on the 160th day (c. 1 May). Ibn Majid staggers the closing dates north along the Indian coast, Malabar first and Sind last.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228"
+   ],
+   "quotes": [
+    {
+     "text": "When bound for Gujerat the 160th day will do and for Sind the 170th day. After this it is useless",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_atwah_sind",
+   "name": "Atwah coast (Ra’s al-Hadd) to Sind",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "sind",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Last departure the 170th day (c. 11 May); also the correct crossing season at the beginning of the Saba and end of the Damani wind (from the Atwah coast or Hormuz, but not from Yemen). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From the Atwah coast of Oman the spring season for Sind closes on the 170th day (c. 11 May). Ibn Majid staggers the closing dates north along the Indian coast, Malabar first and Sind last.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228"
+   ],
+   "quotes": [
+    {
+     "text": "When bound for Gujerat the 160th day will do and for Sind the 170th day. After this it is useless",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_hormuz_india_saba",
+   "name": "Hormuz (and the Atwah coast) across to India at the start of the Saba",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "ras_al_hadd",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "The beginning of the Saba wind and end of the Damani wind (autumn) is the right crossing season from the Atwah coast or Hormuz, but not from Yemen. The poem adds that from Hormuz one can sail at the same time to Konkan, India and Yemen. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "In autumn, as the NE (Saba) wind begins, ships cross from Hormuz and the Oman coast to India; the same season does not work from Yemen.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228",
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "Also the beginning of the Saba wind and the end of the Damani wind, is the correct season if you wish to cross from the Atwah coast or from Hormuz",
+     "page": "p.228"
+    },
+    {
+     "text": "Every traveller can come out of Hormuz / Toward Konkan, India and to Yemen at the same time.",
+     "page": "p.241"
+    }
+   ]
+  },
+  {
+   "key": "ch12_madagascar_zanj",
+   "name": "Madagascar to the Zanj (Rim) coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "madagascar",
+    "zanj",
+    "al_rim"
+   ],
+   "legs": [
+    {
+     "from": "madagascar",
+     "to": "zanj",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "zanj",
+     "to": "al_rim",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "The beginning of the Saba / end of the Damani is the season for most crossings from Madagascar to Zanj and al-Rim. Elsewhere Ibn Majid gives two weak seasons from Madagascar to the African coast, at the beginning and at the end of the Kaws; the poem has the people of Madagascar sailing for Zanj in October. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships cross from Madagascar to the Zanj and Mrima coasts; Ibn Majid gives the general autumn season and two weaker Kaws seasons.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228",
+    "p.234",
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "This is also the season for most ships crossing from Madagascar to Zanj and al-Rim and Hormuz and India",
+     "page": "p.228"
+    },
+    {
+     "text": "The journey from Madagascar to the African coast has two seasons, at the beginning of the Kaws which is a weak season and at the end of the Kaws which is also weak.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_madagascar_hormuz_india",
+   "name": "Madagascar northward to Hormuz and India",
+   "route_kind": "navigation",
+   "waypoints": [
+    "madagascar",
+    "zanj",
+    "cape_guardafui",
+    "ras_al_hadd",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "madagascar",
+     "to": "zanj",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "zanj",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": "India is the other destination named"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Beginning of the Saba / end of the Damani: the season for ships 'in the southern climates sailing up into the northern climates'. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The same season carries ships from Madagascar north to Hormuz and India.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228"
+   ],
+   "quotes": [
+    {
+     "text": "This is also the season for most ships crossing from Madagascar to Zanj and al-Rim and Hormuz and India",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_java_malacca_saba",
+   "name": "Java to Malacca and Sumatra (southern climates sailing north)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "java",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "Sumatra is the other destination named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Same season as the beginning of the Saba / end of the Damani; elsewhere: from Timor to Java and from Maliku, al-Ghur and Java only at the end of the Damani wind. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ibn Majid includes the run from Java to Malacca and Sumatra among the voyages from the southern into the northern climates made at the end of the Damani wind.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228",
+    "p.235"
+   ],
+   "quotes": [
+    {
+     "text": "and from Jawa to Malacca and Sumatra and all places below in the southern climates sailing up into the northern climates.",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_hormuz_red_sea",
+   "name": "Hormuz to Yemen, Bab al-Mandab and the Hijaz (from 28 Oct)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "ras_al_hadd",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Begins at the end of the Kaws and beginning of the Saba, the 340th day (28 Oct). A ship sailing from al-Hadd with an east wind reaches Yemen, but one in the bay of Qalhat with the same wind will not, though they are only an hour apart. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The NE monsoon opens the return run from Hormuz to Yemen and the Red Sea at the end of October.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228",
+    "p.240"
+   ],
+   "quotes": [
+    {
+     "text": "The person who requires to get to Bab al-Mandab and Yemen and the Hijaz from Hormuz, his season begins at the end of the Kaws and the beginning of the Saba which is the 340th day of the year (28th Oct).",
+     "page": "p.228"
+    },
+    {
+     "text": "For a ship setting out with an east wind from al-Hadd will reach Yemen, but another in the bay of Qalhat with an east wind will not reach it",
+     "page": "p.240"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gujarat_yemen",
+   "name": "Gujarat to Yemen (from late October; not to the Hijaz in early November)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Same opening as from Hormuz (340th day, 28 Oct). From Gujarat a ship can sail for Yemen on the 350th day (7 Nov), but not for the Hijaz, especially a large ship, because the strong Azyab and the dangers between al-Bab and Jidda make the Red Sea impossible then. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Gujarat ships can head for Yemen from late October or early November; the Hijaz must wait.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228",
+    "p.231"
+   ],
+   "quotes": [
+    {
+     "text": "From Gujerat it is possible on the 350th (7th Nov) day for Yemen, but for the Hijaz—no, especially with a large ship",
+     "page": "p.231"
+    }
+   ]
+  },
+  {
+   "key": "ch12_atwah_yemen_coastal",
+   "name": "Atwah coast to Yemen by the coastal route (by 10 Feb)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "masira",
+    "fartak",
+    "shihr",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "masira",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "masira",
+     "to": "fartak",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "fartak",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "shihr",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Not after the 80th day (10 Feb), for fear of meeting the Kaws before arrival. The same limit applies from al-Atwah, Gujarat and Malabar to 'al-Handiya' (unidentified; Tibbetts suggests perhaps Hamda in the bay of Binna). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Coastal route along south Arabia (Tibbetts notes Sulaiman and Sidi Celebi also mention the two routes, coastal and deep-sea).",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The coastal return from Oman to Yemen must start by 10 February.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228"
+   ],
+   "quotes": [
+    {
+     "text": "One should not come out from the Atwah coast to Yemen along the coastal route after the 80th day (10th Feb)",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_hormuz_yemen_deep_sea",
+   "name": "Hormuz and the Atwah coast to Yemen, keeping clear of the coast (by 2 March)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "ras_al_hadd",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Limit the 100th day (2 March); later only out of necessity. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Deep-sea route, away from the coast.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships that keep to the open sea can leave Hormuz and Oman for Yemen up to early March.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228"
+   ],
+   "quotes": [
+    {
+     "text": "He who goes out from Hormuz and al-Atwah to Yemen and keeps clear of the coast, his limit should be the 100th day (2nd March).",
+     "page": "p.228"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ibn_majid_hormuz_jidda",
+   "name": "Ibn Majid's late voyage from Jurun (Hormuz) to Jidda, leaving Soqotra to the right",
+   "route_kind": "voyage",
+   "waypoints": [
+    "hormuz",
+    "ras_al_hadd",
+    "socotra",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "socotra",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "Soqotra left to the right, approached as if coming from India"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibn Majid (pilot)",
+    "Sheikh ‘Abd al-Rahman b. al-Sheikh ‘Ali al-Hamawi (five ships)"
+   ],
+   "vessels": [],
+   "seasonality": "Sailed on the 123rd day (25 March), when the season was almost over. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Took the 'Soqotra route', fit only for exceptionally light ships; one ship was damaged leaving Jurun and Ibn Majid took 500 ashrafi from its owner. No one else attempted the return from Hormuz that year.",
+   "period_label": "late 15th c.",
+   "period_start": 1460,
+   "period_end": 1495,
+   "summary": "Ibn Majid sailed with ‘Abd al-Rahman al-Hamawi's five ships from Hormuz to Jidda at the very end of the season, passing Soqotra as if coming from India. He arrived only after much difficulty.",
+   "evidence": "explicit",
+   "pages": [
+    "p.228-229",
+    "p.232"
+   ],
+   "quotes": [
+    {
+     "text": "I have travelled in certain years with ‘Abd al-Rahman b. al-Sheikh ‘Ali al-Hamawi from Jurun on the 123rd (25th March) of the year and have reached Jidda safely but I left Soqotra to the right",
+     "page": "p.228-229"
+    },
+    {
+     "text": "He suffered damage on the night of his sailing out from Jurun and he stood motionless. But I reached him and took from him 500 ashrafi.",
+     "page": "p.232"
+    }
+   ]
+  },
+  {
+   "key": "ch12_aden_soqotra",
+   "name": "Aden, Yemen and Somalia to Soqotra (Kaws)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "In the first half and in the second half of the Kaws; very difficult for anyone unfamiliar with it. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From the Red Sea side, Soqotra is reached in either half of the SW monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.229"
+   ],
+   "quotes": [
+    {
+     "text": "The beginning of the season when you can travel to Soqotra from the Arab coast is very difficult for the man who is not conversant with it—from Aden, Yemen and Somalia in the beginning of the Kaws and at the end of it",
+     "page": "p.229"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zafar_soqotra",
+   "name": "Zafar, the Atwah coast and India to Soqotra (Saba)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zafar",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "zafar",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "also from al-Atwah (Oman) and India"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the beginning to the end of the Saba (NE monsoon): not difficult. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From the east and north-east, from Zafar, Oman and India, Soqotra is easily reached throughout the NE monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.229"
+   ],
+   "quotes": [
+    {
+     "text": "from al-Atwah and Zafar and India from the beginning of the Saba to the end of it is not difficult.",
+     "page": "p.229"
+    }
+   ]
+  },
+  {
+   "key": "ch12_fartak_soqotra",
+   "name": "Fartak and Hairij to Soqotra ('wind of two sails')",
+   "route_kind": "navigation",
+   "waypoints": [
+    "fartak",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "fartak",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "Hairij is the alternative starting port"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From Fartak, starting on the 140th or 150th day (11, 21 April) brings you to Soqotra (no good from Shihr). Fartak is closed six months and open six. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Sailing at right angles to both monsoons ('a wind of two sails'), so only with light winds, breezes and lulls.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Soqotra lies across the wind from Fartak and Hairij in both monsoons, so the run is made only in light or variable winds, best in mid-April.",
+   "evidence": "explicit",
+   "pages": [
+    "p.229-230"
+   ],
+   "quotes": [
+    {
+     "text": "Only from Fartak and Hairij [is it difficult] because one travels to it from all these places in a wind of two sails.",
+     "page": "p.229"
+    },
+    {
+     "text": "From Fartak when you start in the 140th or 150th day (11th, 21st April), [the wind] will bring you to Soqotra, but this is no good from Shihr.",
+     "page": "p.230"
+    }
+   ]
+  },
+  {
+   "key": "ch12_shihr_soqotra",
+   "name": "Al-Shihr (and Hairij) to Soqotra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "shihr",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "shihr",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Impossible from the 310th to the 20th day (28 Sept-12 Dec); on the 360th day (17 Nov) the Azyab blows too strongly from Shihr, reaching Hairij about the 350th day (7 Nov). Shihr and Hairij are closed until the 80th day (10 Feb) and open between the two winds at the beginning of the Qiran; from the start of the Kaws the unexpected can happen until the 170th day (11 May). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Beware the strong south wind and current on Soqotra's landward side and the zuhun north of the island, as far as about 6½ isba‘ (OCR '64°') of the Pole Star. In the Kaws, Shihr and Hairij are better starting points than Zafar or Fartak; Zafar is better in the Azyab.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The Shihr-Soqotra run, important because of the ports' close economic ties with the island, is shut by the NE monsoon from late September to December and needs care in spring.",
+   "evidence": "explicit",
+   "pages": [
+    "p.229-230"
+   ],
+   "quotes": [
+    {
+     "text": "When you set out to it from al-Shihr the sea is impossible from the 310th to the 20th (28th Sept-12th Dec) of the year",
+     "page": "p.229"
+    },
+    {
+     "text": "From Shihr and Hairij in the Kaws wind is more successful than from Zafar or Fartak, and Zafar is better in the Azyab wind.",
+     "page": "p.230"
+    }
+   ]
+  },
+  {
+   "key": "ch12_soqotra_shihr",
+   "name": "Soqotra to al-Shihr and Hairij",
+   "route_kind": "navigation",
+   "waypoints": [
+    "socotra",
+    "shihr"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "shihr",
+     "mode": "sea_open",
+     "note": "Hairij is the alternative destination"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Best on the 100th day (2 March). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The return from Soqotra to the Hadramaut ports is best made at the beginning of March.",
+   "evidence": "explicit",
+   "pages": [
+    "p.230"
+   ],
+   "quotes": [
+    {
+     "text": "It is best to set out from Soqotra to Shihr and Hairij in the 100th day (2nd March)",
+     "page": "p.230"
+    }
+   ]
+  },
+  {
+   "key": "ch12_soqotra_fartak",
+   "name": "Soqotra to Fartak",
+   "route_kind": "navigation",
+   "waypoints": [
+    "socotra",
+    "fartak"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "fartak",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "110th-160th day (12 March-1 May); at other times a gamble. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Soqotra to Fartak is sailed from mid-March to the start of May.",
+   "evidence": "explicit",
+   "pages": [
+    "p.230"
+   ],
+   "quotes": [
+    {
+     "text": "and to Fartak in the 110th-160th day (12th March—1st May) it is no good at other times for then it is a gamble",
+     "page": "p.230"
+    }
+   ]
+  },
+  {
+   "key": "ch12_soqotra_zafar",
+   "name": "Soqotra to Zafar",
+   "route_kind": "navigation",
+   "waypoints": [
+    "socotra",
+    "zafar"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "zafar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "120th-170th day (22 March-11 May). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Soqotra to Zafar is sailed from late March to mid-May.",
+   "evidence": "explicit",
+   "pages": [
+    "p.230"
+   ],
+   "quotes": [
+    {
+     "text": "and from there to Zafar from the 120th-170th day (22nd March-11th May) and to Gujerat and Hormuz at both ends of the Kaws season.",
+     "page": "p.230"
+    }
+   ]
+  },
+  {
+   "key": "ch12_soqotra_gujarat",
+   "name": "Soqotra to Gujarat",
+   "route_kind": "navigation",
+   "waypoints": [
+    "socotra",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "At both ends of the Kaws (SW monsoon) season. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships go from Soqotra to Gujarat at the opening or closing of the SW monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.230"
+   ],
+   "quotes": [
+    {
+     "text": "and to Gujerat and Hormuz at both ends of the Kaws season. This is sufficient a description for Soqotra.",
+     "page": "p.230"
+    }
+   ]
+  },
+  {
+   "key": "ch12_soqotra_hormuz",
+   "name": "Soqotra to Hormuz",
+   "route_kind": "navigation",
+   "waypoints": [
+    "socotra",
+    "ras_al_hadd",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "At both ends of the Kaws season. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships go from Soqotra to Hormuz at the opening or closing of the SW monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.230"
+   ],
+   "quotes": [
+    {
+     "text": "and to Gujerat and Hormuz at both ends of the Kaws season.",
+     "page": "p.230"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gujarat_konkan_arabia",
+   "name": "Gujarat and Konkan to Arabia and Jidda (Mecca)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "Konkan is the other starting coast"
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Begin on the 330th day (18 Oct); limit the 140th day (11 April) for Arabia and Jidda; for Mecca the best season is the 100th day (2 March), in the deep sea. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Leave on the 100th day by the deep sea; whoever reaches Yemen will then reach the Hijaz, since the Red Sea is not closed to reliable ships with a willing crew, although a heavy ship may have to shelter on the way.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ibn Majid's main return calendar from western India to the Red Sea: departures from mid-October, best at the start of March, last by 11 April.",
+   "evidence": "explicit",
+   "pages": [
+    "p.230-231"
+   ],
+   "quotes": [
+    {
+     "text": "On leaving the coast of India for the Arabian coast one should begin on the 330th day (18th Oct) of the year from Gujerat and Konkan.",
+     "page": "p.230"
+    },
+    {
+     "text": "As for going to Mecca the best and most suitable season is the 100th day, anything later or earlier is no good from Mulaibar, Konkan and Gujerat.",
+     "page": "p.231"
+    }
+   ]
+  },
+  {
+   "key": "ch12_malabar_jidda",
+   "name": "Malabar to Arabia and Jidda (Mecca)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Delay departure until the rains end, or the cargo will be ruined. Leaving on the 100th day (2 March) is sound, the 110th acceptable, the 120th stretching it, the 130th an ignorant gamble; the 140th (11 April) is the limit, but bad from Malabar because of the rain around the Maldives. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Protect the cargo from rain as when making landfalls off Bengal.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ibn Majid grades departures from Malabar for the Red Sea day by day: the 100th is sound, after the 130th only an ignorant merchant, a bankrupt or a desperate man would sail.",
+   "evidence": "explicit",
+   "pages": [
+    "p.230-231"
+   ],
+   "quotes": [
+    {
+     "text": "He who leaves India (Malabar?) on the 100th day (2nd March) is a sound man, he who leaves on the 110th will be all right. However, he who leaves on the 120th is stretching the bounds of possibility",
+     "page": "p.231"
+    },
+    {
+     "text": "this man is either a merchant ignorant of the monsoon, or a bankrupt or does it out of dire need.",
+     "page": "p.231"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_makran",
+   "name": "India to Makran (by 21 April)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "makran"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "makran",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "For Mekran a ship may delay until the 150th day (21 April), against the 140th for Arabia. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The Makran run from western India stays open ten days longer than the run to Arabia.",
+   "evidence": "explicit",
+   "pages": [
+    "p.231"
+   ],
+   "quotes": [
+    {
+     "text": "desiring Arabia and Jidda, [should make] the 140th day (11th April) his limit but to Mekran he may delay until the 150th.",
+     "page": "p.231"
+    }
+   ]
+  },
+  {
+   "key": "ch12_calicut_gujarat",
+   "name": "Calicut to Gujarat",
+   "route_kind": "navigation",
+   "waypoints": [
+    "calicut",
+    "konkan",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "konkan",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "konkan",
+     "to": "gujarat",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Possible because the Kaws wind does not oppose it on this coast. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Coastal traffic from Calicut north to Gujarat is not blocked by the SW monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.231"
+   ],
+   "quotes": [
+    {
+     "text": "From Kalikit it is possible to travel to Gujerat because there is no opposition from the Kaws wind in these places.",
+     "page": "p.231"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ibn_majid_mari_voyage",
+   "name": "Ibn Majid brings Muhammad b. Mar‘i's ship from India to Jidda",
+   "route_kind": "voyage",
+   "waypoints": [
+    "india_west_coast",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibn Majid (pilot)",
+    "Muhammad b. Mar‘i (shipowner), his merchants, passengers and nakhodas"
+   ],
+   "vessels": [],
+   "seasonality": "Left on the 260th day (9 Aug), out of season; no other ship from India reached Jidda that year. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "The merchants wanted to put into Yemen, but Ibn Majid overruled them and brought the ship to Jidda.",
+   "period_label": "reign of Qaitbay (1468-95)",
+   "period_start": 1468,
+   "period_end": 1495,
+   "summary": "One of three out-of-season voyages Ibn Majid boasts of: in Qaitbay's reign, when Qara Jalanni governed Jidda, he took Muhammad b. Mar‘i's ship from India to Jidda in August.",
+   "evidence": "explicit",
+   "pages": [
+    "p.232"
+   ],
+   "quotes": [
+    {
+     "text": "The second ship was that of Muhammad b. Mar‘i and I started out in it on the 260th day (9th Aug), all his merchants, passengers and nakhodas wishing to resort to Yemen.",
+     "page": "p.232"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ibn_majid_sidqa_voyage",
+   "name": "Sidqa Chelebi's ship: Calicut via Hafuni and al-Bab to Jidda (c. 1471)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "calicut",
+    "hafun",
+    "bab_el_mandeb",
+    "al_lith",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "hafun",
+     "mode": "sea_open",
+     "note": "left on the 135th day (5 April)"
+    },
+    {
+     "from": "hafun",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "struck Hafuni on the 175th day (14 May)"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "al_lith",
+     "mode": "sea_coastal",
+     "note": "entered al-Bab on the 200th day with much north wind"
+    },
+    {
+     "from": "al_lith",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "after 40 days"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cargo found at Calicut for Jidda"
+    ]
+   },
+   "carriers": [
+    "Ibn Majid (pilot)",
+    "Sidqa Chelebi al-Mahmudi (shipowner)",
+    "Turkish (Mamluk) tithe-collectors at Jidda"
+   ],
+   "vessels": [],
+   "seasonality": "Left on the 135th day (5 April), late in the season. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "about 4 months (5 April to near the month of Safar)",
+   "method": "Tithes: ships arriving at Jidda were taxed by 'the Turk'; arriving in Safar, Ibn Majid's ship caused a dispute (Tibbetts: c. 1471, after the Muharram taxing).",
+   "period_label": "c. 1471 (Tibbetts)",
+   "period_start": 1468,
+   "period_end": 1475,
+   "summary": "Sidqa Chelebi had tried to sail from Calicut to Bengal and lacked a cargo for Jidda; one was found and Ibn Majid took the ship late in the season via Cape Hafuni, the Bab and al-Riyada to Jidda, arriving near Safar.",
+   "evidence": "explicit",
+   "pages": [
+    "p.232-233"
+   ],
+   "quotes": [
+    {
+     "text": "We struck Cape Hafuni on the [1]75th day (14th May) and entered al-Bab on the 200th with much north wind and in the end we arrived in (steered into) al-Riyada after 40 days and came to Jidda near the month of Safar.",
+     "page": "p.232"
+    },
+    {
+     "text": "In those days no ship returned to Yemen ever except the Turk extracted tithes from its owner in the coming year",
+     "page": "p.232-233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_sidqa_calicut_bengal",
+   "name": "Sidqa Chelebi's attempted voyage from Calicut to Bengal",
+   "route_kind": "voyage",
+   "waypoints": [
+    "calicut",
+    "cape_comorin",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Sidqa Chelebi al-Mahmudi"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1471 (Tibbetts)",
+   "period_start": 1468,
+   "period_end": 1475,
+   "summary": "Before Ibn Majid took his ship to Jidda, Sidqa Chelebi had attempted the voyage from Calicut to Bengal. The text implies it failed and left him without a cargo for Jidda.",
+   "evidence": "implied",
+   "pages": [
+    "p.232"
+   ],
+   "quotes": [
+    {
+     "text": "he had attempted the voyage to Bengal from Kalikit and now lacked a cargo for Jidda.",
+     "page": "p.232"
+    }
+   ]
+  },
+  {
+   "key": "ch12_bengal_hormuz",
+   "name": "Bengal to Hormuz",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bengal_satgaon",
+    "cape_comorin",
+    "ras_al_hadd",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the 40th day (1 Jan) to the 70th day (31 Jan); later is no good. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The NE monsoon window for leaving Bengal for Hormuz is the month of January.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "Travelling from Bengal and connected regions [begins] in the 40th day of the year (1st Jan) and its end is the 70th day (31st Jan): it is no good travelling later than that if bound for Hormuz or Yemen or the Hijaz.",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_bengal_red_sea",
+   "name": "Bengal to Yemen and the Hijaz",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bengal_satgaon",
+    "cape_comorin",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the 40th day (1 Jan) to the 70th day (31 Jan). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Bengal ships for Yemen and the Hijaz have the same January window as those for Hormuz.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "it is no good travelling later than that if bound for Hormuz or Yemen or the Hijaz.",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_bengal_ceylon_maldives",
+   "name": "Bengal to Ceylon and the Maldives",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bengal_satgaon",
+    "sri_lanka",
+    "maldives"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sri_lanka",
+     "to": "maldives",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Possible until the 70th-80th day (31 Jan-10 Feb), a gamble in some years by the 80th. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ceylon and the Maldives can be reached from Bengal about ten days later than the Arabian destinations.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "Travelling to Ceylon and the Maldives is possible until the 70th and 80th days although it is a gamble in some years by the 80th and the same from Malacca, Pegu and Siam.",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_malacca_west_ceylon",
+   "name": "Malacca, Pegu and Siam westward to Ceylon and the Maldives",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "sri_lanka",
+    "maldives"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "Pegu and Siam are the other starting points named"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sri_lanka",
+     "to": "maldives",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Same as from Bengal: until the 70th-80th day (31 Jan-10 Feb). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Westbound ships from Malacca, Pegu and Siam keep the same late-January deadline as Bengal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "and the same from Malacca, Pegu and Siam.",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_east_to_bengal",
+   "name": "Malacca, Sumatra, Java and Tenasserim to Bengal",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "Java, Sumatra and Tanasari also named as starting points"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the 90th to the 140th day (20 Feb-11 April), even to the 160th. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships for Bengal leave the Malay and Indonesian ports from late February to April.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "But from Java, Sumatra, Malacca and Tanasari to Bengal, sailing takes place from the 90th to the 140th days (20th Feb-11th April) and even to the 160th day.",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_china_champa_malacca",
+   "name": "China and Champa (Sanf) to Malacca in the Tirma",
+   "route_kind": "navigation",
+   "waypoints": [
+    "china_coast",
+    "champa",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "china_coast",
+     "to": "champa",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "champa",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "also to Java, Sumatra and Palembang"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "In al-Tirma, the spring of the year, i.e. the first hundred days of the Nayruz year (c. 23 Nov-2 March); a reliable ship from Sanf leaves about New Year; the latest reach Malacca by the 120th day (22 March). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "They usually reach Malacca just after the fleet for Calicut has sailed, and meet there the ships from Hormuz and Mecca.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Chinese and Champa ships come down to Malacca and the Indonesian ports in the NE monsoon, arriving as the Calicut fleet departs and meeting the western ships from Hormuz and Mecca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "From Sanf (Champa) and China to Malacca, Java, Sumatra, Palibang and that area they travel in al-Tirma meaning in the spring of the year, i.e. the first hundred days of the year",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_champa_palembang_java",
+   "name": "Champa (Sanf) to Palembang and Java",
+   "route_kind": "navigation",
+   "waypoints": [
+    "champa",
+    "palembang",
+    "java"
+   ],
+   "legs": [
+    {
+     "from": "champa",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "palembang",
+     "to": "java",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "In al-Tirma, the first hundred days of the year (c. 23 Nov-2 March). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The same spring season takes Champa and China ships to Palembang and Java.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "From Sanf (Champa) and China to Malacca, Java, Sumatra, Palibang and that area they travel in al-Tirma",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_malacca_calicut_fleet",
+   "name": "The Malacca fleet for Calicut",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "cape_comorin",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Leaves Malacca early in the year, usually just before the Champa and China ships arrive (by the 120th day, 22 March). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "A fleet regularly sailed from Malacca for Calicut each spring, timed so that it usually left just before the ships from Champa and China came in.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "and enter Malacca after the departure of the fleet for Kalikit. Thus they either coincide with it or it leaves slightly before their arrival",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_hormuz_malacca",
+   "name": "Ships from Hormuz to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "hormuz",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "At Malacca in the first quarter of the year, meeting the Champa/China ships. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from Hormuz were at Malacca in spring, where they met the ships from Champa and China.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "They meet the ships coming from Hormuz and Mecca in Malacca",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_mecca_malacca",
+   "name": "Ships from Mecca (Jidda) to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "aden",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "At Malacca in the first quarter of the year. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships 'from Mecca', i.e. the Red Sea, also met the eastern ships at Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "They meet the ships coming from Hormuz and Mecca in Malacca",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_malabar_sind",
+   "name": "Malabar to Sind via Soqotra or Masira and the Makran coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "masira",
+    "ras_al_hadd",
+    "ormara",
+    "cape_monze",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "masira",
+     "mode": "sea_open",
+     "note": "strike Soqotra or Masira and cross over"
+    },
+    {
+     "from": "masira",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": "sight the mountains of al-Hadd and Qahwan"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "ormara",
+     "mode": "sea_open",
+     "note": "course NE by E"
+    },
+    {
+     "from": "ormara",
+     "to": "cape_monze",
+     "mode": "sea_coastal",
+     "note": "follow the coast"
+    },
+    {
+     "from": "cape_monze",
+     "to": "sind",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Best to leave Malabar on the 100th day (2 March) and enter Sind on the 150th or 160th day (21 April or 1 May); not on the 170th-180th, when the west wind closes the shallow bay. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Bearing NE by E from off Ra’s al-Hadd to ‘Aruba; the entrance is covered only at high tide by about 1½ fathoms (OCR '1?'), dangerous for big ships. Entering and leaving Sind is likened to Bengal.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ibn Majid's route to Sind from Malabar is a long loop: west with the NE monsoon to Soqotra or Masira, then NE by E from al-Hadd to ‘Aruba (Ormara) and along the Makran coast to Bali Suraik. Qahwan is unidentified.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "But the journey to it from Mulaibar is best at the 100th day (2nd March) for he will strike Soqotra or Masira and its neighbourhood and cross over",
+     "page": "p.233"
+    },
+    {
+     "text": "so he can set course NE by E, until he strikes ‘Aruba and its neighbourhood, then he can follow the coast to Bali Suraik and can enter it on the 150th or 160th day (21st April or 1st May).",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_yemen_sind",
+   "name": "Yemen to Sind",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "ras_al_hadd",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "sind",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Best at the end of the Damani wind. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from Yemen should enter Sind at the end of the Damani wind.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "It is best to enter Sind from Yemen at the end of the Damani wind and from Hormuz from the 340th day (28th Oct) to the 170th day (11th May)",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_hormuz_sind",
+   "name": "Hormuz to Sind",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "jask",
+    "makran",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "jask",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "jask",
+     "to": "makran",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "makran",
+     "to": "sind",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the 340th day (28 Oct) to the 170th day (11 May); no good after that. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From Hormuz, Sind is open for over six months, late October to mid-May.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233"
+   ],
+   "quotes": [
+    {
+     "text": "and from Hormuz from the 340th day (28th Oct) to the 170th day (11th May) and it is no good after that.",
+     "page": "p.233"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_zanj",
+   "name": "India to the Zanj coast (by 10 Feb)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "zanj",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Up to the 80th day (10 Feb); from Gujarat on the 90th day (20 Feb) is a great risk. Ships late in the Indian season are often turned back by the Kaws and put into Aden, never reaching Zanj. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The NE monsoon passage from India to East Africa must be made by early February.",
+   "evidence": "explicit",
+   "pages": [
+    "p.233-234",
+    "p.237"
+   ],
+   "quotes": [
+    {
+     "text": "Travelling from India to al-Zanj should be done up to the 80th day of the year (10th Feb), it being no good after that",
+     "page": "p.233-234"
+    },
+    {
+     "text": "How many times has a man coming from India at the end of the Indian season found the Kaws winds causing him to return and put into Aden: and he will never touch Zanj.",
+     "page": "p.237"
+    }
+   ]
+  },
+  {
+   "key": "ch12_aden_zanj",
+   "name": "Aden and Yemen to the Zanj coast (October)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "cape_guardafui",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanj",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Start on the 320th or 330th day (8, 18 Oct). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From Aden and Yemen the Zanj run starts in October.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "those who travel from Aden and Yemen to Zanj should start on the 320th or the 330th day (8th, 18th Oct).",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_shihr_zanj",
+   "name": "Al-Shihr (the Ahqaf coast) to the Zanj coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "shihr",
+    "cape_guardafui",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "shihr",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanj",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Twenty days after the Aden dates (late Oct-early Nov); the poem says to set out from al-Ahqaf for Zanj when a certain star appears (Tibbetts: about 28 Oct). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from al-Shihr leave for East Africa about three weeks after those from Aden.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234",
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "From Shihr he should go 20 days later",
+     "page": "p.234"
+    },
+    {
+     "text": "Set out from al-Ahqaf to al-Zanj with sure knowledge.",
+     "page": "p.241"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zafar_zanj",
+   "name": "Zafar to the Zanj coast (Saba)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zafar",
+    "cape_guardafui",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "zafar",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanj",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the beginning of the Saba wind to the 70th day (31 Jan). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From Zafar a ship 'riding on the Saba winds' can leave for Zanj any time from the onset of the NE monsoon to the end of January.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234",
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "from Zafar from the beginning of the Saba wind to the 70th day (31st Jan) no harm will befall him for he is riding on the Saba winds",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_hormuz_zanj",
+   "name": "Hormuz to the Zanj coast (Saba)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "ras_al_hadd",
+    "cape_guardafui",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanj",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Same rule as from Zafar: from the beginning of the Saba to the 70th day (31 Jan). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from Hormuz to East Africa follow the same NE monsoon rule as those from Zafar.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "the same rule applies to him as applies to someone coming from Hormuz.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_mogadishu_zanj_madagascar",
+   "name": "Mogadishu and the Rim coast to Zanj and Madagascar",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mogadishu",
+    "zanj",
+    "madagascar"
+   ],
+   "legs": [
+    {
+     "from": "mogadishu",
+     "to": "zanj",
+     "mode": "sea_coastal",
+     "note": "'the Rim coast and the land of Mogadishu'"
+    },
+    {
+     "from": "zanj",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From a few days before the Nayruz New Year (c. 23 Nov) until the end of the Tirma (c. 2 March), when breezes of the Kaws begin on the Zanj route. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Southbound sailings from Mogadishu to Zanj and Madagascar run from late November to early March.",
+   "evidence": "explicit",
+   "pages": [
+    "p.237"
+   ],
+   "quotes": [
+    {
+     "text": "The beginning of the travel season from the Rim coast and the land of Mogadishu to Zanj and Madagascar is before the New Year by a few days until [the end of] the Tirma",
+     "page": "p.237"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zanj_hormuz",
+   "name": "Zanj to Hormuz (October)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zanj",
+    "cape_guardafui",
+    "ras_al_hadd",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "zanj",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "At the turn of the monsoons (October), per the seasonal poem; Tibbetts notes these routes seem contrary to the season but are possible in October before the Azyab is fully set in. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The closing poem lists voyages possible at the turn of the monsoon, including from Zanj (or Aden) to Hormuz.",
+   "evidence": "explicit",
+   "pages": [
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "The people of Madagascar come out towards Zanj and those / Who desire Hormuz from Zanj or Aden.",
+     "page": "p.241"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gujarat_bengal",
+   "name": "Gujarat to Bengal",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "cape_comorin",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the end of the Zaman (NE monsoon) on the 140th day (11 April) up to the beginning of the Zaman on the 310th day (28 Sept). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Gujarat ships sail for Bengal through the SW monsoon months, April to late September.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "The journey to Bengal begins at the end of the Zaman wind from Gujerat on the 140th day (11th April) and up to the beginning of the Zaman which is the 310th day (28th Sept).",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_malabar_bengal",
+   "name": "Malabar to Bengal",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "cape_comorin",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "From the end of the Zaman on the 150th day (21 April); in the Damani wind up to the 320th day (8 Oct), no good after. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From Malabar the Bengal season runs from late April to early October.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "In Mulaibar the end of the Zaman is the 150th day (21st April) and in the Damani wind one can sail to the 320th day (8th Oct) but it is no good after that.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_diu_bengal",
+   "name": "Diu and Dilwara to Bengal",
+   "route_kind": "navigation",
+   "waypoints": [
+    "diu",
+    "cape_comorin",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "diu",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "Dilwara is the neighbouring port"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "As from Gujarat/Malabar: April to late September/early October. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The Gujarati ports of Diu and Dilwara follow the same eastward season to Bengal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "Similarly from Diu and Dilwara to the land of Bengal, Siam, Pegu, Tanasari, Martaban and Malacca.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_diu_pegu_martaban",
+   "name": "Diu and Dilwara to Pegu and Martaban",
+   "route_kind": "navigation",
+   "waypoints": [
+    "diu",
+    "cape_comorin",
+    "martaban",
+    "pegu"
+   ],
+   "legs": [
+    {
+     "from": "diu",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "martaban",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "martaban",
+     "to": "pegu",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Same season as to Bengal (April to Sept/Oct). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Diu and Dilwara ships also sail for the Burmese ports of Pegu and Martaban.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "Similarly from Diu and Dilwara to the land of Bengal, Siam, Pegu, Tanasari, Martaban and Malacca.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_diu_malacca",
+   "name": "Diu and Dilwara to Tenasserim, Siam and Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "diu",
+    "cape_comorin",
+    "tenasserim",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "diu",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "tenasserim",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tenasserim",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "Tanasari, gateway to Siam"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Same season as to Bengal (April to Sept/Oct). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The same eastward season takes Gujarati ships to Tenasserim, Siam and Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "Similarly from Diu and Dilwara to the land of Bengal, Siam, Pegu, Tanasari, Martaban and Malacca.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_maldives_malabar",
+   "name": "Maldives to Malabar",
+   "route_kind": "navigation",
+   "waypoints": [
+    "maldives",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "maldives",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Voyages from the Maldives start when the Bishkali rains (end of SW monsoon, end Sept-early Oct) cease; the run to Malabar can be earlier because they are close. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Within the Maldives ships can go from island to island even in strong south winds and rain, where islands are in sight of each other, as with the Tanbuliyat.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The short passage from the Maldives to Malabar can be made before the end-of-monsoon rains have fully stopped.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "The voyage from there to Mulaibar can be before that because they are not far apart",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_konkan_cambay",
+   "name": "Konkan to Kanbaya (Cambay) in the closed season",
+   "route_kind": "navigation",
+   "waypoints": [
+    "konkan",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "konkan",
+     "to": "cambay",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small reliable ships"
+   ],
+   "seasonality": "Possible even when the sea is closed (SW monsoon), in small ships only. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Coastal traffic between Konkan and the Gulf of Cambay continues through the closed season in small, reliable craft.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "When the sea is closed, it is still possible to travel from Konkan to Kanbaya and its neighbourhood when small reliable ships are used, but not with big ships.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_sumatra_africa",
+   "name": "Ocean side of Sumatra (Fansur, Manaqabu) to the African coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "barus",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "barus",
+     "to": "zanj",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean; Manaqabu (Minangkabau) is the other port named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Begins on the 60th day (21 Jan) and is not good at any other time. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ibn Majid gives a single January season for the direct crossing from the western (ocean) side of Sumatra to Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "and the ocean side of Sumatra to the African coast begins on the 60th day of the year (21st Jan) and is not good at any other time.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_java_africa",
+   "name": "Java (Sunda bari and Lasem) to the African coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "lasem",
+    "sunda_strait",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "lasem",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "zanj",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "As from Sumatra: the 60th day (21 Jan). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The same January season applies from the Sunda Strait and Lasem in Java to the African coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234"
+   ],
+   "quotes": [
+    {
+     "text": "The same applies from Sunda bari and Lasem in Java.",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_sofala_zanj",
+   "name": "Sofala and al-Akhwar to the Zanj coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "sofala",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "sofala",
+     "to": "zanj",
+     "mode": "sea_coastal",
+     "note": "al-Akhwar (estuaries coast) also"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Only at the end of the Damani wind, every man according to his place and boat; southern-climate sailors leaving at the end of the Dabur must put up with rain as far as the equator. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from Sofala and the Mozambique estuaries sail north to the Zanj coast at the end of the Damani wind.",
+   "evidence": "explicit",
+   "pages": [
+    "p.234-235"
+   ],
+   "quotes": [
+    {
+     "text": "Similarly with people from Sofala and the estuary region (Akhwar) to the Zanj coast",
+     "page": "p.234"
+    }
+   ]
+  },
+  {
+   "key": "ch12_timor_java",
+   "name": "Timor to Java (and the southern islands)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "timor",
+    "java"
+   ],
+   "legs": [
+    {
+     "from": "timor",
+     "to": "java",
+     "mode": "sea_open",
+     "note": "Maliku (Moluccas) and al-Ghur also sail only in this season"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Only at the end of the Damani wind. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "From Timor to Java, and from Maliku, al-Ghur, Java and all the southern islands, ships sail only at the end of the Damani wind.",
+   "evidence": "explicit",
+   "pages": [
+    "p.235"
+   ],
+   "quotes": [
+    {
+     "text": "and from the land of Timor to Jawa and the neighbouring places, from Maliku, al-Ghur and Jawa and all the islands of the South: they only travel at the end of the Damani wind",
+     "page": "p.234-235"
+    }
+   ]
+  },
+  {
+   "key": "ch12_timor_java_malacca_champa",
+   "name": "Timor Shashi or Java to Malacca and Champa (seasonal poem)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "timor",
+    "java",
+    "melaka",
+    "champa"
+   ],
+   "legs": [
+    {
+     "from": "timor",
+     "to": "java",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "java",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "champa",
+     "mode": "sea_open",
+     "note": "Sanf (Champa) the other destination"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "At the turn of the monsoon (October-November), per the closing poem. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The poem ends its list of possible voyages with sailings from Timor Shashi or Java to Malacca and Sanf (Champa).",
+   "evidence": "explicit",
+   "pages": [
+    "p.242"
+   ],
+   "quotes": [
+    {
+     "text": "And he can come out from Timor Shashi or Java / To Mala‘qa and Sanf in this manner.",
+     "page": "p.242"
+    }
+   ]
+  },
+  {
+   "key": "ch12_jamis_fila_malacca",
+   "name": "Landfall at Jamis Fila when making for Sumatra or Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jamis_fila",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "jamis_fila",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Danger especially on or soon after the 170th day (11 May). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Do not doze: ships tend to fall towards Mahkapang (west coast of Sumatra) and away from Jamis, and the coast looms up close; risk of wreck.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Making the Sumatran landfall at Jamis Fila (Pulau Breueh) in mid-May, ships are set towards the Sumatran coast at Mahkapang.",
+   "evidence": "explicit",
+   "pages": [
+    "p.235"
+   ],
+   "quotes": [
+    {
+     "text": "when you approach Jamis Fila when you are aiming for Sumatra or Malacca on the 170th day (11th May) or soon after, be especially careful of dozing off.",
+     "page": "p.235"
+    }
+   ]
+  },
+  {
+   "key": "ch12_bengal_approach_fashash",
+   "name": "Approaching Bengal past Fashash",
+   "route_kind": "navigation",
+   "waypoints": [
+    "palmyras_point",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "palmyras_point",
+     "to": "bengal_satgaon",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "About the 180th day (21 May), at the beginning of the SW monsoon, when winds should be SSW, SW or west. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Do not approach Fashash too closely: a sudden SE breeze blowing broadside will drive the ship onto the shoals (Tibbetts's note here: the Mahanadi mouth; Part IV: Palmyras Point).",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "On the approach to Bengal in late May, ships must keep off the Fashash shoals because of changeable breezes.",
+   "evidence": "explicit",
+   "pages": [
+    "p.235-236"
+   ],
+   "quotes": [
+    {
+     "text": "beware lest you approach Fashash too closely and then a south-eastern breeze springs up, blowing broadside on.",
+     "page": "p.235"
+    }
+   ]
+  },
+  {
+   "key": "ch12_berbera_bab_nnw",
+   "name": "Berbera past Jebel al-Miss towards the Bab (NNW course)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "berbera",
+    "jebel_al_miss",
+    "bab_el_mandeb"
+   ],
+   "legs": [
+    {
+     "from": "berbera",
+     "to": "jebel_al_miss",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "jebel_al_miss",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "tardarid (large open boats)"
+   ],
+   "seasonality": "Danger when a strong Azyab breeze springs up. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Bearing NNW; the Azyab here blows from ENE and strikes at right angles, especially dangerous for tardarid. A weak wind at the end of a storm is deflected along the Somali coast to SSE or SE. (Tibbetts: presumably sailing from Berbera to Aden or the Bab.)",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Off Jebel al-Miss between Berbera and Zaila‘ a strong ENE Azyab breeze hits ships on their NNW course broadside, as at Fashash.",
+   "evidence": "explicit",
+   "pages": [
+    "p.235-236"
+   ],
+   "quotes": [
+    {
+     "text": "There the wind comes from ENE and the bearing should be NNW, so that it falls upon you at right angles. This occurs especially with tardarid",
+     "page": "p.235"
+    }
+   ]
+  },
+  {
+   "key": "ch12_arakan_inshore",
+   "name": "Inshore passage to Rakang (Arakan) inside the Hayumayu reef",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hayumayu_reef",
+    "akyab"
+   ],
+   "legs": [
+    {
+     "from": "hayumayu_reef",
+     "to": "akyab",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "The reef is only two-thirds of a fathom deep and the route runs between it and the mainland; the mountains of Rakang and the Mayu estuary are in sight; along the coast depths run between 12 and 18 fathoms.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Approaching Arakan, ships pass between the shallow Hayumayu reef and the mainland.",
+   "evidence": "explicit",
+   "pages": [
+    "p.236"
+   ],
+   "quotes": [
+    {
+     "text": "Beware of approaching the reef of Hayumayu when trying to approach Rakang for it is only two-thirds of a fathom deep and the route goes between it and the mainland.",
+     "page": "p.236"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_oman_landfall",
+   "name": "India and Gujarat to Qalhat and Maskat: crossing to Ra’s al-Hadd",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "ras_al_hadd",
+    "qalhat",
+    "muscat"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": "cross NW or NW by W; aim for Ra’s Bish or Jabal Sariq SW of al-Hadd"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "qalhat",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qalhat",
+     "to": "muscat",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Dangerous for heavy ships from New Year to the 70th day (c. 23 Nov-31 Jan), in the 'days of the Banat' (NW winds of Dec-Jan). Approaches to al-Hadd begin on the 140th day (11 April), Masira the 150th; Soqotra and Qalhat best up to the 130th day (1 April); after the 160th Jebel Sariq is better than al-Hadd. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Cross NW or NW by W because the Shimal coming off the Arabian coastal mountains blows ships away from al-Hadd; strive to make the coast at Ra’s Bish or Jabal Sariq, or end up in Sind or Makran.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from India and Gujarat bound for Qalhat and Maskat must make the Arabian coast south-west of Ra’s al-Hadd and work up to it; many who fail land up in Sind or Makran.",
+   "evidence": "explicit",
+   "pages": [
+    "p.236-237"
+   ],
+   "quotes": [
+    {
+     "text": "when you come from India or Gujerat to the Atwah and when you wish to sail between the coasts, cross NW or NW by W",
+     "page": "p.236"
+    },
+    {
+     "text": "Strive hard to reach the coast at Ra’s Bish or Jabal Sariq for fear of the Dafana. This happens east of the Arabian peninsula and most of those who attempt this land up in Sind or Makran.",
+     "page": "p.236"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_aden_landfalls",
+   "name": "India to Aden: landfalls on Soqotra and Guardafui",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "socotra",
+    "cape_guardafui",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "socotra",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "or the Brothers (Samha, Darza); Hafuni from the 150th day"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Approaching Soqotra at or before the 100th day (2 March) is better than approaching Guardafui, Samha or Darza, which should be approached around the 120th day (22 March); approaches to Guardafui begin on the 140th day, Hafuni on the 150th. From the 180th day (21 May) landfalls from Hafuni southwards meet no opposition. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Coming from Yemen around the 130th day, do not leave Soqotra to the left. Beware the Bays of Binna and Halila about the 120th day, and take measurements when the land is out of sight.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Landfall rules for ships from India entering the Gulf of Aden: make Soqotra early, Guardafui and the Brothers later in March.",
+   "evidence": "explicit",
+   "pages": [
+    "p.236-237"
+   ],
+   "quotes": [
+    {
+     "text": "Approaching Soqotra at or before the 100th day (2nd March) is better than approaching Guardafui or Samha or Darza which should be approached around the 120th day (22nd March).",
+     "page": "p.237"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_jask_hormuz",
+   "name": "India to Hormuz via a landfall at Jash (Jask)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "jask",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "jask",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "jask",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Landfall at Jash is safe even as early as the 100th day (2 March) for ships bound for Hormuz. A ship passing east of Jawadir (unidentified) on the 170th (11 May) will be forced to moor there. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships bound for Hormuz can make their landfall at Jask early in March.",
+   "evidence": "explicit",
+   "pages": [
+    "p.237"
+   ],
+   "quotes": [
+    {
+     "text": "If you beat the monsoon and approach Jash even as early as on the 100th day (2nd March), it will not matter if you are bound for Hormuz especially with good ships.",
+     "page": "p.237"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zanzibar_zafar",
+   "name": "Zanzibar to Zafar in the Kaws, passing Soqotra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zanzibar",
+    "cape_guardafui",
+    "socotra",
+    "zafar"
+   ],
+   "legs": [
+    {
+     "from": "zanzibar",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "socotra",
+     "to": "zafar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "In the Kaws (SW monsoon). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Keep away from Soqotra except when necessary, as here.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships from Zanzibar to Zafar in the SW monsoon (like those from Hormuz) may have to close Soqotra.",
+   "evidence": "explicit",
+   "pages": [
+    "p.237"
+   ],
+   "quotes": [
+    {
+     "text": "It does no good to get too near Soqotra except when necessary in the Kaws winds when coming from Hormuz or from Zanzibar to Zafar.",
+     "page": "p.237"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ancients_aden_india",
+   "name": "Aden to India in the time of the Karimi merchants (250th day)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "socotra",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "Soqotra left to the north both going and coming"
+    },
+    {
+     "from": "socotra",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Karimi merchants",
+    "Majid b. Muhammad b. ‘Amr (Ibn Majid's father), pilot"
+   ],
+   "vessels": [],
+   "seasonality": "The ancients sailed from Aden to India on the 250th day (30 July?), never free of the zuhun of Shihr. 'Ali al-Hubbi sailed with Ibn Majid's father on the 140th day (11 April?) and was over Soqotra by the 160th. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "An old rahmanj (pilot book): if a mountain seen half above the water gives no bottom when sounded, it is Soqotra; if it strikes bottom, it is the land of Shihr. Strong steady winds from Fartak to India prevented typhoons, but the zuhun between Guardafui and Soqotra were worse.",
+   "period_label": "time of the Karimi merchants, Mamluk and Rasulid rule (before c. 1454)",
+   "period_start": 1250,
+   "period_end": 1454,
+   "summary": "Ibn Majid records the older calendar, used in the time of the Karimi merchants under the Mamluks and Rasulids: they sailed from Aden to India at the height of the SW monsoon in late July. These seasons have since changed and merchants no longer know them.",
+   "evidence": "explicit",
+   "pages": [
+    "p.238"
+   ],
+   "quotes": [
+    {
+     "text": "this was before these days in the beginning of the time of the Karimi merchants and during the Turkish dynasty and the rule of the Beni Ghassan, they used to leave Soqotra to the north both coming and going",
+     "page": "p.238"
+    },
+    {
+     "text": "When you see the mountain sticking halfway above the water, sound the depth and if there is no bottom it is Soqotra",
+     "page": "p.238"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ancients_atwah_bengal",
+   "name": "Atwah coast to Bengal in the time of the ancients (270th day)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "cape_comorin",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "The 270th day (19 Aug?). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "time of the Karimi merchants (before c. 1454)",
+   "period_start": 1250,
+   "period_end": 1454,
+   "summary": "The earlier pilots sailed from the Oman coast to Bengal in mid-August.",
+   "evidence": "explicit",
+   "pages": [
+    "p.238"
+   ],
+   "quotes": [
+    {
+     "text": "They used to travel from al-Atwah to Bengal on the 270th day of the year (19th Aug?) and from Aden to India on the 250th (30th July?)",
+     "page": "p.238"
+    }
+   ]
+  },
+  {
+   "key": "ch12_bab_zaila_october",
+   "name": "From the Bab to Zaila‘ when Simak rises (avoid Siyara)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "zaila"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "zaila",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "When Simak rises at the Bab (early October, c. 13 days after Ghurab at the end of September); heavier ships can then no longer cross from Yemen to India. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "At the end of the SW monsoon the poem advises sailing for Zaila‘ rather than Siyara.",
+   "evidence": "explicit",
+   "pages": [
+    "p.240"
+   ],
+   "quotes": [
+    {
+     "text": "And when Simak rises at Mandab / Take Zaila‘ but avoid Siyara and al-Hazn.",
+     "page": "p.240"
+    },
+    {
+     "text": "Whenever Ghurab shines in the dawn, heavier ships / In Yemen are prevented from crossing to India.",
+     "page": "p.240"
+    }
+   ]
+  },
+  {
+   "key": "ch12_husaib_aden_shihr",
+   "name": "Al-Husaib and Aden to al-Shihr in small craft (October)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "al_husaib",
+    "bab_el_mandeb",
+    "aden",
+    "shihr"
+   ],
+   "legs": [
+    {
+     "from": "al_husaib",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "sanbuk",
+    "khaff",
+    "shira"
+   ],
+   "seasonality": "At the rising of Simak (early October). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Small boats of several types can reach al-Shihr from the Zabid coast and Aden in October.",
+   "evidence": "explicit",
+   "pages": [
+    "p.240"
+   ],
+   "quotes": [
+    {
+     "text": "He will reach, in a sanbuk or a khaff or a shira, / Unto Shihr from al-Husaib and from Aden.",
+     "page": "p.240"
+    }
+   ]
+  },
+  {
+   "key": "ch12_hormuz_konkan_autumn",
+   "name": "Hormuz to Konkan at the onset of the NE monsoon",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "ras_al_hadd",
+    "konkan"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "konkan",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Once the NE monsoon has set in and the rains have cleared (October-November). (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The poem says that every traveller can then leave Hormuz for Konkan, India and Yemen at the same time.",
+   "evidence": "explicit",
+   "pages": [
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "Every traveller can come out of Hormuz / Toward Konkan, India and to Yemen at the same time.",
+     "page": "p.241"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_maldives_shatijam",
+   "name": "From India and the Maldives to Shatijam (Chittagong)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "maldives",
+    "chittagong"
+   ],
+   "legs": [
+    {
+     "from": "maldives",
+     "to": "chittagong",
+     "mode": "sea_open",
+     "note": "also from India"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Late travellers, per a verse in the poem; Tibbetts notes the verse is a marginal afterthought and hardly fits the season. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "A marginal verse says that every late traveller from India and the Maldives enters Shatijam.",
+   "evidence": "explicit",
+   "pages": [
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "Every late traveller enters Shatijam / When he comes from India and the Maldives",
+     "page": "p.241"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gulf_outbound_after_pearling",
+   "name": "Bahrain and Shatt al-Furat outward after the pearling season",
+   "route_kind": "navigation",
+   "waypoints": [
+    "basra",
+    "bahrain",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "basra",
+     "to": "bahrain",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bahrain",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "pearls"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Autumn, after the pearl diving has ended. (Nayruz day numbers; Tibbetts's Gregorian equivalents in brackets; Nayruz New Year c. 23 Nov.)",
+   "duration": "",
+   "method": "Tibbetts: at this time ships set out from Bahrain, not towards it, on the Ocean run; from Shatt al-Furat some sail out of necessity if they have cargoes.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The poem notes that no one but Bahrainis aims for Bahrain once diving has ceased, and that from the Shatt al-Furat (Basra) some sail out with cargoes out of necessity.",
+   "evidence": "implied",
+   "pages": [
+    "p.241"
+   ],
+   "quotes": [
+    {
+     "text": "The resolute man would not aim for Bahrain / Except its own people, for diving has ceased at this time.",
+     "page": "p.241"
+    },
+    {
+     "text": "Similarly from Shatt al-Furat and its land / Some find it possible out of necessity if they have cargoes.",
+     "page": "p.241"
+    }
+   ]
+  }
+ ]
+}

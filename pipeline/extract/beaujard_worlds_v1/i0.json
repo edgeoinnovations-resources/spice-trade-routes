@@ -1,0 +1,2246 @@
+{
+ "book_id": "beaujard_worlds_v1",
+ "chapter": {
+  "number": null,
+  "label": "Introduction",
+  "title": "The Geography of the Indian Ocean and Its Navigation",
+  "pdf_pages": [
+   70,
+   94
+  ],
+  "printed_pages": "PDF 70-94",
+  "summary": "A geographic primer on the Indian Ocean: its basins, the Strait of Malacca as the link to the China Sea, the monsoon wind cycle month by month, the main surface currents, and the special conditions of the Red Sea and Persian Gulf. Beaujard then sets out the seasonal sailing calendar using the sixteenth-century pilot Sulaymān al-Mahrī and the fifteenth-century Ibn Mājid: Gujarat/Malabar/Aden to Malacca and Sumatra, Aden–Gujarat–Malabar, departures to East Africa from Aden, Hormuz, India and Sumatra, and Swahili-coast runs to Kilwa, Sofala and Madagascar. He describes Madagascar's geography and the stellar navigation techniques of Arab, Gujarati/Konkani and Chola pilots (kamal, khashaba, Jacob's staff), the compass passing from China to the Muslim world, and the cross-staff passing to Zheng He's fleet and to the Portuguese. Spices are not discussed directly; the chapter supplies the seasonal sailing frame within which they moved.",
+  "period_label": "perennial geography; sailing data mainly 13th-16th c. CE",
+  "period_start": -300,
+  "period_end": 1600
+ },
+ "places": [
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (Canton)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "region",
+   "role": "Representative point for the Chinese sea ports, which ships from the southern seas reached with the southwest wind (busiest May to October); departures from China ran from late November to 1 March.",
+   "spices": [],
+   "pages": [
+    "PDF 74",
+    "PDF 77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "southern_seas",
+   "name": "Southern Seas (Nanhai)",
+   "historical_names": [
+    "southern seas"
+   ],
+   "modern_location": "South China Sea / insular Southeast Asia (representative point)",
+   "type": "region",
+   "lat": 5.0,
+   "lon": 108.0,
+   "coord_confidence": "region",
+   "role": "Origin of the ships that came to China with the southwest monsoon.",
+   "spices": [],
+   "pages": [
+    "PDF 74"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "'The crossing point between the Indian Ocean and the China Sea'.",
+   "spices": [],
+   "pages": [
+    "PDF 72"
+   ],
+   "quote": {
+    "text": "The narrow channel of the Strait of Malacca is the crossing point between the Indian Ocean and the China Sea, to the north.",
+    "page": "PDF 72"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [
+    "Malāqa"
+   ],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Destination of the monsoon sailings from Gujarat, Malabar and Aden in Sulaymān al-Mahrī's sailing calendar; ships from China leaving in November could reach it and cross the Bay of Bengal in one journey.",
+   "spices": [],
+   "pages": [
+    "PDF 76",
+    "PDF 77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pasai",
+   "name": "Samudra-Pasai (Sumatra)",
+   "historical_names": [
+    "Shumatra"
+   ],
+   "modern_location": "Aceh, Sumatra",
+   "type": "port",
+   "lat": 5.15,
+   "lon": 97.25,
+   "coord_confidence": "approximate",
+   "role": "'Shumatra' in al-Mahrī's list of 'downwind' ports (interpreted here as Samudra in northern Sumatra); Ibn Mājid gives departures from Sumatra to East Africa from the 60th day of the Nairūz.",
+   "spices": [],
+   "pages": [
+    "PDF 76",
+    "PDF 77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tenasserim",
+   "name": "Tenasserim",
+   "historical_names": [
+    "Tanāsarī"
+   ],
+   "modern_location": "Tanintharyi, Myanmar",
+   "type": "port",
+   "lat": 12.08,
+   "lon": 99.0,
+   "coord_confidence": "approximate",
+   "role": "One of the 'downwind' ports of the Bay of Bengal reached from Gujarat and Malabar.",
+   "spices": [],
+   "pages": [
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "martaban",
+   "name": "Martaban",
+   "historical_names": [
+    "Martaban"
+   ],
+   "modern_location": "Mottama, Myanmar",
+   "type": "port",
+   "lat": 16.53,
+   "lon": 97.6,
+   "coord_confidence": "approximate",
+   "role": "One of the ports reached from Malabar at the 160th day from the Nairūz.",
+   "spices": [],
+   "pages": [
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal ports",
+   "historical_names": [
+    "Banjāla"
+   ],
+   "modern_location": "West Bengal, India / Bangladesh",
+   "type": "port",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "region",
+   "role": "'Banjāla' (Bengal), among the 'downwind' ports reached from western India.",
+   "spices": [],
+   "pages": [
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [
+    "Gujerat"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 22.0,
+   "lon": 72.0,
+   "coord_confidence": "region",
+   "role": "Departure region for Aden (October–December) and for Malacca, Sumatra, Tenasserim and Bengal; the Oman–Gujarat crossing was open all year. Gujarati and Konkani Indians formed one of the three schools of deep-sea pilots.",
+   "spices": [],
+   "pages": [
+    "PDF 76",
+    "PDF 86",
+    "PDF 92"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "konkan",
+   "name": "Konkan",
+   "historical_names": [],
+   "modern_location": "Konkan coast, Maharashtra/Goa, India",
+   "type": "region",
+   "lat": 17.0,
+   "lon": 73.3,
+   "coord_confidence": "region",
+   "role": "Destination from Aden at the 280th day; its pilots were one of the three schools of deep-sea navigators.",
+   "spices": [],
+   "pages": [
+    "PDF 76",
+    "PDF 86"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar coast",
+   "historical_names": [
+    "Manībār"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Reached from Aden October–February or late August–September; departure point for Malacca, Sumatra, Tenasserim, Martaban and Bengal; Marco Polo sailed from Malabar to Zanzibar in twenty days.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 75",
+    "PDF 76",
+    "PDF 77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut (Kozhikode)",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Ibn Battūta reports the trip from Calicut to Ẓafār took one month.",
+   "spices": [],
+   "pages": [
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zafar",
+   "name": "Ẓafār (Dhofar)",
+   "historical_names": [
+    "Zafar",
+    "Dhofar"
+   ],
+   "modern_location": "near Salalah, Oman",
+   "type": "port",
+   "lat": 17.0,
+   "lon": 54.1,
+   "coord_confidence": "approximate",
+   "role": "South Arabian port reached from Calicut in one month (Ibn Battūta).",
+   "spices": [],
+   "pages": [
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Chokepoint rounded by ships from western India to the Bay of Bengal and Southeast Asia (geographically required).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Limit of the northeasterly trade winds in November and March; the far side of the Bay of Bengal crossing from Malacca.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 74",
+    "PDF 75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palk_strait",
+   "name": "Palk Strait",
+   "historical_names": [],
+   "modern_location": "Between India and Sri Lanka",
+   "type": "strait",
+   "lat": 9.9,
+   "lon": 79.6,
+   "coord_confidence": "exact",
+   "role": "Southern end of the March 'line of discontinuity' that divides the Bay of Bengal into two wind zones.",
+   "spices": [],
+   "pages": [
+    "PDF 75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arakan",
+   "name": "Arakan",
+   "historical_names": [],
+   "modern_location": "Rakhine, Myanmar",
+   "type": "region",
+   "lat": 20.15,
+   "lon": 92.9,
+   "coord_confidence": "region",
+   "role": "Northern end of the March wind discontinuity line across the Bay of Bengal.",
+   "spices": [],
+   "pages": [
+    "PDF 75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "oman",
+   "name": "Oman",
+   "historical_names": [],
+   "modern_location": "Sultanate of Oman",
+   "type": "region",
+   "lat": 23.6,
+   "lon": 58.6,
+   "coord_confidence": "region",
+   "role": "Departure point for India at any time except May–July; from Oman to Gujarat 'the sea is not closed for any part of the year' (Ibn Mājid).",
+   "spices": [],
+   "pages": [
+    "PDF 76",
+    "PDF 92"
+   ],
+   "quote": {
+    "text": "Travel from Oman to India could be undertaken at any time during the year except between May and July.",
+    "page": "PDF 76"
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "West coast of India",
+   "historical_names": [],
+   "modern_location": "Western India (representative point near Goa)",
+   "type": "region",
+   "lat": 15.5,
+   "lon": 73.8,
+   "coord_confidence": "region",
+   "role": "Harbours largely closed at the height of the southwest monsoon (June–September); ships from here reached Aden in April.",
+   "spices": [],
+   "pages": [
+    "PDF 75",
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "Most of the Indian harbors were closed at the height of the southwest monsoon.",
+    "page": "PDF 75"
+   }
+  },
+  {
+   "key": "south_india",
+   "name": "South India",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu / Kerala (representative point)",
+   "type": "region",
+   "lat": 10.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "Ships departed from South India between March and June.",
+   "spices": [],
+   "pages": [
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Hub of the western Indian Ocean sailing calendar: arrivals from western India in April; departures for Malabar (Oct–Feb or late Aug–Sep), for Malacca (c. 15 August) and for East Africa (8–18 October).",
+   "spices": [],
+   "pages": [
+    "PDF 76",
+    "PDF 77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_arabia",
+   "name": "South Arabian coast",
+   "historical_names": [
+    "Arabia"
+   ],
+   "modern_location": "Yemen / Dhofar coast (representative point)",
+   "type": "region",
+   "lat": 15.5,
+   "lon": 50.0,
+   "coord_confidence": "region",
+   "role": "Difficult to sail or berth during the southwest monsoon; part of it could be followed back to India between June and October.",
+   "spices": [],
+   "pages": [
+    "PDF 75",
+    "PDF 76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Departure point for East Africa around the 70th day of the Nairūz (31 January).",
+   "spices": [],
+   "pages": [
+    "PDF 77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran/Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Beyond Hormuz the Persian Gulf currents run northwest–southeast in summer and the reverse in the cooler season.",
+   "spices": [],
+   "pages": [
+    "PDF 82"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [],
+   "modern_location": "Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Chokepoint rounded by ships from Aden to East Africa (geographically required).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "east_africa",
+   "name": "East African coast (as-Sawāḥil)",
+   "historical_names": [
+    "as-Sawāḥil"
+   ],
+   "modern_location": "Kenya / Tanzania coast (representative point)",
+   "type": "region",
+   "lat": -6.0,
+   "lon": 39.3,
+   "coord_confidence": "region",
+   "role": "Reached from Aden, Hormuz, India and Sumatra on Ibn Mājid's schedule; ships arrived when agricultural work was minimal; return April–May or August.",
+   "spices": [],
+   "pages": [
+    "PDF 77",
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "Fortunately for trade, ships arrived on the East African coast when agricultural activities were minimal.",
+    "page": "PDF 77"
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Marco Polo describes the sailing from Malabar to Zanzibar in twenty days, return three months.",
+   "spices": [],
+   "pages": [
+    "PDF 77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_prason",
+   "name": "Cape Delgado",
+   "historical_names": [
+    "Cape Delgado"
+   ],
+   "modern_location": "Tanzania–Mozambique border",
+   "type": "cape",
+   "lat": -10.68,
+   "lon": 40.64,
+   "coord_confidence": "exact",
+   "role": "Where the South Equatorial Current's northern branch hits Africa and divides; beyond it ships sailed south at the beginning of the austral summer.",
+   "spices": [],
+   "pages": [
+    "PDF 74",
+    "PDF 77",
+    "PDF 80"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "Departure for Sofala best between 14 November and 2 January (Ibn Mājid); its pilots sailed for Madagascar on the 90th day.",
+   "spices": [],
+   "pages": [
+    "PDF 77",
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [
+    "Sufāla",
+    "as-Sufāl"
+   ],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Southern terminus of Swahili coastal sailing; return north best on the 170th day (c. 11 May) or 17 April–17 May.",
+   "spices": [],
+   "pages": [
+    "PDF 77",
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [
+    "al-Qumr"
+   ],
+   "modern_location": "Madagascar (representative point on the northwest coast)",
+   "type": "island",
+   "lat": -15.7,
+   "lon": 46.3,
+   "coord_confidence": "region",
+   "role": "Reached from as-Sawāḥil en route to Sofala; geography, winds and currents described in detail; large bays on the northwest coast offer harbours.",
+   "spices": [],
+   "pages": [
+    "PDF 78",
+    "PDF 83",
+    "PDF 84",
+    "PDF 85"
+   ],
+   "quote": {
+    "text": "Several large bays indent the northwest coast, offering harbors for ships.",
+    "page": "PDF 85"
+   }
+  },
+  {
+   "key": "toamasina",
+   "name": "Toamasina (Tamatave)",
+   "historical_names": [
+    "Tamatave"
+   ],
+   "modern_location": "Madagascar",
+   "type": "port",
+   "lat": -18.15,
+   "lon": 49.4,
+   "coord_confidence": "exact",
+   "role": "Point where the South Equatorial Current hits Madagascar before dividing.",
+   "spices": [],
+   "pages": [
+    "PDF 80"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "indonesia_south",
+   "name": "Southern Indonesian waters",
+   "historical_names": [],
+   "modern_location": "Indian Ocean south of Java (representative point)",
+   "type": "region",
+   "lat": -10.0,
+   "lon": 105.0,
+   "coord_confidence": "region",
+   "role": "Eastern end of the South Equatorial Current crossing the Indian Ocean between 10°S and 20°S.",
+   "spices": [],
+   "pages": [
+    "PDF 80",
+    "PDF 81"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "suez",
+   "name": "Northern Red Sea (Gulf of Suez)",
+   "historical_names": [
+    "Clysma"
+   ],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 29.97,
+   "lon": 32.53,
+   "coord_confidence": "region",
+   "role": "Representative point for the northern Red Sea, hard to reach against the north-northwest winds.",
+   "spices": [],
+   "pages": [
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "berenike",
+   "name": "Berenike",
+   "historical_names": [
+    "Berenice"
+   ],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 23.91,
+   "lon": 35.47,
+   "coord_confidence": "exact",
+   "role": "Port whose development is partly explained by the Red Sea zone of calms that stopped northbound traffic.",
+   "spices": [],
+   "pages": [
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aydhab",
+   "name": "'Aydhab",
+   "historical_names": [
+    "Aydhab"
+   ],
+   "modern_location": "Halaib Triangle, Sudan/Egypt",
+   "type": "port",
+   "lat": 22.33,
+   "lon": 36.49,
+   "coord_confidence": "approximate",
+   "role": "Red Sea port whose rise is partly explained by the zone of calms between 18° and 20°N.",
+   "spices": [],
+   "pages": [
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jeddah",
+   "historical_names": [],
+   "modern_location": "Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Red Sea port whose rise is partly explained by the zone of calms.",
+   "spices": [],
+   "pages": [
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Entrance of the Red Sea, easily reached from Egypt June–September.",
+   "spices": [],
+   "pages": [
+    "PDF 78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 23.0,
+   "lon": 113.0,
+   "coord_confidence": "region",
+   "role": "Source of the compass transmitted to the Muslim world; Zheng He's sailor reinvented the Indian Ocean cross-staff.",
+   "spices": [],
+   "pages": [
+    "PDF 87",
+    "PDF 91"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "western_indian_ocean_muslim",
+   "name": "Western Indian Ocean (Muslim world)",
+   "historical_names": [],
+   "modern_location": "Persian Gulf (representative point)",
+   "type": "region",
+   "lat": 26.0,
+   "lon": 52.0,
+   "coord_confidence": "region",
+   "role": "Arab pilots adopted the Chinese compass and used stellar latitude instruments (kamal, khashaba).",
+   "spices": [],
+   "pages": [
+    "PDF 86",
+    "PDF 87"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "approximate",
+   "role": "Representative East African point where Vasco da Gama took on the Gujarati pilot (the text says only 'from East Africa').",
+   "spices": [],
+   "pages": [
+    "PDF 91"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Where Vasco da Gama brought back the Jacob's staff in 1499 to be tested by Portuguese sailors.",
+   "spices": [],
+   "pages": [
+    "PDF 91"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on da Gama's return to Portugal (geographically required).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "i0_southern_seas_to_china",
+   "name": "Southern Seas to China on the southwest monsoon",
+   "route_kind": "navigation",
+   "waypoints": [
+    "southern_seas",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "southern_seas",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": "China Sea, with the south wind"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "ships from the southern seas"
+   ],
+   "vessels": [],
+   "seasonality": "Arrive with the southwest (south) wind; May–October the busiest half-year at Chinese ports.",
+   "duration": "",
+   "method": "Seasonal monsoon sailing.",
+   "period_label": "pre-modern China (source not dated in text)",
+   "period_start": 1000,
+   "period_end": 1500,
+   "summary": "In June the southwest monsoon reaches the China Sea as a south wind, carrying ships from the southern seas to China; Chinese ports were busiest from May to October.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 73",
+    "PDF 74"
+   ],
+   "quotes": [
+    {
+     "text": "Ships from the southern seas came to China with the south-west wind …; the half year from May to October was the busiest time at the sea ports",
+     "page": "PDF 74"
+    }
+   ]
+  },
+  {
+   "key": "i0_oman_india",
+   "name": "Oman to India (Gujarat), year-round except May–July",
+   "route_kind": "navigation",
+   "waypoints": [
+    "oman",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": "Sea of India"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Any time of year except May–July; from Oman to Gujarat 'the sea is not closed for any part of the year' (Ibn Mājid).",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Beaujard notes that the crossing from Oman to India was possible almost all year round, closed only from May to July; a footnote cites Ibn Mājid that the Oman–Gujarat sea is never closed, and Tibbetts on two-way traffic several times a year.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76",
+    "PDF 92"
+   ],
+   "quotes": [
+    {
+     "text": "Travel from Oman to India could be undertaken at any time during the year except between May and July.",
+     "page": "PDF 76"
+    },
+    {
+     "text": "From Oman to Gujarat, “the sea is not closed for any part of the year” (Ibn Mājid, in Tibbetts 1971: 227).",
+     "page": "PDF 92"
+    }
+   ]
+  },
+  {
+   "key": "i0_gujarat_aden",
+   "name": "Gujarat to Aden and return",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Outward mainly October–December (NE monsoon); return March–May. Ships from India's west coast arrived at Aden in April.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "On the northeast monsoon one sailed from Gujarat to Aden mainly from October to December, returning between March and May; ships from India's west coast reached Aden in April.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "Ships from India’s west coast arrived at Aden in April. One traveled from Gujarat to Aden mainly from October to December, with the return journey between March and May.",
+     "page": "PDF 76"
+    }
+   ]
+  },
+  {
+   "key": "i0_aden_malabar",
+   "name": "Aden to the Malabar coast and Konkan",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea; at the end of the SW monsoon or on the NE monsoon"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Aden to Malabar October–February, or at the end of the southwest monsoon (late August–September; 280th day ≈ 28 August for Malabar, Konkan and Gujarat). Indian harbours closed June–September and best reached in August–September.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ships left Aden for Malabar from October to February or at the tail of the southwest monsoon in late August–September, when western Indian harbours, closed at the height of the monsoon, could be reached again. South Indian ships left for the west between March and June.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 75",
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "Ships left Aden to sail to the Malabar coast from October to February, or at the end of the southwest monsoon (late August–September; see below).",
+     "page": "PDF 76"
+    },
+    {
+     "text": "These were preferably reached from the western Indian Ocean ports during the months of August–September, when the ferocity of the monsoon winds and torrential rain would die down somewhat",
+     "page": "PDF 75"
+    }
+   ]
+  },
+  {
+   "key": "i0_south_india_west",
+   "name": "South India westward departures",
+   "route_kind": "navigation",
+   "waypoints": [
+    "south_india",
+    "cape_comorin",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "south_india",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "destination not specified in the text (western Indian Ocean)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Departures from South India between March and June.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ships departed from South India between March and June; the text gives the season but not the destination, here drawn toward Aden as the western Indian Ocean hub.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "From South India, ships departed between March and June.",
+     "page": "PDF 76"
+    }
+   ]
+  },
+  {
+   "key": "i0_india_south_arabia_coastal",
+   "name": "Return to India along the South Arabian coast (June–October)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "south_arabia",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "south_arabia",
+     "mode": "sea_coastal",
+     "note": "following part of the South Arabian coastline"
+    },
+    {
+     "from": "south_arabia",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Between June and October.",
+   "duration": "",
+   "method": "Coasting along part of the South Arabian shore before crossing, during the southwest monsoon.",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Even during the southwest monsoon, when sailing and berthing on the south coast of Arabia were difficult, one could sail back to India by following part of the South Arabian coastline between June and October.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 75",
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "Between June and October, one could sail back to India along a portion of the South Arabian coastline.",
+     "page": "PDF 76"
+    }
+   ]
+  },
+  {
+   "key": "i0_calicut_zafar",
+   "name": "Calicut to Ẓafār (Dhofar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "calicut",
+    "zafar"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "zafar",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "One month (Ibn Battūta).",
+   "method": "Monsoon sailing.",
+   "period_label": "14th c. (Ibn Battūta)",
+   "period_start": 1300,
+   "period_end": 1400,
+   "summary": "Ibn Battūta, in the fourteenth century, notes that the voyage from Calicut to Ẓafār in Dhofar took one month.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Battūta (fourteenth century) notes that the trip from Calicut to Ẓafār (in Dhofar) lasted one month.",
+     "page": "PDF 76"
+    }
+   ]
+  },
+  {
+   "key": "i0_gujarat_sumatra_malacca",
+   "name": "Gujarat to Sumatra and Malacca ('downwind' ports)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "cape_comorin",
+    "pasai",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "down the west coast of India"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "pasai",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "pasai",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "At the 'head of the wind' (start of the SW monsoon): 120th–160th day from the Nairūz, best the 140th (≈ 10 April); or at the end of the SW monsoon ('on the first 300th'). Ibn Mājid: mid-April–May, or early September.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Sulaymān al-Mahrī gives two seasons for sailing from Gujarat to Malacca, Sumatra, Tenasserim, Bengal and all the 'downwind' ports: at the start of the southwest monsoon (best around 10 April) and at its end. Ibn Mājid similarly suggests mid-April–May or early September.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76",
+    "PDF 93"
+   ],
+   "quotes": [
+    {
+     "text": "“The sailing season from Gujarat toward Malāqa, Shumatra, Tanāsarī, Banjāla and all the ‘downwind’ ports,” writes Sulaymān al-Mahrī, “[runs] from the 120th to the 160th day from the Nairūz (beginning of the solar year), but the best choice is on the 140th day",
+     "page": "PDF 76"
+    },
+    {
+     "text": "To sail from Gujarat to Malacca, Ibn Mājid suggests a departure between mid-April and May, and during the first part of September, toward the end of the SW monsoon (Tibbetts 1971: 377).",
+     "page": "PDF 93"
+    }
+   ]
+  },
+  {
+   "key": "i0_gujarat_bengal",
+   "name": "Western India to Bengal (Banjāla)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "cape_comorin",
+    "palk_strait",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "palk_strait",
+     "mode": "sea_coastal",
+     "note": "route around or through the Palk Strait not specified"
+    },
+    {
+     "from": "palk_strait",
+     "to": "bengal_satgaon",
+     "mode": "sea_coastal",
+     "note": "up the Coromandel coast / across the Bay of Bengal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Start of the SW monsoon (120th–160th day, best 140th) or its end ('on the first 300th').",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Bengal ('Banjāla') is one of the 'downwind' ports reached from Gujarat at the start or end of the southwest monsoon in al-Mahrī's calendar. Intermediate waypoints are geographic, not textual.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "To sail from the west coast of India to the Bay of Bengal and Sumatra, one could leave at the start of the southwest monsoon (the “head of the wind”).",
+     "page": "PDF 76"
+    }
+   ]
+  },
+  {
+   "key": "i0_malabar_malacca",
+   "name": "Malabar to Malacca and Sumatra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "cape_comorin",
+    "pasai",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "pasai",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "pasai",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "160th day from the Nairūz (start of SW monsoon), or 310th day (end of SW monsoon).",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "From Malabar ('Manībār') ships sailed to Malacca, Sumatra and their ports on the 160th day from the Nairūz, or on the 310th day at the end of the southwest monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "The sailing season from Manībār [Malabar] toward Malāqa, Shumatra, Tanāsarī, Martaban, Banjāla and all their ports: the 160th day from the Nairūz.",
+     "page": "PDF 76"
+    },
+    {
+     "text": "The season for Manībār toward Malāqa, Shumatra, Tanāsarī and all their ports: on the 310th day",
+     "page": "PDF 76"
+    }
+   ]
+  },
+  {
+   "key": "i0_malabar_tenasserim_martaban",
+   "name": "Malabar to Tenasserim and Martaban",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "cape_comorin",
+    "tenasserim",
+    "martaban"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "tenasserim",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "tenasserim",
+     "to": "martaban",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "160th day from the Nairūz; Tenasserim also on the 310th day.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Al-Mahrī lists Tenasserim ('Tanāsarī') and Martaban among the Bay of Bengal ports reached from Malabar at the start of the southwest monsoon (and Tenasserim at its end).",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76"
+   ],
+   "quotes": [
+    {
+     "text": "The sailing season from Manībār [Malabar] toward Malāqa, Shumatra, Tanāsarī, Martaban, Banjāla and all their ports: the 160th day from the Nairūz.",
+     "page": "PDF 76"
+    }
+   ]
+  },
+  {
+   "key": "i0_aden_malacca",
+   "name": "Aden to Malacca and return",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "cape_comorin",
+    "pasai",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "pasai",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "pasai",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Outward departure around 15 August (end of SW monsoon); return from Malacca between 28 December and 16 February (NE monsoon).",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "According to al-Mahrī, ships left Aden for Malacca around 15 August and returned from Malacca to Aden between 28 December and 16 February.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 76",
+    "PDF 77"
+   ],
+   "quotes": [
+    {
+     "text": "From Aden to Malacca, according to al-Mahrī, one departed around August 15. For the return journey, from Malacca to Aden, one left between December 28 and February 16.",
+     "page": "PDF 76-77"
+    }
+   ]
+  },
+  {
+   "key": "i0_china_malacca_bay",
+   "name": "China to Malacca and across the Bay of Bengal in one season",
+   "route_kind": "navigation",
+   "waypoints": [
+    "guangzhou",
+    "melaka",
+    "strait_of_malacca",
+    "sri_lanka"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "China Sea on the NE monsoon"
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal (landfall not specified)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Departures from China end of November–1 March; a November departure allowed reaching Malacca and crossing the Bay of Bengal in a single journey.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ships left China between late November and 1 March; leaving in November let them reach Malacca and cross the Bay of Bengal in a single monsoon. The landfall beyond the Bay is not specified (Sri Lanka used as representative).",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77"
+   ],
+   "quotes": [
+    {
+     "text": "From China, ships left between the end of November and March 1; a November departure made it possible for ships to reach Malacca and to cross the Bay of Bengal in a single journey (Tibbetts 1971).",
+     "page": "PDF 77"
+    }
+   ]
+  },
+  {
+   "key": "i0_aden_east_africa",
+   "name": "Aden to East Africa",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "cape_guardafui",
+    "east_africa"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "Gulf of Aden"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "east_africa",
+     "mode": "sea_coastal",
+     "note": "down the Somali coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Depart Aden 320th–330th day from the Nairūz (8–18 October in Ibn Mājid's time); return April–May or August.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ibn Mājid recommended leaving Aden for the East African coast between 8 and 18 October; the return toward Arabia or India was made in April–May, before the full monsoon, or at its end in August.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77"
+   ],
+   "quotes": [
+    {
+     "text": "in order to reach its coasts, the Omani pilot Ibn Mājid (fifteenth century) recommended a departure from Aden between the 320th and the 330th day of the year",
+     "page": "PDF 77"
+    }
+   ]
+  },
+  {
+   "key": "i0_hormuz_east_africa",
+   "name": "Hormuz to East Africa",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "strait_of_hormuz",
+    "oman",
+    "cape_guardafui",
+    "east_africa"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "oman",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "oman",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "Arabian Sea on the NE monsoon"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "east_africa",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Depart Hormuz around the 70th day (31 January); return April–May or August.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ibn Mājid gives departures from Hormuz for East Africa around the 70th day of the Nairūz (31 January). Intermediate waypoints are geographic.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77"
+   ],
+   "quotes": [
+    {
+     "text": "from Hormuz around the 70th day [January 31], from India up to the 80th [February 10], and from Sumatra from the 60th day [January 21]",
+     "page": "PDF 77"
+    }
+   ]
+  },
+  {
+   "key": "i0_india_east_africa",
+   "name": "India to East Africa",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "east_africa"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "east_africa",
+     "mode": "sea_open",
+     "note": "Arabian Sea on the NE monsoon"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Depart India up to the 80th day (10 February); return April–May or August.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "From India, ships could leave for East Africa up to the 80th day of the Nairūz (10 February), returning in April–May or in August.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77"
+   ],
+   "quotes": [
+    {
+     "text": "The return from the African coast toward Arabia or India could be made between April and May, before the full rise of the monsoon or at the end of the season, in August.",
+     "page": "PDF 77"
+    }
+   ]
+  },
+  {
+   "key": "i0_sumatra_east_africa",
+   "name": "Sumatra to East Africa",
+   "route_kind": "navigation",
+   "waypoints": [
+    "pasai",
+    "east_africa"
+   ],
+   "legs": [
+    {
+     "from": "pasai",
+     "to": "east_africa",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean on the NE monsoon (route not detailed)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Depart Sumatra from the 60th day (21 January).",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ibn Mājid even gives a season for sailing from Sumatra to East Africa, from the 60th day of the Nairūz (21 January).",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77"
+   ],
+   "quotes": [
+    {
+     "text": "from Hormuz around the 70th day [January 31], from India up to the 80th [February 10], and from Sumatra from the 60th day [January 21]",
+     "page": "PDF 77"
+    }
+   ]
+  },
+  {
+   "key": "i0_malabar_zanzibar_polo",
+   "name": "Malabar to Zanzibar (Marco Polo)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "zanzibar",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Twenty days outward; three months on the return because of contrary currents.",
+   "method": "Monsoon sailing.",
+   "period_label": "13th c. (Marco Polo)",
+   "period_start": 1250,
+   "period_end": 1300,
+   "summary": "Marco Polo describes the run from Malabar to Zanzibar as twenty days, while the return took three months due to contrary currents.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77"
+   ],
+   "quotes": [
+    {
+     "text": "During the thirteenth century, Marco Polo describes sailing from the coast of Malabar to Zanzibar in twenty days, but the return journey lasted three months, due to contrary currents.",
+     "page": "PDF 77"
+    }
+   ]
+  },
+  {
+   "key": "i0_kilwa_sofala",
+   "name": "Kilwa to Sofala and return",
+   "route_kind": "navigation",
+   "waypoints": [
+    "kilwa",
+    "cape_prason",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "kilwa",
+     "to": "cape_prason",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_prason",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": "sailing out to the open sea off the headlands when the Kūs wind is strong"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Kilwa to Sofala best from the 1st to 50th day of the Nairūz (14 November–2 January); from Sofala best on the 170th day (c. 11 May); Sofala to Kilwa 17 April–17 May.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Past Cape Delgado one sailed south at the start of the austral summer. Ibn Mājid gives the best season from Kilwa to Sofala as mid-November to early January, and from Sofala around 11 May, warning of the Kūs (southwest monsoon) wind.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77",
+    "PDF 78"
+   ],
+   "quotes": [
+    {
+     "text": "“The best season from Kilwa to Sufāla is from the first [day] of the Nairūz to the 50th day [that is to say, from November 14 to January 2], but if you set out from Sufāla, you should do it on the 170th day",
+     "page": "PDF 77"
+    },
+    {
+     "text": "To sail from Sofala to Kilwa, one departed between April 17 and May 17.",
+     "page": "PDF 78"
+    }
+   ]
+  },
+  {
+   "key": "i0_sawahil_madagascar_sofala",
+   "name": "Swahili coast to Madagascar (al-Qumr) and Sofala",
+   "route_kind": "navigation",
+   "waypoints": [
+    "east_africa",
+    "madagascar",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "east_africa",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": "Mozambique Channel"
+    },
+    {
+     "from": "madagascar",
+     "to": "sofala",
+     "mode": "sea_open",
+     "note": "Mozambique Channel"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "pilots of Kilwa",
+    "pilots of al-Qumr"
+   ],
+   "vessels": [],
+   "seasonality": "1st–70th day of the Nairūz; for the pilot of Kilwa the 90th day; the pilots of al-Qumr have two seasons for as-Sawāḥil.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ibn Mājid gives a sailing season from the Swahili coast to al-Qumr (Madagascar) and its isles and on to Sofala, noting that Kilwa's pilots and Madagascar's own pilots kept their own seasons.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 77",
+    "PDF 78"
+   ],
+   "quotes": [
+    {
+     "text": "Sawāḥil to al-Qumr [Madagascar] and its isles, and then to as-Sufāl extends from the first [day] of the Nairūz to the 70th. For the pilot of Kilwa the season is on the 90th day",
+     "page": "PDF 78"
+    },
+    {
+     "text": "For the pilot of Kilwa the season is on the 90th day …The pilots of al-Qumr have two seasons",
+     "page": "PDF 78"
+    }
+   ]
+  },
+  {
+   "key": "i0_red_sea_sailing",
+   "name": "Red Sea sailing pattern (Egypt to Bab el-Mandeb and back)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "suez",
+    "berenike",
+    "aydhab",
+    "jeddah",
+    "bab_el_mandeb"
+   ],
+   "legs": [
+    {
+     "from": "suez",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "berenike",
+     "to": "aydhab",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aydhab",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "zone of calms between 18° and 20°N"
+    },
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "June–September: northerly winds and S-SE current favour sailing to the Red Sea entrance; return north best in January–February; November–April current sets N-NW but traffic often stopped in the zone of calms.",
+   "duration": "",
+   "method": "Seasonal sailing; reefs make navigation unsafe; northbound traffic frequently halted at mid-sea ports.",
+   "period_label": "perennial pattern (relevant to all periods)",
+   "period_start": -3000,
+   "period_end": 1600,
+   "summary": "In the Red Sea, winds and currents favour southbound voyages from June to September and northbound voyages in January–February, but a zone of calms between 18° and 20°N often halted northbound traffic, which partly explains the rise of Berenice, 'Aydhab and Jeddah.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 78",
+    "PDF 81",
+    "PDF 82"
+   ],
+   "quotes": [
+    {
+     "text": "Travel to the north of the Red Sea, therefore, was not easy, and maritime traffic most often stopped in the zone of calms",
+     "page": "PDF 78"
+    },
+    {
+     "text": "This phenomenon partly explains the development of ports such as Berenice, ‘Aydhab and Jeddah (see Facey 2004).",
+     "page": "PDF 78"
+    }
+   ]
+  },
+  {
+   "key": "i0_india_arabia_deadline",
+   "name": "India to Arabia before the monsoon reverses (Ibn Mājid's warning)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "south_arabia"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "south_arabia",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea at the end of the NE monsoon"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Leave on the 100th day after the Nairūz (2 March) at the latest wise date; the 130th day is reckless.",
+   "duration": "",
+   "method": "Monsoon sailing schedule reckoned in days from the Nairūz (Persian solar New Year).",
+   "period_label": "15th-16th c. (pilot texts of Ibn Mājid and Sulaymān al-Mahrī)",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Ibn Mājid stresses the danger of the monsoon change-over: leaving India for Arabia on the 100th day is wise, while the 120th or 130th day is a gamble.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 78",
+    "PDF 79"
+   ],
+   "quotes": [
+    {
+     "text": "“He who leaves India [for Arabia] on the 100th day [after the Nairūz, which means March 2 when the author writes his book] is a wise man; he who leaves on the 110th day will be all right",
+     "page": "PDF 78"
+    }
+   ]
+  },
+  {
+   "key": "i0_south_equatorial_current",
+   "name": "South Equatorial Current: Indonesia to Madagascar and East Africa",
+   "route_kind": "navigation",
+   "waypoints": [
+    "indonesia_south",
+    "toamasina",
+    "madagascar",
+    "cape_prason"
+   ],
+   "legs": [
+    {
+     "from": "indonesia_south",
+     "to": "toamasina",
+     "mode": "sea_open",
+     "note": "current crossing the ocean east to west between 20°S and 10°S at 25–30 km/day"
+    },
+    {
+     "from": "toamasina",
+     "to": "madagascar",
+     "mode": "sea_coastal",
+     "note": "northern branch around northern Madagascar"
+    },
+    {
+     "from": "madagascar",
+     "to": "cape_prason",
+     "mode": "sea_open",
+     "note": "hits Africa near Cape Delgado and divides"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Austral summer; strongest in the southern winter with the southeast trade winds.",
+   "duration": "",
+   "method": "Ocean current; Beaujard flags it as relevant to the Austronesians' trips to the west.",
+   "period_label": "perennial geographic pattern (relevant to Austronesian westward voyages)",
+   "period_start": -500,
+   "period_end": 1500,
+   "summary": "The South Equatorial Current crosses the Indian Ocean from east to west, strikes Madagascar at Toamasina and divides; its northern branch rounds northern Madagascar to reach Africa near Cape Delgado. Beaujard says he will return to these currents when discussing the Austronesians' westward voyages.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 80",
+    "PDF 81",
+    "PDF 82"
+   ],
+   "quotes": [
+    {
+     "text": "During the austral summer, between 20°S and 10°S, a South Equatorial Current crosses the Indian Ocean from east to west, at a moderate speed (25 to 30 km per day).",
+     "page": "PDF 80"
+    },
+    {
+     "text": "I will return to this point when I speak of the Austronesians’ trips to the west.",
+     "page": "PDF 82"
+    }
+   ]
+  },
+  {
+   "key": "i0_compass_china_to_muslims",
+   "name": "Transmission of the compass from China to the Muslim world",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "china",
+    "western_indian_ocean_muslim"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "western_indian_ocean_muslim",
+     "mode": "unknown",
+     "note": "route of transmission not specified"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "magnetic compass (technique)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Knowledge transfer between sailors.",
+   "period_label": "12th-13th c.",
+   "period_start": 1100,
+   "period_end": 1300,
+   "summary": "The Muslim world acquired the compass from the Chinese and linked it to the rising and setting of stars during the twelfth or thirteenth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 87"
+   ],
+   "quotes": [
+    {
+     "text": "When the Muslim world acquired knowledge of the compass from the Chinese, the compass became linked to the rising and setting of certain stars, during the twelfth or thirteenth century",
+     "page": "PDF 87"
+    }
+   ]
+  },
+  {
+   "key": "i0_cross_staff_to_china",
+   "name": "Indian Ocean cross-staff reinvented in Zheng He's fleet",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "western_indian_ocean_muslim",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "western_indian_ocean_muslim",
+     "to": "china",
+     "mode": "unknown",
+     "note": "via the Zheng He expeditions"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cross-staff / stellar altitude instrument (technique)"
+    ]
+   },
+   "carriers": [
+    "Ma-Huai-te (sailor of Zheng He's expeditions)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Knowledge exchange on the scale of the world-system.",
+   "period_label": "early 15th c.",
+   "period_start": 1405,
+   "period_end": 1433,
+   "summary": "A Chinese sailor with Zheng He developed an instrument probably derived from the Indian Ocean cross-staff, which Beaujard cites as an example of knowledge exchange across the world-system since its dawn.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 91"
+   ],
+   "quotes": [
+    {
+     "text": "A Chinese sailor called Ma-Huai-te, who accompanied Zheng He’s expeditions during the early fifteenth century, developed an instrument that probably derived from the cross-staff of the Indian Ocean",
+     "page": "PDF 91"
+    }
+   ]
+  },
+  {
+   "key": "i0_da_gama_gujarati_pilot",
+   "name": "Vasco da Gama guided from East Africa to India by a Gujarati pilot",
+   "route_kind": "voyage",
+   "waypoints": [
+    "malindi",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "malindi",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing (East African departure point not named in the text)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Jacob's staff (navigational instrument)"
+    ]
+   },
+   "carriers": [
+    "Portuguese",
+    "Gujarati pilot"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploration voyage piloted with Indian Ocean techniques.",
+   "period_label": "1498",
+   "period_start": 1498,
+   "period_end": 1498,
+   "summary": "The Gujarati pilot who took Vasco da Gama from East Africa to India used a Jacob's staff; the endpoints are representative (the text says 'East Africa' and 'India').",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 91"
+   ],
+   "quotes": [
+    {
+     "text": "The Gujarati pilot who guided Vasco de Gama from East Africa to India used a Jacob’s staff, which Vasco de Gama took back to Portugal in 1499, to be tested by Portuguese sailors",
+     "page": "PDF 91"
+    }
+   ]
+  },
+  {
+   "key": "i0_jacobs_staff_to_portugal",
+   "name": "Jacob's staff carried from India to Portugal",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "calicut",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Jacob's staff (technique)"
+    ]
+   },
+   "carriers": [
+    "Vasco da Gama"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Technique transfer; the Portuguese modified it to read degrees.",
+   "period_label": "1499",
+   "period_start": 1499,
+   "period_end": 1499,
+   "summary": "Da Gama took the Gujarati pilot's Jacob's staff back to Portugal in 1499, where the Portuguese adapted it to read degrees instead of Arab finger-widths.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 91"
+   ],
+   "quotes": [
+    {
+     "text": "“The Portuguese modified the instrument to read degrees directly instead of the standard finger widths of the Arabs”",
+     "page": "PDF 91"
+    }
+   ]
+  }
+ ]
+}

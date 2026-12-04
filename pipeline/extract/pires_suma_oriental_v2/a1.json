@@ -1,0 +1,2573 @@
+{
+ "book_id": "pires_suma_oriental_v2",
+ "chapter": {
+  "number": null,
+  "label": "Appendices",
+  "title": "Appendices: letters of Tomé Pires and related documents",
+  "pdf_pages": [
+   310,
+   340
+  ],
+  "printed_pages": "512-540",
+  "summary": "Appendix I is Pires's letter to King Manuel from Cochin (27 January 1516) on where the drugs the king requested grow and how they reach market. Incense comes from Arabia to Cambay and Chaul, and inland Indian drugs from Mandu, Delhi and Sind to Cambay. Arabian drugs reach Europe via Alexandria and liquid storax comes from Venice. Lac and benzoin come from Hos to Pegu and Siam, and rubies from Capelangam. Pearls come from Ceylon (fished by men of Caile), Bahrein, Dahlak, Hainan and China, and rhubarb from Chinese merchants at Malacca. Appendix II is Cortesão's description of Rodrigues's maps and coastal panoramas. It documents Alvim's 1513 Java voyage for cloves (with Pires as factor) and the return of the first Banda expedition along the Lesser Sundas and north Java. It also covers Rodrigues's notes on Tamão and the Canton River, the Lequeos' wheat, copper and gold, and the Nile route to Cairo. Appendix III lists early maps; the bibliography follows (no routes).",
+  "period_label": "1511-1516",
+  "period_start": 1511,
+  "period_end": 1516
+ },
+ "places": [
+  {
+   "key": "cochin",
+   "name": "Cochin",
+   "historical_names": [
+    "Cochin"
+   ],
+   "modern_location": "Kochi, Kerala, India",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "Place from which Pires wrote his letter on drugs to King Manuel (27 Jan. 1516) and from which drugs were to be shipped to Portugal.",
+   "spices": [],
+   "pages": [
+    "p.512",
+    "p.517"
+   ],
+   "quote": {
+    "text": "A list was received here asking for certain drugs. Order has been given to look for them and they will go next year.",
+    "page": "p.512"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Implied turning point of the Cochin-Lisbon sea route; charted by Rodrigues (map fol. 24).",
+   "spices": [],
+   "pages": [
+    "p.520"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Portugal ('our parts')",
+   "historical_names": [
+    "Portugal"
+   ],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Destination of drugs sent from India and Malacca; Pires contrasts drugs reaching 'our parts' via Alexandria and Venice with those from India.",
+   "spices": [],
+   "pages": [
+    "p.512-518"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Where rhubarb was bought and received from Chinese merchants; base of the Portuguese voyages to Java and Banda recorded in Rodrigues's maps.",
+   "spices": [],
+   "pages": [
+    "p.512",
+    "p.514",
+    "p.521",
+    "p.526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "China",
+   "historical_names": [
+    "China"
+   ],
+   "modern_location": "Guangzhou, China (representative point)",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "approximate",
+   "role": "Source of the rhubarb given by Chinese merchants at Malacca and of the whitest pearls.",
+   "spices": [],
+   "pages": [
+    "p.512",
+    "p.517"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tartary",
+   "name": "Tartary",
+   "historical_names": [
+    "Tartary"
+   ],
+   "modern_location": "Central Asia / Mongolia",
+   "type": "region",
+   "lat": 42.0,
+   "lon": 100.0,
+   "coord_confidence": "region",
+   "role": "Where, Pires says, rhubarb grows (with Turkey).",
+   "spices": [
+    "rhubarb"
+   ],
+   "pages": [
+    "p.512"
+   ],
+   "quote": {
+    "text": "Rhubarb grows in Tartary and Turkey.",
+    "page": "p.512"
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay",
+   "historical_names": [
+    "Cambay"
+   ],
+   "modern_location": "Khambhat, Gujarat, India",
+   "type": "emporium",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "The great Indian market for drugs: wormwood, incense, opium, galangal, turpeth, spikenard, bdellium, myrrh, tincal and aloes are grown there or come there from Mandu, Delhi, Sind and Arabia.",
+   "spices": [
+    "galangal",
+    "spikenard",
+    "myrrh",
+    "incense"
+   ],
+   "pages": [
+    "p.512-516"
+   ],
+   "quote": {
+    "text": "Turpeth comes from Mandu, and from there it goes to Cambay.",
+    "page": "p.514"
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Chaul",
+   "historical_names": [
+    "Chaul"
+   ],
+   "modern_location": "Chaul, Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "Where wormwood and galangal grow and where incense and tincal are sold.",
+   "spices": [
+    "galangal",
+    "incense"
+   ],
+   "pages": [
+    "p.512-513",
+    "p.516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mandu",
+   "name": "Mandu",
+   "historical_names": [
+    "Mandu"
+   ],
+   "modern_location": "Mandu, Madhya Pradesh, India",
+   "type": "inland_city",
+   "lat": 22.36,
+   "lon": 75.39,
+   "coord_confidence": "exact",
+   "role": "Kingdom bordering Cambay and the Deccan, source of turpeth, spikenard, bdellium, myrrh, tincal, sarcocol and tragacanth sent to Cambay.",
+   "spices": [
+    "spikenard",
+    "myrrh"
+   ],
+   "pages": [
+    "p.514-516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "delhi",
+   "name": "Delhi",
+   "historical_names": [
+    "Delhi"
+   ],
+   "modern_location": "Delhi, India",
+   "type": "inland_city",
+   "lat": 28.65,
+   "lon": 77.23,
+   "coord_confidence": "exact",
+   "role": "'The most famous' kingdom in these parts; source of spikenard, bdellium, myrrh, tincal and tragacanth reaching Cambay.",
+   "spices": [
+    "spikenard",
+    "myrrh"
+   ],
+   "pages": [
+    "p.514-516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sind",
+   "name": "Kingdom of Indo (Sind)",
+   "historical_names": [
+    "Indo"
+   ],
+   "modern_location": "Sindh (lower Indus), Pakistan",
+   "type": "region",
+   "lat": 25.0,
+   "lon": 68.3,
+   "coord_confidence": "region",
+   "role": "Kingdom on the river Indo (Indus) on the Cambay side, where galangal grows.",
+   "spices": [
+    "galangal"
+   ],
+   "pages": [
+    "p.513"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dhofar",
+   "name": "Dhofar",
+   "historical_names": [
+    "Tufar"
+   ],
+   "modern_location": "Dhofar, Oman",
+   "type": "production_region",
+   "lat": 17.02,
+   "lon": 54.09,
+   "coord_confidence": "region",
+   "role": "Kingdom of Arabia Felix where incense grows.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "p.513"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "fartak",
+   "name": "Land of the Fartaks",
+   "historical_names": [
+    "Fartaqis"
+   ],
+   "modern_location": "Mahra / Ras Fartak, Yemen",
+   "type": "production_region",
+   "lat": 15.6,
+   "lon": 52.2,
+   "coord_confidence": "region",
+   "role": "Arabian kingdom where incense grows.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "p.513"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madraka",
+   "name": "Madraka",
+   "historical_names": [
+    "Madraka"
+   ],
+   "modern_location": "Ras Madrakah, Oman",
+   "type": "production_region",
+   "lat": 19.0,
+   "lon": 57.8,
+   "coord_confidence": "approximate",
+   "role": "Arabian kingdom where incense grows.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "p.513"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "orissa",
+   "name": "Orissa",
+   "historical_names": [
+    "Orissa"
+   ],
+   "modern_location": "Odisha, India",
+   "type": "region",
+   "lat": 20.3,
+   "lon": 85.8,
+   "coord_confidence": "region",
+   "role": "Between Narsinga and Bengal; incense said to grow there.",
+   "spices": [
+    "incense"
+   ],
+   "pages": [
+    "p.513",
+    "p.514"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "thebes",
+   "name": "Thebes",
+   "historical_names": [
+    "Thebes"
+   ],
+   "modern_location": "Luxor, Egypt",
+   "type": "inland_city",
+   "lat": 25.7,
+   "lon": 32.64,
+   "coord_confidence": "exact",
+   "role": "City of the kingdom of Cairo where opium grows.",
+   "spices": [
+    "opium"
+   ],
+   "pages": [
+    "p.513"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Aden"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Source of opium, aloes and liquid storax.",
+   "spices": [
+    "opium"
+   ],
+   "pages": [
+    "p.513-514",
+    "p.517"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cous",
+   "name": "Kingdom of Cous",
+   "historical_names": [
+    "Cous"
+   ],
+   "modern_location": "Koch Bihar, West Bengal, India",
+   "type": "region",
+   "lat": 26.32,
+   "lon": 89.45,
+   "coord_confidence": "approximate",
+   "role": "On the Bengal mainland; opium grows there.",
+   "spices": [
+    "opium"
+   ],
+   "pages": [
+    "p.513"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengal",
+   "name": "Bengal",
+   "historical_names": [
+    "Bengal"
+   ],
+   "modern_location": "Bangladesh / West Bengal",
+   "type": "region",
+   "lat": 23.5,
+   "lon": 89.0,
+   "coord_confidence": "region",
+   "role": "Chebulic myrobalans grow there; borders Orissa and Arakan.",
+   "spices": [],
+   "pages": [
+    "p.514"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar",
+   "historical_names": [
+    "Malabar"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Stretches from Mangalore to Comorin; tamarinds, four sorts of myrobalans, zedoary and cassia lignea; cassia fistula grows in the mountains between Malabar and Narsinga (Anaimalai, behind Kranganur).",
+   "spices": [
+    "cassia",
+    "tamarind"
+   ],
+   "pages": [
+    "p.512-516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mangalore",
+   "name": "Mangalore",
+   "historical_names": [
+    "Mangalore"
+   ],
+   "modern_location": "Mangaluru, Karnataka, India",
+   "type": "port",
+   "lat": 12.87,
+   "lon": 74.84,
+   "coord_confidence": "exact",
+   "role": "Galangal, myrobalans and plenty of cassia lignea and zedoary.",
+   "spices": [
+    "galangal",
+    "cassia"
+   ],
+   "pages": [
+    "p.513-514",
+    "p.516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "borneo",
+   "name": "Borneo",
+   "historical_names": [
+    "Borneo"
+   ],
+   "modern_location": "Borneo",
+   "type": "region",
+   "lat": 1.0,
+   "lon": 114.0,
+   "coord_confidence": "region",
+   "role": "'Islands two hundred leagues east of Malacca' with much gold, edible camphor and chebulic myrobalans; its kings said to be subject to Portugal.",
+   "spices": [
+    "camphor"
+   ],
+   "pages": [
+    "p.514"
+   ],
+   "quote": {
+    "text": "Borneo are islands two hundred leagues east of Malacca. These islands have much gold, edible camphor and these myrobalans.",
+    "page": "p.514"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Sokotra",
+   "historical_names": [
+    "Sokotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "exact",
+   "role": "Source of the most esteemed aloes and of esquinanthus.",
+   "spices": [
+    "aloes"
+   ],
+   "pages": [
+    "p.514"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arabia",
+   "name": "Arabia",
+   "historical_names": [
+    "Arabia Felix",
+    "the three Arabias"
+   ],
+   "modern_location": "Arabian Peninsula",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 45.0,
+   "coord_confidence": "region",
+   "role": "Esquinanthus, sarcocol, myrrh, bdellium, amber and 'mummy' come from the Arabias, reaching Europe via Alexandria.",
+   "spices": [],
+   "pages": [
+    "p.514-516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [
+    "Cairo"
+   ],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "The 'Arabs of Cairo' supplied fetid gums to India; Rodrigues's map notes that by the Nile 'they go to Cairo'.",
+   "spices": [],
+   "pages": [
+    "p.515",
+    "p.526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [
+    "Alexandria"
+   ],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Channel through which Arabian drugs (esquinanthus, amber, 'mummy') reached Europe and Levantine gums reached the Arabs of Cairo.",
+   "spices": [],
+   "pages": [
+    "p.514-515"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nile_mouths",
+   "name": "Mouths of the Nile ('port of the caracks')",
+   "historical_names": [
+    "os boqueires"
+   ],
+   "modern_location": "Nile delta mouths, Egypt",
+   "type": "port",
+   "lat": 31.45,
+   "lon": 31.0,
+   "coord_confidence": "approximate",
+   "role": "Marked on Rodrigues's Mediterranean map as the port of the carracks, from which goods went up the Nile to Cairo.",
+   "spices": [],
+   "pages": [
+    "p.526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "damascus",
+   "name": "Damascus",
+   "historical_names": [
+    "Damascus"
+   ],
+   "modern_location": "Damascus, Syria",
+   "type": "inland_city",
+   "lat": 33.51,
+   "lon": 36.29,
+   "coord_confidence": "exact",
+   "role": "With Italy and Turkey, a source of good fetid gums which Pires believes come via Alexandria.",
+   "spices": [],
+   "pages": [
+    "p.515"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [
+    "Venice"
+   ],
+   "modern_location": "Venice, Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Liquid storax came from Venice to Portugal in quantity; the Venetians passed off burnt cow bones as spodium.",
+   "spices": [],
+   "pages": [
+    "p.515",
+    "p.517"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "capelangam",
+   "name": "Kingdom of Capelangam",
+   "historical_names": [
+    "Capelagua",
+    "Capelamga"
+   ],
+   "modern_location": "Mogok ruby district, Myanmar (approximate)",
+   "type": "production_region",
+   "lat": 22.92,
+   "lon": 96.51,
+   "coord_confidence": "approximate",
+   "role": "Kingdom bordering Arakan and Pegu where the mine of the highly coloured rubies lay.",
+   "spices": [],
+   "pages": [
+    "p.516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hos",
+   "name": "Kingdom of Os (Hos)",
+   "historical_names": [
+    "Os",
+    "Hos"
+   ],
+   "modern_location": "Upland mainland South-east Asia north-east of Pegu (location uncertain)",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 99.5,
+   "coord_confidence": "region",
+   "role": "Kingdom bordering Capelangam whence lac and benzoin come to Pegu and Siam.",
+   "spices": [
+    "benzoin"
+   ],
+   "pages": [
+    "p.516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pegu",
+   "name": "Pegu",
+   "historical_names": [
+    "Pegu"
+   ],
+   "modern_location": "Bago, Myanmar",
+   "type": "port",
+   "lat": 17.33,
+   "lon": 96.48,
+   "coord_confidence": "exact",
+   "role": "Receives lac and benzoin from Hos and rubies from Capelangam; has great craftsmen for polishing rubies; 'many rich rubies' (map inscription).",
+   "spices": [
+    "benzoin"
+   ],
+   "pages": [
+    "p.516",
+    "p.522"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ayutthaya",
+   "name": "Siam",
+   "historical_names": [
+    "Siam"
+   ],
+   "modern_location": "Thailand (Ayutthaya)",
+   "type": "inland_city",
+   "lat": 14.36,
+   "lon": 100.57,
+   "coord_confidence": "approximate",
+   "role": "Receives lac and benzoin from Hos.",
+   "spices": [
+    "benzoin"
+   ],
+   "pages": [
+    "p.516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arakan",
+   "name": "Arakan",
+   "historical_names": [
+    "Racau"
+   ],
+   "modern_location": "Rakhine, Myanmar",
+   "type": "region",
+   "lat": 20.59,
+   "lon": 93.19,
+   "coord_confidence": "approximate",
+   "role": "Borders the ruby kingdom; its craftsmen polish rubies.",
+   "spices": [],
+   "pages": [
+    "p.514",
+    "p.516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Ceylon"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Rubies, cat's-eyes, sapphires, the best pearls (fished from Negombo to the shoals), and cinnamon among which other aromatic plants grow.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.516-517"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ceylon_pearl_banks",
+   "name": "Ceylon pearl fishery (Negombo to the shoals)",
+   "historical_names": [],
+   "modern_location": "Gulf of Mannar coast of Sri Lanka",
+   "type": "production_region",
+   "lat": 8.6,
+   "lon": 79.75,
+   "coord_confidence": "approximate",
+   "role": "Pearl banks close to the coast of Ceylon fished by men from Caile.",
+   "spices": [],
+   "pages": [
+    "p.517"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kayal",
+   "name": "Caile",
+   "historical_names": [
+    "Caile"
+   ],
+   "modern_location": "Old Kayal, Tamil Nadu, India",
+   "type": "port",
+   "lat": 8.57,
+   "lon": 78.12,
+   "coord_confidence": "approximate",
+   "role": "Port from which the pearl-fishers went to Ceylon, hence 'Caile pearls'.",
+   "spices": [],
+   "pages": [
+    "p.513",
+    "p.517"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bahrain",
+   "name": "Bahrein",
+   "historical_names": [
+    "Bahrein",
+    "baharem"
+   ],
+   "modern_location": "Bahrain",
+   "type": "island",
+   "lat": 26.07,
+   "lon": 50.55,
+   "coord_confidence": "exact",
+   "role": "Source of the roundest pearls; 150 leagues from Ormuz along the strait; on Rodrigues's map 'where the pearls grow'.",
+   "spices": [],
+   "pages": [
+    "p.517",
+    "p.520"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dahlak",
+   "name": "Dahlak",
+   "historical_names": [
+    "Dahlak"
+   ],
+   "modern_location": "Dahlak archipelago, Eritrea",
+   "type": "island",
+   "lat": 15.65,
+   "lon": 40.15,
+   "coord_confidence": "approximate",
+   "role": "Red Sea island ten leagues off Massawa; some pearls.",
+   "spices": [],
+   "pages": [
+    "p.517"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hainan",
+   "name": "Hainan",
+   "historical_names": [
+    "Hainan"
+   ],
+   "modern_location": "Hainan, China",
+   "type": "island",
+   "lat": 19.2,
+   "lon": 109.7,
+   "coord_confidence": "region",
+   "role": "Pearl-producing island between Cochin China and China.",
+   "spices": [],
+   "pages": [
+    "p.517",
+    "p.523"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lingga",
+   "name": "Lingga",
+   "historical_names": [
+    "Linga"
+   ],
+   "modern_location": "Lingga Islands, Riau, Indonesia",
+   "type": "island",
+   "lat": -0.2,
+   "lon": 104.6,
+   "coord_confidence": "approximate",
+   "role": "Charted on Rodrigues's map of Alvim's Java voyage.",
+   "spices": [],
+   "pages": [
+    "p.521"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banka",
+   "name": "Banka",
+   "historical_names": [
+    "Bamca"
+   ],
+   "modern_location": "Bangka Island, Indonesia",
+   "type": "island",
+   "lat": -2.1,
+   "lon": 106.1,
+   "coord_confidence": "approximate",
+   "role": "Charted on Rodrigues's map of Alvim's Java voyage.",
+   "spices": [],
+   "pages": [
+    "p.521-522"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sunda",
+   "name": "Sunda",
+   "historical_names": [
+    "Sumda"
+   ],
+   "modern_location": "West Java, Indonesia",
+   "type": "region",
+   "lat": -6.4,
+   "lon": 106.4,
+   "coord_confidence": "region",
+   "role": "Western end of Java, 'this part is called Sunda' (map inscription).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.521-522"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "agoada_alvim",
+   "name": "Agoada de João Lopes de Alvim",
+   "historical_names": [
+    "agoada de Joham lopez dalluim",
+    "Agoada de Sigide"
+   ],
+   "modern_location": "Tanjong Sentigi, Cimanuk delta, West Java (Cortesão)",
+   "type": "port",
+   "lat": -6.25,
+   "lon": 108.3,
+   "coord_confidence": "approximate",
+   "role": "Watering-place on the north Java coast from which Alvim 'discovered' the coast as far as Japara.",
+   "spices": [],
+   "pages": [
+    "p.521"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "japara",
+   "name": "Japara",
+   "historical_names": [
+    "Japara",
+    "Gepara"
+   ],
+   "modern_location": "Jepara, Central Java, Indonesia",
+   "type": "port",
+   "lat": -6.59,
+   "lon": 110.67,
+   "coord_confidence": "exact",
+   "role": "'Port of Pate Unus' on Rodrigues's panoramas; Alvim visited the port where Pate Unus had beached his junk.",
+   "spices": [],
+   "pages": [
+    "p.521",
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sidayu",
+   "name": "Sidayu",
+   "historical_names": [
+    "Çidaio",
+    "Rio de Çidaio"
+   ],
+   "modern_location": "Sedayu, East Java, Indonesia",
+   "type": "port",
+   "lat": -6.98,
+   "lon": 112.55,
+   "coord_confidence": "approximate",
+   "role": "Eastern limit of Rodrigues's map of north-west Java; river named on the panoramas.",
+   "spices": [],
+   "pages": [
+    "p.521",
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda",
+   "historical_names": [
+    "Banda"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "Starting point of the return voyage to Malacca drawn in Rodrigues's panoramas; charted with the Moluccas, Timor, Amboina and Ceram.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.523",
+    "p.526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas",
+   "historical_names": [
+    "Moluccas"
+   ],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Charted by Rodrigues; cloves from 'the first Portuguese expedition to the Moluccas' were left in Java and fetched by Alvim in 1513.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.521",
+    "p.523"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alor",
+   "name": "Sollote / Solloro (Alor)",
+   "historical_names": [
+    "Sollote",
+    "Solloro"
+   ],
+   "modern_location": "Alor, East Nusa Tenggara, Indonesia (Cortesão)",
+   "type": "island",
+   "lat": -8.25,
+   "lon": 124.6,
+   "coord_confidence": "approximate",
+   "role": "First land sighted on the voyage from Banda to Malacca.",
+   "spices": [],
+   "pages": [
+    "p.526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "solor",
+   "name": "Solor group (Pantar, Lomblen, Adunare)",
+   "historical_names": [
+    "Sollor"
+   ],
+   "modern_location": "Solor archipelago, Indonesia",
+   "type": "island",
+   "lat": -8.4,
+   "lon": 123.4,
+   "coord_confidence": "region",
+   "role": "Drawn in fourteen panoramas.",
+   "spices": [],
+   "pages": [
+    "p.523",
+    "p.526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "flores",
+   "name": "Samademga (Flores)",
+   "historical_names": [
+    "Samademga"
+   ],
+   "modern_location": "Flores, Indonesia",
+   "type": "island",
+   "lat": -8.4,
+   "lon": 121.0,
+   "coord_confidence": "region",
+   "role": "Twenty-seven panoramas of its north coast, from Cabo das Frores to Cabo do Ferro.",
+   "spices": [],
+   "pages": [
+    "p.526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sape",
+   "name": "Sapeh",
+   "historical_names": [
+    "Çape"
+   ],
+   "modern_location": "Sape, Sumbawa, Indonesia",
+   "type": "port",
+   "lat": -8.57,
+   "lon": 119.0,
+   "coord_confidence": "approximate",
+   "role": "Port at the eastern end of Sumbawa, across the strait from Flores.",
+   "spices": [],
+   "pages": [
+    "p.527"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moyo",
+   "name": "Moio (Moyo)",
+   "historical_names": [
+    "moio"
+   ],
+   "modern_location": "Moyo Island, Sumbawa, Indonesia",
+   "type": "island",
+   "lat": -8.25,
+   "lon": 117.55,
+   "coord_confidence": "approximate",
+   "role": "Island off north Sumbawa drawn in the panoramas.",
+   "spices": [],
+   "pages": [
+    "p.527"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lombok",
+   "name": "Amjane (Lombok)",
+   "historical_names": [
+    "Amjane",
+    "Lomboquo"
+   ],
+   "modern_location": "Lombok, Indonesia",
+   "type": "island",
+   "lat": -8.4,
+   "lon": 116.3,
+   "coord_confidence": "region",
+   "role": "Seven panoramas called amjane.",
+   "spices": [],
+   "pages": [
+    "p.523",
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bali",
+   "name": "Bali",
+   "historical_names": [
+    "Bllaram"
+   ],
+   "modern_location": "Bali, Indonesia",
+   "type": "island",
+   "lat": -8.1,
+   "lon": 115.4,
+   "coord_confidence": "region",
+   "role": "Seen only at its north-eastern end, hence drawn as a small island.",
+   "spices": [],
+   "pages": [
+    "p.523",
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sapudi",
+   "name": "Sapudi and Raas",
+   "historical_names": [
+    "pude",
+    "Jlha de Raz"
+   ],
+   "modern_location": "Sapudi and Raas islands, off Madura, Indonesia",
+   "type": "island",
+   "lat": -7.1,
+   "lon": 114.4,
+   "coord_confidence": "approximate",
+   "role": "Passed to the north after Lombok; Francisco Serrão's ship Sabaia was wrecked at Raas.",
+   "spices": [],
+   "pages": [
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "surabaya",
+   "name": "Surabaya",
+   "historical_names": [
+    "Srubaia"
+   ],
+   "modern_location": "Surabaya, East Java, Indonesia",
+   "type": "port",
+   "lat": -7.25,
+   "lon": 112.75,
+   "coord_confidence": "exact",
+   "role": "Named on the Java panoramas.",
+   "spices": [],
+   "pages": [
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gresik",
+   "name": "Grisee",
+   "historical_names": [
+    "Agragi"
+   ],
+   "modern_location": "Gresik, East Java, Indonesia",
+   "type": "port",
+   "lat": -7.16,
+   "lon": 112.65,
+   "coord_confidence": "exact",
+   "role": "Named on the Java panoramas.",
+   "spices": [],
+   "pages": [
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tuban",
+   "name": "Tuban",
+   "historical_names": [
+    "Tubam"
+   ],
+   "modern_location": "Tuban, East Java, Indonesia",
+   "type": "port",
+   "lat": -6.9,
+   "lon": 112.06,
+   "coord_confidence": "exact",
+   "role": "Named on the Java panoramas.",
+   "spices": [],
+   "pages": [
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_krawang",
+   "name": "Cape Krawang",
+   "historical_names": [],
+   "modern_location": "Tanjung Karawang, West Java, Indonesia",
+   "type": "cape",
+   "lat": -5.93,
+   "lon": 107.0,
+   "coord_confidence": "approximate",
+   "role": "Western limit of the Java panoramas: 'And up to here we discovered the Island of Java'.",
+   "spices": [],
+   "pages": [
+    "p.528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tamao",
+   "name": "Tamão (Lin Tin)",
+   "historical_names": [
+    "Tamao",
+    "Tumon"
+   ],
+   "modern_location": "Lin Tin (Neilingding) Island, Pearl River estuary, China",
+   "type": "port",
+   "lat": 22.42,
+   "lon": 113.8,
+   "coord_confidence": "approximate",
+   "role": "Island at 'the mouth of the strait of China' off which the junks that go to China anchor.",
+   "spices": [],
+   "pages": [
+    "p.523"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cidade_da_china",
+   "name": "'The City of China'",
+   "historical_names": [
+    "A cidade da china"
+   ],
+   "modern_location": "Inland Chinese capital (Cortesão suggests Peking; uncertain)",
+   "type": "inland_city",
+   "lat": 39.9,
+   "lon": 116.4,
+   "coord_confidence": "region",
+   "role": "Walled city at the head of a long river on Rodrigues's sketch of the Canton River; merchandise was taken up to it in small boats.",
+   "spices": [],
+   "pages": [
+    "p.523"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ryukyu",
+   "name": "Lequeos",
+   "historical_names": [
+    "Lequeos",
+    "Gores"
+   ],
+   "modern_location": "Ryukyu Islands (Cortesão reads the map island as Formosa)",
+   "type": "region",
+   "lat": 26.21,
+   "lon": 127.68,
+   "coord_confidence": "region",
+   "role": "Rodrigues's 'principal island of the Lequeos', said to have wheat and copper articles, which Pires lists among Lequeo goods at Malacca; the Gores brought gold to Malacca.",
+   "spices": [],
+   "pages": [
+    "p.524-525"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "perioco",
+   "name": "Parpoquo / Perioco",
+   "historical_names": [
+    "Parpoquo",
+    "Perioco"
+   ],
+   "modern_location": "Unidentified island north of the Lequeos (Cortesão: possibly Japan, conjectural)",
+   "type": "island",
+   "lat": 33.0,
+   "lon": 131.0,
+   "coord_confidence": "region",
+   "role": "Island 'where you will find many things from China' on Rodrigues's map; per the Comentários the source of the gold the Gores brought to Malacca.",
+   "spices": [],
+   "pages": [
+    "p.524-525"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [
+    "camatara"
+   ],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "production_region",
+   "lat": 2.0,
+   "lon": 99.5,
+   "coord_confidence": "region",
+   "role": "On Rodrigues's map: 'This Island is that of Sumatra, where there is much pepper'.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.522"
+   ],
+   "quote": {
+    "text": "This Island is that of Sumatra, where there is much pepper",
+    "page": "p.522"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [
+    "Goa"
+   ],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Produces the best betel.",
+   "spices": [
+    "betel"
+   ],
+   "pages": [
+    "p.516"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "a1_drugs_india_to_portugal",
+   "name": "Pires's drug consignments from Cochin to King Manuel",
+   "route_kind": "trade",
+   "waypoints": [
+    "cochin",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Cape route (implied)"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "rhubarb",
+     "wormwood",
+     "cassia fistula",
+     "incense",
+     "opium",
+     "galangal",
+     "turpeth",
+     "myrobalans",
+     "aloes",
+     "spikenard",
+     "myrrh",
+     "bdellium",
+     "tamarind"
+    ],
+    "other": [
+     "seed-pearls / pearls"
+    ]
+   },
+   "carriers": [
+    "Portuguese royal factors and apothecary"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "Sent 'next year' with the annual fleet",
+   "duration": "",
+   "method": "Royal procurement: the king sent a list of drugs; Pires reports where each grows and promises to send them; some drugs (wormwood, rotten rhubarb) had already been shipped by others.",
+   "period_label": "1512-1516",
+   "period_start": 1512,
+   "period_end": 1516,
+   "summary": "Writing from Cochin in January 1516, Pires answers a royal list of drugs, explaining where each grows and that they will be sent to Portugal the following year. His letter maps the sources feeding the Portuguese drug trade, from Arabia and Gujarat to Bengal, Pegu, Ceylon, Malacca and China.",
+   "evidence": "explicit",
+   "pages": [
+    "p.512-518"
+   ],
+   "quotes": [
+    {
+     "text": "A list was received here asking for certain drugs. Order has been given to look for them and they will go next year.",
+     "page": "p.512"
+    },
+    {
+     "text": "Next year all we can get will be sent on.",
+     "page": "p.517"
+    }
+   ]
+  },
+  {
+   "key": "a1_portugal_medicines_to_india",
+   "name": "Medicines from Portugal to India (Pires's request to limit them)",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "cochin"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "cochin",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "turpentine",
+     "ceruse",
+     "aloes (azinhaure)",
+     "scammony",
+     "olive oil",
+     "mastic"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Pires asks the king to send only a few simples and no compound medicines or sweets, which spoil in the heat and can be made locally.",
+   "period_label": "1516",
+   "period_start": 1516,
+   "period_end": 1516,
+   "summary": "In a postscript Pires asks that only turpentine, ceruse, aloes, a little scammony, olive oil and some mastic be sent to India, since compounded medicines are wasted after passing 'through great heat' and can be replaced by local materials.",
+   "evidence": "explicit",
+   "pages": [
+    "p.518"
+   ],
+   "quotes": [
+    {
+     "text": "Please Your Highness not to send from there to here any compounded medicine of any sort or condition, only turpentine, ceruse, aloes (azinhaure), a little scammony, olive oil from Portugal for the patients' food, mastic",
+     "page": "p.518"
+    }
+   ]
+  },
+  {
+   "key": "a1_rhubarb_china_malacca_portugal",
+   "name": "Chinese rhubarb via Malacca to Portugal",
+   "route_kind": "trade",
+   "waypoints": [
+    "tartary",
+    "guangzhou",
+    "melaka",
+    "cochin",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "tartary",
+     "to": "guangzhou",
+     "mode": "land",
+     "note": "implied: rhubarb 'grows in Tartary'"
+    },
+    {
+     "from": "guangzhou",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "brought by Chinese merchants"
+    },
+    {
+     "from": "melaka",
+     "to": "cochin",
+     "mode": "sea_open",
+     "note": "factory shipment"
+    },
+    {
+     "from": "cochin",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "rhubarb"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Chinese merchants",
+    "Portuguese factory officials of Malacca"
+   ],
+   "vessels": [
+    "junk",
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rhubarb given as a present by Chinese merchants at Malacca was sent by the factory to Portugal; a separate, rotten lot was bought for 400 cruzados from Rui de Araújo and João Viegas.",
+   "period_label": "1512-1515",
+   "period_start": 1512,
+   "period_end": 1515,
+   "summary": "Pires explains that the rhubarb sent to Portugal came via Malacca: one lot rotten and overpriced, another a Chinese present forwarded by the factory officials. He notes that rhubarb grows in Tartary and Turkey.",
+   "evidence": "explicit",
+   "pages": [
+    "p.512"
+   ],
+   "quotes": [
+    {
+     "text": "From Malacca we, the officials of the factory, sent a small amount of it, because it did not cost money; it was given as a present by some Chinese.",
+     "page": "p.512"
+    },
+    {
+     "text": "Rhubarb grows in Tartary and Turkey.",
+     "page": "p.512"
+    }
+   ]
+  },
+  {
+   "key": "a1_arabian_incense_to_cambay_chaul",
+   "name": "Arabian incense to Cambay and Chaul",
+   "route_kind": "trade",
+   "waypoints": [
+    "madraka",
+    "dhofar",
+    "fartak",
+    "chaul",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "madraka",
+     "to": "dhofar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "dhofar",
+     "to": "fartak",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "fartak",
+     "to": "chaul",
+     "mode": "sea_open",
+     "note": "implied crossing to India"
+    },
+    {
+     "from": "chaul",
+     "to": "cambay",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Incense grown in the kingdoms of Arabia Felix is sold cheaply in the Indian markets of Cambay and Chaul.",
+   "period_label": "c.1515",
+   "period_start": 1500,
+   "period_end": 1516,
+   "summary": "Pires locates incense in Dhofar, the land of the Fartaks and Madraka (and possibly Orissa) and notes it is sold very cheaply in Cambay and Chaul. The sea passage is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.513"
+   ],
+   "quotes": [
+    {
+     "text": "Incense grows in Arabia Felix, in the kingdom of Dhofar (Tufar) as well as the kingdoms of the Fartaks (Fartaqis) and Madraka.",
+     "page": "p.513"
+    },
+    {
+     "text": "It is sold in Cambay and in Chaul, very cheap.",
+     "page": "p.513"
+    }
+   ]
+  },
+  {
+   "key": "a1_mandu_delhi_drugs_to_cambay",
+   "name": "Drugs of Mandu and Delhi to Cambay",
+   "route_kind": "trade",
+   "waypoints": [
+    "delhi",
+    "mandu",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "delhi",
+     "to": "mandu",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "mandu",
+     "to": "cambay",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spikenard",
+     "myrrh",
+     "bdellium",
+     "turpeth"
+    ],
+    "other": [
+     "tincal",
+     "sarcocol",
+     "tragacanth"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland supply of inland Indian drugs to the Gujarat market.",
+   "period_label": "c.1515",
+   "period_start": 1500,
+   "period_end": 1516,
+   "summary": "Turpeth comes from Mandu to Cambay; spikenard, bdellium and myrrh grow in Delhi and Mandu and come to Cambay; tincal, sarcocol and tragacanth also come from Mandu and Delhi.",
+   "evidence": "explicit",
+   "pages": [
+    "p.514-516"
+   ],
+   "quotes": [
+    {
+     "text": "Turpeth comes from Mandu, and from there it goes to Cambay.",
+     "page": "p.514"
+    },
+    {
+     "text": "Spikenard grows in the kingdoms of Delhi and Mandu. It comes to Cambay.",
+     "page": "p.514"
+    },
+    {
+     "text": "Bdellium and myrrh grow in the kingdom of Mandu, as well as in Arabia Felix and in the kingdom of Delhi. They come to Cambay.",
+     "page": "p.515"
+    }
+   ]
+  },
+  {
+   "key": "a1_sind_galangal_to_cambay",
+   "name": "Galangal from the kingdom of Indo (Sind) to Cambay",
+   "route_kind": "trade",
+   "waypoints": [
+    "sind",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "sind",
+     "to": "cambay",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "galangal"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Galangal grown in Sind, Chaul and Mangalore is bought in Cambay.",
+   "period_label": "c.1515",
+   "period_start": 1500,
+   "period_end": 1516,
+   "summary": "Pires places galangal in Chaul, Mangalore and the kingdom of Indo on the Indus, 'on the side of Cambay', and says it can be bought in Cambay.",
+   "evidence": "implied",
+   "pages": [
+    "p.513"
+   ],
+   "quotes": [
+    {
+     "text": "They grow in Chaul and Mangalore, and in the kingdom of Indo. The kingdom of Indo is on the side of Cambay, on the mainland.",
+     "page": "p.513"
+    },
+    {
+     "text": "[Galangal] can be bought in Cambay.",
+     "page": "p.513"
+    }
+   ]
+  },
+  {
+   "key": "a1_arabian_drugs_via_alexandria",
+   "name": "Arabian drugs to Europe via Alexandria",
+   "route_kind": "trade",
+   "waypoints": [
+    "socotra",
+    "arabia",
+    "cairo",
+    "alexandria",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "arabia",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "arabia",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile (implied)"
+    },
+    {
+     "from": "alexandria",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "to 'our parts'"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "esquinanthus",
+     "myrrh",
+     "aloes"
+    ],
+    "other": [
+     "amber",
+     "mummy",
+     "sarcocol"
+    ]
+   },
+   "carriers": [
+    "Arabs"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Before the Cape route, Arabian drugs reached Europe through Alexandria; Pires contrasts these with Indian sources.",
+   "period_label": "15th-early 16th c.",
+   "period_start": 1400,
+   "period_end": 1516,
+   "summary": "Esquinanthus ('Mecca-grass') from Sokotra and the Arabias, amber, and the 'mummy' sold in Europe all came 'via Alexandria' from the Arabs. Pires notes esquinanthus was not used in India itself.",
+   "evidence": "explicit",
+   "pages": [
+    "p.514-515"
+   ],
+   "quotes": [
+    {
+     "text": "Esquinanthus or Mecca-grass (esqinamte or palha de meqa) grows in Sokotra and all the three Arabias. It was not used in India. From the Arabs it went, via Alexandria, to our parts.",
+     "page": "p.514"
+    },
+    {
+     "text": "That which goes to our parts comes from the Arabian deserts, via Alexandria",
+     "page": "p.515"
+    }
+   ]
+  },
+  {
+   "key": "a1_levant_gums_to_india",
+   "name": "Levantine fetid gums via Alexandria and Cairo to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "damascus",
+    "alexandria",
+    "cairo",
+    "aden",
+    "cochin"
+   ],
+   "legs": [
+    {
+     "from": "damascus",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "Pires 'believes' they come via Alexandria from Italy, Turkey and Damascus"
+    },
+    {
+     "from": "alexandria",
+     "to": "cairo",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "aden",
+     "mode": "unknown",
+     "note": "implied Red Sea passage"
+    },
+    {
+     "from": "aden",
+     "to": "cochin",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "serapin",
+     "galbanum",
+     "opopanax"
+    ]
+   },
+   "carriers": [
+    "Arabs of Cairo"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Reverse flow: Mediterranean and Levantine drugs carried by Cairo merchants to India, where they were of poor quality.",
+   "period_label": "c.1515",
+   "period_start": 1500,
+   "period_end": 1516,
+   "summary": "The poor fetid gums found in India come from 'the Arabs of Cairo', who Pires believes obtained them via Alexandria from Italy, Turkey and Damascus. The Red Sea leg is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.515"
+   ],
+   "quotes": [
+    {
+     "text": "They come from the Arabs of Cairo, and I believe they come via Alexandria from Italy, from Turkey and from Damascus, where they are both plentiful and good.",
+     "page": "p.515"
+    }
+   ]
+  },
+  {
+   "key": "a1_venice_storax_to_portugal",
+   "name": "Liquid storax from Venice to Portugal",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "liquid storax"
+    ],
+    "other": [
+     "spodium (counterfeit)"
+    ]
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Venetian supply of compounded drugs to Portugal; Pires exposes liquid storax as a compound and Venetian spodium as burnt cow bone.",
+   "period_label": "early 16th c.",
+   "period_start": 1490,
+   "period_end": 1516,
+   "summary": "Liquid storax, which Pires says is a compound also made in Aden, came to Portugal in quantity from Venice. He also accuses the Venetians of selling burnt cow bones as calcined ivory (spodium).",
+   "evidence": "explicit",
+   "pages": [
+    "p.515",
+    "p.517"
+   ],
+   "quotes": [
+    {
+     "text": "It comes from Venice to our parts in quantity. It is cheap. Liquid storax is a compound, and not what the doctors say.",
+     "page": "p.517"
+    }
+   ]
+  },
+  {
+   "key": "a1_benzoin_lac_rubies_to_pegu_siam",
+   "name": "Benzoin, lac and rubies from the hinterland to Pegu and Siam",
+   "route_kind": "trade",
+   "waypoints": [
+    "hos",
+    "capelangam",
+    "pegu",
+    "ayutthaya"
+   ],
+   "legs": [
+    {
+     "from": "hos",
+     "to": "capelangam",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "capelangam",
+     "to": "pegu",
+     "mode": "land",
+     "note": "rubies to Pegu (and Arakan) for polishing"
+    },
+    {
+     "from": "pegu",
+     "to": "ayutthaya",
+     "mode": "unknown",
+     "note": "lac and benzoin also go to Siam"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "benzoin"
+    ],
+    "other": [
+     "lac",
+     "rubies"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inland products funnelled to Pegu and Siam; rubies from Capelangam are polished by craftsmen in Arakan and Pegu before spreading everywhere.",
+   "period_label": "c.1515",
+   "period_start": 1500,
+   "period_end": 1516,
+   "summary": "The best rubies come from the mine in the kingdom of Capelangam, bordering Arakan and Pegu. The neighbouring kingdom of Os (Hos) sends lac and benzoin to Pegu and Siam.",
+   "evidence": "explicit",
+   "pages": [
+    "p.516"
+   ],
+   "quotes": [
+    {
+     "text": "The mine for the highly coloured rubies appreciated in our parts is in the kingdom of Capelagua, bordering on the kingdom of Arakan and on Pegu, on the heathens' mainland.",
+     "page": "p.516"
+    },
+    {
+     "text": "This kingdom borders on the kingdom of Os (Hos) whence the lac and benzoin come to Pegu and Siam.",
+     "page": "p.516"
+    }
+   ]
+  },
+  {
+   "key": "a1_caile_pearl_fishery",
+   "name": "Caile pearl-fishers to the Ceylon banks",
+   "route_kind": "trade",
+   "waypoints": [
+    "kayal",
+    "ceylon_pearl_banks"
+   ],
+   "legs": [
+    {
+     "from": "kayal",
+     "to": "ceylon_pearl_banks",
+     "mode": "sea_coastal",
+     "note": "across the Gulf of Mannar"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "pearls"
+    ]
+   },
+   "carriers": [
+    "fishermen of Caile"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Pearls fished off the Ceylon coast by men from Caile were marketed as 'Caile pearls'.",
+   "period_label": "c.1515",
+   "period_start": 1500,
+   "period_end": 1516,
+   "summary": "Pires explains that Ceylon pearls, fished from Negombo to the shoals, are called Caile pearls because the fishers come from Caile. He ranks pearls from China, Ceylon, Bahrein, Dahlak and Hainan.",
+   "evidence": "explicit",
+   "pages": [
+    "p.517"
+   ],
+   "quotes": [
+    {
+     "text": "They are generally called Caile pearls, because from Caile they go to fish for them there, but they are fished close to the coast of Ceylon.",
+     "page": "p.517"
+    },
+    {
+     "text": "The whitest [pearls] come from China; the best, from Ceylon; the roundest, from Bahrein, more orient and generally quite even; in Dahlak there is not much.",
+     "page": "p.517"
+    }
+   ]
+  },
+  {
+   "key": "a1_alvim_java_cloves_1513",
+   "name": "João Lopes de Alvim's voyage to Java for cloves (1513), with Pires as factor",
+   "route_kind": "voyage",
+   "waypoints": [
+    "melaka",
+    "lingga",
+    "banka",
+    "sunda",
+    "agoada_alvim",
+    "japara",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "lingga",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "lingga",
+     "to": "banka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "banka",
+     "to": "sunda",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sunda",
+     "to": "agoada_alvim",
+     "mode": "sea_coastal",
+     "note": "north coast of Java"
+    },
+    {
+     "from": "agoada_alvim",
+     "to": "japara",
+     "mode": "sea_coastal",
+     "note": "Alvim 'discovered from here as far as Japara' (map inscription)"
+    },
+    {
+     "from": "japara",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "return with the cloves"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese (captain João Lopes de Alvim; Tomé Pires as factor)"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "14 March to 22 June 1513",
+   "method": "Royal voyage to collect cloves left in Java the previous year by the first Portuguese Moluccas expedition; Alvim made friends with Pate Unus at Japara.",
+   "period_label": "1513",
+   "period_start": 1513,
+   "period_end": 1513,
+   "summary": "Rodrigues's map of north-east Sumatra, Lingga, Banka and north-west Java marks the watering-place of João Lopes de Alvim. Cortesão explains that Alvim, with Pires as factor, sailed to Java in 1513 to fetch cloves from the first Moluccas expedition, visited Pate Unus's port and returned to Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.521-522"
+   ],
+   "quotes": [
+    {
+     "text": "This voyage of Alvim, mentioned by Rodrigues in his map, and in which Tome Pires went as factor of the fleet (see Introduction), took place from 14 March to 22 June 1513.",
+     "page": "p.521"
+    },
+    {
+     "text": "went to Java with three (Rui de Brito and Barros say four) ships to fetch some cloves left there the previous year from the first Portuguese expedition to the Moluccas.",
+     "page": "p.521"
+    }
+   ]
+  },
+  {
+   "key": "a1_banda_to_malacca_panoramas",
+   "name": "Return of the first Banda expedition: Banda along the Lesser Sundas and Java to Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "banda_islands",
+    "alor",
+    "solor",
+    "flores",
+    "sape",
+    "moyo",
+    "lombok",
+    "bali",
+    "sapudi",
+    "surabaya",
+    "gresik",
+    "sidayu",
+    "tuban",
+    "japara",
+    "cape_krawang",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "alor",
+     "mode": "sea_open",
+     "note": "Alor 'the first land we sighted when we came from Banda to Malacca'"
+    },
+    {
+     "from": "alor",
+     "to": "solor",
+     "mode": "sea_coastal",
+     "note": "Pantar, Lomblen, Adunare"
+    },
+    {
+     "from": "solor",
+     "to": "flores",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "flores",
+     "to": "sape",
+     "mode": "sea_coastal",
+     "note": "Cabo das Frores to Cabo do Ferro; strait of Sapeh"
+    },
+    {
+     "from": "sape",
+     "to": "moyo",
+     "mode": "sea_coastal",
+     "note": "Sangeang (Ylha do Fogo), Satonda, Moyo"
+    },
+    {
+     "from": "moyo",
+     "to": "lombok",
+     "mode": "sea_coastal",
+     "note": "western Sumbawa taken for Lombok"
+    },
+    {
+     "from": "lombok",
+     "to": "bali",
+     "mode": "sea_coastal",
+     "note": "Bali seen only at its north-east end"
+    },
+    {
+     "from": "bali",
+     "to": "sapudi",
+     "mode": "sea_coastal",
+     "note": "after Lombok sailed NNW to pass north of Sapudi; Raas where Serrão's Sabaia was wrecked"
+    },
+    {
+     "from": "sapudi",
+     "to": "surabaya",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "surabaya",
+     "to": "gresik",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "gresik",
+     "to": "sidayu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sidayu",
+     "to": "tuban",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "tuban",
+     "to": "japara",
+     "mode": "sea_coastal",
+     "note": "Japara, port of Pate Unus"
+    },
+    {
+     "from": "japara",
+     "to": "cape_krawang",
+     "mode": "sea_coastal",
+     "note": "'And up to here we discovered the Island of Java'"
+    },
+    {
+     "from": "cape_krawang",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese (pilot Francisco Rodrigues)"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal navigation recorded in 68 panoramic drawings made from the ship; the expedition had obtained spices at Banda.",
+   "period_label": "1512",
+   "period_start": 1512,
+   "period_end": 1512,
+   "summary": "Appendix II describes Rodrigues's panoramas, drawn on the return from Banda to Malacca. They follow the north coasts of Alor, the Solor group, Flores, Sumbawa, Lombok and Bali, pass Sapudi and Raas, and run along north Java from Surabaya, Gresik, Sidayu and Tuban to Japara and Cape Krawang. Cortesão identifies the places using a rutter in the Livro de Marinharia.",
+   "evidence": "explicit",
+   "pages": [
+    "p.526-528"
+   ],
+   "quotes": [
+    {
+     "text": "This was the first land we sighted when we came from Banda to Malacca",
+     "page": "p.526"
+    },
+    {
+     "text": "The fact that Rodrigues' ship, after reaching Lombok, sailed north-north-west in order to pass north of Sapudi, must account for Bali being drawn as a small island",
+     "page": "p.528"
+    },
+    {
+     "text": "And up to here we discovered the Island of Java",
+     "page": "p.528"
+    }
+   ]
+  },
+  {
+   "key": "a1_lequeos_to_malacca",
+   "name": "Lequeos (and Gores) to Malacca: wheat, copper and gold",
+   "route_kind": "trade",
+   "waypoints": [
+    "perioco",
+    "ryukyu",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "perioco",
+     "to": "ryukyu",
+     "mode": "sea_open",
+     "note": "conjectural source of gold (Comentários)"
+    },
+    {
+     "from": "ryukyu",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "wheat",
+     "copper articles",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Lequeos / Gores"
+   ],
+   "vessels": [
+    "junk"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Lequeo traders brought wheat and copper to Malacca; per the Comentários the Gores brought gold from a neighbouring island called Perioco.",
+   "period_label": "c.1510-1515",
+   "period_start": 1500,
+   "period_end": 1515,
+   "summary": "Commenting on Rodrigues's maps, Cortesão notes the inscription on the 'principal island of the Lequeos' (wheat and copper) and recalls that Pires lists these among Lequeo goods at Malacca. He also cites the Comentários on gold brought by the Gores from Perioco, which he tentatively links to Japan.",
+   "evidence": "implied",
+   "pages": [
+    "p.524-525"
+   ],
+   "quotes": [
+    {
+     "text": "'This is the principal Island of the Lequeos. They say that there are wheat and copper articles in it'. Pires mentions wheat and copper among the merchandise brought by the Lequeos to Malacca.",
+     "page": "p.525"
+    },
+    {
+     "text": "the gold brought by the Gores to Malacca 'comes from an island which is close to theirs (the Gores); it is called Perioco, and in it there is much gold'.",
+     "page": "p.524"
+    }
+   ]
+  },
+  {
+   "key": "a1_tamao_to_city_of_china",
+   "name": "From Tamão up the river to 'the City of China'",
+   "route_kind": "trade",
+   "waypoints": [
+    "tamao",
+    "cidade_da_china"
+   ],
+   "legs": [
+    {
+     "from": "tamao",
+     "to": "cidade_da_china",
+     "mode": "river",
+     "note": "merchandise taken upriver in small prows; Cortesão suggests the long river may represent the Grand Canal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "merchandise"
+    ]
+   },
+   "carriers": [
+    "Chinese"
+   ],
+   "vessels": [
+    "junk",
+    "small prows"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Foreign junks anchored at Tamão; goods were transshipped into small boats and carried upriver into China.",
+   "period_label": "c.1513",
+   "period_start": 1510,
+   "period_end": 1515,
+   "summary": "Rodrigues's sketch of the Canton River marks the island off which the junks going to China anchor (Tamão) and a river up which merchandise is taken in small boats to 'the City of China'. Cortesão thinks this may represent Peking.",
+   "evidence": "explicit",
+   "pages": [
+    "p.523"
+   ],
+   "quotes": [
+    {
+     "text": "the junks of [i.e., that go to] China anchor off this island",
+     "page": "p.523"
+    },
+    {
+     "text": "Up this river they take the merchandise in small prows to the City of China itself",
+     "page": "p.523"
+    }
+   ]
+  },
+  {
+   "key": "a1_nile_to_cairo",
+   "name": "From the Nile mouths up the river to Cairo",
+   "route_kind": "navigation",
+   "waypoints": [
+    "nile_mouths",
+    "cairo"
+   ],
+   "legs": [
+    {
+     "from": "nile_mouths",
+     "to": "cairo",
+     "mode": "river",
+     "note": "Nile"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "carracks",
+    "river boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Map inscription on Rodrigues's Mediterranean chart: the Nile mouths as the port of the carracks, the river as the way to Cairo.",
+   "period_label": "c.1513",
+   "period_start": 1500,
+   "period_end": 1515,
+   "summary": "Rodrigues's map of the eastern Mediterranean marks the Nile embouchures as 'port of the caracks' and notes that 'by this river they go to Cairo', the European end of the Red Sea spice route.",
+   "evidence": "explicit",
+   "pages": [
+    "p.526"
+   ],
+   "quotes": [
+    {
+     "text": "the embouchures, port of the caracks",
+     "page": "p.526"
+    },
+    {
+     "text": "by this river they go to Cairo",
+     "page": "p.526"
+    }
+   ]
+  }
+ ]
+}

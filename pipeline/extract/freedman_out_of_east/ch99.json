@@ -1,0 +1,716 @@
+{
+ "book_id": "freedman_out_of_east",
+ "chapter": {
+  "number": null,
+  "label": "Conclusion",
+  "title": "The Rise and Fall of Spices",
+  "pdf_pages": [
+   217,
+   227
+  ],
+  "printed_pages": "PDF 217-227",
+  "summary": "The Conclusion explains why spices fell from culinary fashion in the 17th and 18th centuries, beginning with France's new cuisine of butter, herbs and natural flavours, and then sums up why medieval Europe wanted them. It is mostly about taste rather than routes. The movements it does describe are the new flows that displaced spices: sugar from the plantations of Brazil and the Caribbean, which went from spice to staple, and tea, coffee and chocolate from Asia and the New World. Chili pepper went from the New World to India and Africa but not to Europe. Freedman suggests spices lost glamour partly because colonial trade routes made them cheaper and partly because their origins were now known: even the Spice Islands were not the earthly paradise. The decline is illustrated by the British exchange in 1667 of the nutmeg island of Run (Banda) for New Amsterdam. He closes by recalling the imagined geography that gave spices their aura: Joinville's spices carried out of Eden by the Rivers of Paradise, India as the recognized source of the bulk of the trade, and the fortunate lands of Prester John, Kublai Khan, the Spice Islands and Cipangu.",
+  "period_label": "17th-18th c. decline (looking back to antiquity-Renaissance)",
+  "period_start": 1600,
+  "period_end": 1800
+ },
+ "places": [
+  {
+   "key": "brazil",
+   "name": "Brazil",
+   "historical_names": [],
+   "modern_location": "Brazil",
+   "type": "region",
+   "lat": -16.4,
+   "lon": -39.0,
+   "coord_confidence": "region",
+   "role": "Its sugar plantations supplied growing quantities of sugar to Europe.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "Increasing quantities of sugar became available from the New World as the plantations of Brazil and the Caribbean expanded.",
+    "page": "PDF 221"
+   }
+  },
+  {
+   "key": "west_indies",
+   "name": "Caribbean",
+   "historical_names": [
+    "West Indies"
+   ],
+   "modern_location": "Caribbean",
+   "type": "region",
+   "lat": 18.5,
+   "lon": -72.0,
+   "coord_confidence": "region",
+   "role": "Its sugar plantations supplied growing quantities of sugar to Europe.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "europe",
+   "name": "Europe",
+   "historical_names": [],
+   "modern_location": "Western Europe (representative point)",
+   "type": "region",
+   "lat": 45.5,
+   "lon": 9.0,
+   "coord_confidence": "region",
+   "role": "Consumer of sugar and the new beverages, and the place where spices fell out of fashion, sooner in France and later in northern Europe.",
+   "spices": [
+    "sugar",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 217-224"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "britain",
+   "name": "Britain (England)",
+   "historical_names": [
+    "Elizabethan England"
+   ],
+   "modern_location": "England (representative point at London)",
+   "type": "region",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "region",
+   "role": "Its per capita sugar consumption rose from a pound a year (Elizabethan) to eight pounds by 1720.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "In Elizabethan England, average per capita sugar consumption was no more than a pound a year.",
+    "page": "PDF 221"
+   }
+  },
+  {
+   "key": "asia",
+   "name": "Asia (source of tea and coffee)",
+   "historical_names": [],
+   "modern_location": "Asia (representative point)",
+   "type": "region",
+   "lat": 25.0,
+   "lon": 95.0,
+   "coord_confidence": "region",
+   "role": "Origin, with the New World, of the new beverages that displaced spices.",
+   "spices": [],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "new_world",
+   "name": "New World",
+   "historical_names": [
+    "the Americas"
+   ],
+   "modern_location": "The Americas (representative point)",
+   "type": "region",
+   "lat": 10.0,
+   "lon": -75.0,
+   "coord_confidence": "region",
+   "role": "Source of chocolate, sugar from plantations, and chili pepper; also of new drugs such as quinine.",
+   "spices": [
+    "chili pepper",
+    "sugar"
+   ],
+   "pages": [
+    "PDF 218",
+    "PDF 221-223"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [],
+   "modern_location": "Indian subcontinent",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "Recognized source of the bulk of the medieval spice trade; later swept by New World chili pepper.",
+   "spices": [
+    "spices",
+    "chili pepper"
+   ],
+   "pages": [
+    "PDF 222",
+    "PDF 226"
+   ],
+   "quote": {
+    "text": "The bulk of what was traded, however, was recognized as coming from India",
+    "page": "PDF 226"
+   }
+  },
+  {
+   "key": "west_africa",
+   "name": "Africa",
+   "historical_names": [],
+   "modern_location": "Africa (representative point in West Africa)",
+   "type": "region",
+   "lat": 8.0,
+   "lon": -2.0,
+   "coord_confidence": "region",
+   "role": "Swept by New World chili pepper.",
+   "spices": [
+    "chili pepper"
+   ],
+   "pages": [
+    "PDF 222"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "run_island",
+   "name": "Run",
+   "historical_names": [
+    "Run"
+   ],
+   "modern_location": "Pulau Run, Banda Islands, Maluku, Indonesia",
+   "type": "island",
+   "lat": -4.55,
+   "lon": 129.68,
+   "coord_confidence": "exact",
+   "role": "Tiny nutmeg island exchanged by the British for New Amsterdam in 1667.",
+   "spices": [
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 223-224"
+   ],
+   "quote": {
+    "text": "As late as 1667, the tiny nutmeg island of Run in the Banda archipelago was exchanged by the British for the Dutch settlement of New Amsterdam on the American continent",
+    "page": "PDF 223"
+   }
+  },
+  {
+   "key": "new_amsterdam",
+   "name": "New Amsterdam (Manhattan)",
+   "historical_names": [
+    "New Amsterdam"
+   ],
+   "modern_location": "Manhattan, New York, USA",
+   "type": "port",
+   "lat": 40.71,
+   "lon": -74.01,
+   "coord_confidence": "exact",
+   "role": "Dutch settlement exchanged for Run in 1667; its later value showed the declining importance of nutmeg.",
+   "spices": [],
+   "pages": [
+    "PDF 223-224"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "earthly_paradise",
+   "name": "Earthly Paradise (Garden of Eden)",
+   "historical_names": [
+    "Garden of Eden",
+    "Rivers of Paradise"
+   ],
+   "modern_location": "Imaginary; point placed on the upper Nile for mapping only",
+   "type": "region",
+   "lat": 10.0,
+   "lon": 32.0,
+   "coord_confidence": "region",
+   "role": "The ultimate imagined home of spices, from which, as Joinville said, some came down the four Rivers of Paradise.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 226"
+   ],
+   "quote": {
+    "text": "The ultimate home of spices and their most alluring symbol was the earthly paradise.",
+    "page": "PDF 226"
+   }
+  },
+  {
+   "key": "egypt",
+   "name": "Egypt (Nile)",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 31.0,
+   "coord_confidence": "region",
+   "role": "Where, in Joinville's account, the Nile delivered spices from paradise.",
+   "spices": [],
+   "pages": [
+    "PDF 226"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Spice Islands",
+   "historical_names": [
+    "Spice Islands"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Once known, revealed as 'not the earthly paradise', which may have reduced spices' allure.",
+   "spices": [
+    "nutmeg",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 223",
+    "PDF 226"
+   ],
+   "quote": {
+    "text": "The East would remain exotic in Western eyes, but even the Spice Islands were not the earthly paradise.",
+    "page": "PDF 223"
+   }
+  },
+  {
+   "key": "westphalia",
+   "name": "Westphalia",
+   "historical_names": [],
+   "modern_location": "Westphalia, Germany",
+   "type": "region",
+   "lat": 51.9,
+   "lon": 7.6,
+   "coord_confidence": "region",
+   "role": "Source of a yearly cargo of hams boiled down for French-style sauces in England (an 18th-century complaint).",
+   "spices": [],
+   "pages": [
+    "PDF 220"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch99_brazil_sugar_europe",
+   "name": "Sugar from the plantations of Brazil to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "brazil",
+    "europe"
+   ],
+   "legs": [
+    {
+     "from": "brazil",
+     "to": "europe",
+     "mode": "sea_open",
+     "note": "European destination not specified."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "sugar"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Plantation production for mass consumption.",
+   "period_label": "17th-19th c.",
+   "period_start": 1600,
+   "period_end": 1900,
+   "summary": "Increasing quantities of sugar came from the New World as the plantations of Brazil and the Caribbean expanded. Sugar went from luxury and 'one spice among many' to a staple, much of it used to sweeten tea, coffee and chocolate.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 218",
+    "PDF 221"
+   ],
+   "quotes": [
+    {
+     "text": "Increasing quantities of sugar became available from the New World as the plantations of Brazil and the Caribbean expanded.",
+     "page": "PDF 221"
+    },
+    {
+     "text": "Sugar went from being a luxury to a staple.",
+     "page": "PDF 220"
+    }
+   ]
+  },
+  {
+   "key": "ch99_caribbean_sugar_europe",
+   "name": "Sugar from the Caribbean plantations to Europe (Britain)",
+   "route_kind": "trade",
+   "waypoints": [
+    "west_indies",
+    "britain"
+   ],
+   "legs": [
+    {
+     "from": "west_indies",
+     "to": "britain",
+     "mode": "sea_open",
+     "note": "Destination illustrated by Freedman's British consumption figures."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "sugar"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Plantation production for mass consumption.",
+   "period_label": "17th-19th c.",
+   "period_start": 1600,
+   "period_end": 1900,
+   "summary": "Caribbean plantation sugar fed the huge rise in consumption: British per capita use rose from a pound a year in Elizabethan times to eight pounds by 1720, with explosive growth in the 18th and 19th centuries as tea and sweets reached the working class.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 221"
+   ],
+   "quotes": [
+    {
+     "text": "It increased to four pounds per year in the seventeenth century, and by 1720 the average was at eight pounds.",
+     "page": "PDF 221"
+    }
+   ]
+  },
+  {
+   "key": "ch99_new_beverages_asia",
+   "name": "Tea and coffee from Asia to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "asia",
+    "europe"
+   ],
+   "legs": [
+    {
+     "from": "asia",
+     "to": "europe",
+     "mode": "sea_open",
+     "note": "Origins not specified beyond 'Asia'."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tea",
+     "coffee"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "17th-18th c.",
+   "period_start": 1600,
+   "period_end": 1800,
+   "summary": "The new beverages from Asia (tea, coffee) and the New World (chocolate), drunk with lots of sugar, displaced spiced treats such as hippocras and candied spices. Freedman offers this as one partial explanation for the decline of spices.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 218",
+    "PDF 221-222"
+   ],
+   "quotes": [
+    {
+     "text": "Sugar was especially important in sweetening tea, coffee, and chocolate, the new beverages brought from Asia and the New World.",
+     "page": "PDF 221"
+    }
+   ]
+  },
+  {
+   "key": "ch99_chocolate_new_world",
+   "name": "Chocolate from the New World to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "new_world",
+    "europe"
+   ],
+   "legs": [
+    {
+     "from": "new_world",
+     "to": "europe",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "chocolate",
+     "tobacco"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "17th-18th c.",
+   "period_start": 1600,
+   "period_end": 1800,
+   "summary": "Chocolate (and tobacco) from the New World were among the new stimulants preferred to old-fashioned spiced luxuries.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 218",
+    "PDF 221-222"
+   ],
+   "quotes": [
+    {
+     "text": "New World and other recently discovered imports, such as tea, coffee, and chocolate were preferred to old-fashioned luxury standbys on the order of hippocras or candied spices.",
+     "page": "PDF 218"
+    }
+   ]
+  },
+  {
+   "key": "ch99_chili_to_india",
+   "name": "Chili pepper from the New World to India",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "new_world",
+    "india"
+   ],
+   "legs": [
+    {
+     "from": "new_world",
+     "to": "india",
+     "mode": "sea_open",
+     "note": "Path not described."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "chili pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crop diffusion.",
+   "period_label": "16th c. onward",
+   "period_start": 1500,
+   "period_end": 1700,
+   "summary": "Chili pepper, a New World product, swept India, Africa and much of the globe, but not Europe or Anglicized North America, where it was long disdained.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 222"
+   ],
+   "quotes": [
+    {
+     "text": "Chili pepper, another important New World product, would sweep India, Africa, and many other parts of the globe, but not Europe or the Anglicized parts of North America",
+     "page": "PDF 222"
+    }
+   ]
+  },
+  {
+   "key": "ch99_chili_to_africa",
+   "name": "Chili pepper from the New World to Africa",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "new_world",
+    "west_africa"
+   ],
+   "legs": [
+    {
+     "from": "new_world",
+     "to": "west_africa",
+     "mode": "sea_open",
+     "note": "Path not described."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "chili pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crop diffusion.",
+   "period_label": "16th c. onward",
+   "period_start": 1500,
+   "period_end": 1700,
+   "summary": "Chili pepper spread from the New World to Africa, as to India, while Europe rejected it.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 222"
+   ],
+   "quotes": [
+    {
+     "text": "Chili pepper, another important New World product, would sweep India, Africa, and many other parts of the globe",
+     "page": "PDF 222"
+    }
+   ]
+  },
+  {
+   "key": "ch99_paradise_rivers",
+   "name": "Spices brought out of Eden by the Rivers of Paradise (Joinville)",
+   "route_kind": "trade",
+   "waypoints": [
+    "earthly_paradise",
+    "egypt"
+   ],
+   "legs": [
+    {
+     "from": "earthly_paradise",
+     "to": "egypt",
+     "mode": "river",
+     "note": "Imagined: the four Rivers of Paradise (the Nile for Joinville)."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Legendary natural supply.",
+   "period_label": "Medieval belief (Joinville, 13th c.)",
+   "period_start": 1250,
+   "period_end": 1309,
+   "summary": "Legendary or imagined: Freedman recalls that, for medieval Europeans, some spices came into the mortal world out of the Garden of Eden, 'as Joinville said, brought down by the four Rivers of Paradise'. This imagined geography gave spices their sacred aura. 'trade' is used only for lack of a better route_kind.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 226"
+   ],
+   "quotes": [
+    {
+     "text": "Some spices came into the ordinary mortal world out of the Garden of Eden, as Joinville said, brought down by the four Rivers of Paradise.",
+     "page": "PDF 226"
+    }
+   ]
+  },
+  {
+   "key": "ch99_india_to_europe",
+   "name": "The bulk of traded spices: from India to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "europe"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "europe",
+     "mode": "unknown",
+     "note": "Route not described in the Conclusion."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "4th c. BCE (Alexander) to 1498 (da Gama)",
+   "period_start": -330,
+   "period_end": 1498,
+   "summary": "Summing up, Freedman notes that the bulk of the spices traded was recognized as coming from India, though what 'India' meant geographically and imaginatively changed between Alexander the Great and Vasco da Gama.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 226"
+   ],
+   "quotes": [
+    {
+     "text": "The bulk of what was traded, however, was recognized as coming from India, although what that meant geographically and imaginatively changed over the vast chronological space between the time of Alexander the Great, in the fourth century B.C., and Vasco da Gama.",
+     "page": "PDF 226"
+    }
+   ]
+  },
+  {
+   "key": "ch99_westphalia_hams_england",
+   "name": "Westphalian hams to England for French-style sauces",
+   "route_kind": "trade",
+   "waypoints": [
+    "westphalia",
+    "britain"
+   ],
+   "legs": [
+    {
+     "from": "westphalia",
+     "to": "britain",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "hams"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Yearly cargo",
+   "method": "Import of ingredients for concentrated sauces (bouillon, coulis).",
+   "period_label": "18th c.",
+   "period_start": 1700,
+   "period_end": 1800,
+   "summary": "Not a spice route: 18th-century English critics of French cooking complained of a yearly 'cargo of hams' from Westphalia boiled down for soup essences. Freedman uses it to show the new cuisine's extravagance with meat-based flavours that replaced spices.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 220"
+   ],
+   "quotes": [
+    {
+     "text": "We have a cargo of hams every year from Westphalia, only to extract the essence of them for our soups",
+     "page": "PDF 220"
+    }
+   ]
+  }
+ ]
+}

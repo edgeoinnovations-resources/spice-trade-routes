@@ -1,0 +1,1483 @@
+{
+  "book_id": "pearson_spices_iow",
+  "chapter": {
+    "number": 10,
+    "label": "Article 10",
+    "title": "Pepper Gardens and Market in Precolonial Malabar — Jan Kieniewicz",
+    "pdf_pages": [
+      249,
+      284
+    ],
+    "printed_pages": "209-244",
+    "summary": "Kieniewicz looks at Malabar pepper from the producer's side, from the 16th to the 18th century. Pepper grew in household and larger gardens, never plantations, mainly in a central zone (Periyar to the Achankovil, the 'Pepper Kingdom' of Vadakkumkur and Tekkumkur), and later also in the south (Atingal) and north (Chirakkal, Kottayam). From the interior it could reach the coast only by river; overland transport used ox and donkey caravans and porters, and eastbound exports crossed a few mountain passes. Pepper moved from gardens to village purchase points, then to over a dozen inland regional centres where it was sorted, packed and stored and divided for export east (caravans over the Ghats) and west (boats to Cochin, from late December). Merchants advanced money in two seasons, June-September and October-November. Kieniewicz puts early 16th-century output at about 4 million kg, rising 200-275% by c.1600. Most of it went to Asian markets (Cambay, Coromandel, Bengal, Pegu, China, the Red Sea), with huge caravan exports over the Ghats (19,000 bahars in 1584). An 'intermediary sphere' of merchants and markets insulated the gardens from foreign demand.",
+    "period_label": "16th-18th centuries",
+    "period_start": 1500,
+    "period_end": 1800
+  },
+  "places": [
+    {
+      "key": "malabar_central_pepper",
+      "name": "Central pepper region ('Pepper Kingdom')",
+      "historical_names": [
+        "Pepper Kingdom"
+      ],
+      "modern_location": "Ernakulam-Kottayam-Idukki districts, Kerala (between the Periyar, Lake Vembanad and the Achankovil)",
+      "type": "production_region",
+      "lat": 9.85,
+      "lon": 76.7,
+      "coord_confidence": "region",
+      "role": "The most important pepper-growing area from the 15th to the 19th century, bounded by the Periyar to the north, the plain of Lake Vembanad to the west and the Anchekoil (Achankovil) river to the south. It had an extensive waterway system that let pepper be sent in various directions. Calicut's 16th-century pepper came mainly from here.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210",
+        "p.214",
+        "p.217"
+      ],
+      "quote": {
+        "text": "The area was demarcated by the river Periyar to the north, a plane on lake Vembanad to the west and the Anchekoil river to the south.",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "vadakkumkur",
+      "name": "Vadakkumkur",
+      "historical_names": [],
+      "modern_location": "Vaikom-Kaduthuruthy area, Kottayam district, Kerala",
+      "type": "production_region",
+      "lat": 9.76,
+      "lon": 76.47,
+      "coord_confidence": "approximate",
+      "role": "Part of the 'Pepper Kingdom'; crucial in the 16th century.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210"
+      ],
+      "quote": {
+        "text": "The proper \"Pepper Kingdom\" included the lands of Paliakar, Kotamangalam, Vadakkumkur and Tekkumkur. The latter two, played a crucial role in the 16th century.",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "tekkumkur",
+      "name": "Tekkumkur",
+      "historical_names": [],
+      "modern_location": "Kottayam area, Kerala",
+      "type": "production_region",
+      "lat": 9.59,
+      "lon": 76.52,
+      "coord_confidence": "approximate",
+      "role": "Part of the 'Pepper Kingdom'; crucial in the 16th century.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210"
+      ],
+      "quote": {
+        "text": "The latter two, played a crucial role in the 16th century.",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "kotamangalam",
+      "name": "Kotamangalam (Kothamangalam)",
+      "historical_names": [
+        "Kotamangalam"
+      ],
+      "modern_location": "Kothamangalam, Ernakulam district, Kerala",
+      "type": "production_region",
+      "lat": 10.06,
+      "lon": 76.62,
+      "coord_confidence": "approximate",
+      "role": "Part of the 'Pepper Kingdom' at the foot of the Ghats.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210"
+      ],
+      "quote": {
+        "text": "The proper \"Pepper Kingdom\" included the lands of Paliakar, Kotamangalam, Vadakkumkur and Tekkumkur.",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "atingal",
+      "name": "Atingal and Peritaly (southern pepper region)",
+      "historical_names": [
+        "Atingal",
+        "Peritaly"
+      ],
+      "modern_location": "Attingal, Thiruvananthapuram district, Kerala",
+      "type": "production_region",
+      "lat": 8.7,
+      "lon": 76.82,
+      "coord_confidence": "approximate",
+      "role": "Second area of intensive pepper growing, in the south. It may not have been developed until after the 16th century.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210"
+      ],
+      "quote": {
+        "text": "Another area of intensive pepper-growing was situated in the south, in the regions of Atingal and Peritaly.",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "north_malabar_pepper",
+      "name": "Cherikkal and Kottayam (northern pepper region)",
+      "historical_names": [
+        "Cherikkal",
+        "Kottayam (North Malabar)"
+      ],
+      "modern_location": "Chirakkal-Kuthuparamba area, Kannur district, Kerala",
+      "type": "production_region",
+      "lat": 11.88,
+      "lon": 75.5,
+      "coord_confidence": "region",
+      "role": "Third pepper area, in the north. It was minor in the 16th century but grew rapidly in later centuries, and plantation forms appeared there earliest. Mysorean wars caused a dramatic decline in the late 18th century.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210",
+        "p.216-217"
+      ],
+      "quote": {
+        "text": "Finally, the third area existed in the north, in the Cherikkal and Kottayam regions. In the 16th century, it did not yet have any major significance, but in the next centuries, pepper-growing there grew at a rapid pace",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "cochin",
+      "name": "Cochin",
+      "historical_names": [],
+      "modern_location": "Kochi, Kerala",
+      "type": "port",
+      "lat": 9.96,
+      "lon": 76.24,
+      "coord_confidence": "exact",
+      "role": "Port and Portuguese feitoria; pepper boats from the interior began arriving in late December. Only 6,000 quintals were weighed there in 1584. Its export capacity from the mid-17th to the mid-18th century averaged about 3 million kg.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210-215",
+        "p.230"
+      ],
+      "quote": {
+        "text": "Thus we know that boats loaded with pepper started arriving in Cochin in late December",
+        "page": "p.230"
+      }
+    },
+    {
+      "key": "calicut",
+      "name": "Calicut",
+      "historical_names": [],
+      "modern_location": "Kozhikode, Kerala",
+      "type": "port",
+      "lat": 11.25,
+      "lon": 75.78,
+      "coord_confidence": "exact",
+      "role": "The Samorin's port; large pepper sales, mostly from the central region. Under the 1513 treaty the Samorin guaranteed the Portuguese 10,000 bahars a year there. Pepper dues probably underpinned the rise of the Samorin's state in the 15th century.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210",
+        "p.212-213",
+        "p.218"
+      ],
+      "quote": {
+        "text": "On the other hand, pepper sold in Calicut in the 16th century came primarily from the central region",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "quilon",
+      "name": "Quilon",
+      "historical_names": [],
+      "modern_location": "Kollam, Kerala",
+      "type": "port",
+      "lat": 8.89,
+      "lon": 76.59,
+      "coord_confidence": "exact",
+      "role": "Port where Portuguese bought pepper early in the 16th century. Alvaro Vaz's 1504 plan put the Cochin-Quilon stretch at 30,000 quintals.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.211-213"
+      ],
+      "quote": {
+        "text": "In the early 16th century, pepper was also bought from Cannanore and Quilon. At that time and in the following years, it was available for purchase in dozens of ports along the coast.",
+        "page": "p.212"
+      }
+    },
+    {
+      "key": "cannanore",
+      "name": "Cannanore",
+      "historical_names": [],
+      "modern_location": "Kannur, Kerala",
+      "type": "port",
+      "lat": 11.87,
+      "lon": 75.37,
+      "coord_confidence": "exact",
+      "role": "Port where the Portuguese bought pepper; lavradores also delivered ginger to the trading post there.",
+      "spices": [
+        "pepper",
+        "ginger"
+      ],
+      "pages": [
+        "p.212",
+        "p.223"
+      ],
+      "quote": {
+        "text": "The lavradores also delivered ginger to the trading post at Cannanore",
+        "page": "p.223"
+      }
+    },
+    {
+      "key": "tellicherry",
+      "name": "Tellicherry (Thalassery)",
+      "historical_names": [
+        "Tellicherry"
+      ],
+      "modern_location": "Thalassery, Kannur district, Kerala",
+      "type": "port",
+      "lat": 11.75,
+      "lon": 75.49,
+      "coord_confidence": "exact",
+      "role": "English East India Company pepper station; peasants carried pepper there in head-loads.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.219"
+      ],
+      "quote": {
+        "text": "Peasants with sacks on their heads made their way even to Tellicherry",
+        "page": "p.219"
+      }
+    },
+    {
+      "key": "chettuvay",
+      "name": "Chettuvay (Chetua)",
+      "historical_names": [
+        "Chetua",
+        "Chettuvay"
+      ],
+      "modern_location": "Chettuva, Thrissur district, Kerala",
+      "type": "port",
+      "lat": 10.53,
+      "lon": 76.04,
+      "coord_confidence": "exact",
+      "role": "Boundary point in the Portuguese estimates of collectable pepper: Pires (Chettuvay to Kaiankollam, 20,000 bahars) and Nuno de Castro (Vilinjam to Chettuvay).",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.212",
+        "p.216"
+      ],
+      "quote": {
+        "text": "Tomé Pires reported that between Chettuvay and Kaiankollam, up to 20 000 bahars or 3.5 million kilograms of Cochin weight could be collected.",
+        "page": "p.212"
+      }
+    },
+    {
+      "key": "kayamkulam",
+      "name": "Kaiankollam (Kayamkulam)",
+      "historical_names": [
+        "Kaiankollam"
+      ],
+      "modern_location": "Kayamkulam, Alappuzha district, Kerala",
+      "type": "port",
+      "lat": 9.17,
+      "lon": 76.5,
+      "coord_confidence": "exact",
+      "role": "Southern limit of Pires's pepper-collection zone; Syrian Christian merchant base.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.212"
+      ],
+      "quote": {
+        "text": "between Chettuvay and Kaiankollam, up to 20 000 bahars",
+        "page": "p.212"
+      }
+    },
+    {
+      "key": "vilinjam",
+      "name": "Vilinjam (Vizhinjam)",
+      "historical_names": [
+        "Vilinjam"
+      ],
+      "modern_location": "Vizhinjam, Thiruvananthapuram, Kerala",
+      "type": "port",
+      "lat": 8.38,
+      "lon": 76.99,
+      "coord_confidence": "exact",
+      "role": "Southern limit of Nuno de Castro's 1520 estimate of 20,000 bahars.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.212"
+      ],
+      "quote": {
+        "text": "He estimated that up to 20 000 bahars of pepper could be grown annually between Vilinjam and Chettuvay.",
+        "page": "p.212"
+      }
+    },
+    {
+      "key": "honavar",
+      "name": "Honavar",
+      "historical_names": [],
+      "modern_location": "Uttara Kannada, Karnataka",
+      "type": "port",
+      "lat": 14.28,
+      "lon": 74.44,
+      "coord_confidence": "exact",
+      "role": "Northern limit of Francisco da Costa's estimate of 100,000 bahars collected each year between Honavar and Travancore (c.1600).",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.215"
+      ],
+      "quote": {
+        "text": "every year about 100 000 bahars of pepper, or 258 000 quintals, were collected between Honavar and Travancore, whereas exports to Portugal stood at a meagre 20 000 to 30 000 quintals.",
+        "page": "p.215"
+      }
+    },
+    {
+      "key": "travancore",
+      "name": "Travancore",
+      "historical_names": [],
+      "modern_location": "Southern Kerala",
+      "type": "region",
+      "lat": 8.6,
+      "lon": 76.95,
+      "coord_confidence": "region",
+      "role": "Southern state. It introduced a pepper-purchase monopoly in 1744 with 70 delivery points, and estimated output in the 1790s was 2.25-3.25 million kg.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.215",
+        "p.217",
+        "p.230"
+      ],
+      "quote": {
+        "text": "It is known that at a time when the rajah of Travancore introduced the monopoly of pepper purchasing, there existed 70 points where the crops were to be delivered",
+        "page": "p.230"
+      }
+    },
+    {
+      "key": "kanara",
+      "name": "Kanara",
+      "historical_names": [],
+      "modern_location": "Coastal Karnataka",
+      "type": "region",
+      "lat": 13.5,
+      "lon": 74.7,
+      "coord_confidence": "region",
+      "role": "Pepper growing spread there in the 16th-17th centuries; later included in coast-wide estimates.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.214",
+        "p.216-217"
+      ],
+      "quote": {
+        "text": "whereas increased growing apparently meant its popularization in the north of the country and in Kanara.",
+        "page": "p.214"
+      }
+    },
+    {
+      "key": "ghat_passes",
+      "name": "Western Ghats mountain passes",
+      "historical_names": [
+        "the Ghats"
+      ],
+      "modern_location": "Western Ghats passes east of central Kerala (e.g. Palakkad Gap, Bodinayakanur)",
+      "type": "region",
+      "lat": 10.0,
+      "lon": 77.2,
+      "coord_confidence": "region",
+      "role": "The 'small number of mountain passes' through which the important eastbound export routes ran; caravans took about 19,000 bahars through the Ghats in 1584.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.210",
+        "p.214"
+      ],
+      "quote": {
+        "text": "What was more, highly significant exports routes bound for the east led through a small number of mountain passes.",
+        "page": "p.210"
+      }
+    },
+    {
+      "key": "coromandel",
+      "name": "Coromandel coast",
+      "historical_names": [
+        "Coromandel"
+      ],
+      "modern_location": "Tamil Nadu / Andhra coast, India",
+      "type": "region",
+      "lat": 11.5,
+      "lon": 79.8,
+      "coord_confidence": "region",
+      "role": "Intermediary for pepper to the Bay of Bengal, Bengal, Pegu and China. Its ports received Malabar pepper by sea and overland.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.213-215"
+      ],
+      "quote": {
+        "text": "Coromandel ports could play the role of intermediaries, but direct exports existed as well, amounting perhaps to 5 000 or even 6 000 bahars.",
+        "page": "p.213"
+      }
+    },
+    {
+      "key": "cambay",
+      "name": "Cambay",
+      "historical_names": [],
+      "modern_location": "Khambhat, Gujarat",
+      "type": "port",
+      "lat": 22.31,
+      "lon": 72.62,
+      "coord_confidence": "exact",
+      "role": "With Coromandel, received 4,000-5,000 bahars of pepper from Cochin c.1515; de Castro put supplies to Cambay at about 3,000 bahars.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.213-214"
+      ],
+      "quote": {
+        "text": "Out of the total figure, 4 000 to 5 000 bahars were exported to Cambay and Coromandel",
+        "page": "p.213"
+      }
+    },
+    {
+      "key": "bengal_satgaon",
+      "name": "Bengal",
+      "historical_names": [],
+      "modern_location": "Bengal",
+      "type": "region",
+      "lat": 22.95,
+      "lon": 88.38,
+      "coord_confidence": "region",
+      "role": "Market for Malabar pepper via Coromandel ports.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.213-215"
+      ],
+      "quote": {
+        "text": "The rest was carried overland and by sea into India, to Red Sea ports, through Coromandel ports to Bengal, Pegu and China.",
+        "page": "p.215"
+      }
+    },
+    {
+      "key": "pegu",
+      "name": "Pegu",
+      "historical_names": [],
+      "modern_location": "Bago, Myanmar",
+      "type": "port",
+      "lat": 17.33,
+      "lon": 96.48,
+      "coord_confidence": "exact",
+      "role": "Market for Malabar pepper via Coromandel ports.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.214-215"
+      ],
+      "quote": {
+        "text": "through Coromandel ports to Bengal, Pegu and China.",
+        "page": "p.215"
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "China",
+      "historical_names": [
+        "China"
+      ],
+      "modern_location": "China (Guangzhou as representative point)",
+      "type": "region",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "region",
+      "role": "Major consumer: an estimated 5,000-6,000 bahars of Malabar pepper c.1515, directly or via Coromandel, perhaps twice what went to Gujarat.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.213-215"
+      ],
+      "quote": {
+        "text": "We would thus be left with exports to China, whose existence at the same time can hardly be doubted",
+        "page": "p.213"
+      }
+    },
+    {
+      "key": "jeddah",
+      "name": "Mecca / Red Sea ports",
+      "historical_names": [
+        "Mecca"
+      ],
+      "modern_location": "Jeddah, Saudi Arabia (representative Red Sea port)",
+      "type": "port",
+      "lat": 21.49,
+      "lon": 39.19,
+      "coord_confidence": "approximate",
+      "role": "Destination of pepper exported from Cochin to 'Mecca' and of the Red Sea share in da Costa's account.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.213",
+        "p.215"
+      ],
+      "quote": {
+        "text": "Let us assume a barely probable case, of exports of pepper from Cochin to Mecca and Ormuz constituting an insignificant margin",
+        "page": "p.213"
+      }
+    },
+    {
+      "key": "hormuz",
+      "name": "Ormuz",
+      "historical_names": [
+        "Ormuz"
+      ],
+      "modern_location": "Hormuz, Iran",
+      "type": "port",
+      "lat": 27.1,
+      "lon": 56.45,
+      "coord_confidence": "exact",
+      "role": "Destination of Cochin pepper exports.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.213"
+      ],
+      "quote": {
+        "text": "exports of pepper from Cochin to Mecca and Ormuz",
+        "page": "p.213"
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Portuguese target of 30,000 quintals (1.5 million kg) a year; actual exports to Portugal c.1600 were only 20,000-30,000 quintals out of about 258,000 collected.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.211-215"
+      ],
+      "quote": {
+        "text": "To obtain the required 30 000 quintals which were planned to be exported to Lisbon, some 6 300 to 7 300 bahars of pepper would have to be bought in Quilon and Cannanore",
+        "page": "p.213"
+      }
+    },
+    {
+      "key": "pasai",
+      "name": "Sumatra (pepper ports)",
+      "historical_names": [
+        "Sumatra"
+      ],
+      "modern_location": "Northern Sumatra, Indonesia (Pasai as representative point)",
+      "type": "region",
+      "lat": 5.15,
+      "lon": 97.25,
+      "coord_confidence": "region",
+      "role": "Sumatran pepper was already gaining importance in exports to the Middle East in the early 16th century.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.214"
+      ],
+      "quote": {
+        "text": "Considering scant data on exports to the Middle East, it should be remembered that Sumatran pepper was already gaining importance.",
+        "page": "p.214"
+      }
+    },
+    {
+      "key": "cape_comorin",
+      "name": "Cape Comorin",
+      "historical_names": [],
+      "modern_location": "Kanyakumari, Tamil Nadu",
+      "type": "cape",
+      "lat": 8.08,
+      "lon": 77.55,
+      "coord_confidence": "exact",
+      "role": "Rounded by sea traffic from Malabar to Coromandel.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cape_of_good_hope",
+      "name": "Cape of Good Hope",
+      "historical_names": [],
+      "modern_location": "South Africa",
+      "type": "cape",
+      "lat": -34.36,
+      "lon": 18.47,
+      "coord_confidence": "exact",
+      "role": "Cape route to Lisbon.",
+      "spices": [],
+      "pages": [
+        "p.214"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "historical_names": [],
+      "modern_location": "Yemen/Djibouti",
+      "type": "strait",
+      "lat": 12.58,
+      "lon": 43.33,
+      "coord_confidence": "exact",
+      "role": "Entrance to the Red Sea.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Strait of Malacca",
+      "historical_names": [],
+      "modern_location": "Malaysia/Indonesia",
+      "type": "strait",
+      "lat": 3.5,
+      "lon": 100.5,
+      "coord_confidence": "exact",
+      "role": "Passage to China.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "strait_of_hormuz",
+      "name": "Strait of Hormuz",
+      "historical_names": [],
+      "modern_location": "Iran/Oman",
+      "type": "strait",
+      "lat": 26.57,
+      "lon": 56.25,
+      "coord_confidence": "exact",
+      "role": "Gulf entrance.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch10_central_gardens_river_cochin",
+      "name": "Central-region gardens to Cochin: village markets, inland centres and riverboats",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar_central_pepper",
+        "vadakkumkur",
+        "cochin"
+      ],
+      "legs": [
+        {
+          "from": "malabar_central_pepper",
+          "to": "vadakkumkur",
+          "mode": "land",
+          "note": "Farmers carry sacks (16 or 8 kg) to village purchase points within a day's march. Larger lots need porters, donkeys or oxen. Pepper is then gathered at inland regional centres for sorting, packing and storage."
+        },
+        {
+          "from": "vadakkumkur",
+          "to": "cochin",
+          "mode": "river",
+          "note": "Waterway system of the central region and Lake Vembanad. Boats are hired from specialised boat-operating jatis. Pepper boats begin arriving at Cochin in late December."
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": [
+          "cash (payment)",
+          "rice (imported in return)"
+        ]
+      },
+      "carriers": [
+        "farmers (lavradores)",
+        "kanamkaran and janmkaran holders",
+        "Hindu (Nayar, Brahmin), Muslim (Mappila) and Syrian Christian merchants and agents",
+        "specialised boatmen jatis"
+      ],
+      "vessels": [
+        "river boats",
+        "head-loads (sacks)",
+        "porters, donkeys and oxen"
+      ],
+      "seasonality": "Merchants came to the gardens June-September (advances before the crop was certain) and October-November (crop estimable). Those awaiting supplies in January-February organised transport; pepper boats reached Cochin from late December. Coast prices varied with ships' departure dates.",
+      "duration": "Village purchase points within a day's march",
+      "method": "Advance payments on future crops. Defaulters repaid at the coast price. Pepper was sold unrefined in baskets or sacks at local markets, then sorted, packed and stored at inland regional centres (the 'first stage of concentration'). An open 'intermediary sphere' of Muslim merchants on the coast and Hindu merchants inland carried it on, with price differences of a dozen up to 60-80% between garden and port.",
+      "period_label": "16th-18th centuries",
+      "period_start": 1500,
+      "period_end": 1800,
+      "summary": "Interior pepper could reach the coast only by river, since proper roads existed only locally. Pepper went from gardens to village markets and on to inland regional centres. There it was sorted and packed and split between eastbound caravans and westbound boats to the coast. Cochin received pepper boats from late December. Control of the inland waterways was the key issue in the early Portuguese-Samorin struggle.",
+      "evidence": "explicit",
+      "pages": [
+        "p.210-211",
+        "p.219-220",
+        "p.228-231"
+      ],
+      "quotes": [
+        {
+          "text": "From deep inland areas, goods could only be transported to the coast by river. Prior to the 19th century proper roads existed in Malabar only locally. Overland transport was based on caravans of oxen and donkeys, as well as on porters.",
+          "page": "p.210"
+        },
+        {
+          "text": "in the central region, there existed an extensive system of waterways, which enabled transports of pepper to be directed to various directions.",
+          "page": "p.210"
+        },
+        {
+          "text": "Thus we know that boats loaded with pepper started arriving in Cochin in late December",
+          "page": "p.230"
+        },
+        {
+          "text": "especially in the central region, where pepper was divided for exports to the East and West.",
+          "page": "p.230"
+        }
+      ]
+    },
+    {
+      "key": "ch10_central_to_calicut",
+      "name": "Central-region pepper to Calicut along the north-south axis",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar_central_pepper",
+        "cochin",
+        "calicut"
+      ],
+      "legs": [
+        {
+          "from": "malabar_central_pepper",
+          "to": "cochin",
+          "mode": "river",
+          "note": "Inland waterways and backwaters"
+        },
+        {
+          "from": "cochin",
+          "to": "calicut",
+          "mode": "sea_coastal",
+          "note": "North-south coastal and backwater route; the Portuguese partially blockaded it near Cochin"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Malabar merchants",
+        "Calicut merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Free but controlled circulation of goods; Samorin's dues on pepper exporters and carriers",
+      "period_label": "15th-16th centuries",
+      "period_start": 1400,
+      "period_end": 1600,
+      "summary": "Calicut's 16th-century pepper came mainly from the central region, so the Samorin and Calicut merchants needed free circulation along the coast and inland. Portuguese attempts to block supplies near Cochin threatened that link and achieved only partial results. In 1513 the Samorin agreed to supply the Portuguese 10,000 bahars a year at Calicut.",
+      "evidence": "explicit",
+      "pages": [
+        "p.210-212",
+        "p.217-218"
+      ],
+      "quotes": [
+        {
+          "text": "On the other hand, pepper sold in Calicut in the 16th century came primarily from the central region",
+          "page": "p.210"
+        },
+        {
+          "text": "Even a partial blockade of supplies from the central region staged by the Portuguese in the region of Cochin entailed a substantial growth of tension in all fields.",
+          "page": "p.218"
+        },
+        {
+          "text": "one may not eliminate the traditional routes of transport along the north-south axis.",
+          "page": "p.217"
+        }
+      ]
+    },
+    {
+      "key": "ch10_ghat_caravans_east",
+      "name": "Eastbound pepper caravans over the Ghats to Coromandel and the Bay of Bengal",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar_central_pepper",
+        "ghat_passes",
+        "coromandel"
+      ],
+      "legs": [
+        {
+          "from": "malabar_central_pepper",
+          "to": "ghat_passes",
+          "mode": "land",
+          "note": "Caravans organised at inland regional centres"
+        },
+        {
+          "from": "ghat_passes",
+          "to": "coromandel",
+          "mode": "land",
+          "note": "Through a small number of mountain passes; sold in all lands around the Bay of Bengal and beyond"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": [
+          "rice (imported along mountain routes)"
+        ]
+      },
+      "carriers": [
+        "inland (Hindu) merchants",
+        "representatives of coastal firms",
+        "foreign merchants"
+      ],
+      "vessels": [
+        "caravans of oxen and donkeys",
+        "porters"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Caravans organised at inland regional centres, with fierce competition. Rice was imported steadily back along the mountain routes.",
+      "period_label": "16th-18th centuries (1584 figure)",
+      "period_start": 1500,
+      "period_end": 1800,
+      "summary": "Important export routes ran east through a few mountain passes. In 1584 caravans took about 19,000 bahars, over 3.5 million kg, through the Ghats, while only 6,000 quintals were weighed at Cochin. Kieniewicz links this to difficulties of sea transport to Coromandel. The pepper was sold in all countries around the Bay of Bengal and beyond.",
+      "evidence": "explicit",
+      "pages": [
+        "p.210",
+        "p.214",
+        "p.226",
+        "p.231"
+      ],
+      "quotes": [
+        {
+          "text": "In 1584, 6 000 quintals of pepper (about 300 000 kilograms) were weighed in Cochin while caravans exported about 19 000 bahars or more than 3.5 million kilograms through the Ghats",
+          "page": "p.214"
+        },
+        {
+          "text": "Pepper carried by caravans was sold in all countries adjoining the Bay of Bengal and even in more remote areas.",
+          "page": "p.214"
+        },
+        {
+          "text": "It was there that caravans were organized to export pepper eastwards and that fierce competition was evident",
+          "page": "p.231"
+        },
+        {
+          "text": "Rice imports were constant, not only by sea, but also along mountain routes",
+          "page": "p.226"
+        }
+      ]
+    },
+    {
+      "key": "ch10_north_headload_tellicherry",
+      "name": "North Malabar head-load pepper to Tellicherry",
+      "route_kind": "trade",
+      "waypoints": [
+        "north_malabar_pepper",
+        "tellicherry"
+      ],
+      "legs": [
+        {
+          "from": "north_malabar_pepper",
+          "to": "tellicherry",
+          "mode": "land",
+          "note": "Peasants carry sacks on their heads to market"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "peasant growers",
+        "cultivators and renters",
+        "Mappila holders"
+      ],
+      "vessels": [
+        "head-loads (sacks of 16 or 8 kg)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Small growers sold directly at the nearest market; larger growers sold under merchant advances",
+      "period_label": "18th century",
+      "period_start": 1700,
+      "period_end": 1800,
+      "summary": "A small household garden yielded a sack or half-sack (16 or 8 kg) that one farmer could carry. Peasants with sacks on their heads walked as far as Tellicherry, the English station in North Malabar, where pepper growing expanded strongly after the 16th century.",
+      "evidence": "explicit",
+      "pages": [
+        "p.219"
+      ],
+      "quotes": [
+        {
+          "text": "The amount of pepper could fit into a sack or a half. Weighing 16 or 8 kilograms, the load could be lifted by the farmer",
+          "page": "p.219"
+        },
+        {
+          "text": "Peasants with sacks on their heads made their way even to Tellicherry",
+          "page": "p.219"
+        }
+      ]
+    },
+    {
+      "key": "ch10_cochin_cambay",
+      "name": "Malabar pepper to Cambay (Gujarat)",
+      "route_kind": "trade",
+      "waypoints": [
+        "cochin",
+        "cambay"
+      ],
+      "legs": [
+        {
+          "from": "cochin",
+          "to": "cambay",
+          "mode": "sea_coastal",
+          "note": "Up the west coast of India"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Asian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "c. 1515-1520",
+      "period_start": 1510,
+      "period_end": 1520,
+      "summary": "Kieniewicz's reconstruction puts 4,000-5,000 bahars from Cochin to Cambay and Coromandel c.1515. Nuno de Castro's data suggest about 3,000 bahars to Cambay.",
+      "evidence": "explicit",
+      "pages": [
+        "p.213-214"
+      ],
+      "quotes": [
+        {
+          "text": "Out of the total figure, 4 000 to 5 000 bahars were exported to Cambay and Coromandel",
+          "page": "p.213"
+        },
+        {
+          "text": "If the author put overland exports at 3 000 bahars (about 0.5 million kilograms) and supplies to Cambay at the same level",
+          "page": "p.214"
+        }
+      ]
+    },
+    {
+      "key": "ch10_coromandel_bengal_pegu",
+      "name": "Malabar pepper by sea via Coromandel ports to Bengal and Pegu",
+      "route_kind": "trade",
+      "waypoints": [
+        "cochin",
+        "cape_comorin",
+        "coromandel",
+        "bengal_satgaon",
+        "pegu"
+      ],
+      "legs": [
+        {
+          "from": "cochin",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "coromandel",
+          "mode": "sea_coastal",
+          "note": "Also reached overland"
+        },
+        {
+          "from": "coromandel",
+          "to": "bengal_satgaon",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "bengal_satgaon",
+          "to": "pegu",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Asian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Coromandel ports acted as intermediaries for the Bay of Bengal",
+      "period_label": "16th century",
+      "period_start": 1500,
+      "period_end": 1607,
+      "summary": "Coromandel served the other Bay of Bengal countries, and Kieniewicz assumes it took as much Malabar pepper as Gujarat. Da Costa (c.1600) lists Bengal, Pegu and China as destinations reached through Coromandel ports.",
+      "evidence": "explicit",
+      "pages": [
+        "p.213-215"
+      ],
+      "quotes": [
+        {
+          "text": "Let us assume that exports passing through Coromandel, which served also other countries of the Bay of Bengal, were the same as to Gujarat and that China still consumes twice as much",
+          "page": "p.214"
+        },
+        {
+          "text": "The rest was carried overland and by sea into India, to Red Sea ports, through Coromandel ports to Bengal, Pegu and China.",
+          "page": "p.215"
+        }
+      ]
+    },
+    {
+      "key": "ch10_malabar_china",
+      "name": "Malabar pepper to China (direct and via Coromandel)",
+      "route_kind": "trade",
+      "waypoints": [
+        "cochin",
+        "cape_comorin",
+        "strait_of_malacca",
+        "guangzhou"
+      ],
+      "legs": [
+        {
+          "from": "cochin",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "Direct, or through Coromandel ports"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "guangzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Asian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "16th century",
+      "period_start": 1500,
+      "period_end": 1607,
+      "summary": "Exports to China certainly existed. Kieniewicz estimates 5,000-6,000 bahars a year c.1515, roughly half of it through Cochin, and assumes China consumed twice what went to Gujarat.",
+      "evidence": "explicit",
+      "pages": [
+        "p.213-215"
+      ],
+      "quotes": [
+        {
+          "text": "Coromandel ports could play the role of intermediaries, but direct exports existed as well, amounting perhaps to 5 000 or even 6 000 bahars.",
+          "page": "p.213"
+        }
+      ]
+    },
+    {
+      "key": "ch10_cochin_red_sea",
+      "name": "Malabar pepper to Mecca (Red Sea ports)",
+      "route_kind": "trade",
+      "waypoints": [
+        "cochin",
+        "bab_el_mandeb",
+        "jeddah"
+      ],
+      "legs": [
+        {
+          "from": "cochin",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": "Arabian Sea crossing; a parallel branch went to Ormuz"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "jeddah",
+          "mode": "sea_coastal",
+          "note": "'Mecca' in the source"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "'Arab' (Muslim) merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "16th century",
+      "period_start": 1500,
+      "period_end": 1607,
+      "summary": "Pepper went from Cochin to 'Mecca' and Ormuz. Kieniewicz treats the idea that these were an insignificant margin as 'barely probable'. Da Costa c.1600 includes the Red Sea ports among destinations for the bulk of Malabar pepper.",
+      "evidence": "explicit",
+      "pages": [
+        "p.213-215"
+      ],
+      "quotes": [
+        {
+          "text": "Let us assume a barely probable case, of exports of pepper from Cochin to Mecca and Ormuz constituting an insignificant margin",
+          "page": "p.213"
+        },
+        {
+          "text": "The rest was carried overland and by sea into India, to Red Sea ports",
+          "page": "p.215"
+        }
+      ]
+    },
+    {
+      "key": "ch10_cochin_ormuz",
+      "name": "Malabar pepper to Ormuz",
+      "route_kind": "trade",
+      "waypoints": [
+        "cochin",
+        "strait_of_hormuz",
+        "hormuz"
+      ],
+      "legs": [
+        {
+          "from": "cochin",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "16th century",
+      "period_start": 1500,
+      "period_end": 1600,
+      "summary": "Ormuz is named with Mecca as a destination of pepper from Cochin in the c.1515 reconstruction.",
+      "evidence": "explicit",
+      "pages": [
+        "p.213"
+      ],
+      "quotes": [
+        {
+          "text": "exports of pepper from Cochin to Mecca and Ormuz",
+          "page": "p.213"
+        }
+      ]
+    },
+    {
+      "key": "ch10_portuguese_cochin_lisbon",
+      "name": "Portuguese feitoria purchases, Cochin-Quilon to Lisbon",
+      "route_kind": "trade",
+      "waypoints": [
+        "quilon",
+        "cochin",
+        "cape_of_good_hope",
+        "lisbon"
+      ],
+      "legs": [
+        {
+          "from": "quilon",
+          "to": "cochin",
+          "mode": "sea_coastal",
+          "note": "Vaz's 1504 programme for buying between Cochin and Quilon"
+        },
+        {
+          "from": "cochin",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "lisbon",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese Crown feitorias"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchases needing control of river estuaries and a supply of cash. Producers would deliver to Cochin only for cash, not copper. Rulers' agreements later gave European contractors pepper at the 'first market price', of inferior quality and never enough.",
+      "period_label": "1504-c.1600",
+      "period_start": 1504,
+      "period_end": 1600,
+      "summary": "In 1504 Alvaro Vaz said 30,000 quintals (1.5 million kg) could be bought between Cochin and Quilon, given control of river estuaries and money. Portuguese shipments to Lisbon reached that level only sporadically. By c.1600 they were 20,000-30,000 quintals out of some 258,000 collected along the coast. The Portuguese never reached the producers directly.",
+      "evidence": "explicit",
+      "pages": [
+        "p.211-215",
+        "p.223",
+        "p.231-232"
+      ],
+      "quotes": [
+        {
+          "text": "30 000 quintals, or one and a half million kilograms of pepper could be purchased in the area between Cochin and Quilon. The crucial point was the conditions: the control of river estuaries and a supply of money.",
+          "page": "p.211"
+        },
+        {
+          "text": "Local people would always deliver pepper to the feitoria at Cochin if they guaranteed payment in cash",
+          "page": "p.223"
+        },
+        {
+          "text": "attempts were made to reach the producers. This never happened and consequently various European contractors supplied pepper on the basis of agreements concluded with particular rulers at considerably lower prices.",
+          "page": "p.231"
+        }
+      ]
+    },
+    {
+      "key": "ch10_dacosta_distribution_c1600",
+      "name": "Da Costa's c.1600 pepper collection, Honavar to Travancore, and its distribution",
+      "route_kind": "trade",
+      "waypoints": [
+        "honavar",
+        "calicut",
+        "cochin",
+        "travancore"
+      ],
+      "legs": [
+        {
+          "from": "honavar",
+          "to": "calicut",
+          "mode": "sea_coastal",
+          "note": "Collection zone along the coast"
+        },
+        {
+          "from": "calicut",
+          "to": "cochin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cochin",
+          "to": "travancore",
+          "mode": "sea_coastal",
+          "note": "From here pepper went overland and by sea into India, to Red Sea ports, and via Coromandel to Bengal, Pegu and China"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Coastal collection for many Asian markets; Portugal took only a small share",
+      "period_label": "c. 1600",
+      "period_start": 1595,
+      "period_end": 1607,
+      "summary": "Francisco da Costa, with 25 years in Malabar, reckoned about 100,000 bahars (258,000 quintals, about 15 million kg) collected yearly between Honavar and Travancore. Only 20,000-30,000 quintals went to Portugal; the rest went overland and by sea to India, the Red Sea and, through Coromandel, Bengal, Pegu and China. Kieniewicz thinks the figure may be exaggerated.",
+      "evidence": "explicit",
+      "pages": [
+        "p.215"
+      ],
+      "quotes": [
+        {
+          "text": "every year about 100 000 bahars of pepper, or 258 000 quintals, were collected between Honavar and Travancore, whereas exports to Portugal stood at a meagre 20 000 to 30 000 quintals.",
+          "page": "p.215"
+        }
+      ]
+    },
+    {
+      "key": "ch10_sumatra_middle_east",
+      "name": "Sumatran pepper to the Middle East",
+      "route_kind": "trade",
+      "waypoints": [
+        "pasai",
+        "bab_el_mandeb",
+        "jeddah"
+      ],
+      "legs": [
+        {
+          "from": "pasai",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": "Route not described; destination generalised to the Red Sea"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "jeddah",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "early 16th century",
+      "period_start": 1500,
+      "period_end": 1530,
+      "summary": "Discussing Malabar's early 16th-century output, Kieniewicz notes that Sumatran pepper was already gaining importance in exports to the Middle East. Even conservative estimates put that direction of export level with the Cape route.",
+      "evidence": "implied",
+      "pages": [
+        "p.214"
+      ],
+      "quotes": [
+        {
+          "text": "Considering scant data on exports to the Middle East, it should be remembered that Sumatran pepper was already gaining importance. Even the most conservative estimates show that this direction of exports matched the Cape route.",
+          "page": "p.214"
+        }
+      ]
+    },
+    {
+      "key": "ch10_travancore_monopoly",
+      "name": "Travancore state pepper monopoly delivery network (from 1744)",
+      "route_kind": "trade",
+      "waypoints": [
+        "atingal",
+        "travancore"
+      ],
+      "legs": [
+        {
+          "from": "atingal",
+          "to": "travancore",
+          "mode": "land",
+          "note": "Crops delivered to 70 state purchase points"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Travancore state"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "State purchasing monopoly; uncontrolled overland export continued",
+      "period_label": "1744-late 18th century",
+      "period_start": 1744,
+      "period_end": 1800,
+      "summary": "From 1744 Travancore monopolised pepper purchase, with 70 delivery points; the whole central region soon fell under the monopoly. Production apparently declined. Dutch observers blamed oppression by the rulers that drove farmers away, while uncontrolled export continued along overland trails.",
+      "evidence": "explicit",
+      "pages": [
+        "p.215-217",
+        "p.230"
+      ],
+      "quotes": [
+        {
+          "text": "It is known that at a time when the rajah of Travancore introduced the monopoly of pepper purchasing, there existed 70 points where the crops were to be delivered",
+          "page": "p.230"
+        },
+        {
+          "text": "It is known that an uncontrolled export of pepper continued along overland trails.",
+          "page": "p.215"
+        }
+      ]
+    }
+  ]
+}

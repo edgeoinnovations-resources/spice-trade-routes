@@ -1,0 +1,2474 @@
+{
+ "book_id": "casson_periplus",
+ "chapter": {
+  "number": 1,
+  "label": "Periplus §§1–18",
+  "title": "Egypt, the Red Sea ports, the Horn and Azania",
+  "pdf_pages": [
+   74,
+   188
+  ],
+  "printed_pages": "",
+  "summary": "Sections 1–18 of the Periplus, with Casson's commentary, describe the African route out of Roman Egypt. Ships left Myos Hormos or Berenice, which were linked to the Nile at Coptos by desert caravan roads. They went down the Red Sea to Ptolemais Thêrôn and Adulis (ivory, tortoise shell and rhinoceros horn from the Axumite interior), through the straits at Avalitês, and along the 'far-side' incense and cassia ports of the Somali coast (Malaô, Mundu, Mosyllon, Akannai, the Spice Port at Cape Guardafui, Opônê). From there they went down the Azanian coast to Rhapta, which the merchants of Muza held under the South Arabian king. For each port the text lists imports (Egyptian cloth, glass, metals, wine, Roman money; Indian iron, cotton, grain, rice, ghee, sugar) and exports (myrrh, frankincense, cassia and its grades, kankamon, makeir, ivory, tortoise shell, slaves). Ships left Egypt in July for the far-side ports and between January and September (best in September) for Adulis. Casson argues that the 'African' cassia was really an Asian product. Arab or Indian ships brought it via India and kept its source secret, and Egyptian dealers bought it at the far-side ports, chiefly Mosyllon.",
+  "period_label": "c. A.D. 40–70 (date of the Periplus), with Ptolemaic background from the 3rd century B.C.",
+  "period_start": -275,
+  "period_end": 70
+ },
+ "places": [
+  {
+   "key": "myos_hormos",
+   "name": "Myos Hormos",
+   "historical_names": [
+    "Myos Hormos",
+    "Mussel Harbor"
+   ],
+   "modern_location": "Red Sea coast of Egypt. Casson places it at Abu Sha'r (27°23'N, 33°35'E) and assigns Quseir al-Qadim to Leukos Limên. The coordinates here follow the gazetteer (Quseir al-Qadim).",
+   "type": "port",
+   "lat": 26.15,
+   "lon": 34.25,
+   "coord_confidence": "approximate",
+   "role": "One of the only two Egyptian Red Sea ports serving the Africa, Arabia and India trade. In Strabo's day it was the chief port, but by the Periplus's time Berenice had taken precedence. A caravan road of six to seven days linked it to Coptos.",
+   "spices": [],
+   "pages": [
+    "§1; PDF 74",
+    "comm. 1:1.2-4; PDF 127-128"
+   ],
+   "quote": {
+    "text": "Strabo states (2.118) that in his day 120 vessels sailed, presumably annually, from Myos Hormos to Arabia and India.",
+    "page": "PDF 127"
+   }
+  },
+  {
+   "key": "berenike",
+   "name": "Berenice",
+   "historical_names": [
+    "Berenicê",
+    "Berenice Troglodytica"
+   ],
+   "modern_location": "Foul Bay, behind Ras Banas, Egypt",
+   "type": "port",
+   "lat": 23.91,
+   "lon": 35.47,
+   "coord_confidence": "exact",
+   "role": "Ptolemy Philadelphus founded it. In the Periplus it is the key departure port, the starting point for the trade routes to Africa and India. It lay about 230 nautical miles south of Myos Hormos, which spared homebound ships the Red Sea northerlies, at the cost of an 11–12 day caravan road to Coptos.",
+   "spices": [],
+   "pages": [
+    "§1; PDF 74",
+    "§18; PDF 78",
+    "comm. 1:1.2-4; PDF 123-124, 128"
+   ],
+   "quote": {
+    "text": "Berenice had one great advantage over Myos Hormos: it was some 230 nautical miles further south, and that spared homebound vessels days of beating against the northerlies",
+    "page": "PDF 128"
+   }
+  },
+  {
+   "key": "coptos",
+   "name": "Coptos (Koptos)",
+   "historical_names": [
+    "Koptos"
+   ],
+   "modern_location": "Qift, Egypt",
+   "type": "inland_city",
+   "lat": 26.0,
+   "lon": 32.82,
+   "coord_confidence": "exact",
+   "role": "The Nile town where goods carried up the river were put on caravans for the desert crossing to Myos Hormos and Berenice. Ostraca found here record shipments of wine bound for the Red Sea ports.",
+   "spices": [],
+   "pages": [
+    "comm. 1:1.2-4; PDF 127-128",
+    "comm. 6:2.32-33; PDF 149"
+   ],
+   "quote": {
+    "text": "From both Myos Hormos and Berenicê to Koptos there were well-marked routes fitted with watering stations for the caravans traversing this thirsty stretch and with forts and garrisons for their protection.",
+    "page": "PDF 127"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Mediterranean entry point of Egypt. Laodicean wine reached it before being shipped up the Nile to Coptos and the Red Sea.",
+   "spices": [],
+   "pages": [
+    "comm. 6:2.32-33; PDF 149"
+   ],
+   "quote": {
+    "text": "Laodicea on the Syrian coast (modern Latakia) was the major supplier of wine to Alexandria (Strabo 16.752).",
+    "page": "PDF 149"
+   }
+  },
+  {
+   "key": "laodicea",
+   "name": "Laodicea (Syria)",
+   "historical_names": [
+    "Laodicea"
+   ],
+   "modern_location": "Latakia, Syria",
+   "type": "port",
+   "lat": 35.52,
+   "lon": 35.78,
+   "coord_confidence": "exact",
+   "role": "Source of the 'wine of Laodicea' that was sold, in limited quantity, at Adulis. It was the major supplier of wine to Alexandria.",
+   "spices": [],
+   "pages": [
+    "§6; PDF 75",
+    "comm. 6:2.32-33; PDF 149"
+   ],
+   "quote": {
+    "text": "wine of Laodicea and Italy, limited quantity",
+    "page": "PDF 75"
+   }
+  },
+  {
+   "key": "italy",
+   "name": "Italy",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "region",
+   "lat": 41.9,
+   "lon": 12.5,
+   "coord_confidence": "region",
+   "role": "Source of Italian wine, including the costly Aminaean, that went via Coptos to Berenice. Italian wine was also sold in limited quantity at Adulis.",
+   "spices": [],
+   "pages": [
+    "§6; PDF 75",
+    "comm. 6:2.32-33; PDF 149"
+   ],
+   "quote": {
+    "text": "Other ostraca attest shipments of the fine Italian wine, Aminaean, that went via Koptos to Berenicê",
+    "page": "PDF 149"
+   }
+  },
+  {
+   "key": "arsinoe_fayum",
+   "name": "Arsinoe (Fayum)",
+   "historical_names": [
+    "Arsinoe"
+   ],
+   "modern_location": "Medinet el-Fayum, Egypt",
+   "type": "inland_city",
+   "lat": 29.31,
+   "lon": 30.84,
+   "coord_confidence": "exact",
+   "role": "Textile town. Its 'wraps from Arsinoe' were sold at Adulis and its cloaks (sagoi, probably cheap and secondhand) at Malaô.",
+   "spices": [],
+   "pages": [
+    "§6; PDF 75",
+    "§8; PDF 76",
+    "comm. 6:2.24; PDF 146-147",
+    "comm. 8:3.27; PDF 160"
+   ],
+   "quote": {
+    "text": "Arsinoe, an important town in the Fayum and a provincial capital, was noted for its textiles.",
+    "page": "PDF 146"
+   }
+  },
+  {
+   "key": "diospolis_thebes",
+   "name": "Diospolis (Thebes)",
+   "historical_names": [
+    "Diospolis",
+    "No-Ammon",
+    "Thebes"
+   ],
+   "modern_location": "Luxor, Egypt",
+   "type": "inland_city",
+   "lat": 25.7,
+   "lon": 32.64,
+   "coord_confidence": "exact",
+   "role": "Source of the millefiori glass sold at Adulis and of the unripe olives sold at Avalitês.",
+   "spices": [],
+   "pages": [
+    "§6; PDF 75",
+    "§7; PDF 76",
+    "comm. 6:2.26; PDF 148"
+   ],
+   "quote": {
+    "text": "some of the unripe olives that come from Diospolis",
+    "page": "PDF 76"
+   }
+  },
+  {
+   "key": "meroe",
+   "name": "Meroe",
+   "historical_names": [
+    "Meroe"
+   ],
+   "modern_location": "near the Sixth Cataract of the Nile, Sudan",
+   "type": "inland_city",
+   "lat": 16.94,
+   "lon": 33.75,
+   "coord_confidence": "exact",
+   "role": "Metropolis in the interior behind the Barbaroi; the name is a restoration of a gap in the manuscript. Casson calls it well placed for trade between Central Africa and Egypt. Axum gradually overtook it.",
+   "spices": [],
+   "pages": [
+    "§2; PDF 74",
+    "comm. 2:1.11; PDF 132"
+   ],
+   "quote": {
+    "text": "Located near the Sixth Cataract of the Nile, it was well suited as a center for trade between Central Africa and Egypt",
+    "page": "PDF 132"
+   }
+  },
+  {
+   "key": "ptolemais_theron",
+   "name": "Ptolemais Thêrôn",
+   "historical_names": [
+    "Ptolemais Thêrôn",
+    "Ptolemais of the Hunts"
+   ],
+   "modern_location": "probably Aqiq, Sudan (alternatives: Suakin, Marsa Maqdam, Trinkitat, er Rih)",
+   "type": "port",
+   "lat": 18.2,
+   "lon": 38.17,
+   "coord_confidence": "approximate",
+   "role": "Ptolemy II founded it (270–264 B.C.) as a base for elephant hunts and a port for the ships carrying the elephants up the Red Sea. By the Periplus's time it was a small port without a harbor. It exported tortoise shell and a little ivory, and was probably within Zôskalês' realm.",
+   "spices": [],
+   "pages": [
+    "§3; PDF 74",
+    "comm. 3:1.14; PDF 132-133"
+   ],
+   "quote": {
+    "text": "the port, with a mediocre harbor and its trade reduced to the export of tortoise shell and scant amounts of ivory, must have been but a shadow of what it had been under the early Ptolemies.",
+    "page": "PDF 133"
+   }
+  },
+  {
+   "key": "adulis",
+   "name": "Adulis",
+   "historical_names": [
+    "Adulis"
+   ],
+   "modern_location": "Gulf of Zula (Annesley Bay), Eritrea. Casson argues that the Periplus-era port was at Massawa harbor and the village was on the coast opposite Dissei Island, with the residential area later moved to the Zula ruins.",
+   "type": "port",
+   "lat": 15.26,
+   "lon": 39.66,
+   "coord_confidence": "approximate",
+   "role": "A 'legally limited port of trade' and the chief port on the west coast of the Red Sea, with the longest import list in this part of the Periplus. It was the outlet for ivory, tortoise shell and rhinoceros horn from Axum and its hinterland. Merchants from Roman Egypt were resident there, and King Zôskalês ruled the area.",
+   "spices": [],
+   "pages": [
+    "§4-6; PDF 74-76",
+    "comm. 4:1.19-2.15; PDF 135-136",
+    "comm. 6:2.23-3.3; PDF 146"
+   ],
+   "quote": {
+    "text": "About 3000 stades beyond Ptolemais Thêrôn is a legally limited port of trade, Adulis.",
+    "page": "PDF 74"
+   }
+  },
+  {
+   "key": "oreine_island",
+   "name": "Oreinê Island",
+   "historical_names": [
+    "Oreinê"
+   ],
+   "modern_location": "Dissei Island, mouth of the Gulf of Zula, Eritrea",
+   "type": "island",
+   "lat": 15.47,
+   "lon": 39.75,
+   "coord_confidence": "approximate",
+   "role": "The island where ships arriving at Adulis moored in the Periplus's day, out of reach of raiders from the mainland. They had earlier moored at Didôros Island (Taulud, Massawa), which raiders could reach by a ford.",
+   "spices": [],
+   "pages": [
+    "§4; PDF 74",
+    "comm. 4:1.19-2.15; PDF 135"
+   ],
+   "quote": {
+    "text": "here at the present time arriving vessels moor because of raids from the mainland.",
+    "page": "PDF 74"
+   }
+  },
+  {
+   "key": "alalaiu_islands",
+   "name": "Alalaiu Islands",
+   "historical_names": [
+    "Alalaiu"
+   ],
+   "modern_location": "islets of the Dahlak group opposite Massawa, Eritrea",
+   "type": "island",
+   "lat": 15.65,
+   "lon": 40.0,
+   "coord_confidence": "approximate",
+   "role": "Small sandy islands that supplied tortoise shell, which the Ichthyophagoi brought to Adulis.",
+   "spices": [],
+   "pages": [
+    "§4; PDF 75",
+    "comm. 4:2.14; PDF 144"
+   ],
+   "quote": {
+    "text": "these furnish the tortoise shell that is brought to the port of trade by the Ichthyophagoi.",
+    "page": "PDF 75"
+   }
+  },
+  {
+   "key": "koloe",
+   "name": "Koloê",
+   "historical_names": [
+    "Koloê"
+   ],
+   "modern_location": "probably Kohaito plateau near Adi Keyh, Eritrea (Kobishchanov: Matara)",
+   "type": "inland_city",
+   "lat": 14.88,
+   "lon": 39.42,
+   "coord_confidence": "approximate",
+   "role": "Inland city three days from Adulis and five from Axum, the 'first trading post for ivory' on the road down to the coast.",
+   "spices": [],
+   "pages": [
+    "§4; PDF 75",
+    "comm. 4:2.6; PDF 141"
+   ],
+   "quote": {
+    "text": "three days from Adulis and five from Aksum, and on a mountain, immediately below which the ancient trade route into Ethiopia passed",
+    "page": "PDF 141"
+   }
+  },
+  {
+   "key": "axum",
+   "name": "Axum",
+   "historical_names": [
+    "Axômitês"
+   ],
+   "modern_location": "Aksum, Tigray, Ethiopia",
+   "type": "inland_city",
+   "lat": 14.13,
+   "lon": 38.72,
+   "coord_confidence": "exact",
+   "role": "Metropolis to which all the ivory from 'beyond the Nile' was brought before going down to Adulis. This is the earliest reference to the kingdom of Axum.",
+   "spices": [],
+   "pages": [
+    "§4; PDF 75",
+    "comm. 4:2.8; PDF 141-142"
+   ],
+   "quote": {
+    "text": "This is the earliest reference to the kingdom of Axum",
+    "page": "PDF 141"
+   }
+  },
+  {
+   "key": "kyeneion",
+   "name": "Kyêneion",
+   "historical_names": [
+    "Kyêneion"
+   ],
+   "modern_location": "probably Walkait beyond the Tekazze, Ethiopia (alternatives: Cohain within the Mareb loop; Sennar per Schoff)",
+   "type": "region",
+   "lat": 13.8,
+   "lon": 37.5,
+   "coord_confidence": "region",
+   "role": "Elephant country 'beyond the Nile' through which ivory was brought to Axum. Casson argues that the 'Nile' here is the Tekazze (or the Mareb) rather than the actual Nile.",
+   "spices": [],
+   "pages": [
+    "§4; PDF 75",
+    "comm. 4:2.9-10; PDF 142-143"
+   ],
+   "quote": {
+    "text": "Kyêneion, then, would be Walkeit.",
+    "page": "PDF 143"
+   }
+  },
+  {
+   "key": "hauachil_bay",
+   "name": "Obsidian bay (Hauachil Bay)",
+   "historical_names": [],
+   "modern_location": "Hauachil Bay (Baia di Ouachil), Eritrea",
+   "type": "production_region",
+   "lat": 15.15,
+   "lon": 40.2,
+   "coord_confidence": "approximate",
+   "role": "Very deep bay about 800 stades beyond Adulis where obsidian was found. Henry Salt collected obsidian here in 1810.",
+   "spices": [],
+   "pages": [
+    "§5; PDF 75",
+    "comm. 5:2.16-18; PDF 144"
+   ],
+   "quote": {
+    "text": "under this, deeply buried, obsidian is found, a natural local creation in that spot alone.",
+    "page": "PDF 75"
+   }
+  },
+  {
+   "key": "avalites",
+   "name": "Avalitês",
+   "historical_names": [
+    "Avalitês"
+   ],
+   "modern_location": "Casson favors the straits of Bab el Mandeb: Assab, Eritrea (Kirwan) or Ras Siyan/Deirê, Djibouti (Desanges). He rejects the traditional Zeila.",
+   "type": "port",
+   "lat": 13.0,
+   "lon": 42.73,
+   "coord_confidence": "approximate",
+   "role": "Small port of trade at the narrowest crossing from Arabia, where rafts and small craft put in. It imported glass stones, olives, used clothing, grain, wine and tin. It exported aromatics, a little ivory, tortoise shell and a small amount of the finest myrrh, ferried by the Barbaroi on rafts to Okêlis and Muza.",
+   "spices": [
+    "myrrh",
+    "aromatics"
+   ],
+   "pages": [
+    "§7; PDF 76",
+    "comm. 7:3.13-14; PDF 153-155"
+   ],
+   "quote": {
+    "text": "The candidate that best fits the author’s words, as L. Kirwan has suggested (GJ 147 [1981]: 83), is Assab on the African side just north of the straits",
+    "page": "PDF 153"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Straits of Bab el Mandeb",
+   "historical_names": [],
+   "modern_location": "between Yemen and Djibouti/Eritrea",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Narrowest point of the Red Sea at Avalitês. The 'far-side' ports are those beyond it.",
+   "spices": [],
+   "pages": [
+    "§7; PDF 76",
+    "comm. 7:3.10-11; PDF 152"
+   ],
+   "quote": {
+    "text": "By now the Arabian Gulf [Red Sea] trends eastward and at Avalitês is at its narrowest.",
+    "page": "PDF 76"
+   }
+  },
+  {
+   "key": "okelis",
+   "name": "Okêlis",
+   "historical_names": [
+    "Okêlis",
+    "Akila"
+   ],
+   "modern_location": "Khawr Ghurayrah near Shaykh Sa'id, Yemen",
+   "type": "port",
+   "lat": 12.72,
+   "lon": 43.47,
+   "coord_confidence": "approximate",
+   "role": "Arab village on the Arabian side of the straits. Rafts from Avalitês brought goods across to it.",
+   "spices": [],
+   "pages": [
+    "§7; PDF 76",
+    "comm. 7:3.13-14; PDF 153"
+   ],
+   "quote": {
+    "text": "with the transport across to Okêlis and Muza on the opposite shore at times carried out by the Barbaroi on rafts",
+    "page": "PDF 76"
+   }
+  },
+  {
+   "key": "muza",
+   "name": "Muza",
+   "historical_names": [
+    "Muza"
+   ],
+   "modern_location": "Mocha (al-Mukha), Yemen (the name survives at inland Mauza)",
+   "type": "port",
+   "lat": 13.32,
+   "lon": 43.25,
+   "coord_confidence": "approximate",
+   "role": "Arab port of trade. Its merchants held Rhapta and the Azanian coast through a grant from the king, collected taxes there, and sent out ships with Arab skippers and agents. Its locally made spears were the leading import into Azania. Goods from Avalitês were also rafted across to it.",
+   "spices": [],
+   "pages": [
+    "§7; PDF 76",
+    "§16-17; PDF 78",
+    "comm. 16:6.7-8; PDF 188"
+   ],
+   "quote": {
+    "text": "spears from Muza of local workmanship",
+    "page": "PDF 78"
+   }
+  },
+  {
+   "key": "south_arabia",
+   "name": "Arabia (South Arabian ports)",
+   "historical_names": [
+    "Arabia"
+   ],
+   "modern_location": "Yemen",
+   "type": "region",
+   "lat": 14.5,
+   "lon": 45.0,
+   "coord_confidence": "region",
+   "role": "Destination of Malaô's myrrh, incense, cassia, duaka, kankamon and makeir. Arabia produced myrrh and frankincense itself but still imported the Somali products, which were considered superior.",
+   "spices": [
+    "myrrh",
+    "frankincense",
+    "cassia",
+    "kankamon",
+    "duaka",
+    "makeir"
+   ],
+   "pages": [
+    "§8; PDF 76",
+    "comm. 8:3.31-32; PDF 166-167"
+   ],
+   "quote": {
+    "text": "Arabia, to be sure, was itself a producer of myrrh and frankincense.",
+    "page": "PDF 166"
+   }
+  },
+  {
+   "key": "malao",
+   "name": "Malaô",
+   "historical_names": [
+    "Malaô"
+   ],
+   "modern_location": "Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.02,
+   "coord_confidence": "exact",
+   "role": "A 'better' far-side port of trade, about 800 stades beyond Avalitês. It imported tunics, Arsinoite cloaks, drinking vessels, honey pans, iron and a little Roman gold and silver money. It exported myrrh, a little far-side incense, a harsh cassia, duaka, kankamon and makeir to Arabia, and occasionally slaves. It lay near the heart of the myrrh region and on the western edge of the frankincense region.",
+   "spices": [
+    "myrrh",
+    "frankincense",
+    "cassia",
+    "duaka",
+    "kankamon",
+    "makeir"
+   ],
+   "pages": [
+    "§8; PDF 76",
+    "comm. 8:3.24-3.32; PDF 160-167"
+   ],
+   "quote": {
+    "text": "Its harbor is an open roadstead sheltered by a promontory extending from the east. Its inhabitants are rather peaceable.",
+    "page": "PDF 76"
+   }
+  },
+  {
+   "key": "mundu",
+   "name": "Mundu",
+   "historical_names": [
+    "Mundu"
+   ],
+   "modern_location": "Heis (Xiis), Somaliland",
+   "type": "port",
+   "lat": 10.88,
+   "lon": 46.9,
+   "coord_confidence": "exact",
+   "role": "Port two runs beyond Malaô where ships moored at an offshore island. It traded the same goods as Malaô plus mokrotu incense, and its traders were 'rather hard bargainers'. Roman glass, including millefiori, and pottery of the 1st–5th centuries have been found there.",
+   "spices": [
+    "myrrh",
+    "frankincense",
+    "mokrotu incense",
+    "cassia"
+   ],
+   "pages": [
+    "§9; PDF 76",
+    "comm. 9:4.1; PDF 167"
+   ],
+   "quote": {
+    "text": "Mundu must surely be Heis (10°53'N, 46°54'E), for Heis Island, lying one and one-quarter miles north-northeast, conforms nicely to the author’s description.",
+    "page": "PDF 167"
+   }
+  },
+  {
+   "key": "mosyllon",
+   "name": "Mosyllon",
+   "historical_names": [
+    "Mosyllon",
+    "Mosylon"
+   ],
+   "modern_location": "probably Bender Cassim (Bosaso), Puntland, Somalia (alternatives: Elayu, Candala)",
+   "type": "port",
+   "lat": 11.28,
+   "lon": 49.18,
+   "coord_confidence": "approximate",
+   "role": "A beach with a poor harbor that exported by far the greatest quantity of cassia, so much that it needed 'bigger ships'. It also exported other spices and aromatics, frankincense, mokrotu incense and a little tortoise shell, and imported silverware, ironware and precious stones. Casson thinks the Arab or Indian cassia traders used it as their principal disposal point.",
+   "spices": [
+    "cassia",
+    "frankincense",
+    "mokrotu incense",
+    "myrrh",
+    "aromatics"
+   ],
+   "pages": [
+    "§10; PDF 76-77",
+    "comm. 10:4.7-4.13; PDF 168-169",
+    "comm. 8:3.30-13:5.4; PDF 163"
+   ],
+   "quote": {
+    "text": "a great quantity of cassia (for this reason the port requires bigger ships)",
+    "page": "PDF 76"
+   }
+  },
+  {
+   "key": "cape_elephas",
+   "name": "Cape Elephas",
+   "historical_names": [
+    "Elephas"
+   ],
+   "modern_location": "Ras Filuch, Puntland, Somalia",
+   "type": "cape",
+   "lat": 11.93,
+   "lon": 50.63,
+   "coord_confidence": "exact",
+   "role": "Landmark two runs beyond Mosyllon. It had a river of the same name, and Neiloptolemaiu, Tapatêgê and a small laurel grove (all unidentified) lay along this stretch.",
+   "spices": [],
+   "pages": [
+    "§11; PDF 77",
+    "comm. 10:4.7; PDF 168"
+   ],
+   "quote": {
+    "text": "the promontory has an unmistakable elephantlike shape, which explains its modern name (fil means “elephant”) as well as its ancient.",
+    "page": "PDF 168"
+   }
+  },
+  {
+   "key": "akannai",
+   "name": "Akannai",
+   "historical_names": [
+    "Akannai"
+   ],
+   "modern_location": "Alula (Caluula) mangrove lagoon, Puntland, Somalia",
+   "type": "production_region",
+   "lat": 11.97,
+   "lon": 50.77,
+   "coord_confidence": "approximate",
+   "role": "The 'large laurel grove' (probably mangroves) and the chief source of fine far-side frankincense. By Ptolemy's day a port had grown up there.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "§11; PDF 77",
+    "comm. 11:4.17-18; PDF 169-170"
+   ],
+   "quote": {
+    "text": "a large laurel grove called Akannai, the one place that produces most “far-side” incense, of fine quality to boot.",
+    "page": "PDF 77"
+   }
+  },
+  {
+   "key": "spice_port",
+   "name": "Spice Port",
+   "historical_names": [
+    "Spice Port"
+   ],
+   "modern_location": "probably Damo, about 3 miles west of Cape Guardafui, Somalia",
+   "type": "port",
+   "lat": 11.83,
+   "lon": 51.25,
+   "coord_confidence": "approximate",
+   "role": "The last far-side port before the cape, an open roadstead exposed to the north. Its products were cassia in several grades (gizeir, asyphê, magla, motô), arôma and frankincense. Pottery probably of Roman date has been found at Damo.",
+   "spices": [
+    "cassia",
+    "gizeir (best cassia)",
+    "motô (second-best cassia)",
+    "asyphê (cheap cassia)",
+    "magla",
+    "arôma",
+    "frankincense"
+   ],
+   "pages": [
+    "§12; PDF 77",
+    "comm. 12:4.20-21, 12:4.28; PDF 170-172"
+   ],
+   "quote": {
+    "text": "Its products are: cassia, gizeir, asyphê, arôma, magla, motô, frankincense.",
+    "page": "PDF 77"
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui (Promontory of Spices)",
+   "historical_names": [
+    "Promontory of Spices",
+    "Horn of the South"
+   ],
+   "modern_location": "Ras Asir, Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.3,
+   "coord_confidence": "exact",
+   "role": "The last, precipitous promontory of the Barbaroi's coast. Here the route turns south toward Azania, and ships waited for the northeast monsoon before going on.",
+   "spices": [],
+   "pages": [
+    "§12; PDF 77",
+    "comm. 12:4.20-21; PDF 170",
+    "App. 3; PDF 362-363"
+   ],
+   "quote": {
+    "text": "The promontory is unquestionably Cape Guardafui or Ras Asir as it is now called (11°50'N, 51°18'E), the eastern tip of Somalia",
+    "page": "PDF 170"
+   }
+  },
+  {
+   "key": "tabai",
+   "name": "Tabai",
+   "historical_names": [
+    "Tabai"
+   ],
+   "modern_location": "bay of Chori Hordio (Hurdiyo), north side of the Ras Hafun peninsula, Somalia",
+   "type": "cape",
+   "lat": 10.6,
+   "lon": 51.15,
+   "coord_confidence": "approximate",
+   "role": "The big promontory where ships at the Spice Port took shelter when signs of a storm appeared. Chittick's excavations there found pottery of the 3rd–2nd centuries B.C. It lies 400 stades by sea around the peninsula from Opônê.",
+   "spices": [],
+   "pages": [
+    "§12-13; PDF 77",
+    "comm. 12:4.25-26; PDF 170-171"
+   ],
+   "quote": {
+    "text": "when this happens, all take refuge at the big promontory, a site that offers shelter, called Tabai.",
+    "page": "PDF 77"
+   }
+  },
+  {
+   "key": "opone",
+   "name": "Opônê",
+   "historical_names": [
+    "Opônê"
+   ],
+   "modern_location": "Hafun, Ras Hafun peninsula, Puntland, Somalia",
+   "type": "port",
+   "lat": 10.45,
+   "lon": 51.4,
+   "coord_confidence": "exact",
+   "role": "The last far-side port. It exported cassia, arôma, motô, slaves of better quality (mostly to Egypt) and the finest tortoise shell in great quantity. Remains of the 2nd–3rd centuries A.D. have been excavated there.",
+   "spices": [
+    "cassia",
+    "motô (cassia grade)",
+    "arôma"
+   ],
+   "pages": [
+    "§13; PDF 77",
+    "comm. 13:5.3; PDF 175"
+   ],
+   "quote": {
+    "text": "Its products for the most part are: cassia; arôma; motô; better-quality slaves, the greater number of which go to Egypt; tortoise shell in great quantity and finer than any other.",
+    "page": "PDF 77"
+   }
+  },
+  {
+   "key": "far_side_ports",
+   "name": "“Far-side” ports of Barbaria",
+   "historical_names": [
+    "far-side ports of trade"
+   ],
+   "modern_location": "northern Somali coast from Berbera to Hafun",
+   "type": "region",
+   "lat": 11.0,
+   "lon": 47.5,
+   "coord_confidence": "region",
+   "role": "The independent African ports beyond the straits (Malaô, Mundu, Mosyllon, Spice Port, Opônê), each ruled by its own chief. They were the source in the West of myrrh, far-side frankincense and cassia, and a market for Indian staples from Ariakê and Barygaza.",
+   "spices": [
+    "myrrh",
+    "frankincense",
+    "cassia"
+   ],
+   "pages": [
+    "§7, §14; PDF 76-77",
+    "comm. 7:3.10-11; PDF 152"
+   ],
+   "quote": {
+    "text": "The “far-side” ports were the African ports on the far side of the Straits of Bab el Mandeb, namely Malaô, Mundu, Mosyllon, the Spice Port, and Opônê, most of which do indeed lie in a row.",
+    "page": "PDF 152"
+   }
+  },
+  {
+   "key": "azania_bluffs",
+   "name": "Small and Great Bluffs of Azania",
+   "historical_names": [
+    "Small and Great Bluffs"
+   ],
+   "modern_location": "cliff coast from Ras Hafun to about Ras al-Khyle/El Fosc, Somalia",
+   "type": "region",
+   "lat": 8.8,
+   "lon": 50.4,
+   "coord_confidence": "region",
+   "role": "Rocky, inhospitable stretch of six runs southwest of Opônê.",
+   "spices": [],
+   "pages": [
+    "§15; PDF 77",
+    "comm. 15:5.18-20; PDF 182-183"
+   ],
+   "quote": {
+    "text": "these are the ‘small and great bluffs of Azania’ of the Periplus (sec. 15).",
+    "page": "PDF 183"
+   }
+  },
+  {
+   "key": "azania_beaches",
+   "name": "Small and Great Beaches of Azania",
+   "historical_names": [
+    "Small and Great Beaches"
+   ],
+   "modern_location": "low sandy coast from El Fosc/Ras al-Khyle to about Warsheik, Somalia",
+   "type": "region",
+   "lat": 5.0,
+   "lon": 48.0,
+   "coord_confidence": "region",
+   "role": "Featureless sandy stretch of another six runs. The total from Hafun to Warsheik (just under 600 nautical miles) matches twelve runs.",
+   "spices": [],
+   "pages": [
+    "§15; PDF 77",
+    "comm. 15:5.18-20; PDF 182-183"
+   ],
+   "quote": {
+    "text": "At El Fosc begins a long stretch of almost straight coast, sandy and for the most part featureless.",
+    "page": "PDF 183"
+   }
+  },
+  {
+   "key": "sarapion",
+   "name": "Sarapiôn (run/harbor)",
+   "historical_names": [
+    "Sarapiôn"
+   ],
+   "modern_location": "probably Warsheik, Somalia",
+   "type": "port",
+   "lat": 2.3,
+   "lon": 45.8,
+   "coord_confidence": "approximate",
+   "role": "The first of the 'runs of Azania' and the first real harbor south of Ras Hafun.",
+   "spices": [],
+   "pages": [
+    "§15; PDF 77",
+    "comm. 15:5.22; PDF 184-185"
+   ],
+   "quote": {
+    "text": "the first harbor there worthy of the name is Warsheik (2°18'N, 45°48'E) according to Guillain",
+    "page": "PDF 184"
+   }
+  },
+  {
+   "key": "nikon",
+   "name": "Nikôn (run/harbor)",
+   "historical_names": [
+    "Nikôn"
+   ],
+   "modern_location": "between Mogadishu and Merka, perhaps Gonderscia or Danane, Somalia (others: Bircao)",
+   "type": "port",
+   "lat": 1.83,
+   "lon": 44.97,
+   "coord_confidence": "approximate",
+   "role": "The second of the runs of Azania, on the Banadir ('coast of harbors').",
+   "spices": [],
+   "pages": [
+    "§15; PDF 77",
+    "comm. 15:5.22a; PDF 185"
+   ],
+   "quote": {
+    "text": "This, as the second of the “runs of Azania,” should lie some fifty nautical miles down the coast beyond Warsheik",
+    "page": "PDF 185"
+   }
+  },
+  {
+   "key": "pyralaoi_islands",
+   "name": "Pyralaoi Islands and the Canal",
+   "historical_names": [
+    "Pyralaoi Islands",
+    "the Canal"
+   ],
+   "modern_location": "Lamu Archipelago (Pate, Manda, Lamu), Kenya",
+   "type": "island",
+   "lat": -2.1,
+   "lon": 41.0,
+   "coord_confidence": "approximate",
+   "role": "The end of the runs of Azania. The 'Canal' is the narrow channel between the islands and the mainland, where boats could be poled. It is about 1000 nautical miles (about twenty runs) from Ras Hafun.",
+   "spices": [],
+   "pages": [
+    "§15; PDF 77",
+    "comm. 15:5.24; PDF 185-186"
+   ],
+   "quote": {
+    "text": "Commentators are agreed that these must be the islands of the Lamu Archipelago—Patta, Mandra, and Lamu",
+    "page": "PDF 185"
+   }
+  },
+  {
+   "key": "menouthias",
+   "name": "Menuthias Island",
+   "historical_names": [
+    "Menuthias",
+    "Menouthias"
+   ],
+   "modern_location": "Pemba (slightly favored) or Zanzibar, Tanzania",
+   "type": "island",
+   "lat": -5.15,
+   "lon": 39.78,
+   "coord_confidence": "approximate",
+   "role": "Low, wooded island about 300 stades offshore, two runs before Rhapta. It had sewn boats and dugout canoes used for fishing and catching turtles, which were also caught with lowered baskets. It supplied tortoise shell.",
+   "spices": [],
+   "pages": [
+    "§15; PDF 77-78",
+    "comm. 15:5.26-15:6.1; PDF 186-187"
+   ],
+   "quote": {
+    "text": "In sum, Menuthias was either Pemba or Zanzibar, with the odds very slightly in favor of Pemba.",
+    "page": "PDF 187"
+   }
+  },
+  {
+   "key": "rhapta",
+   "name": "Rhapta",
+   "historical_names": [
+    "Rhapta"
+   ],
+   "modern_location": "probably near Dar es Salaam, Tanzania (alternatives: Pangani mouth, Rufiji delta)",
+   "type": "port",
+   "lat": -6.82,
+   "lon": 39.3,
+   "coord_confidence": "approximate",
+   "role": "The very last port of trade on the Azanian coast, named after its sewn boats. It had great quantities of ivory and tortoise shell. It was ruled by the governor of Mapharitis under the South Arabian kingdom and held by the merchants of Muza. It must have been large enough to house crews waiting months for the monsoon to change.",
+   "spices": [],
+   "pages": [
+    "§16-18; PDF 78",
+    "comm. 16:6.4; PDF 187-188",
+    "App. 3; PDF 363"
+   ],
+   "quote": {
+    "text": "Two runs beyond this island comes the very last port of trade on the coast of Azania, called Rhapta [“sewn”], a name derived from the aforementioned sewn boats",
+    "page": "PDF 78"
+   }
+  },
+  {
+   "key": "ariake",
+   "name": "Ariakê",
+   "historical_names": [
+    "Ariakê"
+   ],
+   "modern_location": "northwestern India (hinterland of Barygaza, Gujarat/Maharashtra)",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 74.0,
+   "coord_confidence": "region",
+   "role": "Indian region whose interior supplied iron and steel, cotton cloth (monachê, sagmatogênê), girdles, kaunakai and lac dye to Adulis. It also supplied grain, rice, ghee, sesame oil, cotton cloth and cane sugar to the far-side ports.",
+   "spices": [],
+   "pages": [
+    "§6; PDF 75",
+    "§14; PDF 77",
+    "comm. 6:3.1; PDF 150",
+    "comm. 14:5.9; PDF 176"
+   ],
+   "quote": {
+    "text": "from the inner regions of Ariakê and Barygaza",
+    "page": "PDF 77"
+   }
+  },
+  {
+   "key": "barygaza",
+   "name": "Barygaza",
+   "historical_names": [
+    "Barygaza"
+   ],
+   "modern_location": "Bharuch, Gujarat, India",
+   "type": "port",
+   "lat": 21.7,
+   "lon": 72.98,
+   "coord_confidence": "exact",
+   "role": "Port of northwest India that, with the interior of Ariakê, shipped staples to the far-side ports of Africa.",
+   "spices": [],
+   "pages": [
+    "§14; PDF 77"
+   ],
+   "quote": {
+    "text": "To these “far-side” ports of trade it is also common to ship in from the inner regions of Ariakê and Barygaza goods from those places that find a market",
+    "page": "PDF 77"
+   }
+  },
+  {
+   "key": "india",
+   "name": "India (forwarding of cassia)",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "region",
+   "lat": 18.0,
+   "lon": 76.0,
+   "coord_confidence": "region",
+   "role": "In Casson's view, India received cassia and cinnamon from Southeast Asia and southern China and forwarded whatever it did not need locally to the West. Makeir (Holarrhena bark) and possibly duaka were also Indian products sold at the African ports.",
+   "spices": [
+    "cassia",
+    "cinnamon",
+    "makeir"
+   ],
+   "pages": [
+    "comm. 8:3.30-13:5.4; PDF 163",
+    "comm. 8:3.31b; PDF 165-166"
+   ],
+   "quote": {
+    "text": "Strabo (16.782) and Philostratus (VA 3.4) mention India as a source, and in this they were close to the truth of the matter.",
+    "page": "PDF 163"
+   }
+  },
+  {
+   "key": "se_asia_south_china",
+   "name": "Mainland Southeast Asia and southern China",
+   "historical_names": [],
+   "modern_location": "mainland Southeast Asia and southern China",
+   "type": "production_region",
+   "lat": 20.0,
+   "lon": 106.0,
+   "coord_confidence": "region",
+   "role": "Casson's probable origin of the ancient world's cassia and cinnamon (Cinnamomum cassia, C. zeylanicum). These trees cannot grow in Arabia, Ethiopia or Somalia.",
+   "spices": [
+    "cassia",
+    "cinnamon"
+   ],
+   "pages": [
+    "comm. 8:3.30-13:5.4; PDF 162-163"
+   ],
+   "quote": {
+    "text": "For the cinnamon and cassia of the ancient world most likely came from mainland Southeast Asia and southern China.",
+    "page": "PDF 163"
+   }
+  },
+  {
+   "key": "iberia_or_brittany",
+   "name": "Spain or Brittany (tin sources)",
+   "historical_names": [],
+   "modern_location": "northwest Iberia or Brittany",
+   "type": "region",
+   "lat": 43.0,
+   "lon": -5.0,
+   "coord_confidence": "region",
+   "role": "Casson's probable source of the tin that Roman Egypt imported and partly re-exported, e.g. to Avalitês.",
+   "spices": [],
+   "pages": [
+    "comm. 7:3.18; PDF 155-156"
+   ],
+   "quote": {
+    "text": "It seems more likely that Roman Egypt, in common with most of the Mediterranean lands, imported tin, probably from Spain or Brittany",
+    "page": "PDF 156"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch02_coptos_myos_hormos_road",
+   "name": "Coptos–Myos Hormos desert caravan road",
+   "route_kind": "trade",
+   "waypoints": [
+    "coptos",
+    "myos_hormos"
+   ],
+   "legs": [
+    {
+     "from": "coptos",
+     "to": "myos_hormos",
+     "mode": "land",
+     "note": "ca. 130 miles across the Eastern Desert. The route was well marked, with watering stations, forts and garrisons."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Laodicean wine (ostraca)",
+     "goods for the Red Sea trade to Africa, Arabia and India"
+    ]
+   },
+   "carriers": [
+    "caravans under Roman military protection"
+   ],
+   "vessels": [
+    "caravans"
+   ],
+   "seasonality": "",
+   "duration": "six to seven days (Strabo 17.815)",
+   "method": "Goods came up the Nile to Coptos and went overland by caravan to the Red Sea port.",
+   "period_label": "Strabo's day to the Periplus (late 1st c. B.C.–1st c. A.D.)",
+   "period_start": -30,
+   "period_end": 70,
+   "summary": "Myos Hormos was linked to the Nile at Coptos by a short desert road of six to seven days, with watering stations and forts. In Strabo's day Myos Hormos was the chief port for the Africa and India trade. Casson notes that by the Periplus's time Berenice had taken precedence.",
+   "evidence": "explicit",
+   "pages": [
+    "comm. 1:1.2-4; PDF 127-128"
+   ],
+   "quotes": [
+    {
+     "text": "From both Myos Hormos and Berenicê to Koptos there were well-marked routes fitted with watering stations for the caravans traversing this thirsty stretch and with forts and garrisons for their protection.",
+     "page": "PDF 127"
+    },
+    {
+     "text": "Myos Hormos to Koptos (ca. 130 miles) took six to seven days (Strabo 17.815)",
+     "page": "PDF 128"
+    }
+   ]
+  },
+  {
+   "key": "ch02_coptos_berenike_road",
+   "name": "Coptos–Berenice desert caravan road",
+   "route_kind": "trade",
+   "waypoints": [
+    "coptos",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "coptos",
+     "to": "berenike",
+     "mode": "land",
+     "note": "ca. 270 miles. Ptolemy II opened the road because the northern Red Sea was hard to sail. The sanctuary of Pan at El-Kanaïs, on a route between Berenice and the Nile, has votives of travelers 'saved from the Trogodytes'."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Italian (Aminaean) wine (ostraca)",
+     "goods for the Red Sea trade"
+    ]
+   },
+   "carriers": [
+    "caravans under Roman military protection"
+   ],
+   "vessels": [
+    "caravans"
+   ],
+   "seasonality": "",
+   "duration": "eleven to twelve days (Pliny 6.103)",
+   "method": "Overland caravan between the Nile and Berenice. This trade-off was deliberate: merchants accepted 5–6 more days on land so that their ships avoided beating against the Red Sea northerlies, which could cost a month.",
+   "period_label": "Ptolemy II to the Periplus (3rd c. B.C.–1st c. A.D.)",
+   "period_start": -275,
+   "period_end": 70,
+   "summary": "Berenice's caravan road to Coptos was twice as long as Myos Hormos's. Berenice nonetheless took precedence by the Periplus's time because it lay some 230 nautical miles further south, which spared homebound ships the northerlies. Casson argues that sailing on to Myos Hormos to save days overland could cost a month at sea.",
+   "evidence": "explicit",
+   "pages": [
+    "comm. 1:1.2-4; PDF 127-128",
+    "comm. 2:1.7-10; PDF 130"
+   ],
+   "quotes": [
+    {
+     "text": "Berenicê to Koptos, a much longer route (ca. 270 miles), eleven to twelve (Pliny 6.103, and cf. Bagnall 37).",
+     "page": "PDF 128"
+    },
+    {
+     "text": "Merchants might have saved six to seven days in overland transport by sailing past Berenice to discharge at Myos Hormos but they might well have lost a month in making the attempt",
+     "page": "PDF 128"
+    }
+   ]
+  },
+  {
+   "key": "ch02_laodicean_wine_to_myos_hormos",
+   "name": "Laodicean wine via Alexandria, the Nile and Coptos to Myos Hormos",
+   "route_kind": "trade",
+   "waypoints": [
+    "laodicea",
+    "alexandria",
+    "coptos",
+    "myos_hormos"
+   ],
+   "legs": [
+    {
+     "from": "laodicea",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "Laodicea was Alexandria's major wine supplier (Strabo). The mode is not stated."
+    },
+    {
+     "from": "alexandria",
+     "to": "coptos",
+     "mode": "river",
+     "note": "up the Nile"
+    },
+    {
+     "from": "coptos",
+     "to": "myos_hormos",
+     "mode": "land",
+     "note": "overland by caravan"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Laodicean wine"
+    ]
+   },
+   "carriers": [],
+   "vessels": [
+    "Nile boats",
+    "caravans"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "River shipment followed by desert caravan, recorded on Coptos ostraca (A.D. 35, 60–61, 62). Laodicean wine was sold in limited quantity at Adulis. Casson notes that the small ostraca quantities suggest supplies for local consumption at the port rather than export.",
+   "period_label": "A.D. 35–62 (ostraca)",
+   "period_start": 35,
+   "period_end": 62,
+   "summary": "Syrian wine from Laodicea reached Alexandria, went up the Nile to Coptos and crossed the desert to Myos Hormos. The Periplus lists 'wine of Laodicea and Italy' among Adulis's imports, but Casson cautions that the documented shipments look like supplies for the port itself.",
+   "evidence": "explicit",
+   "pages": [
+    "§6; PDF 75",
+    "comm. 6:2.32-33; PDF 149"
+   ],
+   "quotes": [
+    {
+     "text": "Several ostraca found at Koptos record shipments that went up the Nile to Koptos and from there were transported overland to Myos Hormos",
+     "page": "PDF 149"
+    },
+    {
+     "text": "The quantities listed on the ostraca are so small as to suggest that these shipments were for local consumption rather than export",
+     "page": "PDF 149"
+    }
+   ]
+  },
+  {
+   "key": "ch02_italian_wine_to_berenike",
+   "name": "Italian Aminaean wine via Coptos to Berenice",
+   "route_kind": "trade",
+   "waypoints": [
+    "italy",
+    "alexandria",
+    "coptos",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "italy",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "The Italian port and the passage are not stated. Alexandria as the point of entry is implied."
+    },
+    {
+     "from": "alexandria",
+     "to": "coptos",
+     "mode": "river",
+     "note": "up the Nile (implied by 'via Koptos')"
+    },
+    {
+     "from": "coptos",
+     "to": "berenike",
+     "mode": "land",
+     "note": "desert caravan road"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Italian Aminaean wine"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Ostraca (A.D. 6 and 34) record small shipments of costly Aminaean wine through Coptos to Berenice. Italian wine was sold in limited quantity at Adulis.",
+   "period_label": "A.D. 6–34 (ostraca)",
+   "period_start": 6,
+   "period_end": 34,
+   "summary": "The finest Italian wine reached Berenice by way of Coptos. Casson treats the small quantities as probably for local consumption, though the Periplus lists Italian wine among Adulis's imports.",
+   "evidence": "explicit",
+   "pages": [
+    "§6; PDF 75",
+    "comm. 6:2.32-33; PDF 149"
+   ],
+   "quotes": [
+    {
+     "text": "Other ostraca attest shipments of the fine Italian wine, Aminaean, that went via Koptos to Berenicê",
+     "page": "PDF 149"
+    }
+   ]
+  },
+  {
+   "key": "ch02_egypt_adulis",
+   "name": "Egypt to Adulis round trip (Red Sea)",
+   "route_kind": "trade",
+   "waypoints": [
+    "myos_hormos",
+    "berenike",
+    "ptolemais_theron",
+    "adulis"
+   ],
+   "legs": [
+    {
+     "from": "myos_hormos",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": "1800 stades in the Periplus (Casson: closer to 2300). Ships left from either port."
+    },
+    {
+     "from": "berenike",
+     "to": "ptolemais_theron",
+     "mode": "sea_coastal",
+     "note": "about 4000 stades (Casson: about 3500 if Aqiq)"
+    },
+    {
+     "from": "ptolemais_theron",
+     "to": "adulis",
+     "mode": "sea_coastal",
+     "note": "about 3000 stades (Casson: about 1800). Pliny gives a five-day run. Ships moored at Oreinê (Dissei) Island because of raids."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "imports: new Egyptian clothing for the Barbaroi, wraps from Arsinoe, colored abollai, linens, double-fringed items, glass stones and Diospolis millefiori glass, brass, copper honey pans, iron, axes, adzes, knives, copper drinking vessels, a little Roman money, Laodicean and Italian wine, olive oil",
+     "for the king: local-style silverware and goldware, abollai and kaunakai",
+     "exports: ivory, tortoise shell, rhinoceros horn"
+    ]
+   },
+   "carriers": [
+    "merchants from Roman Egypt",
+    "resident foreigners (Egyptian merchants settled at Adulis)",
+    "Ichthyophagoi (tortoise shell)"
+   ],
+   "vessels": [],
+   "seasonality": "Most exporting from Egypt to Adulis was from January to September (Tybi to Thoth), best departure around September. Casson explains this as a round trip: south with the last Red Sea northerlies, back with the first southerlies in October.",
+   "duration": "Ptolemais Thêrôn to Adulis: five days (Pliny)",
+   "method": "Trade at a 'legally limited port of trade' under King Zôskalês. Brass was cut up for coins, a little Roman money was carried for resident foreigners, and modest gifts went to the king. Some ships went only as far as Adulis and turned back.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Ships from Myos Hormos or Berenice coasted south past Ptolemais Thêrôn to Adulis, the biggest port on the African shore of the Red Sea. There they sold Egyptian textiles, glass, metals, wine and oil and bought the ivory, tortoise shell and rhinoceros horn of the Axumite hinterland. Departures were usually timed for September so ships could return with the October southerlies.",
+   "evidence": "explicit",
+   "pages": [
+    "§1-6; PDF 74-76",
+    "comm. 6:2.23-3.3; PDF 146-151",
+    "App. 3 n.15; PDF 366"
+   ],
+   "quotes": [
+    {
+     "text": "Most exporting from Egypt to this port of trade is from January to September, that is, from Tybi to Thoth; the best time for departure from Egypt is around the month of September.",
+     "page": "§6; PDF 75-76"
+    },
+    {
+     "text": "Exports from this area are: ivory, tortoise shell, rhinoceros horn.",
+     "page": "§6; PDF 75"
+    },
+    {
+     "text": "This makes sense only for the round trip, Egypt-Adulis-Egypt: ships sailed south with the last of the Red Sea northerlies (Chart 1 B) and thus were able to return with the first of the southerlies in October",
+     "page": "PDF 366"
+    }
+   ]
+  },
+  {
+   "key": "ch02_ptolemaic_elephant_transport",
+   "name": "Ptolemaic elephant hunts: Ptolemais Thêrôn to Egypt",
+   "route_kind": "military",
+   "waypoints": [
+    "ptolemais_theron",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "ptolemais_theron",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": "Ships carried captured elephants 'up the Red Sea'. The receiving port is not named; Berenice is assumed."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "war elephants (forest elephants)",
+     "ivory"
+    ]
+   },
+   "carriers": [
+    "royal Ptolemaic huntsmen",
+    "Ptolemaic transport ships"
+   ],
+   "vessels": [
+    "elephant transports"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "State hunting expeditions inland from a colonial base, with captured elephants shipped north for the army's elephant corps. Forest elephants were also slaughtered for ivory.",
+   "period_label": "3rd–2nd c. B.C. (founded 270–264 B.C.)",
+   "period_start": -270,
+   "period_end": -100,
+   "summary": "Ptolemy II founded Ptolemais Thêrôn as a base for royal huntsmen who captured elephants for the army and as a port for the ships that carried them up the Red Sea. By the Periplus's day the hunts were long over and the port exported only tortoise shell and a little ivory.",
+   "evidence": "implied",
+   "pages": [
+    "§3; PDF 74",
+    "comm. 3:1.14; PDF 132-133",
+    "comm. 4:2.11; PDF 143"
+   ],
+   "quotes": [
+    {
+     "text": "from it, in the days of the Ptolemies, the royal huntsmen made their way inland.",
+     "page": "§3; PDF 74"
+    },
+    {
+     "text": "The colony’s purpose was to provide not only a base for the parties dispatched to capture beasts for the army’s elephant corps (cf. under 4:2.11), but also a port for the ships that transported them up the Red Sea",
+     "page": "PDF 133"
+    }
+   ]
+  },
+  {
+   "key": "ch02_kyeneion_axum_adulis_ivory",
+   "name": "Ivory road: Kyêneion to Axum, Koloê and Adulis",
+   "route_kind": "trade",
+   "waypoints": [
+    "kyeneion",
+    "axum",
+    "koloe",
+    "adulis"
+   ],
+   "legs": [
+    {
+     "from": "kyeneion",
+     "to": "axum",
+     "mode": "land",
+     "note": "ivory from 'beyond the Nile' (probably beyond the Tekazze)"
+    },
+    {
+     "from": "axum",
+     "to": "koloe",
+     "mode": "land",
+     "note": "five days"
+    },
+    {
+     "from": "koloe",
+     "to": "adulis",
+     "mode": "land",
+     "note": "three days. Koloê was the first trading post for ivory."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "rhinoceros horn"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Adulis–Koloê 3 days; Koloê–Axum 5 days",
+   "method": "Overland collection: all the ivory was gathered at Axum and brought down to the coast through Koloê. The elephants and rhinoceroses were slaughtered mostly in the uplands.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Ivory hunted in the elephant country beyond the 'Nile' (probably the Tekazze) was brought to Axum. From there it went by road through Koloê to Adulis for export to Egypt. Casson notes that the smaller 'Adulis ivory' came from forest elephants near the coast.",
+   "evidence": "explicit",
+   "pages": [
+    "§4; PDF 75",
+    "comm. 4:2.6-4:2.11; PDF 141-144"
+   ],
+   "quotes": [
+    {
+     "text": "From Adulis it is a journey of three days to Koloê, an inland city that is the first trading post for ivory, and from there another five days to the metropolis itself, which is called Axômitês [Axum]",
+     "page": "§4; PDF 75"
+    },
+    {
+     "text": "into it is brought all the ivory from beyond the Nile through what is called Kyêneion, and from there down to Adulis.",
+     "page": "§4; PDF 75"
+    }
+   ]
+  },
+  {
+   "key": "ch02_alalaiu_tortoiseshell_adulis",
+   "name": "Tortoise shell from the Alalaiu Islands to Adulis",
+   "route_kind": "trade",
+   "waypoints": [
+    "alalaiu_islands",
+    "adulis"
+   ],
+   "legs": [
+    {
+     "from": "alalaiu_islands",
+     "to": "adulis",
+     "mode": "sea_coastal",
+     "note": "short hop from the Dahlak islets to the port"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tortoise shell"
+    ]
+   },
+   "carriers": [
+    "Ichthyophagoi"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Local fishermen collected tortoise shell and delivered it to the port of trade.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The Ichthyophagoi ('fish eaters') brought tortoise shell from the small sandy Alalaiu Islands (Dahlak group) to Adulis for export. Tortoise shell is the item most often mentioned in the Periplus.",
+   "evidence": "explicit",
+   "pages": [
+    "§4; PDF 75",
+    "comm. 3:1.15-16; PDF 133-134",
+    "comm. 4:2.14; PDF 144"
+   ],
+   "quotes": [
+    {
+     "text": "these furnish the tortoise shell that is brought to the port of trade by the Ichthyophagoi.",
+     "page": "§4; PDF 75"
+    }
+   ]
+  },
+  {
+   "key": "ch02_ariake_adulis_indian_goods",
+   "name": "Indian goods from Ariakê to Adulis",
+   "route_kind": "trade",
+   "waypoints": [
+    "ariake",
+    "barygaza",
+    "bab_el_mandeb",
+    "adulis"
+   ],
+   "legs": [
+    {
+     "from": "ariake",
+     "to": "barygaza",
+     "mode": "land",
+     "note": "'from the interior of Ariakê'. Barygaza as the port of shipment is implied."
+    },
+    {
+     "from": "barygaza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "The passage and carriers are not described in §§1–18."
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "adulis",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indian iron and steel",
+     "broad cotton cloth (monachê, sagmatogênê)",
+     "girdles",
+     "kaunakai",
+     "garments of molochinon",
+     "cotton garments",
+     "lac dye"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Indian manufactures sold at Adulis alongside Egyptian imports",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Adulis also took goods from the interior of Ariakê in northwest India: high-quality Indian iron and steel, cotton cloth, heavy kaunakai cloaks and lac dye. The text does not say who carried them.",
+   "evidence": "explicit",
+   "pages": [
+    "§6; PDF 75",
+    "comm. 6:3.1-3.3b; PDF 150-151"
+   ],
+   "quotes": [
+    {
+     "text": "Likewise also, from the interior of Ariakê: Indian iron and steel; cotton cloth of the broader make, the so-called monachê and sagmatogênê; girdles; kaunakai; garments of molochinon; garments of cotton in limited number; lac dye.",
+     "page": "§6; PDF 75"
+    },
+    {
+     "text": "“Indian iron” (ferrum Indicum) apparently was of high enough quality to justify importation by the West.",
+     "page": "PDF 150"
+    }
+   ]
+  },
+  {
+   "key": "ch02_egypt_far_side_outbound",
+   "name": "Egypt to the “far-side” incense and cassia ports (July sailing)",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "avalites",
+    "bab_el_mandeb",
+    "malao",
+    "mundu",
+    "mosyllon",
+    "cape_elephas",
+    "akannai",
+    "spice_port",
+    "cape_guardafui",
+    "tabai",
+    "opone"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "avalites",
+     "mode": "sea_coastal",
+     "note": "Down the Red Sea with the summer northerlies, sailing by day along the coast. The Periplus reckons the distance via Ptolemais Thêrôn and Adulis, then 4000 (+800) stades to Avalitês."
+    },
+    {
+     "from": "avalites",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Avalitês lies at the straits, where 'the crossing from Arabia to the other side is shortest'."
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "malao",
+     "mode": "sea_coastal",
+     "note": "about 800 stades from Avalitês in the text (Casson: 1600–2100 from his candidates). Through the Gulf of Aden with the southwest monsoon."
+    },
+    {
+     "from": "malao",
+     "to": "mundu",
+     "mode": "sea_coastal",
+     "note": "two runs (about 1000 stades; actual about 1200). Moorage at an island near the shore."
+    },
+    {
+     "from": "mundu",
+     "to": "mosyllon",
+     "mode": "sea_coastal",
+     "note": "two, perhaps three, runs eastward. A beach with a poor harbor."
+    },
+    {
+     "from": "mosyllon",
+     "to": "cape_elephas",
+     "mode": "sea_coastal",
+     "note": "two runs, past Neiloptolemaiu, Tapatêgê and a small laurel grove"
+    },
+    {
+     "from": "cape_elephas",
+     "to": "akannai",
+     "mode": "sea_coastal",
+     "note": "Akannai, the large 'laurel' (mangrove) grove, the main source of far-side frankincense"
+    },
+    {
+     "from": "akannai",
+     "to": "spice_port",
+     "mode": "sea_coastal",
+     "note": "The coast trends south. The Spice Port is an open roadstead exposed to the north."
+    },
+    {
+     "from": "spice_port",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "round the Promontory of Spices"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "tabai",
+     "mode": "sea_coastal",
+     "note": "almost a two-day sail to the sheltered bay of Chori Hordio"
+    },
+    {
+     "from": "tabai",
+     "to": "opone",
+     "mode": "sea_coastal",
+     "note": "400 stades along the peninsula. The current sets toward it during the northeast monsoon."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cassia (incl. gizeir, motô, asyphê, magla grades; 'rather harsh cassia' at Malaô; greatest quantity at Mosyllon)",
+     "myrrh",
+     "'far-side' frankincense",
+     "mokrotu incense",
+     "arôma (aromatics)",
+     "duaka",
+     "kankamon",
+     "makeir",
+     "other spices and aromatics"
+    ],
+    "other": [
+     "imports: glass stones, unripe olives from Diospolis, used clothing cleaned by fulling, grain, wine, a little tin (Avalitês); tunics, Arsinoite cloaks, drinking vessels, honey pans, iron, a little Roman gold and silver money (Malaô); silverware, ironware, precious stones (Mosyllon)",
+     "exports: ivory, tortoise shell, slaves (Opônê, mostly to Egypt; rarely at Malaô)"
+    ]
+   },
+   "carriers": [
+    "merchants and skippers from Roman Egypt",
+    "local Barbaroi traders under their own chiefs"
+   ],
+   "vessels": [
+    "Mediterranean-type square-rigged merchantmen; the African run was open to quite small craft",
+    "'bigger ships' needed for Mosyllon's cassia",
+    "rafts and small craft at Avalitês"
+   ],
+   "seasonality": "Departure from Egypt around July (Epeiph). Northerlies carried ships down the Red Sea and the waning southwest monsoon through the Gulf of Aden. Ships going only as far as the horn sailed out July–September and home October–December.",
+   "duration": "A horn-only round trip could be done within half a year. Ships bound beyond took 75 to over 100 days, sailing leisurely, to reach Cape Guardafui.",
+   "method": "Some ships sailed directly to these ports, while others tramped along the coast picking up cargo; this is the Periplus's sole mention of tramping. The ports were independent, each under its own chief, and offered anchorages and roadsteads rather than harbors. Used clothing was sold at the smaller ports, and a little Roman money was carried for dealings with resident Greco-Roman merchants.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The main spice voyage of this section left Egypt in July and ran along the north Somali coast past a row of independent ports. Each port specialized: myrrh around Malaô and Mundu, frankincense toward Akannai and Guardafui, and cassia above all at Mosyllon, which needed bigger ships for it. Egyptian textiles, glass, metal goods, wine and coin paid for the aromatics. Some ships went straight to these ports and others traded their way along the coast.",
+   "evidence": "explicit",
+   "pages": [
+    "§7-14; PDF 76-77",
+    "comm. 7:3.8-14:5.16; PDF 152-177",
+    "App. 3; PDF 362-364"
+   ],
+   "quotes": [
+    {
+     "text": "Departure from Egypt for all these “far-side” ports of trade is around the month of July, that is Epeiph.",
+     "page": "§14; PDF 77"
+    },
+    {
+     "text": "Some ships sail principally to these ports of trade but some follow the coast and take on whatever cargoes come their way.",
+     "page": "§14; PDF 77"
+    },
+    {
+     "text": "a great quantity of cassia (for this reason the port requires bigger ships)",
+     "page": "§10; PDF 76"
+    },
+    {
+     "text": "Ships heading for Africa left Egypt in July (14:5.7-8). This enabled a skipper to travel from Egypt to the Gulf of Aden with the favorable northerlies (Chart 1 A) and through the Gulf of Aden with the favorable south-west monsoon (Chart 2 A).",
+     "page": "PDF 362"
+    },
+    {
+     "text": "the African run, unlike the Indian, was open to quite small craft (App. 3); thus the “bigger ships” required here need not have been of any great size, merely bigger than those that normally served the ports of the area.",
+     "page": "PDF 169"
+    }
+   ]
+  },
+  {
+   "key": "ch02_far_side_to_egypt_homebound",
+   "name": "Homeward voyage from the far-side ports to Egypt",
+   "route_kind": "trade",
+   "waypoints": [
+    "opone",
+    "cape_guardafui",
+    "mosyllon",
+    "malao",
+    "bab_el_mandeb",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "opone",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "north around the horn"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "mosyllon",
+     "mode": "sea_coastal",
+     "note": "west through the Gulf of Aden with the early northeast monsoon"
+    },
+    {
+     "from": "mosyllon",
+     "to": "malao",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malao",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea with the winter southerlies. Berenice spared ships the northerlies further north."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cassia",
+     "myrrh",
+     "far-side frankincense",
+     "mokrotu incense",
+     "arôma",
+     "makeir"
+    ],
+    "other": [
+     "slaves (most of Opônê's better-quality slaves went to Egypt)",
+     "tortoise shell",
+     "ivory"
+    ]
+   },
+   "carriers": [
+    "merchants and skippers from Roman Egypt"
+   ],
+   "vessels": [],
+   "seasonality": "Homebound October–December: the opening northeast monsoon in the Gulf of Aden, then the winter southerlies in the Red Sea",
+   "duration": "The whole round trip was possible within half a year.",
+   "method": "Direct return with aromatics, cassia, tortoise shell and slaves bought at the far-side ports",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Ships that went only as far as the horn could load the far-side ports' cassia, myrrh, frankincense, tortoise shell and slaves and return to Egypt in October–December. In Casson's reconstruction this made a half-year voyage, against two years for ships continuing to Rhapta.",
+   "evidence": "explicit",
+   "pages": [
+    "§13; PDF 77",
+    "App. 3; PDF 364"
+   ],
+   "quotes": [
+    {
+     "text": "better-quality slaves, the greater number of which go to Egypt",
+     "page": "§13; PDF 77"
+    },
+    {
+     "text": "they could easily have done the voyage within half a year, outbound in July-September (Chart 1 A/B, 2 A/B) and homebound in October-December (2 C/D, 1 C/D).",
+     "page": "PDF 364"
+    }
+   ]
+  },
+  {
+   "key": "ch02_avalites_okelis_muza_rafts",
+   "name": "Raft crossing of the straits: Avalitês to Okêlis and Muza",
+   "route_kind": "trade",
+   "waypoints": [
+    "avalites",
+    "okelis",
+    "muza"
+   ],
+   "legs": [
+    {
+     "from": "avalites",
+     "to": "okelis",
+     "mode": "sea_open",
+     "note": "short crossing of Bab el Mandeb at its narrowest"
+    },
+    {
+     "from": "okelis",
+     "to": "muza",
+     "mode": "sea_coastal",
+     "note": "The text names Okêlis and Muza as alternative destinations on the opposite shore."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh (a minimal amount, but finer than any other)",
+     "aromatics"
+    ],
+    "other": [
+     "a little ivory",
+     "tortoise shell"
+    ]
+   },
+   "carriers": [
+    "Barbaroi of Avalitês"
+   ],
+   "vessels": [
+    "rafts (probably buoyed rafts; Strabo's 'leather boats')",
+    "small craft"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Local African traders ferried exports across the straits on rafts to the Arabian ports.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "At Avalitês, where the crossing from Arabia is shortest, the Barbaroi sometimes ferried aromatics, myrrh, ivory and tortoise shell across to Okêlis and Muza on rafts. Avalitês was on the western edge of the myrrh country, so it handled little myrrh. 'Trogodytic' myrrh was reckoned the best, which is why Arabia imported it despite producing its own.",
+   "evidence": "explicit",
+   "pages": [
+    "§7; PDF 76",
+    "comm. 7:3.13-7:3.20; PDF 153-157"
+   ],
+   "quotes": [
+    {
+     "text": "Exports from here, with the transport across to Okêlis and Muza on the opposite shore at times carried out by the Barbaroi on rafts, are: aromatics; a little ivory; tortoise shell; a minimal amount of myrrh but finer than any other.",
+     "page": "§7; PDF 76"
+    },
+    {
+     "text": "If, as seems likely, the rafts used in the straits were the same as those used along the South Arabian coast, they were buoyed rafts",
+     "page": "PDF 155"
+    },
+    {
+     "text": "The ancients considered “Trogodytic myrrh,” i.e., the myrrh from this area (cf. under 2:1.7-10), the very best (Pliny 12.69, Diosc. 1.64.1); this may explain why Arabia, which produced myrrh of its own (cf. 24:8.9-10), also imported from Somalia.",
+     "page": "PDF 157"
+    }
+   ]
+  },
+  {
+   "key": "ch02_malao_to_arabia",
+   "name": "Malaô aromatics exported to Arabia",
+   "route_kind": "trade",
+   "waypoints": [
+    "malao",
+    "south_arabia"
+   ],
+   "legs": [
+    {
+     "from": "malao",
+     "to": "south_arabia",
+     "mode": "sea_open",
+     "note": "across the Gulf of Aden. The destination port and carriers are not named."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh",
+     "a little 'far-side' incense (frankincense)",
+     "a rather harsh cassia",
+     "duaka",
+     "kankamon (probably African bdellium, 'false myrrh')",
+     "makeir (Indian Holarrhena bark)"
+    ],
+    "other": [
+     "slaves (on rare occasions)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export of Somali aromatics to the Arabian ports, which Casson (by 19th-century analogy) treats as entrepots forwarding goods onward",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Malaô (Berbera) shipped myrrh, some frankincense, a poor cassia, duaka, kankamon and makeir to Arabia. Arabia produced myrrh and frankincense itself but valued the Somali product. Casson argues that the cassia and makeir, and possibly the duaka, were Asian goods passing through Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "§8; PDF 76",
+    "comm. 8:3.30-8:3.32; PDF 161-167"
+   ],
+   "quotes": [
+    {
+     "text": "Exports from this area are: myrrh, a little “far-side” incense; a rather harsh cassia, duaka, kankamon, makeir, which items are exported to Arabia; on rare occasions slaves.",
+     "page": "§8; PDF 76"
+    },
+    {
+     "text": "Perhaps the ‘false myrrh’ from Somalia was superior to the kind from Arabia and hence commanded a market there just as Somalia’s true myrrh did",
+     "page": "PDF 165"
+    }
+   ]
+  },
+  {
+   "key": "ch02_ariake_barygaza_far_side",
+   "name": "Indian staples from Ariakê and Barygaza to the far-side ports",
+   "route_kind": "trade",
+   "waypoints": [
+    "ariake",
+    "barygaza",
+    "far_side_ports"
+   ],
+   "legs": [
+    {
+     "from": "ariake",
+     "to": "barygaza",
+     "mode": "land",
+     "note": "from the inner regions of Ariakê"
+    },
+    {
+     "from": "barygaza",
+     "to": "far_side_ports",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea. Carriers and season are not stated in §14."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "grain",
+     "rice",
+     "ghee",
+     "sesame oil",
+     "cotton cloth (monachê, sagmatogênê)",
+     "girdles",
+     "cane sugar ('cane honey called sakchari')"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Regular ('common') shipments of Indian foodstuffs and cloth that found a market in Africa",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Northwest India regularly shipped grain, rice, ghee, sesame oil, ordinary cotton cloth and cane sugar to the Somali far-side ports. Casson notes that India was still exporting ghee to Africa in the 19th century.",
+   "evidence": "explicit",
+   "pages": [
+    "§14; PDF 77",
+    "comm. 14:5.9-14:5.12; PDF 176-177"
+   ],
+   "quotes": [
+    {
+     "text": "To these “far-side” ports of trade it is also common to ship in from the inner regions of Ariakê and Barygaza goods from those places that find a market: grain; rice; ghee; sesame oil; cotton cloth, the monachê and the sagmatogênê; girdles; cane sugar.",
+     "page": "§14; PDF 77"
+    },
+    {
+     "text": "In his day India exported ghee to Africa (iii 497), just as in the time of the Periplus.",
+     "page": "PDF 177"
+    }
+   ]
+  },
+  {
+   "key": "ch02_asian_cassia_via_india",
+   "name": "Asian cassia via India to Mosyllon and on to Egypt (Casson's reconstruction)",
+   "route_kind": "trade",
+   "waypoints": [
+    "se_asia_south_china",
+    "india",
+    "mosyllon",
+    "bab_el_mandeb",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "se_asia_south_china",
+     "to": "india",
+     "mode": "unknown",
+     "note": "'shipped to India'. The carriers and route are not specified."
+    },
+    {
+     "from": "india",
+     "to": "mosyllon",
+     "mode": "sea_open",
+     "note": "Forwarded in Arabian or Indian ships. Mosyllon was the principal disposal point."
+    },
+    {
+     "from": "mosyllon",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "bought by dealers from Egypt"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cassia (grades gizeir, motô, asyphê)",
+     "cinnamon",
+     "makeir (Holarrhena antidysenterica bark)",
+     "possibly duaka"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arabian or Indian shippers (to Africa)",
+    "dealers from Roman Egypt (from Africa)"
+   ],
+   "vessels": [
+    "Arabian or Indian ships",
+    "'bigger ships' at Mosyllon"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay and transshipment with deliberate secrecy. Arab or Indian owners hid the Asian source, so Egyptian buyers at the far-side ports believed cassia was a local African product.",
+   "period_label": "1st c. A.D.",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "The Periplus treats cassia as a product of the Somali far-side ports, but Casson argues that no laurel tree could grow there. He holds that cassia and cinnamon came from mainland Southeast Asia and southern China to India, and that Arab or Indian shippers forwarded them to Africa, chiefly to Mosyllon. They kept the source secret, and Egyptian dealers who picked up the cassia thought it African. Makeir, sold at Malaô, was likewise an Indian bark bought in Africa.",
+   "evidence": "implied",
+   "pages": [
+    "comm. 8:3.30-13:5.4; PDF 162-163",
+    "comm. 8:3.31b; PDF 165-166",
+    "comm. 12:4.28; PDF 171-172"
+   ],
+   "quotes": [
+    {
+     "text": "For the cinnamon and cassia of the ancient world most likely came from mainland Southeast Asia and southern China. From there they were shipped to India, which forwarded to the West whatever was not needed locally.",
+     "page": "PDF 163"
+    },
+    {
+     "text": "the forwarding was not done in Greek or Roman ships but in Arabian or Indian, whose owners and skippers, in order to maintain their hold on this lucrative trade, made a secret of the source",
+     "page": "PDF 163"
+    },
+    {
+     "text": "For some reason the Arabs or Indians trading in cassia concentrated on Mosyllon as their principal disposal point",
+     "page": "PDF 163"
+    },
+    {
+     "text": "Thus, like cassia (see under 8:3.30-13:5.4), makeir was an Asian product that traders from the West purchased in Africa.",
+     "page": "PDF 166"
+    }
+   ]
+  },
+  {
+   "key": "ch02_spice_port_tabai_refuge",
+   "name": "Storm refuge: Spice Port to Tabai",
+   "route_kind": "navigation",
+   "waypoints": [
+    "spice_port",
+    "cape_guardafui",
+    "tabai"
+   ],
+   "legs": [
+    {
+     "from": "spice_port",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "around the cape"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "tabai",
+     "mode": "sea_coastal",
+     "note": "almost a two-day sail south to the bay of Chori Hordio"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "used when weather signs warned of a storm in the open, north-exposed roadstead",
+   "duration": "almost two days",
+   "method": "Sailing direction based on weather lore: when the water became turbid and changed color, ships left the exposed roadstead for shelter at Tabai.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The Spice Port's open roadstead was exposed to the north. When the water turned turbid and changed color, ships ran to shelter at the big promontory of Tabai. Casson places Tabai at Chori Hordio on Ras Hafun, nearly two days away, and reads the sign as a warning of a storm several days off.",
+   "evidence": "explicit",
+   "pages": [
+    "§12; PDF 77",
+    "comm. 12:4.25-26; PDF 170-171"
+   ],
+   "quotes": [
+    {
+     "text": "A local indication of a coming storm is when the depths become rather turbid and change color; when this happens, all take refuge at the big promontory, a site that offers shelter, called Tabai.",
+     "page": "§12; PDF 77"
+    },
+    {
+     "text": "The fact that Chori Hordio is almost a two-day sail from Cape Guardafui, far beyond what commentators reckoned feasible for a dash to safety, is no objection.",
+     "page": "PDF 171"
+    }
+   ]
+  },
+  {
+   "key": "ch02_opone_rhapta_azania",
+   "name": "Down the Azanian coast: Opônê to Rhapta",
+   "route_kind": "trade",
+   "waypoints": [
+    "opone",
+    "azania_bluffs",
+    "azania_beaches",
+    "sarapion",
+    "nikon",
+    "pyralaoi_islands",
+    "menouthias",
+    "rhapta"
+   ],
+   "legs": [
+    {
+     "from": "opone",
+     "to": "azania_bluffs",
+     "mode": "sea_coastal",
+     "note": "Small and Great Bluffs, six runs due southwest"
+    },
+    {
+     "from": "azania_bluffs",
+     "to": "azania_beaches",
+     "mode": "sea_coastal",
+     "note": "Small and Great Beaches, another six runs. Hafun to Warsheik is just under 600 nautical miles."
+    },
+    {
+     "from": "azania_beaches",
+     "to": "sarapion",
+     "mode": "sea_coastal",
+     "note": "the Sarapiôn run, ending at the first real harbor (Warsheik)"
+    },
+    {
+     "from": "sarapion",
+     "to": "nikon",
+     "mode": "sea_coastal",
+     "note": "the Nikôn run"
+    },
+    {
+     "from": "nikon",
+     "to": "pyralaoi_islands",
+     "mode": "sea_coastal",
+     "note": "Rivers and harbors separated by daily stops and runs, 'seven in all' (counted either including or after Sarapiôn and Nikôn), up to the Pyralaoi Islands and the Canal."
+    },
+    {
+     "from": "pyralaoi_islands",
+     "to": "menouthias",
+     "mode": "sea_coastal",
+     "note": "two night-and-day runs, a little toward the west. The island lies 300 stades off the mainland."
+    },
+    {
+     "from": "menouthias",
+     "to": "rhapta",
+     "mode": "sea_coastal",
+     "note": "two runs (about 1000 stades)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "imports: spears from Muza, axes, knives, small awls, glass stones; wine and grain given 'for the good will of the Barbaroi'",
+     "exports: a great amount of ivory (inferior to Adulis's), rhinoceros horn, tortoise shell (best after the Indian), a little nautilus shell"
+    ]
+   },
+   "carriers": [
+    "vessels from Roman Egypt",
+    "Muza's Arab skippers and agents"
+   ],
+   "vessels": [
+    "Roman-Egyptian merchantmen",
+    "local sewn boats and dugout canoes (Menuthias, Rhapta)"
+   ],
+   "seasonality": "Down the coast with the northeast monsoon, from mid-October or November, with the current also favorable. Ships sailed day and night and arrived at Rhapta in November or December.",
+   "duration": "about 1400 nautical miles from Guardafui; perhaps two weeks plus stops",
+   "method": "Coastal passage counted in 'runs' (about 500 stades each). Trade at Rhapta was under Arab overlordship, and gifts of wine and grain were used to win local goodwill.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "From Opônê, ships ran southwest with the northeast monsoon past the cliffs and beaches of the Somali coast and down the Banadir harbors to the Lamu archipelago. From there they went to Menuthias (Pemba or Zanzibar) and Rhapta, near Dar es Salaam. Rhapta exchanged Muza-made spears, iron tools and glass for ivory, rhinoceros horn and tortoise shell. Casson concludes from the detailed account that ships from Roman Egypt regularly made this passage.",
+   "evidence": "explicit",
+   "pages": [
+    "§15-18; PDF 77-78",
+    "comm. 15:5.17-16:6.13; PDF 177-188",
+    "App. 3; PDF 362-364"
+   ],
+   "quotes": [
+    {
+     "text": "first come what are called the Small and Great Bluffs of Azania . . . , six runs by now due southwest, then the Small and Great Beaches for another six",
+     "page": "§15; PDF 77"
+    },
+    {
+     "text": "The area exports: a great amount of ivory but inferior to that from Adulis; rhinoceros horn; best-quality tortoise shell after the Indian; a little nautilus shell.",
+     "page": "§17; PDF 78"
+    },
+    {
+     "text": "Also, to certain places, wine and grain in considerable quantity, not for trade but as an expenditure for the good will of the Barbaroi.",
+     "page": "§17; PDF 78"
+    },
+    {
+     "text": "The next stage, from Guardafui southward, was not only smooth sailing but quick, with the northeast monsoon at a vessel’s heels (Chart 3 D).",
+     "page": "PDF 363"
+    },
+    {
+     "text": "treats Rhapta as a major port of trade, listing both its imports and exports, makes it clear that vessels from Roman Egypt regularly went this far.",
+     "page": "PDF 364"
+    }
+   ]
+  },
+  {
+   "key": "ch02_rhapta_egypt_return",
+   "name": "Return from Rhapta to Egypt (the two-year cycle)",
+   "route_kind": "trade",
+   "waypoints": [
+    "rhapta",
+    "pyralaoi_islands",
+    "opone",
+    "cape_guardafui",
+    "bab_el_mandeb",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "rhapta",
+     "to": "pyralaoi_islands",
+     "mode": "sea_coastal",
+     "note": "north with the end of the southwest monsoon"
+    },
+    {
+     "from": "pyralaoi_islands",
+     "to": "opone",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "opone",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "reach Guardafui not before October"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Gulf of Aden with the early northeast monsoon. This westward 'dogleg' set the timing of the whole voyage."
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": "Red Sea with the winter southerlies, over thirty days from Guardafui"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "rhinoceros horn",
+     "tortoise shell",
+     "nautilus shell"
+    ]
+   },
+   "carriers": [
+    "vessels from Roman Egypt"
+   ],
+   "vessels": [
+    "square-rigged Roman-Egyptian merchantmen (less flexible than lateen-rigged dhows)"
+   ],
+   "seasonality": "At least eight months' layover at Rhapta. Ships left about August–September to sail north at the end of the southwest monsoon, passed Guardafui in October, and arrived home November–December, a year and a half after departure.",
+   "duration": "about 18 months out and back; two years for a full cycle, including preparing the next July departure",
+   "method": "Monsoon-timed long-haul voyage with a long layover at Rhapta. Ships waited for the right winds rather than risking the variable May winds in the Gulf of Aden.",
+   "period_label": "c. A.D. 40–70",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Casson reconstructs the homeward leg from Rhapta. Because ships had to turn west into the Gulf of Aden at the horn, they had to wait at Rhapta at least eight months and sail north only at the end of the southwest monsoon. That brought them home in November–December, so a full round trip took two years. Ships returning to India or the Persian Gulf had a straight run and could leave in April.",
+   "evidence": "explicit",
+   "pages": [
+    "App. 3; PDF 363-364",
+    "comm. 16:6.4; PDF 188"
+   ],
+   "quotes": [
+    {
+     "text": "Now, once there, a skipper was committed to spending no less than eight months in the area.",
+     "page": "PDF 363"
+    },
+    {
+     "text": "For he had to time his voyage so that he would sail from Rhapta to Guardafui no later than September-October in order to catch the end of the southwest monsoon",
+     "page": "PDF 363"
+    },
+    {
+     "text": "In effect, two years were required for a round trip.",
+     "page": "PDF 363"
+    }
+   ]
+  },
+  {
+   "key": "ch02_muza_rhapta",
+   "name": "Muza merchants' run to Rhapta and the Azanian coast",
+   "route_kind": "trade",
+   "waypoints": [
+    "muza",
+    "bab_el_mandeb",
+    "cape_guardafui",
+    "opone",
+    "pyralaoi_islands",
+    "rhapta"
+   ],
+   "legs": [
+    {
+     "from": "muza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cape_guardafui",
+     "mode": "unknown",
+     "note": "The course is not described. It must pass the horn."
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "opone",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "opone",
+     "to": "pyralaoi_islands",
+     "mode": "sea_coastal",
+     "note": "down the Azanian coast"
+    },
+    {
+     "from": "pyralaoi_islands",
+     "to": "rhapta",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "spears from Muza of local workmanship",
+     "axes",
+     "knives",
+     "small awls",
+     "glass stones",
+     "ivory",
+     "rhinoceros horn",
+     "tortoise shell"
+    ]
+   },
+   "carriers": [
+    "merchants of Muza",
+    "Arab skippers and agents who had married locally and spoke the language"
+   ],
+   "vessels": [
+    "merchant craft from Muza"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Political-commercial monopoly. Rhapta was subject 'by some ancient right' to the South Arabian kingdom through the governor of Mapharitis. Muza's merchants held it by royal grant, collected taxes and ran the trade through resident Arab agents, forming in effect a merchant oligarchy.",
+   "period_label": "1st c. A.D. ('by some ancient right')",
+   "period_start": 1,
+   "period_end": 70,
+   "summary": "The Azanian coast was under South Arabian sovereignty. The merchants of Muza held Rhapta by royal grant, taxed it and sent their own ships, crewed by Arab skippers and agents who had intermarried with the locals and knew the language. Casson notes that Egyptian ships could have left the long Rhapta leg to such Arab craft.",
+   "evidence": "explicit",
+   "pages": [
+    "§16-17; PDF 78",
+    "comm. 16:6.7-9; PDF 188-189",
+    "App. 3; PDF 364"
+   ],
+   "quotes": [
+    {
+     "text": "The merchants of Muza hold it through a grant from the king and collect taxes from it.",
+     "page": "§16; PDF 78"
+    },
+    {
+     "text": "They send out to it merchant craft that they staff mostly with Arab skippers and agents who, through continual intercourse and intermarriage, are familiar with the area and its language.",
+     "page": "§16; PDF 78"
+    },
+    {
+     "text": "the area was under Arabian domination and was governed by a merchant oligarchy from the busy Arabian port of Muza.",
+     "page": "PDF 188"
+    }
+   ]
+  },
+  {
+   "key": "ch02_western_tin_to_avalites",
+   "name": "Western tin via Egypt to Avalitês",
+   "route_kind": "trade",
+   "waypoints": [
+    "iberia_or_brittany",
+    "alexandria",
+    "coptos",
+    "berenike",
+    "avalites"
+   ],
+   "legs": [
+    {
+     "from": "iberia_or_brittany",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "Casson's probable source. The route is not described."
+    },
+    {
+     "from": "alexandria",
+     "to": "coptos",
+     "mode": "river",
+     "note": "implied Nile stage"
+    },
+    {
+     "from": "coptos",
+     "to": "berenike",
+     "mode": "land",
+     "note": "implied desert stage"
+    },
+    {
+     "from": "berenike",
+     "to": "avalites",
+     "mode": "sea_coastal",
+     "note": "'a little tin' among Avalitês' imports"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tin"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Re-export from Roman Egypt of tin imported from the western Mediterranean world",
+   "period_label": "1st c. A.D.",
+   "period_start": 1,
+   "period_end": 70,
+   "summary": "Avalitês imported 'a little tin'. Casson thinks Egypt's own tin deposits were probably not worked in antiquity. He suggests that Roman Egypt imported tin, probably from Spain or Brittany, and re-exported some of it.",
+   "evidence": "implied",
+   "pages": [
+    "§7; PDF 76",
+    "comm. 7:3.18; PDF 155-156"
+   ],
+   "quotes": [
+    {
+     "text": "It seems more likely that Roman Egypt, in common with most of the Mediterranean lands, imported tin, probably from Spain or Brittany",
+     "page": "PDF 156"
+    }
+   ]
+  }
+ ]
+}

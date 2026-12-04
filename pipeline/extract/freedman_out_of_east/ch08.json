@@ -1,0 +1,3350 @@
+{
+ "book_id": "freedman_out_of_east",
+ "chapter": {
+  "number": 8,
+  "label": "Chapter 8",
+  "title": "Finding the Realms of Spices: Portugal and Spain",
+  "pdf_pages": [
+   197,
+   216
+  ],
+  "printed_pages": "PDF 197-216",
+  "summary": "Freedman contrasts Portugal's gradual, Africa-based approach to the spice lands with Spain's sudden westward gamble. The Portuguese spent some seventy years tacking down the African coast, first for gold and slaves (bypassing the trans-Saharan middlemen) and then, after finding malagueta pepper on the Guinea coast (1450s), increasingly for India. Cão, Dias and the Covilhã-Paiva intelligence mission (Aden, Calicut, Goa, Sofala, Cairo, Ethiopia) mixed the search for spices with the search for Prester John. Da Gama's 1497-99 voyage, with its South Atlantic loop, Mozambique, the Malindi pilot and Calicut, opened the all-water route that Castanheda contrasted with the old Red Sea-Alexandria-Venice chain. Cabral (1500-01, via Brazil) brought the 'huge quantity of pepper' that alarmed Venice, and Portuguese force followed: Ceylon (1505), Malacca (1511), Banda (1511), Ternate (1513), with Goa as headquarters of a network from Brazil to Macau. For Spain the chapter covers Clavijo's embassy to Samarkand, Columbus' Toscanelli-inspired route via the Canaries, the imagined Antillia and Cipangu to the Caribbean (where he mistook New World plants for Asian aromatics), and Magellan's westward route to the Spice Islands (1519-22), whose one surviving ship brought back 53,000 pounds of cloves. It also notes misinformed geographies of spice origins: von Harff's spices from 'Little India or Abyssinia' via Sinai, Breydenbach's Indian ships to Sinai, Cabot's Japan-to-Mecca chain, and English searches for northern passages.",
+  "period_label": "1427-1529 (with references to 1324 and the 1550s-1600s)",
+  "period_start": 1404,
+  "period_end": 1529
+ },
+ "places": [
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Base of Portuguese African and Indian voyages; where Dias (1488), Cabral (1501) and Columbus (March 1493) landed on return.",
+   "spices": [
+    "pepper",
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 202",
+    "PDF 205-206",
+    "PDF 213"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "azores",
+   "name": "Azores",
+   "historical_names": [],
+   "modern_location": "Azores, Portugal",
+   "type": "island",
+   "lat": 38.5,
+   "lon": -28.0,
+   "coord_confidence": "region",
+   "role": "Discovered 1427, probably by ships forced far into the Atlantic when tacking; early sugar experiments with slave labour; da Gama stopped there on his return.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 197",
+    "PDF 199",
+    "PDF 206"
+   ],
+   "quote": {
+    "text": "The discovery of the Azores by the Portuguese in 1427 was probably a result of such unavoidable detours into the vastness of the Atlantic",
+    "page": "PDF 197"
+   }
+  },
+  {
+   "key": "guinea",
+   "name": "Guinea (West Africa)",
+   "historical_names": [
+    "Guinea",
+    "Ginyia"
+   ],
+   "modern_location": "West Africa south of the Sahara (representative point)",
+   "type": "region",
+   "lat": 10.0,
+   "lon": -10.0,
+   "coord_confidence": "region",
+   "role": "European name for West Africa south of the Sahara, a land of gold; the Portuguese explored its coast for gold, slaves and later malagueta.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 198-200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "west_african_goldfields",
+   "name": "Gold regions of the Niger, Senegal and Volta",
+   "historical_names": [],
+   "modern_location": "West African goldfields (representative point)",
+   "type": "production_region",
+   "lat": 12.0,
+   "lon": -7.0,
+   "coord_confidence": "region",
+   "role": "Source of much of the gold that reached Europe via trans-Saharan middlemen.",
+   "spices": [],
+   "pages": [
+    "PDF 198-199"
+   ],
+   "quote": {
+    "text": "The regions around the Niger, Senegal, and Volta rivers were the source of much of the gold that reached Europe",
+    "page": "PDF 198"
+   }
+  },
+  {
+   "key": "timbuktu",
+   "name": "Timbuktu ('Tenoch')",
+   "historical_names": [
+    "Tenoch"
+   ],
+   "modern_location": "Timbuktu, Mali",
+   "type": "inland_city",
+   "lat": 16.77,
+   "lon": -3.0,
+   "coord_confidence": "exact",
+   "role": "Capital of 'Ginyia' (Mali) on the Catalan Atlas, seat of the gold-rich Mansa Musa.",
+   "spices": [],
+   "pages": [
+    "PDF 198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "north_africa",
+   "name": "Mediterranean North Africa",
+   "historical_names": [],
+   "modern_location": "Maghreb (representative point)",
+   "type": "region",
+   "lat": 33.0,
+   "lon": -5.0,
+   "coord_confidence": "region",
+   "role": "Destination of trans-Saharan gold carried by middlemen.",
+   "spices": [],
+   "pages": [
+    "PDF 198-199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madeira",
+   "name": "Madeira",
+   "historical_names": [],
+   "modern_location": "Madeira, Portugal",
+   "type": "island",
+   "lat": 32.75,
+   "lon": -16.95,
+   "coord_confidence": "exact",
+   "role": "Site of early sugar cultivation using African slaves.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gambia_river",
+   "name": "Gambia River delta",
+   "historical_names": [
+    "Gambia"
+   ],
+   "modern_location": "Gambia River mouth, The Gambia",
+   "type": "region",
+   "lat": 13.45,
+   "lon": -16.6,
+   "coord_confidence": "exact",
+   "role": "Reached by the Portuguese in 1450; malagueta found shortly after; Behaim claims to have visited Gambia and Golof in 1484.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 199"
+   ],
+   "quote": {
+    "text": "Malagueta was found shortly after the Portuguese reached the delta of the Gambia River in 1450.",
+    "page": "PDF 199"
+   }
+  },
+  {
+   "key": "malagueta_coast",
+   "name": "Malagueta Coast ('Grain Coast')",
+   "historical_names": [
+    "Terra de Malaguet",
+    "grain coast"
+   ],
+   "modern_location": "Coast of Sierra Leone and Liberia",
+   "type": "production_region",
+   "lat": 6.5,
+   "lon": -10.5,
+   "coord_confidence": "region",
+   "role": "Where malagueta pepper (grains of paradise) grew; the first European discovery of a spice's true origin.",
+   "spices": [
+    "grains of paradise (malagueta pepper)"
+   ],
+   "pages": [
+    "PDF 199-200"
+   ],
+   "quote": {
+    "text": "South of this river the shore of what is now Sierra Leone and Liberia came to be called the Malagueta Coast by the Portuguese.",
+    "page": "PDF 199"
+   }
+  },
+  {
+   "key": "gold_coast",
+   "name": "Gold Coast",
+   "historical_names": [],
+   "modern_location": "Coast of Ghana",
+   "type": "region",
+   "lat": 5.1,
+   "lon": -1.3,
+   "coord_confidence": "region",
+   "role": "Visited by Eustache de la Fosse in 1479-80.",
+   "spices": [],
+   "pages": [
+    "PDF 199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tournai",
+   "name": "Tournai",
+   "historical_names": [],
+   "modern_location": "Tournai, Belgium",
+   "type": "inland_city",
+   "lat": 50.61,
+   "lon": 3.39,
+   "coord_confidence": "exact",
+   "role": "Home of the merchant Eustache de la Fosse.",
+   "spices": [],
+   "pages": [
+    "PDF 199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gulf_of_guinea",
+   "name": "Gulf of Guinea",
+   "historical_names": [],
+   "modern_location": "Gulf of Guinea",
+   "type": "region",
+   "lat": 3.0,
+   "lon": 3.0,
+   "coord_confidence": "region",
+   "role": "Explored by the Portuguese 1470-75; disappointingly, Africa continued south after the coast turned east.",
+   "spices": [],
+   "pages": [
+    "PDF 200",
+    "PDF 202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "congo_mouth",
+   "name": "Congo River delta",
+   "historical_names": [],
+   "modern_location": "Mouth of the Congo River (Angola/DR Congo)",
+   "type": "region",
+   "lat": -6.0,
+   "lon": 12.3,
+   "coord_confidence": "exact",
+   "role": "Seen by Diogo Cão in 1483; thought to be a branch of the Nile or Africa's end.",
+   "spices": [],
+   "pages": [
+    "PDF 202"
+   ],
+   "quote": {
+    "text": "The delta of the Congo River was seen by Diogo Cão in 1483, and it was thought that this represented either a branch of the Nile or the end of the African continent.",
+    "page": "PDF 202"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Rounded by Dias (1488), proving the Indian Ocean open; da Gama made landfall seventy miles north of it.",
+   "spices": [],
+   "pages": [
+    "PDF 202",
+    "PDF 205"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [],
+   "modern_location": "Indian subcontinent",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "Source of the spices, drugs and jewels that reached Europe through the Red Sea and Alexandria; long confused with Ethiopia.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 200",
+    "PDF 204"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Pepper coast of Calicut; source of Indian spices sold in East Africa.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 205"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint (added for mapping).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "red_sea",
+   "name": "Red Sea",
+   "historical_names": [],
+   "modern_location": "Red Sea",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Route of Asian spices to Alexandria before the Portuguese; target of the planned Portuguese blockade.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 200",
+    "PDF 202",
+    "PDF 206",
+    "PDF 208"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Terminus of the Red Sea spice route where Venetians bought.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Venice, Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Distributor of spices to Portugal and Europe before 1498; threatened with ruin by the Cape route but survived.",
+   "spices": [
+    "spices",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 200",
+    "PDF 206-207"
+   ],
+   "quote": {
+    "text": "Venice was threatened by simultaneous crises of a full-fledged war with the Turks and",
+    "page": "PDF 206"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Reached by Covilhã and Paiva in 1487-88, from where they split for India and Ethiopia.",
+   "spices": [],
+   "pages": [
+    "PDF 203",
+    "PDF 206"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Great spice port of the Malabar coast, visited by Covilhã, reached by da Gama (18 May 1498) and bombarded by Cabral (1500).",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "cloves",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 203",
+    "PDF 205",
+    "PDF 207-208"
+   ],
+   "quote": {
+    "text": "In my land, there is much cinnamon and much cloves and ginger and pepper and many precious stones. And what I want from your land is gold and silver and coral and scarlet [cloth].",
+    "page": "PDF 205"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Visited by Covilhã; later Portuguese headquarters from which the spice trade was organized.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 203",
+    "PDF 208"
+   ],
+   "quote": {
+    "text": "The Portuguese headquarters overseas was Goa on the west coast of India. From here the spice trade was organized",
+    "page": "PDF 208"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Near Beira, Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Southernmost point of Covilhã's East African reconnaissance.",
+   "spices": [],
+   "pages": [
+    "PDF 203"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Rendezvous of Covilhã and Paiva (1490) and of the royal emissaries; source of the news reaching Venice of the Portuguese in Calicut.",
+   "spices": [],
+   "pages": [
+    "PDF 203",
+    "PDF 206"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ethiopia",
+   "name": "Ethiopia (Abyssinia)",
+   "historical_names": [
+    "Abyssinia",
+    "Little India",
+    "realm of Prester John"
+   ],
+   "modern_location": "Ethiopian highlands",
+   "type": "region",
+   "lat": 11.5,
+   "lon": 39.0,
+   "coord_confidence": "region",
+   "role": "Christian kingdom identified with Prester John, where Covilhã spent his last thirty years; confused with India as a home of spices.",
+   "spices": [
+    "spices (as imagined)"
+   ],
+   "pages": [
+    "PDF 201-205"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sinai",
+   "name": "Sinai Peninsula",
+   "historical_names": [],
+   "modern_location": "Sinai, Egypt",
+   "type": "region",
+   "lat": 29.5,
+   "lon": 33.8,
+   "coord_confidence": "region",
+   "role": "Where, according to German pilgrims, spices arrived from Prester John's land or by ship from India.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 204"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mediterranean",
+   "name": "Mediterranean (eastern)",
+   "historical_names": [],
+   "modern_location": "Eastern Mediterranean (representative point)",
+   "type": "region",
+   "lat": 33.0,
+   "lon": 30.0,
+   "coord_confidence": "region",
+   "role": "Destination of spices in von Harff's account.",
+   "spices": [],
+   "pages": [
+    "PDF 204"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "japan",
+   "name": "Japan (Cipangu)",
+   "historical_names": [
+    "Cipangu",
+    "Cippangu"
+   ],
+   "modern_location": "Japan",
+   "type": "region",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord_confidence": "region",
+   "role": "Golden-roofed island placed by Toscanelli, Martellus and Behaim within reach of Europe; Cabot's supposed source of spices; Columbus' intended landfall.",
+   "spices": [
+    "spices (as imagined)"
+   ],
+   "pages": [
+    "PDF 204",
+    "PDF 212-213"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [],
+   "modern_location": "Mecca, Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "In Cabot's account, where spices from Japan arrived by boat before caravans distributed them.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 204"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "England (London)",
+   "historical_names": [
+    "England"
+   ],
+   "modern_location": "London, England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Starting point (representative) of English searches for northern passages to the Spice Islands.",
+   "spices": [],
+   "pages": [
+    "PDF 204"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arctic_northeast",
+   "name": "Arctic Sea north of Russia",
+   "historical_names": [],
+   "modern_location": "Barents/Kara Sea (representative point)",
+   "type": "region",
+   "lat": 72.0,
+   "lon": 50.0,
+   "coord_confidence": "region",
+   "role": "Route of English attempts in the 1550s to reach the Spice Islands.",
+   "spices": [],
+   "pages": [
+    "PDF 204"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "northwest_canada",
+   "name": "Canada / Hudson (northwest passage)",
+   "historical_names": [],
+   "modern_location": "Hudson Bay region (representative point)",
+   "type": "region",
+   "lat": 60.0,
+   "lon": -80.0,
+   "coord_confidence": "region",
+   "role": "Route sought through Canada or up the Hudson River in the early 17th century.",
+   "spices": [],
+   "pages": [
+    "PDF 204"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Spice Islands (Moluccas)",
+   "historical_names": [
+    "Spice Islands",
+    "east Indies"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Reached by the Portuguese 1511-13; found to lie far east of India; goal of Magellan's voyage; ceded to Portugal at Saragossa (1529).",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 204",
+    "PDF 215-216"
+   ],
+   "quote": {
+    "text": "The problem became more urgent once the Portuguese reached the Spice Islands of the Moluccas in 1511–13.",
+    "page": "PDF 215"
+   }
+  },
+  {
+   "key": "sierra_leone",
+   "name": "Sierra Leone coast",
+   "historical_names": [],
+   "modern_location": "Sierra Leone",
+   "type": "region",
+   "lat": 8.3,
+   "lon": -13.2,
+   "coord_confidence": "region",
+   "role": "Where da Gama turned west and south into the open South Atlantic.",
+   "spices": [],
+   "pages": [
+    "PDF 205"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_atlantic",
+   "name": "South Atlantic (da Gama's loop)",
+   "historical_names": [],
+   "modern_location": "Open South Atlantic (representative point)",
+   "type": "region",
+   "lat": -15.0,
+   "lon": -20.0,
+   "coord_confidence": "region",
+   "role": "Empty ocean crossed by da Gama for several weeks out of sight of land.",
+   "spices": [],
+   "pages": [
+    "PDF 205"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique",
+   "historical_names": [],
+   "modern_location": "Mozambique Island, Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "Prosperous Muslim entrepôt where da Gama found Indian spices for sale.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 205"
+   ],
+   "quote": {
+    "text": "Already in Mozambique he found that spices from India were for sale",
+    "page": "PDF 205"
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [],
+   "modern_location": "Malindi, Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "exact",
+   "role": "Its Muslim sultan gave da Gama a pilot who brought him to India in a month.",
+   "spices": [],
+   "pages": [
+    "PDF 205"
+   ],
+   "quote": {
+    "text": "At Malindi the local Muslim sultan (not the Christian Prester John) furnished him with a pilot who was familiar with the winds and currents",
+    "page": "PDF 205"
+   }
+  },
+  {
+   "key": "east_africa",
+   "name": "East African coast",
+   "historical_names": [],
+   "modern_location": "Swahili coast (representative point)",
+   "type": "region",
+   "lat": -3.0,
+   "lon": 40.0,
+   "coord_confidence": "region",
+   "role": "Reached after da Gama's three-month westward crossing home; visited by Covilhã.",
+   "spices": [],
+   "pages": [
+    "PDF 203",
+    "PDF 205-206"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brazil",
+   "name": "Brazil ('Land of the Holy Cross')",
+   "historical_names": [
+    "Land of the Holy Cross"
+   ],
+   "modern_location": "Brazil",
+   "type": "region",
+   "lat": -16.4,
+   "lon": -39.0,
+   "coord_confidence": "region",
+   "role": "Reached by Cabral in 1500 while tacking; famed for brazilwood, one of the few medieval spices found in the New World.",
+   "spices": [
+    "brazilwood"
+   ],
+   "pages": [
+    "PDF 197",
+    "PDF 207",
+    "PDF 214"
+   ],
+   "quote": {
+    "text": "It quickly became known for its plentiful supply of brazil wood, a particularly useful dyestuff and one of the few medieval spices actually found in the New World",
+    "page": "PDF 207"
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Ceylon"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Source of the best cinnamon, reached by the Portuguese in 1505.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 208"
+   ],
+   "quote": {
+    "text": "they reached Ceylon, the source of the best cinnamon, in 1505.",
+    "page": "PDF 208"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Conquered by the Portuguese in 1511 to control the strait through which all Indonesian spices passed.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 208"
+   ],
+   "quote": {
+    "text": "whoever holds Malacca has his hand on the throat of Venice",
+    "page": "PDF 208"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.3,
+   "coord_confidence": "exact",
+   "role": "The narrow route between Sumatra and Malaya through which all Indonesian spices had to pass.",
+   "spices": [],
+   "pages": [
+    "PDF 208"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda",
+   "historical_names": [],
+   "modern_location": "Banda Islands, Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "The nutmeg island, reached by Portuguese ships in 1511.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 208"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ternate",
+   "name": "Ternate",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.79,
+   "lon": 127.37,
+   "coord_confidence": "exact",
+   "role": "The clove island, reached by Portuguese ships in 1513.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 208"
+   ],
+   "quote": {
+    "text": "The Portuguese sent ships to the nutmeg island of Banda that same year, 1511, and to the clove island of Ternate in 1513.",
+    "page": "PDF 208"
+   }
+  },
+  {
+   "key": "macau",
+   "name": "Macau",
+   "historical_names": [],
+   "modern_location": "Macau, China",
+   "type": "port",
+   "lat": 22.19,
+   "lon": 113.54,
+   "coord_confidence": "exact",
+   "role": "Eastern end of the Portuguese chain of trading stations.",
+   "spices": [],
+   "pages": [
+    "PDF 208-209"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "castile",
+   "name": "Castile",
+   "historical_names": [],
+   "modern_location": "Castile, Spain (representative point)",
+   "type": "region",
+   "lat": 40.4,
+   "lon": -3.7,
+   "coord_confidence": "region",
+   "role": "Sent Clavijo's embassy to Tamerlane (1403-04).",
+   "spices": [],
+   "pages": [
+    "PDF 209"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "samarkand",
+   "name": "Samarkand",
+   "historical_names": [],
+   "modern_location": "Samarkand, Uzbekistan",
+   "type": "inland_city",
+   "lat": 39.65,
+   "lon": 66.96,
+   "coord_confidence": "exact",
+   "role": "Tamerlane's court, where Clavijo met envoys from China in 1404.",
+   "spices": [],
+   "pages": [
+    "PDF 209"
+   ],
+   "quote": {
+    "text": "Ruy González de Clavijo, reached the court of Tamerlane in Samarkand in 1404 where he met envoys from China.",
+    "page": "PDF 209"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China (Cathay)",
+   "historical_names": [
+    "Cathay"
+   ],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 34.0,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Ming China, whose envoys were at Samarkand; Toscanelli's richest land in the world, with spices; Columbus' goal.",
+   "spices": [
+    "spices",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 209",
+    "PDF 212-213"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gomera",
+   "name": "La Gomera",
+   "historical_names": [
+    "Gomera"
+   ],
+   "modern_location": "La Gomera, Canary Islands, Spain",
+   "type": "island",
+   "lat": 28.1,
+   "lon": -17.11,
+   "coord_confidence": "exact",
+   "role": "Columbus' last stop before setting out for the Indies in 1492.",
+   "spices": [],
+   "pages": [
+    "PDF 211"
+   ],
+   "quote": {
+    "text": "He put in at Gomera in the Canary Islands before setting out for the Indies.",
+    "page": "PDF 211"
+   }
+  },
+  {
+   "key": "antillia",
+   "name": "Antillia (legendary island)",
+   "historical_names": [
+    "Antilia"
+   ],
+   "modern_location": "Imaginary mid-Atlantic island (point placed midway between the Canaries and the Caribbean for mapping)",
+   "type": "island",
+   "lat": 28.0,
+   "lon": -45.0,
+   "coord_confidence": "region",
+   "role": "Legendary refuge of Iberian Christians; Toscanelli's way station on the short route to Cipangu; source of the name 'Antilles'.",
+   "spices": [],
+   "pages": [
+    "PDF 211-213"
+   ],
+   "quote": {
+    "text": "This was not Asia but rather \"Antillia,\" an island lost in the mid-Atlantic",
+    "page": "PDF 211"
+   }
+  },
+  {
+   "key": "hangzhou",
+   "name": "Quinsay",
+   "historical_names": [
+    "Quinsay"
+   ],
+   "modern_location": "Hangzhou, China",
+   "type": "inland_city",
+   "lat": 30.27,
+   "lon": 120.15,
+   "coord_confidence": "exact",
+   "role": "Gigantic city an easy trip from Cipangu in Toscanelli's letter.",
+   "spices": [],
+   "pages": [
+    "PDF 212"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bahamas",
+   "name": "Bahamas",
+   "historical_names": [],
+   "modern_location": "Bahamas",
+   "type": "island",
+   "lat": 24.0,
+   "lon": -74.5,
+   "coord_confidence": "region",
+   "role": "Tiny islands Columbus negotiated before reaching Cuba.",
+   "spices": [],
+   "pages": [
+    "PDF 213"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cuba",
+   "name": "Cuba",
+   "historical_names": [],
+   "modern_location": "Cuba",
+   "type": "island",
+   "lat": 21.5,
+   "lon": -79.0,
+   "coord_confidence": "region",
+   "role": "Columbus first thought it was Cipangu, later Cathay.",
+   "spices": [],
+   "pages": [
+    "PDF 213"
+   ],
+   "quote": {
+    "text": "When he first reached Cuba, after negotiating the tiny islands of the Bahamas, he was convinced he had indeed arrived in Cipangu, although he later decided it was Cathay and Hispaniola was Cipangu.",
+    "page": "PDF 213"
+   }
+  },
+  {
+   "key": "hispaniola",
+   "name": "Hispaniola (Haiti)",
+   "historical_names": [
+    "Haiti"
+   ],
+   "modern_location": "Hispaniola",
+   "type": "island",
+   "lat": 19.0,
+   "lon": -71.0,
+   "coord_confidence": "region",
+   "role": "Columbus believed it rich in cinnamon, ginger, musk, rhubarb and mastic, and thought it Cipangu.",
+   "spices": [
+    "cinnamon (imagined)",
+    "ginger (imagined)",
+    "rhubarb (imagined)",
+    "mastic (imagined)",
+    "aloe wood (imagined)"
+   ],
+   "pages": [
+    "PDF 213"
+   ],
+   "quote": {
+    "text": "he was sure that it contained substantial quantities of cinnamon, ginger, musk, and rhubarb.",
+    "page": "PDF 213"
+   }
+  },
+  {
+   "key": "barcelona",
+   "name": "Barcelona",
+   "historical_names": [],
+   "modern_location": "Barcelona, Spain",
+   "type": "port",
+   "lat": 41.38,
+   "lon": 2.17,
+   "coord_confidence": "exact",
+   "role": "Where Columbus reported to Ferdinand and Isabella in 1493.",
+   "spices": [],
+   "pages": [
+    "PDF 213"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_verde_islands",
+   "name": "Cape Verde Islands",
+   "historical_names": [],
+   "modern_location": "Cabo Verde",
+   "type": "island",
+   "lat": 15.1,
+   "lon": -23.6,
+   "coord_confidence": "region",
+   "role": "Reference point of the Tordesillas line (1494): 300, later 1,000, miles west of the islands.",
+   "spices": [],
+   "pages": [
+    "PDF 214"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Spain (Seville)",
+   "historical_names": [
+    "Spain"
+   ],
+   "modern_location": "Seville, Spain (placeholder; the book names only Spain)",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "region",
+   "role": "Placeholder for the Spanish base of Magellan's expedition.",
+   "spices": [],
+   "pages": [
+    "PDF 215-216"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_magellan",
+   "name": "Southern end of South America",
+   "historical_names": [],
+   "modern_location": "Strait of Magellan, Chile",
+   "type": "strait",
+   "lat": -53.5,
+   "lon": -70.5,
+   "coord_confidence": "exact",
+   "role": "Magellan's fleet went around the southern end of South America.",
+   "spices": [],
+   "pages": [
+    "PDF 216"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bering_strait",
+   "name": "Bering Strait",
+   "historical_names": [],
+   "modern_location": "Between Chukotka (Russia) and Alaska (USA)",
+   "type": "strait",
+   "lat": 65.75,
+   "lon": -168.9,
+   "coord_confidence": "exact",
+   "role": "Waypoint added for mapping the hoped-for Northeast Passage to the Indies; not named in the text.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch08_portuguese_atlantic_tacking",
+   "name": "Portuguese tacking between Portugal and Africa, far out into the Atlantic",
+   "route_kind": "navigation",
+   "waypoints": [
+    "lisbon",
+    "azores",
+    "guinea"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "azores",
+     "mode": "sea_open",
+     "note": "Detours into the open Atlantic; the Azores found in 1427 probably as a by-product."
+    },
+    {
+     "from": "azores",
+     "to": "guinea",
+     "mode": "sea_open",
+     "note": "Zigzag course out of sight of land."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "Prevailing winds and currents made sailing directly north or south between Portugal and Africa impossible most of the time.",
+   "duration": "",
+   "method": "Elaborate tacking far from the coast.",
+   "period_label": "c. 1420-1500",
+   "period_start": 1420,
+   "period_end": 1500,
+   "summary": "Over about seventy years the Portuguese learned to sail the Atlantic between Portugal and Africa, where adverse winds and currents forced elaborate tacking far out of sight of land, unlike Mediterranean coasting. The Azores (1427) and Brazil (1500) were found as by-products of such detours. The order of waypoints is illustrative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 197"
+   ],
+   "quotes": [
+    {
+     "text": "the prevailing winds and currents made it impossible most of the time to sail directly south or north between Portugal and Africa, so elaborate tacking (sailing in a zigzag course) was usually necessary.",
+     "page": "PDF 197"
+    }
+   ]
+  },
+  {
+   "key": "ch08_trans_saharan_gold",
+   "name": "Trans-Saharan gold through middlemen to North Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "west_african_goldfields",
+    "timbuktu",
+    "north_africa"
+   ],
+   "legs": [
+    {
+     "from": "west_african_goldfields",
+     "to": "timbuktu",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "timbuktu",
+     "to": "north_africa",
+     "mode": "land",
+     "note": "Across the Sahara."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Saharan middlemen"
+   ],
+   "vessels": [
+    "caravans"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland relay by middlemen, which the Portuguese sought to bypass by sea.",
+   "period_label": "15th c. (with 1324 reference)",
+   "period_start": 1324,
+   "period_end": 1460,
+   "summary": "Gold from the Niger, Senegal and Volta regions was brought across the Sahara into North Africa by middlemen. The early Portuguese voyages sought to get around them, which Freedman calls an anticipation of the later effort to deal directly with the spice merchants of India. Mansa Musa's lavish 1324 pilgrimage had advertised Mali's gold. Timbuktu is the Catalan Atlas capital of 'Ginyia'.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 198-199"
+   ],
+   "quotes": [
+    {
+     "text": "The search for gold was, in effect, another attempt to get around the middlemen who brought it across the Sahara into North Africa, an anticipation of what would later be the project to connect directly with the spice merchants of India.",
+     "page": "PDF 199"
+    }
+   ]
+  },
+  {
+   "key": "ch08_slaves_sugar_islands",
+   "name": "African slaves to the sugar islands of Madeira and the Azores",
+   "route_kind": "trade",
+   "waypoints": [
+    "guinea",
+    "madeira",
+    "azores"
+   ],
+   "legs": [
+    {
+     "from": "guinea",
+     "to": "madeira",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "madeira",
+     "to": "azores",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "sugar"
+    ],
+    "other": [
+     "enslaved Africans"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slave trade supplying sugar cultivation.",
+   "period_label": "15th c.",
+   "period_start": 1440,
+   "period_end": 1500,
+   "summary": "Portuguese African voyages were first driven by gold and slaves. Slaves were especially useful for the first experiments with sugar in Madeira and the Azores, foreshadowing the West Indian sugar economy.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 199"
+   ],
+   "quotes": [
+    {
+     "text": "Slaves were particularly useful for the first experiments with cultivating sugar in Madeira and the Azores, a sign of things to come in the following centuries when the West Indies became the center of a world sugar trade.",
+     "page": "PDF 199"
+    }
+   ]
+  },
+  {
+   "key": "ch08_malagueta_to_portugal",
+   "name": "Malagueta pepper (grains of paradise) from the Guinea coast to Portugal",
+   "route_kind": "trade",
+   "waypoints": [
+    "malagueta_coast",
+    "gambia_river",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "malagueta_coast",
+     "to": "gambia_river",
+     "mode": "sea_coastal",
+     "note": "Malagueta coast south of the Gambia."
+    },
+    {
+     "from": "gambia_river",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Return via the Atlantic."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "grains of paradise (malagueta pepper)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct acquisition at source by Portuguese expeditions.",
+   "period_label": "From c. 1450",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Shortly after the Portuguese reached the Gambia delta in 1450 they found malagueta pepper (grains of paradise), and the coast of Sierra Leone and Liberia became the Malagueta Coast. It was the first European discovery of a spice's real origin, proving that some spices came from outside India, and it encouraged the idea of Africa as a way station to Asia. The spice itself was losing fashion and was not very profitable.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 199-200"
+   ],
+   "quotes": [
+    {
+     "text": "Unexpectedly, one of the first by-products of African voyages was neither gold nor slaves but a spice, the sharp reddish malagueta pepper, also known as grains of paradise.",
+     "page": "PDF 199"
+    },
+    {
+     "text": "This discovery was the first European accomplishment in the effort to find where spices actually came from.",
+     "page": "PDF 200"
+    }
+   ]
+  },
+  {
+   "key": "ch08_grains_of_paradise_imagined_india",
+   "name": "Imagined Indian origin of grains of paradise (before 1450)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "red_sea",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "red_sea",
+     "mode": "sea_open",
+     "note": "Imagined: the true source was West Africa."
+    },
+    {
+     "from": "red_sea",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "grains of paradise"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Late 13th-mid 15th c. (belief)",
+   "period_start": 1275,
+   "period_end": 1450,
+   "summary": "Imagined geography: before the Portuguese found the Malagueta Coast, Europeans assumed that grains of paradise, like almost all other spices, came from a vaguely defined India. The waypoints after India are the conventional route of Indian spices (PDF 200), added for mapping.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 199-200"
+   ],
+   "quotes": [
+    {
+     "text": "Grains of paradise had been highly regarded for flavoring and for medicine since the late thirteenth century, but the source was assumed to be the",
+     "page": "PDF 199"
+    }
+   ]
+  },
+  {
+   "key": "ch08_de_la_fosse_1479",
+   "name": "Eustache de la Fosse's voyage to the Gold and Malagueta Coasts (1479-80)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "tournai",
+    "malagueta_coast",
+    "gold_coast"
+   ],
+   "legs": [
+    {
+     "from": "tournai",
+     "to": "malagueta_coast",
+     "mode": "unknown",
+     "note": "The text gives his home town only; departure port not named."
+    },
+    {
+     "from": "malagueta_coast",
+     "to": "gold_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "grains of paradise"
+    ],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Eustache de la Fosse (merchant of Tournai)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "1479-80",
+   "method": "Private merchant voyage.",
+   "period_label": "1479-1480",
+   "period_start": 1479,
+   "period_end": 1480,
+   "summary": "Eustache de la Fosse, a merchant from Tournai, travelled to the Gold Coast and the Malagueta Coast in 1479-80 and wrote a description, evidence that the source of malagueta was well known outside Portugal.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 199"
+   ],
+   "quotes": [
+    {
+     "text": "In 1479–80, Eustache de la Fosse, a merchant from Tournai (now in Belgium), traveled to the so-called Gold Coast and the Malagueta Coast and wrote a description of his voyage.",
+     "page": "PDF 199"
+    }
+   ]
+  },
+  {
+   "key": "ch08_behaim_1484_gambia",
+   "name": "Behaim's claimed voyage with the Portuguese to Gambia and Golof (1484)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "gambia_river"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "gambia_river",
+     "mode": "sea_open",
+     "note": "To 'the kingdoms of Gambia and Golof where grains of paradise grow'."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "grains of paradise"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese, with Martin Behaim (by his own claim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory/commercial voyage.",
+   "period_label": "1484",
+   "period_start": 1484,
+   "period_end": 1484,
+   "summary": "On his 1492 globe Martin Behaim claimed to have sailed with a Portuguese voyage in 1484 to Gambia and Golof, where grains of paradise grow, and marked a 'land of malagueta' in West Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 199"
+   ],
+   "quotes": [
+    {
+     "text": "Martin Behaim states that he accompanied a Portuguese voyage in 1484 that went to the kingdoms of Gambia and Golof where grains of paradise grow",
+     "page": "PDF 199"
+    }
+   ]
+  },
+  {
+   "key": "ch08_red_sea_alexandria_venice_castanheda",
+   "name": "Pre-1498 chain: Asian spices via the Red Sea and Alexandria, distributed by Venetians to Portugal and Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "bab_el_mandeb",
+    "red_sea",
+    "alexandria",
+    "venice",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "red_sea",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "To Alexandria (via Egypt)."
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Venetian carriage."
+    },
+    {
+     "from": "venice",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Venetians supplied Portugal and the rest of Europe."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices",
+     "drugs"
+    ],
+    "other": [
+     "jewels"
+    ]
+   },
+   "carriers": [
+    "Venetians",
+    "Egyptian (Mamluk) intermediaries"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay through Egyptian and Venetian middlemen, with Ottoman and Venetian transport and tax costs.",
+   "period_label": "15th c. (to 1498)",
+   "period_start": 1400,
+   "period_end": 1498,
+   "summary": "The chronicler Castanheda (1551) wrote that before the Portuguese 'discovered' India most of Asia's spices, drugs and jewels came through the Red Sea to Alexandria and were brought to Portugal and the rest of Europe by the Venetians. João II pushed the African project to get around this Egyptian and Venetian control. After 1498 Venice's 'principal source of profit, the spice trade with Egypt' began to dry up, though Venice was never driven out of the spice business.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 200",
+    "PDF 206-207"
+   ],
+   "quotes": [
+    {
+     "text": "before the Portuguese \"discovered\" India, the greater part of the spices, drugs, and jewels of Asia came via the Red Sea to Alexandria and were brought to Portugal and the rest of Europe by the Venetians.",
+     "page": "PDF 200"
+    }
+   ]
+  },
+  {
+   "key": "ch08_gulf_of_guinea_1470s",
+   "name": "Portuguese exploration of the Gulf of Guinea (1470-75)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "guinea",
+    "gulf_of_guinea"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "guinea",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guinea",
+     "to": "gulf_of_guinea",
+     "mode": "sea_coastal",
+     "note": "Africa turned east, then south again; the equator passed by 1475."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyages.",
+   "period_label": "1470-1475",
+   "period_start": 1470,
+   "period_end": 1475,
+   "summary": "The Portuguese explored the Gulf of Guinea between 1470 and 1475 and passed the equator. They found that the coast turned east but Africa then extended farther south, so the gulf did not lead easily to the seas of India as they had hoped. From then on a direct sea route to India drove their plans.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 200",
+    "PDF 202"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese continued their push to the south, exploring the Gulf of Guinea between 1470 and 1475 and finding that Africa extended farther south after the coastline turned to the east",
+     "page": "PDF 202"
+    }
+   ]
+  },
+  {
+   "key": "ch08_cao_congo_1483",
+   "name": "Diogo Cão's voyage to the Congo delta (1483)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "congo_mouth"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "congo_mouth",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese (Diogo Cão)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyage.",
+   "period_label": "1483",
+   "period_start": 1483,
+   "period_end": 1483,
+   "summary": "Diogo Cão saw the Congo delta in 1483. The Portuguese took it to be a branch of the Nile or the end of Africa, and still hoped African rivers might lead east to Prester John.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 202"
+   ],
+   "quotes": [
+    {
+     "text": "The delta of the Congo River was seen by Diogo Cão in 1483, and it was thought that this represented either a branch of the Nile or the end of the African continent.",
+     "page": "PDF 202"
+    }
+   ]
+  },
+  {
+   "key": "ch08_dias_cape_1487_88",
+   "name": "Bartolomeu Dias rounds the Cape of Good Hope (1487-88)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Left Portugal 1487."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Returned 1488 with secret information; did not continue up the east coast."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese (Bartolomeu Dias)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "1487-88",
+   "method": "Exploratory voyage.",
+   "period_label": "1487-1488",
+   "period_start": 1487,
+   "period_end": 1488,
+   "summary": "Dias left Portugal in 1487, rounded the Cape of Good Hope well south of the Congo, and returned to Lisbon in 1488 without going on toward India. Ptolemy was proved wrong: the Indian Ocean was open.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 202-203"
+   ],
+   "quotes": [
+    {
+     "text": "Five years later, Bartomeu Dias returned to Lisbon having finally found the way around Africa considerably to the south of the Congo.",
+     "page": "PDF 202"
+    },
+    {
+     "text": "Even so, Ptolemy had been proved wrong: the Indian Ocean was open.",
+     "page": "PDF 202"
+    }
+   ]
+  },
+  {
+   "key": "ch08_covilha_mission",
+   "name": "Pêro da Covilhã's reconnaissance: Aden, Calicut, Goa, Sofala, Cairo, Ethiopia (1487-94)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "aden",
+    "calicut",
+    "goa",
+    "sofala",
+    "cairo",
+    "ethiopia"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "aden",
+     "mode": "unknown",
+     "note": "Sent 'to the Red Sea regions' via the known traditional routes, with Afonso de Paiva."
+    },
+    {
+     "from": "aden",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Sailed for India from Aden."
+    },
+    {
+     "from": "calicut",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": "Order of Indian visits as listed in the text."
+    },
+    {
+     "from": "goa",
+     "to": "sofala",
+     "mode": "sea_open",
+     "note": "Down the East African coast as far as Sofala."
+    },
+    {
+     "from": "sofala",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "Rendezvous in Cairo, 1490."
+    },
+    {
+     "from": "cairo",
+     "to": "ethiopia",
+     "mode": "unknown",
+     "note": "Arrived in Ethiopia probably 1494; never returned."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese agent (Pêro da Covilhã)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "1487-c.1494 (then about thirty years in Ethiopia)",
+   "method": "Intelligence mission by traditional routes.",
+   "period_label": "1487-1494",
+   "period_start": 1487,
+   "period_end": 1494,
+   "summary": "In 1487 João II sent Pêro da Covilhã and Afonso de Paiva to learn about Prester John and 'where cinnamon is found along with other spices'. From Aden Covilhã sailed to India, visited Calicut and Goa and the East African coast as far as Sofala, met royal emissaries in Cairo in 1490, and reached Ethiopia around 1494, where he stayed for life. Da Gama's knowledge of Calicut suggests some of his findings reached Lisbon.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 202-204"
+   ],
+   "quotes": [
+    {
+     "text": "their mission was \"to go discover and learn about Prester John and where cinnamon is found along with other spices that are come from those regions to Venice by way of the lands of the Moors.\"",
+     "page": "PDF 203"
+    },
+    {
+     "text": "Covilhã visited Calicut, Goa, and the East African coast, where he ventured as far south as Sofala in what is now Mozambique.",
+     "page": "PDF 203"
+    }
+   ]
+  },
+  {
+   "key": "ch08_paiva_ethiopia",
+   "name": "Afonso de Paiva's voyage from Aden toward Ethiopia (1488)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "aden",
+    "ethiopia"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "ethiopia",
+     "mode": "sea_coastal",
+     "note": "By boat south; he died before the Cairo rendezvous."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese agent (Afonso de Paiva)"
+   ],
+   "vessels": [
+    "boat"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Intelligence mission.",
+   "period_label": "1487-1490",
+   "period_start": 1487,
+   "period_end": 1490,
+   "summary": "From Aden, Paiva set out by boat for Ethiopia to look for Prester John while Covilhã went to India. He died before the planned meeting in Cairo; where is unclear.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 203"
+   ],
+   "quotes": [
+    {
+     "text": "Covilhã sailed for India while Paiva set out by boat south for Ethiopia.",
+     "page": "PDF 203"
+    }
+   ]
+  },
+  {
+   "key": "ch08_emissaries_lisbon_cairo",
+   "name": "Abraham of Beja and Joseph of Lamego: emissaries Lisbon-Cairo-Lisbon",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cairo",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "Sent by the royal court to meet Covilhã."
+    },
+    {
+     "from": "cairo",
+     "to": "lisbon",
+     "mode": "unknown",
+     "note": "Returned to report, perhaps with Covilhã's information on India."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese Jewish emissaries (Abraham of Beja, Joseph of Lamego)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Courier mission carrying intelligence.",
+   "period_label": "c. 1490",
+   "period_start": 1490,
+   "period_end": 1491,
+   "summary": "Two Portuguese Jews, Abraham of Beja and Joseph of Lamego, were sent to meet Covilhã in Cairo and told him to complete the Ethiopian journey. They returned to the king, perhaps carrying what he had learned about India. Freedman suggests this is why da Gama knew Calicut was a major spice port.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 203"
+   ],
+   "quotes": [
+    {
+     "text": "The emissaries went back to report to the king of Portugal, perhaps bearing information about India and Africa discovered by Covilhã.",
+     "page": "PDF 203"
+    }
+   ]
+  },
+  {
+   "key": "ch08_von_harff_prester_john_sinai",
+   "name": "Von Harff's imagined route: spices from 'Little India or Abyssinia' via Sinai",
+   "route_kind": "trade",
+   "waypoints": [
+    "ethiopia",
+    "sinai",
+    "mediterranean"
+   ],
+   "legs": [
+    {
+     "from": "ethiopia",
+     "to": "sinai",
+     "mode": "unknown",
+     "note": "Imagined."
+    },
+    {
+     "from": "sinai",
+     "to": "mediterranean",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Late 15th c. (belief)",
+   "period_start": 1496,
+   "period_end": 1499,
+   "summary": "Imagined or misinformed: the German pilgrim Arnold von Harff claimed spices reached the Mediterranean via the Sinai from the land of Prester John, 'Little India or Abyssinia'. Freedman cites it to show how Ethiopia, Prester John and India were still confused as the home of spices.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 204"
+   ],
+   "quotes": [
+    {
+     "text": "claimed in his account of his travels that spices came to the Mediterranean via the Sinai Peninsula from the land of Prester John, a country known as \"Little India or Abyssinia.\"",
+     "page": "PDF 204"
+    }
+   ]
+  },
+  {
+   "key": "ch08_breydenbach_india_sinai",
+   "name": "Breydenbach: spices arriving in Sinai on ships from India (1486)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "bab_el_mandeb",
+    "red_sea",
+    "sinai"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "red_sea",
+     "to": "sinai",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "'Indians' (whom he identified with Ethiopians)"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1486 (report)",
+   "period_start": 1486,
+   "period_end": 1486,
+   "summary": "The pilgrim Bernard von Breydenbach wrote in 1486 that spices arrived in Sinai on ships from India, but he believed the Indians were the same as the Ethiopians, converted by St. Thomas. The route is roughly realistic; the ethnography is confused.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 204"
+   ],
+   "quotes": [
+    {
+     "text": "Another German pilgrim named Bernard von Breydenbach wrote in 1486 that spices arrived in Sinai on ships from India, but he believed that the Indians were the same as the Ethiopians",
+     "page": "PDF 204"
+    }
+   ]
+  },
+  {
+   "key": "ch08_cabot_japan_mecca",
+   "name": "Cabot's imagined chain: spices from Japan by boat to Mecca, then by caravan",
+   "route_kind": "trade",
+   "waypoints": [
+    "japan",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "japan",
+     "to": "mecca",
+     "mode": "sea_open",
+     "note": "Imagined; onward distribution by caravans."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "boats",
+    "caravans"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sea carriage then caravan distribution (as imagined).",
+   "period_label": "c. 1500 (report)",
+   "period_start": 1497,
+   "period_end": 1500,
+   "summary": "Misinformed: around 1500 the Milanese ambassador in England reported John Cabot as saying spices came from Japan, were brought by boat to Mecca, and were then distributed by caravans. Freedman cites it as a sample of the confusion about spice origins at the time of the discoveries.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 204"
+   ],
+   "quotes": [
+    {
+     "text": "John Cabot (an Italian explorer in service to the English) told him that spices came from Japan and were brought to Mecca by boat and then distributed by caravans.",
+     "page": "PDF 204"
+    }
+   ]
+  },
+  {
+   "key": "ch08_english_northeast_passage",
+   "name": "English search for an Arctic sea route to the Spice Islands north of Russia (1550s)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "london",
+    "arctic_northeast",
+    "bering_strait",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "arctic_northeast",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "arctic_northeast",
+     "to": "bering_strait",
+     "mode": "sea_open",
+     "note": "Hoped-for passage along the Siberian coast (never achieved); drawn schematically. Waypoint added for mapping."
+    },
+    {
+     "from": "bering_strait",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "Intended onward course south through the Pacific; waypoint added for mapping."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (sought)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyages.",
+   "period_label": "1550s",
+   "period_start": 1550,
+   "period_end": 1560,
+   "summary": "In the 1550s the English sought a water route to the Spice Islands through the Arctic Sea north of Russia. Freedman cites it as evidence of persistent misinformation about spice geography. The route was never achieved, and the end-point shown is the goal.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 204"
+   ],
+   "quotes": [
+    {
+     "text": "In the 1550s, the British were looking for a water route to the Spice Islands via the Arctic Sea, north of Russia",
+     "page": "PDF 204"
+    }
+   ]
+  },
+  {
+   "key": "ch08_english_northwest_passage",
+   "name": "English search for a northwest passage through Canada or up the Hudson (early 17th c.)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "london",
+    "northwest_canada",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "northwest_canada",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "northwest_canada",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "Never achieved."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (sought)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyages.",
+   "period_label": "Early 17th c.",
+   "period_start": 1600,
+   "period_end": 1630,
+   "summary": "The English were still looking for a northwest passage through Canada or up the Hudson River in the early seventeenth century, in the hope of reaching the Spice Islands. The route was never achieved, and the end-point shown is the goal.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 204"
+   ],
+   "quotes": [
+    {
+     "text": "and still searching for a northwest passage through Canada or up the Hudson River throughout the early seventeenth century.",
+     "page": "PDF 204"
+    }
+   ]
+  },
+  {
+   "key": "ch08_dagama_outbound_1497_98",
+   "name": "Da Gama's outbound voyage: Lisbon, South Atlantic loop, Mozambique, Malindi, Calicut (1497-98)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "sierra_leone",
+    "south_atlantic",
+    "cape_of_good_hope",
+    "mozambique_island",
+    "malindi",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "sierra_leone",
+     "mode": "sea_coastal",
+     "note": "Left July 1497 with four ships and 170 sailors."
+    },
+    {
+     "from": "sierra_leone",
+     "to": "south_atlantic",
+     "mode": "sea_open",
+     "note": "Sailed west and south for several weeks into the empty South Atlantic."
+    },
+    {
+     "from": "south_atlantic",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Turned east to sight Africa seventy miles north of the Cape."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "Up the eastern side of Africa: prosperous Muslim entrepôts."
+    },
+    {
+     "from": "mozambique_island",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": "Indian spices on sale at Mozambique; trade goods scorned."
+    },
+    {
+     "from": "malindi",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Malindi pilot: crossing to India in a month; arrived 18 May 1498 just north of Calicut."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "beads, cloth and honey (rejected trade goods)"
+    ]
+   },
+   "carriers": [
+    "Portuguese (Vasco da Gama)",
+    "Malindi pilot"
+   ],
+   "vessels": [
+    "four ships"
+   ],
+   "seasonality": "Arrived at Calicut during the monsoon (inauspicious).",
+   "duration": "July 1497-May 1498; Malindi-India crossing about a month",
+   "method": "Exploratory voyage with Muslim pilotage across the Arabian Sea.",
+   "period_label": "1497-1498",
+   "period_start": 1497,
+   "period_end": 1498,
+   "summary": "Da Gama left Lisbon in July 1497. Near Sierra Leone he swung west and south into the open South Atlantic for weeks, made land seventy miles north of the Cape, and worked up East Africa, where he found prosperous Muslim ports already selling Indian spices. A pilot from the sultan of Malindi took him across to India in a month, and he arrived just north of Calicut on 18 May 1498. The ruler of Calicut supplied enough pepper to make the voyage economically credible.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 205"
+   ],
+   "quotes": [
+    {
+     "text": "In July of 1497, da Gama left Lisbon with four ships and 170 sailors.",
+     "page": "PDF 205"
+    },
+    {
+     "text": "Upon reaching the vicinity of Sierra Leone, he sailed west and south for several weeks, away from the coast into the empty South Atlantic.",
+     "page": "PDF 205"
+    },
+    {
+     "text": "On May 18, 1498, da Gama arrived just north of the city of Calicut, one of the great spice ports of the Malabar coast",
+     "page": "PDF 205"
+    }
+   ]
+  },
+  {
+   "key": "ch08_dagama_return_1498_99",
+   "name": "Da Gama's return voyage: Calicut to East Africa, the Azores and Lisbon (1498-99)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "calicut",
+    "east_africa",
+    "cape_of_good_hope",
+    "azores",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "east_africa",
+     "mode": "sea_open",
+     "note": "Westward crossing took three months because of adverse winds; thirty died of scurvy."
+    },
+    {
+     "from": "east_africa",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "azores",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "azores",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Da Gama stayed in the Azores while a captain took the news to King Manuel."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "cloves",
+     "ginger"
+    ],
+    "other": [
+     "precious stones"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "two ships returned"
+   ],
+   "seasonality": "Return crossing against adverse winds.",
+   "duration": "Indian Ocean crossing three months",
+   "method": "Return with pepper supplied by the ruler of Calicut.",
+   "period_label": "1498-1499",
+   "period_start": 1498,
+   "period_end": 1499,
+   "summary": "The homeward voyage was very hard: the westward Indian Ocean crossing took three months against adverse winds and thirty men died of scurvy. Two ships reached Portugal. King Manuel took the title 'Lord of the Conquest, Navigation, and Commerce of Ethiopia, Arabia, Persia, and India' and boasted to Ferdinand and Isabella of cloves, cinnamon and pepper.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 205-206"
+   ],
+   "quotes": [
+    {
+     "text": "three months because of adverse winds, and thirty men died of scurvy. Two ships made it back to Portugal.",
+     "page": "PDF 206"
+    }
+   ]
+  },
+  {
+   "key": "ch08_india_spices_mozambique",
+   "name": "Indian spices sold in the East African entrepôts (Mozambique)",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "mozambique_island"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": "Origin given as 'India'."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "mostly Muslim traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Indian Ocean emporium trade.",
+   "period_label": "Late 15th c.",
+   "period_start": 1450,
+   "period_end": 1498,
+   "summary": "Da Gama found prosperous entrepôts with mostly Muslim traders on the East African coast, and already in Mozambique spices from India were for sale. Freedman says the Portuguese found a complex, largely peaceful network linking Indonesia, India, Egypt, the Persian Gulf, Arabia and East Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 205",
+    "PDF 207"
+   ],
+   "quotes": [
+    {
+     "text": "Already in Mozambique he found that spices from India were for sale",
+     "page": "PDF 205"
+    },
+    {
+     "text": "Along the Indian Ocean the Portuguese found a complex, largely peaceful and efficient network of commerce connecting Indonesia, India, Egypt, the Persian Gulf, Arabia, and East Africa.",
+     "page": "PDF 207"
+    }
+   ]
+  },
+  {
+   "key": "ch08_cabral_1500_01",
+   "name": "Cabral's fleet: Lisbon, Brazil, Calicut and back with pepper (1500-01)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "brazil",
+    "cape_of_good_hope",
+    "calicut",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "brazil",
+     "mode": "sea_open",
+     "note": "Tacking farther west than da Gama, stumbled on Brazil."
+    },
+    {
+     "from": "brazil",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Arrived 1500 with cannons; seized Muslim ships and bombarded Calicut."
+    },
+    {
+     "from": "calicut",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Returned 1501; only six of thirteen ships made it back."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "brazilwood (discovered)"
+    ]
+   },
+   "carriers": [
+    "Portuguese (Pedro Álvares Cabral)"
+   ],
+   "vessels": [
+    "thirteen vessels, 1,500 men, armed with cannon"
+   ],
+   "seasonality": "",
+   "duration": "1500-1501",
+   "method": "Armed trading expedition meant to set up a 'factory' at Calicut and blockade the Red Sea.",
+   "period_label": "1500-1501",
+   "period_start": 1500,
+   "period_end": 1501,
+   "summary": "The second Portuguese India fleet (thirteen ships, 1,500 men, armed with cannon) under Cabral reached Brazil by accident while tacking, then went on to Calicut. Talks there broke down into violence and bombardment. Cabral's return in 1501 with a huge quantity of pepper convinced Venice, where Priuli called the king of Portugal potentially 'the king of money'.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 206-208"
+   ],
+   "quotes": [
+    {
+     "text": "With the return to Lisbon in 1501 of Pedro Álvares Cabral, commander of the second Portuguese voyage to India, the truth had to be admitted.",
+     "page": "PDF 206"
+    },
+    {
+     "text": "By tacking even farther to the west than da Gama in order to hit the southernmost part of Africa, Cabral accidentally stumbled upon Brazil",
+     "page": "PDF 207"
+    }
+   ]
+  },
+  {
+   "key": "ch08_brazilwood",
+   "name": "Brazilwood from the Land of the Holy Cross",
+   "route_kind": "trade",
+   "waypoints": [
+    "brazil",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "brazil",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Implied: Brazil 'quickly became known' for brazilwood."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "brazilwood"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "From 1500",
+   "period_start": 1500,
+   "period_end": 1550,
+   "summary": "Brazil quickly became known for plentiful brazilwood, a dyestuff counted among medieval spices and one of the few found in the New World; the land took its name from it. Shipment to Portugal is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 207"
+   ],
+   "quotes": [
+    {
+     "text": "It quickly became known for its plentiful supply of brazil wood, a particularly useful dyestuff and one of the few medieval spices actually found in the New World—hence the eventual name change for the new land.",
+     "page": "PDF 207"
+    }
+   ]
+  },
+  {
+   "key": "ch08_portuguese_red_sea_blockade",
+   "name": "Portuguese plan to blockade the Red Sea and choke the India-Egypt spice trade",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "calicut",
+    "bab_el_mandeb",
+    "red_sea",
+    "cairo"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": "Blockade point."
+    },
+    {
+     "from": "red_sea",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "The India-Egypt trade to be choked off."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Naval blockade (planned).",
+   "period_label": "1499-1500s",
+   "period_start": 1499,
+   "period_end": 1510,
+   "summary": "King Manuel proposed using the profits of the India voyage for a blockade of the Red Sea and a joint crusade. Cabral was expected to carry out 'the venerable plan to blockade the Red Sea to choke off the spice trade between India and Egypt'.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 206-208"
+   ],
+   "quotes": [
+    {
+     "text": "put into effect the venerable plan to blockade the Red Sea to choke off the spice trade between India and Egypt.",
+     "page": "PDF 208"
+    }
+   ]
+  },
+  {
+   "key": "ch08_portuguese_ceylon_1505",
+   "name": "Portuguese reach Ceylon, source of the best cinnamon (1505)",
+   "route_kind": "military",
+   "waypoints": [
+    "malabar",
+    "sri_lanka"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "sri_lanka",
+     "mode": "sea_coastal",
+     "note": "Point of departure not named."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Armed arrival in a spice-producing land.",
+   "period_label": "1505",
+   "period_start": 1505,
+   "period_end": 1505,
+   "summary": "The Portuguese readiness to use force showed again when they reached Ceylon, source of the best cinnamon, in 1505.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 208"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese willingness, even eagerness, to use force was further demonstrated when they reached Ceylon, the source of the best cinnamon, in 1505.",
+     "page": "PDF 208"
+    }
+   ]
+  },
+  {
+   "key": "ch08_conquest_of_malacca",
+   "name": "Portuguese conquest of Malacca (1511)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "Departure from Goa implied (Portuguese headquarters); not stated."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Conquest and fortress to control a chokepoint.",
+   "period_label": "1511",
+   "period_start": 1511,
+   "period_end": 1511,
+   "summary": "In 1511 the Portuguese conquered Malacca and built a fortress controlling the strait between Sumatra and Malaya through which all Indonesian spices passed. Freedman credits their quick grasp of the geography of the spice trade.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 208"
+   ],
+   "quotes": [
+    {
+     "text": "the conquest of Malacca, in 1511, where they established a fortress to control the narrow route between Sumatra and Malaya through which all the Indonesian spices had to pass.",
+     "page": "PDF 208"
+    }
+   ]
+  },
+  {
+   "key": "ch08_indonesian_spices_malacca_venice",
+   "name": "Indonesian spices through the Strait of Malacca ('the throat of Venice')",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "melaka",
+    "strait_of_malacca",
+    "india",
+    "red_sea",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "All Indonesian spices had to pass the strait."
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "india",
+     "to": "red_sea",
+     "mode": "sea_open",
+     "note": "Onward links implied by Pires' remark about Venice."
+    },
+    {
+     "from": "red_sea",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Chokepoint transit; the basis of Pires' geopolitical claim.",
+   "period_label": "Early 16th c.",
+   "period_start": 1500,
+   "period_end": 1515,
+   "summary": "Tomé Pires' claim that 'whoever holds Malacca has his hand on the throat of Venice' assumes a single chain from the Indonesian spice islands through the Strait of Malacca, across India and the Red Sea to Alexandria and Venice. Freedman calls this not completely accurate, since Venice survived. Only the Malacca passage is explicit; the rest is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 208"
+   ],
+   "quotes": [
+    {
+     "text": "whoever holds Malacca has his hand on the throat of Venice",
+     "page": "PDF 208"
+    }
+   ]
+  },
+  {
+   "key": "ch08_portuguese_to_banda_1511",
+   "name": "Portuguese ships to Banda, the nutmeg island (1511)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "melaka",
+    "banda_islands"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": "Departure from newly conquered Malacca implied."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory/commercial voyage.",
+   "period_label": "1511",
+   "period_start": 1511,
+   "period_end": 1512,
+   "summary": "In the year they took Malacca, the Portuguese sent ships to Banda, the nutmeg island. Europeans had finally mapped the spice lands and could 'set about trying to plunder them'.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 208"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese sent ships to the nutmeg island of Banda that same year, 1511, and to the clove island of Ternate in 1513.",
+     "page": "PDF 208"
+    }
+   ]
+  },
+  {
+   "key": "ch08_portuguese_to_ternate_1513",
+   "name": "Portuguese ships to Ternate, the clove island (1513)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "melaka",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "ternate",
+     "mode": "sea_open",
+     "note": "Departure from Malacca implied."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory/commercial voyage.",
+   "period_label": "1513",
+   "period_start": 1513,
+   "period_end": 1513,
+   "summary": "In 1513 the Portuguese reached Ternate, the clove island. The Moluccas proved to lie far east of India, perhaps on Spain's side of the Tordesillas line, which made the Spanish-Portuguese rivalry urgent.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 208",
+    "PDF 215"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese sent ships to the nutmeg island of Banda that same year, 1511, and to the clove island of Ternate in 1513.",
+     "page": "PDF 208"
+    }
+   ]
+  },
+  {
+   "key": "ch08_goa_lisbon_estado",
+   "name": "Portuguese spice trade organized from Goa to Lisbon (network from Brazil to Macau)",
+   "route_kind": "trade",
+   "waypoints": [
+    "macau",
+    "melaka",
+    "goa",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "macau",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "Eastern end of the chain of stations."
+    },
+    {
+     "from": "melaka",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "goa",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Goa: headquarters where the spice trade was organized."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Only a few ships a year."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [
+    "a few ships a year"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Chain of coastal and island trading stations and fortresses (Venetian-style enclaves); attempted monopoly.",
+   "period_label": "16th c.",
+   "period_start": 1510,
+   "period_end": 1600,
+   "summary": "The Portuguese built a chain of trading stations and forts from Brazil to Macau, modelled on Venice's coastal enclaves rather than a territorial empire. From Goa they organized the spice trade and tried to monopolize the Indian Ocean's most valuable products, but they could send only a few ships a year and never drove Muslims out of Asian trade. The route sequence is illustrative.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 208-209"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese put together a series of trading stations and fortifications that stretched from Brazil in the New World to Macau off the coast of southern China.",
+     "page": "PDF 208"
+    },
+    {
+     "text": "more than a few ships a year to keep this vast empire together.",
+     "page": "PDF 209"
+    }
+   ]
+  },
+  {
+   "key": "ch08_clavijo_samarkand",
+   "name": "Clavijo's Castilian embassy to Tamerlane at Samarkand (1403-04)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "castile",
+    "samarkand"
+   ],
+   "legs": [
+    {
+     "from": "castile",
+     "to": "samarkand",
+     "mode": "unknown",
+     "note": "He went no farther east than Samarkand."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Castilian ambassador (Ruy González de Clavijo)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Diplomatic embassy.",
+   "period_label": "1403-1404",
+   "period_start": 1403,
+   "period_end": 1406,
+   "summary": "Castile's ambassador Ruy González de Clavijo reached Tamerlane's court at Samarkand in 1404 and met envoys from China. It was one of the few European contacts with Ming China in the century, but nothing came of it.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 209"
+   ],
+   "quotes": [
+    {
+     "text": "Ruy González de Clavijo, reached the court of Tamerlane in Samarkand in 1404 where he met envoys from China.",
+     "page": "PDF 209"
+    }
+   ]
+  },
+  {
+   "key": "ch08_chinese_envoys_samarkand",
+   "name": "Chinese envoys at Tamerlane's court",
+   "route_kind": "tribute",
+   "waypoints": [
+    "china",
+    "samarkand"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "samarkand",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ming Chinese envoys"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Diplomatic mission.",
+   "period_label": "1404",
+   "period_start": 1404,
+   "period_end": 1404,
+   "summary": "Clavijo met envoys from China at Samarkand in 1404, an incidental glimpse of Ming diplomacy along the old overland road.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 209"
+   ],
+   "quotes": [
+    {
+     "text": "Ruy González de Clavijo, reached the court of Tamerlane in Samarkand in 1404 where he met envoys from China.",
+     "page": "PDF 209"
+    }
+   ]
+  },
+  {
+   "key": "ch08_toscanelli_antillia_cipangu",
+   "name": "Toscanelli's imagined westward route: Canaries, Antillia, Cipangu, Quinsay",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gomera",
+    "antillia",
+    "japan",
+    "hangzhou"
+   ],
+   "legs": [
+    {
+     "from": "gomera",
+     "to": "antillia",
+     "mode": "sea_open",
+     "note": "Antillia lies midway between the Canaries and Japan."
+    },
+    {
+     "from": "antillia",
+     "to": "japan",
+     "mode": "sea_open",
+     "note": "Ten chart 'spaces' (about 2,500 miles) from Antillia to Cipangu."
+    },
+    {
+     "from": "japan",
+     "to": "hangzhou",
+     "mode": "sea_open",
+     "note": "'An easy trip' from Cipangu to Quinsay."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices",
+     "pepper"
+    ],
+    "other": [
+     "gold",
+     "silver",
+     "precious stones"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Antillia-Cipangu 'ten spaces' (2,500 miles)",
+   "method": "Chart-based sailing scheme (Toscanelli's lost chart of 1474).",
+   "period_label": "1474-1492",
+   "period_start": 1474,
+   "period_end": 1492,
+   "summary": "Imagined or legendary: according to reconstructions of Toscanelli's 1474 chart, the legendary island of Antillia lay midway between the Canaries and Cipangu, which was ten spaces (2,500 miles) away, and from Cipangu it was an easy trip to Quinsay. Toscanelli described this as a shorter route to India, 'the land of spices', than going 'via Guinea', and cited Polo on Zaiton's pepper imports. Gomera stands for the Canaries.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 211-212"
+   ],
+   "quotes": [
+    {
+     "text": "But from Antilia, known to you, to the far-famed island of Cippangu there are ten spaces [marked out on the map]. … So there is not a great space to be traversed over unknown waters.",
+     "page": "PDF 212"
+    },
+    {
+     "text": "Toscanelli begins by saying he has often spoken about a sea route to India, \"the land of spices,\" one that would be shorter than going down the coast of Africa (\"via Guinea\").",
+     "page": "PDF 212"
+    }
+   ]
+  },
+  {
+   "key": "ch08_columbus_first_voyage",
+   "name": "Columbus' first voyage: Gomera to the Bahamas, Cuba and Hispaniola, returning via Lisbon (1492-93)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "gomera",
+    "bahamas",
+    "cuba",
+    "hispaniola",
+    "lisbon",
+    "barcelona"
+   ],
+   "legs": [
+    {
+     "from": "gomera",
+     "to": "bahamas",
+     "mode": "sea_open",
+     "note": "Westward; late Sept-early Oct 1492 he believed he had passed Antillia and was heading for Cipangu."
+    },
+    {
+     "from": "bahamas",
+     "to": "cuba",
+     "mode": "sea_coastal",
+     "note": "Cuba taken first for Cipangu, later for Cathay."
+    },
+    {
+     "from": "cuba",
+     "to": "hispaniola",
+     "mode": "sea_coastal",
+     "note": "Hispaniola/Haiti taken for Cipangu; spices 'found' were New World plants."
+    },
+    {
+     "from": "hispaniola",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Landed first at Lisbon, March 1493; told João II."
+    },
+    {
+     "from": "lisbon",
+     "to": "barcelona",
+     "mode": "unknown",
+     "note": "To the Catholic monarchs at Barcelona."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon (imagined)",
+     "ginger (imagined)",
+     "rhubarb (imagined)",
+     "mastic (imagined)",
+     "aloe wood (imagined)",
+     "pepper (sought)"
+    ],
+    "other": [
+     "gold (rumoured)",
+     "musk (imagined)"
+    ]
+   },
+   "carriers": [
+    "Spanish (Columbus)"
+   ],
+   "vessels": [
+    "three ships, including the flagship Santa Maria and the Pinta"
+   ],
+   "seasonality": "",
+   "duration": "1492-March 1493",
+   "method": "Westward exploratory voyage seeking Asia's spices.",
+   "period_label": "1492-1493",
+   "period_start": 1492,
+   "period_end": 1493,
+   "summary": "Columbus stopped at Gomera in the Canaries and sailed west, believing he had passed Antillia on his way to Cipangu. Through the Bahamas, Cuba and Hispaniola he was sure he had found Asian spices, but he mistook agave for aloe wood, gumbo-limbo for mastic, and American plums for myrobolans. He returned without cinnamon or pepper, landing at Lisbon in March 1493 before going to Barcelona. The voyage led to the Treaty of Tordesillas (1494).",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 210-214"
+   ],
+   "quotes": [
+    {
+     "text": "He put in at Gomera in the Canary Islands before setting out for the Indies.",
+     "page": "PDF 211"
+    },
+    {
+     "text": "He did find some interesting botanical items, but he confused New World plants with the sought-after Asian aromatics, mistaking agave for aloe wood; gumbo-limbo for mastic; American plums for Indian myrobolans.",
+     "page": "PDF 213"
+    },
+    {
+     "text": "In March 1493, Columbus returned to Europe, landing first in Lisbon before visiting the Catholic monarchs in Barcelona.",
+     "page": "PDF 213"
+    }
+   ]
+  },
+  {
+   "key": "ch08_magellan_1519_22",
+   "name": "Magellan's fleet: westward round South America to the Spice Islands (1519-22)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "strait_of_magellan",
+    "moluccas",
+    "cape_of_good_hope",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "strait_of_magellan",
+     "mode": "sea_open",
+     "note": "Spanish commission; departure port not named in the book."
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "Across the unexpectedly vast Pacific."
+    },
+    {
+     "from": "moluccas",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Return route not described; cape added for mapping."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "seville",
+     "mode": "sea_open",
+     "note": "The Victoria returned with about 53,000 pounds of cloves."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish crown",
+    "Magellan (Portuguese mariner)",
+    "German investors (Fugger family)"
+   ],
+   "vessels": [
+    "Victoria (sole surviving ship)"
+   ],
+   "seasonality": "",
+   "duration": "1519-22",
+   "method": "Westward exploratory/commercial voyage financed by German investors.",
+   "period_label": "1519-1522",
+   "period_start": 1519,
+   "period_end": 1522,
+   "summary": "Commissioned by Spain and financed by German investors, especially the Fuggers, Magellan's fleet sailed 'to search for the islands in which the spices grow'. It proved the Spice Islands could be reached westward around the southern end of South America, but at enormous cost: Magellan died and 18 of 260 men returned. The Victoria's 53,000 pounds of cloves still gave a theoretical 2,500 percent profit. Spain then claimed the Moluccas but sold its right to Portugal at Saragossa (1529).",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 215-216"
+   ],
+   "quotes": [
+    {
+     "text": "The purpose of this voyage, according to Maximilian Transylvanus, the first to write about it, was \"to search for the islands in which the spices grow.\"",
+     "page": "PDF 215"
+    },
+    {
+     "text": "The one surviving ship, the Victoria, brought back about 53,000 pounds of cloves, enough to create a theoretical 2,500 percent profit",
+     "page": "PDF 216"
+    }
+   ]
+  }
+ ]
+}

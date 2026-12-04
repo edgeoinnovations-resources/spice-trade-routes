@@ -1,0 +1,953 @@
+{
+ "book_id": "anderson_history_spices",
+ "chapter": {
+  "number": null,
+  "label": "Introduction",
+  "title": "The Allure of Spices and Botanical Origin",
+  "pdf_pages": [
+   6,
+   15
+  ],
+  "printed_pages": "",
+  "summary": "Anderson frames the spice trade as networks spanning South Asia to the Mediterranean from the late centuries BCE, peaking with Roman fleets importing south Indian pepper via the Indian Ocean and Red Sea, and continued after Rome's fall by Arab and Byzantine traders. He stresses the dangers of both sea routes and overland Silk Road caravans, the Portuguese arrival in the Banda Islands (sole source of nutmeg), the huge Banda-London price mark-up a century later, and the spice-driven voyages of Columbus, da Gama and Magellan. The botanical half sets out native regions: an Apiaceae cluster in the Mediterranean-Middle East-North Africa and a Zingiberaceae cluster in South and Southeast Asia, with deep-time origins of the families (Apiaceae from Australasia via southern Africa; Zingiberaceae carried north on the drifting Indian plate; Piper from the Neotropics). Chili, native to South America, reached Asia only in the sixteenth century.",
+  "period_label": "Deep geological time to the 17th c. (trade from late centuries BCE)",
+  "period_start": -2000,
+  "period_end": 1650
+ },
+ "places": [
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "exact",
+   "role": "Southern India, source of the black pepper imported in vast quantities by Roman fleets in the first century CE.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 6"
+   ],
+   "quote": {
+    "text": "vast sums of money were spent on large fleets importing black pepper from southern India via the Indian Ocean and Red Sea.",
+    "page": "PDF 6"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen/Djibouti",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.4,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Red Sea, through which the Roman pepper fleets passed (chokepoint added for mapping).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rome",
+   "name": "Rome",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 41.75,
+   "lon": 12.29,
+   "coord_confidence": "exact",
+   "role": "Imperial Roman demand for pepper and other seasonings drove the first-century CE Indian Ocean trade.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 6",
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "By the first century CE, the demand for spices as seasonings and flavourings in Roman society was huge",
+    "page": "PDF 6"
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda Islands",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "Described as the only source of nutmeg; first reached by westerners (the Portuguese) in the early sixteenth century. A century later 10lb of nutmeg cost less than a penny there.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 6",
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "the Portuguese became the first westerners to set foot on the remote Banda Islands, which were the only source of nutmeg.",
+    "page": "PDF 6"
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Market where Banda nutmeg sold for £2 10s per 10lb about a century after the Portuguese reached Banda.",
+   "spices": [
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 6",
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "10lb of the spice could be bought for less than a penny in Banda and sold in London for £2 10s.",
+    "page": "PDF 6"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "approximate",
+   "role": "Home port of the Portuguese (not named in text; used as the representative departure point for Portuguese voyages).",
+   "spices": [],
+   "pages": [
+    "PDF 6",
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Rounded on the route to India 'around the coast of Africa' proven by Vasco da Gama (chokepoint added for mapping).",
+   "spices": [],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut (Kozhikode)",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "approximate",
+   "role": "Representative point for 'India', the destination of da Gama's voyage around Africa (the text says only 'India').",
+   "spices": [],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palos",
+   "name": "Palos de la Frontera",
+   "historical_names": [],
+   "modern_location": "Huelva, Spain",
+   "type": "port",
+   "lat": 37.23,
+   "lon": -6.89,
+   "coord_confidence": "approximate",
+   "role": "Representative Spanish departure point for Columbus (not named in the text).",
+   "spices": [],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cuba",
+   "name": "Cuba",
+   "historical_names": [],
+   "modern_location": "Cuba",
+   "type": "island",
+   "lat": 21.5,
+   "lon": -79.5,
+   "coord_confidence": "region",
+   "role": "Where Columbus found chili 'by chance' while searching for spices.",
+   "spices": [
+    "chili"
+   ],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "Columbus’ discovery of America (and by chance finding chili in Cuba and Hispaniola)",
+    "page": "PDF 7"
+   }
+  },
+  {
+   "key": "hispaniola",
+   "name": "Hispaniola",
+   "historical_names": [],
+   "modern_location": "Haiti / Dominican Republic",
+   "type": "island",
+   "lat": 19.0,
+   "lon": -71.0,
+   "coord_confidence": "region",
+   "role": "Where Columbus found chili, alongside Cuba.",
+   "spices": [
+    "chili"
+   ],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "approximate",
+   "role": "Representative Spanish departure point for Magellan's expedition (not named in the text).",
+   "spices": [],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_magellan",
+   "name": "Strait of Magellan",
+   "historical_names": [],
+   "modern_location": "Chile",
+   "type": "strait",
+   "lat": -53.5,
+   "lon": -70.5,
+   "coord_confidence": "exact",
+   "role": "The western route to the Spice Islands discovered by Magellan (chokepoint added for mapping).",
+   "spices": [],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Spice Islands (Moluccas)",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "exact",
+   "role": "The 'Spice Islands' reached by Magellan's western route.",
+   "spices": [
+    "cloves",
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 7"
+   ],
+   "quote": {
+    "text": "Magellan’s discovery of the western route to the Spice Islands.",
+    "page": "PDF 7"
+   }
+  },
+  {
+   "key": "south_america",
+   "name": "South America (chili homeland)",
+   "historical_names": [],
+   "modern_location": "South America",
+   "type": "production_region",
+   "lat": -15.0,
+   "lon": -60.0,
+   "coord_confidence": "region",
+   "role": "Native region of Capsicum (chili), which reached Asia only in the sixteenth century.",
+   "spices": [
+    "chili"
+   ],
+   "pages": [
+    "PDF 15"
+   ],
+   "quote": {
+    "text": "Capsicum spp. (chili), however, although widely associated with Asian food today, is native to South America and didn’t reach Asia until the sixteenth century.",
+    "page": "PDF 15"
+   }
+  },
+  {
+   "key": "south_southeast_asia",
+   "name": "South and Southeast Asia",
+   "historical_names": [],
+   "modern_location": "South and Southeast Asia",
+   "type": "production_region",
+   "lat": 15.0,
+   "lon": 95.0,
+   "coord_confidence": "region",
+   "role": "Native region of the Zingiberaceae (ginger family) spice cluster, one of two clear geographic groupings of native spices; a centre of Piper diversity.",
+   "spices": [
+    "ginger",
+    "turmeric",
+    "cardamom",
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 9",
+    "PDF 11"
+   ],
+   "quote": {
+    "text": "one in the Mediterranean– Middle East area, dominated by the Apiaceae, and the other in south and Southeast Asia, dominated by the Zingiberaceae",
+    "page": "PDF 9"
+   }
+  },
+  {
+   "key": "med_middle_east",
+   "name": "Mediterranean - Middle East - North Africa",
+   "historical_names": [],
+   "modern_location": "Eastern Mediterranean, Middle East and North Africa",
+   "type": "production_region",
+   "lat": 33.0,
+   "lon": 30.0,
+   "coord_confidence": "region",
+   "role": "Assessed native region (c. 9,000-10,000 BCE) of the Apiaceae spices (ajowan, anise, coriander, cumin, dill, fennel, parsley), though precise origins are doubtful.",
+   "spices": [
+    "coriander",
+    "cumin",
+    "anise",
+    "dill",
+    "fennel",
+    "parsley",
+    "ajowan"
+   ],
+   "pages": [
+    "PDF 9",
+    "PDF 10"
+   ],
+   "quote": {
+    "text": "in broad terms it seems fair to assess their native region, i.e. not long before the domestication of crops, say 9,000–10,000 BCE, as the Med– Middle East–North Africa.",
+    "page": "PDF 10"
+   }
+  },
+  {
+   "key": "australasia",
+   "name": "Australasia",
+   "historical_names": [],
+   "modern_location": "Australia and New Zealand region",
+   "type": "region",
+   "lat": -25.0,
+   "lon": 135.0,
+   "coord_confidence": "region",
+   "role": "Where the Apiaceae family appears to have originated in the Late Cretaceous (c. 87 Ma).",
+   "spices": [],
+   "pages": [
+    "PDF 10"
+   ],
+   "quote": {
+    "text": "The Apiaceae family appears to have originated in the Australasia region in the Late Cretaceous, at around 87 Ma.",
+    "page": "PDF 10"
+   }
+  },
+  {
+   "key": "southern_africa",
+   "name": "Southern Africa",
+   "historical_names": [],
+   "modern_location": "Southern Africa",
+   "type": "region",
+   "lat": -28.0,
+   "lon": 24.0,
+   "coord_confidence": "region",
+   "role": "Where the Apioideae subfamily (to which all Apiaceae spices belong) seems to have appeared after an ancestral jump from Australasia.",
+   "spices": [],
+   "pages": [
+    "PDF 10"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "neotropics",
+   "name": "Neotropics",
+   "historical_names": [],
+   "modern_location": "Tropical Americas and Caribbean",
+   "type": "region",
+   "lat": -5.0,
+   "lon": -65.0,
+   "coord_confidence": "region",
+   "role": "Where the genus Piper appears to have originated before dispersal to Asia, the Pacific and (much later) Africa.",
+   "spices": [
+    "Piper spp."
+   ],
+   "pages": [
+    "PDF 11"
+   ],
+   "quote": {
+    "text": "The genus Piper appears to have originated in the Neotropics before dispersal to the other areas.",
+    "page": "PDF 11"
+   }
+  },
+  {
+   "key": "pacific_islands",
+   "name": "Pacific Islands",
+   "historical_names": [],
+   "modern_location": "Oceania",
+   "type": "region",
+   "lat": -15.0,
+   "lon": -175.0,
+   "coord_confidence": "region",
+   "role": "One of four main centres of Piperaceae distribution; home of kava (Piper methysticum).",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 9",
+    "PDF 11"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "west_africa",
+   "name": "West Africa",
+   "historical_names": [],
+   "modern_location": "West Africa",
+   "type": "production_region",
+   "lat": 7.0,
+   "lon": -2.0,
+   "coord_confidence": "region",
+   "role": "Native region of grains of paradise (Aframomum melegueta), the endemic ginger-family spice.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 11"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch00_roman_pepper_fleets",
+   "name": "Roman pepper fleets: southern India to Rome via the Indian Ocean and Red Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "Indian Ocean crossing"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "rome",
+     "mode": "unknown",
+     "note": "up the Red Sea and on to Rome; Red Sea ports and Egyptian stages not named here"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Roman"
+   ],
+   "vessels": [
+    "large fleets"
+   ],
+   "seasonality": "",
+   "duration": "'a round journey of many months' (Indian Ocean voyages in general)",
+   "method": "Large fleets financed by 'vast sums of money' importing pepper for Roman kitchens",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "By the first century CE Roman demand for seasonings was huge, and large fleets imported black pepper from southern India across the Indian Ocean and up the Red Sea. Anderson notes Indian Ocean voyages were a dangerous round trip of many months.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 6"
+   ],
+   "quotes": [
+    {
+     "text": "vast sums of money were spent on large fleets importing black pepper from southern India via the Indian Ocean and Red Sea.",
+     "page": "PDF 6"
+    },
+    {
+     "text": "whether by sailing ships across the Indian Ocean – a round journey of many months – or by caravan overland along the myriad routings of the Silk Road or other trade routes.",
+     "page": "PDF 6"
+    }
+   ]
+  },
+  {
+   "key": "ch00_banda_london_nutmeg",
+   "name": "Banda nutmeg to London (early 17th-century price mark-up)",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "route not described; Cape route assumed for mapping"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English",
+    "Dutch"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Long-distance purchase and resale; 10lb bought for under a penny in Banda sold for £2 10s in London",
+   "period_label": "early 17th c.",
+   "period_start": 1600,
+   "period_end": 1630,
+   "summary": "A century after the Portuguese reached Banda, nutmeg bought for less than a penny per 10lb in Banda sold in London for £2 10s. The trade brought vast fortunes but violent competition between Spanish, Portuguese, Dutch and English, with heavy losses to weather, shipwreck, war and disease.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 6",
+    "PDF 7"
+   ],
+   "quotes": [
+    {
+     "text": "10lb of the spice could be bought for less than a penny in Banda and sold in London for £2 10s.",
+     "page": "PDF 6"
+    },
+    {
+     "text": "the trade attracted violent competition between Spanish, Portuguese, Dutch and English, and many lives were lost to weather, shipwreck, war and disease.",
+     "page": "PDF 7"
+    }
+   ]
+  },
+  {
+   "key": "ch00_portuguese_to_banda",
+   "name": "Portuguese reach the Banda Islands",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "banda_islands"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": "intermediate stops not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early 16th c.",
+   "period_start": 1500,
+   "period_end": 1520,
+   "summary": "The sources of nutmeg, mace and cloves were jealously guarded until the Portuguese, in the early sixteenth century, became the first westerners to set foot on the Banda Islands. The text gives no itinerary; Lisbon and the Cape are supplied for mapping.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 6"
+   ],
+   "quotes": [
+    {
+     "text": "The sources of the more exotic spices like nutmeg, mace and cloves were jealously guarded, and it wasn’t until the early sixteenth century that the Portuguese became the first westerners to set foot on the remote Banda Islands",
+     "page": "PDF 6"
+    }
+   ]
+  },
+  {
+   "key": "ch00_columbus",
+   "name": "Columbus's westward search for spices, finding chili in Cuba and Hispaniola",
+   "route_kind": "voyage",
+   "waypoints": [
+    "palos",
+    "cuba",
+    "hispaniola"
+   ],
+   "legs": [
+    {
+     "from": "palos",
+     "to": "cuba",
+     "mode": "sea_open",
+     "note": "Atlantic crossing; departure port not named"
+    },
+    {
+     "from": "cuba",
+     "to": "hispaniola",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "chili"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1492-93",
+   "period_start": 1492,
+   "period_end": 1493,
+   "summary": "The search for spices, allied with political ambition, led to Columbus's discovery of America, where he found chili by chance in Cuba and Hispaniola.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 7"
+   ],
+   "quotes": [
+    {
+     "text": "The search for spices in the fifteenth and sixteenth centuries, allied with political ambition, had led to Columbus’ discovery of America (and by chance finding chili in Cuba and Hispaniola)",
+     "page": "PDF 7"
+    }
+   ]
+  },
+  {
+   "key": "ch00_da_gama",
+   "name": "Vasco da Gama proves the sea route to India around Africa",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "landfall in 'India'; Calicut used as representative point"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1497-99",
+   "period_start": 1497,
+   "period_end": 1499,
+   "summary": "Vasco da Gama proved the route to India around the coast of Africa, one of the achievements Anderson attributes to the rewards of the spice trade.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 7"
+   ],
+   "quotes": [
+    {
+     "text": "Vasco da Gama’s proving of the route to India around the coast of Africa",
+     "page": "PDF 7"
+    }
+   ]
+  },
+  {
+   "key": "ch00_magellan",
+   "name": "Magellan's western route to the Spice Islands",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "strait_of_magellan",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "strait_of_magellan",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "Pacific crossing"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1519-22",
+   "period_start": 1519,
+   "period_end": 1522,
+   "summary": "Magellan discovered the western route to the Spice Islands, driven like Columbus and da Gama by the potential rewards of spices in demand in Europe.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 7"
+   ],
+   "quotes": [
+    {
+     "text": "Magellan’s discovery of the western route to the Spice Islands. All of these incredible achievements had been driven by the huge potential rewards of the strong-flavoured little spices",
+     "page": "PDF 7"
+    }
+   ]
+  },
+  {
+   "key": "ch00_chili_to_asia",
+   "name": "Chili spreads from South America to Asia",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "south_america",
+    "south_southeast_asia"
+   ],
+   "legs": [
+    {
+     "from": "south_america",
+     "to": "south_southeast_asia",
+     "mode": "unknown",
+     "note": "route of introduction not described in this chapter"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "chili"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1500,
+   "period_end": 1600,
+   "summary": "Capsicum (chili), now widely associated with Asian food, is native to South America and only reached Asia in the sixteenth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 15"
+   ],
+   "quotes": [
+    {
+     "text": "Capsicum spp. (chili), however, although widely associated with Asian food today, is native to South America and didn’t reach Asia until the sixteenth century.",
+     "page": "PDF 15"
+    }
+   ]
+  },
+  {
+   "key": "ch00_apiaceae_origin",
+   "name": "Apiaceae (coriander family) origin: Australasia to southern Africa to the Mediterranean-Middle East",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "australasia",
+    "southern_africa",
+    "med_middle_east"
+   ],
+   "legs": [
+    {
+     "from": "australasia",
+     "to": "southern_africa",
+     "mode": "unknown",
+     "note": "ancestral jump while Gondwanaland fragments were still near (Late Cretaceous)"
+    },
+    {
+     "from": "southern_africa",
+     "to": "med_middle_east",
+     "mode": "unknown",
+     "note": "later spread; possibly aided by humans or animals moving north from East Africa (speculative)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "coriander",
+     "cumin",
+     "anise",
+     "dill",
+     "fennel",
+     "parsley",
+     "ajowan"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Natural dispersal in geological time; later movement by exchange and cultivation",
+   "period_label": "Late Cretaceous (c. 87 Ma) to c. 9,000-10,000 BCE",
+   "period_start": -87000000,
+   "period_end": -9000,
+   "summary": "The Apiaceae appear to have originated in Australasia around 87 million years ago; the Apioideae subfamily containing all Apiaceae spices appeared in southern Africa after an ancestral jump. By about 9,000-10,000 BCE their native region can be assessed as the Mediterranean-Middle East-North Africa, though ancient exchange and cultivation make precise origins untraceable.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 10"
+   ],
+   "quotes": [
+    {
+     "text": "The Apiaceae spices all belong to the Apioideae subfamily, which seems to have appeared in southern Africa, having made an ancestral jump from Australasia while it was still relatively near.",
+     "page": "PDF 10"
+    },
+    {
+     "text": "because they have been used since ancient times, being exchanged, cultivated, etc., and generally moved around, making it impossible to trace them.",
+     "page": "PDF 10"
+    }
+   ]
+  },
+  {
+   "key": "ch00_piper_dispersal",
+   "name": "Genus Piper disperses from the Neotropics to Asia and the Pacific",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "neotropics",
+    "south_southeast_asia",
+    "pacific_islands"
+   ],
+   "legs": [
+    {
+     "from": "neotropics",
+     "to": "south_southeast_asia",
+     "mode": "unknown",
+     "note": "geological-time dispersal"
+    },
+    {
+     "from": "south_southeast_asia",
+     "to": "pacific_islands",
+     "mode": "unknown",
+     "note": "radiation into the Pacific; Africa colonised much later"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "Piper spp.",
+     "kava"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Natural dispersal and speciation; Africa's two native Piper species the result of much later introductions",
+   "period_label": "Late Cretaceous origin; Tertiary divergence",
+   "period_start": -66000000,
+   "period_end": -2600000,
+   "summary": "Molecular dating gives the Piperaceae a Late Cretaceous origin, with the current distribution reflecting Tertiary divergence. Piper appears to have originated in the Neotropics and dispersed to Asia, the Pacific and, much later, Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 11"
+   ],
+   "quotes": [
+    {
+     "text": "The genus Piper appears to have originated in the Neotropics before dispersal to the other areas. Radiation/speciation has occurred in the Neotropics, Asia and the Pacific",
+     "page": "PDF 11"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1483 @@
+{
+ "book_id": "pires_suma_oriental_v2",
+ "chapter": {
+  "number": null,
+  "label": "Francisco Rodrigues",
+  "title": "The Book of Francisco Rodrigues",
+  "pdf_pages": [
+   78,
+   97
+  ],
+  "printed_pages": "290-305",
+  "summary": "The English translation of the book of Francisco Rodrigues, pilot-major of the armada that reached Banda and the Moluccas in 1511-12. It has sailing directions for the mouth of the Red Sea (Vera Cruz/Perim, Zeila, Berbera, Aden) and an account of his 1513 caravel voyage from Kamaran to Dahlak and the Abyssinian coast, where a Muslim pilot was reluctant to show the route of his 'great ships'. There are nautical rules for latitude by the sun's altitude and declination and for leagues per degree on each rhumb. The book also contains the earliest European rutter from Malacca to the Canton River, measured in jaos and probably from a Chinese pilot. The table of contents and editorial notes describe charts of the whole route from Portugal round the Cape to India, Ceylon, Gamispola and Malacca, and coastal panoramas of Java, Bali, Lombok, Sumbawa and Solor drawn on the Banda voyage.",
+  "period_label": "1511-1515",
+  "period_start": 1511,
+  "period_end": 1515
+ },
+ "places": [
+  {
+   "key": "perim",
+   "name": "Vera Cruz Island (Perim)",
+   "historical_names": [
+    "Ilha da Vera Cruz",
+    "Mehum",
+    "Mium"
+   ],
+   "modern_location": "Perim (Mayyun) Island, Yemen",
+   "type": "island",
+   "lat": 12.65,
+   "lon": 43.42,
+   "coord_confidence": "exact",
+   "role": "Island at the mouth of the 'strait of Mecca', named Vera Cruz by Albuquerque in July 1513; Rodrigues gives its latitude (12 2/3 degrees), its harbour and its bearings and distances to Zeila, Berbera and Aden.",
+   "spices": [],
+   "pages": [
+    "p.290-292"
+   ],
+   "quote": {
+    "text": "The island which is at the mouth of the strait is called Vera Cruz.",
+    "page": "p.291"
+   }
+  },
+  {
+   "key": "turba",
+   "name": "Castle at the strait entrance (Turba) and Narham anchorage",
+   "historical_names": [
+    "Narham"
+   ],
+   "modern_location": "Turba ruins, Huns Murad point, Yemen (Cortesão)",
+   "type": "port",
+   "lat": 12.24,
+   "lon": 43.5,
+   "coord_confidence": "approximate",
+   "role": "Castle on a hill two leagues from the mouth of the strait, 'like Palmela', with a good, much-used port called Narham to the west.",
+   "spices": [],
+   "pages": [
+    "p.291"
+   ],
+   "quote": {
+    "text": "There is a very good and much used port in the west called Narham.",
+    "page": "p.291"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Mouth of the strait of Mecca (Bab el-Mandeb)",
+   "historical_names": [
+    "strait of Mecca"
+   ],
+   "modern_location": "Bab el-Mandeb strait",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.4,
+   "coord_confidence": "approximate",
+   "role": "Entrance to the Red Sea charted by Rodrigues.",
+   "spices": [],
+   "pages": [
+    "p.290-291"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zeila",
+   "name": "Zeila",
+   "historical_names": [
+    "Zeila",
+    "Zeyla"
+   ],
+   "modern_location": "Zeila, Somaliland",
+   "type": "port",
+   "lat": 11.35,
+   "lon": 43.47,
+   "coord_confidence": "exact",
+   "role": "African port north-south of Vera Cruz, thirty leagues from it, thirty from Berbera and forty from Aden.",
+   "spices": [],
+   "pages": [
+    "p.292"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Berbera",
+   "historical_names": [
+    "Barbora"
+   ],
+   "modern_location": "Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "exact",
+   "role": "African port thirty leagues from Aden in Rodrigues's sailing directions.",
+   "spices": [],
+   "pages": [
+    "p.292"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Aden"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "End point of Rodrigues's bearings from Zeila and Berbera.",
+   "spices": [],
+   "pages": [
+    "p.292"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kamaran",
+   "name": "Kamaran",
+   "historical_names": [
+    "Camaram"
+   ],
+   "modern_location": "Kamaran Island, Yemen",
+   "type": "island",
+   "lat": 15.35,
+   "lon": 42.6,
+   "coord_confidence": "exact",
+   "role": "Island where the caravel's voyage began (Cortesão) and the starting point of the 'great ships' route to Dahlak that the Moorish pilot was asked to show.",
+   "spices": [],
+   "pages": [
+    "p.292-294"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jebel_teir",
+   "name": "Ceybam (Jebel Teir)",
+   "historical_names": [
+    "Ceybam",
+    "Ceibam"
+   ],
+   "modern_location": "Jabal al-Tair island, Red Sea, Yemen",
+   "type": "island",
+   "lat": 15.54,
+   "lon": 41.83,
+   "coord_confidence": "exact",
+   "role": "Island from which Rodrigues begins his account of the caravel voyage to Dahlak.",
+   "spices": [],
+   "pages": [
+    "p.292"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dahlak",
+   "name": "Dahlak",
+   "historical_names": [
+    "Dalaca",
+    "Dalaqa"
+   ],
+   "modern_location": "Dahlak Kebir, Eritrea",
+   "type": "port",
+   "lat": 15.65,
+   "lon": 40.15,
+   "coord_confidence": "approximate",
+   "role": "Island port off Abyssinia, reached through many islands and shoals; its shallow, rocky harbour could hold only three ships; Muslim 'great ships' sailed there from Kamaran.",
+   "spices": [],
+   "pages": [
+    "p.292-295"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "abyssinian_coast",
+   "name": "Coast of Abyssinia",
+   "historical_names": [
+    "Abyssinia"
+   ],
+   "modern_location": "Eritrean / Sudanese Red Sea coast north-west of Dahlak",
+   "type": "region",
+   "lat": 17.0,
+   "lon": 38.9,
+   "coord_confidence": "region",
+   "role": "Coast followed for nine or ten days by the caravel without finding a port, ship or person.",
+   "spices": [],
+   "pages": [
+    "p.294"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Starting point of the rutter to China and end point of the crossing from Ceylon via Gamispola.",
+   "spices": [],
+   "pages": [
+    "p.291",
+    "p.301"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulo_param",
+   "name": "Pulo Param (Bengkalis)",
+   "historical_names": [
+    "Pulo Param"
+   ],
+   "modern_location": "Pulau Padang / Bengkalis, Riau, Indonesia (Cortesão)",
+   "type": "island",
+   "lat": 1.6,
+   "lon": 102.4,
+   "coord_confidence": "approximate",
+   "role": "First mark on the China rutter, five jaos from Malacca.",
+   "spices": [],
+   "pages": [
+    "p.301-302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_pisang",
+   "name": "Pulo Pisang",
+   "historical_names": [
+    "Piçam"
+   ],
+   "modern_location": "Pulau Pisang, Johor, Malaysia",
+   "type": "island",
+   "lat": 1.47,
+   "lon": 103.25,
+   "coord_confidence": "exact",
+   "role": "Second mark on the China rutter.",
+   "spices": [],
+   "pages": [
+    "p.301"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "karimun",
+   "name": "Karimun",
+   "historical_names": [
+    "Caryman"
+   ],
+   "modern_location": "Karimun, Riau, Indonesia",
+   "type": "island",
+   "lat": 1.05,
+   "lon": 103.37,
+   "coord_confidence": "exact",
+   "role": "Mark on the China rutter, three jaos from Pulo Pisang.",
+   "spices": [],
+   "pages": [
+    "p.301"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore",
+   "name": "Singapore",
+   "historical_names": [
+    "Singapura"
+   ],
+   "modern_location": "Singapore",
+   "type": "port",
+   "lat": 1.29,
+   "lon": 103.85,
+   "coord_confidence": "exact",
+   "role": "Mark on the China rutter, five jaos from Karimun.",
+   "spices": [],
+   "pages": [
+    "p.301"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pedra_branca",
+   "name": "Pedra Branca",
+   "historical_names": [
+    "Pedra Branca"
+   ],
+   "modern_location": "Pedra Branca, eastern entrance of Singapore Strait",
+   "type": "island",
+   "lat": 1.33,
+   "lon": 104.41,
+   "coord_confidence": "exact",
+   "role": "Islet at the eastern entrance of the Singapore Strait, five jaos from Singapore.",
+   "spices": [],
+   "pages": [
+    "p.301-302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_tinggi",
+   "name": "Pulo Tingi",
+   "historical_names": [
+    "Tymge"
+   ],
+   "modern_location": "Pulau Tinggi, Johor, Malaysia",
+   "type": "island",
+   "lat": 2.3,
+   "lon": 104.12,
+   "coord_confidence": "exact",
+   "role": "Mark five jaos north-east of Pedra Branca.",
+   "spices": [],
+   "pages": [
+    "p.301"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tioman",
+   "name": "Tioman",
+   "historical_names": [
+    "Vioma"
+   ],
+   "modern_location": "Pulau Tioman, Pahang, Malaysia",
+   "type": "island",
+   "lat": 2.8,
+   "lon": 104.17,
+   "coord_confidence": "exact",
+   "role": "Mark five jaos beyond Pulo Tinggi; departure point for the crossing to Pulo Condore.",
+   "spices": [],
+   "pages": [
+    "p.301"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulo_condore",
+   "name": "Pulo Condore",
+   "historical_names": [
+    "Condor"
+   ],
+   "modern_location": "Con Son Island, Vietnam",
+   "type": "island",
+   "lat": 8.68,
+   "lon": 106.6,
+   "coord_confidence": "exact",
+   "role": "Reached by a forty-five-jao crossing from Tioman (north by east).",
+   "spices": [],
+   "pages": [
+    "p.301-302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "terra_vermelha",
+   "name": "Terra de Champara, Terra Vermelha",
+   "historical_names": [
+    "Terra Vermelha",
+    "Terra de Champara"
+   ],
+   "modern_location": "Phan Ri bay, Vietnam (Cortesão)",
+   "type": "region",
+   "lat": 11.15,
+   "lon": 108.55,
+   "coord_confidence": "approximate",
+   "role": "'Red Land' of Champa, fifteen jaos north-east of Pulo Condore.",
+   "spices": [],
+   "pages": [
+    "p.302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_varella",
+   "name": "Cape Varella",
+   "historical_names": [
+    "Berela"
+   ],
+   "modern_location": "Mui Dien (Cape Varella), Phu Yen, Vietnam",
+   "type": "cape",
+   "lat": 12.9,
+   "lon": 109.46,
+   "coord_confidence": "exact",
+   "role": "Fourteen jaos along the coast from Terra Vermelha.",
+   "spices": [],
+   "pages": [
+    "p.302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulo_canton",
+   "name": "Pulo Canton",
+   "historical_names": [
+    "Cotom"
+   ],
+   "modern_location": "Cu Lao Re (Ly Son), Quang Ngai, Vietnam (Cortesão)",
+   "type": "island",
+   "lat": 15.38,
+   "lon": 109.12,
+   "coord_confidence": "approximate",
+   "role": "Twelve jaos from Varella; departure point for the run to Hainan and the Canton River.",
+   "spices": [],
+   "pages": [
+    "p.302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hainan",
+   "name": "Hainan",
+   "historical_names": [
+    "Aynam"
+   ],
+   "modern_location": "Hainan, China",
+   "type": "island",
+   "lat": 18.25,
+   "lon": 109.5,
+   "coord_confidence": "approximate",
+   "role": "Twenty-five jaos north-east of Pulo Canton.",
+   "spices": [],
+   "pages": [
+    "p.302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tamao",
+   "name": "Bar of Timom (Tamão)",
+   "historical_names": [
+    "Timom",
+    "Tumon"
+   ],
+   "modern_location": "Lin Tin (Neilingding) Island, Pearl River estuary, China (Cortesão)",
+   "type": "port",
+   "lat": 22.42,
+   "lon": 113.8,
+   "coord_confidence": "approximate",
+   "role": "Destination of the rutter, at the entrance of the Canton River; Pires's Tumon.",
+   "spices": [],
+   "pages": [
+    "p.302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gulf_of_tonkin",
+   "name": "Gulf of Cauchy",
+   "historical_names": [
+    "Cauchy"
+   ],
+   "modern_location": "Gulf of Tonkin",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 107.5,
+   "coord_confidence": "region",
+   "role": "Gulf into which currents would carry ships that did not keep east when sailing from Pulo Canton to the Canton River.",
+   "spices": [],
+   "pages": [
+    "p.302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Implied starting point of the charted Portuguese route covered by Rodrigues's maps.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madeira",
+   "name": "Madeira",
+   "historical_names": [
+    "Ilha da Madeira"
+   ],
+   "modern_location": "Madeira, Portugal",
+   "type": "island",
+   "lat": 32.75,
+   "lon": -16.95,
+   "coord_confidence": "exact",
+   "role": "Charted with the Canaries and Azores.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "canary_islands",
+   "name": "Canary Islands",
+   "historical_names": [
+    "Canaries"
+   ],
+   "modern_location": "Canary Islands, Spain",
+   "type": "island",
+   "lat": 28.1,
+   "lon": -15.4,
+   "coord_confidence": "region",
+   "role": "Charted by Rodrigues.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_verde_islands",
+   "name": "Cape Verde and Cape Verde Islands",
+   "historical_names": [
+    "Cabo Verde"
+   ],
+   "modern_location": "Cape Verde",
+   "type": "island",
+   "lat": 15.1,
+   "lon": -23.6,
+   "coord_confidence": "region",
+   "role": "Charted by Rodrigues.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Charted by Rodrigues on leaf thirty-two.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "And on thirty-two you will find the Cape of Good Hope.",
+    "page": "p.290"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [
+    "Cofallaa"
+   ],
+   "modern_location": "Sofala, Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Charted with the Comoros, Mozambique and Madagascar.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique",
+   "historical_names": [
+    "Moçambique"
+   ],
+   "modern_location": "Ilha de Moçambique, Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "Charted by Rodrigues.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Charted with Ceylon on leaf thirty-eight.",
+   "spices": [],
+   "pages": [
+    "p.291"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "galle",
+   "name": "Ceylon (south point)",
+   "historical_names": [
+    "Ceilam"
+   ],
+   "modern_location": "Galle, Sri Lanka",
+   "type": "cape",
+   "lat": 6.03,
+   "lon": 80.22,
+   "coord_confidence": "approximate",
+   "role": "Representative point for Ceylon, starting point of the charted crossing to Gamispola.",
+   "spices": [],
+   "pages": [
+    "p.291"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gamispola",
+   "name": "Gamispola",
+   "historical_names": [
+    "Gamispola"
+   ],
+   "modern_location": "Pulau Weh / Breueh, off Aceh, Indonesia",
+   "type": "island",
+   "lat": 5.85,
+   "lon": 95.3,
+   "coord_confidence": "approximate",
+   "role": "Island at the north-western tip of Sumatra, the landfall of the crossing from Ceylon before the run down the strait to Malacca.",
+   "spices": [],
+   "pages": [
+    "p.291"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [
+    "Java"
+   ],
+   "modern_location": "Java, Indonesia",
+   "type": "region",
+   "lat": -7.3,
+   "lon": 110.5,
+   "coord_confidence": "region",
+   "role": "Northern coast drawn as seen from the sea in Rodrigues's panoramas.",
+   "spices": [],
+   "pages": [
+    "p.305"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bali",
+   "name": "Bali",
+   "historical_names": [],
+   "modern_location": "Bali, Indonesia",
+   "type": "island",
+   "lat": -8.35,
+   "lon": 115.1,
+   "coord_confidence": "region",
+   "role": "Northern coast drawn as seen from the sea.",
+   "spices": [],
+   "pages": [
+    "p.305"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lombok",
+   "name": "Lombok",
+   "historical_names": [],
+   "modern_location": "Lombok, Indonesia",
+   "type": "island",
+   "lat": -8.6,
+   "lon": 116.3,
+   "coord_confidence": "region",
+   "role": "Northern coast drawn as seen from the sea.",
+   "spices": [],
+   "pages": [
+    "p.305"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumbawa",
+   "name": "Sumbawa",
+   "historical_names": [
+    "Symbaua"
+   ],
+   "modern_location": "Sumbawa, Indonesia",
+   "type": "island",
+   "lat": -8.5,
+   "lon": 117.9,
+   "coord_confidence": "region",
+   "role": "Northern coast drawn as seen from the sea.",
+   "spices": [],
+   "pages": [
+    "p.303"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "solor",
+   "name": "Solor",
+   "historical_names": [
+    "Sollor"
+   ],
+   "modern_location": "Solor, East Nusa Tenggara, Indonesia",
+   "type": "island",
+   "lat": -8.45,
+   "lon": 123.0,
+   "coord_confidence": "region",
+   "role": "Easternmost of the islands drawn 'from Solor to Sumbawa'.",
+   "spices": [
+    "sandalwood"
+   ],
+   "pages": [
+    "p.303"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda",
+   "historical_names": [
+    "Bamdam"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "Nutmeg and mace islands 'discovered' by the armada of which Rodrigues was pilot-major.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas",
+   "historical_names": [
+    "Malluquo"
+   ],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Clove islands named in the book's title; Rodrigues drew a map of the Moluccas and Timor.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.290",
+    "p.302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch07_red_sea_mouth_directions",
+   "name": "Sailing directions at the mouth of the Red Sea: Vera Cruz, Zeila, Berbera, Aden",
+   "route_kind": "navigation",
+   "waypoints": [
+    "turba",
+    "perim",
+    "zeila",
+    "berbera",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "turba",
+     "to": "perim",
+     "mode": "sea_coastal",
+     "note": "two leagues from the mouth of the strait; anchor in ten fathoms west of the castle"
+    },
+    {
+     "from": "perim",
+     "to": "zeila",
+     "mode": "sea_open",
+     "note": "Vera Cruz lies north and south with Zeila, thirty leagues"
+    },
+    {
+     "from": "zeila",
+     "to": "berbera",
+     "mode": "sea_coastal",
+     "note": "thirty leagues (Zeila to Aden forty leagues, NW-SE)"
+    },
+    {
+     "from": "berbera",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "thirty leagues north and south"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese pilots"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Pilot's rutter: latitudes taken ashore, depths in fathoms, harbour descriptions, bearings and distances in leagues.",
+   "period_label": "1513",
+   "period_start": 1513,
+   "period_end": 1513,
+   "summary": "Rodrigues gives the latitude of Vera Cruz (Perim) island, depths and harbour at its port, the anchorage of Narham by the castle at the strait entrance, and bearings and distances to Zeila, Berbera and Aden. Cortesão finds several figures remarkably accurate and links them to Albuquerque's entry into the Red Sea in July 1513.",
+   "evidence": "explicit",
+   "pages": [
+    "p.291-292"
+   ],
+   "quotes": [
+    {
+     "text": "The island which is at the mouth of the strait is called Vera Cruz. It lies in [latitude] twelve degrees and two thirds, taken on land.",
+     "page": "p.291-292"
+    },
+    {
+     "text": "It is thirty leagues from the Island of Vera Cruz to Zeila.",
+     "page": "p.292"
+    },
+    {
+     "text": "and from Zeila to Aden it is forty leagues; it is north-west south-east with Aden.",
+     "page": "p.292"
+    }
+   ]
+  },
+  {
+   "key": "ch07_caravel_kamaran_dahlak",
+   "name": "João Gomes's caravel voyage from Kamaran and Ceybam to Dahlak and along the Abyssinian coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "kamaran",
+    "jebel_teir",
+    "dahlak",
+    "abyssinian_coast",
+    "dahlak",
+    "kamaran"
+   ],
+   "legs": [
+    {
+     "from": "kamaran",
+     "to": "jebel_teir",
+     "mode": "sea_open",
+     "note": "Cortesão: the caravel sailed first from Kamaran"
+    },
+    {
+     "from": "jebel_teir",
+     "to": "dahlak",
+     "mode": "sea_coastal",
+     "note": "past shoals at 15 degrees and three islands, then through many islands and shoals under a Moorish pilot"
+    },
+    {
+     "from": "dahlak",
+     "to": "abyssinian_coast",
+     "mode": "sea_coastal",
+     "note": "nine or ten days along the coast of Abyssinia without finding a port"
+    },
+    {
+     "from": "abyssinian_coast",
+     "to": "dahlak",
+     "mode": "sea_coastal",
+     "note": "back to Dahlak"
+    },
+    {
+     "from": "dahlak",
+     "to": "kamaran",
+     "mode": "sea_open",
+     "note": "return along the Muslim ships' route (Cortesão)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese (captain João Gomes, pilot Francisco Rodrigues)",
+    "a Moorish pilot"
+   ],
+   "vessels": [
+    "caravel"
+   ],
+   "seasonality": "",
+   "duration": "Nine or ten days along the Abyssinian coast",
+   "method": "Reconnaissance voyage; soundings, sun altitudes and courses recorded; a local Muslim pilot guided (and misled) the Portuguese.",
+   "period_label": "1513",
+   "period_start": 1513,
+   "period_end": 1513,
+   "summary": "Rodrigues records his voyage in João Gomes's caravel through the shoals and islands west of Kamaran to the shallow port of Dahlak, a fruitless search for a port on the Abyssinian coast, and the return. He notes depths and sun altitudes and warns that a favourable wind is needed among the seventeen islands and many shoals.",
+   "evidence": "explicit",
+   "pages": [
+    "p.292-295"
+   ],
+   "quotes": [
+    {
+     "text": "This is the voyage we made going from the Island of Ceybam to Dahlak.",
+     "page": "p.292"
+    },
+    {
+     "text": "we ran along the coast of Abyssinia for nine or ten days without seeing a ship or a living soul, nor did we see any manner of port nor a place where we could disembark.",
+     "page": "p.294"
+    },
+    {
+     "text": "we found seventeen islands along this route as well as quantities of sand-banks and shoals and many shelves",
+     "page": "p.295"
+    }
+   ]
+  },
+  {
+   "key": "ch07_muslim_ships_kamaran_dahlak",
+   "name": "The Muslim 'great ships' route from Kamaran to Dahlak",
+   "route_kind": "navigation",
+   "waypoints": [
+    "kamaran",
+    "dahlak"
+   ],
+   "legs": [
+    {
+     "from": "kamaran",
+     "to": "dahlak",
+     "mode": "sea_coastal",
+     "note": "through islands and shoals; go west and a quarter north-west for two leagues to the channel, then west"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Muslim ('Moorish') shipowners and pilots"
+   ],
+   "vessels": [
+    "great ships"
+   ],
+   "seasonality": "Needs a favourable wind for both large and small ships",
+   "duration": "",
+   "method": "Local trading route kept secret by its pilots; the Portuguese tried to learn it from a pilot who 'was anxious to avoid showing us this road'.",
+   "period_label": "early 16th c.",
+   "period_start": 1500,
+   "period_end": 1513,
+   "summary": "The Portuguese asked their Moorish pilot to take them along 'the real route taken by their great ships from Kamaran to Dahlak'. He tried to conceal it, but Rodrigues records the channel and courses.",
+   "evidence": "explicit",
+   "pages": [
+    "p.294-295"
+   ],
+   "quotes": [
+    {
+     "text": "We asked the Moorish pilot which was the real route taken by their great ships from Kamaran to Dahlak and asked him to take us along it so that we could learn it.",
+     "page": "p.294"
+    },
+    {
+     "text": "for this Moorish pilot was anxious to avoid showing us this road if he could, and he worked pretty hard for this.",
+     "page": "p.294"
+    }
+   ]
+  },
+  {
+   "key": "ch07_route_to_china",
+   "name": "Rodrigues's rutter from Malacca to China (the bar of Timom)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "pulo_param",
+    "pulau_pisang",
+    "karimun",
+    "singapore",
+    "pedra_branca",
+    "pulau_tinggi",
+    "tioman",
+    "pulo_condore",
+    "terra_vermelha",
+    "cape_varella",
+    "pulo_canton",
+    "hainan",
+    "tamao"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "pulo_param",
+     "mode": "sea_coastal",
+     "note": "five jaos"
+    },
+    {
+     "from": "pulo_param",
+     "to": "pulau_pisang",
+     "mode": "sea_coastal",
+     "note": "five jaos"
+    },
+    {
+     "from": "pulau_pisang",
+     "to": "karimun",
+     "mode": "sea_coastal",
+     "note": "three jaos"
+    },
+    {
+     "from": "karimun",
+     "to": "singapore",
+     "mode": "sea_coastal",
+     "note": "five jaos"
+    },
+    {
+     "from": "singapore",
+     "to": "pedra_branca",
+     "mode": "sea_coastal",
+     "note": "five jaos"
+    },
+    {
+     "from": "pedra_branca",
+     "to": "pulau_tinggi",
+     "mode": "sea_coastal",
+     "note": "five jaos to the north-east"
+    },
+    {
+     "from": "pulau_tinggi",
+     "to": "tioman",
+     "mode": "sea_coastal",
+     "note": "five jaos"
+    },
+    {
+     "from": "tioman",
+     "to": "pulo_condore",
+     "mode": "sea_open",
+     "note": "forty-five jaos north and a quarter north-east"
+    },
+    {
+     "from": "pulo_condore",
+     "to": "terra_vermelha",
+     "mode": "sea_open",
+     "note": "fifteen jaos to the north-east"
+    },
+    {
+     "from": "terra_vermelha",
+     "to": "cape_varella",
+     "mode": "sea_coastal",
+     "note": "fourteen jaos along the coast to the north-east"
+    },
+    {
+     "from": "cape_varella",
+     "to": "pulo_canton",
+     "mode": "sea_coastal",
+     "note": "twelve jaos"
+    },
+    {
+     "from": "pulo_canton",
+     "to": "hainan",
+     "mode": "sea_open",
+     "note": "twenty-five jaos to the north-east"
+    },
+    {
+     "from": "hainan",
+     "to": "tamao",
+     "mode": "sea_open",
+     "note": "from Pulo Canton go north-east and keep east, so the currents do not carry you into the Gulf of Cauchy"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Chinese pilots (source, per Cortesão)",
+    "Portuguese"
+   ],
+   "vessels": [
+    "junk"
+   ],
+   "seasonality": "",
+   "duration": "About 145 jaos to Hainan (c.1,400 miles, Cortesão)",
+   "method": "Sailing directions by marks, compass bearings and distances in jaos (about three leagues, per Cortesão).",
+   "period_label": "c.1513-1515",
+   "period_start": 1513,
+   "period_end": 1515,
+   "summary": "The earliest known European rutter from Malacca to the Canton River, probably taken from a Chinese pilot. It runs south and east through the Singapore Strait, up the Malay east coast to Tioman, across to Pulo Condore, along the Champa coast past Cape Varella and Pulo Canton, then via Hainan to the bar of Timom (Lin Tin). It ends with a warning about currents setting into the Gulf of Tonkin.",
+   "evidence": "explicit",
+   "pages": [
+    "p.301-302"
+   ],
+   "quotes": [
+    {
+     "text": "From Malacca to Pulo Param it is five jaos, and from there to Pisang (Piçam) another five, and from Pulo Pisang to Karimun (Caryman) it is three jaos",
+     "page": "p.301"
+    },
+    {
+     "text": "And to go from Pulo Canton straight to the bar of Timom you must go to the north-east and always keep to the east so that the currents do not carry you into the gulf of Cauchy.",
+     "page": "p.302"
+    },
+    {
+     "text": "As far as we know this is the earliest written rutter of the route from Malacca to the Canton River, at least in any European language.",
+     "page": "p.302"
+    }
+   ]
+  },
+  {
+   "key": "ch07_ceylon_gamispola_malacca",
+   "name": "Crossing from Ceylon to Gamispola and Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_comorin",
+    "galle",
+    "gamispola",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "cape_comorin",
+     "to": "galle",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "galle",
+     "to": "gamispola",
+     "mode": "sea_open",
+     "note": "Bay of Bengal crossing to the north tip of Sumatra"
+    },
+    {
+     "from": "gamispola",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "down the Strait of Malacca"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Charted crossing (on Rodrigues's map, leaf thirty-eight).",
+   "period_label": "c.1511-1515",
+   "period_start": 1511,
+   "period_end": 1515,
+   "summary": "Rodrigues's table of contents lists a chart of Cape Comorin and Ceylon showing the crossing from Ceylon to Gamispola (Pulau Weh, off Aceh) and on to Malacca, the Portuguese route into the Strait.",
+   "evidence": "explicit",
+   "pages": [
+    "p.291"
+   ],
+   "quotes": [
+    {
+     "text": "And further on leaf thirty-eight you will find Cape Comorin and the Island of Ceylon and the crossing from Ceylon to Gamispola; and from Gamispola to Malacca",
+     "page": "p.291"
+    }
+   ]
+  },
+  {
+   "key": "ch07_charted_cape_route",
+   "name": "Charted Portuguese route from Portugal round the Cape to East Africa and India",
+   "route_kind": "navigation",
+   "waypoints": [
+    "lisbon",
+    "madeira",
+    "canary_islands",
+    "cape_verde_islands",
+    "cape_of_good_hope",
+    "sofala",
+    "mozambique_island",
+    "cape_comorin"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "madeira",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "madeira",
+     "to": "canary_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "canary_islands",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "wide Atlantic sweep; Ascension, Brazil, São Tomé and Tristan da Cunha also charted"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sofala",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "Comoros and Madagascar charted"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": "Guardafui, the strait of Mecca, Ormuz, India and Cambay also charted"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sequence of coastal charts in Rodrigues's book (from the table of contents), reflecting the Portuguese route to the East.",
+   "period_label": "c.1511-1515",
+   "period_start": 1500,
+   "period_end": 1515,
+   "summary": "The table of contents lists Rodrigues's charts in order: western Europe, Madeira, Canaries, Azores, Cape Verde, Ascension, Brazil, São Tomé, the Cape of Good Hope, Tristan da Cunha, Sofala, the Comoros, Mozambique and Madagascar, Guardafui and the Red Sea mouth, Ormuz, India and Cambay, then Ceylon and Malacca. The route is inferred from this sequence rather than described as a voyage.",
+   "evidence": "implied",
+   "pages": [
+    "p.290-291"
+   ],
+   "quotes": [
+    {
+     "text": "And on thirty-four you will find Sofala and the Comoro Islands (Ilhas Primeiras) and Mozambique and also the Island of Madagascar (Sam Lourenço).",
+     "page": "p.290"
+    },
+    {
+     "text": "And on thirty-two you will find the Cape of Good Hope.",
+     "page": "p.290"
+    }
+   ]
+  },
+  {
+   "key": "ch07_banda_moluccas_armada",
+   "name": "The armada to Banda and the Moluccas: coastal panoramas from Solor and Sumbawa to Java and Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "banda_islands",
+    "solor",
+    "sumbawa",
+    "lombok",
+    "bali",
+    "java",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "solor",
+     "mode": "sea_open",
+     "note": "map of Banda, the Moluccas and Timor"
+    },
+    {
+     "from": "solor",
+     "to": "sumbawa",
+     "mode": "sea_coastal",
+     "note": "islands 'from Solor to Sumbawa' drawn from the sea"
+    },
+    {
+     "from": "sumbawa",
+     "to": "lombok",
+     "mode": "sea_coastal",
+     "note": "north coast of Lombok drawn"
+    },
+    {
+     "from": "lombok",
+     "to": "bali",
+     "mode": "sea_coastal",
+     "note": "north coast of Bali drawn"
+    },
+    {
+     "from": "bali",
+     "to": "java",
+     "mode": "sea_coastal",
+     "note": "north coast of Java drawn"
+    },
+    {
+     "from": "java",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyage; Rodrigues as pilot-major drew coastal profiles 'as seen from the sea' and maps of Banda, the Moluccas and Timor.",
+   "period_label": "1511-1512",
+   "period_start": 1511,
+   "period_end": 1512,
+   "summary": "The book is headed as the work of the pilot-major of the armada that 'discovered' Banda and the Moluccas. Its panoramas run east to west, from Solor to Sumbawa and then Lombok, Bali and Java, tracing the coast-hugging route between Banda and Malacca. Appendix II says they were drawn on the return from Banda. The rutter text itself is not given in the English translation.",
+   "evidence": "implied",
+   "pages": [
+    "p.290",
+    "p.302-303",
+    "p.305"
+   ],
+   "quotes": [
+    {
+     "text": "THIS BOOK WAS MADE BY FRANCISCO RODRIGUES PILOT-MAJOR OF THE ARMADA THAT DISCOVERED BANDA AND THE MOLUCCAS",
+     "page": "p.290"
+    },
+    {
+     "text": "[The rectos of these folios have drawings showing the northern part of Lombok, Bali and Java, as seen from the sea.]",
+     "page": "p.305"
+    }
+   ]
+  }
+ ]
+}

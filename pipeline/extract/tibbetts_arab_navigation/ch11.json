@@ -1,0 +1,792 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 10,
+  "label": "Tenth Fā'ida",
+  "title": "On islands: the great inhabited islands of the Indian Ocean and beyond",
+  "pdf_pages": [
+   247,
+   254
+  ],
+  "printed_pages": "217-224",
+  "summary": "Ibn Majid describes the ten great inhabited 'islands': the Arabian peninsula, Madagascar, Sumatra, Java, al-Ghur (Tibbetts, after Ferrand: Ryukyu/Formosa), Ceylon, Zanzibar, Bahrain, Qism (Qeshm) by Hormuz, and Soqotra. Several entries are commodity notes: Sumatra is the land of white elephants, camphor, mace and musk 'bought by weight of gold'; Java is the country for benjoin, with the islands of Sandal and of Spices to its south-east; Ceylon gives ivory, cinnamon, sapphires and pearls; Bahrain has pearl fisheries worked by about 1,000 boats; Qism has 500 silk weavers. Few routes are named: sailing among the islands between Sofala and Madagascar, ships passing the 'Golden Islands' (Tairam Tura, southern Maldives) between the Maldives and Sumatra or on returning from Coromandel and Bengal, Hormuz (Jurun) as the busiest island port serving Iraq, and the political links of Bahrain with Hormuz and of the Mahra with Soqotra (dated A.H. 880-894, 1475-1489).",
+  "period_label": "c. 1475-1490 (events dated A.H. 880-894)",
+  "period_start": 1470,
+  "period_end": 1500
+ },
+ "places": [
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [
+    "al-Qumr"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Al-Qumr, 'the largest inhabited island in the world'; separated from Sofala by islands and banks which do not stop travellers.",
+   "spices": [],
+   "pages": [
+    "p.218-219"
+   ],
+   "quote": {
+    "text": "Between it and the coasts and islands of Sofala are other islands and banks, but these do not prevent travellers from travelling among them.",
+    "page": "p.218"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [
+    "Sofala"
+   ],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Coast and islands facing Madagascar.",
+   "spices": [],
+   "pages": [
+    "p.218"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [
+    "Shumatra",
+    "Sumatra"
+   ],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "island",
+   "lat": 0.0,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "Island on the equator with many infidel kings; land of white elephants, camphor, mace and musk.",
+   "spices": [
+    "camphor",
+    "mace",
+    "musk"
+   ],
+   "pages": [
+    "p.219-220"
+   ],
+   "quote": {
+    "text": "It is the land of white elephants, camphor, mace and musk, which can only be bought by weight of gold.",
+    "page": "p.220"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java (Jawa)",
+   "historical_names": [
+    "Jawa",
+    "Jawa"
+   ],
+   "modern_location": "Java, Indonesia",
+   "type": "island",
+   "lat": -7.0,
+   "lon": 110.4,
+   "coord_confidence": "region",
+   "role": "South of the equator; Muslims and infidels live there under infidel sultans; the country for benjoin, with the Sandal islands and the Spice islands to the south-east.",
+   "spices": [
+    "benzoin"
+   ],
+   "pages": [
+    "p.220"
+   ],
+   "quote": {
+    "text": "It is the country for benjoin. The islands of Sandal are to the south east of it and so are the islands of Spices.",
+    "page": "p.220"
+   }
+  },
+  {
+   "key": "lesser_sunda",
+   "name": "Islands of Sandal",
+   "historical_names": [
+    "Islands of Sandal"
+   ],
+   "modern_location": "Lesser Sunda Islands, Indonesia",
+   "type": "region",
+   "lat": -8.7,
+   "lon": 120.0,
+   "coord_confidence": "region",
+   "role": "The 'islands of Sandal' south-east of Java (Tibbetts: the Lesser Sunda Islands).",
+   "spices": [
+    "sandalwood"
+   ],
+   "pages": [
+    "p.220"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Maliku (Moluccas)",
+   "historical_names": [
+    "Maliku"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "The 'islands of Spices' (Juzur al-‘Aqaqir) south-east of Java.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.220"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "al_ghur",
+   "name": "al-Ghur (Likiwi)",
+   "historical_names": [
+    "al-Ghur",
+    "Likiwi"
+   ],
+   "modern_location": "Ryukyu Islands / Formosa (Ferrand's identification, accepted by Tibbetts)",
+   "type": "island",
+   "lat": 25.0,
+   "lon": 123.0,
+   "coord_confidence": "region",
+   "role": "Country of al-Ghuri iron and swords, called Likiwi in Jawi, whose infidel sultan is at war with China; Tibbetts gives Ferrand's identification with Liu-kiu (Ryukyu/Formosa) in Part IV.",
+   "spices": [],
+   "pages": [
+    "p.220",
+    "p.224"
+   ],
+   "quote": {
+    "text": "the country of the al-Ghuri iron and the sharp swords made from this iron. Its name in Jawi is Likiwi",
+    "page": "p.220"
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Silan",
+    "Sirandib"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Ceylon: almost circular, about 10 days to go round; pearl fisheries between it and Qa’il; ivory, cinnamon and sapphires.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.220-221",
+    "p.224"
+   ],
+   "quote": {
+    "text": "It is also a source of ivory, cinnamon and excellent sapphires",
+    "page": "p.220"
+   }
+  },
+  {
+   "key": "tairam_tura",
+   "name": "Tairam Tura (Golden Islands)",
+   "historical_names": [
+    "Tairam Tura",
+    "the Golden Islands"
+   ],
+   "modern_location": "southern Maldives (Tibbetts; possibly confused with the Basses off Ceylon)",
+   "type": "island",
+   "lat": 0.5,
+   "lon": 73.2,
+   "coord_confidence": "approximate",
+   "role": "The 'Golden Islands' four days or less south of Ceylon, high peaked and on the equator; landmark for ships between the southern Maldives and Sumatra and for those returning from Coromandel and Bengal.",
+   "spices": [],
+   "pages": [
+    "p.221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "maldives",
+   "name": "Maldives (al-Dib)",
+   "historical_names": [
+    "al-Dib",
+    "Dibajat"
+   ],
+   "modern_location": "Maldives",
+   "type": "island",
+   "lat": 4.17,
+   "lon": 73.51,
+   "coord_confidence": "region",
+   "role": "Destination of ships returning from Coromandel and Bengal.",
+   "spices": [],
+   "pages": [
+    "p.221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "coromandel",
+   "name": "Coromandel coast",
+   "historical_names": [
+    "Coromandel",
+    "land of the Cholas"
+   ],
+   "modern_location": "Tamil Nadu coast, India",
+   "type": "region",
+   "lat": 11.5,
+   "lon": 79.8,
+   "coord_confidence": "region",
+   "role": "Coast from which ships return to the Maldives past the Golden Islands.",
+   "spices": [],
+   "pages": [
+    "p.221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal",
+   "historical_names": [
+    "Bengal",
+    "Banjala",
+    "the two Bengals"
+   ],
+   "modern_location": "Bengal (West Bengal and Bangladesh)",
+   "type": "region",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "region",
+   "role": "Bengal, from which ships return to the Maldives past the Golden Islands.",
+   "spices": [],
+   "pages": [
+    "p.221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [
+    "Zanzibar"
+   ],
+   "modern_location": "Tanzania",
+   "type": "island",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Wooded island with rivers and 40 districts under Muslim sultans; unhealthy.",
+   "spices": [],
+   "pages": [
+    "p.221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bahrain",
+   "name": "Bahrain (Awal)",
+   "historical_names": [
+    "Bahrain",
+    "Awal",
+    "Awail"
+   ],
+   "modern_location": "Bahrain",
+   "type": "island",
+   "lat": 26.07,
+   "lon": 50.55,
+   "coord_confidence": "exact",
+   "role": "Awal: 360 villages, fresh-water springs even under the sea, dates, horses and camels; pearl fisheries with about 1,000 ships; ruled at the time by Ajwad b. Zamil.",
+   "spices": [],
+   "pages": [
+    "p.221-222",
+    "p.224"
+   ],
+   "quote": {
+    "text": "Around Bahrain are pearl fisheries and a number of islands all of which have pearl fisheries and connected with this trade are about 1,000 ships.",
+    "page": "p.222"
+   }
+  },
+  {
+   "key": "qatif",
+   "name": "al-Qatif",
+   "historical_names": [
+    "al-Qatif"
+   ],
+   "modern_location": "Qatif, Saudi Arabia",
+   "type": "port",
+   "lat": 26.56,
+   "lon": 50.01,
+   "coord_confidence": "exact",
+   "role": "Given with Bahrain to Ajwad b. Zamil by the Sultan of Hormuz.",
+   "spices": [],
+   "pages": [
+    "p.222"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz (Jurun)",
+   "historical_names": [
+    "Hormuz",
+    "Jurun",
+    "Jurun Hormuz"
+   ],
+   "modern_location": "Hormuz Island, Iran",
+   "type": "emporium",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Jurun, the island with the most prosperity and business, 'a port for the people of Iraq'.",
+   "spices": [],
+   "pages": [
+    "p.222",
+    "p.224"
+   ],
+   "quote": {
+    "text": "But Jurun on the coast of Hormuz has the most prosperity and the greatest amount of business for it is a port for the people of Iraq.",
+    "page": "p.224"
+   }
+  },
+  {
+   "key": "qishm",
+   "name": "Qism (Burkhut; Island of Ibn Jawan)",
+   "historical_names": [
+    "al-Qism",
+    "Burkhut",
+    "Island of Ibn Jawan"
+   ],
+   "modern_location": "Qeshm Island, Iran",
+   "type": "island",
+   "lat": 26.85,
+   "lon": 55.9,
+   "coord_confidence": "approximate",
+   "role": "Island of Ibn Jawan / Burkhut / al-Qism facing Hormuz, with 500 silk weavers, fields, ships and fruit.",
+   "spices": [],
+   "pages": [
+    "p.222-223"
+   ],
+   "quote": {
+    "text": "In Burkhut are 500 weavers weaving silk",
+    "page": "p.222"
+   }
+  },
+  {
+   "key": "basra",
+   "name": "al-Basra",
+   "historical_names": [
+    "al-Basra the Extensive",
+    "Shatt al-Furat"
+   ],
+   "modern_location": "Basra, Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "exact",
+   "role": "Represents 'the people of Iraq' served by the port of Jurun.",
+   "spices": [],
+   "pages": [
+    "p.224"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Soqotra",
+   "historical_names": [
+    "Soqotra",
+    "Sogotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "exact",
+   "role": "Round inhabited island east of the Somali coast, with Christians and about 20,000 men; ruled by Mahra shaikhs who built a fort and took tribute.",
+   "spices": [],
+   "pages": [
+    "p.223-224"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mahra_coast",
+   "name": "Mahra",
+   "historical_names": [
+    "Mahra"
+   ],
+   "modern_location": "Mahra country, eastern Yemen",
+   "type": "region",
+   "lat": 15.9,
+   "lon": 51.9,
+   "coord_confidence": "region",
+   "role": "Home of the Mahra shaikhs (Ibn ‘Afrar, Bani ‘Abd al-Nabi) who ruled Soqotra.",
+   "spices": [],
+   "pages": [
+    "p.223-224"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "al-Shihr",
+   "historical_names": [
+    "al-Shihr",
+    "Shihr"
+   ],
+   "modern_location": "Ash Shihr, Hadramawt, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.6,
+   "coord_confidence": "exact",
+   "role": "Its kings drove the Mahra out of Soqotra for 30 years.",
+   "spices": [],
+   "pages": [
+    "p.224"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch11_sofala_madagascar",
+   "name": "Among the islands between Sofala and Madagascar",
+   "route_kind": "navigation",
+   "waypoints": [
+    "sofala",
+    "madagascar"
+   ],
+   "legs": [
+    {
+     "from": "sofala",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": "islands and banks between, passable by travellers"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ibn Majid notes that the islands and banks between the Sofala coast and Madagascar do not prevent travellers from sailing among them, implying regular passages across the Mozambique Channel.",
+   "evidence": "implied",
+   "pages": [
+    "p.218"
+   ],
+   "quotes": [
+    {
+     "text": "Between it and the coasts and islands of Sofala are other islands and banks, but these do not prevent travellers from travelling among them.",
+     "page": "p.218"
+    }
+   ]
+  },
+  {
+   "key": "ch11_maldives_sumatra",
+   "name": "Southern Maldives to Sumatra past the Golden Islands (Tairam Tura)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "tairam_tura",
+    "sumatra"
+   ],
+   "legs": [
+    {
+     "from": "tairam_tura",
+     "to": "sumatra",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean near the equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Landmark: the high peaks of the largest Golden Islands, on the equator where the Farqadan show 5 and 4 isba‘.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "The 'Golden Islands' (Tairam Tura), which Tibbetts places in the southern Maldives, are passed by ships sailing between the southern Maldives and Sumatra; their high peaks serve as a landmark.",
+   "evidence": "explicit",
+   "pages": [
+    "p.221"
+   ],
+   "quotes": [
+    {
+     "text": "the largest of them have high peaks which travellers pass when travelling between the southern Maldives and Sumatra.",
+     "page": "p.221"
+    }
+   ]
+  },
+  {
+   "key": "ch11_coromandel_maldives",
+   "name": "Return voyage from the Coromandel coast to the Maldives",
+   "route_kind": "navigation",
+   "waypoints": [
+    "coromandel",
+    "maldives"
+   ],
+   "legs": [
+    {
+     "from": "coromandel",
+     "to": "maldives",
+     "mode": "sea_open",
+     "note": "round Ceylon; the Golden Islands are sighted"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships returning from the Coromandel coast to the Maldives sight the Golden Islands, which lie four days or less south of Ceylon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.221"
+   ],
+   "quotes": [
+    {
+     "text": "Those who return from the Coromandel coast and those who return from Bengal to the Maldives see them",
+     "page": "p.221"
+    }
+   ]
+  },
+  {
+   "key": "ch11_bengal_maldives",
+   "name": "Return voyage from Bengal to the Maldives",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bengal_satgaon",
+    "maldives"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "maldives",
+     "mode": "sea_open",
+     "note": "down the Bay of Bengal and round Ceylon; the Golden Islands are sighted"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Ships returning from Bengal to the Maldives also sight the Golden Islands south of Ceylon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.221"
+   ],
+   "quotes": [
+    {
+     "text": "Those who return from the Coromandel coast and those who return from Bengal to the Maldives see them",
+     "page": "p.221"
+    }
+   ]
+  },
+  {
+   "key": "ch11_iraq_hormuz",
+   "name": "Iraq (al-Basra) to Jurun (Hormuz), the port for the people of Iraq",
+   "route_kind": "trade",
+   "waypoints": [
+    "basra",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "basra",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": "down the Persian Gulf"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Hormuz (Jurun) as the entrepôt serving Iraq.",
+   "period_label": "c. 1490 (Ibn Majid, Kitab al-Fawa'id)",
+   "period_start": 1470,
+   "period_end": 1500,
+   "summary": "Of the prosperous islands, Ibn Majid ranks Jurun (Hormuz) first for business because it is the port for the people of Iraq, which implies the Gulf traffic between Basra and Hormuz.",
+   "evidence": "implied",
+   "pages": [
+    "p.224"
+   ],
+   "quotes": [
+    {
+     "text": "But Jurun on the coast of Hormuz has the most prosperity and the greatest amount of business for it is a port for the people of Iraq.",
+     "page": "p.224"
+    }
+   ]
+  },
+  {
+   "key": "ch11_bahrain_hormuz_1475",
+   "name": "Ajwad b. Zamil of Bahrain helps Sultan Sarghal take Jurun (Hormuz), A.H. 880",
+   "route_kind": "military",
+   "waypoints": [
+    "bahrain",
+    "qatif",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "bahrain",
+     "to": "qatif",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qatif",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": "Bahrain and al-Qatif granted to Ajwad"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Alliance: the Sultan of Hormuz granted Bahrain and al-Qatif, with title deeds, in return for military help against his brothers ruling Jurun.",
+   "period_label": "A.H. 880 (1475-6)",
+   "period_start": 1475,
+   "period_end": 1476,
+   "summary": "Sultan Sarghal b. Nurshah of Hormuz gave Bahrain and al-Qatif to Ajwad b. Zamil in return for help against his brothers who held Jurun; Ajwad helped him conquer Jurun and took Bahrain and al-Qatif in A.H. 880. Control of the Gulf's pearl island and the Hormuz entrepôt was at stake.",
+   "evidence": "implied",
+   "pages": [
+    "p.222"
+   ],
+   "quotes": [
+    {
+     "text": "was given to him with al-Qatif by Sultan Sarghal b. Nurshah so that he should help him against his (Sarghal’s) brethren who ruled the island of Jurun Hormuz",
+     "page": "p.222"
+    },
+    {
+     "text": "And he rose up and helped him to conquer Jurun. He took Bahrain and al-Qatif in the year A.H. 880.",
+     "page": "p.222"
+    }
+   ]
+  },
+  {
+   "key": "ch11_soqotra_mahra_tribute",
+   "name": "Soqotra under the Mahra shaikhs: tribute of samn and local cloaks",
+   "route_kind": "tribute",
+   "waypoints": [
+    "socotra",
+    "mahra_coast"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "mahra_coast",
+     "mode": "sea_open",
+     "note": "tribute to the Mahra rulers on the mainland"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "samn (clarified butter)",
+     "locally woven cloaks"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tribute: a present (mann) of samn from each man and locally woven cloaks from each woman, levied from a fort built by the Mahra shaikhs.",
+   "period_label": "late 15th c. (to A.H. 894 / 1489)",
+   "period_start": 1470,
+   "period_end": 1490,
+   "summary": "Soqotra was ruled by the Mahra shaikhs Muhammad b. ‘Ali b. ‘Amr b. ‘Afrar and the Bani ‘Abd al-Nabi, who built a fort and took samn and cloaks from the islanders. The island was later contested with the kings of al-Shihr until a settlement in A.H. 894. Ibn Majid says he was himself consulted.",
+   "evidence": "implied",
+   "pages": [
+    "p.223-224"
+   ],
+   "quotes": [
+    {
+     "text": "they built a fort and ruled over some of its people, making them subservient and taking from each man a present (mann) of samn and from each woman cloaks of local weaving.",
+     "page": "p.223"
+    }
+   ]
+  }
+ ]
+}

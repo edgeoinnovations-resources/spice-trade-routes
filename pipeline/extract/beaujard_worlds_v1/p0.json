@@ -1,0 +1,911 @@
+{
+ "book_id": "beaujard_worlds_v1",
+ "chapter": {
+  "number": null,
+  "label": "Prologue",
+  "title": "Prologue: exchange networks, globalization, a systemic approach, Madagascar as periphery",
+  "pdf_pages": [
+   41,
+   69
+  ],
+  "printed_pages": "PDF 41-69 (Preface, Acknowledgments, Prologue)",
+  "summary": "The Prologue (preceded by the Preface and Acknowledgments) sets out Beaujard's world-systems framework rather than describing particular voyages. He argues that sea routes across the Indian Ocean and land routes (the Silk Roads, China–India routes via Burma, steppe routes) progressively unified Afro-Eurasia into a hierarchized world-system from the beginning of the Christian era, with five cores (China, India, western Asia, Egypt, Europe) and three maritime areas (China Sea, eastern and western Indian Ocean, the last divided between the Persian Gulf and the Red Sea). Nexus zones at the junctions of subsystems (Southeast Asia, South India and Sri Lanka, Aden and Yemen, Hormuz and Oman) prospered thanks to monsoons and location. He notes that textiles, aromatics and spices leave little archaeological trace, and introduces Madagascar as a periphery where Austronesian, Bantu and Muslim worlds met.",
+  "period_label": "4th millennium BCE to 16th c. CE (framework); system from the 1st c. CE",
+  "period_start": -3500,
+  "period_end": 1600
+ },
+ "places": [
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "China (representative point: Guangzhou/South China coast)",
+   "type": "region",
+   "lat": 23.0,
+   "lon": 113.0,
+   "coord_confidence": "region",
+   "role": "One of the five 'cores' of the Afro-Eurasian world-system from the first to the sixteenth century; preeminent from the Tang period. Terminus of the Silk Roads, the steppe routes and the China Sea maritime zone.",
+   "spices": [],
+   "pages": [
+    "PDF 52",
+    "PDF 56"
+   ],
+   "quote": {
+    "text": "As early as the Tang period, China enjoyed a preeminent position that it would maintain for the whole period under study.",
+    "page": "PDF 56"
+   }
+  },
+  {
+   "key": "central_asia",
+   "name": "Central Asia",
+   "historical_names": [
+    "Inner Asia"
+   ],
+   "modern_location": "Uzbekistan / Turkmenistan / Tajikistan (representative point near Samarkand)",
+   "type": "region",
+   "lat": 39.65,
+   "lon": 66.96,
+   "coord_confidence": "region",
+   "role": "Transit zone of the overland Silk Roads linking China with western Asia and the Mediterranean.",
+   "spices": [],
+   "pages": [
+    "PDF 52"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mediterranean",
+   "name": "Mediterranean world",
+   "historical_names": [],
+   "modern_location": "Eastern Mediterranean (representative point off the Levant/Egypt)",
+   "type": "region",
+   "lat": 34.0,
+   "lon": 30.0,
+   "coord_confidence": "region",
+   "role": "Beaujard argues the Indian Ocean became 'integrally tied to the Mediterranean' rather than evolving in parallel to it; Europe (the Mediterranean, then Portugal and northwestern Europe) is one of the five cores.",
+   "spices": [],
+   "pages": [
+    "PDF 53",
+    "PDF 56"
+   ],
+   "quote": {
+    "text": "This ocean should not be viewed as an entity that evolved in parallel to the Mediterranean, as K. Chaudhuri (1985) has suggested, but rather as an area that became integrally tied to the Mediterranean.",
+    "page": "PDF 53"
+   }
+  },
+  {
+   "key": "yunnan",
+   "name": "Yunnan (southwestern China)",
+   "historical_names": [],
+   "modern_location": "Yunnan, China",
+   "type": "region",
+   "lat": 25.0,
+   "lon": 102.7,
+   "coord_confidence": "region",
+   "role": "Chinese end of the land routes 'between China and India via Burma' (representative point; the Prologue names only China).",
+   "spices": [],
+   "pages": [
+    "PDF 52"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "upper_burma",
+   "name": "Upper Burma",
+   "historical_names": [
+    "Burma"
+   ],
+   "modern_location": "Upper Myanmar (representative point near Mandalay)",
+   "type": "region",
+   "lat": 21.97,
+   "lon": 96.08,
+   "coord_confidence": "region",
+   "role": "Transit zone of the routes between China and India via Burma.",
+   "spices": [],
+   "pages": [
+    "PDF 52"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "assam",
+   "name": "Assam / northeastern India",
+   "historical_names": [],
+   "modern_location": "Assam, India",
+   "type": "region",
+   "lat": 26.2,
+   "lon": 91.7,
+   "coord_confidence": "region",
+   "role": "Indian end of the Burma routes (representative point; the Prologue names only India).",
+   "spices": [],
+   "pages": [
+    "PDF 52"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mongolia_steppe",
+   "name": "Eastern Eurasian steppe (Mongolia)",
+   "historical_names": [],
+   "modern_location": "Mongolia",
+   "type": "region",
+   "lat": 47.0,
+   "lon": 103.0,
+   "coord_confidence": "region",
+   "role": "Eastern end of the 'routes over the steppes' (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 52"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kazakh_steppe",
+   "name": "Kazakh steppe",
+   "historical_names": [],
+   "modern_location": "Kazakhstan",
+   "type": "region",
+   "lat": 48.0,
+   "lon": 68.0,
+   "coord_confidence": "region",
+   "role": "Central section of the steppe routes (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 52"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pontic_steppe",
+   "name": "Pontic steppe (north of the Black Sea)",
+   "historical_names": [],
+   "modern_location": "Southern Ukraine / southern Russia",
+   "type": "region",
+   "lat": 47.0,
+   "lon": 36.0,
+   "coord_confidence": "region",
+   "role": "Western end of the steppe routes (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 52"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "southeast_asia",
+   "name": "Southeast Asia",
+   "historical_names": [],
+   "modern_location": "Maritime Southeast Asia (representative point near the Strait of Malacca)",
+   "type": "region",
+   "lat": 3.0,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "Zone at the intersection of two subsystems (China Sea and eastern Indian Ocean), which monsoons and strategic location made a privileged trade nexus.",
+   "spices": [],
+   "pages": [
+    "PDF 56",
+    "PDF 57"
+   ],
+   "quote": {
+    "text": "Monsoons and strategic locations gave zones intersecting two subsystems privileged positions, hence the successes of Southeast Asia, South India and Sri Lanka, Aden and Yemen, Hormuz and Oman, respectively.",
+    "page": "PDF 57"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "Chokepoint between the eastern Indian Ocean and the China Sea.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka (Taprobane/Ceylon)",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "With South India, a privileged nexus at the junction of the eastern and western Indian Ocean subsystems.",
+   "spices": [],
+   "pages": [
+    "PDF 57"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_india",
+   "name": "South India",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu / Kerala, India (representative point)",
+   "type": "region",
+   "lat": 10.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "With Sri Lanka, a privileged trade nexus between two subsystems; India is one of the five cores.",
+   "spices": [],
+   "pages": [
+    "PDF 56",
+    "PDF 57"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "With Oman, a privileged nexus at the entrance of the Persian Gulf.",
+   "spices": [],
+   "pages": [
+    "PDF 57"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "oman",
+   "name": "Oman",
+   "historical_names": [
+    "Magan (ancient)"
+   ],
+   "modern_location": "Sultanate of Oman (representative point)",
+   "type": "region",
+   "lat": 23.0,
+   "lon": 57.5,
+   "coord_confidence": "region",
+   "role": "With Hormuz, a privileged nexus between the Persian Gulf and the Sea of India.",
+   "spices": [],
+   "pages": [
+    "PDF 57"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "persian_gulf",
+   "name": "Persian Gulf",
+   "historical_names": [],
+   "modern_location": "Persian Gulf",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 51.5,
+   "coord_confidence": "region",
+   "role": "One of the two branches of the western Indian Ocean maritime area (with the Red Sea).",
+   "spices": [],
+   "pages": [
+    "PDF 56"
+   ],
+   "quote": {
+    "text": "the western Indian Ocean, with the latter area being further divided – except during some rare moments of unity – between the Persian Gulf and the Red Sea.",
+    "page": "PDF 56"
+   }
+  },
+  {
+   "key": "mesopotamia",
+   "name": "Mesopotamia / western Asia",
+   "historical_names": [],
+   "modern_location": "Iraq (representative point)",
+   "type": "region",
+   "lat": 32.5,
+   "lon": 44.5,
+   "coord_confidence": "region",
+   "role": "Western Asia is one of the five cores; Mesopotamia is the seat of the primordial states from which the book begins.",
+   "spices": [],
+   "pages": [
+    "PDF 56",
+    "PDF 59"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "With Yemen, a privileged nexus at the junction of subsystems (entrance to the Red Sea).",
+   "spices": [],
+   "pages": [
+    "PDF 57"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint at the entrance of the Red Sea.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "red_sea",
+   "name": "Red Sea",
+   "historical_names": [],
+   "modern_location": "Red Sea",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Second branch of the western Indian Ocean maritime area.",
+   "spices": [],
+   "pages": [
+    "PDF 56"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "egypt",
+   "name": "Egypt",
+   "historical_names": [],
+   "modern_location": "Egypt (representative point in the Nile valley)",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 31.0,
+   "coord_confidence": "region",
+   "role": "One of the five cores of the Afro-Eurasian world-system; one of the primordial states.",
+   "spices": [],
+   "pages": [
+    "PDF 56",
+    "PDF 59"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Beaujard's case study of a periphery formed a few centuries after the birth of the world-system; a meeting point of the Austronesian, Bantu, and Muslim worlds, though not an important node in the networks.",
+   "spices": [],
+   "pages": [
+    "PDF 66"
+   ],
+   "quote": {
+    "text": "As a meeting point between the Austronesian, Bantu, and Muslim worlds, Madagascar provides a good example of processes affecting other shores, although it was not an important node in the networks.",
+    "page": "PDF 66"
+   }
+  },
+  {
+   "key": "insular_southeast_asia",
+   "name": "Insular Southeast Asia (Indonesia)",
+   "historical_names": [
+    "Austronesian world"
+   ],
+   "modern_location": "Indonesia (representative point in the Java Sea)",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Homeland region of the Austronesians who contributed to the peopling of Madagascar (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 66"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "east_africa",
+   "name": "East African coast",
+   "historical_names": [
+    "Swahili coast"
+   ],
+   "modern_location": "Kenya / Tanzania coast (representative point)",
+   "type": "region",
+   "lat": -6.0,
+   "lon": 39.3,
+   "coord_confidence": "region",
+   "role": "Source of the Bantu (and later Muslim) contributions to Madagascar (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 66"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "p0_silk_roads",
+   "name": "The Silk Roads (China to the Mediterranean)",
+   "route_kind": "trade",
+   "waypoints": [
+    "china",
+    "central_asia",
+    "mesopotamia",
+    "mediterranean"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "central_asia",
+     "mode": "land",
+     "note": "overland via the oases (route detail not given in the Prologue)"
+    },
+    {
+     "from": "central_asia",
+     "to": "mesopotamia",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "mesopotamia",
+     "to": "mediterranean",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk (implied by the name)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Caravan roads; named only in passing as one of the terrestrial routes linking far-flung regions of the Ancient World.",
+   "period_label": "1st-16th c. CE (Afro-Eurasian world-system, as framed in the Prologue)",
+   "period_start": 1,
+   "period_end": 1600,
+   "summary": "The Prologue opens by setting the 'famed Silk Roads' alongside the Indian Ocean sea routes as the terrestrial links that, over the centuries, turned the Ancient World into a unified and hierarchized area with the Indian Ocean at its centre. No itinerary is given; waypoints are representative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 52"
+   ],
+   "quotes": [
+    {
+     "text": "At the same time, terrestrial routes linked far-flung regions of the Ancient World: these included the famed Silk Roads, but also routes between China and India via Burma, routes over the steppes, north–south routes, and more.",
+     "page": "PDF 52"
+    }
+   ]
+  },
+  {
+   "key": "p0_china_india_burma",
+   "name": "Routes between China and India via Burma",
+   "route_kind": "trade",
+   "waypoints": [
+    "yunnan",
+    "upper_burma",
+    "assam"
+   ],
+   "legs": [
+    {
+     "from": "yunnan",
+     "to": "upper_burma",
+     "mode": "land",
+     "note": "representative endpoints; the text names only China, Burma and India"
+    },
+    {
+     "from": "upper_burma",
+     "to": "assam",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland routes, mentioned without detail.",
+   "period_label": "1st-16th c. CE (Afro-Eurasian world-system, as framed in the Prologue)",
+   "period_start": 1,
+   "period_end": 1600,
+   "summary": "Beaujard lists land routes 'between China and India via Burma' among the terrestrial links of the Ancient World. Endpoints are representative points for China and India.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 52"
+   ],
+   "quotes": [
+    {
+     "text": "terrestrial routes linked far-flung regions of the Ancient World: these included the famed Silk Roads, but also routes between China and India via Burma",
+     "page": "PDF 52"
+    }
+   ]
+  },
+  {
+   "key": "p0_steppe_routes",
+   "name": "Routes over the Eurasian steppes",
+   "route_kind": "trade",
+   "waypoints": [
+    "mongolia_steppe",
+    "kazakh_steppe",
+    "pontic_steppe"
+   ],
+   "legs": [
+    {
+     "from": "mongolia_steppe",
+     "to": "kazakh_steppe",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "kazakh_steppe",
+     "to": "pontic_steppe",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland steppe routes (horse-borne/nomadic), mentioned without detail.",
+   "period_label": "1st-16th c. CE (Afro-Eurasian world-system, as framed in the Prologue)",
+   "period_start": 1,
+   "period_end": 1600,
+   "summary": "The 'routes over the steppes' are named as a further terrestrial axis of Afro-Eurasian integration, distinct from the oasis Silk Roads. Waypoints are representative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 52"
+   ],
+   "quotes": [
+    {
+     "text": "these included the famed Silk Roads, but also routes between China and India via Burma, routes over the steppes, north–south routes, and more.",
+     "page": "PDF 52"
+    }
+   ]
+  },
+  {
+   "key": "p0_china_sea_gulf_maritime",
+   "name": "Maritime axis: China Sea – eastern Indian Ocean – Persian Gulf",
+   "route_kind": "trade",
+   "waypoints": [
+    "china",
+    "strait_of_malacca",
+    "southeast_asia",
+    "sri_lanka",
+    "south_india",
+    "oman",
+    "hormuz",
+    "persian_gulf",
+    "mesopotamia"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "China Sea zone"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "southeast_asia",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "southeast_asia",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "eastern Indian Ocean (Bay of Bengal)"
+    },
+    {
+     "from": "sri_lanka",
+     "to": "south_india",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "south_india",
+     "to": "oman",
+     "mode": "sea_open",
+     "note": "western Indian Ocean (Sea of India)"
+    },
+    {
+     "from": "oman",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": "Strait of Hormuz"
+    },
+    {
+     "from": "hormuz",
+     "to": "persian_gulf",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "persian_gulf",
+     "to": "mesopotamia",
+     "mode": "river",
+     "note": "Tigris/Euphrates"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (generic)",
+     "aromatics (generic)"
+    ],
+    "other": [
+     "textiles",
+     "manufactured goods (from cores)",
+     "raw materials and slaves (from peripheries)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Governed by the monsoons (see Introduction).",
+   "duration": "",
+   "method": "Relay trade through 'archipelagos of towns'; cores sold manufactured goods, peripheries sold raw materials and slaves; nexus zones at the junctions of subsystems.",
+   "period_label": "1st-16th c. CE (Afro-Eurasian world-system, as framed in the Prologue)",
+   "period_start": 1,
+   "period_end": 1600,
+   "summary": "The Prologue divides the Asian and East African seas into three maritime areas (China Sea, eastern Indian Ocean, western Indian Ocean), linked by trade nexuses at their junctions: Southeast Asia, South India and Sri Lanka, Hormuz and Oman. This route traces the Persian Gulf branch connecting the Chinese, Indian and western Asian cores.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 53",
+    "PDF 56",
+    "PDF 57",
+    "PDF 64"
+   ],
+   "quotes": [
+    {
+     "text": "Based on geographic factors and exchange networks, the Asian and East African maritime zones can be divided into three main areas: the China Sea, the eastern Indian Ocean, and the western Indian Ocean",
+     "page": "PDF 56"
+    },
+    {
+     "text": "Textiles, aromatics, and spices generally left no trace in archaeological layers.",
+     "page": "PDF 64"
+    }
+   ]
+  },
+  {
+   "key": "p0_india_red_sea_mediterranean",
+   "name": "Maritime axis: India – Aden/Yemen – Red Sea – Egypt – Mediterranean",
+   "route_kind": "trade",
+   "waypoints": [
+    "sri_lanka",
+    "south_india",
+    "aden",
+    "bab_el_mandeb",
+    "red_sea",
+    "egypt",
+    "mediterranean"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "south_india",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "south_india",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "western Indian Ocean"
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "red_sea",
+     "to": "egypt",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "egypt",
+     "to": "mediterranean",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (generic)",
+     "aromatics (generic)"
+    ],
+    "other": [
+     "textiles",
+     "manufactured goods",
+     "raw materials"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Governed by the monsoons (see Introduction).",
+   "duration": "",
+   "method": "Relay trade through nodal ports; ties the Indian Ocean to the Mediterranean.",
+   "period_label": "1st-16th c. CE (Afro-Eurasian world-system, as framed in the Prologue)",
+   "period_start": 1,
+   "period_end": 1600,
+   "summary": "The Red Sea branch of the western Indian Ocean linked the Indian core to Egypt and Europe (the Mediterranean), with Aden and Yemen as a privileged nexus. Beaujard stresses that this made the Indian Ocean integrally tied to the Mediterranean rather than a parallel world.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 53",
+    "PDF 56",
+    "PDF 57"
+   ],
+   "quotes": [
+    {
+     "text": "Over time, from China to Europe and Africa, the routes of the ships and the roads of the caravans gradually built up a wide zone in which events and regional developments occurred interdependently.",
+     "page": "PDF 53"
+    }
+   ]
+  },
+  {
+   "key": "p0_austronesian_madagascar",
+   "name": "Austronesian settlement of Madagascar",
+   "route_kind": "migration",
+   "waypoints": [
+    "insular_southeast_asia",
+    "madagascar"
+   ],
+   "legs": [
+    {
+     "from": "insular_southeast_asia",
+     "to": "madagascar",
+     "mode": "unknown",
+     "note": "route not described in the Prologue"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Austronesians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Population movement contributing to a multicultural 'fringe culture'.",
+   "period_label": "'a few centuries after the birth of the system' (i.e. after the early centuries CE)",
+   "period_start": 300,
+   "period_end": 1000,
+   "summary": "Madagascar is introduced as a periphery formed a few centuries after the birth of the Afro-Eurasian world-system, where Austronesian, Bantu and Muslim worlds met. The Austronesian movement is implied; details come in later chapters.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 66"
+   ],
+   "quotes": [
+    {
+     "text": "Madagascar illustrates a peripheral construction that appeared a few centuries after the birth of the system.",
+     "page": "PDF 66"
+    }
+   ]
+  },
+  {
+   "key": "p0_east_africa_madagascar",
+   "name": "Bantu and Muslim connections from East Africa to Madagascar",
+   "route_kind": "migration",
+   "waypoints": [
+    "east_africa",
+    "madagascar"
+   ],
+   "legs": [
+    {
+     "from": "east_africa",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": "across the Mozambique Channel (route not described in the Prologue)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Bantu speakers",
+    "Muslims (later)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Population movements and contacts creating syncretic Malagasy societies.",
+   "period_label": "from a few centuries after the birth of the system until the 16th c.",
+   "period_start": 300,
+   "period_end": 1600,
+   "summary": "The Prologue names the Bantu and Muslim worlds as the other components meeting in Madagascar, a periphery studied until the arrival of the Portuguese in the sixteenth century.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 66"
+   ],
+   "quotes": [
+    {
+     "text": "Using all the data available up until the arrival of the Portuguese during the sixteenth century",
+     "page": "PDF 66"
+    }
+   ]
+  }
+ ]
+}

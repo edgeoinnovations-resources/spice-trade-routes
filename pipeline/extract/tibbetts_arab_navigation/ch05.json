@@ -1,0 +1,2025 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 4,
+  "label": "Fourth Fā'ida",
+  "title": "Compass Rhumbs: the star-named points of the Arab compass, their opposites, and the tirfa and zam of courses and distances",
+  "pdf_pages": [
+   151,
+   186
+  ],
+  "printed_pages": "121-156",
+  "summary": "Ibn Majid sets out the 32 star-named rhumbs of the Arab compass in opposed pairs (Pole Star/Mikh; Farqadan and Sulbar; Na‘sh and Suhail; Naqa and Himaran; ‘Aiyuq and ‘Aqrab; Vega and Iklil; Simak and Tir; Thurayya and Jauza'; al-Ta'ir). He contrasts the Indian Ocean pilots' rhumbs, tirfa and qiyas with the Mediterranean 'compass and miles', and tells of Mediterranean craft (qata'i‘, mismariyat) sailing from Europe and making landfalls 'like blind men'. Each rhumb comes with the routes it is used on: al-Tir (WSW) from Fartak to Aden; Simak and Thurayya (ENE to E by N) out of the Gulf of Berbera to India from Somalia, Zaila‘, Berbera, Aden, the Hijaz, Suakin and Dahlak, 'when the merchants had much merchandise'; and Suhail with al-Difda‘ for Damani-season landfalls on the 5-isba‘ pilgrim-ship latitude (Aden-Socotra-Laccadives-Mangalore) and the 8-isba‘ latitude (Kuria Muria-Boria). The second half argues over the tirfa (distance sailed on a rhumb per isba‘ of latitude) with worked examples in zam: Ra's al-Hadd-Zajd-Diu, off Hili to Madwara, Masira-Madwara, Madraka-Sauqira, Jidda/al-Mismara to Saiban, and Ra's al-Hadd to Socotra. He also names Munaibar-al-Atwah, Gujarat-Zanj, Sadgaon-Siam, Munaibar-Somali coast and al-Atwah-Gujarat as typical routes. One trade item appears: an Egyptian horse sold to Indians of Dabul at Jidda in the 1450s. Betel is mentioned once, in a verse on 'the pilots of the fig, the date and the betel'.",
+  "period_label": "c. 1489-90 (Ibn Majid's Fawa'id), with references to the 1450s and to earlier pilots",
+  "period_start": 1400,
+  "period_end": 1500
+ },
+ "places": [
+  {
+   "key": "darzina",
+   "name": "Darzina (cape by Aden)",
+   "historical_names": [
+    "Darzina"
+   ],
+   "modern_location": "Ras ‘Imran / Ras Kaan, west of Aden, Yemen",
+   "type": "cape",
+   "lat": 12.75,
+   "lon": 44.72,
+   "coord_confidence": "approximate",
+   "role": "Western anchor of the 5-isba‘ latitude used by pilgrim ships. Tibbetts takes it to be a cape across the bay from Aden, perhaps Ras Kaan or Ras ‘Imran (p.440).",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.440"
+   ],
+   "quote": {
+    "text": "and is used in Darzina and Soqotra and Ra’s al-Fal and Manjarur when this sea is used for pilgrim ships.",
+    "page": "p.132"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Socotra",
+   "historical_names": [
+    "Soqotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "region",
+   "role": "On the 5-isba‘ pilgrim-ship latitude. In the tirfa example, two ships out of Ra's al-Hadd meet in deep water off its ocean side.",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.135",
+    "p.156"
+   ],
+   "quote": {
+    "text": "They will meet in deep water off the ocean side of Soqotra",
+    "page": "p.156"
+   }
+  },
+  {
+   "key": "ras_al_fal",
+   "name": "Ra's al-Fal (northern Laccadives)",
+   "historical_names": [
+    "Ra's al-Fal",
+    "Juzur al-Fal"
+   ],
+   "modern_location": "Cherbaniani (Beleapani) reef, northern Lakshadweep, India",
+   "type": "island",
+   "lat": 12.3,
+   "lon": 71.9,
+   "coord_confidence": "approximate",
+   "role": "Northern tip of the Laccadives, on the same latitude as Mangalore. A waypoint on the pilgrim-ship line. Identification by Tibbetts (p.459).",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.459"
+   ],
+   "quote": {
+    "text": "and is used in Darzina and Soqotra and Ra’s al-Fal and Manjarur when this sea is used for pilgrim ships.",
+    "page": "p.132"
+   }
+  },
+  {
+   "key": "mangalore",
+   "name": "Manjarur (Mangalore)",
+   "historical_names": [
+    "Manjarur",
+    "Manjalur",
+    "Manjarur (Mangalore)"
+   ],
+   "modern_location": "Mangaluru, Karnataka, India",
+   "type": "port",
+   "lat": 12.87,
+   "lon": 74.84,
+   "coord_confidence": "exact",
+   "role": "Indian end of the 5-isba‘ pilgrim-ship latitude. Tibbetts calls Mangalore 'the port par excellence of Malabar' (p.456).",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.456"
+   ],
+   "quote": {
+    "text": "and is used in Darzina and Soqotra and Ra’s al-Fal and Manjarur when this sea is used for pilgrim ships.",
+    "page": "p.132"
+   }
+  },
+  {
+   "key": "khuriya_muriya",
+   "name": "Khuriya Muriya (Kuria Muria Islands)",
+   "historical_names": [
+    "Khuriya Muriya"
+   ],
+   "modern_location": "Hallaniyat (Kuria Muria) Islands, Oman",
+   "type": "island",
+   "lat": 17.5,
+   "lon": 56.0,
+   "coord_confidence": "approximate",
+   "role": "Arabian end of the 8-isba‘ latitude crossing to Burya. Suhail and al-Difda‘ are 'fettered' here.",
+   "spices": [],
+   "pages": [
+    "p.132-133"
+   ],
+   "quote": {
+    "text": "Whenever you come to Khuriya Muriya and the land of Burya, Suhail is “fettered” at the same figure and Difda‘ appears at five",
+    "page": "p.132"
+   }
+  },
+  {
+   "key": "ras_burya",
+   "name": "Ra's Burya / Ard Burya (Boria Headland)",
+   "historical_names": [
+    "Burya",
+    "land of Burya",
+    "Ard Burya",
+    "Ra's Burya / Ard Burya (Boria Headland)"
+   ],
+   "modern_location": "Boria headland south of Dabhol, Ratnagiri district, Maharashtra, India",
+   "type": "cape",
+   "lat": 17.42,
+   "lon": 73.18,
+   "coord_confidence": "approximate",
+   "role": "Indian end of the 8-isba‘ latitude. Tibbetts identifies Burya as Boria Headland south of Dabul (p.454).",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.454"
+   ],
+   "quote": {
+    "text": "Whenever you come to Khuriya Muriya and the land of Burya, Suhail is “fettered” at the same figure",
+    "page": "p.132"
+   }
+  },
+  {
+   "key": "fartak",
+   "name": "Ra's Fartak",
+   "historical_names": [
+    "Fartak"
+   ],
+   "modern_location": "Ras Fartak, Mahra, Yemen",
+   "type": "cape",
+   "lat": 15.63,
+   "lon": 52.23,
+   "coord_confidence": "exact",
+   "role": "Start of the long WSW voyage to Aden on the rhumb of al-Tir. Suhail and Sulbar read 6½ isba‘ here and at Sindabur, the same as the Pole Star.",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.146"
+   ],
+   "quote": {
+    "text": "The compass direction of al-Tir (ESE) is used for two long voyages one on the coast of China and the other from Fartak to Aden (WSW).",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Aden",
+    "Shamsan (its peak)"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Destination of the Fartak voyage. One of the ports from which ships leave the Gulf of Berbera for India on the Simak course.",
+   "spices": [],
+   "pages": [
+    "p.146"
+   ],
+   "quote": {
+    "text": "in order to reach India from Somalia, Zaila‘, Berbera, Aden and the whole of Yemen",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jidda",
+   "historical_names": [
+    "Jidda"
+   ],
+   "modern_location": "Jeddah, Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Port of the Hijaz. Ships leave it for Yemen and India, and a Turkish governor of Jidda is named in the horse anecdote. Leaving Jidda is a case where a pilot must work without a fixed rhumb.",
+   "spices": [],
+   "pages": [
+    "p.148",
+    "p.151",
+    "p.155-156"
+   ],
+   "quote": {
+    "text": "Because when you come out from Jidda to go to Yemen, every person sets a course which is suitable for the particular season and according to his own ability",
+    "page": "p.155"
+   }
+  },
+  {
+   "key": "mismara",
+   "name": "al-Mismara (Mismari reef)",
+   "historical_names": [
+    "al-Mismara",
+    "al-Mismara (Mismari reef)"
+   ],
+   "modern_location": "Mismari reef, south of Ras al-Aswad, off Jeddah, Saudi Arabia",
+   "type": "cape",
+   "lat": 21.15,
+   "lon": 39.05,
+   "coord_confidence": "approximate",
+   "role": "Reef south of Jidda from which bearings for routes south of Jidda begin (Tibbetts, p.400).",
+   "spices": [],
+   "pages": [
+    "p.155-156",
+    "p.400"
+   ],
+   "quote": {
+    "text": "When a pilot brings a ship out of al-Mismara and sets a course",
+    "page": "p.155"
+   }
+  },
+  {
+   "key": "saiban",
+   "name": "Saiban (Jebel al-Tair)",
+   "historical_names": [
+    "Saiban"
+   ],
+   "modern_location": "Jabal al-Tair island, southern Red Sea, Yemen",
+   "type": "island",
+   "lat": 15.54,
+   "lon": 41.83,
+   "coord_confidence": "exact",
+   "role": "Target of the SE by S leg from Jidda. Tibbetts calls it 'probably the most important landmark in the whole of the Red Sea' (p.419).",
+   "spices": [],
+   "pages": [
+    "p.155",
+    "p.419"
+   ],
+   "quote": {
+    "text": "“I have outstripped all the ships which took the bearing SSW for 6 zam and then changed SE by S for Saiban.”",
+    "page": "p.155"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab",
+   "historical_names": [
+    "Bab al-Mandab"
+   ],
+   "modern_location": "Strait between Yemen and Djibouti/Eritrea",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.35,
+   "coord_confidence": "exact",
+   "role": "Exit from the Red Sea for ships from the Hijaz, Suakin and Dahlak sailing to India.",
+   "spices": [],
+   "pages": [
+    "p.146"
+   ],
+   "quote": {
+    "text": "Simak (ENE) is used for the route coming out of the Berbera Gulf (Gulf of Aden) in order to reach India",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "al_hind",
+   "name": "al-Hind (west coast of India)",
+   "historical_names": [
+    "al-Hind",
+    "India"
+   ],
+   "modern_location": "West coast of India",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 73.7,
+   "coord_confidence": "region",
+   "role": "Generic destination 'India' of the Simak/Thurayya course out of the Gulf of Berbera. Tibbetts notes that al-Hind meant mainly the western coast (p.450).",
+   "spices": [],
+   "pages": [
+    "p.146",
+    "p.450"
+   ],
+   "quote": {
+    "text": "in order to reach India from Somalia, Zaila‘, Berbera, Aden and the whole of Yemen, Hijaz, Suakin, Dahlak and Tihamah.",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "suakin",
+   "name": "Suakin",
+   "historical_names": [
+    "Suakin"
+   ],
+   "modern_location": "Suakin, Sudan",
+   "type": "port",
+   "lat": 19.11,
+   "lon": 37.33,
+   "coord_confidence": "exact",
+   "role": "Red Sea port from which ships sail on the Simak course to India.",
+   "spices": [],
+   "pages": [
+    "p.146"
+   ],
+   "quote": {
+    "text": "Hijaz, Suakin, Dahlak and Tihamah.",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "dahlak",
+   "name": "Dahlak Islands",
+   "historical_names": [
+    "Dahlak"
+   ],
+   "modern_location": "Dahlak Archipelago, Eritrea",
+   "type": "island",
+   "lat": 15.7,
+   "lon": 40.1,
+   "coord_confidence": "approximate",
+   "role": "Red Sea island port from which ships sail on the Simak course to India.",
+   "spices": [],
+   "pages": [
+    "p.146"
+   ],
+   "quote": {
+    "text": "Hijaz, Suakin, Dahlak and Tihamah.",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "zaila",
+   "name": "Zaila‘",
+   "historical_names": [
+    "Zaila‘"
+   ],
+   "modern_location": "Zeila, Somaliland",
+   "type": "port",
+   "lat": 11.35,
+   "lon": 43.47,
+   "coord_confidence": "exact",
+   "role": "Somali port from which ships take the Simak course out of the Gulf of Berbera to India. Tibbetts calls it 'the important port of the time' (p.422).",
+   "spices": [],
+   "pages": [
+    "p.146",
+    "p.422"
+   ],
+   "quote": {
+    "text": "in order to reach India from Somalia, Zaila‘, Berbera, Aden",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Berbera",
+   "historical_names": [
+    "Berbera"
+   ],
+   "modern_location": "Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "exact",
+   "role": "Somali port of the Gulf of Berbera. A starting point for India on the Simak course.",
+   "spices": [],
+   "pages": [
+    "p.146"
+   ],
+   "quote": {
+    "text": "in order to reach India from Somalia, Zaila‘, Berbera, Aden",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [
+    "Guardafui"
+   ],
+   "modern_location": "Cape Guardafui, Puntland, Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Aiming point in Ibn Majid's verse on his merchant voyages on Thurayya and Simak. Suhail and al-Zalim read the same as the Pole Star here. Pilots should not make landfalls here by southern stars without moonlight.",
+   "spices": [],
+   "pages": [
+    "p.135",
+    "p.146"
+   ],
+   "quote": {
+    "text": "It is desirable that you should not make a landfall relying on star measurements at Guardafui or Hafuni or anywhere in the first northern climate unless it is moonlight",
+    "page": "p.135"
+   }
+  },
+  {
+   "key": "qartal",
+   "name": "Qartal (Malabar mountain landmark)",
+   "historical_names": [
+    "Qartal"
+   ],
+   "modern_location": "Coast below Kodachadri peak (Western Ghats), Udupi district, Karnataka, India",
+   "type": "region",
+   "lat": 13.86,
+   "lon": 74.62,
+   "coord_confidence": "approximate",
+   "role": "Mountain landmark of the Malabar coast, used as an aiming point on the voyage from the Gulf of Aden. Tibbetts suggests Kodachadri. Coordinates are placed on the coast below it (p.456).",
+   "spices": [],
+   "pages": [
+    "p.146",
+    "p.456"
+   ],
+   "quote": {
+    "text": "Thurayya and Simak were my aiming points / When I was bound for Guardafui and Qartal",
+    "page": "p.146"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Egypt (Cairo)",
+   "historical_names": [
+    "Egypt"
+   ],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "region",
+   "role": "Source of the 'Egyptian horse' bought by Indians of Dabul. Seat of the Mamluk ('Turkish') sultans whom Ibn Majid lists.",
+   "spices": [],
+   "pages": [
+    "p.148-149"
+   ],
+   "quote": {
+    "text": "It was an Egyptian horse bought by some Indians of Dabul for about 500 ashrafi",
+    "page": "p.148"
+   }
+  },
+  {
+   "key": "dabhol",
+   "name": "Dabul (Dabhol)",
+   "historical_names": [
+    "Dabul",
+    "Dabul (Dabhol)"
+   ],
+   "modern_location": "Dabhol, Ratnagiri district, Maharashtra, India",
+   "type": "port",
+   "lat": 17.59,
+   "lon": 73.17,
+   "coord_confidence": "exact",
+   "role": "Home of the Indian buyers of an Egyptian horse at Jidda in the 1450s.",
+   "spices": [],
+   "pages": [
+    "p.148"
+   ],
+   "quote": {
+    "text": "It was an Egyptian horse bought by some Indians of Dabul for about 500 ashrafi in the time of Sidun, the Turkish governor of Jidda, whose Sultan was Inal al-Ajrud.",
+    "page": "p.148"
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ra's al-Hadd",
+   "historical_names": [
+    "Ra's al-Hadd",
+    "Ra's al-Jumjuma",
+    "al-Hadd"
+   ],
+   "modern_location": "Ras al-Hadd, Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "Latitude reference (11 isba‘ Pole Star) and starting point of worked tirfa examples to Zajd/Diu and to Socotra. Tibbetts calls it 'the most important cape in the whole Indian Ocean' for the Arab pilots and says it was also called Ra's al-Jumjuma (p.444).",
+   "spices": [],
+   "pages": [
+    "p.131-135",
+    "p.152",
+    "p.154",
+    "p.156",
+    "p.444"
+   ],
+   "quote": {
+    "text": "For example, when you have taken your latitude at Ra’s al-Hadd (it is 11° P.S.)",
+    "page": "p.154"
+   }
+  },
+  {
+   "key": "ras_zajd",
+   "name": "Ra's Zajd (Cape Dwarka)",
+   "historical_names": [
+    "Zajd",
+    "Ra's Zajd",
+    "Ra's Zajd (Cape Dwarka)"
+   ],
+   "modern_location": "Dwarka point (Jagat), Saurashtra, Gujarat, India",
+   "type": "cape",
+   "lat": 22.24,
+   "lon": 68.97,
+   "coord_confidence": "approximate",
+   "role": "Turning point in the two-bearing route from Ra's al-Hadd to Diu. Tibbetts calls it 'the key point for reaching the Indian coast' because it is on the latitude of Ra's al-Hadd (p.449).",
+   "spices": [],
+   "pages": [
+    "p.152",
+    "p.449"
+   ],
+   "quote": {
+    "text": "such as from Ra’s al-Hadd to Zajd which is 40 zam and from Zajd to al-Diu which is 16 zam, the total being 56 zam on two bearings.",
+    "page": "p.152"
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu",
+   "historical_names": [
+    "al-Diu"
+   ],
+   "modern_location": "Diu, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "End of the Ra's al-Hadd-Zajd-Diu route example.",
+   "spices": [],
+   "pages": [
+    "p.152"
+   ],
+   "quote": {
+    "text": "from Zajd to al-Diu which is 16 zam",
+    "page": "p.152"
+   }
+  },
+  {
+   "key": "diu_head",
+   "name": "Ra's Madwara (Diu Head)",
+   "historical_names": [
+    "Madwara",
+    "Ra's Madwara",
+    "Ra's Madwara (Diu Head)"
+   ],
+   "modern_location": "Diu Head, southern point of Saurashtra, India",
+   "type": "cape",
+   "lat": 20.69,
+   "lon": 70.89,
+   "coord_confidence": "approximate",
+   "role": "Landfall at 10 isba‘ Pole Star, reached from off Hili and from Masira in the worked examples. In a verse, the pilots 'of the fig, the date and the betel' are guided over Madwara by Sulbar. Identified as Diu Head by Tibbetts (p.451).",
+   "spices": [
+    "betel"
+   ],
+   "pages": [
+    "p.125",
+    "p.152-153",
+    "p.451"
+   ],
+   "quote": {
+    "text": "By your life, had it not been for Sulbar, the pilots / Of the fig, the date and the betel would never have been guided. / No instrument which they use over Madwara is like it",
+    "page": "p.125"
+   }
+  },
+  {
+   "key": "mount_delly",
+   "name": "Hili (Mount Eli / Mount Delly)",
+   "historical_names": [
+    "Hili",
+    "Hili (Mount Eli / Mount Delly)"
+   ],
+   "modern_location": "Ezhimala (Mount Delly), Kannur district, Kerala, India",
+   "type": "cape",
+   "lat": 12.03,
+   "lon": 75.21,
+   "coord_confidence": "exact",
+   "role": "Malabar landmark at 4 isba‘ Pole Star. In the tirfa example a ship 36 zam off Hili sails to Madwara.",
+   "spices": [],
+   "pages": [
+    "p.152-153",
+    "p.457"
+   ],
+   "quote": {
+    "text": "there is a ship 36 zam off Hili at 4° P.S. It then travels on one bearing 56 zam to find Ra’s Madwara",
+    "page": "p.152"
+   }
+  },
+  {
+   "key": "masira",
+   "name": "Masira Island",
+   "historical_names": [
+    "Masira"
+   ],
+   "modern_location": "Masirah Island, Oman",
+   "type": "island",
+   "lat": 20.42,
+   "lon": 58.8,
+   "coord_confidence": "exact",
+   "role": "Arabian end of the Masira-Madwara crossing, on the same latitude (10 isba‘) as Madwara.",
+   "spices": [],
+   "pages": [
+    "p.153"
+   ],
+   "quote": {
+    "text": "The distance from Masira to Madwara has been calculated at 29½ zam but it is actually 52 zam",
+    "page": "p.153"
+   }
+  },
+  {
+   "key": "ras_madraka",
+   "name": "Ra's Madraka",
+   "historical_names": [
+    "Madraka",
+    "Cabo de Matraca",
+    "Ra's Madraka"
+   ],
+   "modern_location": "Ras Madrakah, Oman",
+   "type": "cape",
+   "lat": 19.0,
+   "lon": 57.85,
+   "coord_confidence": "exact",
+   "role": "Cape on the Omani coast. Its run to Sauqira shows actual sailing times against 'theoretical' zam.",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.152",
+    "p.443"
+   ],
+   "quote": {
+    "text": "from Madraka to Sauqira is 16 zam theoretically and the ship will make it into less than eight",
+    "page": "p.152"
+   }
+  },
+  {
+   "key": "sauqira",
+   "name": "Sauqira",
+   "historical_names": [
+    "Sauqira"
+   ],
+   "modern_location": "Ras Sawqirah / Sawqirah Bay, Oman",
+   "type": "cape",
+   "lat": 18.16,
+   "lon": 56.55,
+   "coord_confidence": "approximate",
+   "role": "End of the Madraka-Sauqira run. Tibbetts places it at 8 isba‘ on the Arab coast (p.443).",
+   "spices": [],
+   "pages": [
+    "p.152",
+    "p.443"
+   ],
+   "quote": {
+    "text": "and an exceptional one will reduce it into six, and a loaded one, ten",
+    "page": "p.152"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast (Munaibar)",
+   "historical_names": [
+    "Munaibar",
+    "Mulaibar"
+   ],
+   "modern_location": "Kerala and coastal Karnataka, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Starting point of routes to al-Atwah (Arab coast) and to the Somali coast, and of the passage round Ceylon.",
+   "spices": [],
+   "pages": [
+    "p.147",
+    "p.151",
+    "p.155"
+   ],
+   "quote": {
+    "text": "Examples are in the routes from Munaibar to the Somali coast and from al-Atwah to Gujerat.",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "atwah_coast",
+   "name": "al-Atwah coast (Oman, Ra's al-Hadd to Masira)",
+   "historical_names": [
+    "al-Atwah"
+   ],
+   "modern_location": "Coast of Oman from Ras al-Hadd to Masirah",
+   "type": "region",
+   "lat": 21.5,
+   "lon": 59.4,
+   "coord_confidence": "region",
+   "role": "Arab coast at one end of routes to and from Malabar and Gujarat. Tibbetts defines it as the coast from Ra's al-Hadd to Masira (p.439).",
+   "spices": [],
+   "pages": [
+    "p.151",
+    "p.439"
+   ],
+   "quote": {
+    "text": "such routes as those from Munaibar to al-Atwah (Arab coast)",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [
+    "Gujerat"
+   ],
+   "modern_location": "Gujarat coast, India",
+   "type": "region",
+   "lat": 21.6,
+   "lon": 72.3,
+   "coord_confidence": "region",
+   "role": "Origin of the route to Zanj and destination of the route from al-Atwah.",
+   "spices": [],
+   "pages": [
+    "p.151"
+   ],
+   "quote": {
+    "text": "from Gujerat to al-Zanj",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "zanj",
+   "name": "Zanj (East African coast)",
+   "historical_names": [
+    "al-Zanj"
+   ],
+   "modern_location": "Swahili coast, Kenya/Tanzania",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 39.6,
+   "coord_confidence": "region",
+   "role": "Destination of the Gujarat-Zanj route, sailed on a southerly bearing.",
+   "spices": [],
+   "pages": [
+    "p.151"
+   ],
+   "quote": {
+    "text": "from Gujerat to al-Zanj",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Sadjam (Satgaon)",
+   "historical_names": [
+    "Sadjam",
+    "Sarjam",
+    "Sadgaon"
+   ],
+   "modern_location": "Satgaon on the Hooghly, West Bengal, India",
+   "type": "port",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "exact",
+   "role": "Bengal port from which the route runs to 'the end of Siam'. Identified as Satgaon by Tibbetts (p.469).",
+   "spices": [],
+   "pages": [
+    "p.151",
+    "p.469"
+   ],
+   "quote": {
+    "text": "or from Sadjam (Sadgaon) to the end of Siam",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "siam_coast",
+   "name": "End of Siam (Siamese coast)",
+   "historical_names": [
+    "the end of Siam"
+   ],
+   "modern_location": "Siamese/Tenasserim coast of the Andaman Sea (exact point unspecified)",
+   "type": "region",
+   "lat": 11.5,
+   "lon": 98.7,
+   "coord_confidence": "region",
+   "role": "Destination of the route from Sadjam (Satgaon). The text gives no fixed point.",
+   "spices": [],
+   "pages": [
+    "p.151"
+   ],
+   "quote": {
+    "text": "or from Sadjam (Sadgaon) to the end of Siam",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "somali_coast",
+   "name": "Somali coast",
+   "historical_names": [
+    "Somali coast",
+    "Somalia"
+   ],
+   "modern_location": "Northern Somali coast, Somalia/Somaliland",
+   "type": "region",
+   "lat": 10.6,
+   "lon": 49.0,
+   "coord_confidence": "region",
+   "role": "Destination of the Munaibar-Somali coast route, sailed on the shaqaqat rhumbs (near E-W), where latitude must be checked.",
+   "spices": [],
+   "pages": [
+    "p.146",
+    "p.151"
+   ],
+   "quote": {
+    "text": "Examples are in the routes from Munaibar to the Somali coast",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, Tamil Nadu, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Rounded on the way from Munaibar to the south-east corner of Ceylon (geography).",
+   "spices": [],
+   "pages": [
+    "p.155"
+   ],
+   "quote": {
+    "text": "or around Ceylon until you have passed round the south-east corner of it when you come out from Munaibar",
+    "page": "p.155"
+   }
+  },
+  {
+   "key": "ceylon_southeast",
+   "name": "South-east corner of Ceylon",
+   "historical_names": [
+    "Ceylon",
+    "Jailan"
+   ],
+   "modern_location": "South-east coast of Sri Lanka (Kirinda/Yala area)",
+   "type": "cape",
+   "lat": 6.25,
+   "lon": 81.6,
+   "coord_confidence": "approximate",
+   "role": "Point a ship from Munaibar must round before tirfa reckoning can be used again.",
+   "spices": [],
+   "pages": [
+    "p.151",
+    "p.155"
+   ],
+   "quote": {
+    "text": "The tirfa is not used in narrow straits or among islands in the sea, or around Ceylon until you have passed round the south-east corner of it",
+    "page": "p.155"
+   }
+  },
+  {
+   "key": "anjediva",
+   "name": "Azadiyu (Anjediva)",
+   "historical_names": [
+    "Azadiyu",
+    "Azadiyu (Anjediva)"
+   ],
+   "modern_location": "Anjediva Island, Karwar, Karnataka, India",
+   "type": "island",
+   "lat": 14.76,
+   "lon": 74.11,
+   "coord_confidence": "exact",
+   "role": "Bearing island on the Indian coast. Used in the example of a ship 21 zam off it sailing ENE to Dandabashi. Identified as Anjediva by Tibbetts (p.456).",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.147-148",
+    "p.456"
+   ],
+   "quote": {
+    "text": "a ship is 21 zam from Azadiyu, and the nearest point of Mulaibar to the ship is the direction ENE",
+    "page": "p.147"
+   }
+  },
+  {
+   "key": "dandabasi",
+   "name": "Dandabashi",
+   "historical_names": [
+    "Dandabashi",
+    "Dandabasi"
+   ],
+   "modern_location": "Near Malvan (Dandi Bandar) or Vingorla Rocks, Sindhudurg, Maharashtra, India",
+   "type": "port",
+   "lat": 16.05,
+   "lon": 73.46,
+   "coord_confidence": "approximate",
+   "role": "Point 1 isba‘ north of Azadiyu, reached on the ENE course in the tirfa example. Tibbetts offers Malvan's Dandi Bandar or the Vingorla rocks (p.455).",
+   "spices": [],
+   "pages": [
+    "p.147-148",
+    "p.455"
+   ],
+   "quote": {
+    "text": "but when it travels ENE, then it will not reach Dandabashi except it travels more than 21 zam",
+    "page": "p.147"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Sindabur (Goa)",
+   "historical_names": [
+    "Sindabur",
+    "Juwah Sindabur"
+   ],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "On the same latitude (6½ isba‘) as Fartak. Tibbetts identifies Sindabur as Goa (p.455).",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.455"
+   ],
+   "quote": {
+    "text": "Suhail and Sulbar are accurate at 6° P.S. when they are 7 isba‘ and at Sindabur and Fartak they are 6½°, the same as the Pole Star.",
+    "page": "p.132"
+   }
+  },
+  {
+   "key": "honavar",
+   "name": "Hunnawar (Honavar)",
+   "historical_names": [
+    "Hunnawar",
+    "Hunnawar (Honavar)"
+   ],
+   "modern_location": "Honavar, Uttara Kannada, Karnataka, India",
+   "type": "port",
+   "lat": 14.28,
+   "lon": 74.44,
+   "coord_confidence": "exact",
+   "role": "Indian landmark where Suhail and Sulbar read seven isba‘ when the Pleiades culminate.",
+   "spices": [],
+   "pages": [
+    "p.132",
+    "p.456"
+   ],
+   "quote": {
+    "text": "Two stars in Hunnawar are seven isba‘ / When the Pleiades culminate, and six in Sajar.",
+    "page": "p.132"
+   }
+  },
+  {
+   "key": "dib_maldives",
+   "name": "al-Dib (Maldives)",
+   "historical_names": [
+    "al-Dib",
+    "Dibajat"
+   ],
+   "modern_location": "Maldives",
+   "type": "island",
+   "lat": 3.2,
+   "lon": 73.2,
+   "coord_confidence": "region",
+   "role": "Near-equatorial destination ('low coast') where ‘Aiyuq 'fettered' moves faster than its companion Vega.",
+   "spices": [],
+   "pages": [
+    "p.137"
+   ],
+   "quote": {
+    "text": "such as the routes to Kalikut, al-Dib or Shiyubad (i.e. Below the Wind)",
+    "page": "p.137"
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Kalikut (Calicut)",
+   "historical_names": [
+    "Kalikut"
+   ],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Named among the near-equatorial 'routes to' destinations where star readings behave differently.",
+   "spices": [],
+   "pages": [
+    "p.137"
+   ],
+   "quote": {
+    "text": "such as the routes to Kalikut, al-Dib or Shiyubad (i.e. Below the Wind)",
+    "page": "p.137"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [
+    "Sofala"
+   ],
+   "modern_location": "Sofala, Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "region",
+   "role": "Southern lands where the fifth and sixth stars of the Plough are used for latitude when the Farqadan are invisible.",
+   "spices": [],
+   "pages": [
+    "p.134"
+   ],
+   "quote": {
+    "text": "they are used for latitude measurements in the lands of Sofala when the Farqadan are invisible.",
+    "page": "p.134"
+   }
+  },
+  {
+   "key": "surat",
+   "name": "Surat",
+   "historical_names": [
+    "Surat"
+   ],
+   "modern_location": "Surat, Gujarat, India",
+   "type": "port",
+   "lat": 21.17,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "Port whose approaches, like Jidda's and Bengal's, need the zam-per-rhumb calculation because there is 'no known route' among shoals.",
+   "spices": [],
+   "pages": [
+    "p.151"
+   ],
+   "quote": {
+    "text": "such as coming out from Jidda, Surat or Bengal or for rounding Ceylon",
+    "page": "p.151"
+   }
+  },
+  {
+   "key": "ghubbat_al_hashish",
+   "name": "Gulf of Hashish",
+   "historical_names": [
+    "Ghubbat al-Hashish"
+   ],
+   "modern_location": "Bay near Masirah (Hikman peninsula) or Sawqirah Bay, Oman (Tibbetts undecided)",
+   "type": "region",
+   "lat": 20.4,
+   "lon": 58.1,
+   "coord_confidence": "approximate",
+   "role": "Dangerous bay on the Omani coast, approached westwards in the Kaws (SW) wind on WNW or NW by W. Pilots should keep in 60 fathoms unless there is a northerly wind. The neighbouring Bay of Tihan is unidentified.",
+   "spices": [],
+   "pages": [
+    "p.153",
+    "p.443"
+   ],
+   "quote": {
+    "text": "especially in such places as the Bay of Tihan or the Gulf of Hashish when you are making a landfall towards the west, in the Kaws wind.",
+    "page": "p.153"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch05_aden_manjarur_pilgrim",
+   "name": "Pilgrim-ship latitude: Darzina (Aden) - Socotra - Ra's al-Fal - Manjarur (Mangalore)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "darzina",
+    "socotra",
+    "ras_al_fal",
+    "mangalore"
+   ],
+   "legs": [
+    {
+     "from": "darzina",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "east along the 5-isba‘ Pole Star latitude"
+    },
+    {
+     "from": "socotra",
+     "to": "ras_al_fal",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea on the same latitude"
+    },
+    {
+     "from": "ras_al_fal",
+     "to": "mangalore",
+     "mode": "sea_open",
+     "note": "from the northern Laccadives to the Malabar coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "pilgrims"
+    ]
+   },
+   "carriers": [
+    "pilgrim ships"
+   ],
+   "vessels": [
+    "pilgrim ships"
+   ],
+   "seasonality": "Damani season (late SW monsoon. Tibbetts: mid-August to end of September, p.133)",
+   "duration": "",
+   "method": "Latitude sailing along 5 isba‘ Pole Star (beginning of the second climate). Landfall by Suhail 'fettered' at 4 isba‘ with al-Difda‘ at 11, a reading valid 'east and west throughout all the world' on this latitude. Tibbetts adds Sulaiman al-Mahri's distances for this parallel (p.359): Shamsan (Aden)-Mami Soqotra 39 zam, Mami Soqotra-Ra's al-Fal 88 zam, Ra's al-Fal-Manjarur 20 zam, total 147 zam.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ibn Majid says the Suhail/Difda‘ star pair is used along the 5-isba‘ latitude through Darzina (by Aden), Socotra, Ra's al-Fal (the northern Laccadives) and Manjarur (Mangalore) 'when this sea is used for pilgrim ships'. This is the direct latitude line between Aden and Malabar. The places are identified from Tibbetts's commentary.",
+   "evidence": "explicit",
+   "pages": [
+    "p.132",
+    "p.359",
+    "p.440",
+    "p.459"
+   ],
+   "quotes": [
+    {
+     "text": "Those who sail in the Damani season use it for making landfalls throughout the whole of India and on the Arab coasts using Suhail fettered at 4° with al-Difda‘ at 11°.",
+     "page": "p.132"
+    },
+    {
+     "text": "and is used in Darzina and Soqotra and Ra’s al-Fal and Manjarur when this sea is used for pilgrim ships. It is correct in the same latitude as these places, east and west throughout all the world.",
+     "page": "p.132"
+    }
+   ]
+  },
+  {
+   "key": "ch05_khuriyamuriya_burya",
+   "name": "8-isba‘ latitude: Khuriya Muriya to the land of Burya (Boria)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "khuriya_muriya",
+    "ras_burya"
+   ],
+   "legs": [
+    {
+     "from": "khuriya_muriya",
+     "to": "ras_burya",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea along the 8-isba‘ Pole Star latitude"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Damani season ('the middle of the season ... and the beginning of it')",
+   "duration": "",
+   "method": "Latitude 8 isba‘ Pole Star. Suhail 'fettered' at 4 isba‘ with al-Difda‘ at 5. For every isba‘ the Pole Star rises, Difda‘ falls 2. If Difda‘ is about to set, re-fetter: Suhail at 3 gives Difda‘ 7, and so on, one isba‘ of Suhail for two of Difda‘. Tibbetts cites Sulaiman al-Mahri's 8° P.S. distance Sauqira-Ra's Burya as 90 zam (p.359).",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Khuriya Muriya (the Kuria Muria islands) and the land of Burya (Boria headland south of Dabul) lie on the same latitude. Ibn Majid gives the Suhail/Difda‘ settings for this crossing and for re-basing them when clouds threaten or Difda‘ sets. In the same passage he names voyages to Sind, Bengal, China, the Hijaz and the African Red Sea coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.132-133",
+    "p.359",
+    "p.454"
+   ],
+   "quotes": [
+    {
+     "text": "Whenever you come to Khuriya Muriya and the land of Burya, Suhail is “fettered” at the same figure and Difda‘ appears at five",
+     "page": "p.132"
+    },
+    {
+     "text": "or are setting out for the land of Sind, Bengal, China, the Hijaz (coast of Medina) or the African coast of the Red Sea and you need a guide",
+     "page": "p.132"
+    },
+    {
+     "text": "This will be in the middle of the season, i.e. the Damani season, and the beginning of it.",
+     "page": "p.133"
+    }
+   ]
+  },
+  {
+   "key": "ch05_fartak_aden_tir",
+   "name": "Fartak to Aden on the rhumb of al-Tir (WSW)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "fartak",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "fartak",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": "WSW along the South Arabian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Course WSW, the reciprocal of al-Tir (Sirius, ESE). Fartak lies at 6½ isba‘ (Suhail and Sulbar equal the Pole Star there, p.132).",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ibn Majid gives Fartak-Aden as one of the two long voyages sailed on the al-Tir rhumb. The other runs 'on the coast of China' and has no named ports.",
+   "evidence": "explicit",
+   "pages": [
+    "p.146"
+   ],
+   "quotes": [
+    {
+     "text": "The compass direction of al-Tir (ESE) is used for two long voyages one on the coast of China and the other from Fartak to Aden (WSW).",
+     "page": "p.146"
+    }
+   ]
+  },
+  {
+   "key": "ch05_jidda_india_simak",
+   "name": "Hijaz (Jidda) to India out of the Gulf of Berbera on Simak (ENE)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "al_hind"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "al_hind",
+     "mode": "sea_open",
+     "note": "out of the Gulf of Berbera on ENE (Simak), varying to E by N (Thurayya)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Course ENE (rhumb of Simak al-Ramih, Arcturus) varying to E by N (rhumb of Thurayya) out of the Gulf of Berbera (cf. the Third Fa'ida, p.90).",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The Simak course is the standard way out of the Gulf of Aden to India for ships from the Hijaz and Yemen, as well as from the African ports.",
+   "evidence": "explicit",
+   "pages": [
+    "p.146"
+   ],
+   "quotes": [
+    {
+     "text": "Simak (ENE) is used for the route coming out of the Berbera Gulf (Gulf of Aden) in order to reach India from Somalia, Zaila‘, Berbera, Aden and the whole of Yemen, Hijaz, Suakin, Dahlak and Tihamah.",
+     "page": "p.146"
+    },
+    {
+     "text": "This course varies between Simak and al-Thurayya (E by N)",
+     "page": "p.146"
+    }
+   ]
+  },
+  {
+   "key": "ch05_suakin_dahlak_india_simak",
+   "name": "Suakin and Dahlak to India out of the Gulf of Berbera on Simak (ENE)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "suakin",
+    "dahlak",
+    "bab_el_mandeb",
+    "al_hind"
+   ],
+   "legs": [
+    {
+     "from": "suakin",
+     "to": "dahlak",
+     "mode": "sea_coastal",
+     "note": "south along the African Red Sea coast"
+    },
+    {
+     "from": "dahlak",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "al_hind",
+     "mode": "sea_open",
+     "note": "ENE varying to E by N out of the Gulf of Berbera"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Course ENE (Simak) varying to E by N (Thurayya) after leaving the Red Sea.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Suakin and Dahlak on the African side of the Red Sea are among the ports whose India-bound ships use the Simak course out of the Gulf of Aden. Ibn Majid lists them as separate origins. The order Suakin-Dahlak follows the coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.146"
+   ],
+   "quotes": [
+    {
+     "text": "Simak (ENE) is used for the route coming out of the Berbera Gulf (Gulf of Aden) in order to reach India from Somalia, Zaila‘, Berbera, Aden and the whole of Yemen, Hijaz, Suakin, Dahlak and Tihamah.",
+     "page": "p.146"
+    }
+   ]
+  },
+  {
+   "key": "ch05_zaila_berbera_india_simak",
+   "name": "Zaila‘ and Berbera (Somalia) to India on Simak (ENE)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zaila",
+    "berbera",
+    "al_hind"
+   ],
+   "legs": [
+    {
+     "from": "zaila",
+     "to": "berbera",
+     "mode": "sea_coastal",
+     "note": "along the Somali shore of the Gulf of Berbera"
+    },
+    {
+     "from": "berbera",
+     "to": "al_hind",
+     "mode": "sea_open",
+     "note": "ENE varying to E by N out of the Gulf"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Course ENE (Simak) varying to E by N (Thurayya).",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ships from the Somali ports of Zaila‘ and Berbera reach India by the same Simak course out of the Gulf of Aden.",
+   "evidence": "explicit",
+   "pages": [
+    "p.146"
+   ],
+   "quotes": [
+    {
+     "text": "in order to reach India from Somalia, Zaila‘, Berbera, Aden and the whole of Yemen",
+     "page": "p.146"
+    }
+   ]
+  },
+  {
+   "key": "ch05_aden_guardafui_qartal",
+   "name": "Ibn Majid's merchant voyages: Gulf of Aden to Guardafui and Qartal (Malabar)",
+   "route_kind": "trade",
+   "waypoints": [
+    "aden",
+    "cape_guardafui",
+    "qartal"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "out of the Gulf of Berbera on Thurayya/Simak"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "qartal",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea to the Malabar landmark Qartal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "merchants' merchandise (unspecified)"
+    ]
+   },
+   "carriers": [
+    "merchants",
+    "Ahmad ibn Majid (pilot)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Aiming points Thurayya (E by N) and Simak (ENE). Merchant voyages piloted by Ibn Majid.",
+   "period_label": "15th c. (Ibn Majid's earlier career)",
+   "period_start": 1450,
+   "period_end": 1490,
+   "summary": "In a nostalgic poem Ibn Majid recalls steering on Thurayya and Simak 'bound for Guardafui and Qartal' (a Malabar mountain landmark) in days 'when the merchants had much merchandise'. He laments that 'the stars and the sea are not as they used to be'. The starting port is implied by the Gulf of Aden context, not named.",
+   "evidence": "implied",
+   "pages": [
+    "p.146",
+    "p.456"
+   ],
+   "quotes": [
+    {
+     "text": "Thurayya and Simak were my aiming points / When I was bound for Guardafui and Qartal, / At the time when the merchants had much merchandise / And they had generosity, cheerfulness and luxury.",
+     "page": "p.146"
+    },
+    {
+     "text": "The suns have now set and the stars and the sea are not / As they used to be of old.",
+     "page": "p.146"
+    }
+   ]
+  },
+  {
+   "key": "ch05_egypt_jidda_dabul_horse",
+   "name": "Egyptian horse sold at Jidda to Indians of Dabul",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "jeddah",
+    "bab_el_mandeb",
+    "dabhol"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "jeddah",
+     "mode": "unknown",
+     "note": "how the horse reached Jidda is not stated"
+    },
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "implied onward shipment"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "dabhol",
+     "mode": "sea_open",
+     "note": "implied onward shipment to the buyers' home port"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "horses (an Egyptian black horse, c. 500 ashrafi)"
+    ]
+   },
+   "carriers": [
+    "Indian merchants of Dabul"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase for gold coin (ashrafi) at Jidda under the Mamluk governor",
+   "period_label": "1453-1460 (reign of Sultan Inal)",
+   "period_start": 1453,
+   "period_end": 1460,
+   "summary": "In a digression on Thurayya, Ibn Majid tells of a black Egyptian horse with a white blaze bought by Indians of Dabul for about 500 ashrafi, when Sidun was Mamluk governor of Jidda under Sultan Inal (1453-60). The sale shows Indian buyers of Egyptian horses at Jidda. The shipment to Dabul is implied, not described.",
+   "evidence": "implied",
+   "pages": [
+    "p.148-149"
+   ],
+   "quotes": [
+    {
+     "text": "It was an Egyptian horse bought by some Indians of Dabul for about 500 ashrafi in the time of Sidun, the Turkish governor of Jidda, whose Sultan was Inal al-Ajrud.",
+     "page": "p.148"
+    }
+   ]
+  },
+  {
+   "key": "ch05_rashadd_zajd_diu",
+   "name": "Ra's al-Hadd to Zajd (Dwarka) and Diu on two bearings",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "ras_zajd",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "ras_zajd",
+     "mode": "sea_open",
+     "note": "40 zam across the Arabian Sea on the 11-isba‘ latitude"
+    },
+    {
+     "from": "ras_zajd",
+     "to": "diu",
+     "mode": "sea_coastal",
+     "note": "16 zam along Saurashtra"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "56 zam on two bearings (a zam of route distance = 3 hours' sailing, Tibbetts p.152 n.114)",
+   "method": "Ra's al-Hadd at 11 isba‘ Pole Star. Ra's al-Hadd-Zajd 40 zam, Zajd-Diu 16 zam, total 56 zam on two bearings. A single direct bearing is shorter, found by 'dividing the card' with bearings, latitude, tirfa and zam counting. Tibbetts: Zajd is on the latitude of Ra's al-Hadd (p.449).",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "A worked example of 'dividing the card': the dog-leg run from Ra's al-Hadd across to Zajd (Cape Dwarka) and down to Diu is 56 zam, and a single bearing will be shorter. Zajd was the key landfall for India on the Ra's al-Hadd latitude.",
+   "evidence": "explicit",
+   "pages": [
+    "p.152",
+    "p.449"
+   ],
+   "quotes": [
+    {
+     "text": "such as from Ra’s al-Hadd to Zajd which is 40 zam and from Zajd to al-Diu which is 16 zam, the total being 56 zam on two bearings.",
+     "page": "p.152"
+    }
+   ]
+  },
+  {
+   "key": "ch05_hili_madwara",
+   "name": "From off Hili (Malabar) to Ra's Madwara (Diu Head)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mount_delly",
+    "diu_head"
+   ],
+   "legs": [
+    {
+     "from": "mount_delly",
+     "to": "diu_head",
+     "mode": "sea_open",
+     "note": "from a point 36 zam off Hili, northward across the open sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "56 zam",
+   "method": "Start 36 zam off Hili at 4 isba‘ Pole Star. Ra's Madwara at 10 isba‘, a rise of 6 isba‘ = 6 tirfa. One bearing 'a third of the Farqad' rhumb (between N and N by E) for 56 zam. Or two bearings: 5 tirfa due N (40 zam) plus 1 tirfa NE (16 zam), also 56 zam.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "A standard tirfa problem: a ship well offshore of Hili (Mount Eli) reaches Diu Head in 56 zam whether it sails one intermediate bearing or two standard rhumbs. Ibn Majid uses it to criticise his predecessors' tirfa values.",
+   "evidence": "explicit",
+   "pages": [
+    "p.152-153"
+   ],
+   "quotes": [
+    {
+     "text": "there is a ship 36 zam off Hili at 4° P.S. It then travels on one bearing 56 zam to find Ra’s Madwara",
+     "page": "p.152"
+    },
+    {
+     "text": "Now if this is done on two bearings 5 tirfa due north is 40 zam and one tirfa NE which is 16 zam, i.e. a total of 56 zam.",
+     "page": "p.152"
+    }
+   ]
+  },
+  {
+   "key": "ch05_masira_madwara",
+   "name": "Masira to Madwara (Diu Head) across the Arabian Sea",
+   "route_kind": "navigation",
+   "waypoints": [
+    "masira",
+    "diu_head"
+   ],
+   "legs": [
+    {
+     "from": "masira",
+     "to": "diu_head",
+     "mode": "sea_open",
+     "note": "eastward on the 10-isba‘ latitude"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "52 zam (calculated 29½ zam by the tirfa method)",
+   "method": "Both places on 10 isba‘ Pole Star. The text has the ship running between two rhumbs, on a third of the rhumb E by S, for 32½ zam. Ibn Majid gives the actual distance as 52 zam against the 29½ zam calculated by the tirfa. Tibbetts notes Sulaiman al-Mahri's masafa of 58 zam (p.153 n.123, p.359).",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The direct crossing from Masira island to Diu Head shows how the tirfa reckoning on near east-west (shaqaqat) rhumbs goes wrong: calculated 29½ zam, actually 52 zam. Tibbetts admits the arithmetic is obscure.",
+   "evidence": "explicit",
+   "pages": [
+    "p.153",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "The distance from Masira to Madwara has been calculated at 29½ zam but it is actually 52 zam because the bearing is given when running between two rhumbs",
+     "page": "p.153"
+    }
+   ]
+  },
+  {
+   "key": "ch05_madraka_sauqira",
+   "name": "Madraka to Sauqira along the Omani coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_madraka",
+    "sauqira"
+   ],
+   "legs": [
+    {
+     "from": "ras_madraka",
+     "to": "sauqira",
+     "mode": "sea_coastal",
+     "note": "south-west along the Omani coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "16 theoretical zam. In practice under 8 zam, 6 for an exceptional ship, 10 for a loaded one (1 zam = 3 hours' sailing)",
+   "method": "Contrast of 'theoretical' zam (a fixed division of the circle) with practical zam of route and distance.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ibn Majid uses the coastal run from Madraka to Sauqira to show that theoretical zam overstate real sailing times. A good ship does it in under eight zam, a fast one in six, a laden one in ten.",
+   "evidence": "explicit",
+   "pages": [
+    "p.152",
+    "p.443"
+   ],
+   "quotes": [
+    {
+     "text": "from Madraka to Sauqira is 16 zam theoretically and the ship will make it into less than eight and an exceptional one will reduce it into six, and a loaded one, ten",
+     "page": "p.152"
+    }
+   ]
+  },
+  {
+   "key": "ch05_jidda_mismara_saiban",
+   "name": "Jidda via al-Mismara to Saiban (Jebel al-Tair), bound for Yemen",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jeddah",
+    "mismara",
+    "saiban"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "mismara",
+     "mode": "sea_coastal",
+     "note": "out of Jidda past the Mismari reef"
+    },
+    {
+     "from": "mismara",
+     "to": "saiban",
+     "mode": "sea_open",
+     "note": "S by W (6½ zam) or SSW (6 zam) into deep water, then SE by S for Saiban"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Red Sea pilots"
+   ],
+   "vessels": [],
+   "seasonality": "Around the 270th day of the year (Nairuz reckoning), one of the times for leaving Jidda",
+   "duration": "",
+   "method": "From al-Mismara either S by W for 6½ zam or SSW for 6 zam to reach deep sea, then SE by S. The two tracks meet at about 9½ isba‘ Pole Star, the S by W ship being 1½ zam ahead. General direction from al-Mismara to Yemen SE. Reckoned by bearings, latitude and tirfat rahawiyat.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ibn Majid sets the opening of the Jidda-Yemen voyage as a problem: two ships leave al-Mismara on S by W and SSW, then turn SE by S for Saiban. He works out where they meet and which is ahead. Each pilot chooses his course out of Jidda by season and skill.",
+   "evidence": "explicit",
+   "pages": [
+    "p.155-156",
+    "p.400",
+    "p.419"
+   ],
+   "quotes": [
+    {
+     "text": "Because when you come out from Jidda to go to Yemen, every person sets a course which is suitable for the particular season and according to his own ability, or the amount of his training and experience.",
+     "page": "p.155"
+    },
+    {
+     "text": "he says to himself, “I have outstripped all the ships which took the bearing SSW for 6 zam and then changed SE by S for Saiban.”",
+     "page": "p.155"
+    },
+    {
+     "text": "The same applies when you work out a route to Yemen from al-Mismara, SE.",
+     "page": "p.156"
+    }
+   ]
+  },
+  {
+   "key": "ch05_rashadd_socotra",
+   "name": "Ra's al-Hadd to the ocean side of Socotra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "SSW (or S by W) then SE by S to deep water off the ocean side of Socotra"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "about 77½ zam (first ship) vs 62½ zam (second ship)",
+   "method": "Ship A: SSW for 60 zam to about 6 isba‘, then SE by S for 17½ zam. Ship B: S by W to about 4¾ isba‘, then SE by S. They meet in deep water off the ocean side of Socotra at about 4½ isba‘ Pole Star, having sailed about 77½ and 62½ zam, a difference of 15 zam (fractions from OCR; Tibbetts notes this is the Jidda problem at ten times the scale).",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "A larger-scale version of the Jidda problem. Two ships leave Ra's al-Hadd on different southerly bearings, turn SE by S, and meet in deep water south-east of Socotra.",
+   "evidence": "explicit",
+   "pages": [
+    "p.156"
+   ],
+   "quotes": [
+    {
+     "text": "That two ships set out from al-Hadd, the first bearing SSW to the neighbourhood of 6° P.S. for 60 zam and then turning SE by S",
+     "page": "p.156"
+    },
+    {
+     "text": "They will meet in deep water off the ocean side of Soqotra",
+     "page": "p.156"
+    }
+   ]
+  },
+  {
+   "key": "ch05_munaibar_atwah",
+   "name": "Munaibar (Malabar) to al-Atwah (Arab coast)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "atwah_coast"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "atwah_coast",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "A 'rahawiyat' (rotatory) tirfa route on bearings between SW by W, S and SE by E. Trustworthy when combined with latitude measurement.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Named as a typical route on which tirfa reckoning works well, being sailed on bearings with a large north-south component.",
+   "evidence": "explicit",
+   "pages": [
+    "p.151"
+   ],
+   "quotes": [
+    {
+     "text": "such routes as those from Munaibar to al-Atwah (Arab coast), from Gujerat to al-Zanj, or from Sadjam (Sadgaon) to the end of Siam, i.e. courses using a bearing from SW by W through S to SE by E or thereabouts.",
+     "page": "p.151"
+    }
+   ]
+  },
+  {
+   "key": "ch05_gujarat_zanj",
+   "name": "Gujarat to Zanj (East Africa)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "zanj"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "zanj",
+     "mode": "sea_open",
+     "note": "south-west across the Indian Ocean"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rahawiyat tirfa route on bearings between SW by W and S. Reliable with latitude measurements.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The Gujarat-East Africa run is cited as a route sailed on southerly bearings, where tirfa reckoning and latitude checks give accurate positions.",
+   "evidence": "explicit",
+   "pages": [
+    "p.151"
+   ],
+   "quotes": [
+    {
+     "text": "such routes as those from Munaibar to al-Atwah (Arab coast), from Gujerat to al-Zanj, or from Sadjam (Sadgaon) to the end of Siam",
+     "page": "p.151"
+    }
+   ]
+  },
+  {
+   "key": "ch05_sadjam_siam",
+   "name": "Sadjam (Satgaon, Bengal) to the end of Siam",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bengal_satgaon",
+    "siam_coast"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "siam_coast",
+     "mode": "sea_open",
+     "note": "south-east across the Bay of Bengal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rahawiyat tirfa route on bearings around S to SE by E.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Bengal's port of Satgaon to the Siamese coast is the eastern example of a route sailed on bearings where tirfa reckoning works well.",
+   "evidence": "explicit",
+   "pages": [
+    "p.151",
+    "p.469"
+   ],
+   "quotes": [
+    {
+     "text": "or from Sadjam (Sadgaon) to the end of Siam, i.e. courses using a bearing from SW by W through S to SE by E or thereabouts.",
+     "page": "p.151"
+    }
+   ]
+  },
+  {
+   "key": "ch05_munaibar_somali",
+   "name": "Munaibar (Malabar) to the Somali coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "somali_coast"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "somali_coast",
+     "mode": "sea_open",
+     "note": "westward across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "A 'shaqaqat' route on near east-west rhumbs (e.g. Thurayya E by N, Jauza' E by S), where the tirfa is unreliable. Latitude measurement must not be neglected, especially in strong currents.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ibn Majid's example of a near east-west crossing on which pilots should trust latitude by the stars over tirfa reckoning.",
+   "evidence": "explicit",
+   "pages": [
+    "p.151"
+   ],
+   "quotes": [
+    {
+     "text": "Examples are in the routes from Munaibar to the Somali coast and from al-Atwah to Gujerat. In such cases it is not advisable to neglect latitude measurement especially with strong currents",
+     "page": "p.151"
+    }
+   ]
+  },
+  {
+   "key": "ch05_atwah_gujarat",
+   "name": "al-Atwah (Oman) to Gujarat",
+   "route_kind": "navigation",
+   "waypoints": [
+    "atwah_coast",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "atwah_coast",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": "eastward across the northern Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Shaqaqat (near east-west) route. Latitude measurement is more accurate than tirfa reckoning.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The second example of an east-west crossing where star latitudes must check the dead reckoning.",
+   "evidence": "explicit",
+   "pages": [
+    "p.151"
+   ],
+   "quotes": [
+    {
+     "text": "Examples are in the routes from Munaibar to the Somali coast and from al-Atwah to Gujerat.",
+     "page": "p.151"
+    }
+   ]
+  },
+  {
+   "key": "ch05_munaibar_round_ceylon",
+   "name": "Munaibar (Malabar) round Cape Comorin to the south-east corner of Ceylon",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "cape_comorin",
+    "ceylon_southeast"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "south along the Malabar coast"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "ceylon_southeast",
+     "mode": "sea_coastal",
+     "note": "round the south of Ceylon"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "No tirfa reckoning until the south-east corner of Ceylon is rounded. Short zam-by-rhumb calculations (e.g. Thurayya vs al-Ta'ir 10 zam apart per tirfa) are used instead.",
+   "period_label": "late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ships leaving Malabar to round Ceylon cannot use tirfa reckoning among the islands and shoals until past Ceylon's south-east corner. The text gives no onward destination.",
+   "evidence": "explicit",
+   "pages": [
+    "p.151",
+    "p.155"
+   ],
+   "quotes": [
+    {
+     "text": "The tirfa is not used in narrow straits or among islands in the sea, or around Ceylon until you have passed round the south-east corner of it when you come out from Munaibar or its neighbourhood or when you come out from Jidda.",
+     "page": "p.155"
+    }
+   ]
+  }
+ ]
+}

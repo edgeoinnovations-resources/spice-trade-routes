@@ -1,0 +1,1756 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 7,
+  "label": "Seventh Fā'ida",
+  "title": "Bashiyat and qiyasat: star-altitude latitude measurements by sailing season, with latitude lists for the Maldives, Sumatra, Java, Timor, Ceylon, the Bay of Bengal and the Siamese-Malay coast",
+  "pdf_pages": [
+   201,
+   221
+  ],
+  "printed_pages": "171-191",
+  "summary": "This Fa'ida explains the bashi corrections and qiyas (star-altitude) measurements a pilot uses to make landfalls, arranged by sailing season (mawsim). Ibn Majid ties particular stars to the Kaws and Dimani winds and to the 'Indian Ocean sailing season', which begins with the later period of the Kaws. He gives Pole Star values at Ra's al-Hadd, Fartak, Shihr and Muscat, and warns that Malabar (Munaibar) landfalls are deadly in the NNE wind around the 30th day of the year (about mid-December) but safe in the Dimani wind. He then lists latitudes, often citing the Chola pilots' figures, for the Maldives, Sumatra, Java, Timor, Ceylon, Bengal, Arakan and the coast from Negrais down to Kedah. Along the way he gives several sailing directions: the south coast of Ceylon in order, Tutajam to Kandikal in the Maldives (32 zam), the shallows on the Malacca–Java route, the bearing from Java to Timor, and a detailed pilotage from Sumatra across the Qafasi shoals to Malacca harbour. He keeps the Red Sea latitudes, his family's specialist knowledge, out of the book deliberately.",
+  "period_label": "Late 15th century (Fawa'id completed A.H. 895 / 1490 CE)",
+  "period_start": 1460,
+  "period_end": 1490
+ },
+ "places": [
+  {
+   "key": "ras_al_hadd",
+   "name": "Ra's al-Hadd",
+   "historical_names": [
+    "Ra's al-Hadd",
+    "al-Hadd"
+   ],
+   "modern_location": "Ras al-Hadd, Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "Ibn Majid's reference point for star-altitude values: the Farqadan show 8 isba' at Ra's al-Hadd, and al-Sulbar's value 'from Ra's al-Hadd to Fartak' increases. It is the base for measuring landfalls across to India.",
+   "spices": [],
+   "pages": [
+    "p.174",
+    "p.175",
+    "p.178",
+    "p.179"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "fartak",
+   "name": "Ra's Fartak",
+   "historical_names": [
+    "Fartak"
+   ],
+   "modern_location": "Ras Fartak, Yemen",
+   "type": "cape",
+   "lat": 15.62,
+   "lon": 52.24,
+   "coord_confidence": "exact",
+   "role": "Al-Sulbar reads 8 and a fraction isba' here. Ibn Majid says a landfall at Fartak or Zafar in winter with a wrong measurement 'is death'.",
+   "spices": [],
+   "pages": [
+    "p.174",
+    "p.175"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zafar",
+   "name": "Zafar (Dhofar)",
+   "historical_names": [
+    "Zafar"
+   ],
+   "modern_location": "Dhofar coast around Salalah, Oman",
+   "type": "port",
+   "lat": 17.01,
+   "lon": 54.1,
+   "coord_confidence": "approximate",
+   "role": "A winter landfall that is dangerous if taken on the wrong star measurement.",
+   "spices": [],
+   "pages": [
+    "p.175"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "al-Shihr",
+   "historical_names": [
+    "Shihr"
+   ],
+   "modern_location": "Ash Shihr, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.6,
+   "coord_confidence": "exact",
+   "role": "Reference latitude (6 isba' P.S.) for the Suhail/al-Difda' measurements and al-Sulbar values.",
+   "spices": [],
+   "pages": [
+    "p.174",
+    "p.176"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "khuriya_muriya",
+   "name": "Khuriya Muriya (Hairawan)",
+   "historical_names": [
+    "Hairawan",
+    "Khūriyā Mūriyā"
+   ],
+   "modern_location": "Hallaniyat Islands, Oman",
+   "type": "island",
+   "lat": 17.5,
+   "lon": 56.0,
+   "coord_confidence": "approximate",
+   "role": "Ibn Majid gives three alternative star 'fetterings' here because earthquakes, clouds and winds often hide the stars.",
+   "spices": [],
+   "pages": [
+    "p.176"
+   ],
+   "quote": {
+    "text": "Hairawan is Khiriya Miriya, where there are many earthquakes, clouds and winds.",
+    "page": "p.176"
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Muscat (Maskat)",
+   "historical_names": [
+    "Maskat"
+   ],
+   "modern_location": "Muscat, Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "Base measurement: al-Tir and al-Sulbar both show 3 isba' at Muscat.",
+   "spices": [],
+   "pages": [
+    "p.175"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [
+    "Hormuz"
+   ],
+   "modern_location": "Hormuz, Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Vega is hidden behind the mountains when seen from Hormuz or Qalhat in the Dimani wind, so Ibn Majid prefers al-Tir.",
+   "spices": [],
+   "pages": [
+    "p.175"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar (Munaibar)",
+   "historical_names": [
+    "Munaibar",
+    "Mulaibar"
+   ],
+   "modern_location": "Malabar Coast, Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Landfalls on Malabar call for care: deadly in the NNE wind around the 30th day of the year, safe in the Dimani wind. Tibbetts notes Munaibar is placed at 6 isba' P.S.",
+   "spices": [],
+   "pages": [
+    "p.175",
+    "p.177",
+    "p.179"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gujarat_coast",
+   "name": "Gujarat coast (Madwara area)",
+   "historical_names": [
+    "Gujerat",
+    "Madwara"
+   ],
+   "modern_location": "Saurashtra coast around Diu Head, Gujarat, India",
+   "type": "region",
+   "lat": 20.75,
+   "lon": 70.8,
+   "coord_confidence": "region",
+   "role": "Landfalls in Gujarat give 'no trouble' with the al-Sulbar measurement, which keeps its proportions in the Madwara (Diu Head) area at 5 isba'.",
+   "spices": [],
+   "pages": [
+    "p.175",
+    "p.178"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [
+    "Mal'aqa",
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Destination of the detailed pilotage across the Qafasi shoals and departure of the route to Java. Tibbetts (p.485) calls it the most important port for Arab merchants in South-East Asia at this time, where 'the majority of routes lead'.",
+   "spices": [],
+   "pages": [
+    "p.183",
+    "p.186",
+    "p.188-189"
+   ],
+   "quote": {
+    "text": "Then cast (anchor) in the harbour.",
+    "page": "p.189"
+   }
+  },
+  {
+   "key": "singapore_strait",
+   "name": "Singapore Strait",
+   "historical_names": [],
+   "modern_location": "Singapore Strait",
+   "type": "strait",
+   "lat": 1.2,
+   "lon": 104.0,
+   "coord_confidence": "region",
+   "role": "Chokepoint on the route from Malacca south to the Bangka Strait and Java (geography; Ibn Majid places Singapur at 'the extremity of the Siamese mainland').",
+   "spices": [],
+   "pages": [
+    "p.183"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lucepara",
+   "name": "Musa bari (Lucepara)",
+   "historical_names": [
+    "Mūsā bārī",
+    "Hant",
+    "Musa bari (Lucepara)"
+   ],
+   "modern_location": "Lucipara island and bank at the southern end of the Bangka Strait, Indonesia",
+   "type": "island",
+   "lat": -3.2,
+   "lon": 106.15,
+   "coord_confidence": "approximate",
+   "role": "Shallow water 'in the way of travellers when sailing from Malacca to Jawa'. Tibbetts (p.496) identifies Musa Bari as Lucepara and the Bangka Strait.",
+   "spices": [],
+   "pages": [
+    "p.183"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java (Jawa)",
+   "historical_names": [
+    "Jawa"
+   ],
+   "modern_location": "North coast of Java, Indonesia",
+   "type": "region",
+   "lat": -6.9,
+   "lon": 110.4,
+   "coord_confidence": "region",
+   "role": "Ibn Majid lists Java's ports by latitude (Sunda bari, Lasem, Tuban/Tiban, Gresik/Jarshik), with Bali off its east end; Timor lies ESE of it.",
+   "spices": [],
+   "pages": [
+    "p.183-184"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "timor",
+   "name": "Timor",
+   "historical_names": [
+    "Timor",
+    "Jahi Timor",
+    "Suhaili Timor",
+    "Timor Shashi",
+    "Timor Kidul"
+   ],
+   "modern_location": "Timor and the islands south-west of it, Indonesia",
+   "type": "island",
+   "lat": -9.3,
+   "lon": 124.5,
+   "coord_confidence": "region",
+   "role": "A chain of islands 'having Sultans who are not the same as the Sultans of Jawa', reached from Java on an ESE bearing.",
+   "spices": [],
+   "pages": [
+    "p.184"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "valinokkam",
+   "name": "Balinukam",
+   "historical_names": [
+    "Balinukam",
+    "Cape of Karikar"
+   ],
+   "modern_location": "Valinokkam Point, Ramanathapuram coast, Tamil Nadu, India",
+   "type": "cape",
+   "lat": 9.17,
+   "lon": 78.63,
+   "coord_confidence": "approximate",
+   "role": "Cape on the Indian side of the Gulf of Mannar, near the crossing to Ceylon (Tibbetts p.466).",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "adams_bridge",
+   "name": "al-Shulam (Adam's Bridge)",
+   "historical_names": [
+    "al-Shulam",
+    "al-Shulam (Adam's Bridge)"
+   ],
+   "modern_location": "Adam's Bridge, between Rameswaram and Mannar",
+   "type": "strait",
+   "lat": 9.1,
+   "lon": 79.52,
+   "coord_confidence": "approximate",
+   "role": "'A shallow stretch of water' a little north of Balinukam; Tibbetts (p.463) identifies al-Shulam, 'the ladder', as Adam's Bridge.",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bentota",
+   "name": "Tutajam",
+   "historical_names": [
+    "Tūtajam",
+    "Tutajam"
+   ],
+   "modern_location": "Bentota, south-west Sri Lanka",
+   "type": "port",
+   "lat": 6.42,
+   "lon": 79.99,
+   "coord_confidence": "approximate",
+   "role": "Starting point of the list of south Ceylon landmarks, and 32 zam from Kandikal in the Maldives. Tibbetts (p.464) calls it the first Ceylon landfall for ships from Malabar to the Far East.",
+   "spices": [],
+   "pages": [
+    "p.182",
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "galle",
+   "name": "Galle",
+   "historical_names": [
+    "Ghalle"
+   ],
+   "modern_location": "Galle, Sri Lanka",
+   "type": "port",
+   "lat": 6.03,
+   "lon": 80.22,
+   "coord_confidence": "exact",
+   "role": "Named in sequence along the south coast of Ceylon.",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "weligama",
+   "name": "Weligama",
+   "historical_names": [
+    "Balijam"
+   ],
+   "modern_location": "Weligama, Sri Lanka",
+   "type": "port",
+   "lat": 5.97,
+   "lon": 80.42,
+   "coord_confidence": "exact",
+   "role": "South Ceylon coastal landmark (Tibbetts p.464).",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "matara",
+   "name": "Matara",
+   "historical_names": [
+    "Mattra"
+   ],
+   "modern_location": "Matara, Sri Lanka",
+   "type": "port",
+   "lat": 5.95,
+   "lon": 80.54,
+   "coord_confidence": "exact",
+   "role": "South Ceylon coastal landmark (Tibbetts p.464).",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dondra_head",
+   "name": "Dondra Head",
+   "historical_names": [
+    "Dannir",
+    "Ra's Dannir"
+   ],
+   "modern_location": "Dondra Head, southernmost point of Sri Lanka",
+   "type": "cape",
+   "lat": 5.92,
+   "lon": 80.59,
+   "coord_confidence": "exact",
+   "role": "Southernmost point of Ceylon (Tibbetts p.464).",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tangalla",
+   "name": "Tangalla",
+   "historical_names": [
+    "Tanjal"
+   ],
+   "modern_location": "Tangalle, Sri Lanka",
+   "type": "port",
+   "lat": 6.02,
+   "lon": 80.8,
+   "coord_confidence": "exact",
+   "role": "South Ceylon coastal landmark (Tibbetts p.464).",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "anja_kulai",
+   "name": "Anja Kulai",
+   "historical_names": [
+    "Anjah Kulai",
+    "Anja Kula"
+   ],
+   "modern_location": "South-east coast of Sri Lanka (Arugam Kuda or Komoriya, tentative)",
+   "type": "port",
+   "lat": 6.84,
+   "lon": 81.84,
+   "coord_confidence": "approximate",
+   "role": "End of Ibn Majid's south-coast sequence; Raman Kuta (the Basses or Sangamankanda Point) lies seaward of it. Tibbetts (p.464) tentatively identifies it with Arugam.",
+   "spices": [],
+   "pages": [
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kandikal",
+   "name": "Kandikal",
+   "historical_names": [
+    "Kandikal"
+   ],
+   "modern_location": "Kandikolu (Kendikulhudhoo), Miladhunmadulu atoll, Maldives",
+   "type": "island",
+   "lat": 5.95,
+   "lon": 73.42,
+   "coord_confidence": "approximate",
+   "role": "Maldive island on the same Little Bear latitude as Tutajam, 32 zam away (Tibbetts p.461).",
+   "spices": [],
+   "pages": [
+    "p.182",
+    "p.185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_negrais",
+   "name": "Najirashi (Cape Negrais)",
+   "historical_names": [
+    "Najirashi",
+    "Najirashi (Cape Negrais)"
+   ],
+   "modern_location": "Cape Negrais, Myanmar",
+   "type": "cape",
+   "lat": 16.03,
+   "lon": 94.19,
+   "coord_confidence": "exact",
+   "role": "Starting point of Ibn Majid's description of the estuaries of the Gulf of Martaban (Tibbetts p.478).",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "martaban",
+   "name": "Martaban",
+   "historical_names": [
+    "Martaban"
+   ],
+   "modern_location": "Mottama (Martaban), Myanmar",
+   "type": "port",
+   "lat": 16.53,
+   "lon": 97.62,
+   "coord_confidence": "exact",
+   "role": "Port of Pegu approached through the Gulf of Martaban (Ghubbat Asiyah); Tibbetts cites Sulaiman al-Mahri that Martaban and Kasma were the ports for Pegu.",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pegu",
+   "name": "Pegu",
+   "historical_names": [
+    "Pegu"
+   ],
+   "modern_location": "Bago, Myanmar",
+   "type": "inland_city",
+   "lat": 17.33,
+   "lon": 96.48,
+   "coord_confidence": "exact",
+   "role": "Inland on the mainland 'a journey of ... days' from the Barfali islands, 'where there is a silver mine'. Tibbetts thinks the line is a gloss.",
+   "spices": [],
+   "pages": [
+    "p.187"
+   ],
+   "quote": {
+    "text": "above them on the mainland a journey of . . . days, is Pegu, where there is a silver mine",
+    "page": "p.187"
+   }
+  },
+  {
+   "key": "tavoy",
+   "name": "Tavoy (Tawahi)",
+   "historical_names": [
+    "Tawahi",
+    "Pulau Tawahi"
+   ],
+   "modern_location": "Dawei (Tavoy) estuary, Myanmar",
+   "type": "port",
+   "lat": 14.08,
+   "lon": 98.19,
+   "coord_confidence": "exact",
+   "role": "Estuary on the Tenasserim coast (Tibbetts p.480).",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mergui",
+   "name": "Mergui",
+   "historical_names": [
+    "Markhi",
+    "Khor Markhi"
+   ],
+   "modern_location": "Myeik (Mergui), Myanmar",
+   "type": "port",
+   "lat": 12.44,
+   "lon": 98.6,
+   "coord_confidence": "exact",
+   "role": "Estuary reached by 'the road' inside Tana' Mali (Tibbetts p.480).",
+   "spices": [],
+   "pages": [
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tenasserim",
+   "name": "Tenasserim (Tanasari)",
+   "historical_names": [
+    "Tanasari"
+   ],
+   "modern_location": "Tanintharyi (Tenasserim) river estuary, Myanmar",
+   "type": "port",
+   "lat": 12.09,
+   "lon": 98.99,
+   "coord_confidence": "approximate",
+   "role": "Estuary and town on the Tenasserim coast; Tibbetts (p.481) notes a possible route across the isthmus from Tenasserim.",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "takwa_islands",
+   "name": "Islands of Takwa (Mergui Archipelago)",
+   "historical_names": [
+    "Juzur al-Takwa",
+    "Pulau Sanbilan Takwa"
+   ],
+   "modern_location": "Mergui Archipelago, Myanmar",
+   "type": "island",
+   "lat": 11.2,
+   "lon": 98.2,
+   "coord_confidence": "region",
+   "role": "Island chain running south to Pulau Lanta.",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "phuket",
+   "name": "Junk Ceylon (Urang Shalang)",
+   "historical_names": [
+    "Urang Shalang",
+    "Urang Salim",
+    "Junk Ceylon (Urang Shalang)"
+   ],
+   "modern_location": "Phuket (Ujong Salang), Thailand",
+   "type": "island",
+   "lat": 7.95,
+   "lon": 98.35,
+   "coord_confidence": "approximate",
+   "role": "Cape after the Saja Sanbilan islands (Tibbetts p.481).",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "trang",
+   "name": "Khor Trang",
+   "historical_names": [
+    "Khor Trang"
+   ],
+   "modern_location": "Trang river mouth, Thailand",
+   "type": "port",
+   "lat": 7.3,
+   "lon": 99.5,
+   "coord_confidence": "approximate",
+   "role": "Estuary south of Junk Ceylon.",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kedah",
+   "name": "Kedah (Qedah)",
+   "historical_names": [
+    "Qedah",
+    "Keda"
+   ],
+   "modern_location": "Kedah, Malaysia",
+   "type": "port",
+   "lat": 5.85,
+   "lon": 100.36,
+   "coord_confidence": "exact",
+   "role": "Placed at 1 isba' P.S. with Penang 4 zam seaward; a point on the coastal run south to the Qafasi shoals.",
+   "spices": [],
+   "pages": [
+    "p.182",
+    "p.186",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "penang",
+   "name": "Pulau Penang",
+   "historical_names": [
+    "Pulau Penang"
+   ],
+   "modern_location": "Penang Island, Malaysia",
+   "type": "island",
+   "lat": 5.41,
+   "lon": 100.33,
+   "coord_confidence": "exact",
+   "role": "4 zam to seaward of Kedah.",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_perak",
+   "name": "Pulau Perak",
+   "historical_names": [
+    "Perak",
+    "Pulau Perak"
+   ],
+   "modern_location": "Pulau Perak, Strait of Malacca, Malaysia",
+   "type": "island",
+   "lat": 5.68,
+   "lon": 98.94,
+   "coord_confidence": "exact",
+   "role": "Island 4 zam further seaward of Penang (Tibbetts p.483).",
+   "spices": [],
+   "pages": [
+    "p.186",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jamis_fila",
+   "name": "Jamis Fila (Jamusi Fila)",
+   "historical_names": [
+    "Jamusi Fila",
+    "Jamis Fula",
+    "Gauenispola (Marco Polo)"
+   ],
+   "modern_location": "Pulau Breueh (Pulo Brasse), off the northern tip of Sumatra, Indonesia",
+   "type": "island",
+   "lat": 5.68,
+   "lon": 95.05,
+   "coord_confidence": "approximate",
+   "role": "Lies west of Kedah, Penang and Perak, 28 zam from the mainland according to the Cholas. Tibbetts (p.493) calls it the starting point for all routes round Sumatra.",
+   "spices": [],
+   "pages": [
+    "p.182",
+    "p.186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_sembilan_perak",
+   "name": "Pulau Sanbilan Malacca",
+   "historical_names": [
+    "Pulau Sanbilan Mal'aqa"
+   ],
+   "modern_location": "Pulau Sembilan, off the Perak river mouth, Malaysia",
+   "type": "island",
+   "lat": 4.03,
+   "lon": 100.55,
+   "coord_confidence": "exact",
+   "role": "Islands passed before the bay of Selangor (Tibbetts p.483).",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "qafasi",
+   "name": "Qafasi shoals",
+   "historical_names": [
+    "Qafasi",
+    "Faqasi",
+    "Capacia (Albuquerque)"
+   ],
+   "modern_location": "North Sands/South Sands (Angsa Bank) off Selangor, Strait of Malacca",
+   "type": "strait",
+   "lat": 3.05,
+   "lon": 100.95,
+   "coord_confidence": "approximate",
+   "role": "Bank of discoloured shallow water that must be crossed in 11-12 fathoms on the way to Malacca (Tibbetts p.484-5).",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pasai",
+   "name": "Sumatra (Samudra-Pasai)",
+   "historical_names": [
+    "Sumatra",
+    "Samutra"
+   ],
+   "modern_location": "Samudra-Pasai, Aceh, Sumatra",
+   "type": "port",
+   "lat": 5.15,
+   "lon": 97.25,
+   "coord_confidence": "approximate",
+   "role": "Departure point of the crossing to Malacca ('When you come from Sumatra'). Tibbetts (p.184 n.44) says the name Sumatra was then reserved for the town and kingdom of Samudra on the north coast.",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_berhala",
+   "name": "Pulau Berhala (off Medan)",
+   "historical_names": [
+    "Pulau Berhala"
+   ],
+   "modern_location": "Pulau Berhala, Strait of Malacca off Medan, Sumatra",
+   "type": "island",
+   "lat": 3.78,
+   "lon": 99.5,
+   "coord_confidence": "approximate",
+   "role": "Group of three islands left to starboard; 'always an important landmark for sailors in the Strait of Malacca' (Tibbetts p.494).",
+   "spices": [],
+   "pages": [
+    "p.182",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_pandan",
+   "name": "Pulau Pandan",
+   "historical_names": [
+    "Pulau Pandan"
+   ],
+   "modern_location": "Pulau Pandang ('The Brothers'), Strait of Malacca",
+   "type": "island",
+   "lat": 3.4,
+   "lon": 100.0,
+   "coord_confidence": "approximate",
+   "role": "Three islands in deep water, 3 zam beyond Berhala (Tibbetts p.494).",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aroa_islands",
+   "name": "Pulau Jumur (Aroa Islands)",
+   "historical_names": [
+    "Pulau Jumur",
+    "Pulau Jumar",
+    "Pulau Jumur (Aroa Islands)"
+   ],
+   "modern_location": "Aroa (Arwah) Islands, Strait of Malacca, Indonesia",
+   "type": "island",
+   "lat": 2.85,
+   "lon": 100.9,
+   "coord_confidence": "approximate",
+   "role": "Nine small islands in three groups with tall trees, 2 zam beyond Pulau Pandan (Tibbetts p.485).",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "parcelar",
+   "name": "Pulau Basalar (Mt Parcelar)",
+   "historical_names": [
+    "Pulau Basalar",
+    "Pulau Basalar (Mt Parcelar)"
+   ],
+   "modern_location": "Bukit Jugra (Mt Parcelar), south of the Klang estuary, Selangor",
+   "type": "cape",
+   "lat": 2.83,
+   "lon": 101.42,
+   "coord_confidence": "approximate",
+   "role": "Landmark kept in view when crossing Qafasi (Tibbetts p.485).",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "akyab",
+   "name": "Khor Rakang (Arakan)",
+   "historical_names": [
+    "Rakang",
+    "Khor Rakang",
+    "Khor Rakang (Arakan)"
+   ],
+   "modern_location": "Arakan (Rakhine) coast, Myanmar",
+   "type": "region",
+   "lat": 20.15,
+   "lon": 92.9,
+   "coord_confidence": "region",
+   "role": "Ibn Majid went there himself ('Whenever I went to Khor Rakang') and disputes the Cholas' latitude for it.",
+   "spices": [],
+   "pages": [
+    "p.185",
+    "p.186-187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengal",
+   "name": "Bengal",
+   "historical_names": [
+    "Bengal"
+   ],
+   "modern_location": "Bay of Bengal coast, Bangladesh/India",
+   "type": "region",
+   "lat": 22.0,
+   "lon": 90.0,
+   "coord_confidence": "region",
+   "role": "The bashis with high values are used 'by pilots from the Bay of Bengal'; Ibn Majid admits uncertainty about the latitudes of Bengal and Siam, 'for few Arabs visit them repeatedly'.",
+   "spices": [],
+   "pages": [
+    "p.172",
+    "p.182",
+    "p.185"
+   ],
+   "quote": {
+    "text": "as for the coasts of Siam and its islands, there is considerable doubt for few Arabs visit them repeatedly.",
+    "page": "p.182"
+   }
+  },
+  {
+   "key": "palembang",
+   "name": "Palibang (Palembang)",
+   "historical_names": [
+    "Palibang"
+   ],
+   "modern_location": "Palembang, South Sumatra",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "approximate",
+   "role": "Latitude (4 isba' L.B.) agreed with the Cholas.",
+   "spices": [],
+   "pages": [
+    "p.183",
+    "p.186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore",
+   "name": "Singapur",
+   "historical_names": [
+    "Singapur"
+   ],
+   "modern_location": "Singapore",
+   "type": "port",
+   "lat": 1.29,
+   "lon": 103.85,
+   "coord_confidence": "exact",
+   "role": "'A little more than five' isba' L.B., 'the extremity of the Siamese mainland'.",
+   "spices": [],
+   "pages": [
+    "p.183",
+    "p.186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch08_arabia_malabar",
+   "name": "Arabian coast to Malabar (Munaibar) landfalls",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing; landfall judged by al-Sulbar/Pole Star altitudes fixed at Ra's al-Hadd"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Malabar landfalls are deadly 'in the days of the NNE wind about the 30th day of the year and thereafter' (c. mid-December, the Nairuz year beginning in mid-November in Ibn Majid's time, Tibbetts p.149 n.104) but safe in the Dimani wind (late SW monsoon, mid-August to end of September, Tibbetts p.133 n.41). Landfalls are best 'with a southern wind and a southern tide'.",
+   "duration": "",
+   "method": "Latitude sailing on al-Sulbar 'fettered' to Vega or al-Tir: al-Sulbar's original position is 4 isba' at al-Hadd and reads 5 isba' at Madwara. Munaibar is placed at 6 isba' P.S. Ibn Majid's lost Qasidat al-Khail described this passage with an analogy of riders and horses.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid treats the crossing from the Arabian coast to Malabar as a matter of star-altitude landfalls and seasons. He warns that the measurements fail in the NE monsoon around the 30th day of the year, while landfall in the Dimani wind is safe. His 'Greater Nuniya' poem used riders and horses as an analogy for this crossing.",
+   "evidence": "explicit",
+   "pages": [
+    "p.175",
+    "p.177"
+   ],
+   "quotes": [
+    {
+     "text": "As for using it in Munaibar in the days of the NNE wind about the 30th day of the year and thereafter",
+     "page": "p.175"
+    },
+    {
+     "text": "and in the case of making landfalls like Fartak and Zafar in the winter and in the days of the “Banat”, then it is death.",
+     "page": "p.175"
+    },
+    {
+     "text": "However, in the Dimani wind in Munaibar, there is no need to worry.",
+     "page": "p.175"
+    },
+    {
+     "text": "where I have actually used the analogy of riders and horses from the Arabian coast to Munaibar",
+     "page": "p.177"
+    }
+   ]
+  },
+  {
+   "key": "ch08_arabia_gujarat",
+   "name": "Arabian coast (Ra's al-Hadd) to Gujarat landfalls",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "gujarat_coast"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "gujarat_coast",
+     "mode": "sea_open",
+     "note": "landfall checked on al-Sulbar, which reads 5 isba' in the Madwara (Diu Head) area"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Not dated in this Fa'ida.",
+   "duration": "",
+   "method": "Latitude sailing with al-Sulbar 'fettered' to Vega/al-Tir; Suhail and al-Sulbar with al-Tir and Vega read high for Gujarat landfalls but not on the Konkan coast.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid contrasts the ease of Gujarat landfalls with the danger of Malabar landfalls when the same Pole Star method is used from the Arabian base at Ra's al-Hadd.",
+   "evidence": "implied",
+   "pages": [
+    "p.175",
+    "p.178"
+   ],
+   "quotes": [
+    {
+     "text": "However, there should be no trouble in making landfalls in Gujerat, but one should be careful in Munaibar.",
+     "page": "p.175"
+    }
+   ]
+  },
+  {
+   "key": "ch08_melaka_java",
+   "name": "Malacca to Java past the Musa bari shallows",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "lucepara",
+    "java"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": "south along the Malay coast"
+    },
+    {
+     "from": "singapore_strait",
+     "to": "lucepara",
+     "mode": "sea_coastal",
+     "note": "through the Riau/Lingga waters to the Bangka Strait (route detail from Tibbetts p.496)"
+    },
+    {
+     "from": "lucepara",
+     "to": "java",
+     "mode": "sea_open",
+     "note": "across the Java Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal pilotage; Ibn Majid gives the Musa bari island a Little Bear (Pole Star) altitude of a little over 3 isba' and warns of the shallows.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "In listing latitudes Ibn Majid notes that Hant, also called Musa bari, lies where the sea is shallow on the regular run from Malacca to Java. Tibbetts identifies Musa Bari as Lucepara at the south end of the Bangka Strait.",
+   "evidence": "explicit",
+   "pages": [
+    "p.183"
+   ],
+   "quotes": [
+    {
+     "text": "Hant is sometimes called Musa bari, but it is really near to this island and is where the sea is shallow in the way of travellers when sailing from Malacca to Jawa.",
+     "page": "p.183"
+    }
+   ]
+  },
+  {
+   "key": "ch08_java_timor",
+   "name": "Java to the Timor islands",
+   "route_kind": "navigation",
+   "waypoints": [
+    "java",
+    "timor"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "timor",
+     "mode": "sea_open",
+     "note": "bearing ESE"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bearing ESE from Java. Great Bear (Plough) altitudes for the Timor islands: North Timor at 10, Pilan at 9, South Timor at 6 and a fraction.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid gives the latitudes of the Timor islands, each ruled by its own sultan, and says they lie east-south-east of Java.",
+   "evidence": "explicit",
+   "pages": [
+    "p.184"
+   ],
+   "quotes": [
+    {
+     "text": "All of these are islands having Sultans who are not the same as the Sultans of Jawa, they consist of many peoples and the direction from Jawa to them is east-south-east",
+     "page": "p.184"
+    }
+   ]
+  },
+  {
+   "key": "ch08_india_ceylon_crossing",
+   "name": "Crossing from India to Ceylon at Balinukam (Adam's Bridge)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "valinokkam",
+    "adams_bridge"
+   ],
+   "legs": [
+    {
+     "from": "valinokkam",
+     "to": "adams_bridge",
+     "mode": "sea_coastal",
+     "note": "Gulf of Mannar / Adam's Bridge crossing into Ceylon"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Latitude 2 and a fraction isba' P.S. at Balinukam (Chola figures).",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Among the Chola latitudes for Ceylon, Ibn Majid notes that Balinukam (Valinokkam Point) is near the crossing from India to Ceylon, with the shallows of al-Shulam (Adam's Bridge) a little to the north.",
+   "evidence": "explicit",
+   "pages": [
+    "p.185"
+   ],
+   "quotes": [
+    {
+     "text": "Balinukam which is the Cape of Karikar, i.e. its northern one, which is near to where you cross [from India to Ceylon].",
+     "page": "p.185"
+    }
+   ]
+  },
+  {
+   "key": "ch08_ceylon_south_coast",
+   "name": "South coast of Ceylon: Tutajam to Anja Kulai",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bentota",
+    "galle",
+    "weligama",
+    "matara",
+    "dondra_head",
+    "tangalla",
+    "anja_kulai"
+   ],
+   "legs": [
+    {
+     "from": "bentota",
+     "to": "galle",
+     "mode": "sea_coastal",
+     "note": "via Fannin Wam, Ambalangoda (Anbalaitina), Madampe, Arqalqini"
+    },
+    {
+     "from": "galle",
+     "to": "weligama",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "weligama",
+     "to": "matara",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "matara",
+     "to": "dondra_head",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "dondra_head",
+     "to": "tangalla",
+     "mode": "sea_coastal",
+     "note": "via Kandura bay (Gandura)"
+    },
+    {
+     "from": "tangalla",
+     "to": "anja_kulai",
+     "mode": "sea_coastal",
+     "note": "via Balwa (Walawe), with a reef offshore inside which there is a passage; Yannul Bara, Atwah; Raman Kuta lies seaward of Anja Kulai"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal sequence; Tutajam and Anja Kulai both at 1 isba' P.S.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid lists the landmarks of Ceylon's south coast in order from Tutajam (Bentota) past Galle, Weligama, Matara and Dondra Head to Anja Kulai on the south-east coast. Tibbetts calls it a complete list of villages and landmarks for the coastal passage that ships bound east from Malabar took round the island.",
+   "evidence": "explicit",
+   "pages": [
+    "p.185"
+   ],
+   "quotes": [
+    {
+     "text": "Then between Tutajam and Anjah Kulai, first comes Tutajam, then Fannin Wam, then Anbalaitina, then Madambai, then Arqalqini, then Ghalle, [f. 54v] then Balijam, then Mattra, then Dannir, then Kandura which is a bay",
+     "page": "p.185"
+    }
+   ]
+  },
+  {
+   "key": "ch08_tutajam_kandikal",
+   "name": "Tutajam (Ceylon) to Kandikal (Maldives): 32 zam",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bentota",
+    "kandikal"
+   ],
+   "legs": [
+    {
+     "from": "bentota",
+     "to": "kandikal",
+     "mode": "sea_open",
+     "note": "along roughly the same latitude (8 isba' on the Little Bear)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "32 zam",
+   "method": "Both places at 8 isba' on the Farqadan (Little Bear); distance 32 zam.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid places Kandikal in the Maldives and Tutajam in Ceylon on the same star latitude and gives 32 zam between them, which amounts to an east-west sailing between Ceylon and the Maldives.",
+   "evidence": "explicit",
+   "pages": [
+    "p.182",
+    "p.185"
+   ],
+   "quotes": [
+    {
+     "text": "At 8° of the Farqadan (Little Bear, L.B.) are Kandikal and Tutajam",
+     "page": "p.182"
+    },
+    {
+     "text": "and between Tutajam and Kandikal are 32 zam.",
+     "page": "p.185"
+    }
+   ]
+  },
+  {
+   "key": "ch08_kedah_jamis_fila",
+   "name": "Kedah via Penang and Pulau Perak to Jamis Fila (Pulau Breueh)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "kedah",
+    "penang",
+    "pulau_perak",
+    "jamis_fila"
+   ],
+   "legs": [
+    {
+     "from": "kedah",
+     "to": "penang",
+     "mode": "sea_coastal",
+     "note": "4 zam to seaward"
+    },
+    {
+     "from": "penang",
+     "to": "pulau_perak",
+     "mode": "sea_open",
+     "note": "a further 4 zam to seaward"
+    },
+    {
+     "from": "pulau_perak",
+     "to": "jamis_fila",
+     "mode": "sea_open",
+     "note": "westward; Jamis Fila is 28 zam from the mainland (Chola reckoning)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Kedah–Penang 4 zam; Penang–Perak 4 zam; Jamis Fila 28 zam from the mainland",
+   "method": "Kedah at 1 isba' P.S.; distances in zam after the Chola pilots.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid gives the distances seaward from Kedah to Penang and Pulau Perak, and says Jamis Fila (Pulau Breueh off northern Sumatra) lies 28 zam west of the mainland. Tibbetts calls Jamis Fila the starting point for all routes round Sumatra.",
+   "evidence": "explicit",
+   "pages": [
+    "p.186"
+   ],
+   "quotes": [
+    {
+     "text": "At 1° P.S. is Qedah with the island of Pulau Penang to the seawards of it by 4 zam and to the seawards of this by 4 zam is Perak.",
+     "page": "p.186"
+    },
+    {
+     "text": "Westwards of these is Jamusi Fila which according to the Cholas [f. 55r] is 28 zam from the mainland.",
+     "page": "p.186"
+    }
+   ]
+  },
+  {
+   "key": "ch08_negrais_martaban",
+   "name": "Cape Negrais into the Gulf of Martaban",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_negrais",
+    "martaban"
+   ],
+   "legs": [
+    {
+     "from": "cape_negrais",
+     "to": "martaban",
+     "mode": "sea_coastal",
+     "note": "past Mainaggari island (6 fathoms), the estuaries of Sarnayak (Sittang?) and Dahun (Dagon?) in the bay of Asiyah; the Balang estuary (Salween) leads to Martaban"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Estuaries listed with latitudes; Najirashi at 7 isba' P.S.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid describes the estuaries of the Gulf of Martaban from Cape Negrais. Whoever aims for Martaban finds the Balang estuary (the Salween, per Tibbetts). Tibbetts adds that Martaban was one of the ports of Pegu.",
+   "evidence": "explicit",
+   "pages": [
+    "p.187"
+   ],
+   "quotes": [
+    {
+     "text": "whenever you aim for Asiyah and Martaban, the estuary of Balang comes to you.",
+     "page": "p.187"
+    }
+   ]
+  },
+  {
+   "key": "ch08_tenasserim_coast_qafasi",
+   "name": "Down the Tenasserim and Siamese-Malay coast from Tavoy to the Qafasi shoals and Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "tavoy",
+    "tenasserim",
+    "mergui",
+    "takwa_islands",
+    "phuket",
+    "trang",
+    "kedah",
+    "penang",
+    "pulau_sembilan_perak",
+    "qafasi",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "tavoy",
+     "to": "tenasserim",
+     "mode": "sea_coastal",
+     "note": "past the Barfali/Bahrfali islands (Cabosa and Tenasserim islands)"
+    },
+    {
+     "from": "tenasserim",
+     "to": "mergui",
+     "mode": "sea_coastal",
+     "note": "'the road' runs shoreward of Tana' Mali"
+    },
+    {
+     "from": "mergui",
+     "to": "takwa_islands",
+     "mode": "sea_coastal",
+     "note": "Buttum islands off the Malaki (Neclay) estuary"
+    },
+    {
+     "from": "takwa_islands",
+     "to": "phuket",
+     "mode": "sea_coastal",
+     "note": "via Pulau Lanta, Pulau Kalmahdi, Pulau Tam and the Saja Sanbilan islands"
+    },
+    {
+     "from": "phuket",
+     "to": "trang",
+     "mode": "sea_coastal",
+     "note": "three islands Manta, Kandia and Sabya off Khor Talang"
+    },
+    {
+     "from": "trang",
+     "to": "kedah",
+     "mode": "sea_coastal",
+     "note": "past Pulau Butang"
+    },
+    {
+     "from": "kedah",
+     "to": "penang",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "penang",
+     "to": "pulau_sembilan_perak",
+     "mode": "sea_coastal",
+     "note": "past the Dindings (Dang Dang)"
+    },
+    {
+     "from": "pulau_sembilan_perak",
+     "to": "qafasi",
+     "mode": "sea_coastal",
+     "note": "into the bay of Selangor, at whose southern end are the Qafasi shoals"
+    },
+    {
+     "from": "qafasi",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "crossing the shoals as in the Sumatra–Malacca directions"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal pilotage by island landmarks, estuaries and soundings, with Pole Star latitudes for each group.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid follows the coast south from Tavoy past Mergui, the Mergui Archipelago (Takwa), Junk Ceylon, Trang, Kedah and Penang to the Pulau Sembilan off Perak and the bay of Selangor, where the Qafasi shoals block the way to Malacca. He says this is coastal-pilot (takang) work rather than ocean navigation.",
+   "evidence": "implied",
+   "pages": [
+    "p.187-189"
+   ],
+   "quotes": [
+    {
+     "text": "To the shorewards of [the latter] is the road and there are the estuary of Mergui and the former estuary of Malaki with the islands of Buttum off it",
+     "page": "p.187"
+    },
+    {
+     "text": "When you have left them behind you, you see the bay and at the southern end of it are the shoals of Qafasi.",
+     "page": "p.188"
+    },
+    {
+     "text": "for most of them need the craft of “al-takang” and not that of the real ocean-pilot (mu‘allim).",
+     "page": "p.189"
+    }
+   ]
+  },
+  {
+   "key": "ch08_sumatra_melaka",
+   "name": "Sumatra (Samudra) across the Qafasi shoals to Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "pasai",
+    "pulau_berhala",
+    "pulau_pandan",
+    "aroa_islands",
+    "qafasi",
+    "parcelar",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "pasai",
+     "to": "pulau_berhala",
+     "mode": "sea_open",
+     "note": "steer SE by E, leaving Pulau Berhala to starboard"
+    },
+    {
+     "from": "pulau_berhala",
+     "to": "pulau_pandan",
+     "mode": "sea_open",
+     "note": "3 zam"
+    },
+    {
+     "from": "pulau_pandan",
+     "to": "aroa_islands",
+     "mode": "sea_open",
+     "note": "2 zam, leaving Pandan to starboard; depth about 24 fathoms"
+    },
+    {
+     "from": "aroa_islands",
+     "to": "qafasi",
+     "mode": "sea_open",
+     "note": "1-2 zam past Pulau Jumur, sounding with the lead until 12 fathoms"
+    },
+    {
+     "from": "qafasi",
+     "to": "parcelar",
+     "mode": "sea_coastal",
+     "note": "SE by E in 12 fathoms; at 11 fathoms turn SE by S and SSE until 12 again; keep 11 until Pulau Basalar is passed"
+    },
+    {
+     "from": "parcelar",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "take 24 fathoms clear of the banks (8 zam), then nearly 6 zam (four toward the mainland, the rest parallel) to the four islands off Malacca; anchor in the harbour"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Berhala–Pandan 3 zam; Pandan–Jumur 2 zam; banks 8 zam; last run nearly 6 zam",
+   "method": "Bearings SE by E, then SE by S and SSE across Qafasi; soundings 24, 12 and 11 fathoms; landmarks Pulau Berhala, Pandan, Jumur, Basalar, Pulau Mal'aqa and Pulau Sabta.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "The most detailed sailing direction in this Fa'ida, for crossing from Samudra on Sumatra to Malacca. Steer SE by E past the islands of Berhala, Pandan and Jumur, then cross the Qafasi shoals off Selangor by holding 11-12 fathoms and Mt Parcelar (Pulau Basalar) in view. Keep 24 fathoms past the banks and enter between the islands to anchor at Malacca. Tibbetts notes this is the offshore route Ibn Majid used to reach Malacca (p.494).",
+   "evidence": "explicit",
+   "pages": [
+    "p.188-189"
+   ],
+   "quotes": [
+    {
+     "text": "When you come from Sumatra, steering SE by E, leave behind Pulau Berhala to the right and to the north.",
+     "page": "p.188"
+    },
+    {
+     "text": "When you travel from it for 3 zam you see Pulau Pandan, which again consists of three islands, the water around them being deep.",
+     "page": "p.188"
+    },
+    {
+     "text": "The idea is to remain in water of 12 fathoms for the route through Qafasi and when you find 11 fathoms, turn to SE by S and SSE, until you again find 12.",
+     "page": "p.188"
+    },
+    {
+     "text": "When you have left them behind you, travel nearly 6 zam, four into the mainland and the rest [parallel to it] until you see the four islands, Pulau Mal‘aqa, Pulau Sabta and their fellows.",
+     "page": "p.188"
+    }
+   ]
+  }
+ ]
+}

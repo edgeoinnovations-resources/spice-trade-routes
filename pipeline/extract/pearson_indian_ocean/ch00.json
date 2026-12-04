@@ -1,0 +1,812 @@
+{
+  "book_id": "pearson_indian_ocean",
+  "chapter": {
+    "number": null,
+    "label": "Introduction",
+    "title": "Introduction",
+    "pdf_pages": [14, 25],
+    "printed_pages": "1-12",
+    "summary": "Pearson sets out his aim of writing a 'total' history of the whole Indian Ocean over its recorded history, looking from the sea to the land and treating the ocean as a transmitter of 'disease, religion, tourists, goods, information, not just pepper and cotton cloths'. He stresses that most trade was coastal and small-scale ('travelling bazaars'), with long-distance luxury trade only a thin layer on top, and warns that objects found far from home (Roman coins in south India, Chinese ceramics on the Swahili coast) may have travelled in several stages rather than by direct trade. To illustrate the ocean's far-flung connections he lists examples: Maldive cowries and Indian cloth shipped from France to buy West African slaves, Portuguese mass wine reaching Jesuits in China, Viking traders reaching Baghdad and Isfahan, Australian horses and timber exported to India, and movements of people (Indonesians to Madagascar, slaves and indentured labourers to Mauritius). He argues for two periods only: from the beginnings to c.1800, during which early Europeans brought no qualitative change, and after c.1800, when steam overcame the monsoons and other deep-structure constraints.",
+    "period_label": "c. 3000 BCE to the present (programmatic overview)",
+    "period_start": -3000,
+    "period_end": 2002
+  },
+  "places": [
+    {
+      "key": "abrolhos_islands",
+      "name": "Houtman Abrolhos Islands",
+      "historical_names": ["Abrulhos Islands"],
+      "modern_location": "off Geraldton, Western Australia",
+      "type": "island",
+      "lat": -28.70, "lon": 113.80,
+      "coord_confidence": "exact",
+      "role": "Where the VOC ship Batavia ran aground in 1629, about 60 km off the Western Australian coast, after failing to turn north towards Indonesia soon enough on the southern route across the ocean.",
+      "spices": [],
+      "pages": ["p.1"],
+      "quote": {"text": "failed to turn north towards Indonesia soon enough and instead ran aground on the Abrulhos Islands, 60 kms off the Western Australian coast", "page": "p.1"}
+    },
+    {
+      "key": "batavia",
+      "name": "Batavia",
+      "historical_names": [],
+      "modern_location": "Jakarta, Indonesia",
+      "type": "port",
+      "lat": -6.13, "lon": 106.81,
+      "coord_confidence": "exact",
+      "role": "Implied destination ('towards Indonesia') of the VOC ship Batavia in 1629; the ship never arrived.",
+      "spices": [],
+      "pages": ["p.1"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "cape_of_good_hope",
+      "name": "Cape of Good Hope",
+      "historical_names": [],
+      "modern_location": "Western Cape, South Africa",
+      "type": "cape",
+      "lat": -34.36, "lon": 18.47,
+      "coord_confidence": "exact",
+      "role": "Entry point to the Indian Ocean for European ships; the Introduction mentions a ship in the Arabian Sea 'bound for the Cape of Good Hope' (Conrad).",
+      "spices": [],
+      "pages": ["p.1"],
+      "quote": {"text": "A ship is in the Arabian Sea, bound for the Cape of Good Hope", "page": "p.1"}
+    },
+    {
+      "key": "maldives",
+      "name": "Maldive Islands",
+      "historical_names": [],
+      "modern_location": "Maldives",
+      "type": "production_region",
+      "lat": 3.20, "lon": 73.22,
+      "coord_confidence": "region",
+      "role": "Source of the cowry shells that served as currency from West Africa to China and had been traded for some 1,500 years; in the 1720s perhaps a million pounds a year went to West Africa to pay for slaves.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "They were used as currency from West Africa to China. Coming from the Maldive Islands, they have been traded for some 1,500 years.", "page": "p.8"}
+    },
+    {
+      "key": "vannes",
+      "name": "Vannes",
+      "historical_names": [],
+      "modern_location": "Brittany, France",
+      "type": "port",
+      "lat": 47.66, "lon": -2.76,
+      "coord_confidence": "exact",
+      "role": "Port from which the slave ship Diligent sailed in 1731 for West Africa carrying Maldive cowries and Indian cloth.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "in 1731 the slave ship Diligent left the port of Vannes, near Nantes, bound for West Africa to buy slaves.", "page": "p.8"}
+    },
+    {
+      "key": "west_africa",
+      "name": "West Africa (Guinea coast)",
+      "historical_names": [],
+      "modern_location": "Gulf of Guinea coast",
+      "type": "region",
+      "lat": 6.30, "lon": 2.10,
+      "coord_confidence": "region",
+      "role": "Market where Maldive cowries and Indian cloth were used to buy slaves in the eighteenth century.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "At the height of the slave trade in the 1720s perhaps one million pounds were imported to West Africa to pay for slaves each year.", "page": "p.8"}
+    },
+    {
+      "key": "china",
+      "name": "China",
+      "historical_names": [],
+      "modern_location": "China (south coast as representative point)",
+      "type": "region",
+      "lat": 23.10, "lon": 113.30,
+      "coord_confidence": "region",
+      "role": "Eastern limit of the cowry-currency zone; destination of Portuguese mass wine for the Jesuits; origin of the Chinese ceramics found on the Swahili coast.",
+      "spices": [],
+      "pages": ["p.8", "p.9"],
+      "quote": {"text": "The Jesuits in China used for mass wine made in Portugal which thus came clear across the Indian Ocean.", "page": "p.8"}
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71, "lon": -9.14,
+      "coord_confidence": "approximate",
+      "role": "Representative point for Portugal, source of the mass wine shipped across the Indian Ocean to the Jesuits in China (the text says only 'made in Portugal').",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Strait of Melaka",
+      "historical_names": ["Straits of Melaka"],
+      "modern_location": "between Malay peninsula and Sumatra",
+      "type": "strait",
+      "lat": 2.50, "lon": 101.20,
+      "coord_confidence": "region",
+      "role": "Pearson's working eastern limit for the book: the Malay world was often more tied to China than to the Indian Ocean, and the ocean 'flows imperceptibly' into the South China Sea beyond.",
+      "spices": [],
+      "pages": ["p.10"],
+      "quote": {"text": "There are also compelling geographical reasons for not going much beyond the Straits of Melaka.", "page": "p.10"}
+    },
+    {
+      "key": "sweden",
+      "name": "Sweden (Scandinavia)",
+      "historical_names": [],
+      "modern_location": "Sweden",
+      "type": "region",
+      "lat": 59.33, "lon": 17.55,
+      "coord_confidence": "region",
+      "role": "Homeland of the Eastern Vikings who travelled to trade in Abbasid Baghdad and Isfahan.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "Eastern Vikings, originating from what is Sweden today, travelled to trade via the Black and Caspian Seas, to Abbasid Baghdad, and Isfahan", "page": "p.8"}
+    },
+    {
+      "key": "black_sea",
+      "name": "Black Sea",
+      "historical_names": [],
+      "modern_location": "Black Sea",
+      "type": "region",
+      "lat": 43.00, "lon": 34.00,
+      "coord_confidence": "region",
+      "role": "One of the two seas via which Eastern Vikings travelled to the Abbasid lands.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "caspian_sea",
+      "name": "Caspian Sea",
+      "historical_names": [],
+      "modern_location": "Caspian Sea",
+      "type": "region",
+      "lat": 41.00, "lon": 51.00,
+      "coord_confidence": "region",
+      "role": "One of the two seas via which Eastern Vikings travelled to the Abbasid lands.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "baghdad",
+      "name": "Baghdad",
+      "historical_names": ["Abbasid Baghdad"],
+      "modern_location": "Iraq",
+      "type": "inland_city",
+      "lat": 33.31, "lon": 44.36,
+      "coord_confidence": "exact",
+      "role": "Abbasid capital reached by Eastern Viking traders; for Pearson, part of the wider Indian Ocean world.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "isfahan",
+      "name": "Isfahan",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "inland_city",
+      "lat": 32.65, "lon": 51.67,
+      "coord_confidence": "exact",
+      "role": "Reached by Eastern Viking traders; part of the wider Indian Ocean world.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "new_south_wales",
+      "name": "New South Wales",
+      "historical_names": [],
+      "modern_location": "New South Wales, Australia (Sydney as representative point)",
+      "type": "region",
+      "lat": -33.87, "lon": 151.21,
+      "coord_confidence": "region",
+      "role": "Source of so many horses for India that they were called 'Walers'.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "later so many horses went from New South Wales to India that they were known as Walers.", "page": "p.8"}
+    },
+    {
+      "key": "southwest_western_australia",
+      "name": "Southwest Western Australia (Australind)",
+      "historical_names": ["Australind"],
+      "modern_location": "Bunbury/Australind area, Western Australia",
+      "type": "region",
+      "lat": -33.28, "lon": 115.72,
+      "coord_confidence": "region",
+      "role": "Site of the failed mid-nineteenth-century Australind scheme to breed horses for the Indian Army, and source of karri and jarrah timber exported in bulk to India as railway sleepers.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "Karri and jarrah trees in southwest Western Australia were exported in bulk to India to be used as railway sleepers.", "page": "p.8"}
+    },
+    {
+      "key": "india",
+      "name": "India (South Asia)",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "region",
+      "lat": 21.00, "lon": 78.00,
+      "coord_confidence": "region",
+      "role": "For Pearson 'the fulcrum of the ocean around which all other areas swung', with about 70 per cent of the population of the ocean's rim countries and by far the largest economy.",
+      "spices": ["pepper"],
+      "pages": ["p.8", "p.10"],
+      "quote": {"text": "India was the fulcrum of the ocean around which all other areas swung.", "page": "p.10"}
+    },
+    {
+      "key": "indonesia",
+      "name": "Indonesia (archipelago)",
+      "historical_names": [],
+      "modern_location": "Indonesia",
+      "type": "region",
+      "lat": -5.00, "lon": 110.00,
+      "coord_confidence": "region",
+      "role": "Origin of the people who settled Madagascar; Pearson deliberately avoids going 'too far into Indonesia' in this book.",
+      "spices": [],
+      "pages": ["p.8", "p.10"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "madagascar",
+      "name": "Madagascar",
+      "historical_names": [],
+      "modern_location": "Madagascar",
+      "type": "island",
+      "lat": -19.00, "lon": 46.70,
+      "coord_confidence": "region",
+      "role": "Settled by people from Indonesia; later a source of slaves for Mauritius.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "mauritius",
+      "name": "Mauritius",
+      "historical_names": [],
+      "modern_location": "Mauritius",
+      "type": "island",
+      "lat": -20.20, "lon": 57.50,
+      "coord_confidence": "exact",
+      "role": "Destination of slaves from Madagascar, the East African coast, India and Java, and of half a million Indian indentured labourers in the nineteenth century.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "half a million indentured labourers came from India to Mauritius in the nineteenth century", "page": "p.8"}
+    },
+    {
+      "key": "swahili_coast",
+      "name": "Swahili coast (East African coast)",
+      "historical_names": ["East African coast"],
+      "modern_location": "Kenya and Tanzania coast",
+      "type": "region",
+      "lat": -5.00, "lon": 39.50,
+      "coord_confidence": "region",
+      "role": "Where Chinese ceramics are found (whose route Pearson treats cautiously) and a source of slaves for Mauritius; its littoral boundaries are 'easy' because it adjoins no other sea.",
+      "spices": [],
+      "pages": ["p.8", "p.9", "p.10"],
+      "quote": {"text": "Similarly with Chinese ceramics on the Swahili coast.", "page": "p.9"}
+    },
+    {
+      "key": "java",
+      "name": "Java",
+      "historical_names": [],
+      "modern_location": "Indonesia",
+      "type": "island",
+      "lat": -7.50, "lon": 110.50,
+      "coord_confidence": "region",
+      "role": "A source of slaves for Mauritius; cited as a place where Indian Buddhism is found.",
+      "spices": [],
+      "pages": ["p.8", "p.9"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "indus_valley",
+      "name": "Indus Valley",
+      "historical_names": ["Indus Valley Civilisation"],
+      "modern_location": "Sindh, Pakistan (Mohenjo-daro as representative point)",
+      "type": "region",
+      "lat": 27.33, "lon": 68.14,
+      "coord_confidence": "region",
+      "role": "Partner in the oldest regular sea connection between two civilisations, trading with West Asia from 3000 BCE.",
+      "spices": [],
+      "pages": ["p.3", "p.7"],
+      "quote": {"text": "regular connections between two early civilisations date back over 5,000 years", "page": "p.3"}
+    },
+    {
+      "key": "mesopotamia",
+      "name": "West Asia (Mesopotamia)",
+      "historical_names": ["West Asia"],
+      "modern_location": "southern Iraq",
+      "type": "region",
+      "lat": 31.00, "lon": 46.50,
+      "coord_confidence": "region",
+      "role": "The 'West Asia' partner of the Indus Valley Civilisation in maritime trade from 3000 BCE (the text says only 'West Asia' here).",
+      "spices": [],
+      "pages": ["p.7"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "strait_of_hormuz",
+      "name": "Strait of Hormuz",
+      "historical_names": [],
+      "modern_location": "between Iran and Oman",
+      "type": "strait",
+      "lat": 26.57, "lon": 56.25,
+      "coord_confidence": "exact",
+      "role": "Chokepoint between the Gulf and the Arabian Sea.",
+      "spices": [],
+      "pages": [],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "rome",
+      "name": "Rome",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 41.75, "lon": 12.29,
+      "coord_confidence": "approximate",
+      "role": "Source of Roman coins found in south India; Pearson asks whether Romans traded there themselves or the coins arrived in stages.",
+      "spices": [],
+      "pages": ["p.9"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.20, "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Waypoint added for mapping the Mediterranean-Red Sea connection implied by Roman coins in south India; not named in this chapter.",
+      "spices": [],
+      "pages": [],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "historical_names": [],
+      "modern_location": "between Yemen and Djibouti",
+      "type": "strait",
+      "lat": 12.58, "lon": 43.33,
+      "coord_confidence": "exact",
+      "role": "Chokepoint at the mouth of the Red Sea.",
+      "spices": [],
+      "pages": [],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "south_india",
+      "name": "South India",
+      "historical_names": [],
+      "modern_location": "southern India",
+      "type": "region",
+      "lat": 10.50, "lon": 77.00,
+      "coord_confidence": "region",
+      "role": "Where Roman coins are found, raising the question of direct versus staged trade with the Mediterranean.",
+      "spices": [],
+      "pages": ["p.9"],
+      "quote": {"text": "If one finds a Roman coin in south India, what does this show?", "page": "p.9"}
+    },
+    {
+      "key": "seychelles",
+      "name": "Seychelles",
+      "historical_names": [],
+      "modern_location": "Seychelles",
+      "type": "island",
+      "lat": -4.68, "lon": 55.49,
+      "coord_confidence": "region",
+      "role": "Source of the coco-de-mer, which drifts all around the ocean and is prized everywhere for medicinal and aphrodisiac qualities.",
+      "spices": [],
+      "pages": ["p.8"],
+      "quote": {"text": "The coco-de-mer, which comes from the Seychelles, drifts all around the Indian Ocean and is prized everywhere for its medicinal and aphrodisiac qualities.", "page": "p.8"}
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch00_indus_west_asia",
+      "name": "Indus Valley to West Asia coastal trade",
+      "route_kind": "trade",
+      "waypoints": ["indus_valley", "strait_of_hormuz", "mesopotamia"],
+      "legs": [
+        {"from": "indus_valley", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": "'often coastal' per Thapar"},
+        {"from": "strait_of_hormuz", "to": "mesopotamia", "mode": "sea_coastal", "note": "up the Gulf (chokepoint added for mapping)"}
+      ],
+      "commodities": {"spices": [], "other": ["essential supplies", "luxury items"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Occasional spectacular long-distance trade with steady small-scale coastal tramping 'from port to port' in between ('travelling bazaars').",
+      "period_label": "from c. 3000 BCE",
+      "period_start": -3000, "period_end": -1900,
+      "summary": "Quoting Romila Thapar, Pearson cites trade from the Indus Valley Civilisation with West Asia from 3000 BCE as the oldest regular link between two civilisations. Spectacular trade was occasional; underneath was steady small-scale, mostly coastal contact carrying essential supplies as well as luxuries.",
+      "evidence": "explicit",
+      "pages": ["p.3", "p.7-8"],
+      "quotes": [
+        {"text": "The more spectacular maritime trade was occasional, but in its interstices there was a steady small-scale contact, often coastal, which involved transporting essential supplies quite apart from luxury items.", "page": "p.8"},
+        {"text": "regular connections between two early civilisations date back over 5,000 years", "page": "p.3"}
+      ]
+    },
+    {
+      "key": "ch00_roman_coins_south_india",
+      "name": "Mediterranean to south India (Roman coins, possibly in stages)",
+      "route_kind": "trade",
+      "waypoints": ["rome", "alexandria", "bab_el_mandeb", "south_india"],
+      "legs": [
+        {"from": "rome", "to": "alexandria", "mode": "unknown", "note": "not specified; added for mapping"},
+        {"from": "alexandria", "to": "bab_el_mandeb", "mode": "unknown", "note": "not specified"},
+        {"from": "bab_el_mandeb", "to": "south_india", "mode": "unknown", "note": "not specified"}
+      ],
+      "commodities": {"spices": [], "other": ["Roman coins"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Uncertain: Pearson asks whether Romans traded directly or whether coins arrived 'over several stages' (relay).",
+      "period_label": "Roman era",
+      "period_start": -30, "period_end": 300,
+      "summary": "Raised as a methodological caution: Roman coins in south India show a connection with the Mediterranean but not necessarily direct Roman voyages, since a coin may have arrived over several stages. Intermediate waypoints are added only for mapping.",
+      "evidence": "implied",
+      "pages": ["p.9"],
+      "quotes": [
+        {"text": "If one finds a Roman coin in south India, what does this show? Does it mean that Romans themselves traded to this area? Or is this a coin which arrived over several stages?", "page": "p.9"}
+      ]
+    },
+    {
+      "key": "ch00_chinese_ceramics_swahili",
+      "name": "China to the Swahili coast (Chinese ceramics)",
+      "route_kind": "trade",
+      "waypoints": ["china", "strait_of_malacca", "swahili_coast"],
+      "legs": [
+        {"from": "china", "to": "strait_of_malacca", "mode": "unknown", "note": "not specified"},
+        {"from": "strait_of_malacca", "to": "swahili_coast", "mode": "unknown", "note": "not specified; possibly in stages"}
+      ],
+      "commodities": {"spices": [], "other": ["Chinese ceramics"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Uncertain; like the Roman coins, possibly relayed in several stages rather than direct.",
+      "period_label": "pre-1500 (undated in text)",
+      "period_start": 800, "period_end": 1500,
+      "summary": "Chinese ceramics on the Swahili coast are cited alongside Roman coins in India as evidence of connection whose mechanism (direct or staged) and significance must be treated cautiously. Dates are not given in this chapter.",
+      "evidence": "implied",
+      "pages": ["p.9"],
+      "quotes": [
+        {"text": "Similarly with Chinese ceramics on the Swahili coast.", "page": "p.9"}
+      ]
+    },
+    {
+      "key": "ch00_cowries_diligent_1731",
+      "name": "Maldive cowries and Indian cloth via Vannes to West Africa (slave trade)",
+      "route_kind": "trade",
+      "waypoints": ["maldives", "cape_of_good_hope", "vannes", "west_africa"],
+      "legs": [
+        {"from": "maldives", "to": "cape_of_good_hope", "mode": "unknown", "note": "how the cowries reached France is not stated"},
+        {"from": "cape_of_good_hope", "to": "vannes", "mode": "unknown", "note": "not stated"},
+        {"from": "vannes", "to": "west_africa", "mode": "sea_open", "note": "slave ship Diligent, 1731"}
+      ],
+      "commodities": {"spices": [], "other": ["cowry shells (7,000 lbs)", "Indian cloth"]},
+      "carriers": ["French slavers"],
+      "vessels": ["slave ship Diligent"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cowries used as currency and cloth as trade goods to buy slaves in West Africa.",
+      "period_label": "1720s-1731",
+      "period_start": 1720, "period_end": 1731,
+      "summary": "In 1731 the slave ship Diligent left Vannes, near Nantes, for West Africa carrying 7,000 lbs of Maldive cowries and Indian cloth to buy slaves. Pearson notes that in the 1720s perhaps a million pounds of cowries a year reached West Africa. The Maldives-to-Europe stage is not described; the Cape waypoint is added for mapping.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "Part of the cargo, which was to be used to buy slaves, was 7,000 lbs of cowry shells from the Maldives, and a large number of lengths of Indian cloth.", "page": "p.8"},
+        {"text": "At the height of the slave trade in the 1720s perhaps one million pounds were imported to West Africa to pay for slaves each year.", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_cowries_to_china",
+      "name": "Maldive cowries eastward to China (currency)",
+      "route_kind": "trade",
+      "waypoints": ["maldives", "strait_of_malacca", "china"],
+      "legs": [
+        {"from": "maldives", "to": "strait_of_malacca", "mode": "unknown", "note": "route not specified"},
+        {"from": "strait_of_malacca", "to": "china", "mode": "unknown", "note": "route not specified"}
+      ],
+      "commodities": {"spices": [], "other": ["cowry shells"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cowries circulated as currency across a zone 'from West Africa to China'.",
+      "period_label": "c. 500-1800 CE ('some 1,500 years')",
+      "period_start": 500, "period_end": 1800,
+      "summary": "Maldive cowries were a 'vast humble trade', used as currency as far east as China and traded for some 1,500 years. The text gives the extent of the currency zone, not a route; the line is implied.",
+      "evidence": "implied",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "They were used as currency from West Africa to China. Coming from the Maldive Islands, they have been traded for some 1,500 years.", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_portugal_wine_china",
+      "name": "Portuguese mass wine to the Jesuits in China",
+      "route_kind": "trade",
+      "waypoints": ["lisbon", "cape_of_good_hope", "strait_of_malacca", "china"],
+      "legs": [
+        {"from": "lisbon", "to": "cape_of_good_hope", "mode": "sea_open", "note": "implied"},
+        {"from": "cape_of_good_hope", "to": "strait_of_malacca", "mode": "sea_open", "note": "'clear across the Indian Ocean'"},
+        {"from": "strait_of_malacca", "to": "china", "mode": "unknown", "note": "implied"}
+      ],
+      "commodities": {"spices": [], "other": ["mass wine"]},
+      "carriers": ["Portuguese", "Jesuits"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Supply shipment for a religious mission.",
+      "period_label": "16th-18th c. (undated in text)",
+      "period_start": 1550, "period_end": 1800,
+      "summary": "Mass wine made in Portugal crossed the whole Indian Ocean to supply the Jesuits in China, an example of the ocean's far-flung connections. Only Portugal, the Indian Ocean and China are named; Lisbon, the Cape and the Strait of Melaka are mapping waypoints.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "The Jesuits in China used for mass wine made in Portugal which thus came clear across the Indian Ocean.", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_vikings_black_sea_baghdad",
+      "name": "Eastern Vikings to Abbasid Baghdad (via the Black Sea)",
+      "route_kind": "trade",
+      "waypoints": ["sweden", "black_sea", "baghdad"],
+      "legs": [
+        {"from": "sweden", "to": "black_sea", "mode": "unknown", "note": "not specified"},
+        {"from": "black_sea", "to": "baghdad", "mode": "unknown", "note": "not specified"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Eastern Vikings"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Long-distance trading journeys.",
+      "period_label": "Abbasid era (9th-10th c.)",
+      "period_start": 800, "period_end": 1000,
+      "summary": "Eastern Vikings from Sweden travelled to trade via the Black and Caspian Seas to Abbasid Baghdad and Isfahan, linking Scandinavia to the Indian Ocean world. The text names both seas and both cities without pairing them; splitting into a Black Sea-Baghdad and a Caspian-Isfahan line is a mapping convenience.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "Eastern Vikings, originating from what is Sweden today, travelled to trade via the Black and Caspian Seas, to Abbasid Baghdad, and Isfahan, in other words to part of the Indian Ocean world.", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_vikings_caspian_isfahan",
+      "name": "Eastern Vikings to Isfahan (via the Caspian Sea)",
+      "route_kind": "trade",
+      "waypoints": ["sweden", "caspian_sea", "isfahan"],
+      "legs": [
+        {"from": "sweden", "to": "caspian_sea", "mode": "unknown", "note": "not specified"},
+        {"from": "caspian_sea", "to": "isfahan", "mode": "land", "note": "overland from the Caspian (geography)"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Eastern Vikings"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Long-distance trading journeys.",
+      "period_label": "Abbasid era (9th-10th c.)",
+      "period_start": 800, "period_end": 1000,
+      "summary": "The Caspian branch of the Viking connection to the Abbasid world named on p.8; see the Black Sea-Baghdad route for the pairing caveat.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "Eastern Vikings, originating from what is Sweden today, travelled to trade via the Black and Caspian Seas, to Abbasid Baghdad, and Isfahan", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_nsw_horses_india",
+      "name": "New South Wales horses ('Walers') to India",
+      "route_kind": "trade",
+      "waypoints": ["new_south_wales", "india"],
+      "legs": [
+        {"from": "new_south_wales", "to": "india", "mode": "sea_open", "note": "route not specified"}
+      ],
+      "commodities": {"spices": [], "other": ["horses (Walers) for the Indian Army"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bulk export of horses for the Indian Army.",
+      "period_label": "19th c.",
+      "period_start": 1840, "period_end": 1900,
+      "summary": "After a failed scheme to breed horses for the Indian Army at Australind in Western Australia, so many horses were shipped from New South Wales to India that they became known as 'Walers'.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "This scheme failed, but later so many horses went from New South Wales to India that they were known as Walers.", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_wa_timber_india",
+      "name": "Southwest Western Australia timber (karri and jarrah) to India",
+      "route_kind": "trade",
+      "waypoints": ["southwest_western_australia", "india"],
+      "legs": [
+        {"from": "southwest_western_australia", "to": "india", "mode": "sea_open", "note": "route not specified"}
+      ],
+      "commodities": {"spices": [], "other": ["karri and jarrah timber (railway sleepers)"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bulk export.",
+      "period_label": "19th c.",
+      "period_start": 1850, "period_end": 1914,
+      "summary": "Karri and jarrah from southwest Western Australia were exported in bulk to India as railway sleepers; the same region had hosted the failed Australind horse-breeding scheme for the Indian Army.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "Karri and jarrah trees in southwest Western Australia were exported in bulk to India to be used as railway sleepers.", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_indonesia_madagascar",
+      "name": "Indonesian settlement of Madagascar",
+      "route_kind": "migration",
+      "waypoints": ["indonesia", "madagascar"],
+      "legs": [
+        {"from": "indonesia", "to": "madagascar", "mode": "sea_open", "note": "route not specified in this chapter"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Indonesians"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Migration by sea.",
+      "period_label": "undated in this chapter",
+      "period_start": 0, "period_end": 1000,
+      "summary": "Listed among the 'massive movements of people over the ocean': people went from Indonesia to Madagascar. No date or route is given here (Chapter 1 discusses the winds involved). Period values are placeholders.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "there have been massive movements of people over the ocean: people went from Indonesia to Madagascar", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_slaves_madagascar_mauritius",
+      "name": "Slaves from Madagascar to Mauritius",
+      "route_kind": "trade",
+      "waypoints": ["madagascar", "mauritius"],
+      "legs": [
+        {"from": "madagascar", "to": "mauritius", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["slaves"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Slave trade.",
+      "period_label": "18th-early 19th c. (undated in text)",
+      "period_start": 1720, "period_end": 1835,
+      "summary": "Madagascar was one of four sources of slaves brought to Mauritius named in the Introduction.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "slaves came to Mauritius from Madagascar, the East African coast, India and Java", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_slaves_east_africa_mauritius",
+      "name": "Slaves from the East African coast to Mauritius",
+      "route_kind": "trade",
+      "waypoints": ["swahili_coast", "mauritius"],
+      "legs": [
+        {"from": "swahili_coast", "to": "mauritius", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["slaves"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Slave trade.",
+      "period_label": "18th-early 19th c. (undated in text)",
+      "period_start": 1720, "period_end": 1835,
+      "summary": "The East African coast was another source of slaves for Mauritius.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "slaves came to Mauritius from Madagascar, the East African coast, India and Java", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_slaves_india_mauritius",
+      "name": "Slaves from India to Mauritius",
+      "route_kind": "trade",
+      "waypoints": ["india", "mauritius"],
+      "legs": [
+        {"from": "india", "to": "mauritius", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["slaves"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Slave trade.",
+      "period_label": "18th-early 19th c. (undated in text)",
+      "period_start": 1720, "period_end": 1835,
+      "summary": "India was another source of slaves for Mauritius, before the nineteenth-century indentured labour migration.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "slaves came to Mauritius from Madagascar, the East African coast, India and Java", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_slaves_java_mauritius",
+      "name": "Slaves from Java to Mauritius",
+      "route_kind": "trade",
+      "waypoints": ["java", "mauritius"],
+      "legs": [
+        {"from": "java", "to": "mauritius", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["slaves"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Slave trade.",
+      "period_label": "18th-early 19th c. (undated in text)",
+      "period_start": 1720, "period_end": 1835,
+      "summary": "Java was the easternmost of the four sources of slaves for Mauritius named in the Introduction.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "slaves came to Mauritius from Madagascar, the East African coast, India and Java", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_indentured_india_mauritius",
+      "name": "Indian indentured labourers to Mauritius",
+      "route_kind": "migration",
+      "waypoints": ["india", "mauritius"],
+      "legs": [
+        {"from": "india", "to": "mauritius", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["indentured labourers"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Indentured labour migration.",
+      "period_label": "19th c.",
+      "period_start": 1834, "period_end": 1900,
+      "summary": "Half a million indentured labourers went from India to Mauritius in the nineteenth century.",
+      "evidence": "explicit",
+      "pages": ["p.8"],
+      "quotes": [
+        {"text": "half a million indentured labourers came from India to Mauritius in the nineteenth century", "page": "p.8"}
+      ]
+    },
+    {
+      "key": "ch00_batavia_1629",
+      "name": "VOC ship Batavia across the southern Indian Ocean (wrecked 1629)",
+      "route_kind": "voyage",
+      "waypoints": ["cape_of_good_hope", "abrolhos_islands"],
+      "legs": [
+        {"from": "cape_of_good_hope", "to": "abrolhos_islands", "mode": "sea_open", "note": "across the southern Indian Ocean; should have turned north for Indonesia (Batavia) before reaching Australia"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Dutch East India Company (VOC)"],
+      "vessels": ["Batavia (VOC ship, built 1628)"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Company voyage using the fast southern route east before turning north to Indonesia.",
+      "period_label": "1628-1629",
+      "period_start": 1628, "period_end": 1629,
+      "summary": "The VOC ship Batavia sped across the southern Indian Ocean towards Australia in 1629 but turned north towards Indonesia too late and ran aground on the Abrolhos Islands off Western Australia, followed by mutiny and murder. The departure point is not stated; the Cape is added for mapping. The intended destination (Indonesia) was not reached.",
+      "evidence": "explicit",
+      "pages": ["p.1"],
+      "quotes": [
+        {"text": "an ill-fated Dutch East India Company ship which in 1629 sped across the southern Indian Ocean towards Australia, but failed to turn north towards Indonesia soon enough and instead ran aground on the Abrulhos Islands", "page": "p.1"}
+      ]
+    }
+  ]
+}

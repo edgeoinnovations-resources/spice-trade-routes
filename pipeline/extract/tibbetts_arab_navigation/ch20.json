@@ -1,0 +1,4199 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": null,
+  "label": "Part IV.7",
+  "title": "South-East Asia",
+  "pdf_pages": [
+   502,
+   534
+  ],
+  "printed_pages": "472-504",
+  "summary": "This is the South-East Asia part of Tibbetts's topographical commentary on the navigational texts of Ibn Majid and Sulaiman al-Mahri. In it he identifies the places, latitudes and bearings they give from the Andamans and Nicobars, Pegu and the Mergui (Takwa) islands, down the Malay coast to Malacca, and on to Singapore, the China coast, Sumatra, Java and the eastern islands. The texts are detailed and accurate for the Siamese and Malay west coast to Malacca (the chief port for Arab merchants, where most routes led), for the Sumatran west coast to the camphor port of Fansur, and for the Andaman-Nicobar chain. They are less accurate for east Sumatra, north Java and the coast to China, and give little more than names for the eastern archipelago (Moluccas, Banda, Timor), with Java wrongly aligned NW-SE. Key routes are Sulaiman's courses down the Andamans to Sumatra and down the Malay coast across the Qafasi sands, Ibn Majid's Malacca-Java route (identified with the Bangka Strait, against Ferrand's Gaspar Strait), the coastal route to Canton, and Ibn Majid's compass card from Karimunjawa.",
+  "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri), with glances at earlier Arab geographers",
+  "period_start": 1460,
+  "period_end": 1550
+ },
+ "places": [
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon (Sri Lanka)",
+   "historical_names": [
+    "Sirandib"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Starting point of the directions for crossing the Bay of Bengal to the ports of Pegu. Ibn Majid confuses it with Sumatra in his general note on the island.",
+   "spices": [],
+   "pages": [
+    "p.477-478",
+    "p.489"
+   ],
+   "quote": {
+    "text": "The Arabs most certainly called at these ports and directions are given for crossing the Bay of Bengal to them from Ceylon",
+    "page": "p.477"
+   }
+  },
+  {
+   "key": "south_india",
+   "name": "South India",
+   "historical_names": [],
+   "modern_location": "Southern India (unspecified coast)",
+   "type": "region",
+   "lat": 10.5,
+   "lon": 79.0,
+   "coord_confidence": "region",
+   "role": "Origin of the route to Malacca that Sulaiman's 'Umda describes as passing Sarjal (Great Nicobar).",
+   "spices": [],
+   "pages": [
+    "p.476"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "andaman_islands",
+   "name": "Andaman Islands",
+   "historical_names": [
+    "Andaman al-Kabir (Great Andaman)",
+    "Andaman al-Saghir (Little Andaman)",
+    "Periya Andaman",
+    "Shitta Andaman",
+    "Andarawan",
+    "Andamand",
+    "Andarawani",
+    "Andarawi"
+   ],
+   "modern_location": "Andaman Islands, India",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 92.8,
+   "coord_confidence": "region",
+   "role": "Divided by Sulaiman into Great and Little Andaman plus smaller groups. The Arabs placed the chain much further from the Burmese mainland than it really is; Sulaiman gives three alternative courses down it.",
+   "spices": [],
+   "pages": [
+    "p.473-476"
+   ],
+   "quote": {
+    "text": "The Arab sailors were not sure of the general direction of this chain of islands and the fullest text (Sulaiman's 'Umda) gives three alternatives.",
+    "page": "p.474"
+   }
+  },
+  {
+   "key": "ten_degree_channel",
+   "name": "Ten Degree Channel",
+   "historical_names": [
+    "Purun Shiru"
+   ],
+   "modern_location": "Between Little Andaman and Car Nicobar",
+   "type": "strait",
+   "lat": 10.0,
+   "lon": 92.6,
+   "coord_confidence": "exact",
+   "role": "The strait between the Andamans and the Nicobars, at 3° P.S.; the Minhaj gives its width as 5 zam.",
+   "spices": [],
+   "pages": [
+    "p.476"
+   ],
+   "quote": {
+    "text": "Purun Shiru the strait between the Andamans and the Nicobars at 3° P.S. is the Ten Degree Channel",
+    "page": "p.476"
+   }
+  },
+  {
+   "key": "nicobar_islands",
+   "name": "Nicobar Islands",
+   "historical_names": [],
+   "modern_location": "Nicobar Islands, India",
+   "type": "island",
+   "lat": 8.0,
+   "lon": 93.5,
+   "coord_confidence": "region",
+   "role": "Island chain passed on the way between the Andamans and north-west Sumatra; Ibn Majid mentions an island off Penang met on the way towards the Nicobars.",
+   "spices": [],
+   "pages": [
+    "p.473-477",
+    "p.484"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "car_nicobar",
+   "name": "Car Nicobar",
+   "historical_names": [
+    "Kari Naja bari"
+   ],
+   "modern_location": "Nicobar Islands, India",
+   "type": "island",
+   "lat": 9.17,
+   "lon": 92.78,
+   "coord_confidence": "exact",
+   "role": "Placed by Sulaiman between the two main groups of islands.",
+   "spices": [],
+   "pages": [
+    "p.476"
+   ],
+   "quote": {
+    "text": "placed by Sulaiman between the two main groups ... is obviously Car Nicobar.",
+    "page": "p.476"
+   }
+  },
+  {
+   "key": "great_nicobar",
+   "name": "Great Nicobar",
+   "historical_names": [
+    "Sarjal",
+    "Karam (a place on it)"
+   ],
+   "modern_location": "Nicobar Islands, India",
+   "type": "island",
+   "lat": 7.0,
+   "lon": 93.85,
+   "coord_confidence": "exact",
+   "role": "Sulaiman's Sarjal; the 'Umda mentions it as lying on the route from South India to Malacca.",
+   "spices": [],
+   "pages": [
+    "p.476-477"
+   ],
+   "quote": {
+    "text": "Later in the 'Umda, Sarjal is mentioned as being on the route from South India to Malacca.",
+    "page": "p.476"
+   }
+  },
+  {
+   "key": "cape_negrais",
+   "name": "Cape Negrais",
+   "historical_names": [
+    "Najirashi"
+   ],
+   "modern_location": "Ayeyarwady Region, Myanmar",
+   "type": "cape",
+   "lat": 16.03,
+   "lon": 94.19,
+   "coord_confidence": "exact",
+   "role": "Always written Najirashi; placed at 7° P.S. Landfall for the Pegu ports; the texts give a NE bearing from the northern point of the Andamans to it.",
+   "spices": [],
+   "pages": [
+    "p.472",
+    "p.474",
+    "p.478"
+   ],
+   "quote": {
+    "text": "Najirashi is placed at 7° P.S. by the texts and Martaban at 6° P.S.",
+    "page": "p.478"
+   }
+  },
+  {
+   "key": "cosmin",
+   "name": "Cosmin (Bassein)",
+   "historical_names": [
+    "Kasma",
+    "Cosmin",
+    "Kusumi"
+   ],
+   "modern_location": "Pathein (Bassein), Myanmar",
+   "type": "port",
+   "lat": 16.78,
+   "lon": 94.73,
+   "coord_confidence": "exact",
+   "role": "One of the three most important ports of Pegu in the 15th century; the first place the texts mention beyond Negrais.",
+   "spices": [],
+   "pages": [
+    "p.477-478"
+   ],
+   "quote": {
+    "text": "It was one of the three most important ports of Pegu at the time and the equivalent of the modern Bassein, which arose on the site of the older place or close by.",
+    "page": "p.478"
+   }
+  },
+  {
+   "key": "pegu",
+   "name": "Pegu",
+   "historical_names": [],
+   "modern_location": "Bago, Myanmar",
+   "type": "inland_city",
+   "lat": 17.33,
+   "lon": 96.48,
+   "coord_confidence": "exact",
+   "role": "Capital of the Mon kingdom of the lower Irrawaddy (1369-1539); its ports Bassein, Martaban and Syriam were the resort of foreign merchants in the prosperous 15th century.",
+   "spices": [],
+   "pages": [
+    "p.477"
+   ],
+   "quote": {
+    "text": "The 15th century was a period of great prosperity and commercial development, and its three important ports Bassein, Martaban and Syriam were the resort of foreign merchants.",
+    "page": "p.477"
+   }
+  },
+  {
+   "key": "dagon",
+   "name": "Dagon / Syriam (Dahun)",
+   "historical_names": [
+    "Dahun",
+    "Dagun"
+   ],
+   "modern_location": "Yangon river (Thanlyin/Syriam), Myanmar",
+   "type": "port",
+   "lat": 16.77,
+   "lon": 96.25,
+   "coord_confidence": "approximate",
+   "role": "Dahun may be read as the river Dagon on which Syriam stood, agreeing with Ibn Majid's Fawa'id; Sulaiman places it on the eastern side of the Gulf, which would make it the Salween mouth.",
+   "spices": [],
+   "pages": [
+    "p.478-479"
+   ],
+   "quote": {
+    "text": "this could be read and would then represent the important river Dagon on which the port of Syriam stood.",
+    "page": "p.479"
+   }
+  },
+  {
+   "key": "martaban",
+   "name": "Martaban",
+   "historical_names": [
+    "Martaban"
+   ],
+   "modern_location": "Mottama, Mon State, Myanmar",
+   "type": "port",
+   "lat": 16.53,
+   "lon": 97.61,
+   "coord_confidence": "exact",
+   "role": "The other important Pegu port mentioned by the Arabs, placed at 6° P.S.; the texts imagine it considerably south of Cape Negrais.",
+   "spices": [],
+   "pages": [
+    "p.477-478",
+    "p.480"
+   ],
+   "quote": {
+    "text": "They seem to be ignorant of the depth of the Gulf and imagine Martaban considerably south of Cape Negrais.",
+    "page": "p.478"
+   }
+  },
+  {
+   "key": "kalegauk",
+   "name": "Kalegauk Island",
+   "historical_names": [
+    "Karadiyu",
+    "Kalang Mali (Ibn Majid)"
+   ],
+   "modern_location": "Mon State, Myanmar",
+   "type": "island",
+   "lat": 15.55,
+   "lon": 97.65,
+   "coord_confidence": "approximate",
+   "role": "Sulaiman's Karadiyu, on the coast south of Martaban.",
+   "spices": [],
+   "pages": [
+    "p.478-479"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moscos_islands",
+   "name": "Moscos Islands",
+   "historical_names": [
+    "Muk",
+    "Mukh",
+    "Mankadrawi (Ibn Majid)",
+    "Fali (southern Moscos)"
+   ],
+   "modern_location": "Tanintharyi coast, Myanmar",
+   "type": "island",
+   "lat": 14.1,
+   "lon": 97.8,
+   "coord_confidence": "approximate",
+   "role": "Muk is presumably the Northern or Middle Moscos; Fali, one of the Southern Moscos, is used as a landmark for Martaban.",
+   "spices": [],
+   "pages": [
+    "p.479-480"
+   ],
+   "quote": {
+    "text": "It is used as a landmark for Martaban.",
+    "page": "p.480"
+   }
+  },
+  {
+   "key": "tavoy",
+   "name": "Tavoy",
+   "historical_names": [
+    "Tawahi",
+    "Pulau Tawahi (Tavoy Island)",
+    "Nili"
+   ],
+   "modern_location": "Dawei, Myanmar",
+   "type": "port",
+   "lat": 14.08,
+   "lon": 98.19,
+   "coord_confidence": "exact",
+   "role": "Town and harbour of Tavoy at 5° P.S.; the Tavoy river estuary and Tavoy Island are also named.",
+   "spices": [],
+   "pages": [
+    "p.480"
+   ],
+   "quote": {
+    "text": "is the town and harbour of Tavoy.",
+    "page": "p.480"
+   }
+  },
+  {
+   "key": "mergui",
+   "name": "Mergui",
+   "historical_names": [
+    "Markhi",
+    "Khor Markhi"
+   ],
+   "modern_location": "Myeik, Myanmar",
+   "type": "port",
+   "lat": 12.44,
+   "lon": 98.6,
+   "coord_confidence": "exact",
+   "role": "The harbour of Mergui; Fali Kara (Cabosa or Tenasserim Island) was the landmark for entering the Mergui estuary.",
+   "spices": [],
+   "pages": [
+    "p.480-481"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tenasserim",
+   "name": "Tenasserim",
+   "historical_names": [
+    "Tanasari",
+    "Malaki (Neclay entrance)"
+   ],
+   "modern_location": "Tanintharyi, Myanmar",
+   "type": "inland_city",
+   "lat": 12.08,
+   "lon": 99.02,
+   "coord_confidence": "exact",
+   "role": "Known to the Arabs as a town; reached by the Mergui or Neclay (Malaki) entrances of the Tenasserim river, and probably the start of a route across the Isthmus to Shahr-i Naw.",
+   "spices": [],
+   "pages": [
+    "p.477",
+    "p.480-481"
+   ],
+   "quote": {
+    "text": "The other entrance to the Tenasserim river besides Mergui is Neclay and this appears in the texts as Malaki.",
+    "page": "p.481"
+   }
+  },
+  {
+   "key": "kra",
+   "name": "Kra",
+   "historical_names": [
+    "Qra"
+   ],
+   "modern_location": "Kra Buri, Pakchan river, Thailand",
+   "type": "inland_city",
+   "lat": 10.4,
+   "lon": 98.78,
+   "coord_confidence": "exact",
+   "role": "Orda (Qra) at 3° P.S., the modern Kra on the Pakchan river, from which the isthmus is named.",
+   "spices": [],
+   "pages": [
+    "p.481",
+    "p.483"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "takwa_islands",
+   "name": "Mergui Archipelago (Islands of Takwa)",
+   "historical_names": [
+    "Juzur al-Takwa",
+    "Takwa"
+   ],
+   "modern_location": "Mergui Archipelago, Myanmar/Thailand",
+   "type": "island",
+   "lat": 11.5,
+   "lon": 98.1,
+   "coord_confidence": "region",
+   "role": "Name applied to all the islands off the west coast of Siam as far as Butang; takua is Siamese for a 'black metal', sometimes tin.",
+   "spices": [],
+   "pages": [
+    "p.477",
+    "p.479-483"
+   ],
+   "quote": {
+    "text": "This word is applied to the whole of the islands off the west coast of Siam as far as the island of Butang.",
+    "page": "p.479"
+   }
+  },
+  {
+   "key": "lampi_island",
+   "name": "Lampi (Sullivan) Island",
+   "historical_names": [
+    "Lanbi",
+    "Lambi",
+    "Koshek Lanbi (James I.)"
+   ],
+   "modern_location": "Mergui Archipelago, Myanmar",
+   "type": "island",
+   "lat": 10.85,
+   "lon": 98.2,
+   "coord_confidence": "approximate",
+   "role": "Sulaiman's Lanbi, one of the Takwa islands passed on the coastal course.",
+   "spices": [],
+   "pages": [
+    "p.481"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "similan_islands",
+   "name": "Similan Islands",
+   "historical_names": [
+    "Pulau Sanbilan Siam"
+   ],
+   "modern_location": "Phang Nga, Thailand",
+   "type": "island",
+   "lat": 8.65,
+   "lon": 97.64,
+   "coord_confidence": "exact",
+   "role": "The northern 'nine islands', named Pulau Sanbilan Siam to distinguish them from Pulau Sanbilan Malacca.",
+   "spices": [],
+   "pages": [
+    "p.480",
+    "p.482"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "phuket",
+   "name": "Junk Ceylon (Phuket)",
+   "historical_names": [
+    "Urang Salah",
+    "Ujong Salang",
+    "Junk Ceylon"
+   ],
+   "modern_location": "Phuket, Thailand",
+   "type": "island",
+   "lat": 7.95,
+   "lon": 98.35,
+   "coord_confidence": "exact",
+   "role": "Ujong Salang; the Arabs imagined the coastal islands of the Takuapa mouth to be part of it.",
+   "spices": [],
+   "pages": [
+    "p.482-483"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "butang_islands",
+   "name": "Butang Islands",
+   "historical_names": [
+    "Butang"
+   ],
+   "modern_location": "Satun, Thailand",
+   "type": "island",
+   "lat": 6.52,
+   "lon": 99.25,
+   "coord_confidence": "approximate",
+   "role": "According to Sulaiman the last of the Takwa islands to the south.",
+   "spices": [],
+   "pages": [
+    "p.479",
+    "p.483"
+   ],
+   "quote": {
+    "text": "According to Sulaiman, the last of the islands of Takwa to the south is Butang",
+    "page": "p.483"
+   }
+  },
+  {
+   "key": "langkawi",
+   "name": "Langkawi",
+   "historical_names": [
+    "Lakawi"
+   ],
+   "modern_location": "Kedah, Malaysia",
+   "type": "island",
+   "lat": 6.35,
+   "lon": 99.8,
+   "coord_confidence": "exact",
+   "role": "Placed by Sulaiman at 1° P.S.",
+   "spices": [],
+   "pages": [
+    "p.483"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kedah",
+   "name": "Kedah",
+   "historical_names": [
+    "Keda"
+   ],
+   "modern_location": "Kedah, Malaysia",
+   "type": "port",
+   "lat": 5.85,
+   "lon": 100.36,
+   "coord_confidence": "exact",
+   "role": "The Malay state of Kedah; Sulaiman also places 'Tin Mountains' there.",
+   "spices": [],
+   "pages": [
+    "p.483-484"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "penang",
+   "name": "Penang",
+   "historical_names": [
+    "Pulau Pinang"
+   ],
+   "modern_location": "Penang, Malaysia",
+   "type": "island",
+   "lat": 5.41,
+   "lon": 100.33,
+   "coord_confidence": "exact",
+   "role": "Penang Island off Kedah (given in L.B.); Ibn Majid mentions P. Tanbirak off Penang as an island met on the way towards the Nicobars.",
+   "spices": [],
+   "pages": [
+    "p.483-484"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_sembilan_perak",
+   "name": "Pulau Sembilan (Perak)",
+   "historical_names": [
+    "Pulau Sanbilan Malacca"
+   ],
+   "modern_location": "Off the Perak river mouth, Malaysia",
+   "type": "island",
+   "lat": 4.05,
+   "lon": 100.55,
+   "coord_confidence": "exact",
+   "role": "The southern 'nine islands' at the mouth of the Perak river; the Dindings (Dingding) and Pangkor lie opposite.",
+   "spices": [],
+   "pages": [
+    "p.480",
+    "p.483-484"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dindings",
+   "name": "The Dindings",
+   "historical_names": [
+    "Dingding",
+    "Dang Dang",
+    "Pan Kira (False Dindings)"
+   ],
+   "modern_location": "Manjung, Perak, Malaysia",
+   "type": "region",
+   "lat": 4.22,
+   "lon": 100.62,
+   "coord_confidence": "approximate",
+   "role": "Low-lying coast north of the Perak river, well known to shipping because of the hills of Pangkor.",
+   "spices": [],
+   "pages": [
+    "p.483-484"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "selangor_tin_mountains",
+   "name": "Selangor (Tin Mountains)",
+   "historical_names": [
+    "Salang",
+    "Balang Salang",
+    "Jibal al-qal'i"
+   ],
+   "modern_location": "Selangor, Malaysia",
+   "type": "region",
+   "lat": 3.3,
+   "lon": 101.4,
+   "coord_confidence": "region",
+   "role": "Selangor occurs only in the Fawa'id; Sulaiman places the 'Tin Mountains' (Jibal al-qal'i) here and in Kedah.",
+   "spices": [],
+   "pages": [
+    "p.484"
+   ],
+   "quote": {
+    "text": "The Qal'i Mountains or the \"Tin Mountains\" (Jibal al-qal'i) appear here in Selangor and elsewhere in Kedah according to Sulaiman.",
+    "page": "p.484"
+   }
+  },
+  {
+   "key": "klang",
+   "name": "Klang",
+   "historical_names": [
+    "Kalang"
+   ],
+   "modern_location": "Selangor, Malaysia",
+   "type": "port",
+   "lat": 3.0,
+   "lon": 101.39,
+   "coord_confidence": "exact",
+   "role": "Port and river of Klang, given by Sulaiman at 7° P.S.",
+   "spices": [],
+   "pages": [
+    "p.484"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "qafasi",
+   "name": "Qafasi shallows (North and South Sands, Angsa Bank)",
+   "historical_names": [
+    "Qafasi",
+    "Faqasi",
+    "Capacia (Albuquerque)",
+    "Pulau Hansa (Pulau Angsa)"
+   ],
+   "modern_location": "Off the Selangor coast, Strait of Malacca",
+   "type": "region",
+   "lat": 3.1,
+   "lon": 100.95,
+   "coord_confidence": "approximate",
+   "role": "The shallows crossed between the North and South Sands; both Sulaiman and Ibn Majid give very precise directions for crossing them.",
+   "spices": [],
+   "pages": [
+    "p.483-485"
+   ],
+   "quote": {
+    "text": "Very precise directions are given by both Sulaiman and Ibn Majid for crossing these shallows.",
+    "page": "p.484"
+   }
+  },
+  {
+   "key": "aroa_islands",
+   "name": "Aroa Islands",
+   "historical_names": [
+    "Pulau Jumar",
+    "Pulau Jemur"
+   ],
+   "modern_location": "Strait of Malacca, off Sumatra (Riau)",
+   "type": "island",
+   "lat": 2.88,
+   "lon": 100.98,
+   "coord_confidence": "approximate",
+   "role": "Pulau Jumar; the safer route turned towards them rather than following the Qafasi bank, and Ibn Majid's offshore route from Sumatra reached Malacca by them.",
+   "spices": [],
+   "pages": [
+    "p.485",
+    "p.492",
+    "p.494"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "parcelar",
+   "name": "Mount Parcelar (Bukit Jugra)",
+   "historical_names": [
+    "Pulau Basalar"
+   ],
+   "modern_location": "Selangor, Malaysia",
+   "type": "cape",
+   "lat": 2.83,
+   "lon": 101.43,
+   "coord_confidence": "exact",
+   "role": "Hill south of the Klang estuary on which directions through Qafasi were mostly taken.",
+   "spices": [],
+   "pages": [
+    "p.485"
+   ],
+   "quote": {
+    "text": "Directions through Qafasi are mostly taken on Pulau Basalar",
+    "page": "p.485"
+   }
+  },
+  {
+   "key": "cape_rachado",
+   "name": "Cape Rachado (Sungei Ujong)",
+   "historical_names": [
+    "Sanya Usang",
+    "Cape Madira",
+    "Sima"
+   ],
+   "modern_location": "Tanjung Tuan, Malaysia",
+   "type": "cape",
+   "lat": 2.41,
+   "lon": 101.85,
+   "coord_confidence": "exact",
+   "role": "Sanya Usang (Sungei Ujong) and the Mal'aqiya's Cape Madira, immediately before Malacca.",
+   "spices": [],
+   "pages": [
+    "p.485"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malaqa",
+    "Pulau Malacca (Pulau Besar)",
+    "Pulau Ubi (Pulau Upeh)",
+    "Pulau Sabta"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "The most important port for Arab merchants in South-East Asia; most routes led there and beyond it the quality of the texts deteriorates. Ibn Majid names the islands at the harbour entrance.",
+   "spices": [],
+   "pages": [
+    "p.473",
+    "p.476",
+    "p.485",
+    "p.492",
+    "p.495-496"
+   ],
+   "quote": {
+    "text": "Malacca which was the most important port for the Arab merchants in South-East Asia at this time. The majority of routes lead to this place, and beyond it the quality of the descriptions deteriorates suddenly.",
+    "page": "p.485"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.2,
+   "coord_confidence": "exact",
+   "role": "Chokepoint between the Bay of Bengal and Malacca; Pulau Berhala was an important landmark in it.",
+   "spices": [],
+   "pages": [
+    "p.494"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_pisang",
+   "name": "Pulau Pisang",
+   "historical_names": [
+    "Pisang"
+   ],
+   "modern_location": "Off west Johor, Malaysia",
+   "type": "island",
+   "lat": 1.47,
+   "lon": 103.25,
+   "coord_confidence": "exact",
+   "role": "Small island on the sea route from Malacca to Singapore, on Ibn Majid's route to Java.",
+   "spices": [],
+   "pages": [
+    "p.486",
+    "p.496"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "karimun",
+   "name": "Great Karimun",
+   "historical_names": [
+    "Karimun",
+    "Selat Karima"
+   ],
+   "modern_location": "Riau Islands, Indonesia",
+   "type": "island",
+   "lat": 1.05,
+   "lon": 103.38,
+   "coord_confidence": "exact",
+   "role": "Placed beyond Malacca by the Minhaj; on Ibn Majid's route to Java.",
+   "spices": [],
+   "pages": [
+    "p.485",
+    "p.496"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "durian_strait",
+   "name": "Durian Strait",
+   "historical_names": [
+    "Selat Zanji"
+   ],
+   "modern_location": "Riau Islands, Indonesia",
+   "type": "strait",
+   "lat": 0.75,
+   "lon": 103.7,
+   "coord_confidence": "approximate",
+   "role": "Narrow strait between the Karimons and the Riau Archipelago; Selat Zanji seems to name the whole or the trickiest part of it.",
+   "spices": [],
+   "pages": [
+    "p.485",
+    "p.496"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "galang",
+   "name": "Pulau Galang",
+   "historical_names": [
+    "Kalang"
+   ],
+   "modern_location": "Riau Archipelago, Indonesia",
+   "type": "island",
+   "lat": 0.73,
+   "lon": 104.22,
+   "coord_confidence": "approximate",
+   "role": "Perhaps Sulaiman's Kalang; he seems to have sailed right round it to reach Singapore.",
+   "spices": [],
+   "pages": [
+    "p.485-486"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore",
+   "name": "Singapore",
+   "historical_names": [
+    "Singafura"
+   ],
+   "modern_location": "Singapore",
+   "type": "port",
+   "lat": 1.29,
+   "lon": 103.85,
+   "coord_confidence": "exact",
+   "role": "Island and harbour at the tip of the peninsula, regarded by both authors as the last point on the coast of Siam; beyond it begin the 'coasts of China'.",
+   "spices": [],
+   "pages": [
+    "p.485-486",
+    "p.503"
+   ],
+   "quote": {
+    "text": "the Arab authors regard this as the last point on the coast of Siam. The coast line beyond belongs to the \"coasts of China\".",
+    "page": "p.486"
+   }
+  },
+  {
+   "key": "indragiri_estuary",
+   "name": "Indragiri estuary",
+   "historical_names": [
+    "Indragiri",
+    "Khor Indragiri",
+    "Gate of Musa Bari (near here)"
+   ],
+   "modern_location": "Riau, Sumatra, Indonesia",
+   "type": "port",
+   "lat": -0.38,
+   "lon": 103.5,
+   "coord_confidence": "approximate",
+   "role": "Placed at 5° L.B.; the 'Gate of Musa Bari' on Ibn Majid's route must be somewhere near the Indragiri river.",
+   "spices": [],
+   "pages": [
+    "p.495-496"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "berhala_jambi",
+   "name": "Pulau Berhala (Berhala Strait)",
+   "historical_names": [
+    "Berhala",
+    "Varella (Portuguese)"
+   ],
+   "modern_location": "Berhala Strait, Jambi, Indonesia",
+   "type": "island",
+   "lat": -0.86,
+   "lon": 104.4,
+   "coord_confidence": "approximate",
+   "role": "Island opposite the Indragiri mouth (not the Berhala off Medan); more or less the end of the first part of Ibn Majid's route to Java.",
+   "spices": [],
+   "pages": [
+    "p.496"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lingga_islands",
+   "name": "Singkep and the Lingga archipelago",
+   "historical_names": [
+    "Bilitun (misapplied)"
+   ],
+   "modern_location": "Riau Islands, Indonesia",
+   "type": "island",
+   "lat": -0.4,
+   "lon": 104.5,
+   "coord_confidence": "region",
+   "role": "Ibn Majid's Bilitun, 'where aloeswood is found', seems to be applied here to Singkep and the Lingga islands, left to port on the route.",
+   "spices": [],
+   "pages": [
+    "p.495-496"
+   ],
+   "quote": {
+    "text": "The mention of Bilitun to the east, where aloeswood is found seems a little out of place here",
+    "page": "p.496"
+   }
+  },
+  {
+   "key": "tanjung_jabung",
+   "name": "Tanjung Jabung",
+   "historical_names": [
+    "Tanjong Djaboeng"
+   ],
+   "modern_location": "Jambi, Sumatra, Indonesia",
+   "type": "cape",
+   "lat": -1.0,
+   "lon": 104.37,
+   "coord_confidence": "approximate",
+   "role": "The Sumatran cape rounded before turning SSE for Bangka; the text seems to ignore it.",
+   "spices": [],
+   "pages": [
+    "p.496"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bangka_strait",
+   "name": "Bangka Strait",
+   "historical_names": [
+    "Musa Bari"
+   ],
+   "modern_location": "Between Sumatra and Bangka, Indonesia",
+   "type": "strait",
+   "lat": -2.4,
+   "lon": 105.5,
+   "coord_confidence": "approximate",
+   "role": "The usual route from the Strait of Malacca to Java for early Europeans, and in Tibbetts's view the route Ibn Majid describes (against Ferrand's Gaspar Strait).",
+   "spices": [],
+   "pages": [
+    "p.473",
+    "p.495-497"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lucepara",
+   "name": "Lucepara",
+   "historical_names": [
+    "Musa Bari",
+    "Luceparij (Pires)"
+   ],
+   "modern_location": "South entrance of the Bangka Strait, Indonesia",
+   "type": "island",
+   "lat": -3.22,
+   "lon": 106.12,
+   "coord_confidence": "approximate",
+   "role": "Island and bank at the southern end of the Bangka Strait; from here one sails south-east to Tuban.",
+   "spices": [],
+   "pages": [
+    "p.473",
+    "p.496",
+    "p.503"
+   ],
+   "quote": {
+    "text": "From Musa Bari (Lucepara), according to the Hawiya, at the end of the Strait of Bangka one sails south-east to Tuban.",
+    "page": "p.473"
+   }
+  },
+  {
+   "key": "bangka_island",
+   "name": "Bangka",
+   "historical_names": [
+    "Banka",
+    "Bangka Kota (Fort of Bangka)"
+   ],
+   "modern_location": "Bangka-Belitung, Indonesia",
+   "type": "island",
+   "lat": -2.2,
+   "lon": 106.1,
+   "coord_confidence": "region",
+   "role": "Start of the second (alternative) Ibn Majid route to Tuban, via Bangka Kota and the Sunda Strait.",
+   "spices": [],
+   "pages": [
+    "p.496-497"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait",
+   "historical_names": [
+    "Sunda Bari"
+   ],
+   "modern_location": "Between Sumatra and Java, Indonesia",
+   "type": "strait",
+   "lat": -5.9,
+   "lon": 105.8,
+   "coord_confidence": "exact",
+   "role": "Always placed at 3° L.B.; Ibn Majid says there are three islands in it, and his route to Java passes close to it.",
+   "spices": [],
+   "pages": [
+    "p.473",
+    "p.497-498",
+    "p.503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lasem",
+   "name": "Lasem",
+   "historical_names": [
+    "Lasam"
+   ],
+   "modern_location": "Central Java, Indonesia",
+   "type": "port",
+   "lat": -6.7,
+   "lon": 111.44,
+   "coord_confidence": "exact",
+   "role": "Usually the first Javanese port named in the texts.",
+   "spices": [],
+   "pages": [
+    "p.497-498"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tuban",
+   "name": "Tuban",
+   "historical_names": [
+    "Tuban",
+    "Bandar Jawa (in Sulaiman)"
+   ],
+   "modern_location": "East Java, Indonesia",
+   "type": "port",
+   "lat": -6.9,
+   "lon": 112.06,
+   "coord_confidence": "exact",
+   "role": "Destination of Ibn Majid's route from Malacca; in Sulaiman's text the 'port of Jawa' seems to be Tuban.",
+   "spices": [],
+   "pages": [
+    "p.473",
+    "p.497-498"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gresik",
+   "name": "Gresik",
+   "historical_names": [
+    "Jarshik",
+    "Grisee"
+   ],
+   "modern_location": "East Java, Indonesia",
+   "type": "port",
+   "lat": -7.16,
+   "lon": 112.65,
+   "coord_confidence": "exact",
+   "role": "Once an important town and port in the Madura Strait; usually misplaced by the texts between Lasem and Tuban.",
+   "spices": [],
+   "pages": [
+    "p.497-498"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "surabaya",
+   "name": "Surabaya",
+   "historical_names": [
+    "Surabaya"
+   ],
+   "modern_location": "East Java, Indonesia",
+   "type": "port",
+   "lat": -7.2,
+   "lon": 112.73,
+   "coord_confidence": "exact",
+   "role": "Last of the north Java ports; Ibn Majid's 'Bandar Jawa' seems to be the entrance to the Madura Strait where Gresik and Surabaya lie.",
+   "spices": [],
+   "pages": [
+    "p.497-498"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "demak",
+   "name": "Demak",
+   "historical_names": [],
+   "modern_location": "Central Java, Indonesia",
+   "type": "inland_city",
+   "lat": -6.89,
+   "lon": 110.64,
+   "coord_confidence": "exact",
+   "role": "Mentioned once by Ibn Majid as 'the capital of the kingdom'.",
+   "spices": [],
+   "pages": [
+    "p.499"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bali",
+   "name": "Bali",
+   "historical_names": [
+    "Bali"
+   ],
+   "modern_location": "Bali, Indonesia",
+   "type": "island",
+   "lat": -8.4,
+   "lon": 115.2,
+   "coord_confidence": "region",
+   "role": "Placed by Sulaiman and Ibn Majid on the south coast of Java at 1° L.B.",
+   "spices": [],
+   "pages": [
+    "p.497-499"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumbawa_sumba",
+   "name": "Sumbawa and Sumba",
+   "historical_names": [
+    "Shimbaba Sandal",
+    "Sambaba Sandal"
+   ],
+   "modern_location": "Lesser Sunda Islands, Indonesia",
+   "type": "island",
+   "lat": -9.0,
+   "lon": 118.5,
+   "coord_confidence": "region",
+   "role": "Sumbawa and Sandal (Sumba), treated as one place on the south coast of Java.",
+   "spices": [],
+   "pages": [
+    "p.497",
+    "p.499"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_tinggi",
+   "name": "Pulau Tinggi",
+   "historical_names": [
+    "Tinggi"
+   ],
+   "modern_location": "Off east Johor, Malaysia",
+   "type": "island",
+   "lat": 2.3,
+   "lon": 104.12,
+   "coord_confidence": "exact",
+   "role": "Small island near Tioman, a landmark when coming across the South China Sea.",
+   "spices": [],
+   "pages": [
+    "p.486"
+   ],
+   "quote": {
+    "text": "a small island off the east coast of Johore near Tioman, a landmark when coming across the South China Sea.",
+    "page": "p.486"
+   }
+  },
+  {
+   "key": "pahang",
+   "name": "Pahang",
+   "historical_names": [
+    "Banagh",
+    "Pang Patik",
+    "Pam (European)"
+   ],
+   "modern_location": "Pekan, Pahang, Malaysia",
+   "type": "port",
+   "lat": 3.5,
+   "lon": 103.42,
+   "coord_confidence": "approximate",
+   "role": "Tibbetts reads the texts' Banagh as Pahang, the likely first port of call after Singapore on the way to China.",
+   "spices": [],
+   "pages": [
+    "p.477",
+    "p.486-487"
+   ],
+   "quote": {
+    "text": "I prefer to read Pahang for this word, as it is much more likely that this would be the first port of call after leaving Singapore.",
+    "page": "p.487"
+   }
+  },
+  {
+   "key": "kelantan",
+   "name": "Kelantan",
+   "historical_names": [
+    "Kalandan"
+   ],
+   "modern_location": "Kelantan, Malaysia",
+   "type": "port",
+   "lat": 6.2,
+   "lon": 102.25,
+   "coord_confidence": "approximate",
+   "role": "The Malay state of Kelantan, given at 1° P.S.",
+   "spices": [],
+   "pages": [
+    "p.487"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "langkasuka",
+   "name": "Langkasuka",
+   "historical_names": [
+    "Langashuka"
+   ],
+   "modern_location": "Near Pattani, southern Thailand",
+   "type": "region",
+   "lat": 6.75,
+   "lon": 101.3,
+   "coord_confidence": "approximate",
+   "role": "The only reference in Arab literature to this Hindu state; placed between Singora and Kelantan.",
+   "spices": [],
+   "pages": [
+    "p.487"
+   ],
+   "quote": {
+    "text": "This is the only reference in Arab literature to the Hindu state often mentioned in Indian and Chinese records of the previous centuries.",
+    "page": "p.487"
+   }
+  },
+  {
+   "key": "singora",
+   "name": "Singora (Songkhla)",
+   "historical_names": [
+    "Singur",
+    "Sura (probably)"
+   ],
+   "modern_location": "Songkhla, Thailand",
+   "type": "port",
+   "lat": 7.2,
+   "lon": 100.6,
+   "coord_confidence": "exact",
+   "role": "Port of Singora on the Siamese coast, at 3° P.S. in the Minhaj; Sura is probably the same place.",
+   "spices": [],
+   "pages": [
+    "p.487-488"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ligor",
+   "name": "Ligor (Nakhon Si Thammarat)",
+   "historical_names": [
+    "Kul",
+    "Kwi",
+    "Lajhur"
+   ],
+   "modern_location": "Nakhon Si Thammarat, Thailand",
+   "type": "port",
+   "lat": 8.43,
+   "lon": 99.97,
+   "coord_confidence": "exact",
+   "role": "Tibbetts identifies the bay of Kul (and probably Lajhur) with Ligor, a flourishing town at the time.",
+   "spices": [],
+   "pages": [
+    "p.488"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chao_phraya_mouth",
+   "name": "Mouth of the Chao Phraya",
+   "historical_names": [],
+   "modern_location": "Samut Prakan, Thailand",
+   "type": "port",
+   "lat": 13.5,
+   "lon": 100.58,
+   "coord_confidence": "approximate",
+   "role": "Due north of Singora; the compass bearing places Shahr-i Naw near here.",
+   "spices": [],
+   "pages": [
+    "p.488"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ayutthaya",
+   "name": "Shahr-i Naw (Siamese capital)",
+   "historical_names": [
+    "Shahr-i Naw",
+    "Sarnau (Varthema)",
+    "Nava-pura"
+   ],
+   "modern_location": "Ayutthaya or Lopburi, Thailand",
+   "type": "inland_city",
+   "lat": 14.36,
+   "lon": 100.57,
+   "coord_confidence": "approximate",
+   "role": "Persian 'New City': a Siamese city near the Chao Phraya delta, equated with Ayutthaya (Hobson-Jobson) or Lopburi (Cordier); people travelled to it, probably across the Isthmus from Tenasserim.",
+   "spices": [],
+   "pages": [
+    "p.481",
+    "p.488"
+   ],
+   "quote": {
+    "text": "It is obviously a Siamese city near the Chao Phraya delta",
+    "page": "p.488"
+   }
+  },
+  {
+   "key": "cape_camau",
+   "name": "Cape Camau",
+   "historical_names": [
+    "Ra's Kanbusa",
+    "Ponta de Camboja"
+   ],
+   "modern_location": "Ca Mau, Vietnam",
+   "type": "cape",
+   "lat": 8.6,
+   "lon": 104.72,
+   "coord_confidence": "exact",
+   "role": "Ra's Kanbusa; the texts give the direction of Borneo (Barni) from it.",
+   "spices": [],
+   "pages": [
+    "p.486",
+    "p.488",
+    "p.500"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "champa",
+   "name": "Champa",
+   "historical_names": [
+    "Shanba",
+    "Bandar Shanba",
+    "Sanf"
+   ],
+   "modern_location": "Central Vietnam",
+   "type": "region",
+   "lat": 15.88,
+   "lon": 108.33,
+   "coord_confidence": "region",
+   "role": "The kingdom of Champa on the coast of Indo-China, at 7-8° P.S.",
+   "spices": [],
+   "pages": [
+    "p.488"
+   ],
+   "quote": {
+    "text": "All the names represent the kingdom of Champa on the coast of Indo-China.",
+    "page": "p.488"
+   }
+  },
+  {
+   "key": "giao_chi",
+   "name": "Kiao-chi (Tongking)",
+   "historical_names": [
+    "Kawshi"
+   ],
+   "modern_location": "Red River delta, northern Vietnam",
+   "type": "region",
+   "lat": 20.85,
+   "lon": 106.7,
+   "coord_confidence": "region",
+   "role": "Kawshi at 9° P.S.: Kiao-chi, a former name for Tongking.",
+   "spices": [],
+   "pages": [
+    "p.488"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hainan",
+   "name": "Hainan",
+   "historical_names": [
+    "Bandar Ayam",
+    "Aynam (Hamilton)"
+   ],
+   "modern_location": "Hainan, China",
+   "type": "port",
+   "lat": 20.03,
+   "lon": 110.33,
+   "coord_confidence": "approximate",
+   "role": "Bandar Ayam, 'the harbour of Hainan', placed after Kawshi in the 'Umda.",
+   "spices": [],
+   "pages": [
+    "p.488-489"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_i_sin",
+   "name": "Bab-i Sin (entrance to the Canton river)",
+   "historical_names": [
+    "Bab-i Sin",
+    "Bab al-Sin"
+   ],
+   "modern_location": "Pearl River estuary below Guangzhou, China",
+   "type": "port",
+   "lat": 22.8,
+   "lon": 113.62,
+   "coord_confidence": "approximate",
+   "role": "The entrance to the river at Canton, the Bab al-Sin of the earlier geographers; placed by the 'Umda at the highest latitude on this coast.",
+   "spices": [],
+   "pages": [
+    "p.489"
+   ],
+   "quote": {
+    "text": "is the entrance to the river at Canton",
+    "page": "p.489"
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Zaitun (Quanzhou)",
+   "historical_names": [
+    "Zaitun"
+   ],
+   "modern_location": "Quanzhou, Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "The great medieval port visited by Ibn Battuta, named by Ibn Majid in the Hawiya; he places it due north of Karimunjawa.",
+   "spices": [],
+   "pages": [
+    "p.489",
+    "p.502-503"
+   ],
+   "quote": {
+    "text": "the great port of the Middle Ages which was visited by Ibn Battuta",
+    "page": "p.489"
+   }
+  },
+  {
+   "key": "khanbaliq",
+   "name": "Kanbalik (Peking)",
+   "historical_names": [
+    "Kanbalik",
+    "Khan Baligh"
+   ],
+   "modern_location": "Beijing, China",
+   "type": "inland_city",
+   "lat": 39.9,
+   "lon": 116.4,
+   "coord_confidence": "exact",
+   "role": "Named by Ibn Majid in the Hawiya as the capital of the Chinese Empire.",
+   "spices": [],
+   "pages": [
+    "p.489"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "borneo",
+   "name": "Borneo",
+   "historical_names": [
+    "Barni",
+    "Burnai",
+    "Barani"
+   ],
+   "modern_location": "Borneo",
+   "type": "island",
+   "lat": 1.0,
+   "lon": 114.0,
+   "coord_confidence": "region",
+   "role": "Not recognised as one island; the South China Sea is the 'Sea of Barni', and the texts give its direction from Cape Kanbusa.",
+   "spices": [],
+   "pages": [
+    "p.500",
+    "p.502-503"
+   ],
+   "quote": {
+    "text": "Sulaiman and in most cases Ibn Majid calls the South China Sea, the Sea of Barni and gives the direction of Barni from Cape Kanbusa.",
+    "page": "p.500"
+   }
+  },
+  {
+   "key": "jamis_fila",
+   "name": "Pulau Breueh (Pulo Gomez)",
+   "historical_names": [
+    "Jamis Fila",
+    "Gauenispola (Marco Polo)",
+    "Gomespola"
+   ],
+   "modern_location": "Off Banda Aceh, Sumatra, Indonesia",
+   "type": "island",
+   "lat": 5.7,
+   "lon": 95.07,
+   "coord_confidence": "exact",
+   "role": "Starting point for all the routes round Sumatra.",
+   "spices": [],
+   "pages": [
+    "p.492-493"
+   ],
+   "quote": {
+    "text": "is the starting point for all the routes round the island of Sumatra.",
+    "page": "p.492"
+   }
+  },
+  {
+   "key": "pulau_weh",
+   "name": "Pulau Weh",
+   "historical_names": [
+    "Mas Fula (Pulau Mas, 'island of gold')"
+   ],
+   "modern_location": "Aceh, Indonesia",
+   "type": "island",
+   "lat": 5.85,
+   "lon": 95.32,
+   "coord_confidence": "exact",
+   "role": "Mas Fula, probably Pulau Mas 'the island of gold', close to Jamis Fila.",
+   "spices": [],
+   "pages": [
+    "p.493"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lamuri",
+   "name": "Lamuri",
+   "historical_names": [
+    "Lamuri",
+    "Jebel Lamuri"
+   ],
+   "modern_location": "Near Banda Aceh, Sumatra, Indonesia",
+   "type": "port",
+   "lat": 5.6,
+   "lon": 95.53,
+   "coord_confidence": "approximate",
+   "role": "Port near Acheh known to the early geographers; disappears about this time, replaced perhaps by Mandara and then Acheh.",
+   "spices": [],
+   "pages": [
+    "p.493"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pedir",
+   "name": "Pedir",
+   "historical_names": [
+    "Pedir"
+   ],
+   "modern_location": "Pidie (Sigli), Aceh, Indonesia",
+   "type": "port",
+   "lat": 5.38,
+   "lon": 95.96,
+   "coord_confidence": "exact",
+   "role": "Well-known port and minor kingdom before the rise of Acheh.",
+   "spices": [],
+   "pages": [
+    "p.493"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pasai",
+   "name": "Samudra-Pasai",
+   "historical_names": [
+    "Shumutra",
+    "Sumatra"
+   ],
+   "modern_location": "Aceh, Sumatra, Indonesia",
+   "type": "port",
+   "lat": 5.15,
+   "lon": 97.25,
+   "coord_confidence": "exact",
+   "role": "The usual Arab name Shumutra serves for both the island and this port, one of the earlier Muslim kingdoms, visited by Ibn Battuta.",
+   "spices": [],
+   "pages": [
+    "p.489",
+    "p.492-493"
+   ],
+   "quote": {
+    "text": "the latter represents the port of Samudra-Pase, one of the earlier Muslim kingdoms of South-East Asia and visited by Ibn Battuta.",
+    "page": "p.493"
+   }
+  },
+  {
+   "key": "deli",
+   "name": "Deli (Medan)",
+   "historical_names": [
+    "Madyana"
+   ],
+   "modern_location": "Medan, North Sumatra, Indonesia",
+   "type": "port",
+   "lat": 3.75,
+   "lon": 98.68,
+   "coord_confidence": "approximate",
+   "role": "Madyana: Deli, an early kingdom, the port of Medan, at 7° L.B.",
+   "spices": [],
+   "pages": [
+    "p.494"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_berhala",
+   "name": "Pulau Berhala (off Medan)",
+   "historical_names": [
+    "Pulau Berhala",
+    "Pulau Berhala (off Medan)"
+   ],
+   "modern_location": "Strait of Malacca off North Sumatra, Indonesia",
+   "type": "island",
+   "lat": 3.78,
+   "lon": 99.5,
+   "coord_confidence": "exact",
+   "role": "Always an important landmark for sailors in the Strait of Malacca; on Ibn Majid's offshore route to Malacca.",
+   "spices": [],
+   "pages": [
+    "p.492",
+    "p.494"
+   ],
+   "quote": {
+    "text": "It was always an important landmark for sailors in the Strait of Malacca.",
+    "page": "p.494"
+   }
+  },
+  {
+   "key": "aru",
+   "name": "'Aruh (Aru, Pannai river mouth)",
+   "historical_names": [
+    "'Aruh",
+    "Ankih (probably)"
+   ],
+   "modern_location": "Mouth of the Panai (Barumun) river, North Sumatra, Indonesia",
+   "type": "port",
+   "lat": 2.5,
+   "lon": 100.2,
+   "coord_confidence": "approximate",
+   "role": "Port of 'Aruh, which Tibbetts places at the mouth of the Pannai river rather than modern Aru Bay; a call on the coastal route.",
+   "spices": [],
+   "pages": [
+    "p.492",
+    "p.494"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rokan",
+   "name": "Rokan",
+   "historical_names": [
+    "Rokan",
+    "Arkan"
+   ],
+   "modern_location": "Rokan river mouth, Riau, Indonesia",
+   "type": "port",
+   "lat": 2.15,
+   "lon": 100.82,
+   "coord_confidence": "approximate",
+   "role": "Port at the mouth of the Rokan river, seat of a local sultanate; a call on the coastal route.",
+   "spices": [],
+   "pages": [
+    "p.492",
+    "p.494"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jambi",
+   "name": "Jambi",
+   "historical_names": [
+    "Janba"
+   ],
+   "modern_location": "Jambi, Sumatra, Indonesia",
+   "type": "port",
+   "lat": -1.6,
+   "lon": 103.61,
+   "coord_confidence": "exact",
+   "role": "Mentioned in the Hawiya; NW of Karimunjawa in Ibn Majid's bearings.",
+   "spices": [],
+   "pages": [
+    "p.495",
+    "p.503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palembang",
+   "name": "Palembang",
+   "historical_names": [
+    "Palibang"
+   ],
+   "modern_location": "South Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "exact",
+   "role": "Given at 4° L.B.",
+   "spices": [],
+   "pages": [
+    "p.495",
+    "p.497"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "susu",
+   "name": "Susu (Susoh)",
+   "historical_names": [
+    "Shushi"
+   ],
+   "modern_location": "Aceh, Sumatra, Indonesia",
+   "type": "port",
+   "lat": 3.72,
+   "lon": 96.82,
+   "coord_confidence": "exact",
+   "role": "Port on the west coast; a ship could stay in sight of land all the way to it.",
+   "spices": [],
+   "pages": [
+    "p.489-490"
+   ],
+   "quote": {
+    "text": "Because of the high mountains on the mainland in this part of Sumatra, the ship could remain in sight of land all the way to the port of Susu.",
+    "page": "p.489"
+   }
+  },
+  {
+   "key": "banyak_islands",
+   "name": "Banyak Islands",
+   "historical_names": [
+    "Pulau Banyak",
+    "Maris (once)",
+    "Taljih (perhaps)",
+    "Jawi Jawi (island)"
+   ],
+   "modern_location": "Aceh Singkil, Indonesia",
+   "type": "island",
+   "lat": 2.15,
+   "lon": 97.3,
+   "coord_confidence": "exact",
+   "role": "The trickiest part of the west-coast route is the channel between these islands and the mainland, passing close to Jawi Jawi.",
+   "spices": [],
+   "pages": [
+    "p.489-490",
+    "p.492"
+   ],
+   "quote": {
+    "text": "the usual passage is between the island of Jawi Jawi and the mainland but keeping fairly close to the former.",
+    "page": "p.489"
+   }
+  },
+  {
+   "key": "singkil",
+   "name": "Singkil",
+   "historical_names": [
+    "Sinkel",
+    "Ujong Singkel"
+   ],
+   "modern_location": "Aceh Singkil, Indonesia",
+   "type": "port",
+   "lat": 2.28,
+   "lon": 97.79,
+   "coord_confidence": "exact",
+   "role": "Port; the cape after the Banyak passage must be Ujong Singkel or Ujong Raja.",
+   "spices": [],
+   "pages": [
+    "p.490"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barus",
+   "name": "Fansur (Barus)",
+   "historical_names": [
+    "Fansur",
+    "Baroes"
+   ],
+   "modern_location": "Barus, North Sumatra, Indonesia",
+   "type": "port",
+   "lat": 2.01,
+   "lon": 98.4,
+   "coord_confidence": "exact",
+   "role": "The frequented camphor port at the end of the west-coast route, famous for 'Riyahi' camphor; latitude usually 6° L.B.",
+   "spices": [
+    "camphor"
+   ],
+   "pages": [
+    "p.473",
+    "p.489-490"
+   ],
+   "quote": {
+    "text": "Fansur is obviously the camphor port of Baroes. The Minhaj says that it is famous for Riyahi camphor.",
+    "page": "p.490"
+   }
+  },
+  {
+   "key": "simeulue",
+   "name": "Simeulue",
+   "historical_names": [
+    "Manqamarus",
+    "Maruz (Pires)"
+   ],
+   "modern_location": "Aceh, Indonesia",
+   "type": "island",
+   "lat": 2.6,
+   "lon": 96.1,
+   "coord_confidence": "exact",
+   "role": "Manqamarus, the large island the Batak were said to have come from.",
+   "spices": [],
+   "pages": [
+    "p.491"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nias",
+   "name": "Nias",
+   "historical_names": [
+    "Niha"
+   ],
+   "modern_location": "North Sumatra, Indonesia",
+   "type": "island",
+   "lat": 1.1,
+   "lon": 97.6,
+   "coord_confidence": "exact",
+   "role": "Niha, from the local name Tanah Niha.",
+   "spices": [],
+   "pages": [
+    "p.492"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "daya",
+   "name": "Daya (Mancopa)",
+   "historical_names": [
+    "Makipang",
+    "Mancopa (Pires)"
+   ],
+   "modern_location": "Lamno, Aceh Jaya, Indonesia",
+   "type": "port",
+   "lat": 4.62,
+   "lon": 95.63,
+   "coord_confidence": "approximate",
+   "role": "Kingdom of Mancopa, in the vicinity of Daya according to the Arab text.",
+   "spices": [],
+   "pages": [
+    "p.490-491"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pariaman",
+   "name": "Pariaman",
+   "historical_names": [
+    "Pariaman",
+    "Managabau (Minangkabau)"
+   ],
+   "modern_location": "West Sumatra, Indonesia",
+   "type": "port",
+   "lat": -0.63,
+   "lon": 100.12,
+   "coord_confidence": "exact",
+   "role": "Port for the Minangkabau kingdom in the interior.",
+   "spices": [],
+   "pages": [
+    "p.491"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "indrapura",
+   "name": "Indrapura",
+   "historical_names": [
+    "Indrapura"
+   ],
+   "modern_location": "Pesisir Selatan, West Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.05,
+   "lon": 101.0,
+   "coord_confidence": "approximate",
+   "role": "Place on the lower west coast of Sumatra still existing today.",
+   "spices": [],
+   "pages": [
+    "p.491"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "karimunjawa",
+   "name": "Karimunjawa",
+   "historical_names": [
+    "Kiramu",
+    "Karimi"
+   ],
+   "modern_location": "Java Sea, Indonesia",
+   "type": "island",
+   "lat": -5.85,
+   "lon": 110.43,
+   "coord_confidence": "exact",
+   "role": "Kiramu, from which Ibn Majid gives an almost complete set of compass bearings across the Java Sea.",
+   "spices": [],
+   "pages": [
+    "p.501-503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bawean",
+   "name": "Bawean",
+   "historical_names": [
+    "Bayan"
+   ],
+   "modern_location": "Java Sea, Indonesia",
+   "type": "island",
+   "lat": -5.8,
+   "lon": 112.65,
+   "coord_confidence": "exact",
+   "role": "Possibly Baya; E by N of Karimunjawa.",
+   "spices": [],
+   "pages": [
+    "p.501",
+    "p.503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_laut",
+   "name": "Pulau Laut",
+   "historical_names": [
+    "La'adi",
+    "al-Awdi"
+   ],
+   "modern_location": "South Kalimantan, Indonesia",
+   "type": "island",
+   "lat": -3.7,
+   "lon": 116.2,
+   "coord_confidence": "approximate",
+   "role": "Probably Pulau Laut, the large island in the south-east of Borneo; ENE of Karimunjawa.",
+   "spices": [],
+   "pages": [
+    "p.501",
+    "p.503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas",
+   "historical_names": [
+    "Maluku",
+    "Maluk",
+    "islands of spices"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Placed at 6° L.B. to 2° L.B.; the 'islands of spices' are also named by Ibn Majid and Sulaiman. They appear a long way from Java because of its supposed south-east alignment.",
+   "spices": [],
+   "pages": [
+    "p.500",
+    "p.503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "halmahera",
+   "name": "Halmahera",
+   "historical_names": [
+    "Jilolo"
+   ],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "island",
+   "lat": 1.0,
+   "lon": 128.0,
+   "coord_confidence": "exact",
+   "role": "Jilolo, the largest island in the south-east according to Sulaiman.",
+   "spices": [],
+   "pages": [
+    "p.500"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda Islands",
+   "historical_names": [
+    "Bandan"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "Bandan, given at 7° G.B.",
+   "spices": [],
+   "pages": [
+    "p.500"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "celebes",
+   "name": "Celebes (Sulawesi)",
+   "historical_names": [
+    "Maqasar"
+   ],
+   "modern_location": "Sulawesi, Indonesia",
+   "type": "island",
+   "lat": -2.0,
+   "lon": 120.3,
+   "coord_confidence": "region",
+   "role": "Maqasar presumably stands for the whole of Celebes; N by E of Karimunjawa.",
+   "spices": [],
+   "pages": [
+    "p.500",
+    "p.502-503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sulu_islands",
+   "name": "Sulu Islands",
+   "historical_names": [
+    "Siluk"
+   ],
+   "modern_location": "Sulu, Philippines",
+   "type": "island",
+   "lat": 6.0,
+   "lon": 121.0,
+   "coord_confidence": "region",
+   "role": "Siluk, north-east of Borneo.",
+   "spices": [],
+   "pages": [
+    "p.501",
+    "p.503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "karimata_islands",
+   "name": "Karimata Islands",
+   "historical_names": [
+    "Karimata"
+   ],
+   "modern_location": "West Kalimantan, Indonesia",
+   "type": "island",
+   "lat": -1.6,
+   "lon": 108.9,
+   "coord_confidence": "exact",
+   "role": "To the west of Borneo; N by W of Karimunjawa.",
+   "spices": [],
+   "pages": [
+    "p.501-503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "timor",
+   "name": "Timor islands",
+   "historical_names": [
+    "Timor",
+    "Timor Lor",
+    "Timor Kidul",
+    "Jahi Timor",
+    "Suhaili Timor",
+    "Timor Shashi"
+   ],
+   "modern_location": "Timor and the islands east of Sumbawa and Sumba",
+   "type": "region",
+   "lat": -9.3,
+   "lon": 124.5,
+   "coord_confidence": "region",
+   "role": "The 'islands of Timor' include all the islands south and east of Sumbawa and Sumba; divided into north and south groups. Ibn Majid says there is nothing south of Java except Timor, Shashi and Fasa.",
+   "spices": [],
+   "pages": [
+    "p.499",
+    "p.501-503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch20_andamans_to_nw_sumatra",
+   "name": "Down the Andaman and Nicobar chain to north-west Sumatra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "andaman_islands",
+    "nicobar_islands",
+    "jamis_fila"
+   ],
+   "legs": [
+    {
+     "from": "andaman_islands",
+     "to": "nicobar_islands",
+     "mode": "sea_open",
+     "note": "down the west side of the islands, due south to 5° P.S.; the Ten Degree Channel (Purun Shiru) lies at 3° P.S."
+    },
+    {
+     "from": "nicobar_islands",
+     "to": "jamis_fila",
+     "mode": "sea_open",
+     "note": "then SSE to the north-west cape of Sumatra"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sailing directions (Sulaiman, 'Umda): preferred course down the west side of the islands due south until 5° P.S. (Pole Star), then SSE to the north-west cape of Sumatra; alternatives: SSE all the way, or change course at 4° P.S. Purun Shiru (Ten Degree Channel) at 3° P.S., 5 zam wide (Minhaj). True chain runs c.10° west of south to the channel, then SSE.",
+   "period_label": "early 16th c. (Sulaiman al-Mahri)",
+   "period_start": 1500,
+   "period_end": 1550,
+   "summary": "Sulaiman gives three alternative courses down the Andaman-Nicobar chain to the north-west cape of Sumatra, his favoured one running due south down the west side of the islands and then SSE. Tibbetts notes that all of them show the Arabs placed the islands much further from the Burmese mainland than they are.",
+   "evidence": "explicit",
+   "pages": [
+    "p.473-476"
+   ],
+   "quotes": [
+    {
+     "text": "The route Sulaiman mentions first and probably the one thought by him to be the most accurate, was to sail down the west side of the islands, due south until 5° P.S. is reached and then sail SSE to the north-west cape of Sumatra.",
+     "page": "p.474"
+    },
+    {
+     "text": "The alternatives were to sail all the way, SSE; or to change direction at 4° P.S.",
+     "page": "p.474"
+    }
+   ]
+  },
+  {
+   "key": "ch20_andamans_to_negrais",
+   "name": "Northern Andamans to Cape Negrais",
+   "route_kind": "navigation",
+   "waypoints": [
+    "andaman_islands",
+    "cape_negrais"
+   ],
+   "legs": [
+    {
+     "from": "andaman_islands",
+     "to": "cape_negrais",
+     "mode": "sea_open",
+     "note": "bearing NE from the northern point of the Andamans"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bearing NE from the northern point of the Andamans to Cape Negrais (true direction almost NNE). Ibn Majid gives the distance from the Burmese mainland to the Andamans as 33 zam and from the Indian mainland (Barr al-Nat, the Carnatic coast) as 52 zam.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "The texts give a north-easterly course from the top of the Andamans to Cape Negrais, the landfall for Pegu. Tibbetts uses this bearing, and Ibn Majid's distances of 33 and 52 zam from the Burmese and Indian coasts, to show that the Arabs placed the islands too far west.",
+   "evidence": "explicit",
+   "pages": [
+    "p.474"
+   ],
+   "quotes": [
+    {
+     "text": "also the direction (NE) given from the northern point of the Andamans to Cape Negrais (Najirashi), show that the Arabs considered the islands comparatively much further from the Burmese mainland than they actually are.",
+     "page": "p.474"
+    }
+   ]
+  },
+  {
+   "key": "ch20_south_india_malacca_sarjal",
+   "name": "South India to Malacca by Sarjal (Great Nicobar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "south_india",
+    "great_nicobar",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "south_india",
+     "to": "great_nicobar",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "great_nicobar",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sailing directions in Sulaiman's 'Umda: Sarjal (Great Nicobar) lies on the course from South India to Malacca; Tibbetts says these directions help to prove the identification.",
+   "period_label": "early 16th c. (Sulaiman al-Mahri)",
+   "period_start": 1500,
+   "period_end": 1550,
+   "summary": "Sulaiman's 'Umda names Sarjal, which Tibbetts identifies as Great Nicobar, as a point on the route from South India to Malacca. Malacca, the chief port for Arab merchants in South-East Asia, was where most of the routes led.",
+   "evidence": "explicit",
+   "pages": [
+    "p.476-477",
+    "p.485"
+   ],
+   "quotes": [
+    {
+     "text": "Later in the 'Umda, Sarjal is mentioned as being on the route from South India to Malacca. The directions given in this case help to prove its identity.",
+     "page": "p.476"
+    }
+   ]
+  },
+  {
+   "key": "ch20_penang_to_nicobars",
+   "name": "Penang towards the Nicobars (westward)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "penang",
+    "nicobar_islands"
+   ],
+   "legs": [
+    {
+     "from": "penang",
+     "to": "nicobar_islands",
+     "mode": "sea_open",
+     "note": "passing P. Tanbirak off Penang"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Ibn Majid (Mal'aqiya): the island P. Tanbirak, off Penang, is met on the way towards the Nicobars. Tibbetts cannot find such an island in this northern position and suspects an accidental duplication of P. Tanbirak (P. Jarak) near the Dindings.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid describes an island off Penang that is met on the way out towards the Nicobars, which implies a westward course from the Malay coast back across the Bay of Bengal. Tibbetts cannot identify the island itself.",
+   "evidence": "explicit",
+   "pages": [
+    "p.484"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid also mentions P. Tanbirak off Penang, as an island one meets on the way towards the Nicobars.",
+     "page": "p.484"
+    }
+   ]
+  },
+  {
+   "key": "ch20_ceylon_to_pegu",
+   "name": "Ceylon across the Bay of Bengal to the ports of Pegu",
+   "route_kind": "navigation",
+   "waypoints": [
+    "sri_lanka",
+    "cape_negrais",
+    "cosmin"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "cape_negrais",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal; Negrais at 7° P.S."
+    },
+    {
+     "from": "cape_negrais",
+     "to": "cosmin",
+     "mode": "sea_coastal",
+     "note": "first place named beyond Negrais"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sailing directions from Ceylon across the Bay of Bengal to the Pegu ports. Negrais (Najirashi) at 7° P.S.; Martaban at 6° P.S. Cosmin (Kasma) is the first place named beyond Negrais.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "The texts give directions for crossing the Bay of Bengal from Ceylon to the ports of Pegu. Pegu was prosperous in the 15th century, and Arab ships called at Cosmin (Bassein), the first place named beyond Cape Negrais, and at Martaban.",
+   "evidence": "explicit",
+   "pages": [
+    "p.477-478"
+   ],
+   "quotes": [
+    {
+     "text": "The Arabs most certainly called at these ports and directions are given for crossing the Bay of Bengal to them from Ceylon",
+     "page": "p.477"
+    },
+    {
+     "text": "It was one of the three most important ports of Pegu at the time and the equivalent of the modern Bassein, which arose on the site of the older place or close by.",
+     "page": "p.478"
+    }
+   ]
+  },
+  {
+   "key": "ch20_gulf_of_martaban",
+   "name": "Cape Negrais across the Gulf of Martaban to Martaban",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_negrais",
+    "dagon",
+    "martaban"
+   ],
+   "legs": [
+    {
+     "from": "cape_negrais",
+     "to": "dagon",
+     "mode": "sea_coastal",
+     "note": "past the Irrawaddy mouths (Sarnayak); Talali and the reef Raman Kita unidentified"
+    },
+    {
+     "from": "dagon",
+     "to": "martaban",
+     "mode": "sea_coastal",
+     "note": "across the Gulf (Ghubbat Asiyah); Sarnayak (Sittang?) and Khor Balang (Salween)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal sequence (Sulaiman, with Ibn Majid's Fawa'id): Najirashi (Negrais, 7° P.S.), Kasma (Cosmin), Sarnayak (an Irrawaddy mouth or the Sittang), Talali and Raman Kita (unidentified), Dahun (Dagon/Syriam or the Salween), Martaban (6° P.S.). The texts imagine Martaban well south of Negrais.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "The texts follow the Pegu coast from Cape Negrais round the Gulf of Martaban (Ghubbat Asiyah) to Martaban, but they get the shape and depth of the gulf wrong. Tibbetts prefers Ibn Majid's clearer account, which puts Dahun at the Dagon river of Syriam.",
+   "evidence": "explicit",
+   "pages": [
+    "p.477-479"
+   ],
+   "quotes": [
+    {
+     "text": "They seem to be ignorant of the depth of the Gulf and imagine Martaban considerably south of Cape Negrais.",
+     "page": "p.478"
+    },
+    {
+     "text": "Najirashi is placed at 7° P.S. by the texts and Martaban at 6° P.S.",
+     "page": "p.478"
+    }
+   ]
+  },
+  {
+   "key": "ch20_martaban_tenasserim_coast",
+   "name": "Martaban down the Tenasserim coast to Mergui and Tenasserim",
+   "route_kind": "navigation",
+   "waypoints": [
+    "martaban",
+    "kalegauk",
+    "moscos_islands",
+    "tavoy",
+    "mergui",
+    "tenasserim"
+   ],
+   "legs": [
+    {
+     "from": "martaban",
+     "to": "kalegauk",
+     "mode": "sea_coastal",
+     "note": "Karadiyu; Balang"
+    },
+    {
+     "from": "kalegauk",
+     "to": "moscos_islands",
+     "mode": "sea_coastal",
+     "note": "Muk; Fali (Southern Moscos) a landmark for Martaban"
+    },
+    {
+     "from": "moscos_islands",
+     "to": "tavoy",
+     "mode": "sea_coastal",
+     "note": "Tavoy harbour at 5° P.S."
+    },
+    {
+     "from": "tavoy",
+     "to": "mergui",
+     "mode": "sea_coastal",
+     "note": "Fali Kara the landmark for entering the Mergui estuary"
+    },
+    {
+     "from": "mergui",
+     "to": "tenasserim",
+     "mode": "river",
+     "note": "by the Mergui or the Neclay (Malaki) entrance of the Tenasserim river"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal sequence by latitude (Sulaiman): Karadiyu (Kalegauk), Balang, Muk (Moscos), Tawahi (Tavoy, 5° P.S.), Nili (Tavoy I.), Markhi (Mergui), then Tenasserim. Landmarks: Fali (Southern Moscos) for Martaban; Fali Kara (Cabosa or Tenasserim I.) for the Mergui estuary; the Neclay (Malaki) passage between King Island (Awzarmanda) and Shayan.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "Sulaiman lists the coast from Martaban south past Kalegauk and the Moscos to Tavoy and the harbour of Mergui, with offshore islands used as landmarks for entering harbours. Tenasserim, which the Arabs knew as a town, was reached through the Mergui or Neclay mouths of its river.",
+   "evidence": "explicit",
+   "pages": [
+    "p.479-481"
+   ],
+   "quotes": [
+    {
+     "text": "It is used as a landmark for Martaban.",
+     "page": "p.480"
+    },
+    {
+     "text": "The other entrance to the Tenasserim river besides Mergui is Neclay and this appears in the texts as Malaki.",
+     "page": "p.481"
+    }
+   ]
+  },
+  {
+   "key": "ch20_takwa_islands_course",
+   "name": "Through the Takwa (Mergui) islands to Junk Ceylon and Butang",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mergui",
+    "lampi_island",
+    "similan_islands",
+    "phuket",
+    "butang_islands"
+   ],
+   "legs": [
+    {
+     "from": "mergui",
+     "to": "lampi_island",
+     "mode": "sea_coastal",
+     "note": "Shayan (Kisserang?), Lanbi, Koshek Lanbi"
+    },
+    {
+     "from": "lampi_island",
+     "to": "similan_islands",
+     "mode": "sea_coastal",
+     "note": "Tanakilam (3° P.S.), Lanta (Chance I.), Kalari, Ayam; Pulau Sanbilan Siam at 2° P.S."
+    },
+    {
+     "from": "similan_islands",
+     "to": "phuket",
+     "mode": "sea_coastal",
+     "note": "Junk Ceylon's southern point said to be 4 zam from the Sanbilan islands"
+    },
+    {
+     "from": "phuket",
+     "to": "butang_islands",
+     "mode": "sea_coastal",
+     "note": "Janub Lanta; Butang the last Takwa island"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Island-by-island bearings and latitudes (Sulaiman, 'Umda and Minhaj): Shayan, Lanbi, Koshek Lanbi, Tanakilam (3° P.S., the latitude of Kra), Lanta (2 zam off the north cape of Junk Ceylon), Kalari, Ayam, Pulau Sanbilan Siam 2° P.S., Junk Ceylon, Janub Lanta, Butang. The bearings are general but accurate.",
+   "period_label": "early 16th c. (Sulaiman al-Mahri)",
+   "period_start": 1500,
+   "period_end": 1550,
+   "summary": "Sulaiman sails down the outer islands of the Mergui Archipelago, which the Arabs called Takwa, south to Junk Ceylon (Phuket) and Butang. Takua is a Siamese word for 'black metal', sometimes tin. Tibbetts matches the texts' three lines of islands to the actual ones but notes the texts tend to skip the coast from Junk Ceylon to the Perak river.",
+   "evidence": "explicit",
+   "pages": [
+    "p.479-483"
+   ],
+   "quotes": [
+    {
+     "text": "This word is applied to the whole of the islands off the west coast of Siam as far as the island of Butang.",
+     "page": "p.479"
+    },
+    {
+     "text": "The bearings for this group are general but accurate",
+     "page": "p.480"
+    }
+   ]
+  },
+  {
+   "key": "ch20_malay_west_coast_to_malacca",
+   "name": "Down the west coast of Malaya across the Qafasi sands to Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "butang_islands",
+    "langkawi",
+    "kedah",
+    "penang",
+    "pulau_sembilan_perak",
+    "qafasi",
+    "parcelar",
+    "cape_rachado",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "butang_islands",
+     "to": "langkawi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "langkawi",
+     "to": "kedah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kedah",
+     "to": "penang",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "penang",
+     "to": "pulau_sembilan_perak",
+     "mode": "sea_coastal",
+     "note": "Pulau Kra off Province Wellesley; Dindings and Pangkor"
+    },
+    {
+     "from": "pulau_sembilan_perak",
+     "to": "qafasi",
+     "mode": "sea_coastal",
+     "note": "past Selangor; Pulau Angsa"
+    },
+    {
+     "from": "qafasi",
+     "to": "parcelar",
+     "mode": "sea_coastal",
+     "note": "crossing between the North and South Sands; bearings taken on Mt Parcelar"
+    },
+    {
+     "from": "parcelar",
+     "to": "cape_rachado",
+     "mode": "sea_coastal",
+     "note": "Sanya Usang (Sungei Ujong)"
+    },
+    {
+     "from": "cape_rachado",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "entrance between Pulau Upeh and the Pulau Besar group"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal directions (Sulaiman and Ibn Majid): Lakawi (Langkawi), Keda (Kedah), Pulau Pinang, Pulau Kra, Pulau Sanbilan Malacca with the Dindings, Klang (7° P.S.), the Qafasi shallows, Pulau Basalar (Mt Parcelar) used for the crossing, Sanya Usang, Malacca (6° P.S. as printed). Langkawi and Kedah at 1° P.S. This route by the bank runs parallel to the coast and is the more dangerous one.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "Both pilots give accurate directions down the Malay coast from Langkawi past Kedah, Penang and the Perak islands to Malacca, with very precise instructions for crossing the Qafasi shallows off Selangor using the hill of Parcelar. Malacca was the most important port for Arab merchants in the region.",
+   "evidence": "explicit",
+   "pages": [
+    "p.483-485"
+   ],
+   "quotes": [
+    {
+     "text": "The directions given here are quite accurate and the details of the route across the sands near Selangor are very explicit.",
+     "page": "p.483"
+    },
+    {
+     "text": "Directions through Qafasi are mostly taken on Pulau Basalar",
+     "page": "p.485"
+    },
+    {
+     "text": "Malacca which was the most important port for the Arab merchants in South-East Asia at this time. The majority of routes lead to this place",
+     "page": "p.485"
+    }
+   ]
+  },
+  {
+   "key": "ch20_aroa_route_to_malacca",
+   "name": "Alternative approach to Malacca by the Aroa Islands",
+   "route_kind": "navigation",
+   "waypoints": [
+    "pulau_sembilan_perak",
+    "aroa_islands",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "pulau_sembilan_perak",
+     "to": "aroa_islands",
+     "mode": "sea_open",
+     "note": "turning at an angle away from the coast towards the Aroa Islands"
+    },
+    {
+     "from": "aroa_islands",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Alternative to the Qafasi bank: instead of running parallel to the coast across the sands, turn at an angle towards the Aroa Islands (Pulau Jumar) and so to Malacca.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "Tibbetts contrasts the dangerous route over the Qafasi bank, parallel to the Selangor coast, with a course that turned out towards the Aroa Islands (Pulau Jumar) in mid-strait. The text does not say where the turn was made.",
+   "evidence": "implied",
+   "pages": [
+    "p.484-485"
+   ],
+   "quotes": [
+    {
+     "text": "The route by this bank is the more dangerous one and runs parallel to the coast, instead of turning at an angle towards the Aroa Islands.",
+     "page": "p.485"
+    }
+   ]
+  },
+  {
+   "key": "ch20_sumatra_east_coastal",
+   "name": "North and east coasts of Sumatra: coastal route by the ports",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jamis_fila",
+    "lamuri",
+    "pedir",
+    "pasai",
+    "aru",
+    "rokan"
+   ],
+   "legs": [
+    {
+     "from": "jamis_fila",
+     "to": "lamuri",
+     "mode": "sea_coastal",
+     "note": "Jamis Fila at 1° P.S., starting point for all routes round Sumatra"
+    },
+    {
+     "from": "lamuri",
+     "to": "pedir",
+     "mode": "sea_coastal",
+     "note": "Pedir"
+    },
+    {
+     "from": "pedir",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": "Shumutra (Samudra-Pasai)"
+    },
+    {
+     "from": "pasai",
+     "to": "aru",
+     "mode": "sea_coastal",
+     "note": "past Deli (Madyana, 7° L.B.); 'Aruh between 7° and 6° L.B."
+    },
+    {
+     "from": "aru",
+     "to": "rokan",
+     "mode": "sea_coastal",
+     "note": "Rokan 6° L.B."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "One of two routes on the east coast of Sumatra given by the texts: close to the coast calling at the ports of Sumatra (Samudra-Pasai), 'Aruh and Rokan. Latitudes on the Little Bear (L.B.).",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "The texts give a coastal route along north-east Sumatra calling at Samudra-Pasai, 'Aruh and Rokan, starting from Jamis Fila (Pulau Breueh), the point of departure for all routes round the island. Lamuri and Pedir lie on the north coast before Pasai.",
+   "evidence": "explicit",
+   "pages": [
+    "p.492-494"
+   ],
+   "quotes": [
+    {
+     "text": "The east coast of Sumatra has two practical routes according to the texts, one fairly close to the coast calling at the ports of Sumatra, 'Aruh and Rokan",
+     "page": "p.492"
+    },
+    {
+     "text": "is the starting point for all the routes round the island of Sumatra.",
+     "page": "p.492"
+    }
+   ]
+  },
+  {
+   "key": "ch20_sumatra_offshore_to_malacca",
+   "name": "Ibn Majid's offshore route from Sumatra by Pulau Berhala to Malacca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jamis_fila",
+    "pasai",
+    "pulau_berhala",
+    "aroa_islands",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "jamis_fila",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pasai",
+     "to": "pulau_berhala",
+     "mode": "sea_open",
+     "note": "out to sea"
+    },
+    {
+     "from": "pulau_berhala",
+     "to": "aroa_islands",
+     "mode": "sea_open",
+     "note": "Pulau Pandan (The Brothers) near Berhala"
+    },
+    {
+     "from": "aroa_islands",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Offshore route: from Sumatra (Samudra) out to sea to Pulau Berhala, then to Pulau Jumar (Aroa Is.), then Malacca. Pulau Berhala 'always an important landmark for sailors in the Strait of Malacca'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "The second east-coast route keeps out to sea, from Samudra-Pasai to the landmark island of Pulau Berhala and then to Pulau Jumar (the Aroa Islands). Ibn Majid uses this route to reach Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.492",
+    "p.494"
+   ],
+   "quotes": [
+    {
+     "text": "and the other out to sea, from Sumatra to Pulau Berhala and then to Pulau Jumar. The latter is the one Ibn Majid uses to reach Malacca.",
+     "page": "p.492"
+    },
+    {
+     "text": "It was always an important landmark for sailors in the Strait of Malacca.",
+     "page": "p.494"
+    }
+   ]
+  },
+  {
+   "key": "ch20_sumatra_west_coast_fansur",
+   "name": "Down the west coast of Sumatra to Fansur (Barus)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jamis_fila",
+    "susu",
+    "banyak_islands",
+    "singkil",
+    "barus"
+   ],
+   "legs": [
+    {
+     "from": "jamis_fila",
+     "to": "susu",
+     "mode": "sea_coastal",
+     "note": "in sight of the high mountains all the way to Susu (7° L.B.)"
+    },
+    {
+     "from": "susu",
+     "to": "banyak_islands",
+     "mode": "sea_coastal",
+     "note": "channel between the Banyak Islands and the mainland, keeping close to Jawi Jawi"
+    },
+    {
+     "from": "banyak_islands",
+     "to": "singkil",
+     "mode": "sea_coastal",
+     "note": "the cape after the islands: Ujong Singkel or Ujong Raja"
+    },
+    {
+     "from": "singkil",
+     "to": "barus",
+     "mode": "sea_coastal",
+     "note": "SE by S past seven islands to Banga (Pulau Karang) outside Barus harbour"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "camphor"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sulaiman's directions (Minhaj); his bearings run too near the south point, and he says elsewhere the coast trends SE. Passage between the Banyak Islands and the mainland, close to Jawi Jawi (a rock with trees as landmark); from Ujong Singkel SE by S past seven islands to Banga/Bangla (Pulau Karang). Latitudes (Little Bear): Susu 7° L.B., Sinkel between Susu and Fansur, Fansur usually 6° L.B. (an alternative in the 'Umda, and 5° in one place in the Fawa'id).",
+   "period_label": "early 16th c. (Sulaiman al-Mahri)",
+   "period_start": 1500,
+   "period_end": 1550,
+   "summary": "Sulaiman describes the only practicable passage for sailing ships down the north-west coast of Sumatra, in sight of land to Susu, through the channel inside the Banyak Islands and on past Singkil to Fansur (Barus). Fansur was the frequented port famous for its camphor.",
+   "evidence": "explicit",
+   "pages": [
+    "p.473",
+    "p.489-490"
+   ],
+   "quotes": [
+    {
+     "text": "The route from the northern point of Sumatra to Fansur is not terribly clear, but as there was only one practicable passage for sailing vessels down this coast, it is possible to follow Sulaiman's directions from the Minhaj.",
+     "page": "p.489"
+    },
+    {
+     "text": "Fansur is obviously the camphor port of Baroes. The Minhaj says that it is famous for Riyahi camphor.",
+     "page": "p.490"
+    }
+   ]
+  },
+  {
+   "key": "ch20_malacca_to_singapore",
+   "name": "Malacca to Singapore round Pulau Galang",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "pulau_pisang",
+    "karimun",
+    "galang",
+    "singapore"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "pulau_pisang",
+     "mode": "sea_coastal",
+     "note": "Pisang from Ibn Majid"
+    },
+    {
+     "from": "pulau_pisang",
+     "to": "karimun",
+     "mode": "sea_coastal",
+     "note": "Karimun (Minhaj); Lakanji unidentified"
+    },
+    {
+     "from": "karimun",
+     "to": "galang",
+     "mode": "sea_coastal",
+     "note": "Kalang (Galang?)"
+    },
+    {
+     "from": "galang",
+     "to": "singapore",
+     "mode": "sea_coastal",
+     "note": "Singapore usually at 5° P.S."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Minhaj latitude sequence beyond Malacca: Karimun, Lakanji, Kalang (perhaps Pulau Galang), Singapore (usually 5° P.S., too far south; inserted between the lines at a higher latitude). Ibn Majid names Pulau Pisang on the sea route from Malacca to Singapore.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "Beyond Malacca the Minhaj names Karimun and Kalang (probably Pulau Galang) before Singapore, and Ibn Majid names Pulau Pisang on the way. Tibbetts thinks Sulaiman treated the western Riau islands as part of the peninsula and sailed round Galang to reach Singapore, the last point on the coast of Siam.",
+   "evidence": "implied",
+   "pages": [
+    "p.485-486"
+   ],
+   "quotes": [
+    {
+     "text": "He seems to have sailed right round Pulau Galang to reach Singapore.",
+     "page": "p.486"
+    },
+    {
+     "text": "It is a small island off the west coast of Johore on the sea route from Malacca to Singapore.",
+     "page": "p.486"
+    }
+   ]
+  },
+  {
+   "key": "ch20_ibn_majid_malacca_java",
+   "name": "Ibn Majid's route from Malacca to Java by the Bangka Strait",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "pulau_pisang",
+    "karimun",
+    "durian_strait",
+    "indragiri_estuary",
+    "berhala_jambi",
+    "tanjung_jabung",
+    "bangka_strait",
+    "lucepara",
+    "tuban"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "pulau_pisang",
+     "mode": "sea_coastal",
+     "note": "out to sea to clear P. Sapata, then roughly parallel to the land"
+    },
+    {
+     "from": "pulau_pisang",
+     "to": "karimun",
+     "mode": "sea_coastal",
+     "note": "SE by E 'to the extremity of the route'"
+    },
+    {
+     "from": "karimun",
+     "to": "durian_strait",
+     "mode": "sea_coastal",
+     "note": "Selat Zanji / Selat Karima, shallowest 6-7 fathoms"
+    },
+    {
+     "from": "durian_strait",
+     "to": "indragiri_estuary",
+     "mode": "sea_coastal",
+     "note": "the Gate of Musa Bari, near the Indragiri river"
+    },
+    {
+     "from": "indragiri_estuary",
+     "to": "berhala_jambi",
+     "mode": "sea_coastal",
+     "note": "close to the Sumatran mainland; Singkep and the Lingga islands ('Bilitun') left to port"
+    },
+    {
+     "from": "berhala_jambi",
+     "to": "tanjung_jabung",
+     "mode": "sea_coastal",
+     "note": "cape ignored by the text"
+    },
+    {
+     "from": "tanjung_jabung",
+     "to": "bangka_strait",
+     "mode": "sea_coastal",
+     "note": "SSE to Bangka"
+    },
+    {
+     "from": "bangka_strait",
+     "to": "lucepara",
+     "mode": "sea_coastal",
+     "note": "through the Strait of Bangka (passage ignored by the text)"
+    },
+    {
+     "from": "lucepara",
+     "to": "tuban",
+     "mode": "sea_open",
+     "note": "SE to Tuban (SE by E or ESE would be better)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "aloeswood (mentioned at 'Bilitun')"
+    ]
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Hawiya bearings: from Malacca SE by E past P. Pisang to the Karimons; through Selat Zanji (Durian Strait); the Gate of Musa Bari near the Indragiri; Berhala left to port; SSE to Bangka (the only nearly correct bearing); from the south end of Bangka (Musa Bari/Lucepara) SE to Tuban. Tibbetts reads this as the Bangka Strait route (Ferrand proposed the Gaspar Strait between Bangka and Billiton).",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid's Hawiya gives a route from Malacca past the Karimons and through the Riau-Lingga straits to Bangka, then south-east across the Java Sea to Tuban. The names are badly garbled. Against Ferrand's Gaspar Strait, Tibbetts argues that this is the usual early route through the Strait of Bangka. The text's mention of Bilitun 'where aloeswood is found' seems to have been misapplied to Singkep and Lingga.",
+   "evidence": "explicit",
+   "pages": [
+    "p.473",
+    "p.495-497"
+   ],
+   "quotes": [
+    {
+     "text": "on leaving Malacca, the ship heads out to sea to clear P. Sapata and then steers more or less parallel to the land, past P. Pisang to the Karimons and \"to the extremity of the route\".",
+     "page": "p.496"
+    },
+    {
+     "text": "The usual route for early European travellers from the Strait of Malacca to Java was through the Strait of Bangka, and I am inclined to see in this route of Ibn Majid, an attempt to describe the same route.",
+     "page": "p.495"
+    },
+    {
+     "text": "from the southern end of Bangka to Tuban, the bearing is SE.",
+     "page": "p.497"
+    }
+   ]
+  },
+  {
+   "key": "ch20_bangka_sunda_tuban",
+   "name": "Ibn Majid's alternative course from Bangka to Tuban past the Sunda Strait",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bangka_island",
+    "sunda_strait",
+    "tuban"
+   ],
+   "legs": [
+    {
+     "from": "bangka_island",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": "from Bangka Kota ('Fort of Bangka')"
+    },
+    {
+     "from": "sunda_strait",
+     "to": "tuban",
+     "mode": "sea_open",
+     "note": "bearing given as SE all the way"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Hawiya: an alternative from Bangka to Tuban naming Bangka Kota and the Sunda Strait (Sunda Bari, always 3° L.B.), with the bearing SE all the way. Tibbetts notes it is impossible to reach the Sunda Strait without a change of course, so something is missing.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "After his main route Ibn Majid gives a second course from Bangka to Tuban that passes close to the Sunda Strait. Tibbetts finds it confused: on a south-east bearing from Bangka one cannot come near the Sunda Strait without changing direction.",
+   "evidence": "explicit",
+   "pages": [
+    "p.473",
+    "p.497"
+   ],
+   "quotes": [
+    {
+     "text": "After this another route is given which seems to be an alternative from Bangka to Tuban.",
+     "page": "p.497"
+    },
+    {
+     "text": "Ibn Majid's account states that on the way one passes close to the straits of Sunda (Sunda Bari).",
+     "page": "p.473"
+    }
+   ]
+  },
+  {
+   "key": "ch20_java_north_coast",
+   "name": "The north Javanese ports: Lasem, Tuban, Gresik, Surabaya",
+   "route_kind": "navigation",
+   "waypoints": [
+    "lasem",
+    "tuban",
+    "gresik",
+    "surabaya"
+   ],
+   "legs": [
+    {
+     "from": "lasem",
+     "to": "tuban",
+     "mode": "sea_coastal",
+     "note": "Lasem 2° L.B."
+    },
+    {
+     "from": "tuban",
+     "to": "gresik",
+     "mode": "sea_coastal",
+     "note": "texts usually put Gresik (Jarshik) before Tuban"
+    },
+    {
+     "from": "gresik",
+     "to": "surabaya",
+     "mode": "sea_coastal",
+     "note": "in the Madura Strait (Ibn Majid's 'Bandar Jawa' entrance)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Port sequence with distances given by Sulaiman along the north Java coast. Texts usually order Lasem, Jarshik (Gresik), Tuban, Surabaya; only Ibn Majid's Fawa'id has the true order Lasem, Tuban, Gresik, Surabaya. Latitudes given for Gresik vary widely. Jebel Sunda (Gunong Gede or Muria?) is the first landmark named.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "The pilots list the north Java ports from Lasem to Surabaya, usually out of order. Tibbetts notes that Ibn Majid alone has them right and that his 'port of Jawa' was the entrance to the Madura Strait where Gresik and Surabaya lie. The western, Sundanese part of Java is barely mentioned.",
+   "evidence": "explicit",
+   "pages": [
+    "p.497-498"
+   ],
+   "quotes": [
+    {
+     "text": "Lasem is usually first, then Jarshik (Grisee), Tuban and finally Surabaya; although the correct order is Lasem, Tuban, Grisee and Surabaya.",
+     "page": "p.497"
+    }
+   ]
+  },
+  {
+   "key": "ch20_singapore_to_china",
+   "name": "The route to China: Singapore up the coasts of Sin and Ma 'l-Sin to Canton",
+   "route_kind": "navigation",
+   "waypoints": [
+    "singapore",
+    "pulau_tinggi",
+    "pahang",
+    "kelantan",
+    "langkasuka",
+    "singora",
+    "ligor",
+    "cape_camau",
+    "champa",
+    "giao_chi",
+    "hainan",
+    "bab_i_sin"
+   ],
+   "legs": [
+    {
+     "from": "singapore",
+     "to": "pulau_tinggi",
+     "mode": "sea_coastal",
+     "note": "Tinggi, a landmark when coming across the South China Sea"
+    },
+    {
+     "from": "pulau_tinggi",
+     "to": "pahang",
+     "mode": "sea_coastal",
+     "note": "Banagh, read as Pahang"
+    },
+    {
+     "from": "pahang",
+     "to": "kelantan",
+     "mode": "sea_coastal",
+     "note": "Kelantan 1° P.S."
+    },
+    {
+     "from": "kelantan",
+     "to": "langkasuka",
+     "mode": "sea_coastal",
+     "note": "Langashuka 2° P.S."
+    },
+    {
+     "from": "langkasuka",
+     "to": "singora",
+     "mode": "sea_coastal",
+     "note": "Singur 3° P.S. (Sura, probably the same place, placed further north)"
+    },
+    {
+     "from": "singora",
+     "to": "ligor",
+     "mode": "sea_coastal",
+     "note": "the bay of Kul; bearing nearer the west point with each port of call"
+    },
+    {
+     "from": "ligor",
+     "to": "cape_camau",
+     "mode": "unknown",
+     "note": "Ra's Kanbusa 5° P.S. (latitude 'chaotic'); the texts list the coast round the Gulf of Siam, crossing or coasting not stated"
+    },
+    {
+     "from": "cape_camau",
+     "to": "champa",
+     "mode": "sea_coastal",
+     "note": "Shanba 7° P.S., Bandar Shanba 8° P.S."
+    },
+    {
+     "from": "champa",
+     "to": "giao_chi",
+     "mode": "sea_coastal",
+     "note": "Kawshi 9° P.S."
+    },
+    {
+     "from": "giao_chi",
+     "to": "hainan",
+     "mode": "sea_coastal",
+     "note": "Bandar Ayam (harbour of Hainan)"
+    },
+    {
+     "from": "hainan",
+     "to": "bab_i_sin",
+     "mode": "sea_coastal",
+     "note": "Bab-i Sin, the entrance to the Canton river ('Umda)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Latitude and bearing sequence (Sulaiman's Minhaj and 'Umda; Ibn Majid's Hawiya more vaguely): Banagh (Pahang), Kalandan (1° P.S.), Langashuka (2°), Singur (3°)/Sura, Kul (Ligor), Ra's Kanbusa (5°), Shanba (7°)/Bandar Shanba (8°), Kawshi (9°), Bandar Ayam, Bab-i Sin (all P.S.). The latitudes are far too high and give an odd Gulf of Siam; the compass bearings give a fairly reasonable shape.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "Beyond Singapore the texts follow the 'coasts of China' (Sin wa Ma 'l-Sin) up the east coast of the peninsula, round the Gulf of Siam to Cape Camau, then past Champa, Tongking and Hainan to the entrance of the Canton river. Tibbetts calls this the vaguest part of the coast, with latitudes far too high. He reads the first port of call, Banagh, as Pahang.",
+   "evidence": "explicit",
+   "pages": [
+    "p.486-489"
+   ],
+   "quotes": [
+    {
+     "text": "The east coast of the Malay Peninsula and the route to China is rather vague as the result of one or two obvious errors.",
+     "page": "p.486"
+    },
+    {
+     "text": "I prefer to read Pahang for this word, as it is much more likely that this would be the first port of call after leaving Singapore.",
+     "page": "p.487"
+    },
+    {
+     "text": "All the names represent the kingdom of Champa on the coast of Indo-China.",
+     "page": "p.488"
+    }
+   ]
+  },
+  {
+   "key": "ch20_singora_to_shahr_i_naw",
+   "name": "Singora north across the Gulf of Siam to Shahr-i Naw",
+   "route_kind": "navigation",
+   "waypoints": [
+    "singora",
+    "chao_phraya_mouth",
+    "ayutthaya"
+   ],
+   "legs": [
+    {
+     "from": "singora",
+     "to": "chao_phraya_mouth",
+     "mode": "sea_open",
+     "note": "due north"
+    },
+    {
+     "from": "chao_phraya_mouth",
+     "to": "ayutthaya",
+     "mode": "river",
+     "note": "up the Chao Phraya"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Located by compass bearing: the mouth of the Chao Phraya is due north of Singora and a little east of north from Yering and Saiburi.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "Tibbetts locates Shahr-i Naw ('New City', the Siamese capital, Ayutthaya or Lopburi) near the Chao Phraya delta from the texts' compass bearing across the Gulf of Siam from the Singora area. He does not say exactly which place the bearing is taken from.",
+   "evidence": "implied",
+   "pages": [
+    "p.488"
+   ],
+   "quotes": [
+    {
+     "text": "The best means of locating the place is again the compass bearing. The mouth of the Chao Phraya is due north of Singora, and a little east of north from Yering and Saiburi.",
+     "page": "p.488"
+    }
+   ]
+  },
+  {
+   "key": "ch20_tenasserim_isthmus_route",
+   "name": "Across the Isthmus from Tenasserim to Shahr-i Naw",
+   "route_kind": "trade",
+   "waypoints": [
+    "tenasserim",
+    "ayutthaya"
+   ],
+   "legs": [
+    {
+     "from": "tenasserim",
+     "to": "ayutthaya",
+     "mode": "land",
+     "note": "across the Isthmus to the Gulf of Siam, then to the Siamese capital"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland transit across the Isthmus, inferred by Tibbetts from the Minhaj's note on an estuary 'which never has rain' by which people travel to Shahr-i Naw.",
+   "period_label": "early 16th c. (Sulaiman al-Mahri)",
+   "period_start": 1500,
+   "period_end": 1550,
+   "summary": "The Minhaj mentions, near Tenasserim, an estuary 'in which people travel to Shahr-i Naw'. Tibbetts thinks it more likely refers to the Gulf of Siam and to a route across the Isthmus from Tenasserim than to the Tenasserim river itself.",
+   "evidence": "implied",
+   "pages": [
+    "p.481",
+    "p.488"
+   ],
+   "quotes": [
+    {
+     "text": "The estuary (Khor) which never has rain, and in which people travel to Shahr-i Naw",
+     "page": "p.481"
+    },
+    {
+     "text": "may be the Tenasserim river but it is much more likely to be a reference to the Gulf of Siam and to a route across the Isthmus from Tenasserim.",
+     "page": "p.481"
+    }
+   ]
+  },
+  {
+   "key": "ch20_kanbusa_to_borneo",
+   "name": "Cape Kanbusa across the Sea of Barni to Borneo",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_camau",
+    "borneo"
+   ],
+   "legs": [
+    {
+     "from": "cape_camau",
+     "to": "borneo",
+     "mode": "sea_open",
+     "note": "across the South China Sea ('Sea of Barni')"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direction of Barni (Borneo) given from Cape Kanbusa (Camau) by Sulaiman and usually Ibn Majid; the bearing itself is not quoted by Tibbetts. Borneo's latitude range covers the whole island but places it too far north relative to the peninsula.",
+   "period_label": "late 15th-early 16th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1460,
+   "period_end": 1550,
+   "summary": "Both pilots call the South China Sea the 'Sea of Barni' and give the direction of Borneo from Cape Camau. They did not know Borneo as a single island.",
+   "evidence": "explicit",
+   "pages": [
+    "p.500"
+   ],
+   "quotes": [
+    {
+     "text": "Sulaiman and in most cases Ibn Majid calls the South China Sea, the Sea of Barni and gives the direction of Barni from Cape Kanbusa.",
+     "page": "p.500"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_bawean",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Bawean",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "bawean"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "bawean",
+     "mode": "sea_open",
+     "note": "bearing E by N"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing E by N from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Bawean lies E by N; a short and plausible bearing.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_pulau_laut",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Pulau Laut (La'adi or al-Awdi)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "pulau_laut"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "pulau_laut",
+     "mode": "sea_open",
+     "note": "bearing ENE"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing ENE from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Identification probable only (Pulau Laut, the large island in the south-east of Borneo).",
+   "evidence": "implied",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_moluccas",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to the Moluccas",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "bearing NE by E"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing NE by E from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. The Moluccas ('islands of spices') lie NE by E; Tibbetts says the eastern islands appear a long way from Java because of its supposed south-east alignment.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    },
+    {
+     "text": "NE by E Moluccas; NE Borneo; NE by N Sulu Is.",
+     "page": "p.503"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_borneo",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Borneo",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "borneo"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "borneo",
+     "mode": "sea_open",
+     "note": "bearing NE"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing NE from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Borneo NE: Tibbetts notes one would have to sail right round Celebes to reach it on these bearings.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    },
+    {
+     "text": "Thus Borneo is NE and Macassar N by E. In such a case one would have to sail right round the Celebes to reach Borneo.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_sulu_islands",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to the Sulu Islands",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "sulu_islands"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "sulu_islands",
+     "mode": "sea_open",
+     "note": "bearing NE by N"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing NE by N from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Sulu Islands NE by N.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_celebes",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Macassar (Celebes)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "celebes"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "celebes",
+     "mode": "sea_open",
+     "note": "bearing N by E"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing N by E from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Macassar N by E: an impossible sailing direction; Tibbetts suggests a ship might set out on it and change course later.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    },
+    {
+     "text": "It would be impossible to sail a ship in the direction he gives for several of the eastward bearings, although one might set out in the directions given and change course later.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_quanzhou",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Zaitun (Quanzhou)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "quanzhou"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "quanzhou",
+     "mode": "sea_open",
+     "note": "bearing N"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing N from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Zaitun is given due north, straight through Borneo; Tibbetts doubts there was a genuine Java-China route by the passage between Borneo and the Karimata islands.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    },
+    {
+     "text": "Zaitun however is due north of Kiramu. Is Ibn Majid looking at a chart and giving bearings as the crow flies, or is he completely ignorant of the land mass of Borneo?",
+     "page": "p.502"
+    },
+    {
+     "text": "It is doubtful if there was a genuine route from Java to China by way of the passage between Borneo and the Karimata islands.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_karimata_islands",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to the Karimata Islands",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "karimata_islands"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "karimata_islands",
+     "mode": "sea_open",
+     "note": "bearing N by W"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing N by W from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Karimata N by W.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_singapore",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Singapore",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "singapore"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "singapore",
+     "mode": "sea_open",
+     "note": "bearing NW by N"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing NW by N from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Singapore NW by N.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_jambi",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Jambi",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "jambi"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "jambi",
+     "mode": "sea_open",
+     "note": "bearing NW"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing NW from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Jambi NW.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_lucepara",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to Lucepara (Musa Bari)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "lucepara"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "lucepara",
+     "mode": "sea_open",
+     "note": "bearing NW by W"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing NW by W from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Lucepara, at the south end of the Bangka Strait, NW by W.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_sunda_strait",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to the Sunda Strait",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "sunda_strait"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": "bearing W"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing W from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Sunda Strait due W (nothing WNW or W by N); Java itself occupies W by S to SW.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    }
+   ]
+  },
+  {
+   "key": "ch20_karimunjawa_timor",
+   "name": "Ibn Majid's bearing from Karimunjawa (Kiramu) to the islands of Timor",
+   "route_kind": "navigation",
+   "waypoints": [
+    "karimunjawa",
+    "timor"
+   ],
+   "legs": [
+    {
+     "from": "karimunjawa",
+     "to": "timor",
+     "mode": "sea_open",
+     "note": "bearing S round to E"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Compass bearing S round to E from Kiramu (Karimunjawa), one of an almost complete set of bearings given anticlockwise from the east in the Hawiya. Tibbetts asks whether these are chart bearings 'as the crow flies'.",
+   "period_label": "late 15th c. (Ibn Majid)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the Hawiya Ibn Majid takes Karimunjawa as the centre of a compass card for the Java Sea. Bearings from SW by S round to due E are omitted; the islands of Timor are said to stretch round from south to east.",
+   "evidence": "explicit",
+   "pages": [
+    "p.501-503"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid then mentions the island of Kiramu which must be Karimoedjawa and then proceeds to give an almost complete set of bearings from the island, starting with the east and working anti-clockwise.",
+     "page": "p.502"
+    },
+    {
+     "text": "He omits the bearings from SW by S to due East, but states that the islands of Timor stretch round from south to east",
+     "page": "p.502"
+    }
+   ]
+  }
+ ]
+}

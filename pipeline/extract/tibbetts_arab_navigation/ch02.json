@@ -1,0 +1,937 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 1,
+  "label": "First Fā'ida",
+  "title": "Introduction and First Fā'ida: navigation and the Qibla, the origins of navigation, the early writers, compass points and lunar mansions",
+  "pdf_pages": [
+   95,
+   106
+  ],
+  "printed_pages": "65-76",
+  "summary": "Ibn Majid's introduction argues that navigation is the surest way to find the Qibla, since he has sailed to Mecca 'from India and Syria, the coast of Africa and Persia, the Hijaz and the Yemen'. The First Fa'ida gives his genealogy and a legendary history of navigation (Noah's ark built in the form of the Great Bear, David's lodestone). It then turns to the Abbasid-era writers, the 'three lions' Muhammad b. Shadhan, Sahl b. Abban and Laith b. Kahlan, who sailed only between Siraf and Mekran (seven days, then a month overland to Khorasan, against three months from Baghdad). Their knowledge was of the coastal routes 'under the wind' (Bay of Bengal) and on the Chinese mainland, built on the earlier treatises of Ahmad b. Tabruya and of Khawashir b. Yusuf, who sailed c. AH 400 on the ship of Dabawakara the Indian. Ibn Majid praises experience-tested coast descriptions (Gujarat around Jabal Jalnar/Girnar, the Mekran coast at Hasht-i Lar/Astola), notes that the people of Zanj, Qumr (Madagascar), al-Rim and Sofala name the Plough's stars 'the keel', and defines the 32-rhumb compass, the 28 lunar mansions, the isba', tirfa and dhubban. No spices are mentioned.",
+  "period_label": "legendary origins to c. 1490; historical content c. 750-1490",
+  "period_start": 750,
+  "period_end": 1490
+ },
+ "places": [
+  {
+   "key": "siraf",
+   "name": "Siraf",
+   "historical_names": [],
+   "modern_location": "Bushehr province, Iran",
+   "type": "port",
+   "lat": 27.66,
+   "lon": 52.34,
+   "coord_confidence": "exact",
+   "role": "Starting point of the only sea passage the 'three lions' ever made, to the coast of Mekran.",
+   "spices": [],
+   "pages": [
+    "p.71"
+   ],
+   "quote": {
+    "text": "never rode the sea except between Siraf and the coast of Mekran",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "mekran",
+   "name": "Mekran coast",
+   "historical_names": [
+    "Mekran"
+   ],
+   "modern_location": "Makran coast, Iran-Pakistan",
+   "type": "region",
+   "lat": 25.3,
+   "lon": 61.5,
+   "coord_confidence": "region",
+   "role": "Reached from Siraf in seven days by sea; from here Khorasan was a month overland. Ibn Majid's Hawiya cites its coast at Hasht-i Lar as a model of accurate description.",
+   "spices": [],
+   "pages": [
+    "p.71",
+    "p.74"
+   ],
+   "quote": {
+    "text": "They went from Siraf to Mekran in seven days and from Mekran to Khorasan in one month.",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "astola",
+   "name": "Hasht-i Lar (Astola island)",
+   "historical_names": [
+    "Hasht-i Lar"
+   ],
+   "modern_location": "Astola island off Pasni, Balochistan, Pakistan",
+   "type": "island",
+   "lat": 25.12,
+   "lon": 63.85,
+   "coord_confidence": "approximate",
+   "role": "Point on the Mekran coast whose description Ibn Majid gives as an example of reliable, experience-based coastal knowledge. Tibbetts later identifies it with Astola (p.448).",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "Or those of the coast of Mekran at Hasht-i Lar.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "girnar",
+   "name": "Jabal Jalnar (Mount Girnar)",
+   "historical_names": [
+    "Jabal Jalnar"
+   ],
+   "modern_location": "Girnar, near Junagadh, Gujarat, India",
+   "type": "region",
+   "lat": 21.53,
+   "lon": 70.53,
+   "coord_confidence": "approximate",
+   "role": "Mountain landmark for the landfalls of Gujarat, cited from the Hawiya as an example of accurate description. Tibbetts later identifies it as Girnar (p.450).",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "As those of Gujerat around Jabal Jalnar",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [
+    "Gujerat"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 22.3,
+   "lon": 70.8,
+   "coord_confidence": "region",
+   "role": "Coast whose landfalls around Jabal Jalnar Ibn Majid describes from experience.",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "As those of Gujerat around Jabal Jalnar",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "khorasan",
+   "name": "Khorasan",
+   "historical_names": [],
+   "modern_location": "Northeastern Iran and adjoining Central Asia",
+   "type": "region",
+   "lat": 36.2,
+   "lon": 59.6,
+   "coord_confidence": "region",
+   "role": "Abbasid province three or four months' road journey from Baghdad, but only a month overland from the Mekran coast.",
+   "spices": [],
+   "pages": [
+    "p.71"
+   ],
+   "quote": {
+    "text": "All of Khorasan belonged to them and the road from Khorasan to Baghdad is three or four months’ journey in length.",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "baghdad",
+   "name": "Baghdad",
+   "historical_names": [
+    "'Iraq of the Arabs"
+   ],
+   "modern_location": "Iraq",
+   "type": "inland_city",
+   "lat": 33.31,
+   "lon": 44.36,
+   "coord_confidence": "exact",
+   "role": "Abbasid capital; Ibn Majid dates the beginning of Arab navigational writing to the Abbasid period.",
+   "spices": [],
+   "pages": [
+    "p.71"
+   ],
+   "quote": {
+    "text": "until the world reached the time of the Abbasids whose kingdom was set up in Baghdad which is ‘Iraq of the Arabs",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran-Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Chokepoint passed on the Siraf-Mekran run and on voyages from Persia to the Red Sea.",
+   "spices": [],
+   "pages": [
+    "p.65",
+    "p.71"
+   ],
+   "quote": {
+    "text": "never rode the sea except between Siraf and the coast of Mekran",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "bay_of_bengal",
+   "name": "Bay of Bengal ('under the wind')",
+   "historical_names": [
+    "Taht al-Rih",
+    "under the wind"
+   ],
+   "modern_location": "Bay of Bengal",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 88.0,
+   "coord_confidence": "region",
+   "role": "Where most of the early writers' coastal-route knowledge lay. Ibn Majid says its ports and towns had since disappeared and their names were forgotten.",
+   "spices": [],
+   "pages": [
+    "p.71"
+   ],
+   "quote": {
+    "text": "the coastal routes mainly “under the wind” (Bay of Bengal) and on the Chinese mainland",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Gateway to the waters 'under the wind' east of India (Tibbetts, Part I, p.6 n.7).",
+   "spices": [],
+   "pages": [
+    "p.71"
+   ],
+   "quote": {
+    "text": "the coastal routes mainly “under the wind” (Bay of Bengal)",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Malaya and Sumatra",
+   "type": "strait",
+   "lat": 3.2,
+   "lon": 100.6,
+   "coord_confidence": "region",
+   "role": "Passage between the Bay of Bengal and the Chinese coasts (inferred from geography).",
+   "spices": [],
+   "pages": [
+    "p.71"
+   ],
+   "quote": {
+    "text": "the coastal routes mainly “under the wind” (Bay of Bengal) and on the Chinese mainland",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "china_coast",
+   "name": "Chinese mainland",
+   "historical_names": [
+    "al-Sin"
+   ],
+   "modern_location": "South China coast",
+   "type": "region",
+   "lat": 23.0,
+   "lon": 113.5,
+   "coord_confidence": "region",
+   "role": "Coasts described by the early navigational writers, whose port names were already lost by Ibn Majid's time.",
+   "spices": [],
+   "pages": [
+    "p.71"
+   ],
+   "quote": {
+    "text": "Now these ports and towns have disappeared and their names are no longer known and in our day are no use",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "India",
+   "historical_names": [
+    "al-Hind"
+   ],
+   "modern_location": "Western India",
+   "type": "region",
+   "lat": 16.0,
+   "lon": 73.4,
+   "coord_confidence": "region",
+   "role": "One of the lands from which Ibn Majid sailed towards Mecca.",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia, the Hijaz and the Yemen and other places",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "persia_coast",
+   "name": "Persia (Persian coast of the Gulf)",
+   "historical_names": [
+    "Persia"
+   ],
+   "modern_location": "Southern Iran",
+   "type": "region",
+   "lat": 27.2,
+   "lon": 53.5,
+   "coord_confidence": "region",
+   "role": "One of the lands from which Ibn Majid sailed towards Mecca.",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia, the Hijaz and the Yemen and other places",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "zanj_coast",
+   "name": "Zanj (East African coast)",
+   "historical_names": [
+    "Zanj",
+    "the coast of Africa"
+   ],
+   "modern_location": "Kenya-Tanzania coast",
+   "type": "region",
+   "lat": -4.0,
+   "lon": 39.7,
+   "coord_confidence": "region",
+   "role": "The 'coast of Africa' from which Ibn Majid sailed towards Mecca; its people call the fifth and sixth stars of the Bear al-Hirab (the keel).",
+   "spices": [],
+   "pages": [
+    "p.65",
+    "p.69"
+   ],
+   "quote": {
+    "text": "Even at this time the people of Zanj and Qumr (Madagascar) and al-Rim and the land of Sofala call the fifth and sixth stars of the Bear al-Hirab (the keel of the ship)",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "al_rim",
+   "name": "al-Rim",
+   "historical_names": [
+    "al-Rim"
+   ],
+   "modern_location": "East African coast near Mombasa, Kenya",
+   "type": "region",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "region",
+   "role": "Tibbetts identifies it as the African coast near Mombasa; its people share the star name al-Hirab.",
+   "spices": [],
+   "pages": [
+    "p.69"
+   ],
+   "quote": {
+    "text": "al-Rim is the African coast near Mombasa",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [
+    "Qumr",
+    "al-Qumr"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Its people share the East African star name al-Hirab.",
+   "spices": [],
+   "pages": [
+    "p.69"
+   ],
+   "quote": {
+    "text": "the people of Zanj and Qumr (Madagascar) and al-Rim and the land of Sofala",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Its people share the East African star name al-Hirab.",
+   "spices": [],
+   "pages": [
+    "p.69"
+   ],
+   "quote": {
+    "text": "the land of Sofala call the fifth and sixth stars of the Bear al-Hirab",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [],
+   "modern_location": "Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Cape rounded by ships from the East African coast to the Red Sea (inferred from geography).",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ras al-Hadd",
+   "historical_names": [
+    "al-Hadd"
+   ],
+   "modern_location": "Eastern tip of Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "Cape rounded by ships from the Gulf to the Red Sea (inferred from geography).",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "yemen",
+   "name": "Yemen",
+   "historical_names": [
+    "al-Yaman"
+   ],
+   "modern_location": "Yemen",
+   "type": "region",
+   "lat": 14.0,
+   "lon": 44.0,
+   "coord_confidence": "region",
+   "role": "One of the lands from which Ibn Majid sailed towards Mecca.",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "the Hijaz and the Yemen and other places",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab",
+   "historical_names": [],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Red Sea for all voyages to Jidda from outside it (inferred from geography).",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "with the fixed intent of not being turned aside from the direct route to the Desired land (Mecca)",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jidda",
+   "historical_names": [],
+   "modern_location": "Jeddah, Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Port of Mecca, implied landing place of the voyages to 'the Desired land'.",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "the direct route to the Desired land (Mecca)",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [
+    "the Desired land",
+    "the Ancient House"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "Goal of Ibn Majid's voyages from many lands; finding its direction (the Qibla) is his religious justification for navigational science.",
+   "spices": [],
+   "pages": [
+    "p.65",
+    "p.66",
+    "p.70"
+   ],
+   "quote": {
+    "text": "for this is a science without which one cannot measure the Qibla of Islam accurately",
+    "page": "p.65"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch02_siraf_mekran_khorasan",
+   "name": "Siraf to Mekran by sea and on to Khorasan overland (the 'three lions')",
+   "route_kind": "voyage",
+   "waypoints": [
+    "siraf",
+    "strait_of_hormuz",
+    "mekran",
+    "khorasan"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "mekran",
+     "mode": "sea_coastal",
+     "note": "Siraf to Mekran in seven days"
+    },
+    {
+     "from": "mekran",
+     "to": "khorasan",
+     "mode": "land",
+     "note": "one month overland"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Muhammad b. Shadhan",
+    "Sahl b. Abban",
+    "Laith b. Kahlan"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Siraf to Mekran seven days; Mekran to Khorasan one month (against three months overland from Baghdad).",
+   "method": "The writers questioned local people on every coast and recorded their information in a rahmani (pilot-guide). A copy in the hand of one writer's grandson was dated AH 580 (AD 1184/5).",
+   "period_label": "Abbasid period (Ibn Majid); 11th-12th c. per Tibbetts",
+   "period_start": 1080,
+   "period_end": 1185,
+   "summary": "Ibn Majid says the 'three lions' only ever sailed between Siraf and Mekran: seven days by sea, then a month overland to Khorasan. This shortened the three-month road from Baghdad. He dismisses them as compilers without sea experience.",
+   "evidence": "explicit",
+   "pages": [
+    "p.71"
+   ],
+   "quotes": [
+    {
+     "text": "They went from Siraf to Mekran in seven days and from Mekran to Khorasan in one month. Thus they shortened the way which was a journey of three months from Baghdad",
+     "page": "p.71"
+    },
+    {
+     "text": "They were only compilers and not genuine authors and never rode the sea except between Siraf and the coast of Mekran",
+     "page": "p.71"
+    }
+   ]
+  },
+  {
+   "key": "ch02_baghdad_khorasan_road",
+   "name": "Baghdad to Khorasan road",
+   "route_kind": "trade",
+   "waypoints": [
+    "baghdad",
+    "khorasan"
+   ],
+   "legs": [
+    {
+     "from": "baghdad",
+     "to": "khorasan",
+     "mode": "land",
+     "note": "three or four months"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Three or four months (elsewhere 'three months').",
+   "method": "",
+   "period_label": "Abbasid period",
+   "period_start": 750,
+   "period_end": 1000,
+   "summary": "Ibn Majid contrasts the long Abbasid road from Baghdad to Khorasan, three or four months, with the shorter sea-and-land way via Siraf and Mekran.",
+   "evidence": "explicit",
+   "pages": [
+    "p.71"
+   ],
+   "quotes": [
+    {
+     "text": "All of Khorasan belonged to them and the road from Khorasan to Baghdad is three or four months’ journey in length.",
+     "page": "p.71"
+    }
+   ]
+  },
+  {
+   "key": "ch02_under_the_wind_china_coastal",
+   "name": "Early pilots' coastal routes 'under the wind' (Bay of Bengal) and on the Chinese mainland",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_comorin",
+    "bay_of_bengal",
+    "strait_of_malacca",
+    "china_coast"
+   ],
+   "legs": [
+    {
+     "from": "cape_comorin",
+     "to": "bay_of_bengal",
+     "mode": "sea_coastal",
+     "note": "coastal routes 'under the wind'"
+    },
+    {
+     "from": "bay_of_bengal",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "inferred from geography"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "china_coast",
+     "mode": "sea_coastal",
+     "note": "coasts of the Chinese mainland"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ahmad b. Tabruya",
+    "Khawashir b. Yusuf al-Ariki",
+    "Ibn 'Abd al-'Aziz b. Ahmad al-Maghribi",
+    "Musa al-Qandarani",
+    "Maimun b. Khalil",
+    "Dabawakara the Indian (shipowner)"
+   ],
+   "vessels": [
+    "ship of Dabawakara the Indian"
+   ],
+   "seasonality": "Ibn Majid says early sailors were never late for the proper sailing season (monsoon) and did not overload their ships.",
+   "duration": "",
+   "method": "Coastal descriptions and coastal routes recorded in early pilot-guides. Ibn Majid says the names of the ports had since been lost and that his contemporaries knew the ancients' correct routes and al-tirfat al-rahawiyat, but not the shaqqaqat.",
+   "period_label": "c. AH 400 (AD 1009/10) - 12th c.",
+   "period_start": 1000,
+   "period_end": 1185,
+   "summary": "The early pilots and writers knew chiefly the coasts and coastal routes 'under the wind', glossed by Tibbetts as the Bay of Bengal, and on the Chinese mainland. Khawashir b. Yusuf sailed c. AH 400 on the ship of Dabawakara the Indian. By Ibn Majid's day those ports had disappeared and their names were forgotten.",
+   "evidence": "explicit",
+   "pages": [
+    "p.71",
+    "p.72",
+    "p.73"
+   ],
+   "quotes": [
+    {
+     "text": "Most of their knowledge was in the descriptions of the coasts and the coastal routes mainly “under the wind” (Bay of Bengal) and on the Chinese mainland.",
+     "page": "p.71"
+    },
+    {
+     "text": "a pilot called Khawashir b. Yusuf b. Salah al-Ariki who travelled in the year A.H. 400 (1009/10) and thereabouts on a ship of Dabawakara the Indian",
+     "page": "p.71"
+    }
+   ]
+  },
+  {
+   "key": "ch02_india_to_mecca",
+   "name": "India to Jidda and Mecca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "bab_el_mandeb",
+    "jeddah",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_open",
+     "note": "landing port implied"
+    },
+    {
+     "from": "jeddah",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibn Majid and fellow mu'allims",
+    "merchants",
+    "pilgrims"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Ibn Majid holds that the navigator's methods (star rhumbs, latitudes) fix the Qibla, the direction of Mecca, better than land methods.",
+   "period_label": "15th c. (Ibn Majid's career)",
+   "period_start": 1450,
+   "period_end": 1490,
+   "summary": "In his introduction Ibn Majid says he has often sailed from India, among other lands, intent on the direct route to Mecca. He offers this as proof that navigational science can determine the Qibla.",
+   "evidence": "implied",
+   "pages": [
+    "p.65"
+   ],
+   "quotes": [
+    {
+     "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia, the Hijaz and the Yemen and other places, with the fixed intent of not being turned aside from the direct route to the Desired land (Mecca)",
+     "page": "p.65"
+    }
+   ]
+  },
+  {
+   "key": "ch02_persia_to_mecca",
+   "name": "Persia to Jidda and Mecca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "persia_coast",
+    "strait_of_hormuz",
+    "ras_al_hadd",
+    "bab_el_mandeb",
+    "jeddah",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "persia_coast",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": "inferred from geography"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "along southern Arabia (inferred)"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibn Majid and fellow mu'allims",
+    "pilgrims"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Navigational determination of the Qibla.",
+   "period_label": "15th c. (Ibn Majid's career)",
+   "period_start": 1450,
+   "period_end": 1490,
+   "summary": "Persia is among the lands from which Ibn Majid says he sailed on the direct route to Mecca. The course around Arabia is inferred.",
+   "evidence": "implied",
+   "pages": [
+    "p.65"
+   ],
+   "quotes": [
+    {
+     "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia, the Hijaz and the Yemen and other places, with the fixed intent of not being turned aside from the direct route to the Desired land (Mecca)",
+     "page": "p.65"
+    }
+   ]
+  },
+  {
+   "key": "ch02_africa_to_mecca",
+   "name": "East African coast to Jidda and Mecca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zanj_coast",
+    "cape_guardafui",
+    "bab_el_mandeb",
+    "jeddah",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "inferred"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibn Majid and fellow mu'allims",
+    "pilgrims"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Navigational determination of the Qibla.",
+   "period_label": "15th c. (Ibn Majid's career)",
+   "period_start": 1450,
+   "period_end": 1490,
+   "summary": "'The coast of Africa' is among the places from which Ibn Majid sailed towards Mecca. The East African departure point (Zanj) and the route are inferred.",
+   "evidence": "implied",
+   "pages": [
+    "p.65"
+   ],
+   "quotes": [
+    {
+     "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia, the Hijaz and the Yemen and other places, with the fixed intent of not being turned aside from the direct route to the Desired land (Mecca)",
+     "page": "p.65"
+    }
+   ]
+  },
+  {
+   "key": "ch02_yemen_to_mecca",
+   "name": "Yemen to Jidda and Mecca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "yemen",
+    "bab_el_mandeb",
+    "jeddah",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibn Majid and fellow mu'allims",
+    "pilgrims"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Navigational determination of the Qibla.",
+   "period_label": "15th c. (Ibn Majid's career)",
+   "period_start": 1450,
+   "period_end": 1490,
+   "summary": "Ibn Majid also lists the Yemen (and the Hijaz itself, and 'Syria') among his points of departure for Mecca. The Syria voyage is not drawn because the text gives no route.",
+   "evidence": "implied",
+   "pages": [
+    "p.65"
+   ],
+   "quotes": [
+    {
+     "text": "have we sailed in ships from India and Syria, the coast of Africa and Persia, the Hijaz and the Yemen and other places, with the fixed intent of not being turned aside from the direct route to the Desired land (Mecca)",
+     "page": "p.65"
+    }
+   ]
+  }
+ ]
+}

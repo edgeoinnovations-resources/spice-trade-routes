@@ -1,0 +1,818 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 10,
+    "label": "Chapter 10",
+    "title": "Peppered Ports and Curried Friar",
+    "pdf_pages": [197, 216],
+    "printed_pages": "165-184",
+    "summary": "Keay follows the Portuguese from da Gama's slow return (1498-9) through the Cabral fleet of 1500-1, which found Brazil, set up factories at Calicut and then Cochin and Cannanore, and brought home 100 tons of pepper, the first major spice consignment to reach Europe without passing through Arab hands. Venetian galleys at Beirut and Alexandria found almost no pepper in 1502. Da Gama's armed second voyage (1502-3) traded textiles for Sofala gold, took tribute at Kilwa, began the cartaz pass system that barred ships from pepper, Muslims and Calicut, and burned a Jiddah treasure and pilgrim ship. It bombarded Calicut and secured southern Malabar's pepper through Cochin and Quilon, fed by Kerala's inland waterways. The chapter ends with the Estado da India: annual carreira fleets, the occupation of Socotra and failed attacks on Aden, Albuquerque at Hormuz, the Mamluk fleet from Suez destroyed at Diu (1509), and the taking of Goa (1510-12), Melaka (1511) and Hormuz (1515). The Red Sea route through Aden was never closed.",
+    "period_label": "1498-1515",
+    "period_start": 1498,
+    "period_end": 1515
+  },
+  "places": [
+    {"key": "lisbon", "name": "Lisbon (Tagus)", "historical_names": [], "modern_location": "Lisbon, Portugal", "type": "port", "lat": 38.71, "lon": -9.14, "coord_confidence": "exact", "role": "Home port of the India fleets (carreira da India); Priuli predicted that northern European spice buyers would shift from Venice to Lisbon.", "spices": ["pepper", "cinnamon", "ginger"], "pages": ["p.165", "p.168", "p.170-171", "p.179"], "quote": {"text": "all those who formerly bought spices in Venice — ‘Hungarians, Germans, Flemish and French, and those beyond the mountains’ — would in future take their business, and their money, to Lisbon.", "page": "p.171"}},
+    {"key": "azores", "name": "Azores", "historical_names": [], "modern_location": "Azores, Portugal", "type": "island", "lat": 38.5, "lon": -28.0, "coord_confidence": "region", "role": "Where da Gama's flagship was storm-driven on the return in 1499 and Paulo da Gama died.", "spices": [], "pages": ["p.165", "p.167"], "quote": {"text": "it was driven into the Azores just in time for Paulo to breathe his last on terra firma", "page": "p.167"}},
+    {"key": "anjediva", "name": "Anjediva", "historical_names": ["Anjediva"], "modern_location": "Anjadip Island, off Karwar, Karnataka, India", "type": "island", "lat": 14.75, "lon": 74.11, "coord_confidence": "approximate", "role": "Island off the Konkan coast where da Gama loaded supposed 'cinnamon-leaf' that proved not to be cinnamon.", "spices": ["(false) cinnamon"], "pages": ["p.166"], "quote": {"text": "A large quantity of cinnamon-leaf loaded at Anjediva, an island off India’s Konkan coast, might have done so but would prove not to be cinnamon at all.", "page": "p.166"}},
+    {"key": "calicut", "name": "Calicut", "historical_names": [], "modern_location": "Kozhikode, Kerala, India", "type": "emporium", "lat": 11.25, "lon": 75.78, "coord_confidence": "exact", "role": "Where 1,500 'Moorish vessels' came for spices and pepper cost about 3 ducats a hundredweight. Cabral's factory here was massacred; the city was bombarded by Cabral, da Gama and Albuquerque, and its trade was reduced to almost nothing by the war.", "spices": ["pepper", "ginger", "cinnamon", "cloves"], "pages": ["p.166", "p.168", "p.170", "p.174-180", "p.183"], "quote": {"text": "During their three months in the vicinity of Calicut, da Gama’s men had counted ‘about fifteen hundred Moorish vessels arriving in search of spices’.", "page": "p.168"}},
+    {"key": "cochin", "name": "Cochin (Kochi)", "historical_names": [], "modern_location": "Kochi, Kerala, India", "type": "port", "lat": 9.96, "lon": 76.24, "coord_confidence": "exact", "role": "Rajah welcomed a Portuguese factory (1500); Portugal's main eastern base for a decade; pepper supplied from Quilon and Cranganore via inland lagoons.", "spices": ["pepper"], "pages": ["p.170", "p.178-179", "p.183"], "quote": {"text": "Cochin would serve as Portugal’s main eastern base for the next decade.", "page": "p.178"}},
+    {"key": "cannanore", "name": "Cannanore", "historical_names": [], "modern_location": "Kannur, Kerala, India", "type": "port", "lat": 11.87, "lon": 75.37, "coord_confidence": "exact", "role": "Rival of Calicut and early Portuguese ally; main export ginger; feitoria upgraded to a fort under Almeida.", "spices": ["ginger", "pepper"], "pages": ["p.165", "p.170", "p.176", "p.179-180"], "quote": {"text": "Da Gama evidently suspected that he was being overcharged for ginger, the town’s main export.", "page": "p.176"}},
+    {"key": "quilon", "name": "Quilon (Kollam)", "historical_names": [], "modern_location": "Kollam, Kerala, India", "type": "port", "lat": 8.89, "lon": 76.59, "coord_confidence": "exact", "role": "Its 'queen' had pepper to sell; nearer the pepper hills than Cochin and linked to it by lagoons.", "spices": ["pepper"], "pages": ["p.178-179"], "quote": {"text": "The ‘queen’ of Quilon also had pepper for sale and would welcome Portuguese patronage", "page": "p.178"}},
+    {"key": "cranganore", "name": "Cranganore", "historical_names": [], "modern_location": "Kodungallur, Kerala, India", "type": "port", "lat": 10.22, "lon": 76.20, "coord_confidence": "approximate", "role": "Largely Christian port supplying pepper to Cochin via inland waterways.", "spices": ["pepper"], "pages": ["p.178-179"], "quote": {"text": "the largely Christian port of Cranganore hoped for favours and friendship", "page": "p.178"}},
+    {"key": "kerala_pepper_hills", "name": "Pepper-producing hills of Kerala", "historical_names": [], "modern_location": "Western Ghats, Kerala, India", "type": "production_region", "lat": 9.5, "lon": 77.0, "coord_confidence": "region", "role": "Source of southern Malabar's pepper, the most important producer-region.", "spices": ["pepper"], "pages": ["p.179"], "quote": {"text": "they were nearer the pepper-producing hills and were linked to Cochin by Kerala’s network of inland lagoons and waterways.", "page": "p.179"}},
+    {"key": "malabar", "name": "Malabar Coast", "historical_names": [], "modern_location": "Kerala, India", "type": "production_region", "lat": 10.8, "lon": 76.1, "coord_confidence": "region", "role": "Southern Malabar was 'much the most important producer-region' of pepper; source of the pepper Gujarat supplied to northern India.", "spices": ["pepper"], "pages": ["p.179", "p.181"], "quote": {"text": "In agreeing terms with Quilon as well as Cochin, da Gama won a potential monopoly of southern Malabar’s pepper output.", "page": "p.179"}},
+    {"key": "mogadishu", "name": "Mogadishu", "historical_names": [], "modern_location": "Mogadishu, Somalia", "type": "port", "lat": 2.04, "lon": 45.34, "coord_confidence": "exact", "role": "Da Gama's first African landfall on the scurvy-ridden return; later reached by Diogo Dias.", "spices": [], "pages": ["p.166", "p.169"], "quote": {"text": "by the time they made an African landfall near Mogadishu, ‘even these were not as well as they should have been’", "page": "p.166"}},
+    {"key": "malindi", "name": "Malindi", "historical_names": [], "modern_location": "Malindi, Kenya", "type": "port", "lat": -3.22, "lon": 40.12, "coord_confidence": "exact", "role": "Portugal's only certain ally on the east African coast; regular port of call for the India fleets.", "spices": [], "pages": ["p.165-166", "p.170", "p.173", "p.179"], "quote": {"text": "Everyone was on their best behaviour for what was still Lisbon’s only certain ally on the east African littoral.", "page": "p.173"}},
+    {"key": "kilwa", "name": "Kilwa", "historical_names": [], "modern_location": "Kilwa Kisiwani, Tanzania", "type": "port", "lat": -8.96, "lon": 39.51, "coord_confidence": "exact", "role": "Island port-city touched at by Cabral; ransacked by da Gama in 1502 and forced to pay tribute.", "spices": [], "pages": ["p.170", "p.172-173"], "quote": {"text": "Kilwa, an island and a gracious port-city in the south of what is now Tanzania, was less obliging.", "page": "p.172"}},
+    {"key": "mozambique_island", "name": "Mozambique", "historical_names": [], "modern_location": "Ilha de Moçambique, Mozambique", "type": "port", "lat": -15.03, "lon": 40.73, "coord_confidence": "exact", "role": "Where Cabral's fleet re-formed; textiles were bought here for the Sofala gold trade; accepted a small feitoria (1502).", "spices": [], "pages": ["p.170", "p.172"], "quote": {"text": "to encourage this trade Mozambique itself was persuaded to accept a small feitoria.", "page": "p.172"}},
+    {"key": "sofala", "name": "Sofala", "historical_names": [], "modern_location": "near Beira, Mozambique", "type": "port", "lat": -20.16, "lon": 34.72, "coord_confidence": "approximate", "role": "Port through which Zimbabwe gold reached the coast; gold being the preferred payment for spices, it was targeted by the Portuguese.", "spices": [], "pages": ["p.170", "p.172"], "quote": {"text": "Sofala, the port whence gold from Zimbabwe reached the east African coast; gold and silver being still the preferred form of payment for spices", "page": "p.170"}},
+    {"key": "great_zimbabwe", "name": "Zimbabwe (gold source)", "historical_names": ["Zimbabwe"], "modern_location": "Zimbabwe (Great Zimbabwe as representative point)", "type": "region", "lat": -20.27, "lon": 30.93, "coord_confidence": "region", "role": "Source of the gold that reached the coast at Sofala.", "spices": [], "pages": ["p.170"], "quote": {"text": "gold from Zimbabwe reached the east African coast", "page": "p.170"}},
+    {"key": "cape_of_good_hope", "name": "Cape of Good Hope", "historical_names": ["the Cape"], "modern_location": "Western Cape, South Africa", "type": "cape", "lat": -34.36, "lon": 18.47, "coord_confidence": "exact", "role": "Rounded by every India fleet; Bartolomeu Dias drowned near it in 1500.", "spices": [], "pages": ["p.167", "p.169", "p.172"], "quote": {"text": "Only one ship was lost in rounding the Cape", "page": "p.172"}},
+    {"key": "brazil_bahia", "name": "Brazil ('Land of the Holy Cross', Bahia)", "historical_names": ["Land of the True Cross", "Land of the Holy Cross", "Parrot-Country", "Brazil-country"], "modern_location": "Porto Seguro area, Bahia, Brazil", "type": "region", "lat": -16.45, "lon": -39.06, "coord_confidence": "region", "role": "Found by Cabral in 1500; named for brazil-wood, a red-dye sappan relative, 'an American spice usurping an Asian one'.", "spices": ["brazil-wood (dyewood)"], "pages": ["p.169"], "quote": {"text": "It quickly became the region’s most valued product, so providing one of the earliest examples of an American ‘spice’ usurping an Asian one.", "page": "p.169"}},
+    {"key": "madagascar", "name": "Madagascar", "historical_names": [], "modern_location": "Madagascar", "type": "island", "lat": -19.0, "lon": 46.7, "coord_confidence": "region", "role": "Discovered by Diogo Dias (1500), together with the outer passage up its east coast.", "spices": [], "pages": ["p.169"], "quote": {"text": "Diogo Dias discovered not only that island but the often easier outer passage up its east coast.", "page": "p.169"}},
+    {"key": "cape_guardafui", "name": "Cape Guardafui ('Cape of Spices')", "historical_names": ["Cape of Spices"], "modern_location": "Somalia", "type": "cape", "lat": 11.83, "lon": 51.28, "coord_confidence": "exact", "role": "The old 'Cape of Spices', rounded by Diogo Dias.", "spices": [], "pages": ["p.169"], "quote": {"text": "he sailed round Cape Guardafui, the old ‘Cape of Spices’, to Berbera", "page": "p.169"}},
+    {"key": "berbera", "name": "Berbera", "historical_names": [], "modern_location": "Berbera, Somaliland", "type": "port", "lat": 10.44, "lon": 45.01, "coord_confidence": "exact", "role": "Where Diogo Dias pin-pointed the location of Ethiopia.", "spices": [], "pages": ["p.169"], "quote": {"text": "to Berbera, from where he finally pin-pointed the location of Prester John’s elusive Ethiopia.", "page": "p.169"}},
+    {"key": "ascension", "name": "Ascension Island", "historical_names": [], "modern_location": "Ascension Island, South Atlantic", "type": "island", "lat": -7.95, "lon": -14.36, "coord_confidence": "exact", "role": "Sighted on the outward journey of the third India fleet (1501).", "spices": [], "pages": ["p.171-172"], "quote": {"text": "the island of Ascension was sighted on the outward journey and that of St Helena on the return.", "page": "p.171-172"}},
+    {"key": "st_helena", "name": "St Helena", "historical_names": [], "modern_location": "St Helena, South Atlantic", "type": "island", "lat": -15.96, "lon": -5.71, "coord_confidence": "exact", "role": "Sighted on the return of the third India fleet.", "spices": [], "pages": ["p.172"], "quote": {"text": "the island of Ascension was sighted on the outward journey and that of St Helena on the return.", "page": "p.171-172"}},
+    {"key": "dabhol", "name": "Dabhol", "historical_names": [], "modern_location": "Dabhol, Maharashtra, India", "type": "port", "lat": 17.59, "lon": 73.17, "coord_confidence": "approximate", "role": "Indian landfall of da Gama's second voyage after crossing from Malindi.", "spices": [], "pages": ["p.173"], "quote": {"text": "all safely reached the Indian coast at Dabhol, south of the future Bombay/Mumbai.", "page": "p.173"}},
+    {"key": "honavar", "name": "Onor (Honavar)", "historical_names": ["Onor", "Honor"], "modern_location": "Honavar, Karnataka, India", "type": "port", "lat": 14.28, "lon": 74.44, "coord_confidence": "approximate", "role": "Small estuarine sultanate near Goa burned by da Gama; its ruler later introduced the Portuguese to Goa.", "spices": [], "pages": ["p.173"], "quote": {"text": "Onor (Honavar), a small estuarine sultanate near Goa, looked inviting.", "page": "p.173"}},
+    {"key": "bhatkal", "name": "Batticala (Bhatkal)", "historical_names": ["Batticala"], "modern_location": "Bhatkal, Karnataka, India", "type": "port", "lat": 13.97, "lon": 74.56, "coord_confidence": "approximate", "role": "First port to receive a Portuguese cartaz, in return for annual tribute of rice.", "spices": [], "pages": ["p.174"], "quote": {"text": "Batticala was given a choice: pay tribute every year or be reduced to cinders every year.", "page": "p.174"}},
+    {"key": "goa", "name": "Goa", "historical_names": ["Lisbon of the East"], "modern_location": "Goa, India", "type": "port", "lat": 15.50, "lon": 73.83, "coord_confidence": "exact", "role": "Taken by Albuquerque 1510 and secured 1512; the 'central bastion' of the Estado da India.", "spices": [], "pages": ["p.183"], "quote": {"text": "if the Estado da India resembled a curtain-wall draped round the Asian coastline, Goa was its central bastion.", "page": "p.183"}},
+    {"key": "konkan_coast", "name": "Konkan ports", "historical_names": [], "modern_location": "Konkan coast, Maharashtra/Goa, India", "type": "region", "lat": 16.5, "lon": 73.3, "coord_confidence": "region", "role": "Bombarded by Almeida on his way back to Cochin after Diu.", "spices": [], "pages": ["p.183"], "quote": {"text": "Almeida himself made for Cochin, advertising his victory en passant by bombarding the Konkan ports", "page": "p.183"}},
+    {"key": "chaul", "name": "Chaul", "historical_names": [], "modern_location": "Chaul, Maharashtra, India", "type": "port", "lat": 18.55, "lon": 72.93, "coord_confidence": "exact", "role": "Where the Mamluk-Gujarati fleet fell on a Portuguese flotilla in 1508, killing Almeida's son.", "spices": [], "pages": ["p.182"], "quote": {"text": "It headed for Chaul in the Gulf of Cambay where, in uneasy alliance with the Gujerati marine and abetted by the Zamorin’s miraculously reconstituted forces, it fell upon a Portuguese flotilla.", "page": "p.182"}},
+    {"key": "diu", "name": "Diu", "historical_names": [], "modern_location": "Diu, Gujarat, India", "type": "port", "lat": 20.71, "lon": 70.98, "coord_confidence": "exact", "role": "Gujarati port supplying northern India with Arabian horses and Malabar pepper; site of Almeida's decisive 1509 victory over the Mamluk fleet.", "spices": ["pepper"], "pages": ["p.181-182"], "quote": {"text": "Almeida destroyed the nascent Mamluk marine in what may rate as the most decisive engagement of the century. Portuguese supremacy in the Arabian Sea was thereby assured.", "page": "p.182"}},
+    {"key": "cambay", "name": "Cambay", "historical_names": [], "modern_location": "Khambhat, Gujarat, India", "type": "port", "lat": 22.31, "lon": 72.62, "coord_confidence": "exact", "role": "Chief Gujarati port supplying northern India with bloodstock and Malabar pepper.", "spices": ["pepper"], "pages": ["p.181"], "quote": {"text": "his ports, especially Cambay and Diu, supplied most of northern India with bloodstock from Arabia and black pepper from Malabar.", "page": "p.181"}},
+    {"key": "north_india", "name": "Northern India (Delhi sultanate)", "historical_names": [], "modern_location": "northern India (Delhi as representative)", "type": "region", "lat": 28.65, "lon": 77.23, "coord_confidence": "region", "role": "Inland market supplied by Gujarat with horses and pepper; its great sultanates gave little thought to the sea.", "spices": ["pepper"], "pages": ["p.180-181"], "quote": {"text": "Delhi and the other great sultanates, most of them located hundreds of miles from the coast, fielded vast armies of infantry, cavalry and artillery but gave little thought to naval matters.", "page": "p.180"}},
+    {"key": "bijapur", "name": "Byapur (Bijapur)", "historical_names": ["Byapur"], "modern_location": "Vijayapura, Karnataka, India", "type": "inland_city", "lat": 16.83, "lon": 75.71, "coord_confidence": "exact", "role": "Capital of the nearest Muslim sultanate, barely affected by the Portuguese; Goa was a fief of it.", "spices": [], "pages": ["p.180", "p.183"], "quote": {"text": "Up on the Deccan plateau at Byapur, the bedomed capital of the nearest major Muslim sultanate", "page": "p.180"}},
+    {"key": "vijayanagar", "name": "Vyayanagar (Vijayanagara)", "historical_names": ["Vyayanagar"], "modern_location": "Hampi, Karnataka, India", "type": "inland_city", "lat": 15.33, "lon": 76.46, "coord_confidence": "exact", "role": "Metropolis of the nearest Hindu kingdom, overlord of the Zamorin; Portuguese activity passed almost unnoticed there.", "spices": [], "pages": ["p.180"], "quote": {"text": "at Vyayanagar, the sensationally endowed metropolis of the nearest Hindu kingdom, Portuguese effrontery passed almost unnoticed.", "page": "p.180"}},
+    {"key": "coromandel", "name": "Coromandel coast", "historical_names": [], "modern_location": "Tamil Nadu / Andhra coast, India", "type": "region", "lat": 11.5, "lon": 79.9, "coord_confidence": "region", "role": "Origin of a convoy laden with rice, ghi and cotton piece-goods intercepted at Calicut.", "spices": [], "pages": ["p.177"], "quote": {"text": "According to Correa they had come from the Coromandel coast where they had been freighted with rice, ghi and cotton piece-goods.", "page": "p.177"}},
+    {"key": "cape_comorin", "name": "Cape Comorin", "historical_names": [], "modern_location": "Kanyakumari, India", "type": "cape", "lat": 8.08, "lon": 77.55, "coord_confidence": "exact", "role": "Southern tip of India, between Coromandel and Malabar (geographically required).", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "galle", "name": "South of Sri Lanka (Galle)", "historical_names": [], "modern_location": "Galle, Sri Lanka", "type": "port", "lat": 6.03, "lon": 80.22, "coord_confidence": "approximate", "role": "Representative point for passing south of Sri Lanka; not named in this chapter.", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "strait_of_malacca", "name": "Strait of Malacca", "historical_names": ["Malacca Strait"], "modern_location": "northern Strait of Malacca, between Malaysia and Sumatra", "type": "strait", "lat": 5.3, "lon": 98.8, "coord_confidence": "region", "role": "Command of the strait was the prize of taking Melaka.", "spices": [], "pages": ["p.184"], "quote": {"text": "Melaka promised mastery of the remaining sector of the spice route through its command of the Malacca Strait", "page": "p.184"}},
+    {"key": "melaka", "name": "Melaka", "historical_names": [], "modern_location": "Melaka, Malaysia", "type": "emporium", "lat": 2.19, "lon": 102.25, "coord_confidence": "exact", "role": "Wealthiest port in the East, captured by Albuquerque in 1511; gave command of the Malacca Strait and access to the Spice Islands and the 'fine' spices.", "spices": ["cinnamon", "mace", "nutmeg", "cloves"], "pages": ["p.184"], "quote": {"text": "di Varthema, whose visit preceded Albuquerque’s, noted ‘more ships arriving than in any other place in the world’", "page": "p.184"}},
+    {"key": "jeddah", "name": "Jiddah", "historical_names": [], "modern_location": "Jeddah, Saudi Arabia", "type": "port", "lat": 21.49, "lon": 39.19, "coord_confidence": "exact", "role": "Mecca's port, origin of the treasure-and-pilgrim ship burned by da Gama; threatened Portuguese raid target.", "spices": [], "pages": ["p.175", "p.181"], "quote": {"text": "to have been consigned from Mecca’s port of Jiddah", "page": "p.175"}},
+    {"key": "bab_el_mandeb", "name": "Bab el-Mandeb", "historical_names": [], "modern_location": "Red Sea entrance", "type": "strait", "lat": 12.58, "lon": 43.33, "coord_confidence": "exact", "role": "Strait the Portuguese hoped to blockade from Socotra and Aden.", "spices": [], "pages": ["p.181"], "quote": {"text": "than for its strategic location near the Bab el-Mandeb strait", "page": "p.181"}},
+    {"key": "aden", "name": "Aden", "historical_names": [], "modern_location": "Aden, Yemen", "type": "port", "lat": 12.79, "lon": 45.03, "coord_confidence": "exact", "role": "Original Portuguese objective for blocking spices to Egypt; resisted in 1506 and 1513, so the Red Sea route was never closed.", "spices": [], "pages": ["p.181-182"], "quote": {"text": "With Aden still open for Muslim business, this vital trunk-route of the ancient spice trail would never be effectively closed", "page": "p.182"}},
+    {"key": "socotra", "name": "Socotra", "historical_names": [], "modern_location": "Socotra, Yemen", "type": "island", "lat": 12.5, "lon": 53.9, "coord_confidence": "region", "role": "Occupied 1506 for its location near Bab el-Mandeb (also produced aloes); too far to blockade the strait, soon abandoned.", "spices": ["aloes"], "pages": ["p.181-182"], "quote": {"text": "In 1506 the island of Socotra was occupied.", "page": "p.181"}},
+    {"key": "hormuz", "name": "Hormuz", "historical_names": [], "modern_location": "Hormuz Island, Iran", "type": "port", "lat": 27.10, "lon": 56.45, "coord_confidence": "exact", "role": "Gulf equivalent of Aden; attacked by Albuquerque 1507-8, transferred to Portugal 1515 and held over a century, commanding all Gulf traffic.", "spices": [], "pages": ["p.182-184"], "quote": {"text": "Hormuz would remain in Portuguese hands for over a century, commanding all traffic into and out of the Gulf.", "page": "p.183-184"}},
+    {"key": "suez", "name": "Suez", "historical_names": [], "modern_location": "Suez, Egypt", "type": "port", "lat": 29.97, "lon": 32.53, "coord_confidence": "exact", "role": "Where the Mamluk Red Sea fleet sailed from in 1507.", "spices": [], "pages": ["p.182"], "quote": {"text": "The Mamluk fleet, so long on the stocks, had sailed from Suez in 1507 and entered Indian waters in 1508.", "page": "p.182"}},
+    {"key": "cairo", "name": "Cairo", "historical_names": [], "modern_location": "Cairo, Egypt", "type": "inland_city", "lat": 30.04, "lon": 31.24, "coord_confidence": "exact", "role": "Seat of the Mamluk sultan, principal beneficiary of the spice traffic, whose revenues collapsed under Portuguese rerouting.", "spices": ["pepper"], "pages": ["p.181"], "quote": {"text": "As guardian of the holy cities of Mecca and Medina as well as the principal beneficiary of the spice traffic, Mamluk Egypt could ill afford to ignore the new challenge.", "page": "p.181"}},
+    {"key": "alexandria", "name": "Alexandria", "historical_names": [], "modern_location": "Alexandria, Egypt", "type": "emporium", "lat": 31.20, "lon": 29.92, "coord_confidence": "exact", "role": "Venetian galleys there found very little pepper in 1502.", "spices": ["pepper"], "pages": ["p.171"], "quote": {"text": "‘those returning from Alexandria had also found very little.’", "page": "p.171"}},
+    {"key": "beirut", "name": "Beirut", "historical_names": [], "modern_location": "Beirut, Lebanon", "type": "port", "lat": 33.90, "lon": 35.50, "coord_confidence": "exact", "role": "One of the main Levantine ports, destination of an annual Venetian galley fleet.", "spices": ["pepper"], "pages": ["p.171"], "quote": {"text": "In 1502 the fleet of Venetian galleys sent annually to Beirut, now one of the main Levantine ports, brought back ‘only four bales of pepper’", "page": "p.171"}},
+    {"key": "venice", "name": "Venice (Rialto)", "historical_names": [], "modern_location": "Venice, Italy", "type": "emporium", "lat": 45.44, "lon": 12.33, "coord_confidence": "exact", "role": "Hit by the 1502 pepper shortage (100 ducats a hundredweight on the Rialto); Priuli predicted the city's ruin. Suspected of helping the Mamluks build a Red Sea fleet.", "spices": ["pepper"], "pages": ["p.168", "p.171", "p.181"], "quote": {"text": "Black pepper reached 100 ducats a hundredweight (50kg) on the Rialto, a level unheard of since the bad old days of Sultan Barsbay.", "page": "p.171"}},
+    {"key": "bruges", "name": "Flanders (Bruges as representative)", "historical_names": ["Flanders"], "modern_location": "Flanders, Belgium", "type": "region", "lat": 51.21, "lon": 3.22, "coord_confidence": "region", "role": "Home of spice buyers who supported the Portuguese venture.", "spices": ["pepper"], "pages": ["p.168", "p.171"], "quote": {"text": "from France and Flanders spice buyers", "page": "p.168"}}
+  ],
+  "routes": [
+    {
+      "key": "ch10_da_gama_return_1498_99",
+      "name": "Da Gama's return voyage from Calicut to Lisbon",
+      "route_kind": "voyage",
+      "waypoints": ["calicut", "anjediva", "mogadishu", "malindi", "cape_of_good_hope", "azores", "lisbon"],
+      "legs": [
+        {"from": "calicut", "to": "anjediva", "mode": "sea_coastal", "note": "cinnamon-leaf (not true cinnamon) loaded at Anjediva; timing not stated"},
+        {"from": "anjediva", "to": "mogadishu", "mode": "sea_open", "note": "left in September before the north-easterlies; often becalmed and forced north; nearly three months"},
+        {"from": "mogadishu", "to": "malindi", "mode": "sea_coastal", "note": "oranges from the king of Malindi; Paulo's nau burned two days south"},
+        {"from": "malindi", "to": "cape_of_good_hope", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_of_good_hope", "to": "azores", "mode": "sea_open", "note": "across the Gulf of Guinea; storm separated the ships"},
+        {"from": "azores", "to": "lisbon", "mode": "sea_open", "note": "Coelho reached Lisbon 10 July 1499; da Gama late summer 1499"}
+      ],
+      "commodities": {"spices": ["pepper", "cinnamon", "cloves", "ginger", "(false) cinnamon-leaf"], "other": []},
+      "carriers": ["Portuguese under Vasco da Gama"],
+      "vessels": ["naus", "caravel"],
+      "seasonality": "Departed Calicut in September, before the favourable north-easterlies of the winter months set in.",
+      "duration": "Nearly three months to the African coast (vs. three weeks outward)",
+      "method": "Return of an exploring fleet carrying only sample quantities of spices.",
+      "period_label": "1498-1499",
+      "period_start": 1498, "period_end": 1499,
+      "summary": "Short of funds and hold-space, da Gama brought back only samples of pepper, cinnamon, cloves and ginger. He left Calicut in September, before the north-east monsoon, took nearly three months to cross to Africa, and lost about thirty men to scurvy. He burned a ship south of Malindi, and his brother Paulo died in the Azores before the fleet reached Lisbon in 1499.",
+      "evidence": "explicit",
+      "pages": ["p.165-167"],
+      "quotes": [
+        {"text": "Da Gama had taken his departure from Calicut in September, which is before the favourable north-easterlies of the winter months set in.", "page": "p.166"},
+        {"text": "Frequently becalmed, the fleet had been forced north, taking nearly three months to reach the African coast instead of the three weeks of the outward voyage.", "page": "p.166"},
+        {"text": "With the fleet lacking either adequate funds or ample hold-space, pepper, cinnamon, cloves and ginger had been obtained only in sample quantities.", "page": "p.166"}
+      ]
+    },
+    {
+      "key": "ch10_cabral_outward_1500",
+      "name": "Cabral's fleet: Lisbon via Brazil to Calicut, Cochin and Cannanore",
+      "route_kind": "voyage",
+      "waypoints": ["lisbon", "brazil_bahia", "cape_of_good_hope", "mozambique_island", "kilwa", "malindi", "calicut", "cochin", "cannanore"],
+      "legs": [
+        {"from": "lisbon", "to": "brazil_bahia", "mode": "sea_open", "note": "left March 1500; edging further west than da Gama; land sighted within six weeks"},
+        {"from": "brazil_bahia", "to": "cape_of_good_hope", "mode": "sea_open", "note": "south Atlantic hurricane sank four ships (Bartolomeu Dias lost)"},
+        {"from": "cape_of_good_hope", "to": "mozambique_island", "mode": "sea_coastal", "note": "fleet re-formed at Mozambique"},
+        {"from": "mozambique_island", "to": "kilwa", "mode": "sea_coastal", "note": ""},
+        {"from": "kilwa", "to": "malindi", "mode": "sea_coastal", "note": "Mombasa given a wide berth"},
+        {"from": "malindi", "to": "calicut", "mode": "sea_open", "note": "anchored off Calicut September 1500; feitoria established, then massacred"},
+        {"from": "calicut", "to": "cochin", "mode": "sea_coastal", "note": "feitoria and alliance; spices loaded in vast quantities"},
+        {"from": "cochin", "to": "cannanore", "mode": "sea_coastal", "note": "more spices loaded"}
+      ],
+      "commodities": {"spices": ["pepper", "cinnamon", "ginger"], "other": []},
+      "carriers": ["Portuguese under Pedro Alvarez Cabral"],
+      "vessels": ["thirteen vessels (c. 1,200 men)"],
+      "seasonality": "March departure, which became usual for the carreira da India.",
+      "duration": "March-September 1500 outward",
+      "method": "Crown fleet establishing feitorias (factories); trade backed by force.",
+      "period_label": "1500",
+      "period_start": 1500, "period_end": 1500,
+      "summary": "Cabral's thirteen ships left in March 1500, the month that became standard for the carreira, and found Brazil on the way. They lost four ships in a hurricane, re-formed at Mozambique and reached Calicut in September. The factory set up there was massacred after the Portuguese seized Muslim ships, and Cabral bombarded the city. He then loaded spices 'in vast quantities' at Cochin, where he founded a factory and alliance, and at Cannanore.",
+      "evidence": "explicit",
+      "pages": ["p.168-170"],
+      "quotes": [
+        {"text": "With the favourable winds of an earlier departure — March would become the usual month for beginning the round trip known as the carreira da India — they sped south in da Gama’s wake.", "page": "p.168"},
+        {"text": "Minus a third of its ships, Cabral’s fleet had re-formed at Mozambique, touched at Kilwa and Malindi (but given Mombasa a wide berth) and anchored off Calicut in September 1500.", "page": "p.170"},
+        {"text": "In Cochin, and again at Cannanore, Cabral loaded spices in vast quantities.", "page": "p.170"}
+      ]
+    },
+    {
+      "key": "ch10_cabral_return_1501",
+      "name": "Cabral's return: the first major spice cargo to reach Europe without Arab intermediaries",
+      "route_kind": "trade",
+      "waypoints": ["cannanore", "sofala", "cape_of_good_hope", "lisbon"],
+      "legs": [
+        {"from": "cannanore", "to": "sofala", "mode": "sea_open", "note": "only one ship visited Sofala"},
+        {"from": "sofala", "to": "cape_of_good_hope", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_of_good_hope", "to": "lisbon", "mode": "sea_open", "note": "fleet trickled back by late June 1501"}
+      ],
+      "commodities": {"spices": ["pepper (100 tons)", "cinnamon", "ginger"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": ["four or five surviving ships"],
+      "seasonality": "",
+      "duration": "Returned by late June 1501",
+      "method": "Direct Cape-route shipment bypassing Arab and Venetian middlemen.",
+      "period_label": "1501",
+      "period_start": 1501, "period_end": 1501,
+      "summary": "Cabral's four or five surviving ships reached Lisbon by late June 1501 with 100 tons of pepper and smaller amounts of cinnamon and ginger. Keay calls it the first major consignment of spices to reach Europe without passing through Arab hands. Priuli put the profit at a hundredfold. One ship visited Sofala, whose gold was marked as a way to pay for spices.",
+      "evidence": "explicit",
+      "pages": ["p.170-171"],
+      "quotes": [
+        {"text": "Cabral’s one hundred tons of pepper, plus lesser quantities of cinnamon and ginger, represented the first major consignment of spices to reach Europe without passing through Arab hands.", "page": "p.170-171"},
+        {"text": "The voyage home was notable only for one of the ships visiting Sofala", "page": "p.170"}
+      ]
+    },
+    {
+      "key": "ch10_brazil_wood_to_lisbon",
+      "name": "Brazil-wood from Bahia to Lisbon",
+      "route_kind": "trade",
+      "waypoints": ["brazil_bahia", "lisbon"],
+      "legs": [
+        {"from": "brazil_bahia", "to": "lisbon", "mode": "sea_open", "note": "a ship sent back with the news; further contacts made direct from Lisbon"}
+      ],
+      "commodities": {"spices": ["brazil-wood (red dyewood; an 'American spice')"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct contacts from Lisbon to exploit the dyewood.",
+      "period_label": "from 1500",
+      "period_start": 1500, "period_end": 1550,
+      "summary": "Cabral's discovery was named Brazil after brazil-wood, a red dyewood related to south Indian sappan. It soon became the region's most valued product, which Keay calls an early case of an American 'spice' replacing an Asian one. Contacts with Lisbon were then made directly.",
+      "evidence": "implied",
+      "pages": ["p.169"],
+      "quotes": [
+        {"text": "A ship was sent to convey the good tidings back to Lisbon, and from there further contacts would be made direct.", "page": "p.169"},
+        {"text": "Not Brazil nuts but Brazil-wood, a species of sappan, the south Indian timber that produced a red dye, was abundant in this part of what is now Bahia", "page": "p.169"}
+      ]
+    },
+    {
+      "key": "ch10_diogo_dias_madagascar_berbera",
+      "name": "Diogo Dias: Madagascar, the outer passage and Cape Guardafui to Berbera",
+      "route_kind": "voyage",
+      "waypoints": ["cape_of_good_hope", "madagascar", "mogadishu", "cape_guardafui", "berbera"],
+      "legs": [
+        {"from": "cape_of_good_hope", "to": "madagascar", "mode": "sea_open", "note": "blown far off course by the hurricane"},
+        {"from": "madagascar", "to": "mogadishu", "mode": "sea_open", "note": "the 'often easier outer passage' up Madagascar's east coast"},
+        {"from": "mogadishu", "to": "cape_guardafui", "mode": "sea_coastal", "note": "the old 'Cape of Spices'"},
+        {"from": "cape_guardafui", "to": "berbera", "mode": "sea_coastal", "note": "did not enter the Red Sea"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese under Diogo Dias"],
+      "vessels": ["one ship of Cabral's fleet"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Accidental exploration.",
+      "period_label": "1500",
+      "period_start": 1500, "period_end": 1500,
+      "summary": "Separated from Cabral's fleet, Diogo Dias landed on Madagascar and found the often easier outer passage up its east coast. He reached Africa near Mogadishu and sailed round Cape Guardafui, the old 'Cape of Spices', to Berbera, where he located Ethiopia.",
+      "evidence": "explicit",
+      "pages": ["p.169"],
+      "quotes": [
+        {"text": "Diogo Dias discovered not only that island but the often easier outer passage up its east coast.", "page": "p.169"},
+        {"text": "Reaching the African mainland near Mogadishu, he sailed round Cape Guardafui, the old ‘Cape of Spices’, to Berbera", "page": "p.169"}
+      ]
+    },
+    {
+      "key": "ch10_third_india_fleet_1501",
+      "name": "Third India fleet (1501): Ascension outward, St Helena on return",
+      "route_kind": "voyage",
+      "waypoints": ["lisbon", "ascension", "cape_of_good_hope", "malabar"],
+      "legs": [
+        {"from": "lisbon", "to": "ascension", "mode": "sea_open", "note": "Ascension sighted outward"},
+        {"from": "ascension", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "malabar", "mode": "sea_open", "note": "Indian destination not specified; St Helena sighted on the return"}
+      ],
+      "commodities": {"spices": ["spices (general)"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": ["small fleet"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Crown India voyage.",
+      "period_label": "1501-1502",
+      "period_start": 1501, "period_end": 1502,
+      "summary": "A small third India fleet left Lisbon before Cabral returned. It sighted Ascension on the way out and St Helena on the way home.",
+      "evidence": "explicit",
+      "pages": ["p.171-172"],
+      "quotes": [
+        {"text": "the island of Ascension was sighted on the outward journey and that of St Helena on the return.", "page": "p.171-172"}
+      ]
+    },
+    {
+      "key": "ch10_carreira_da_india",
+      "name": "The carreira da India: annual Lisbon-Cape-Malabar fleets",
+      "route_kind": "trade",
+      "waypoints": ["lisbon", "cape_of_good_hope", "mozambique_island", "malindi", "cochin"],
+      "legs": [
+        {"from": "lisbon", "to": "cape_of_good_hope", "mode": "sea_open", "note": "departure in March"},
+        {"from": "cape_of_good_hope", "to": "mozambique_island", "mode": "sea_coastal", "note": ""},
+        {"from": "mozambique_island", "to": "malindi", "mode": "sea_coastal", "note": ""},
+        {"from": "malindi", "to": "cochin", "mode": "sea_open", "note": "return fleets left Malabar about December-January with favourable winds"}
+      ],
+      "commodities": {"spices": ["pepper", "ginger", "cinnamon"], "other": ["German cannon and chandlery (outward)", "gold and silver (payment)"]},
+      "carriers": ["Portuguese crown (Estado da India)"],
+      "vessels": ["naus", "carracks", "caravels (coastal patrol)"],
+      "seasonality": "Outward departure in March; homeward departure from Malabar at the end of December for favourable winds.",
+      "duration": "",
+      "method": "Royal round-trip fleets of about twenty vessels a year, factories (feitorias) and a permanent fleet in Indian waters; funded by European banking houses.",
+      "period_label": "from 1500 (standard by 1505)",
+      "period_start": 1500, "period_end": 1600,
+      "summary": "March became the usual month to start the carreira da India, the round trip round the Cape. By 1505 annual fleets of about twenty ships were standard, backed by factories and a permanent fleet in the East. With pepper costing about 3 ducats at Calicut against 60-90 in Venice, investors from Germany, Florence, Genoa, France and Flanders put money in. Homeward fleets did best leaving Malabar at the end of December.",
+      "evidence": "explicit",
+      "pages": ["p.168", "p.179-180"],
+      "quotes": [
+        {"text": "March would become the usual month for beginning the round trip known as the carreira da India", "page": "p.168"},
+        {"text": "Annual fleets of around twenty vessels being now standard, the new governor Francisco d’Almeida arrived in command of no less than twenty-two ships.", "page": "p.179-180"},
+        {"text": "if a hundredweight (50kg) of pepper, which might be selling for anything from 60 to 90 ducats on the volatile Venice market, could be bought for the equivalent of just 3 ducats on the Calicut waterfront, investors would not be found wanting.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch10_lisbon_to_northern_buyers",
+      "name": "Lisbon pepper to Flemish, French and German buyers",
+      "route_kind": "trade",
+      "waypoints": ["lisbon", "bruges"],
+      "legs": [
+        {"from": "lisbon", "to": "bruges", "mode": "sea_coastal", "note": "Flanders as representative of northern buyers"}
+      ],
+      "commodities": {"spices": ["pepper", "spices (general)"], "other": []},
+      "carriers": ["Flemish, French, German and Hungarian buyers"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Buyers diverting purchases from Venice to Lisbon.",
+      "period_label": "from 1501",
+      "period_start": 1501, "period_end": 1550,
+      "summary": "Spice buyers from France and Flanders backed the Portuguese venture, and the Venetian Priuli expected all Venice's northern customers to take their business to Lisbon instead.",
+      "evidence": "implied",
+      "pages": ["p.168", "p.171"],
+      "quotes": [
+        {"text": "all those who formerly bought spices in Venice — ‘Hungarians, Germans, Flemish and French, and those beyond the mountains’ — would in future take their business, and their money, to Lisbon.", "page": "p.171"}
+      ]
+    },
+    {
+      "key": "ch10_venetian_beirut_galleys_1502",
+      "name": "Venetian annual galleys to Beirut return with almost no pepper (1502)",
+      "route_kind": "trade",
+      "waypoints": ["beirut", "venice"],
+      "legs": [
+        {"from": "beirut", "to": "venice", "mode": "sea_coastal", "note": "annual galley fleet"}
+      ],
+      "commodities": {"spices": ["pepper ('only four bales')"], "other": []},
+      "carriers": ["Venetians"],
+      "vessels": ["galleys"],
+      "seasonality": "Annual sailing",
+      "duration": "",
+      "method": "State galley convoy (muda).",
+      "period_label": "1502",
+      "period_start": 1502, "period_end": 1502,
+      "summary": "In 1502 Venice's annual galley fleet to Beirut came back with only four bales of pepper. The shortage, blamed on Cabral's and da Gama's cargoes, pushed pepper to 100 ducats a hundredweight on the Rialto.",
+      "evidence": "explicit",
+      "pages": ["p.171"],
+      "quotes": [
+        {"text": "In 1502 the fleet of Venetian galleys sent annually to Beirut, now one of the main Levantine ports, brought back ‘only four bales of pepper’; ‘those returning from Alexandria had also found very little.’", "page": "p.171"}
+      ]
+    },
+    {
+      "key": "ch10_venetian_alexandria_galleys_1502",
+      "name": "Venetian galleys from Alexandria find very little pepper (1502)",
+      "route_kind": "trade",
+      "waypoints": ["alexandria", "venice"],
+      "legs": [
+        {"from": "alexandria", "to": "venice", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": ["Venetians"],
+      "vessels": ["galleys"],
+      "seasonality": "",
+      "duration": "",
+      "method": "State galley convoy.",
+      "period_label": "1502",
+      "period_start": 1502, "period_end": 1502,
+      "summary": "Galleys returning from Alexandria in 1502 also found very little pepper. Priuli rated the Portuguese threat more serious than the Ottoman war.",
+      "evidence": "explicit",
+      "pages": ["p.171"],
+      "quotes": [
+        {"text": "‘those returning from Alexandria had also found very little.’ The shortage, which was attributed to Cabral’s haul and that about to be made by da Gama’s second voyage, sent prices through the roof.", "page": "p.171"}
+      ]
+    },
+    {
+      "key": "ch10_da_gama_second_outward_1502",
+      "name": "Da Gama's second (armed) voyage outward: Lisbon to Sofala, Kilwa, Malindi and down the Indian coast to Cochin",
+      "route_kind": "military",
+      "waypoints": ["lisbon", "cape_of_good_hope", "sofala", "mozambique_island", "kilwa", "malindi", "dabhol", "honavar", "bhatkal", "cannanore", "calicut", "cochin"],
+      "legs": [
+        {"from": "lisbon", "to": "cape_of_good_hope", "mode": "sea_open", "note": "vanguard of fifteen ships sailed February 1502; one ship lost rounding the Cape"},
+        {"from": "cape_of_good_hope", "to": "sofala", "mode": "sea_coastal", "note": "silent-trade style barter of textiles for gold"},
+        {"from": "sofala", "to": "mozambique_island", "mode": "sea_coastal", "note": "small feitoria accepted"},
+        {"from": "mozambique_island", "to": "kilwa", "mode": "sea_coastal", "note": "ransacked; tribute exacted"},
+        {"from": "kilwa", "to": "malindi", "mode": "sea_coastal", "note": "left 18 August"},
+        {"from": "malindi", "to": "dabhol", "mode": "sea_open", "note": "gale scattered the fleet mid-ocean"},
+        {"from": "dabhol", "to": "honavar", "mode": "sea_coastal", "note": "caravels rigged lateen sails for inshore work; Onor burned"},
+        {"from": "honavar", "to": "bhatkal", "mode": "sea_coastal", "note": "first cartaz issued for rice tribute; Jiddah ship intercepted on the high seas"},
+        {"from": "bhatkal", "to": "cannanore", "mode": "sea_coastal", "note": "ginger price dispute; fixed tariff demanded"},
+        {"from": "cannanore", "to": "calicut", "mode": "sea_coastal", "note": "city bombarded; Coromandel convoy seized"},
+        {"from": "calicut", "to": "cochin", "mode": "sea_coastal", "note": "November; pepper ready at the Cochin feitoria"}
+      ],
+      "commodities": {"spices": ["pepper", "ginger"], "other": ["gold (Sofala)", "textiles", "rice (tribute)", "loot"]},
+      "carriers": ["Portuguese under Admiral Vasco da Gama"],
+      "vessels": ["naus (larger, carrack-like, with fore and aft castles)", "caravels", "fixed cannon, falconets, swivel guns"],
+      "seasonality": "Left Malindi 18 August (south-west monsoon crossing); reached Cochin in November as the north-easterlies blew.",
+      "duration": "February-November 1502",
+      "method": "Armed trade: tribute, cartaz safe-conducts, monopoly purchase and fixed tariffs, punitive bombardment.",
+      "period_label": "1502",
+      "period_start": 1502, "period_end": 1502,
+      "summary": "Da Gama's twenty-ship armada was sent to fetch spices, found factories and avenge the Calicut massacre. At Sofala it traded textiles for gold, at Kilwa it took tribute, and from Malindi it crossed to Dabhol. Working down the Indian coast it burned Onor and issued the first cartaz at Batticala. It also burned a Jiddah pilgrim ship, pressed Cannanore over ginger prices and bombarded Calicut before loading pepper at Cochin.",
+      "evidence": "explicit",
+      "pages": ["p.172-178"],
+      "quotes": [
+        {"text": "Its vanguard of fifteen ships sailed in February 1502; a further five followed behind.", "page": "p.172"},
+        {"text": "at Sofala, African traders gravely deposited little mounds of gold beside each bundle of the tawdry textiles purchased by the Portuguese at Mozambique and laid out for the purpose", "page": "p.172"},
+        {"text": "They left on 18 August, and though a gale scattered the fleet in mid-ocean, all safely reached the Indian coast at Dabhol, south of the future Bombay/Mumbai.", "page": "p.173"}
+      ]
+    },
+    {
+      "key": "ch10_da_gama_second_return_1503",
+      "name": "Da Gama's second voyage homeward: Cochin, Cannanore, Malindi to Lisbon",
+      "route_kind": "trade",
+      "waypoints": ["cochin", "calicut", "cannanore", "malindi", "cape_of_good_hope", "lisbon"],
+      "legs": [
+        {"from": "cochin", "to": "calicut", "mode": "sea_coastal", "note": "Zamorin's fleet defeated; Calicut bombarded again on the way up the coast"},
+        {"from": "calicut", "to": "cannanore", "mode": "sea_coastal", "note": "ginger loaded"},
+        {"from": "cannanore", "to": "malindi", "mode": "sea_open", "note": "sailed end of December; reached Malindi 'within a few days'"},
+        {"from": "malindi", "to": "cape_of_good_hope", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_of_good_hope", "to": "lisbon", "mode": "sea_open", "note": "arrived 1 September 1503"}
+      ],
+      "commodities": {"spices": ["pepper", "ginger"], "other": ["loot", "tribute"]},
+      "carriers": ["Portuguese"],
+      "vessels": ["ten to twelve naus laden with spices"],
+      "seasonality": "Departure at the end of December gave favourable winds.",
+      "duration": "End December 1502 - 1 September 1503",
+      "method": "Spice cargoes bought under potential monopoly terms at Cochin and Quilon, plus loot and tribute.",
+      "period_label": "1502-1503",
+      "period_start": 1502, "period_end": 1503,
+      "summary": "Having agreed terms with Cochin and Quilon, which gave him a potential monopoly of southern Malabar's pepper, da Gama beat off the Zamorin's fleet and bombarded Calicut again. He loaded ginger at Cannanore and left at the end of December with favourable winds, reaching Malindi within days and Lisbon on 1 September 1503. With ten or twelve spice-laden ships, it was the most successful voyage so far.",
+      "evidence": "explicit",
+      "pages": ["p.178-179"],
+      "quotes": [
+        {"text": "Da Gama then loaded ginger at Cannanore and sailed for home at the end of December. The later departure meant favourable winds. He reached Malindi ‘within a few days’ and was back in Lisbon on 1 September 1503.", "page": "p.179"},
+        {"text": "The ten, possibly twelve, vessels laden with spices, along with the loot from innumerable engagements and the tribute from several kings, made it much the most successful voyage to date.", "page": "p.179"}
+      ]
+    },
+    {
+      "key": "ch10_zimbabwe_gold_to_sofala",
+      "name": "Zimbabwe gold to Sofala (payment for spices)",
+      "route_kind": "trade",
+      "waypoints": ["great_zimbabwe", "sofala"],
+      "legs": [
+        {"from": "great_zimbabwe", "to": "sofala", "mode": "land", "note": "inland gold reaching the coast"}
+      ],
+      "commodities": {"spices": [], "other": ["gold"]},
+      "carriers": ["African traders"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Gold export used as the preferred payment for spices.",
+      "period_label": "c. 1500",
+      "period_start": 1450, "period_end": 1520,
+      "summary": "Sofala was the port where Zimbabwe's gold reached the east African coast. Because gold and silver were still the preferred payment for spices, the Portuguese marked it for future attention.",
+      "evidence": "explicit",
+      "pages": ["p.170"],
+      "quotes": [
+        {"text": "Sofala, the port whence gold from Zimbabwe reached the east African coast; gold and silver being still the preferred form of payment for spices, access to this port and its trade was earmarked for future attention.", "page": "p.170"}
+      ]
+    },
+    {
+      "key": "ch10_mozambique_textiles_for_sofala_gold",
+      "name": "Portuguese textiles bought at Mozambique bartered for gold at Sofala",
+      "route_kind": "trade",
+      "waypoints": ["mozambique_island", "sofala"],
+      "legs": [
+        {"from": "mozambique_island", "to": "sofala", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["textiles", "gold"]},
+      "carriers": ["Portuguese", "African traders at Sofala"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Barter: gold laid beside bundles of textiles; Mozambique feitoria set up to encourage the trade.",
+      "period_label": "from 1502",
+      "period_start": 1502, "period_end": 1520,
+      "summary": "On da Gama's second voyage, African traders at Sofala laid small mounds of gold beside bundles of cheap textiles that the Portuguese had bought at Mozambique. A small factory was placed at Mozambique to encourage the trade, which gave the Portuguese gold to buy spices with.",
+      "evidence": "explicit",
+      "pages": ["p.172"],
+      "quotes": [
+        {"text": "at Sofala, African traders gravely deposited little mounds of gold beside each bundle of the tawdry textiles purchased by the Portuguese at Mozambique and laid out for the purpose", "page": "p.172"}
+      ]
+    },
+    {
+      "key": "ch10_jiddah_treasure_ship_to_calicut",
+      "name": "Jiddah-Calicut treasure and pilgrim ship (sunk by da Gama, 1502)",
+      "route_kind": "trade",
+      "waypoints": ["jeddah", "bab_el_mandeb", "calicut"],
+      "legs": [
+        {"from": "jeddah", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": ""},
+        {"from": "bab_el_mandeb", "to": "calicut", "mode": "sea_open", "note": "intercepted on the high seas off the Malabar coast"}
+      ],
+      "commodities": {"spices": ["spices (to be purchased)"], "other": ["treasure (bullion) for buying spices", "returning haj pilgrims"]},
+      "carriers": ["Calicut Muslim merchants", "under the protection of the Cairo (Mamluk) sultan"],
+      "vessels": ["massive merchant ship"],
+      "seasonality": "Return voyage after the haj",
+      "duration": "",
+      "method": "Bullion sent from the Red Sea to buy spices at Calicut; ship also carried pilgrims.",
+      "period_label": "1502",
+      "period_start": 1502, "period_end": 1502,
+      "summary": "A large ship owned by a hostile Calicut merchant and sailing under the Mamluk sultan's protection came from Jiddah carrying treasure to buy spices and pilgrims returning from the haj. Da Gama plundered it, refused a ransom in spices and sank it with nearly everyone aboard, which shocked the Islamic world.",
+      "evidence": "explicit",
+      "pages": ["p.175-176", "p.181"],
+      "quotes": [
+        {"text": "Sailing under the protection of the Cairo sultan and perhaps part-owned by him, it was found to be awash with treasure for the purchase of spices, to have been consigned from Mecca’s port of Jiddah, and to be crammed with hennaed pilgrims", "page": "p.175"}
+      ]
+    },
+    {
+      "key": "ch10_coromandel_convoy_to_malabar",
+      "name": "Coromandel convoy to Calicut and Cannanore",
+      "route_kind": "trade",
+      "waypoints": ["coromandel", "cape_comorin", "calicut", "cannanore"],
+      "legs": [
+        {"from": "coromandel", "to": "cape_comorin", "mode": "sea_coastal", "note": "via the Palk Strait or round Sri Lanka (not stated)"},
+        {"from": "cape_comorin", "to": "calicut", "mode": "sea_coastal", "note": "convoy of two large and twenty-two lesser vessels"},
+        {"from": "calicut", "to": "cannanore", "mode": "sea_coastal", "note": "six vessels sailing for Cannanore were released"}
+      ],
+      "commodities": {"spices": [], "other": ["rice", "ghi", "cotton piece-goods"]},
+      "carriers": ["Hindu and Muslim merchants"],
+      "vessels": ["two large vessels and twenty-two lesser ones"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Coastal convoy trade between east and west India.",
+      "period_label": "1502",
+      "period_start": 1502, "period_end": 1502,
+      "summary": "A convoy of 24 vessels from the Coromandel coast carrying rice, ghi and cotton piece-goods arrived during da Gama's attack on Calicut. Six ships bound for Cannanore were released. The rest had their cargoes taken and their crews mutilated, and the 'friar' envoy was sent back to the Zamorin.",
+      "evidence": "explicit",
+      "pages": ["p.177"],
+      "quotes": [
+        {"text": "According to Correa they had come from the Coromandel coast where they had been freighted with rice, ghi and cotton piece-goods.", "page": "p.177"},
+        {"text": "Six vessels sailing for Cannanore were released. The rest were relieved of as much of their cargoes as the Portuguese required.", "page": "p.177"}
+      ]
+    },
+    {
+      "key": "ch10_quilon_pepper_to_cochin",
+      "name": "Pepper from the hills via Quilon to Cochin by Kerala's inland waterways",
+      "route_kind": "trade",
+      "waypoints": ["kerala_pepper_hills", "quilon", "cochin"],
+      "legs": [
+        {"from": "kerala_pepper_hills", "to": "quilon", "mode": "unknown", "note": "Quilon nearer the pepper-producing hills"},
+        {"from": "quilon", "to": "cochin", "mode": "river", "note": "inland lagoons and waterways (backwaters)"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": [],
+      "vessels": ["lagoon craft"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Feeder supply to the Cochin feitoria; Portuguese potential monopoly of southern Malabar pepper.",
+      "period_label": "c. 1500-1510",
+      "period_start": 1500, "period_end": 1510,
+      "summary": "Cochin had the better harbour but got much of its pepper from neighbouring Quilon and Cranganore. These were nearer the pepper hills and linked to Cochin by Kerala's lagoons and waterways. Terms with Quilon and Cochin gave da Gama a potential monopoly of southern Malabar's pepper, the most important producing region.",
+      "evidence": "explicit",
+      "pages": ["p.178-179"],
+      "quotes": [
+        {"text": "In fact Cochin, though the better harbour, largely relied on these places for its own pepper supply since they were nearer the pepper-producing hills and were linked to Cochin by Kerala’s network of inland lagoons and waterways.", "page": "p.178-179"},
+        {"text": "In agreeing terms with Quilon as well as Cochin, da Gama won a potential monopoly of southern Malabar’s pepper output.", "page": "p.179"}
+      ]
+    },
+    {
+      "key": "ch10_cranganore_pepper_to_cochin",
+      "name": "Pepper from Cranganore to Cochin by inland waterways",
+      "route_kind": "trade",
+      "waypoints": ["kerala_pepper_hills", "cranganore", "cochin"],
+      "legs": [
+        {"from": "kerala_pepper_hills", "to": "cranganore", "mode": "unknown", "note": ""},
+        {"from": "cranganore", "to": "cochin", "mode": "river", "note": "inland lagoons and waterways"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": [],
+      "vessels": ["lagoon craft"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Feeder supply to Cochin.",
+      "period_label": "c. 1500-1510",
+      "period_start": 1500, "period_end": 1510,
+      "summary": "The largely Christian port of Cranganore, north of Cochin, was another of the places that supplied Cochin with pepper through Kerala's inland waterways.",
+      "evidence": "explicit",
+      "pages": ["p.178-179"],
+      "quotes": [
+        {"text": "the largely Christian port of Cranganore hoped for favours and friendship", "page": "p.178"},
+        {"text": "were linked to Cochin by Kerala’s network of inland lagoons and waterways.", "page": "p.179"}
+      ]
+    },
+    {
+      "key": "ch10_cartaz_ban_on_calicut",
+      "name": "Cartaz regime: ports forbidden to trade pepper or sail to Calicut",
+      "route_kind": "ban_or_diversion",
+      "waypoints": ["bhatkal", "cannanore", "calicut"],
+      "legs": [
+        {"from": "bhatkal", "to": "cannanore", "mode": "sea_coastal", "note": ""},
+        {"from": "cannanore", "to": "calicut", "mode": "sea_coastal", "note": "forbidden destination under the cartaz"}
+      ],
+      "commodities": {"spices": ["pepper", "other spices"], "other": []},
+      "carriers": ["Malabar and Kanara coastal shipping"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cartaz (safe-conduct) issued for tribute; forbade pepper trading, carrying Muslims or going to Calicut, on pain of burning.",
+      "period_label": "from 1502",
+      "period_start": 1502, "period_end": 1600,
+      "summary": "Starting at Batticala in 1502, the Portuguese issued the cartaz, a paid safe-conduct without which no ship was supposed to sail and no port to operate. It banned dealings with Portugal's Muslim enemies, unauthorised trade in pepper and other spices, and voyages to Calicut, which was virtually closed as a result. The waypoints show the coastal run to Calicut that was forbidden.",
+      "evidence": "implied",
+      "pages": ["p.174", "p.176", "p.181"],
+      "quotes": [
+        {"text": "neither trading in pepper, nor bringing in Turks [i.e. Muslims], nor going to the port of Calicut, because for any of these three things the ships found to have offended will be burned", "page": "p.174"},
+        {"text": "Without a cartaz no ship was supposed to sail and no port to operate.", "page": "p.174"},
+        {"text": "as well as a monopoly on the purchase of spices, the Portuguese would endeavour to establish a fixed tariff for them.", "page": "p.176"}
+      ]
+    },
+    {
+      "key": "ch10_gujarat_pepper_to_north_india",
+      "name": "Malabar pepper via Gujarati ports (Diu, Cambay) to northern India",
+      "route_kind": "trade",
+      "waypoints": ["calicut", "diu", "cambay", "north_india"],
+      "legs": [
+        {"from": "calicut", "to": "diu", "mode": "sea_coastal", "note": "Malabar origin; Calicut as main outlet before its closure"},
+        {"from": "diu", "to": "cambay", "mode": "sea_coastal", "note": ""},
+        {"from": "cambay", "to": "north_india", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": ["black pepper"], "other": []},
+      "carriers": ["Gujarati merchants and mariners"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Gujarati coastal trade and inland distribution; disrupted by Portuguese regulations and the closure of Calicut.",
+      "period_label": "c. 1500",
+      "period_start": 1450, "period_end": 1510,
+      "summary": "The Gujarati ports, above all Cambay and Diu, supplied most of northern India with Malabar black pepper. Portuguese regulations and the near-closure of Calicut hurt this trade, so the sultan of Gujarat sided with the Zamorin.",
+      "evidence": "explicit",
+      "pages": ["p.180-181"],
+      "quotes": [
+        {"text": "his ports, especially Cambay and Diu, supplied most of northern India with bloodstock from Arabia and black pepper from Malabar. Portuguese regulations and the virtual closure of Calicut were affecting both.", "page": "p.181"}
+      ]
+    },
+    {
+      "key": "ch10_gulf_horses_to_india",
+      "name": "Cavalry horses from the Gulf and Arabia to Gujarat and inland India",
+      "route_kind": "trade",
+      "waypoints": ["hormuz", "cambay", "north_india"],
+      "legs": [
+        {"from": "hormuz", "to": "cambay", "mode": "sea_open", "note": "Gulf origin; Hormuz as representative"},
+        {"from": "cambay", "to": "north_india", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["cavalry horses (bloodstock)"]},
+      "carriers": ["Gujarati and Arab merchants"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import trade valued by inland kingdoms above spice exports.",
+      "period_label": "c. 1500",
+      "period_start": 1450, "period_end": 1510,
+      "summary": "For the peninsular kingdoms, importing cavalry horses, mainly from the Gulf, mattered more than exporting spices. Gujarati ports supplied northern India with Arabian bloodstock along the same Indo-Arab sea lanes that carried spices.",
+      "evidence": "explicit",
+      "pages": ["p.180-181"],
+      "quotes": [
+        {"text": "the export of spices, though remunerative, mattered less to the peninsular kingdoms than the import of cavalry horses, principally from the Gulf.", "page": "p.180"}
+      ]
+    },
+    {
+      "key": "ch10_red_sea_trunk_route_to_egypt",
+      "name": "Red Sea trunk route to Egypt via Aden (threatened but never closed)",
+      "route_kind": "trade",
+      "waypoints": ["calicut", "aden", "bab_el_mandeb", "jeddah", "suez", "cairo"],
+      "legs": [
+        {"from": "calicut", "to": "aden", "mode": "sea_open", "note": ""},
+        {"from": "aden", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": "Aden stayed open for Muslim business"},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": ""},
+        {"from": "jeddah", "to": "suez", "mode": "sea_coastal", "note": "northern Red Sea leg not described in text"},
+        {"from": "suez", "to": "cairo", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper", "spices (general)"], "other": []},
+      "carriers": ["Muslim ('Moorish') merchants"],
+      "vessels": ["sewn (coir-bound) ships up to 800 tons, unarmed"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Traditional Muslim carrying trade; Mamluk revenues dependent on it.",
+      "period_label": "c. 1500-16th c.",
+      "period_start": 1498, "period_end": 1600,
+      "summary": "Da Gama's men counted about 1,500 unarmed, coir-sewn 'Moorish' ships coming to Calicut for spices. Portugal's rerouting of pepper hit Mamluk revenues hard, and the Portuguese tried to choke the Red Sea at Socotra and Aden. Aden held out in 1506 and 1513, so this 'vital trunk-route' was never closed and recovered unevenly during the 16th century.",
+      "evidence": "explicit",
+      "pages": ["p.168", "p.181-182"],
+      "quotes": [
+        {"text": "The movement of spices through the Gulf and particularly the Red Sea to Egypt was more directly under threat. Portugal’s rerouting of the pepper trade was already having a catastrophic effect on Mamluk revenues", "page": "p.181"},
+        {"text": "With Aden still open for Muslim business, this vital trunk-route of the ancient spice trail would never be effectively closed, and during the course of the sixteenth century its trade would in fact stage an erratic recovery.", "page": "p.182"},
+        {"text": "all were supposed ‘frail’ because they were still held together by coir rather than nails; and more notably, according to Girolamo Sernigi’s informants, ‘none carry either arms or artillery’.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch10_socotra_hormuz_blockade_1506_08",
+      "name": "Portuguese Socotra occupation and Albuquerque's flotilla to Hormuz",
+      "route_kind": "military",
+      "waypoints": ["socotra", "hormuz"],
+      "legs": [
+        {"from": "socotra", "to": "hormuz", "mode": "sea_open", "note": "flotilla 'fresh from the capture of Socotra'; called at Hormuz and again in 1508"}
+      ],
+      "commodities": {"spices": [], "other": ["aloes (Socotra)"]},
+      "carriers": ["Portuguese under Affonso d'Albuquerque"],
+      "vessels": ["six ships, 500 men"],
+      "seasonality": "",
+      "duration": "Several months at Hormuz",
+      "method": "Blockade strategy: occupy chokepoints to interdict spices bound for Egypt; bombardment and fort-building.",
+      "period_label": "1506-1508",
+      "period_start": 1506, "period_end": 1508,
+      "summary": "Socotra was occupied in 1506 for its position near the Bab el-Mandeb, but it was too far away to blockade the strait and was soon abandoned. Albuquerque's flotilla went on to Hormuz, destroyed its shipping, bombarded the sea-front and began a blockading fortress.",
+      "evidence": "explicit",
+      "pages": ["p.181-182"],
+      "quotes": [
+        {"text": "In 1506 the island of Socotra was occupied. This was less for its output of aloes, whose laxative properties were in little demand among dysenteric fidalgos, than for its strategic location near the Bab el-Mandeb strait.", "page": "p.181"},
+        {"text": "a Portuguese flotilla fresh from the capture of Socotra and commanded by Affonso d’Albuquerque, the rising star of the Lusitanian marine, called at Hormuz, stayed several months, and called again in 1508.", "page": "p.182"}
+      ]
+    },
+    {
+      "key": "ch10_aden_assault_1513",
+      "name": "Failed Portuguese assault on Aden (1513)",
+      "route_kind": "military",
+      "waypoints": ["goa", "aden"],
+      "legs": [
+        {"from": "goa", "to": "aden", "mode": "sea_open", "note": "point of departure not stated; Goa assumed"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": ["twenty vessels, c. 2,000 men"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Attempted conquest to stop spices reaching Egypt.",
+      "period_label": "1513",
+      "period_start": 1513, "period_end": 1513,
+      "summary": "Aden was the Portuguese 'original objective' for blocking spices bound for Egypt. In 1513 twenty ships and about 2,000 men failed to take it, and no Portuguese fleet ever mastered the Red Sea or set up a factory there.",
+      "evidence": "explicit",
+      "pages": ["p.181-182"],
+      "quotes": [
+        {"text": "A better bet, and the original objective, was the rock-ringed harbour of Aden ‘because from there we can see to it that no spices pass to the land of the Sultan [of Egypt]’, as Almeida’s instructions put it.", "page": "p.181"},
+        {"text": "in 1513 the city would put up such a stout defence that twenty Portuguese vessels and some two thousand attackers would make little impression.", "page": "p.181-182"}
+      ]
+    },
+    {
+      "key": "ch10_hormuz_capture_1515",
+      "name": "Albuquerque secures Hormuz (1515)",
+      "route_kind": "military",
+      "waypoints": ["goa", "hormuz"],
+      "legs": [
+        {"from": "goa", "to": "hormuz", "mode": "sea_open", "note": "Albuquerque returned to Goa, dying on arrival"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese under Albuquerque"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest of a chokepoint port to command all Gulf traffic.",
+      "period_label": "1515",
+      "period_start": 1515, "period_end": 1515,
+      "summary": "In 1515 Albuquerque returned to Hormuz, where the murder of the local sultan led to the city passing to the Portuguese crown. It stayed Portuguese for over a century and controlled all traffic in and out of the Gulf.",
+      "evidence": "explicit",
+      "pages": ["p.183-184"],
+      "quotes": [
+        {"text": "In 1515 the by then indisputably ‘great Affonso d’Albuquerque’ would return to Hormuz.", "page": "p.183"},
+        {"text": "Hormuz would remain in Portuguese hands for over a century, commanding all traffic into and out of the Gulf.", "page": "p.183-184"}
+      ]
+    },
+    {
+      "key": "ch10_mamluk_fleet_suez_chaul_diu",
+      "name": "Mamluk Red Sea fleet from Suez to Chaul and Diu",
+      "route_kind": "military",
+      "waypoints": ["suez", "bab_el_mandeb", "chaul", "diu"],
+      "legs": [
+        {"from": "suez", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": "sailed 1507"},
+        {"from": "bab_el_mandeb", "to": "chaul", "mode": "sea_open", "note": "entered Indian waters 1508"},
+        {"from": "chaul", "to": "diu", "mode": "sea_coastal", "note": "moored at Diu, destroyed 1509"}
+      ],
+      "commodities": {"spices": [], "other": ["timber and artillery (possibly via Venice)"]},
+      "carriers": ["Mamluk Egyptians", "Gujarati marine allies", "Zamorin's forces"],
+      "vessels": ["Mamluk war fleet"],
+      "seasonality": "",
+      "duration": "1507-1509",
+      "method": "Naval counter-offensive to protect the Red Sea spice route.",
+      "period_label": "1507-1509",
+      "period_start": 1507, "period_end": 1509,
+      "summary": "Mamluk Egypt, egged on by Venice and perhaps helped by it with timber and guns, built a Red Sea fleet that sailed from Suez in 1507. With Gujarati and Calicut allies it beat a Portuguese flotilla at Chaul in 1508, killing Almeida's son, and then lay at Diu.",
+      "evidence": "explicit",
+      "pages": ["p.181-182"],
+      "quotes": [
+        {"text": "The Mamluk fleet, so long on the stocks, had sailed from Suez in 1507 and entered Indian waters in 1508.", "page": "p.182"},
+        {"text": "Egged on by the Venetians, whose Christian allegiance invariably buckled under any threat to their trade — and perhaps assisted by them in the procurement of timber and artillery — the Cairo sultan began constructing a Red Sea fleet", "page": "p.181"}
+      ]
+    },
+    {
+      "key": "ch10_almeida_diu_1509",
+      "name": "Almeida's victory at Diu and return down the Konkan coast to Cochin",
+      "route_kind": "military",
+      "waypoints": ["diu", "konkan_coast", "cochin"],
+      "legs": [
+        {"from": "diu", "to": "konkan_coast", "mode": "sea_coastal", "note": "Konkan ports bombarded en passant"},
+        {"from": "konkan_coast", "to": "cochin", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese under Francisco d'Almeida"],
+      "vessels": ["'a veritable armada'"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Decisive naval battle securing Portuguese supremacy in the Arabian Sea.",
+      "period_label": "1509",
+      "period_start": 1509, "period_end": 1509,
+      "summary": "In 1509 Almeida attacked Diu and destroyed the Mamluk fleet. This assured Portuguese supremacy in the Arabian Sea and eventually pushed Gujarat towards alliance. He then bombarded the Konkan ports on his way back to Cochin.",
+      "evidence": "explicit",
+      "pages": ["p.182-183"],
+      "quotes": [
+        {"text": "Almeida destroyed the nascent Mamluk marine in what may rate as the most decisive engagement of the century. Portuguese supremacy in the Arabian Sea was thereby assured.", "page": "p.182"},
+        {"text": "Almeida himself made for Cochin, advertising his victory en passant by bombarding the Konkan ports", "page": "p.183"}
+      ]
+    },
+    {
+      "key": "ch10_albuquerque_goa_1510",
+      "name": "Albuquerque sails north from Calicut to take Goa",
+      "route_kind": "military",
+      "waypoints": ["cochin", "calicut", "goa"],
+      "legs": [
+        {"from": "cochin", "to": "calicut", "mode": "sea_coastal", "note": "'standard assault' on the Zamorin's territory"},
+        {"from": "calicut", "to": "goa", "mode": "sea_coastal", "note": "early 1510; retreat to Cochin, recapture Nov 1510, secured 1512"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese under Albuquerque"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest of a permanent base in place of 'monsoon-lashed' Cochin.",
+      "period_label": "1510-1512",
+      "period_start": 1510, "period_end": 1512,
+      "summary": "Albuquerque was told to take Goa as a better base than guest status at monsoon-battered Cochin. After attacking Calicut he sailed north in early 1510 and took Goa from Bijapur. He lost it, retook it in November 1510, and held it securely from 1512, when it became the central bastion of the Estado da India.",
+      "evidence": "explicit",
+      "pages": ["p.183"],
+      "quotes": [
+        {"text": "His instructions specifically mentioned the acquisition of Goa as a more convenient and appropriate power-base than that afforded by guest-status at monsoon-lashed Cochin.", "page": "p.183"},
+        {"text": "Accordingly, after the by now standard assault on the raddled Zamorin’s territory, in early 1510 Albuquerque sailed north.", "page": "p.183"}
+      ]
+    },
+    {
+      "key": "ch10_albuquerque_melaka_1511",
+      "name": "Albuquerque's voyage to capture Melaka (1511)",
+      "route_kind": "military",
+      "waypoints": ["goa", "cochin", "cape_comorin", "galle", "strait_of_malacca", "melaka"],
+      "legs": [
+        {"from": "goa", "to": "cochin", "mode": "sea_coastal", "note": "route not described in text"},
+        {"from": "cochin", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "galle", "mode": "sea_open", "note": "passing south of Sri Lanka (not stated)"},
+        {"from": "galle", "to": "strait_of_malacca", "mode": "sea_open", "note": "across the Bay of Bengal"},
+        {"from": "strait_of_malacca", "to": "melaka", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["cinnamon", "mace", "nutmeg", "cloves"], "other": []},
+      "carriers": ["Portuguese under Albuquerque"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest of the leading emporium to command the Malacca Strait and access the 'fine' spices.",
+      "period_label": "1511",
+      "period_start": 1511, "period_end": 1511,
+      "summary": "Between his second and third visits to Goa, Albuquerque took Melaka in 1511, the wealthiest port in the East and once Cheng-ho's base. Keay calls this his most ambitious voyage. It gave Portugal command of the Malacca Strait, brought the Spice Islands within reach, and turned Portuguese interest from pepper to the 'fine' spices: cinnamon, mace, nutmeg and cloves. The route there is not described.",
+      "evidence": "explicit",
+      "pages": ["p.184"],
+      "quotes": [
+        {"text": "Melaka promised mastery of the remaining sector of the spice route through its command of the Malacca Strait; it would bring them within striking range of the mysterious Spice Islands", "page": "p.184"},
+        {"text": "from pepper, Portuguese commercial appetites were about to diversify into the so-called ‘fine’, or high-value, spices of cinnamon, mace, nutmeg and cloves.", "page": "p.184"}
+      ]
+    }
+  ]
+}

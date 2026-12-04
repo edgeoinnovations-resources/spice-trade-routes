@@ -1,0 +1,718 @@
+{
+  "book_id": "freedman_out_of_east",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter 1",
+    "title": "Spices and Medieval Cuisine",
+    "pdf_pages": [
+      28,
+      58
+    ],
+    "printed_pages": "",
+    "summary": "Chapter 1 is about consumption, not routes. Using cookbooks, banquet records and household accounts, it shows spices in 75-90 percent of medieval recipes and as markers of status. The geographic material is mostly background. The taste for spices predates Islam: Romans imported pepper through direct trade between India and Egypt's Red Sea coast, paying in gold and silver, and loved North African silphium. Spices, including cloves and nutmeg grown only in the Moluccas, kept reaching Europe after Rome fell. Contact in Spain and the Crusader states spread Eastern products and practices such as sugar, saffron and rosewater, but Freedman denies that Europe borrowed its spiced cuisine from the Muslim world. West African grains of paradise were a French fashion, Montpellier was a famous spice emporium, and fifteenth-century pepper imports were large enough to reach small English towns.",
+    "period_label": "13th-15th c. (with Roman antecedents)",
+    "period_start": -30,
+    "period_end": 1520
+  },
+  "places": [
+    {
+      "key": "india",
+      "name": "India",
+      "historical_names": [],
+      "modern_location": "Indian subcontinent",
+      "type": "region",
+      "lat": 15.0,
+      "lon": 77.0,
+      "coord_confidence": "region",
+      "role": "Pepper and ginger grow wild in India, according to Pliny. In the Roman era, India traded directly with Egypt's Red Sea coast, much of it in pepper.",
+      "spices": [
+        "pepper",
+        "ginger"
+      ],
+      "pages": [
+        "PDF 35"
+      ],
+      "quote": {
+        "text": "It was appropriate for people in India to consume ginger and pepper since the plants grow wild there",
+        "page": "PDF 35"
+      }
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "historical_names": [],
+      "modern_location": "Strait between Yemen and Djibouti",
+      "type": "strait",
+      "lat": 12.58,
+      "lon": 43.33,
+      "coord_confidence": "exact",
+      "role": "Chokepoint between India and the Egyptian Red Sea coast. Not named in the text.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "berenike",
+      "name": "Berenike",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 23.91,
+      "lon": 35.47,
+      "coord_confidence": "exact",
+      "role": "A representative port for the 'southern coast of Egypt along the Red Sea' that traded directly with India in Roman times. The book names no port.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "PDF 35"
+      ],
+      "quote": {
+        "text": "the southern coast of Egypt along the Red Sea had an intense, direct trade with India, much of it devoted to the importation of pepper.",
+        "page": "PDF 35"
+      }
+    },
+    {
+      "key": "rome",
+      "name": "Rome / Ostia",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 41.75,
+      "lon": 12.29,
+      "coord_confidence": "exact",
+      "role": "The Roman consumers whose expensive passion for pepper Pliny deplored. Eighty percent of Apicius's recipes require pepper.",
+      "spices": [
+        "pepper",
+        "silphium",
+        "asafetida"
+      ],
+      "pages": [
+        "PDF 34-35"
+      ],
+      "quote": {
+        "text": "In the sole surviving Roman cookbook, purporting to be by Apicius, fully 80 percent of the recipes require pepper, and in substantial quantities.",
+        "page": "PDF 34"
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "In Roman times cloves and nutmeg were cultivated only in the Molucca Islands. They first appear in European sources between the fifth and seventh centuries.",
+      "spices": [
+        "cloves",
+        "nutmeg"
+      ],
+      "pages": [
+        "PDF 34-35"
+      ],
+      "quote": {
+        "text": "especially cloves and nutmeg, which at the time were cultivated only in the Molucca Islands in what is now Indonesia",
+        "page": "PDF 34"
+      }
+    },
+    {
+      "key": "europe",
+      "name": "Europe (consumer markets)",
+      "historical_names": [],
+      "modern_location": "Western and southern Europe",
+      "type": "region",
+      "lat": 47.0,
+      "lon": 6.0,
+      "coord_confidence": "region",
+      "role": "Medieval Europe shared a love of highly spiced food 'from one end of the continent to the other'. Spices appear in 75 percent of thirteenth- to fifteenth-century recipes.",
+      "spices": [],
+      "pages": [
+        "PDF 28",
+        "PDF 36"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cyrenaica",
+      "name": "North Africa (silphium region)",
+      "historical_names": [],
+      "modern_location": "Cyrenaica, Libya",
+      "type": "production_region",
+      "lat": 32.8,
+      "lon": 21.9,
+      "coord_confidence": "region",
+      "role": "The book says only that silphium was a 'North African spice' prized and then extinguished by the Romans. The Cyrenaica coordinates are a modern identification.",
+      "spices": [
+        "silphium"
+      ],
+      "pages": [
+        "PDF 34"
+      ],
+      "quote": {
+        "text": "they had a fondness for a North African spice called silphium (which they managed to render extinct)",
+        "page": "PDF 34"
+      }
+    },
+    {
+      "key": "al_andalus",
+      "name": "Muslim Spain (al-Andalus)",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "region",
+      "lat": 37.5,
+      "lon": -4.5,
+      "coord_confidence": "region",
+      "role": "Contact between Christians and Muslims in Spain spread Eastern products and culinary practices, including saffron, rosewater, almond milk and sugar.",
+      "spices": [
+        "saffron",
+        "sugar",
+        "rosewater"
+      ],
+      "pages": [
+        "PDF 34"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aragon",
+      "name": "Aragon (Christian Spain)",
+      "historical_names": [],
+      "modern_location": "Aragon, Spain",
+      "type": "region",
+      "lat": 41.6,
+      "lon": -0.9,
+      "coord_confidence": "region",
+      "role": "Christian Spain. Architecture in Aragon and Andalusia, including the royal palace in Seville, imitated Muslim style. It was a channel of contact with the Muslim world.",
+      "spices": [],
+      "pages": [
+        "PDF 34"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "crusader_states",
+      "name": "Crusader kingdoms (Latin East)",
+      "historical_names": [],
+      "modern_location": "Israel / Lebanon / Syria coast",
+      "type": "region",
+      "lat": 32.9,
+      "lon": 35.2,
+      "coord_confidence": "region",
+      "role": "Settlers in the Crusader states adopted Eastern ways, and contact there helped spread Eastern products and practices to Europe.",
+      "spices": [
+        "sugar",
+        "saffron"
+      ],
+      "pages": [
+        "PDF 34"
+      ],
+      "quote": {
+        "text": "have become Easterners rather than Westerners and have forgotten our native land.",
+        "page": "PDF 34"
+      }
+    },
+    {
+      "key": "guinea_coast",
+      "name": "West Africa (malagueta coast)",
+      "historical_names": [],
+      "modern_location": "Upper Guinea coast (Liberia area)",
+      "type": "production_region",
+      "lat": 6.0,
+      "lon": -9.5,
+      "coord_confidence": "region",
+      "role": "The source of grains of paradise, a West African spice that the French loved and others treated with only tepid regard.",
+      "spices": [
+        "grains of paradise"
+      ],
+      "pages": [
+        "PDF 29"
+      ],
+      "quote": {
+        "text": "The French enthusiasm for West African grains of paradise, for example, was met elsewhere with only tepid regard.",
+        "page": "PDF 29"
+      }
+    },
+    {
+      "key": "france",
+      "name": "France",
+      "historical_names": [],
+      "modern_location": "France",
+      "type": "region",
+      "lat": 47.0,
+      "lon": 2.5,
+      "coord_confidence": "region",
+      "role": "The arbiter of medieval cuisine and especially fond of grains of paradise and long pepper. Taillevent's Viandier lists twenty spices.",
+      "spices": [
+        "grains of paradise",
+        "long pepper"
+      ],
+      "pages": [
+        "PDF 28-29",
+        "PDF 36"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "montpellier",
+      "name": "Montpellier",
+      "historical_names": [],
+      "modern_location": "Hérault, France",
+      "type": "emporium",
+      "lat": 43.61,
+      "lon": 3.88,
+      "coord_confidence": "exact",
+      "role": "Named as one of the most famous European spice emporia. In a comic tale a peasant faints from the aromas of its spice market.",
+      "spices": [],
+      "pages": [
+        "PDF 51"
+      ],
+      "quote": {
+        "text": "a peasant who is driving a dung-cart through downtown Montpellier, one of the most famous European spice emporia.",
+        "page": "PDF 51"
+      }
+    },
+    {
+      "key": "england",
+      "name": "England",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "region",
+      "lat": 52.5,
+      "lon": -1.5,
+      "coord_confidence": "region",
+      "role": "Even very small English towns sold imported spices to rural customers. English cooks used sugar heavily and favored cubeb.",
+      "spices": [
+        "pepper",
+        "cubeb",
+        "sugar"
+      ],
+      "pages": [
+        "PDF 36",
+        "PDF 52"
+      ],
+      "quote": {
+        "text": "Even in very small towns in England there were spices for sale to a largely rural clientele.",
+        "page": "PDF 52"
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Perceval is served Alexandrian 'gingerbread' at the Grail Castle. The name signals the city's association with exotic spiced confections.",
+      "spices": [
+        "ginger"
+      ],
+      "pages": [
+        "PDF 32"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_roman_india_red_sea",
+      "name": "Roman-era direct trade between India and Egypt's Red Sea coast",
+      "route_kind": "trade",
+      "waypoints": [
+        "india",
+        "bab_el_mandeb",
+        "berenike",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": "mode not stated; open-sea crossing implied"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "berenike",
+          "mode": "sea_coastal",
+          "note": "Red Sea; port not named"
+        },
+        {
+          "from": "berenike",
+          "to": "rome",
+          "mode": "unknown",
+          "note": "onward to Rome implied by Pliny's complaint"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger"
+        ],
+        "other": [
+          "gold and silver (Roman payment)"
+        ]
+      },
+      "carriers": [
+        "Roman-era merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct sea trade from India to the Red Sea coast of Egypt, onward to Roman consumers, paid for in precious metal",
+      "period_label": "Roman Empire (1st c. CE, Pliny)",
+      "period_start": -30,
+      "period_end": 400,
+      "summary": "Freedman uses Roman pepper consumption to show that the taste for spices predates Islam. He notes that archaeology shows intense, direct trade between India and Egypt's southern Red Sea coast, mostly in pepper. Pliny lamented that Romans spent gold and silver on pepper. The book names no specific Red Sea port, so Berenike is a representative waypoint.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 34-35"
+      ],
+      "quotes": [
+        {
+          "text": "Archaeological research has demonstrated that in the era of the Roman Empire, the southern coast of Egypt along the Red Sea had an intense, direct trade with India, much of it devoted to the importation of pepper.",
+          "page": "PDF 35"
+        },
+        {
+          "text": "It was appropriate for people in India to consume ginger and pepper since the plants grow wild there, but for the Romans to expend gold and silver on this passion for piquancy seemed to Pliny a measure of popular folly.",
+          "page": "PDF 35"
+        }
+      ]
+    },
+    {
+      "key": "ch01_silphium_rome",
+      "name": "North African silphium to Rome",
+      "route_kind": "trade",
+      "waypoints": [
+        "cyrenaica",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "cyrenaica",
+          "to": "rome",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "silphium"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Roman consumption of a regional North African spice, harvested to extinction",
+      "period_label": "Roman era",
+      "period_start": -200,
+      "period_end": 100,
+      "summary": "The Romans had a fondness for silphium, a North African spice they 'managed to render extinct'. It is one example of the strongly flavored Roman cuisine that the medieval taste for spices continued.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 34"
+      ],
+      "quotes": [
+        {
+          "text": "they had a fondness for a North African spice called silphium (which they managed to render extinct)",
+          "page": "PDF 34"
+        }
+      ]
+    },
+    {
+      "key": "ch01_late_antique_asia_europe",
+      "name": "Spices continue from southern and eastern Asia to post-Roman Europe",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "india",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "india",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "india",
+          "to": "europe",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "nutmeg",
+          "galangal",
+          "pepper"
+        ],
+        "other": [
+          "exotic drugs"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Continued long-distance trade despite the collapse of Roman power. No intermediaries are described.",
+      "period_label": "5th-7th c.",
+      "period_start": 400,
+      "period_end": 700,
+      "summary": "Roman collapse hampered trade, but spices and exotic drugs kept arriving from southern and eastern Asia. The first European mentions of cloves, nutmeg and galangal date from the fifth to seventh centuries, after Rome and before Islam. Cloves and nutmeg came only from the Moluccas. Passing them through 'India' is a simplification; the book gives no legs.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 34-35"
+      ],
+      "quotes": [
+        {
+          "text": "The collapse of Roman power severely hampered trade, but spices and exotic drugs continued to find their way from southern and eastern Asia to Europe",
+          "page": "PDF 35"
+        },
+        {
+          "text": "the first mentions of such spices as cloves, nutmeg, or galangal come from after the end of the Western Empire but before the spread of Islam, from the fifth to the seventh centuries.",
+          "page": "PDF 35"
+        }
+      ]
+    },
+    {
+      "key": "ch01_spain_diffusion",
+      "name": "Eastern products and culinary practices via Muslim Spain",
+      "route_kind": "diffusion",
+      "waypoints": [
+        "al_andalus",
+        "aragon",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "al_andalus",
+          "to": "aragon",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "aragon",
+          "to": "europe",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "saffron",
+          "sugar"
+        ],
+        "other": [
+          "citrus fruit",
+          "rice",
+          "paper",
+          "almond milk",
+          "rosewater"
+        ]
+      },
+      "carriers": [
+        "Christian-Muslim contact in Spain"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cultural and commercial diffusion through contact between Christians and Muslims",
+      "period_label": "11th-15th c.",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "Contact between Christians and Muslims in Spain spread Eastern products and practices, including saffron, rosewater and widespread sugar use. Freedman argues, however, that Europe's love of spices predates Islam and was not borrowed from it, and that few European recipes trace directly to Arab ones.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 34-35"
+      ],
+      "quotes": [
+        {
+          "text": "Contact between Christians and Muslims in Spain and the Crusader kingdoms stimulated the diffusion of citrus fruit, rice, paper, and other products of the East, along with such culinary practices as the use of almond milk, saffron, rosewater, even the widespread use of sugar.",
+          "page": "PDF 34"
+        },
+        {
+          "text": "Yet the habit of using large amounts of spices was not borrowed from the Muslim world—rather, it antedated the beginning of Islam and the Arab expansion.",
+          "page": "PDF 34"
+        }
+      ]
+    },
+    {
+      "key": "ch01_crusader_diffusion",
+      "name": "Eastern tastes from the Crusader kingdoms to Europe",
+      "route_kind": "diffusion",
+      "waypoints": [
+        "crusader_states",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "crusader_states",
+          "to": "europe",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "saffron",
+          "sugar"
+        ],
+        "other": [
+          "citrus fruit",
+          "rice",
+          "paper",
+          "almond milk",
+          "rosewater",
+          "mawmeny (dish adapted from Arab ma'muniyya)"
+        ]
+      },
+      "carriers": [
+        "Crusaders and Latin settlers"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diffusion through settlement and contact in the Latin East",
+      "period_label": "c. 1100-1300",
+      "period_start": 1099,
+      "period_end": 1291,
+      "summary": "Crusader settlers adopted Eastern ways; Fulcher of Chartres said they had 'become Easterners'. This contact helped spread Eastern products and culinary practices. One Arab dish, ma'muniyya, became the European mawmeny but was transformed 'on the Christian side of the Mediterranean'.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 34-35"
+      ],
+      "quotes": [
+        {
+          "text": "have become Easterners rather than Westerners and have forgotten our native land.",
+          "page": "PDF 34"
+        },
+        {
+          "text": "What had been a white dish of boiled rice and sweetened chicken (sometimes perfumed with musk and camphor) became on the Christian side of the Mediterranean a cold puddinglike affair",
+          "page": "PDF 35"
+        }
+      ]
+    },
+    {
+      "key": "ch01_grains_paradise_france",
+      "name": "West African grains of paradise to France",
+      "route_kind": "trade",
+      "waypoints": [
+        "guinea_coast",
+        "france"
+      ],
+      "legs": [
+        {
+          "from": "guinea_coast",
+          "to": "france",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "grains of paradise"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import of a fashionable spice. The route is not described.",
+      "period_label": "14th-15th c.",
+      "period_start": 1300,
+      "period_end": 1500,
+      "summary": "Grains of paradise were a characteristically French enthusiasm. They appear in Taillevent's sauces and hippocras, Chiquart's banquet orders and Richard III's coronation meal. Elsewhere they met only tepid regard.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 29",
+        "PDF 43-44"
+      ],
+      "quotes": [
+        {
+          "text": "The French enthusiasm for West African grains of paradise, for example, was met elsewhere with only tepid regard.",
+          "page": "PDF 29"
+        }
+      ]
+    },
+    {
+      "key": "ch01_pepper_imports_15c",
+      "name": "Fifteenth-century pepper imports reaching all classes",
+      "route_kind": "trade",
+      "waypoints": [
+        "india",
+        "europe",
+        "england"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "europe",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "europe",
+          "to": "england",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bulk import that made pepper affordable enough to reach rural markets in small English towns",
+      "period_label": "15th c.",
+      "period_start": 1400,
+      "period_end": 1500,
+      "summary": "By the fifteenth century so much pepper was imported that it was popular with all classes. It was even sold in small English towns to rural customers, and it lost prestige among the elite as a result.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 52"
+      ],
+      "quotes": [
+        {
+          "text": "The immense quantities of pepper imported in the fifteenth century show that it remained popular with all classes",
+          "page": "PDF 52"
+        },
+        {
+          "text": "Even in very small towns in England there were spices for sale to a largely rural clientele.",
+          "page": "PDF 52"
+        }
+      ]
+    }
+  ]
+}

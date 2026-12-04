@@ -1,0 +1,2531 @@
+{
+ "book_id": "pearson_spices_iow",
+ "chapter": {
+  "number": 5,
+  "label": "Article 5",
+  "title": "Le repli vénitien et égyptien et la route du Cap, 1496-1533 — Vitorino Magalhães Godinho",
+  "author": "Vitorino Magalhães Godinho",
+  "pdf_pages": [
+   133,
+   150
+  ],
+  "printed_pages": "93-110",
+  "summary": "Godinho argues, against both the 'catastrophe' thesis and its later denial, that the Venetian and Egyptian spice trade suffered a deep but temporary depression between 1496 and c. 1533. A crisis began before da Gama (Mamluk succession troubles from 1496, the Turco-Venetian war that halted the Alexandria and Beirut galleys in 1499-1500, bank failures, gold and silver shortages, weaker German buying) and was then deepened by the Cape route: Lisbon landed 20,000-30,000 quintals of pepper a year, Portuguese spices reached Bruges, Antwerp and London from 1501, and a Portuguese blockade raised the cost of the Calicut-Red Sea voyage. His tables of Venetian galley cargoes from Alexandria and Beirut (in colli) and of spice prices in Venice and Cairo show arrivals falling from about 6,000 colli a year to 600-1,000 per market in 1502-1513, with competition from French, Genoese, Ragusan ships and from the Lanciano and Recanati fairs. Venice responded by freeing the spice trade (1514, 1518), buying in Lisbon via the Barbary galleys (1521), and turning to woollen manufacture. Recovery came by mid-century through the Persian Gulf route (Hormuz-Basra-Aleppo), favoured by Portuguese policy, and through Sumatran pepper shipped directly from Aceh to Aden by Malabar Muslim merchants.",
+  "period_label": "1496-1533, with a look forward to the mid-16th-century revival",
+  "period_start": 1494,
+  "period_end": 1560
+ },
+ "places": [
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [
+    "Venetia",
+    "Vinegia"
+   ],
+   "modern_location": "Italy",
+   "type": "emporium",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "The 'emporium of the Adriatic', supplied by state-auctioned galleys from Alexandria and Beirut and selling to German, Flemish and English buyers. Its spice trade fell into a deep depression 1496-c.1533 before reviving in the second half of the century.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "nutmeg",
+    "cloves",
+    "cinnamon",
+    "mace"
+   ],
+   "pages": [
+    "p.93-110"
+   ],
+   "quote": {
+    "text": "Car les épices avaient déserté Venise pour Lisbonne. Les temps étaient bien changés.",
+    "page": "p.108"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [
+    "Alexandrie",
+    "Alessandria"
+   ],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Egyptian outlet where the Venetian galleys loaded spices (avg. 2,671 colli a year in good years); the harder-hit of Venice's two supply markets and the slower to recover.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "nutmeg",
+    "cloves"
+   ],
+   "pages": [
+    "p.97-98",
+    "p.103"
+   ],
+   "quote": {
+    "text": "Des deux marchés fournisseurs de Venise, celui d’Alexandrie et celui de Beyrouth, ou plutôt Le Caire et Damas, le premier a été beaucoup plus rudement atteint et sera le plus long à se ressaisir.",
+    "page": "p.103"
+   }
+  },
+  {
+   "key": "beirut",
+   "name": "Beirut",
+   "historical_names": [
+    "Beyrouth"
+   ],
+   "modern_location": "Lebanon",
+   "type": "port",
+   "lat": 33.9,
+   "lon": 35.5,
+   "coord_confidence": "exact",
+   "role": "Syrian outlet (for Damascus) where the Venetian galleys loaded spices and silk (avg. 3,402 colli a year in good years); its spice trade revived from about 1514, earlier than Alexandria's.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "nutmeg",
+    "cloves",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.97-98",
+    "p.103",
+    "p.109"
+   ],
+   "quote": {
+    "text": "Nous avons vu que le trafic des épices à Beyrouth se ranime un peu bien avant que le trafic à Alexandrie donne les moindres signes de reprise (dès 1514 environ).",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [
+    "Le Caire",
+    "Cairo"
+   ],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Main Egyptian spice market behind Alexandria; its bazaars closed in the troubles after 1496, and the Portuguese blockade raised the prices of Asian goods there (table of Cairo prices for pepper, cloves, ginger, nutmeg, mace, cinnamon).",
+   "spices": [
+    "pepper",
+    "cloves",
+    "ginger",
+    "nutmeg",
+    "mace",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.95",
+    "p.104-105"
+   ],
+   "quote": {
+    "text": "les risques du voyage de Calicut aux portes de la mer Rouge, en raison du blocus portugais, renchérissaient les marchandises asiatiques au Caire.",
+    "page": "p.104"
+   }
+  },
+  {
+   "key": "damascus",
+   "name": "Damascus",
+   "historical_names": [
+    "Damas"
+   ],
+   "modern_location": "Syria",
+   "type": "inland_city",
+   "lat": 33.51,
+   "lon": 36.29,
+   "coord_confidence": "exact",
+   "role": "Syrian spice market behind Beirut; before the Portuguese, spices reached it from Aden and Jiddah; in 1521 there was a good quantity of spices there.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "cloves"
+   ],
+   "pages": [
+    "p.98",
+    "p.103",
+    "p.110"
+   ],
+   "quote": {
+    "text": "Bonne quantité d’épices à Damas.",
+    "page": "p.98"
+   }
+  },
+  {
+   "key": "tripoli_syria",
+   "name": "Tripoli (Syria)",
+   "historical_names": [
+    "Tripoli"
+   ],
+   "modern_location": "Tripoli, Lebanon",
+   "type": "port",
+   "lat": 34.44,
+   "lon": 35.83,
+   "coord_confidence": "exact",
+   "role": "Syrian port where the Venetian galleys loaded 600 colli of spices and 120 of silk in 1526 (cargo table).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.98"
+   ],
+   "quote": {
+    "text": "A Tripoli.",
+    "page": "p.98"
+   }
+  },
+  {
+   "key": "aleppo",
+   "name": "Aleppo",
+   "historical_names": [
+    "Alep"
+   ],
+   "modern_location": "Syria",
+   "type": "inland_city",
+   "lat": 36.2,
+   "lon": 37.16,
+   "coord_confidence": "exact",
+   "role": "Terminus of caravans from Basra carrying pepper, cinnamon and cloves; the Basra-Aleppo link overtook the Mecca caravan.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "cloves"
+   ],
+   "pages": [
+    "p.109-110"
+   ],
+   "quote": {
+    "text": "d’autres caravanes remontent de Bassorah à Alep chargées de poivre, cannelle, clou de girofle...",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "basra",
+   "name": "Basra",
+   "historical_names": [
+    "Bassorah"
+   ],
+   "modern_location": "Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "exact",
+   "role": "Head of the Persian Gulf from which caravans carried spices to Aleppo.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "cloves"
+   ],
+   "pages": [
+    "p.109-110"
+   ],
+   "quote": {
+    "text": "maintenant, la caravane de La Mecque perd beaucoup de son importance commerciale, vaincue par la liaison Bassorah-Alep.",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [
+    "Ormuz"
+   ],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Taken by Albuquerque; Portuguese base for the Red Sea blockade squadrons and, from their installation (1509), a customs house whose revenues led Portugal to encourage Gulf trade. Goods landed there were drawn to the high Levant prices.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "Les hauts prix sur les Echelles du Levant attirent naturellement les marchandises débarquées à Ormuz.",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "persia",
+   "name": "Persia (Safavid)",
+   "historical_names": [
+    "Perse"
+   ],
+   "modern_location": "Iran",
+   "type": "region",
+   "lat": 32.65,
+   "lon": 51.67,
+   "coord_confidence": "region",
+   "role": "Safavid ally of Portugal against the Turks; source of silk carried by caravan to Syria and of horses and silver coin sent to India, where silver 'commands' the spice trade.",
+   "spices": [],
+   "pages": [
+    "p.103-104",
+    "p.109"
+   ],
+   "quote": {
+    "text": "De Perse viennent les chevaux et les monnaies d’argent — et si les rajahs ne se passent guère des premiers, les blanches pièces commandent le négoce des épices.",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "With Jiddah, the relay through which almost all spices passed before the Portuguese; Albuquerque failed to take it, so the blockade of the Red Sea was ineffective; terminus of the direct voyage from Aceh.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.109-110"
+   ],
+   "quote": {
+    "text": "Un tel blocus naval n’a pas eu l’efficacité escomptée, faute d’avoir mis la main sur Aden",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jiddah",
+   "historical_names": [
+    "Djedda"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Red Sea relay, with Aden, for spices bound for Cairo or Damascus before the Portuguese.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "avant leur présence dans l’Océan Indien, la presque totalité des épices était conduite à Aden et à Djedda, et de ces deux relais, soit au Caire, soit à Damas",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [
+    "La Mecque"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "Origin of the Mecca caravan that carried spices north; no caravan came in the first half of 1516 because of the Turco-Egyptian war, and it lost importance to the Basra-Aleppo route.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.97",
+    "p.110"
+   ],
+   "quote": {
+    "text": "1er semestre : pas de caravane de la Mecque, en raison de la guerre turco-égyptienne.",
+    "page": "p.97"
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Pepper port reached by Vasco da Gama and Cabral; the Portuguese sank Muslim spice ships there; its ships were intercepted on the way to the Red Sea.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.102",
+    "p.104",
+    "p.107-109"
+   ],
+   "quote": {
+    "text": "à Calicut l’escadre portugaise avait coulé les bâtiments musulmans qui s’adonnaient au trafic des épices entre l’Inde et la Mer Rouge",
+    "page": "p.102"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [
+    "Malabar"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Source of pepper, where Portuguese action was felt from 1500, so pepper prices rose earlier than those of Malaysian spices; its Muslim merchants withdrew to Sumatra.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.105",
+    "p.109-110"
+   ],
+   "quote": {
+    "text": "Car le poivre vient du Malabar, où l’action portugaise se fait sentir dès 1500 tandis que le girofle, le macis et la noix muscade viennent des îles de Malaisie, et la prise de Malacca n’a eu lieu qu’en 1511.",
+    "page": "p.105"
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [
+    "Goujrate"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 22.3,
+   "lon": 72.6,
+   "coord_confidence": "region",
+   "role": "Indian region whose ships, like Malabar's, the Portuguese tried to stop from reaching the Red Sea; one of the earlier outlets for Sumatran pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.109-110"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Islands of Malaysia (Moluccas)",
+   "historical_names": [
+    "îles de Malaisie"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Source of cloves, mace and nutmeg ('îles de Malaisie'); Portuguese control came later (Malacca 1511), so these spices rose in price later than pepper.",
+   "spices": [
+    "cloves",
+    "mace",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.105"
+   ],
+   "quote": {
+    "text": "le girofle, le macis et la noix muscade viennent des îles de Malaisie",
+    "page": "p.105"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Taken by Albuquerque in 1511, after which Portuguese action affected the trade in cloves, mace and nutmeg.",
+   "spices": [
+    "cloves",
+    "mace",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.105",
+    "p.109"
+   ],
+   "quote": {
+    "text": "Albuquerque s’empare d’Ormuz, Goa, Malacca, et tente de s’emparer d’Aden, où il échoue.",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "One of the strategic points seized by Albuquerque.",
+   "spices": [],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "Albuquerque s’empare d’Ormuz, Goa, Malacca, et tente de s’emparer d’Aden, où il échoue.",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [
+    "Melinde"
+   ],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "exact",
+   "role": "Refreshment base on the East African coast for the Portuguese squadrons blockading the Red Sea.",
+   "spices": [],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "des escadres utilisant comme bases de rafraîchissement Melinde, sur la côte orientale d’Afrique, l’île de Socotora et Mascat, sur la côte arabe, ou Ormuz",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Socotra",
+   "historical_names": [
+    "Socotora"
+   ],
+   "modern_location": "Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "exact",
+   "role": "Refreshment base for the Portuguese blockade squadrons.",
+   "spices": [],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Muscat",
+   "historical_names": [
+    "Mascat"
+   ],
+   "modern_location": "Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "Refreshment base on the Arabian coast for the Portuguese blockade squadrons.",
+   "spices": [],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aceh",
+   "name": "Aceh",
+   "historical_names": [
+    "Achen"
+   ],
+   "modern_location": "Banda Aceh, Sumatra, Indonesia",
+   "type": "port",
+   "lat": 5.55,
+   "lon": 95.32,
+   "coord_confidence": "exact",
+   "role": "Sumatran pepper port where the Ottoman Sultan's chief factor was established in the 16th century with a million in gold for pepper purchases; origin of the direct voyage to Aden.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "C’est à Achen, dans cette île-là, que sera établi au xvie siècle, le principal facteur du Sultan turc, ayant en caisse un million d’or pour les achats de la précieuse épice.",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "production_region",
+   "lat": 0.5,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Pepper island whose output had gone only to China, Bengal and Gujarat until displaced Malabar Muslim merchants diverted part of it to Cairo and Damascus; Europeans and Turks came to prefer Sumatran pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "Question de goût aidant, les Européens et les Turcs en arrivèrent à préférer le poivre de Sumatra au poivre de Malabar.",
+    "page": "p.110"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [
+    "Chine"
+   ],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "region",
+   "role": "Earlier outlet for Sumatran pepper (point placed at Guangzhou).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal",
+   "historical_names": [
+    "Bengale"
+   ],
+   "modern_location": "West Bengal, India / Bangladesh",
+   "type": "region",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "region",
+   "role": "Earlier outlet for Sumatran pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.110"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "constantinople",
+   "name": "Constantinople",
+   "historical_names": [],
+   "modern_location": "Istanbul, Turkey",
+   "type": "port",
+   "lat": 41.01,
+   "lon": 28.98,
+   "coord_confidence": "exact",
+   "role": "Ottoman capital to which the Grand Turk channelled much spice and silk, re-exported overland across the Balkans to Adriatic ports, though it did not replace Cairo as a spice market.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.101"
+   ],
+   "quote": {
+    "text": "Si le Grand Turc n’a pas réussi à remplacer, comme marché des épices, Le Caire par Constantinople",
+    "page": "p.101"
+   }
+  },
+  {
+   "key": "lanciano",
+   "name": "Lanciano",
+   "historical_names": [
+    "Lanzan",
+    "Lanzam"
+   ],
+   "modern_location": "Abruzzo, Italy",
+   "type": "inland_city",
+   "lat": 42.23,
+   "lon": 14.39,
+   "coord_confidence": "exact",
+   "role": "Fair town in central Italy where Greeks, Turks, Persians and other Near Eastern traders met Florentines, Milanese, Germans and English; a principal cause of the decline of the Venetian market (c. 1524).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.101-102"
+   ],
+   "quote": {
+    "text": "La déchéance du marché vénitien, comment ne pas s’apercevoir que la concurrence des foires de Lanzam et Recanati en est une des causes principales ?",
+    "page": "p.101-102"
+   }
+  },
+  {
+   "key": "recanati",
+   "name": "Recanati",
+   "historical_names": [],
+   "modern_location": "Marche, Italy",
+   "type": "inland_city",
+   "lat": 43.4,
+   "lon": 13.55,
+   "coord_confidence": "exact",
+   "role": "Fair town in central Italy that, with Lanciano, received spices and silk re-exported from Constantinople across the Balkans.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.101-102"
+   ],
+   "quote": {
+    "text": "marchands et marchandises se donnent rendez-vous à Lanzan et Recanati.",
+    "page": "p.101"
+   }
+  },
+  {
+   "key": "lyon",
+   "name": "Lyon",
+   "historical_names": [],
+   "modern_location": "France",
+   "type": "inland_city",
+   "lat": 45.76,
+   "lon": 4.84,
+   "coord_confidence": "exact",
+   "role": "Fair town whose spice supplies competed with Venice and drew German buyers away from it.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.99",
+    "p.101",
+    "p.103"
+   ],
+   "quote": {
+    "text": "la présence de bonne quantité d’épices également aux foires de Lyon et de Gênes, détournent les tedeschi de l’emporium de l’Adriatique",
+    "page": "p.103"
+   }
+  },
+  {
+   "key": "genoa",
+   "name": "Genoa",
+   "historical_names": [
+    "Gênes"
+   ],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 44.41,
+   "lon": 8.93,
+   "coord_confidence": "exact",
+   "role": "Home of Genoese ships loading spices at Alexandria and Beirut in competition with Venice; its fairs competed for German buyers.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.97-98",
+    "p.101",
+    "p.103"
+   ],
+   "quote": {
+    "text": "en raison précisément de la concurrence des foires de Lyon et de Gênes",
+    "page": "p.101"
+   }
+  },
+  {
+   "key": "marseille",
+   "name": "Marseille (French Mediterranean ports)",
+   "historical_names": [],
+   "modern_location": "France",
+   "type": "port",
+   "lat": 43.3,
+   "lon": 5.37,
+   "coord_confidence": "approximate",
+   "role": "Representative home port for the French naves that loaded spices at Alexandria and Beirut (port not named in the text).",
+   "spices": [
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "p.97-98",
+    "p.101"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ragusa",
+   "name": "Ragusa (Dubrovnik)",
+   "historical_names": [
+    "Ragusains"
+   ],
+   "modern_location": "Dubrovnik, Croatia",
+   "type": "port",
+   "lat": 42.65,
+   "lon": 18.09,
+   "coord_confidence": "exact",
+   "role": "Home of Ragusan ships present in the Levant 'from the first hour', sharpening competition with Venice.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.97-98",
+    "p.101"
+   ],
+   "quote": {
+    "text": "Les Ragusains, présents dès la première heure, ajoutent à l’âpreté de cette concurrence.",
+    "page": "p.101"
+   }
+  },
+  {
+   "key": "germany",
+   "name": "Germany (South German merchants)",
+   "historical_names": [
+    "Allemagne",
+    "terra todescha"
+   ],
+   "modern_location": "Southern Germany (point at Nuremberg)",
+   "type": "region",
+   "lat": 49.45,
+   "lon": 11.08,
+   "coord_confidence": "region",
+   "role": "Homeland of the tedeschi who brought silver to Venice to buy spices; their reduced buying deepened the Venetian crisis.",
+   "spices": [
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "p.93",
+    "p.96",
+    "p.100-101",
+    "p.103"
+   ],
+   "quote": {
+    "text": "Le métal blanc descendait d’Allemagne avec les marchands tedeschi pour l’achat des épices à Venise.",
+    "page": "p.96"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [
+    "Lisbonne",
+    "Tage"
+   ],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Terminus of the Cape route and site of the Casa da India; landed over 20,000 and even 30,000 quintals of pepper a year; relay for spices to Flanders; visited by the Venetian Barbary galleys from 1521.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "cinnamon",
+    "cloves",
+    "mace",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.102-103",
+    "p.105-108"
+   ],
+   "quote": {
+    "text": "on en débarque à Lisbonne plus de 20.000 et même plus de 30.000 quintaux, on en débarquait à Venise, au xve siècle, quatre à cinq mille colli.",
+    "page": "p.105"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [
+    "Anvers"
+   ],
+   "modern_location": "Belgium",
+   "type": "port",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "Outlet for Portuguese spices from 1501; first Portuguese sales contract with an Antwerp merchant (c. 1503); destination of the Venetian Flanders galleys (suspended for 8 years, resumed 1518).",
+   "spices": [
+    "pepper",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.102-103",
+    "p.107"
+   ],
+   "quote": {
+    "text": "Deux ans plus tard, le facteur du Roi de Portugal signait avec un marchand d’Anvers le premier contrat pour la vente des épices portugaises.",
+    "page": "p.107"
+   }
+  },
+  {
+   "key": "bruges",
+   "name": "Bruges",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "inland_city",
+   "lat": 51.21,
+   "lon": 3.22,
+   "coord_confidence": "exact",
+   "role": "Flemish town where the first Portuguese pepper and cinnamon was sold in 1501.",
+   "spices": [
+    "pepper",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.102",
+    "p.107"
+   ],
+   "quote": {
+    "text": "on trouvait le poivre assez bon, quoiqu’un peu vert et petit, et la cannelle un peu grosse",
+    "page": "p.107"
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [
+    "Londres"
+   ],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "English market lost to Venetian spices; Portuguese ships landed spices there at lower prices; by 1531 Venetian galleys to England carried wine out and wool, tin and cloth back.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.103",
+    "p.107-108"
+   ],
+   "quote": {
+    "text": "car les naves et les caravelles débarquent balles sur balles, et à des prix inférieurs, à Anvers et à Londres",
+    "page": "p.103"
+   }
+  },
+  {
+   "key": "tunis",
+   "name": "Tunis",
+   "historical_names": [],
+   "modern_location": "Tunisia",
+   "type": "port",
+   "lat": 36.8,
+   "lon": 10.18,
+   "coord_confidence": "exact",
+   "role": "Port where the Venetian Barbary galleys earned gold, debated as to whether it should go to Lisbon for spices or to Corfu.",
+   "spices": [],
+   "pages": [
+    "p.106"
+   ],
+   "quote": {
+    "text": "l’or que les galées avait fait à Tunis, fallait-il lui laisser suivre le chemin de Lisbonne pour y acheter les épices, ou, au contraire, était-il préférable de l’envoyer plutôt à Corfou ?",
+    "page": "p.106"
+   }
+  },
+  {
+   "key": "corfu",
+   "name": "Corfu",
+   "historical_names": [
+    "Corfou"
+   ],
+   "modern_location": "Greece",
+   "type": "island",
+   "lat": 39.62,
+   "lon": 19.92,
+   "coord_confidence": "exact",
+   "role": "Alternative destination for the gold of the Barbary galleys.",
+   "spices": [],
+   "pages": [
+    "p.106"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb (Strait of Mecca)",
+   "historical_names": [
+    "Détroit de La Mecque"
+   ],
+   "modern_location": "Between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "The 'Strait of Mecca' that Portuguese squadrons tried to stop Malabar and Gujarat ships from reaching.",
+   "spices": [],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Between Iran and Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Persian Gulf on the India-Hormuz-Basra route (geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [
+    "le Cap"
+   ],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Gave its name to the 'route du Cap', the Portuguese sea route to India.",
+   "spices": [],
+   "pages": [
+    "p.93-110"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Between Spain and Morocco",
+   "type": "strait",
+   "lat": 35.97,
+   "lon": -5.6,
+   "coord_confidence": "exact",
+   "role": "Passed by the Venetian Flanders and England galleys and by the Barbary galleys going to Lisbon (geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Malaysia and Sumatra",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Chokepoint added for the Sumatra-China pepper outlet (geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for the Sumatra-Gujarat pepper outlet (geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch05_alexandria_venice_galleys",
+   "name": "Venetian galleys of Alexandria to Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "Cairo is the market behind Alexandria"
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "state-auctioned galleys, later also Venetian naves"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "nutmeg",
+     "cloves",
+     "mace",
+     "cinnamon"
+    ],
+    "other": [
+     "silk"
+    ]
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [
+    "galley (galée)",
+    "nave",
+    "marran"
+   ],
+   "seasonality": "Annual galley voyage; cargo table notes loading before and after the 'muda' (the official loading period); in 1531 the galleys arrived in Venice in February 1532.",
+   "duration": "",
+   "method": "Galley convoy whose charter (ferme) was auctioned yearly by the Signoria, with a monopoly on spice transport from Egypt to Venice until 3 May 1514, when spice trade at Alexandria and Beirut was opened to all Venetian ships free of galley freight and customs; in 1518 spices of any origin were admitted at a 3 percent duty.",
+   "period_label": "1496-1531",
+   "period_start": 1496,
+   "period_end": 1531,
+   "summary": "Godinho's table of spices loaded by the Venetians at Alexandria (in colli; 1 collo = 10 cantara) shows 2,400 (1496), 3,500 (1497), 2,155 (1498), no voyages in 1499-1500 because the galleys joined the war fleet, 2,630 (1501), 1,020 (1502), 944 (1503), nothing in 1504 and 1506, and then mostly a few hundred colli, with galleys often returning almost empty. Alexandria was the harder hit of Venice's two Levant markets and the slower to recover.",
+   "evidence": "explicit",
+   "pages": [
+    "p.97-98",
+    "p.100",
+    "p.103",
+    "p.105-106"
+   ],
+   "quotes": [
+    {
+     "text": "En fait, jusqu’en 1531, sur notre tableau, quatre années complètement creuses : 1499, 1500, 1504 et 1506; souvent aussi les galées sont rentrées presque vides, ainsi en 1517, 1519, 1523, 1524, 1529",
+     "page": "p.103"
+    },
+    {
+     "text": "jusque-là les galées, dont la ferme était mise aux enchères annuellement par la Seigneurie, avaient joui du monopole du transport des épices entre les ports égyptien ou syrien et Venise",
+     "page": "p.105"
+    }
+   ]
+  },
+  {
+   "key": "ch05_beirut_venice_galleys",
+   "name": "Venetian galleys of Beirut (Syria) to Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "damascus",
+    "beirut",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "damascus",
+     "to": "beirut",
+     "mode": "land",
+     "note": "Damascus is the market behind Beirut"
+    },
+    {
+     "from": "beirut",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Beirut galleys; in 1526 loading at Tripoli"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "nutmeg",
+     "cloves",
+     "cinnamon"
+    ],
+    "other": [
+     "silk"
+    ]
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [
+    "galley (galée)",
+    "nave"
+   ],
+   "seasonality": "Annual galley voyage; e.g. loadings in February (1501, 1505), March (1520), March-April (1530).",
+   "duration": "",
+   "method": "State galley convoy; average 3,402 colli a year in the good years 1496-1498 and 1501; after 1514 Syrian arrivals often exceeded 1,000 colli, sometimes 2,000.",
+   "period_label": "1496-1531",
+   "period_start": 1496,
+   "period_end": 1531,
+   "summary": "Beirut shipments (spices and silk) ran 4,450 colli in 1496, about 2,859 in 1497 and 3,000-3,300 in 1498 and 1501, then collapsed to 600-1,000 colli a year in 1502-1513. From about 1514 the Syrian trade revived earlier than Alexandria's (2,140 in 1514, 2,034 in 1515, 2,190 in 1531), which Godinho ties to the Persian Gulf route.",
+   "evidence": "explicit",
+   "pages": [
+    "p.97-98",
+    "p.103",
+    "p.109"
+   ],
+   "quotes": [
+    {
+     "text": "Pour les quatre années prospères, avant ou au début de la crise, 1496, 1497, 1498 et 1501, le total annuel moyen des arrivages à Venise avait été de 6.073 colli 1/2, soit 2.671 colli pour les galées d’Alexandrie et 3.402 pour les galées de Beyrouth.",
+     "page": "p.103"
+    },
+    {
+     "text": "A partir de 1514, la moyenne pour les galées d’Alexandrie ne monte guère; en revanche, les arrivages en provenance de la Syrie dépassent souvent 1.000 colli, atteignant parfois 2.000",
+     "page": "p.103"
+    }
+   ]
+  },
+  {
+   "key": "ch05_western_competitors_levant",
+   "name": "French, Genoese, Catalan and Ragusan ships loading spices in the Levant",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "ragusa",
+    "genoa",
+    "marseille"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "ragusa",
+     "mode": "sea_open",
+     "note": "Ragusan ships (also loading at Beirut)"
+    },
+    {
+     "from": "ragusa",
+     "to": "genoa",
+     "mode": "sea_open",
+     "note": "Genoese naves; schematic - separate national runs, not one voyage"
+    },
+    {
+     "from": "genoa",
+     "to": "marseille",
+     "mode": "sea_coastal",
+     "note": "French naves; home port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger"
+    ],
+    "other": [
+     "European goods sold in exchange"
+    ]
+   },
+   "carriers": [
+    "French",
+    "Genoese",
+    "Catalans",
+    "Ragusans"
+   ],
+   "vessels": [
+    "nave",
+    "barque"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Competing purchases at the Levant ports, especially during the suspension of Venetian galley voyages; competition cut prices of European goods and raised spice prices.",
+   "period_label": "1498-1531",
+   "period_start": 1498,
+   "period_end": 1531,
+   "summary": "Western Mediterranean merchants took advantage of the suspension of Venetian voyages to send their ships to the Levant: Catalans 380 and Genoese 100 colli in 1498; French and Genoese 1,200 colli in 1501; 5 French naves beside 3 Venetian galleys at Alexandria in 1512. Godinho estimates that in the first half of the 16th century the Venetians had only half the Levant spice trade, the rest going to the French, Genoese and Ragusans.",
+   "evidence": "explicit",
+   "pages": [
+    "p.97-98",
+    "p.101",
+    "p.103"
+   ],
+   "quotes": [
+    {
+     "text": "En 1501, tandis que les galées chargeaient 2.630 colli à Alexandrie, les Français et Génois ont chargé de leur côté 1.200",
+     "page": "p.101"
+    },
+    {
+     "text": "La part des Vénitiens dans le commerce des épices du Levant au cours des cinquante premières années du xvie siècle, peut s’évaluer à la moitié du trafic total, autre moitié revenant aux Français, Génois et Ragusains.",
+     "page": "p.101"
+    }
+   ]
+  },
+  {
+   "key": "ch05_constantinople_balkans_fairs",
+   "name": "Constantinople overland across the Balkans to the Adriatic fairs of Lanciano and Recanati",
+   "route_kind": "trade",
+   "waypoints": [
+    "constantinople",
+    "ragusa",
+    "lanciano",
+    "recanati"
+   ],
+   "legs": [
+    {
+     "from": "constantinople",
+     "to": "ragusa",
+     "mode": "land",
+     "note": "great land roads across the Balkans to Adriatic ports (ports not named; Ragusa used as representative)"
+    },
+    {
+     "from": "ragusa",
+     "to": "lanciano",
+     "mode": "sea_open",
+     "note": "across the Adriatic, avoiding Venice where such imports were forbidden"
+    },
+    {
+     "from": "lanciano",
+     "to": "recanati",
+     "mode": "land",
+     "note": "the two central Italian fairs"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "silk",
+     "English woollen cloth"
+    ]
+   },
+   "carriers": [
+    "Greeks",
+    "Turks",
+    "Persians (Azemini)",
+    "Florentines",
+    "Milanese",
+    "Germans",
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "Fairs, flourishing c. 1524.",
+   "duration": "",
+   "method": "Ottoman channelling of spices and silk to the capital and overland re-export; exchange at fairs outside Venetian control.",
+   "period_label": "c. 1517-1530",
+   "period_start": 1517,
+   "period_end": 1530,
+   "summary": "Although the Grand Turk failed to replace Cairo with Constantinople as the spice market, he brought much spice and silk to his capital, from where it went by land across the Balkans to Adriatic ports and on to the fairs of Lanciano and Recanati. Around 1524 Near Eastern traders met Florentines, Milanese, Germans and even English there, and Godinho calls these fairs a main cause of Venice's decline.",
+   "evidence": "explicit",
+   "pages": [
+    "p.101-102"
+   ],
+   "quotes": [
+    {
+     "text": "il n’en est pas moins arrivé à acheminer une bonne partie des précieuses denrées et de la soie sur la capitale de l’empire, d’où elles sont réexpédiées par les grandes routes terrestres à travers les Balkans, vers les ports de l’Adriatique.",
+     "page": "p.101"
+    },
+    {
+     "text": "Et au lieu de remonter de là à Venise, car l’importation par de tels détours est défendue, marchands et marchandises se donnent rendez-vous à Lanzan et Recanati.",
+     "page": "p.101"
+    }
+   ]
+  },
+  {
+   "key": "ch05_venice_germany",
+   "name": "Venice to Germany (tedeschi trade)",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "germany"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "germany",
+     "mode": "land",
+     "note": "German merchants bring silver south and take spices north"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "nutmeg",
+     "cloves"
+    ],
+    "other": [
+     "silver (to Venice)",
+     "silk"
+    ]
+   },
+   "carriers": [
+    "German merchants (tedeschi)"
+   ],
+   "vessels": [],
+   "seasonality": "Purchases at the Venetian fairs, e.g. August and July fairs.",
+   "duration": "",
+   "method": "German buyers paying in silver at Venice; when Levant troubles and war raised prices they cut purchases, causing a silver famine in Venice; later Lyon, Genoa and Lisbon drew them away.",
+   "period_label": "1495-1503",
+   "period_start": 1495,
+   "period_end": 1530,
+   "summary": "Silver came down from Germany with German merchants buying spices in Venice. In 1499-1500 they bought very little (in July 1500 only a tenth of their usual amount), deepening the crisis; after 1501 the abundance of spices at Lisbon and at the Lyon and Genoa fairs turned them away from Venice. A 1522 Venetian hope was that good news would let the galleys again supply 'terra todescha'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.93",
+    "p.96",
+    "p.100-101",
+    "p.103"
+   ],
+   "quotes": [
+    {
+     "text": "Le métal blanc descendait d’Allemagne avec les marchands tedeschi pour l’achat des épices à Venise.",
+     "page": "p.96"
+    },
+    {
+     "text": "la qual nova se è vera sarà optima a via di la Soria, e le nostre galie dil mercha le leverano et fornirano terra todescha",
+     "page": "p.93"
+    }
+   ]
+  },
+  {
+   "key": "ch05_venice_flanders_galleys",
+   "name": "Venetian Flanders galleys (galee di Ponente) to Antwerp and London",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "strait_of_gibraltar",
+    "london",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "london",
+     "mode": "sea_coastal",
+     "note": "England galleys"
+    },
+    {
+     "from": "london",
+     "to": "antwerp",
+     "mode": "sea_coastal",
+     "note": "Flanders galleys"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "wine (outward by 1531)",
+     "wool, tin and cloth (return by 1531)"
+    ]
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [
+    "great galley (galée grosse)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "State galley voyage carrying spices from Venice to the Atlantic markets; after Portuguese competition, spice loadings fell, the Flanders voyages were suspended for 8 years and resumed in early 1518, and by 1531 the England galleys carried wine out and wool, tin and cloth home.",
+   "period_label": "1501-1531",
+   "period_start": 1501,
+   "period_end": 1531,
+   "summary": "In August 1501, fearing Portuguese spices landed at Lisbon would reach Antwerp, the three Flanders galleys loaded very little spice. Venice lost the Flemish and English markets as Portuguese ships landed bales more cheaply at Antwerp and London. In 1531 the English crown complained the galleys no longer brought spices; the Savii replied that the spices that used to come to Venice now went to Portugal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.102-103",
+    "p.107-108"
+   ],
+   "quotes": [
+    {
+     "text": "craignant que les épices débarquées à Lisbonne ne prissent le chemin d’Anvers, les trois galées « grosse » du voyage de Flandres n’ont chargé que très peu d’épices",
+     "page": "p.102"
+    },
+    {
+     "text": "ce ne sera qu’au début de 1518, après 8 ans d’interruption, que les galées reprendront le chemin d’Anvers",
+     "page": "p.107"
+    },
+    {
+     "text": "la specie che venivano a Venezia vanno in Portogallo, et che li mandemo di vini, cargano le galie lane, stagni e panni",
+     "page": "p.107"
+    }
+   ]
+  },
+  {
+   "key": "ch05_cape_route_calicut_lisbon",
+   "name": "Portuguese Cape route: Calicut to Lisbon",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "cinnamon",
+     "cloves",
+     "mace",
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [
+    "nave",
+    "caravel"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal fleets to the Casa da India; Portuguese sought direct access to spice markets, seized strategic points and forced merchants to sell.",
+   "period_label": "1498-1533",
+   "period_start": 1498,
+   "period_end": 1533,
+   "summary": "Da Gama's and then Cabral's fleets (Cabral returning to the Tagus on 23 June 1501 with 2,000 quintals of spices) opened the Cape route. By the time of Godinho's analysis Lisbon landed over 20,000 and even 30,000 quintals of pepper a year, plus 2,000-4,000 quintals of dearer spices, against the four or five thousand colli once landed at Venice. Venice offered in 1527 to farm the purchase of all the pepper of the Casa da India, without result.",
+   "evidence": "explicit",
+   "pages": [
+    "p.102-103",
+    "p.105-106",
+    "p.108"
+   ],
+   "quotes": [
+    {
+     "text": "Le 23 juin 1501, la flotte de Cabral rentrait à son tour au Tage, avec 2.000 quintaux d’épices, chargement, somme toute, assez petit.",
+     "page": "p.102"
+    },
+    {
+     "text": "les épices chères arrivent en Europe et se débitent en petites quantités — 2.000 à 4.000 quintaux par la route du Cap, quelques centaines de colli par les routes du Levant",
+     "page": "p.105"
+    }
+   ]
+  },
+  {
+   "key": "ch05_lisbon_flanders_relay",
+   "name": "Lisbon relay to Bruges and Antwerp",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "bruges",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "bruges",
+     "mode": "sea_coastal",
+     "note": "two Portuguese caravels with pepper and cinnamon, St Bartholomew's day 1501"
+    },
+    {
+     "from": "bruges",
+     "to": "antwerp",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "caravel",
+    "nave"
+   ],
+   "seasonality": "Arrivals noted on St Bartholomew's day (24 August) 1501 and at the feast of All Apostles c. 1504.",
+   "duration": "",
+   "method": "Relay of Calicut spices via Lisbon; the Portuguese king's factor signed the first sales contract with an Antwerp merchant two years later.",
+   "period_label": "1501-1527",
+   "period_start": 1501,
+   "period_end": 1527,
+   "summary": "In 1501 spices from Calicut were landed in Flanders for the first time via Lisbon, received ceremonially; Priuli lamented that spices once bought in Venice for Flanders now came from Portugal. About 1504 Antwerp saw Portuguese ships arrive with 1,000 tons of pepper and other spices. By 1527 the Portuguese factor in Antwerp saw no serious danger in Venetian competition.",
+   "evidence": "explicit",
+   "pages": [
+    "p.102",
+    "p.107"
+   ],
+   "quotes": [
+    {
+     "text": "A la Saint-Barthélemy 1501, on débarquait en Flandre pour la première fois, des épices de Calicut venues par le relais de Lisbonne",
+     "page": "p.107"
+    },
+    {
+     "text": "siché, dove prima tute quelle spetie si solevanno comprar a Venetia et condurle in Fiandra, ahora le capitavanno da Portugal",
+     "page": "p.107"
+    },
+    {
+     "text": "la ville d’Anvers admirait, à la fête de Tous les Apôtres l’arrivée de navires portugais avec 1.000 tonnes de poivre et d’autres épices",
+     "page": "p.107"
+    }
+   ]
+  },
+  {
+   "key": "ch05_alexandria_antwerp_flemish",
+   "name": "Flemish ship direct from Alexandria to Antwerp (1510)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "alexandria",
+    "strait_of_gibraltar",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "antwerp",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Flemish merchant"
+   ],
+   "vessels": [
+    "nave"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct import bypassing Venice.",
+   "period_label": "1510",
+   "period_start": 1510,
+   "period_end": 1510,
+   "summary": "Venetian trade at Antwerp also suffered from Flemish merchants themselves: one brought a ship laden with spices directly from Alexandria in 1510 (reported by the Portuguese factor in Flanders, 1511).",
+   "evidence": "explicit",
+   "pages": [
+    "p.107"
+   ],
+   "quotes": [
+    {
+     "text": "L’un d’eux n’a-t-il pas fait venir, en 1510, une nave chargée d’épices, directement d’Alexandrie ?",
+     "page": "p.107"
+    }
+   ]
+  },
+  {
+   "key": "ch05_barbary_galleys_lisbon",
+   "name": "Venetian Barbary galleys via Tunis to Lisbon (from 1521)",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "tunis",
+    "strait_of_gibraltar",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "tunis",
+     "mode": "sea_open",
+     "note": "galleys earn gold in Barbary"
+    },
+    {
+     "from": "tunis",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "lisbon",
+     "mode": "sea_coastal",
+     "note": "first reached the Tagus in 1521"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "gold (from Tunis)"
+    ]
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [
+    "galley (galées de Barbarie)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal safe-conduct (June 1520) for the Barbary galleys to anchor in the Tagus and trade in Lisbon, including for Jews and Muslims aboard; purchase of spices with gold earned at Tunis; bitterly debated in Venice (alternative: send the gold to Corfu).",
+   "period_label": "1518-1530",
+   "period_start": 1518,
+   "period_end": 1530,
+   "summary": "In 1518 Venice asked the Portuguese king to let its Barbary galleys trade in Lisbon; he agreed in June 1520, and in 1521 the galleys reached the Tagus for the first time and won substantial privileges. Merchants with Levant interests opposed the call, and in 1530 the Savii warned of its bad effect in Turkey. Godinho sees it as Venice placing itself at Portugal's mercy, which already received contraband pepper from Portugal from 1515.",
+   "evidence": "explicit",
+   "pages": [
+    "p.106"
+   ],
+   "quotes": [
+    {
+     "text": "Ce n’est qu’en 1521 que les galées de Barbarie sont allées pour la première fois jusqu’au Tage; très bien accueillies, elles réussirent à obtenir des privilèges substantiels",
+     "page": "p.106"
+    },
+    {
+     "text": "l’or que les galées avait fait à Tunis, fallait-il lui laisser suivre le chemin de Lisbonne pour y acheter les épices, ou, au contraire, était-il préférable de l’envoyer plutôt à Corfou ?",
+     "page": "p.106"
+    }
+   ]
+  },
+  {
+   "key": "ch05_ponant_contraband_venice",
+   "name": "Contraband pepper from the West (Ponant) to Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "strait_of_gibraltar",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "strait_of_gibraltar",
+     "mode": "unknown",
+     "note": "route not described"
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "venice",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Contraband, since importing pepper from the West was forbidden until 1 March 1518, when spices of any origin by land or sea were admitted at a 3 percent duty.",
+   "period_label": "1515-1518",
+   "period_start": 1515,
+   "period_end": 1530,
+   "summary": "By 1518 the Levant yielded no pepper at all, and all pepper landed in Venice came from the West (Ponant), as contraband. Venice then legalised imports from any source at a 3 percent duty.",
+   "evidence": "explicit",
+   "pages": [
+    "p.106"
+   ],
+   "quotes": [
+    {
+     "text": "du Levant on n’obtenait aucun poivre, tout le poivre débarqué à Venise venant du Ponant, donc par contrebande, car il était défendu de l’amener de cette provenance-là.",
+     "page": "p.106"
+    }
+   ]
+  },
+  {
+   "key": "ch05_red_sea_pre_portuguese",
+   "name": "Pre-Portuguese route: India via Aden and Jiddah to Cairo",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah",
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "means not specified here; the 'caravane de La Mecque' carried spices north"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "cloves",
+     "nutmeg",
+     "mace",
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Muslim merchants"
+   ],
+   "vessels": [
+    "large ships (gros bâtiments)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay through Aden and Jiddah, then to Cairo or Damascus.",
+   "period_label": "15th century to c. 1500",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Before the Portuguese arrived in the Indian Ocean almost all spices were carried to Aden and Jiddah and from those relays to Cairo or Damascus. The civil troubles after 1496 had already disrupted caravans in Egypt and closed the Cairo bazaars.",
+   "evidence": "explicit",
+   "pages": [
+    "p.95",
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "avant leur présence dans l’Océan Indien, la presque totalité des épices était conduite à Aden et à Djedda, et de ces deux relais, soit au Caire, soit à Damas",
+     "page": "p.110"
+    },
+    {
+     "text": "des Arabes nomades profitent des défaillances du pouvoir central pour parcourir le pays volant, saccageant, coupant les routes aux caravanes. Au Caire, les bazars ont dû fermer.",
+     "page": "p.95"
+    }
+   ]
+  },
+  {
+   "key": "ch05_mecca_caravan_damascus",
+   "name": "Mecca caravan to Damascus",
+   "route_kind": "trade",
+   "waypoints": [
+    "jeddah",
+    "mecca",
+    "damascus",
+    "beirut"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "mecca",
+     "to": "damascus",
+     "mode": "land",
+     "note": "the Mecca caravan"
+    },
+    {
+     "from": "damascus",
+     "to": "beirut",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "caravan merchants"
+   ],
+   "vessels": [
+    "caravan"
+   ],
+   "seasonality": "No caravan in the first half of 1516 because of the Turco-Egyptian war.",
+   "duration": "",
+   "method": "Caravan from the Hijaz relay to Syria.",
+   "period_label": "15th-early 16th c.",
+   "period_start": 1400,
+   "period_end": 1530,
+   "summary": "Spices relayed through Jiddah also went to Damascus, carried by the Mecca caravan. With the Portuguese turn to Persia the Mecca caravan lost much of its commercial importance to the Basra-Aleppo link.",
+   "evidence": "explicit",
+   "pages": [
+    "p.97",
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "maintenant, la caravane de La Mecque perd beaucoup de son importance commerciale, vaincue par la liaison Bassorah-Alep.",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch05_portuguese_red_sea_blockade",
+   "name": "Portuguese blockade of the Strait of Mecca",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "calicut",
+    "socotra",
+    "bab_el_mandeb"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "ships from Calicut and other Malabar and Gujarat ports targeted; squadrons based at Malindi, Socotra, Muscat or Hormuz"
+    },
+    {
+     "from": "socotra",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "the 'Détroit de La Mecque'"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese squadrons (blockaders)",
+    "Muslim merchants (blockaded)"
+   ],
+   "vessels": [
+    "nave",
+    "caravel",
+    "small vessels (tout petits vaisseaux)"
+   ],
+   "seasonality": "Squadrons sent almost every year.",
+   "duration": "",
+   "method": "Naval blockade aiming to suppress Muslim navigation; ineffective because Aden was never taken, Muslims switched to small vessels, and the Portuguese often turned a blind eye or encouraged the traffic.",
+   "period_label": "1501-1533",
+   "period_start": 1501,
+   "period_end": 1533,
+   "summary": "Almost every year Portuguese squadrons, refreshing at Malindi, Socotra, Muscat or Hormuz, tried to stop ships from Calicut and other Malabar and Gujarat ports from reaching the Red Sea. The blockade raised the cost of Asian goods in Cairo but failed: Albuquerque never took Aden, Muslim merchants used small vessels that slipped through, and Portuguese officials often tolerated the trade.",
+   "evidence": "explicit",
+   "pages": [
+    "p.102-104",
+    "p.108-109"
+   ],
+   "quotes": [
+    {
+     "text": "Presque tous les ans, des escadres utilisant comme bases de rafraîchissement Melinde, sur la côte orientale d’Afrique, l’île de Socotora et Mascat, sur la côte arabe, ou Ormuz, essayeront d’empêcher les naves et navires de Calicut",
+     "page": "p.109"
+    },
+    {
+     "text": "les musulmans abandonnèrent les gros bâtiments pour les tout petits vaisseaux qui se faufilaient facilement.",
+     "page": "p.109"
+    }
+   ]
+  },
+  {
+   "key": "ch05_india_persian_gulf",
+   "name": "India to Hormuz and the Persian Gulf (encouraged by Portugal)",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "gujarat",
+    "strait_of_hormuz",
+    "hormuz",
+    "persia"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "gujarat",
+     "mode": "sea_coastal",
+     "note": "Indian ports generally"
+    },
+    {
+     "from": "gujarat",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hormuz",
+     "to": "persia",
+     "mode": "land",
+     "note": "horses and silver coin come from Persia"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "horses (to India)",
+     "silver coin (to India)",
+     "Portuguese arms (to Persia)"
+    ]
+   },
+   "carriers": [
+    "Persian, Indian and Portuguese merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Deliberate Portuguese policy, from installation at Hormuz (1509) and especially once they controlled its customs, to build up Safavid Persia against the Mamluks and Turks and to collect customs revenue.",
+   "period_label": "1509-c. 1600",
+   "period_start": 1509,
+   "period_end": 1600,
+   "summary": "Portugal deliberately encouraged trade between Indian ports and the Persian Gulf, both to strengthen Shah Ismail's Persia (to which it supplied guns and gunners from 1514-1515) and for the customs revenue of Hormuz. Persia sent horses and silver to India, and 'the white coins command the spice trade'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.109-110"
+   ],
+   "quotes": [
+    {
+     "text": "C’est de propos délibéré que la politique portugaise favorisa l’essor du commerce entre les ports indiens et le golfe Persique.",
+     "page": "p.109"
+    },
+    {
+     "text": "De Perse viennent les chevaux et les monnaies d’argent — et si les rajahs ne se passent guère des premiers, les blanches pièces commandent le négoce des épices.",
+     "page": "p.109"
+    }
+   ]
+  },
+  {
+   "key": "ch05_hormuz_basra_aleppo",
+   "name": "Persian Gulf route to the Levant: Hormuz-Basra-Aleppo",
+   "route_kind": "trade",
+   "waypoints": [
+    "hormuz",
+    "basra",
+    "aleppo",
+    "tripoli_syria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "basra",
+     "mode": "sea_coastal",
+     "note": "up the Persian Gulf"
+    },
+    {
+     "from": "basra",
+     "to": "aleppo",
+     "mode": "land",
+     "note": "caravans laden with pepper, cinnamon, cloves"
+    },
+    {
+     "from": "aleppo",
+     "to": "tripoli_syria",
+     "mode": "land",
+     "note": "to the Syrian ports (Beirut/Tripoli) - implied"
+    },
+    {
+     "from": "tripoli_syria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Venetian galleys and naves"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "cloves"
+    ],
+    "other": [
+     "silk"
+    ]
+   },
+   "carriers": [
+    "caravan merchants",
+    "Venetians"
+   ],
+   "vessels": [
+    "caravan",
+    "galley"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Caravans from Basra to Aleppo; high Levant prices attracted goods landed at Hormuz; revival from about 1514.",
+   "period_label": "c. 1514-mid 16th c.",
+   "period_start": 1514,
+   "period_end": 1560,
+   "summary": "Godinho argues that the Portuguese provoked the 'revenge of the Persian Gulf route over the Red Sea route': goods landed at Hormuz were drawn by high Levant prices, and caravans carried pepper, cinnamon and cloves from Basra to Aleppo despite the Turco-Persian wars. This explains why Syrian (Beirut) spice arrivals at Venice revived from about 1514, well before Alexandria's.",
+   "evidence": "explicit",
+   "pages": [
+    "p.103",
+    "p.109-110"
+   ],
+   "quotes": [
+    {
+     "text": "d’autres caravanes remontent de Bassorah à Alep chargées de poivre, cannelle, clou de girofle...",
+     "page": "p.109"
+    },
+    {
+     "text": "Ainsi les Portugais provoquèrent la revanche de la route du Golfe Persique, sur la route de la Mer Rouge",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch05_persian_silk_caravans",
+   "name": "Persian silk caravans to Syria",
+   "route_kind": "trade",
+   "waypoints": [
+    "persia",
+    "aleppo",
+    "beirut"
+   ],
+   "legs": [
+    {
+     "from": "persia",
+     "to": "aleppo",
+     "mode": "land",
+     "note": "silk caravans, disrupted by Turco-Persian wars"
+    },
+    {
+     "from": "aleppo",
+     "to": "beirut",
+     "mode": "land",
+     "note": "implied"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk"
+    ]
+   },
+   "carriers": [
+    "caravan merchants"
+   ],
+   "vessels": [
+    "caravan"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland caravans.",
+   "period_label": "1496-1531",
+   "period_start": 1496,
+   "period_end": 1531,
+   "summary": "Silk shipped by the Venetians from Beirut fell much less than spices, because it came from Persia by caravan; only the Turco-Persian wars, not the Portuguese, hampered its transport. The silk caravans circulated almost continuously despite the wars.",
+   "evidence": "explicit",
+   "pages": [
+    "p.103-104",
+    "p.109"
+   ],
+   "quotes": [
+    {
+     "text": "celle-ci est en effet amenée de Perse par les caravanes et ce sont les guerres turco-persanes, non pas la présence des Portugais dans l’Océan Indien, qui créent des embarras à son transport.",
+     "page": "p.103-104"
+    }
+   ]
+  },
+  {
+   "key": "ch05_aceh_aden_direct",
+   "name": "Sumatran pepper direct from Aceh to Aden",
+   "route_kind": "trade",
+   "waypoints": [
+    "aceh",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah",
+    "cairo"
+   ],
+   "legs": [
+    {
+     "from": "aceh",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "direct across the ocean without obligatory call"
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "destination Cairo and Damascus"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "gold (Ottoman funds at Aceh)"
+    ]
+   },
+   "carriers": [
+    "Malabar Muslim merchants",
+    "Ottoman Sultan's factor at Aceh"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct ocean crossing that the Portuguese could only control by holding one of its ends, which they never did; an Ottoman factor at Aceh held a million in gold for pepper purchases.",
+   "period_label": "c. 1520s-later 16th c.",
+   "period_start": 1520,
+   "period_end": 1600,
+   "summary": "Malabar Muslim merchants displaced by the Portuguese withdrew to Sumatra and diverted part of its pepper, previously sent only to China, Bengal and Gujarat, to Cairo and Damascus. Europeans and Turks came to prefer Sumatran pepper, and an Ottoman factor was established at Aceh. The direct Aceh-Aden voyage could not be controlled by the Portuguese, and with the Gulf route it restored Levant supplies by mid-century.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "Le voyage en droiture d’Achen à Aden, à travers l’immensité de l’océan, sans escale obligatoire en un point bien déterminé, ne peut être contrôlé qu’en tenant un des deux bouts; mais, précisément, les Portugais n’y réussirent jamais.",
+     "page": "p.110"
+    },
+    {
+     "text": "C’est à Achen, dans cette île-là, que sera établi au xvie siècle, le principal facteur du Sultan turc, ayant en caisse un million d’or pour les achats de la précieuse épice.",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch05_sumatra_china",
+   "name": "Sumatran pepper to China (earlier outlet)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sumatra",
+    "strait_of_malacca",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "sumatra",
+     "to": "strait_of_malacca",
+     "mode": "unknown",
+     "note": "carriers and route not described"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "china",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before the 1520s",
+   "period_start": 1400,
+   "period_end": 1520,
+   "summary": "Godinho states that until displaced Malabar Muslims diverted part of it westward, Sumatra's pepper had been sold exclusively in China, Bengal and Gujarat. This entry records the China outlet; the text gives no detail on carriers or route.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "Les marchands musulmans du Malabar, évincés par la victorieuse concurrence portugaise, se replièrent à Sumatra et ils détournèrent une partie de la production de l’île, qui, jusque là, s’écoulait exclusivement en Chine, au Bengale et au Goujrate, à destination du Caire et de Damas.",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch05_sumatra_bengal",
+   "name": "Sumatran pepper to Bengal (earlier outlet)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sumatra",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "sumatra",
+     "to": "bengal_satgaon",
+     "mode": "unknown",
+     "note": "carriers and route not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before the 1520s",
+   "period_start": 1400,
+   "period_end": 1520,
+   "summary": "Godinho states that until displaced Malabar Muslims diverted part of it westward, Sumatra's pepper had been sold exclusively in China, Bengal and Gujarat. This entry records the Bengal outlet; the text gives no detail on carriers or route.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "Les marchands musulmans du Malabar, évincés par la victorieuse concurrence portugaise, se replièrent à Sumatra et ils détournèrent une partie de la production de l’île, qui, jusque là, s’écoulait exclusivement en Chine, au Bengale et au Goujrate, à destination du Caire et de Damas.",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch05_sumatra_gujarat",
+   "name": "Sumatran pepper to Gujarat (earlier outlet)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sumatra",
+    "cape_comorin",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "sumatra",
+     "to": "cape_comorin",
+     "mode": "unknown",
+     "note": "carriers and route not described"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "gujarat",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before the 1520s",
+   "period_start": 1400,
+   "period_end": 1520,
+   "summary": "Godinho states that until displaced Malabar Muslims diverted part of it westward, Sumatra's pepper had been sold exclusively in China, Bengal and Gujarat. This entry records the Gujarat outlet; the text gives no detail on carriers or route.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110"
+   ],
+   "quotes": [
+    {
+     "text": "Les marchands musulmans du Malabar, évincés par la victorieuse concurrence portugaise, se replièrent à Sumatra et ils détournèrent une partie de la production de l’île, qui, jusque là, s’écoulait exclusivement en Chine, au Bengale et au Goujrate, à destination du Caire et de Damas.",
+     "page": "p.110"
+    }
+   ]
+  },
+  {
+   "key": "ch05_moluccas_melaka",
+   "name": "Malaysian islands' cloves, mace and nutmeg via Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "melaka",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "melaka",
+     "mode": "unknown",
+     "note": "not described; implied by the reference to the capture of Malacca"
+    },
+    {
+     "from": "melaka",
+     "to": "calicut",
+     "mode": "unknown",
+     "note": "onward route not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "mace",
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "to 1511 and after",
+   "period_start": 1490,
+   "period_end": 1530,
+   "summary": "Cloves, mace and nutmeg came from the 'islands of Malaysia', and Portuguese influence on their trade began only with the capture of Malacca in 1511, so their prices rose later than pepper's (peaking c. 1520 and staying at about triple their old level in 1527).",
+   "evidence": "implied",
+   "pages": [
+    "p.105"
+   ],
+   "quotes": [
+    {
+     "text": "le girofle, le macis et la noix muscade viennent des îles de Malaisie, et la prise de Malacca n’a eu lieu qu’en 1511.",
+     "page": "p.105"
+    }
+   ]
+  },
+  {
+   "key": "ch05_mediterranean_goods_to_india",
+   "name": "Mediterranean and Arabian goods to India (opium, horses, coral, saffron)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "jeddah",
+    "bab_el_mandeb",
+    "aden",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "jeddah",
+     "mode": "unknown",
+     "note": "route implied; not described"
+    },
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "saffron"
+    ],
+    "other": [
+     "Egyptian opium",
+     "Arabian horses",
+     "Mediterranean coral"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Interregional Indian Ocean exchange that the Cape route could not replace.",
+   "period_label": "16th century",
+   "period_start": 1500,
+   "period_end": 1600,
+   "summary": "The Cape route could never have replaced interregional Indian Ocean trade, because India could hardly do without Egyptian opium, Arabian horses, and Mediterranean coral and saffron. The waypoints are a geographic sketch of the westward-to-India flow implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.109"
+   ],
+   "quotes": [
+    {
+     "text": "Car l’Inde ne pouvait guère se passer de l’opium égyptien, des chevaux arabes, du corail et du safran méditerranéens.",
+     "page": "p.109"
+    }
+   ]
+  }
+ ]
+}

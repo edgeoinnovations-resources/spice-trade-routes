@@ -1,0 +1,2661 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 6,
+    "label": "Chapter 6",
+    "title": "Insects on Splinters",
+    "pdf_pages": [
+      121,
+      136
+    ],
+    "printed_pages": "89-104",
+    "summary": "Keay argues that in c.500-1000 the spice trade was realigned rather than interrupted: Byzantium replaced Rome as consumer, Persians and Arabs replaced Romano-Greeks and Ethiopians as suppliers, and the Gulf largely replaced the Red Sea. Gulf merchants extended their voyages via India and Sri Lanka to south-east Asia and China ('China ships' between Siraf, Oman, al-Ubullah, Basra and Canton), Abbasid Baghdad linked the Tigris to the sea-lanes, and by the 10th century a multinational network with transshipment ran from Basra, Siraf, Oman and Aden through Sind, Gujarat and Malabar to Palembang, Kalah, Sanf, Haiphong and Canton. The chapter dwells on ships and methods: Indian four-masters at Ajanta, Indonesian outriggers at Borobudur, sewn Indo-Arab hulls dependent on Indian teak and Maldivian coir, Po-sse ships, and Buzurg's tales. Ibn Khurdadhbih (844-8) supplies the first mention of the Spice Islands two weeks beyond Java and a full list of eastern exports, while Hadrami shippers spread to Malabar, east Africa, the Malay coast and Indonesia.",
+    "period_label": "c. 500-1000 CE (with references to 4th-c. pilgrims and 13th-14th-c. junks)",
+    "period_start": 400,
+    "period_end": 1350
+  },
+  "places": [
+    {
+      "key": "baghdad",
+      "name": "Baghdad",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "inland_city",
+      "lat": 33.31,
+      "lon": 44.36,
+      "coord_confidence": "exact",
+      "role": "Abbasid capital from 750s on the Tigris, 'a waterfront on the world' linked by river to the Gulf and China; teak imported in quantity supposedly built its palaces.",
+      "spices": [],
+      "pages": [
+        "p.93",
+        "p.103"
+      ],
+      "quote": {
+        "text": "‘A waterfront on the world’, was how Baghdad’s builder, Caliph al-Mansur, described his creation.",
+        "page": "p.93"
+      }
+    },
+    {
+      "key": "basra",
+      "name": "Basra",
+      "historical_names": [
+        "al-Basra"
+      ],
+      "modern_location": "Iraq",
+      "type": "port",
+      "lat": 30.51,
+      "lon": 47.81,
+      "coord_confidence": "exact",
+      "role": "Gulf port and place of call in the Arab-Far East trade; 'China ships' once came here.",
+      "spices": [],
+      "pages": [
+        "p.101",
+        "p.103"
+      ],
+      "quote": {
+        "text": "These ranged from Basra, Apologou, Siraf, Oman and Aden to the various ports of Sind, Gujerat and Malabar",
+        "page": "p.103"
+      }
+    },
+    {
+      "key": "al_ubullah",
+      "name": "al-Ubullah",
+      "historical_names": [
+        "Apologou"
+      ],
+      "modern_location": "Near Basra, Iraq",
+      "type": "port",
+      "lat": 30.47,
+      "lon": 47.88,
+      "coord_confidence": "approximate",
+      "role": "Port at the head of the Gulf with extensive shipyards despite lacking timber; 'China ships' once came here.",
+      "spices": [],
+      "pages": [
+        "p.101-103"
+      ],
+      "quote": {
+        "text": "Both al-Ubullah at the head of the Gulf (the Apologou of Roman times) and Siraf about half-way down on the Persian side had extensive shipyards",
+        "page": "p.102"
+      }
+    },
+    {
+      "key": "siraf",
+      "name": "Siraf",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "port",
+      "lat": 27.66,
+      "lon": 52.34,
+      "coord_confidence": "exact",
+      "role": "Persian-side Gulf port with shipyards; terminus for 'China ships'; its decline was partly blamed on the loss of a great fleet bound for Saymur.",
+      "spices": [],
+      "pages": [
+        "p.91",
+        "p.101-103"
+      ],
+      "quote": {
+        "text": "‘contributed to the decline of both Siraf and Saymur’",
+        "page": "p.91"
+      }
+    },
+    {
+      "key": "al_bahrayn",
+      "name": "al-Bahrayn",
+      "historical_names": [],
+      "modern_location": "Bahrain / eastern Arabian Gulf coast",
+      "type": "region",
+      "lat": 26.1,
+      "lon": 50.5,
+      "coord_confidence": "region",
+      "role": "Gulf coast where 'China ships' used to come in earlier days.",
+      "spices": [],
+      "pages": [
+        "p.101"
+      ],
+      "quote": {
+        "text": "the coast of Persia and al-Bahrayn and al-Ubullah and al-Basra",
+        "page": "p.101"
+      }
+    },
+    {
+      "key": "sohar",
+      "name": "Oman (Sohar as representative port)",
+      "historical_names": [
+        "land of Oman"
+      ],
+      "modern_location": "Oman",
+      "type": "port",
+      "lat": 24.36,
+      "lon": 56.75,
+      "coord_confidence": "exact",
+      "role": "Omani coast: 'China ships' once came there; destination of the Gujarati merchant's teak; a place of call in the 10th-c. network.",
+      "spices": [],
+      "pages": [
+        "p.93",
+        "p.101-103"
+      ],
+      "quote": {
+        "text": "‘China ships used to come to the land of Oman and Siraf",
+        "page": "p.101"
+      }
+    },
+    {
+      "key": "strait_of_hormuz",
+      "name": "Strait of Hormuz",
+      "historical_names": [],
+      "modern_location": "Between Iran and Oman",
+      "type": "strait",
+      "lat": 26.57,
+      "lon": 56.25,
+      "coord_confidence": "exact",
+      "role": "Mouth of the Gulf (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "historical_names": [],
+      "modern_location": "Between Yemen and Djibouti",
+      "type": "strait",
+      "lat": 12.6,
+      "lon": 43.35,
+      "coord_confidence": "exact",
+      "role": "Mouth of the Red Sea (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Strait of Malacca",
+      "historical_names": [],
+      "modern_location": "Between Sumatra and the Malay Peninsula",
+      "type": "strait",
+      "lat": 2.5,
+      "lon": 101.3,
+      "coord_confidence": "exact",
+      "role": "Passage between the Indian Ocean and the South China Sea (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cape_comorin",
+      "name": "Cape Comorin",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "cape",
+      "lat": 8.08,
+      "lon": 77.55,
+      "coord_confidence": "exact",
+      "role": "Southern tip of India (added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cape_guardafui",
+      "name": "Cape Guardafui",
+      "historical_names": [],
+      "modern_location": "Somalia",
+      "type": "strait",
+      "lat": 11.83,
+      "lon": 51.28,
+      "coord_confidence": "exact",
+      "role": "Horn of Africa (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aden",
+      "name": "Aden",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "port",
+      "lat": 12.79,
+      "lon": 45.03,
+      "coord_confidence": "exact",
+      "role": "South Arabian port whose merchants extended trading round the Indian Ocean; a place of call in the 10th-c. network.",
+      "spices": [],
+      "pages": [
+        "p.93",
+        "p.103"
+      ],
+      "quote": {
+        "text": "In Aden, Oman and the Hadramawt, merchants whose ancestors had profited so sensationally from the export of frankincense directed their business acumen to extending trading activities right round the Indian Ocean.",
+        "page": "p.93-94"
+      }
+    },
+    {
+      "key": "hadramawt",
+      "name": "Hadramawt",
+      "historical_names": [
+        "Hadramis"
+      ],
+      "modern_location": "Hadhramaut, Yemen",
+      "type": "region",
+      "lat": 15.5,
+      "lon": 48.5,
+      "coord_confidence": "region",
+      "role": "Home of the Hadrami shippers and financiers who spread to Malabar, east Africa, the Malay coast and Indonesia; source of frankincense.",
+      "spices": [
+        "frankincense",
+        "myrrh"
+      ],
+      "pages": [
+        "p.93-94",
+        "p.100"
+      ],
+      "quote": {
+        "text": "As shippers and financiers, the Hadramis were supposedly represented in the ports of the Malabar coast within a generation of the Prophet’s death",
+        "page": "p.94"
+      }
+    },
+    {
+      "key": "somali_coast",
+      "name": "Somali coast",
+      "historical_names": [],
+      "modern_location": "Northern Somalia",
+      "type": "region",
+      "lat": 10.8,
+      "lon": 46.0,
+      "coord_confidence": "region",
+      "role": "With south Arabia, still exporting frankincense, myrrh and lesser gum-resins north and east.",
+      "spices": [
+        "frankincense",
+        "myrrh"
+      ],
+      "pages": [
+        "p.100"
+      ],
+      "quote": {
+        "text": "And from south Arabia and the Somali coast, frankincense, myrrh and lesser gum-resins are still being exported",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "east_africa_coast",
+      "name": "East African ports",
+      "historical_names": [],
+      "modern_location": "Swahili coast (Kenya/Tanzania)",
+      "type": "region",
+      "lat": -4.0,
+      "lon": 39.7,
+      "coord_confidence": "region",
+      "role": "Source of gold, slaves, ivory and timber (not spices); Arab-owned ships sailed there regularly; Indian ships also reached it.",
+      "spices": [],
+      "pages": [
+        "p.90",
+        "p.95",
+        "p.100",
+        "p.102-103"
+      ],
+      "quote": {
+        "text": "the attractions of the east African ports are gold, slaves, ivory and timber, not spices.",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "mecca",
+      "name": "Mecca / Hijaz",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "inland_city",
+      "lat": 21.42,
+      "lon": 39.83,
+      "coord_confidence": "exact",
+      "role": "Hijazi families, like the Prophet's, were engaged in the overland incense trade.",
+      "spices": [],
+      "pages": [
+        "p.92"
+      ],
+      "quote": {
+        "text": "many Hijazi families, like that of the Prophet himself, were actively engaged in the overland incense trade.",
+        "page": "p.92"
+      }
+    },
+    {
+      "key": "levant",
+      "name": "Syria and the Levant",
+      "historical_names": [],
+      "modern_location": "Syria / Lebanon coast",
+      "type": "region",
+      "lat": 34.5,
+      "lon": 35.9,
+      "coord_confidence": "region",
+      "role": "Overrun by the Arabs, who reached the Mediterranean but at first shunned the sea.",
+      "spices": [],
+      "pages": [
+        "p.92"
+      ],
+      "quote": {
+        "text": "when Arab forces overran the Levant and reached the Mediterranean, the idea of taking on the Byzantine navy was unthinkable.",
+        "page": "p.92"
+      }
+    },
+    {
+      "key": "damascus",
+      "name": "Damascus",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 33.51,
+      "lon": 36.29,
+      "coord_confidence": "exact",
+      "role": "Umayyad capital, intended destination of a Sri Lankan king's consignment waylaid off Sind (c.708).",
+      "spices": [],
+      "pages": [
+        "p.90",
+        "p.93"
+      ],
+      "quote": {
+        "text": "Such a consignment from a king of Sri Lanka to the household of the Ummayad caliph in Damascus prompted the first Arab advance into India of c.708.",
+        "page": "p.90"
+      }
+    },
+    {
+      "key": "constantinople",
+      "name": "Byzantium (Constantinople)",
+      "historical_names": [],
+      "modern_location": "Istanbul, Turkey",
+      "type": "port",
+      "lat": 41.01,
+      "lon": 28.98,
+      "coord_confidence": "exact",
+      "role": "Capital of the Byzantine Empire, which succeeded Rome as the West's major consumer of spices; Sumatran camphor lent kudos to Byzantine boudoirs.",
+      "spices": [
+        "camphor"
+      ],
+      "pages": [
+        "p.89",
+        "p.96"
+      ],
+      "quote": {
+        "text": "As the West’s major consumer of spices, the Roman Empire was succeeded by the Byzantine",
+        "page": "p.89"
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Reached on occasion by Sassanid Persian land and sea hegemony (4th-7th c.); Mediterranean outlet (representative point) for gum-resins exported north.",
+      "spices": [],
+      "pages": [
+        "p.92",
+        "p.100"
+      ],
+      "quote": {
+        "text": "a land and sea hegemony in the fourth to seventh centuries which had on occasion reached from the Gulf to the Red Sea and Alexandria.",
+        "page": "p.92"
+      }
+    },
+    {
+      "key": "debal",
+      "name": "Debal",
+      "historical_names": [
+        "al-Daybol"
+      ],
+      "modern_location": "Banbhore, near Karachi, Pakistan",
+      "type": "port",
+      "lat": 24.75,
+      "lon": 67.52,
+      "coord_confidence": "approximate",
+      "role": "Sind port attacked by sea from Iraq c.708, the bridgehead for the Arab conquest of Sind.",
+      "spices": [],
+      "pages": [
+        "p.90"
+      ],
+      "quote": {
+        "text": "Landing-parties, then cumbersome siege engines, were sent to Debal (al-Daybol, near Karachi) by sea; and from this bridgehead the Arab conquest of Sind proceeded apace.",
+        "page": "p.90"
+      }
+    },
+    {
+      "key": "sind",
+      "name": "Sind",
+      "historical_names": [],
+      "modern_location": "Sindh, Pakistan",
+      "type": "region",
+      "lat": 24.8,
+      "lon": 67.6,
+      "coord_confidence": "region",
+      "role": "Coast off which pirates waylaid the Sri Lankan ship; its ports were places of call; estuarine siltation changed its ports.",
+      "spices": [],
+      "pages": [
+        "p.90",
+        "p.97",
+        "p.100",
+        "p.103"
+      ],
+      "quote": {
+        "text": "The Sri Lankan vessel had been waylaid by pirates off the coast of Sind",
+        "page": "p.90"
+      }
+    },
+    {
+      "key": "cambay",
+      "name": "Cambay",
+      "historical_names": [
+        "Gujerat ports"
+      ],
+      "modern_location": "Gujarat, India",
+      "type": "port",
+      "lat": 22.31,
+      "lon": 72.62,
+      "coord_confidence": "exact",
+      "role": "Gujarat port that replaced silted ancient ones like Barygaza, receiving spikenard, costus and bdellium from the north; Gujarat ports were starting points for Indian sailings.",
+      "spices": [
+        "spikenard",
+        "costus",
+        "bdellium"
+      ],
+      "pages": [
+        "p.95",
+        "p.100"
+      ],
+      "quote": {
+        "text": "To their replacements, like Saymur, Tana and Cambay, there still come from northern India, Afghanistan and the Himalayas the spikenard, costus and bdellium of old.",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "barygaza",
+      "name": "Barygaza (Bharuch)",
+      "historical_names": [
+        "Broach"
+      ],
+      "modern_location": "Gujarat, India",
+      "type": "port",
+      "lat": 21.7,
+      "lon": 72.98,
+      "coord_confidence": "exact",
+      "role": "Ancient Gujarat port fallen into disuse through siltation and piracy.",
+      "spices": [],
+      "pages": [
+        "p.100"
+      ],
+      "quote": {
+        "text": "ancient ports like Barygaza (Broach) falling into disuse",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "tana",
+      "name": "Tana (Thane)",
+      "historical_names": [
+        "Tana"
+      ],
+      "modern_location": "Thane, Maharashtra, India",
+      "type": "port",
+      "lat": 19.2,
+      "lon": 72.97,
+      "coord_confidence": "approximate",
+      "role": "West Indian port receiving northern aromatics.",
+      "spices": [],
+      "pages": [
+        "p.100"
+      ],
+      "quote": {
+        "text": "To their replacements, like Saymur, Tana and Cambay",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "saymur",
+      "name": "Saymur",
+      "historical_names": [
+        "Saymur"
+      ],
+      "modern_location": "Probably near Chaul, south of Mumbai, India",
+      "type": "port",
+      "lat": 18.55,
+      "lon": 72.93,
+      "coord_confidence": "approximate",
+      "role": "'Probably south of Bombay'; destination of Buzurg's ill-fated Siraf fleet; ten thousand Arabs eventually settled there; received northern aromatics.",
+      "spices": [],
+      "pages": [
+        "p.91",
+        "p.100",
+        "p.102-103"
+      ],
+      "quote": {
+        "text": "the substantial Perso-Arab presence in ports like Canton and Saymur (where ten thousand Arabs eventually settled, according to al-Masudi)",
+        "page": "p.103"
+      }
+    },
+    {
+      "key": "sindan",
+      "name": "Sindan",
+      "historical_names": [],
+      "modern_location": "Probably Sanjan, Gujarat, India",
+      "type": "port",
+      "lat": 20.2,
+      "lon": 72.75,
+      "coord_confidence": "approximate",
+      "role": "Gujarati port (or Saymur) from which a merchant sent teak to Oman in Buzurg's tale.",
+      "spices": [],
+      "pages": [
+        "p.102"
+      ],
+      "quote": {
+        "text": "A merchant in one of the Gujerati ports — either Sindan or Saymur; the Captain can’t remember which",
+        "page": "p.102"
+      }
+    },
+    {
+      "key": "ajanta",
+      "name": "Ajanta",
+      "historical_names": [],
+      "modern_location": "Ajanta Caves, Maharashtra, India",
+      "type": "inland_city",
+      "lat": 20.55,
+      "lon": 75.7,
+      "coord_confidence": "exact",
+      "role": "Cave site beside an inland trade route to the Gujarat ports; its 7th-c. fresco shows an Indian four-masted ocean-going ship.",
+      "spices": [],
+      "pages": [
+        "p.94-95"
+      ],
+      "quote": {
+        "text": "About 200 miles (320km) from the ports of Gujerat but beside one of the trade routes from the manufacturing centres inland, the caves of Ajanta in Maharashtra",
+        "page": "p.95"
+      }
+    },
+    {
+      "key": "north_india_himalayas",
+      "name": "Northern India, Afghanistan and the Himalayas",
+      "historical_names": [],
+      "modern_location": "North India / Afghanistan / Himalaya",
+      "type": "region",
+      "lat": 30.0,
+      "lon": 72.0,
+      "coord_confidence": "region",
+      "role": "Source of spikenard, costus and bdellium sent to the west-coast ports.",
+      "spices": [
+        "spikenard",
+        "costus",
+        "bdellium"
+      ],
+      "pages": [
+        "p.100"
+      ],
+      "quote": {
+        "text": "there still come from northern India, Afghanistan and the Himalayas the spikenard, costus and bdellium of old.",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "malabar",
+      "name": "Malabar Coast",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "production_region",
+      "lat": 10.8,
+      "lon": 76.1,
+      "coord_confidence": "exact",
+      "role": "Coast still shipping ginger and especially pepper in quantity; Hadramis represented in its ports within a generation of the Prophet; a junk port of call by the 13th c.",
+      "spices": [
+        "pepper",
+        "ginger"
+      ],
+      "pages": [
+        "p.94-95",
+        "p.100-101",
+        "p.103"
+      ],
+      "quote": {
+        "text": "Additionally ginger and especially pepper are still being shipped in quantity from the Malabar coast",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "quilon",
+      "name": "Quilon (Kollam)",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 8.89,
+      "lon": 76.59,
+      "coord_confidence": "exact",
+      "role": "Malabar pepper port that replaced the Roman-era Nelcynda.",
+      "spices": [
+        "pepper",
+        "ginger"
+      ],
+      "pages": [
+        "p.100"
+      ],
+      "quote": {
+        "text": "Quilon, for instance, has replaced the Nelcynda (Kottayam) of the Romans.",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "maldives",
+      "name": "Maldive Islands",
+      "historical_names": [],
+      "modern_location": "Maldives",
+      "type": "island",
+      "lat": 4.17,
+      "lon": 73.5,
+      "coord_confidence": "region",
+      "role": "Source of the coir cord used to sew ship timbers in Gulf shipyards.",
+      "spices": [],
+      "pages": [
+        "p.102"
+      ],
+      "quote": {
+        "text": "Even the coir cord used for sewing the timbers together had to be imported, often from the Maldive Islands.",
+        "page": "p.102"
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Sri Lanka (Taprobane/Ceylon)",
+      "historical_names": [
+        "Serendib"
+      ],
+      "modern_location": "Sri Lanka",
+      "type": "production_region",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "exact",
+      "role": "Destination of Gulf merchants before they extended to the Far East; source of 'the famous cinnamon'; an intermediate junk port by the 13th c.",
+      "spices": [
+        "cinnamon"
+      ],
+      "pages": [
+        "p.89-90",
+        "p.97",
+        "p.99",
+        "p.101"
+      ],
+      "quote": {
+        "text": "Captain Buzurg adds ‘the famous cinnamon of Sri Lanka’",
+        "page": "p.99"
+      }
+    },
+    {
+      "key": "barus",
+      "name": "Barus",
+      "historical_names": [
+        "Balus",
+        "isle of Balus"
+      ],
+      "modern_location": "North Sumatra",
+      "type": "port",
+      "lat": 2.01,
+      "lon": 98.4,
+      "coord_confidence": "exact",
+      "role": "West Sumatran port and long-time camphor outlet; its people slandered as cannibals.",
+      "spices": [
+        "camphor"
+      ],
+      "pages": [
+        "p.98"
+      ],
+      "quote": {
+        "text": "much camphor is exported from ‘the isle of Balus’, a barely disguised reference to Barus which, though not an island, is a port on the west coast of Sumatra and would long be a camphor outlet.",
+        "page": "p.98"
+      }
+    },
+    {
+      "key": "palembang",
+      "name": "Palembang (Srivijaya)",
+      "historical_names": [
+        "Srivijaya"
+      ],
+      "modern_location": "South Sumatra, Indonesia",
+      "type": "port",
+      "lat": -2.99,
+      "lon": 104.76,
+      "coord_confidence": "exact",
+      "role": "Base of Srivijayan sea-power, with flourishing Buddhist monasteries where Chinese pilgrims studied; a place of call in the 10th-c. network.",
+      "spices": [
+        "camphor"
+      ],
+      "pages": [
+        "p.90",
+        "p.96",
+        "p.103"
+      ],
+      "quote": {
+        "text": "Srivijayan sea-power based on Palembang in south-east Sumatra played a crucial role in reinforcing these Indian ideas.",
+        "page": "p.96"
+      }
+    },
+    {
+      "key": "kedah",
+      "name": "Kalah",
+      "historical_names": [
+        "Kalah"
+      ],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 5.85,
+      "lon": 100.36,
+      "coord_confidence": "exact",
+      "role": "Malay peninsula port of call in the 10th-c. Arab-Far East trade.",
+      "spices": [],
+      "pages": [
+        "p.103"
+      ],
+      "quote": {
+        "text": "Kalah (on the Malay peninsula)",
+        "page": "p.103"
+      }
+    },
+    {
+      "key": "malay_coast",
+      "name": "Malay coast / Malaya",
+      "historical_names": [],
+      "modern_location": "Malay Peninsula",
+      "type": "region",
+      "lat": 3.5,
+      "lon": 101.2,
+      "coord_confidence": "region",
+      "role": "Reached by Hadrami networks and by Indian ships; aloes-wood export area; junk ports by the 13th c.",
+      "spices": [
+        "aloes-wood"
+      ],
+      "pages": [
+        "p.94-95",
+        "p.99",
+        "p.101"
+      ],
+      "quote": {
+        "text": "would soon extend their networks to east Africa, the Malay coast and especially the Indonesian archipelago",
+        "page": "p.94"
+      }
+    },
+    {
+      "key": "indonesian_archipelago",
+      "name": "Indonesian archipelago",
+      "historical_names": [],
+      "modern_location": "Indonesia",
+      "type": "region",
+      "lat": -5.0,
+      "lon": 112.0,
+      "coord_confidence": "region",
+      "role": "Especially favoured by Hadrami networks; a destination of Indian sailings.",
+      "spices": [],
+      "pages": [
+        "p.94-95"
+      ],
+      "quote": {
+        "text": "especially the Indonesian archipelago",
+        "page": "p.94"
+      }
+    },
+    {
+      "key": "java",
+      "name": "Java",
+      "historical_names": [
+        "Djaba"
+      ],
+      "modern_location": "Java, Indonesia",
+      "type": "region",
+      "lat": -7.5,
+      "lon": 110.5,
+      "coord_confidence": "region",
+      "role": "Ibn Khurdadhbih's 'Djaba', producing coconuts, bananas and sugar-cane, whose king was Buddhist; Sailendra Java built Borobudur, whose reliefs show an outrigger ship.",
+      "spices": [],
+      "pages": [
+        "p.95-98"
+      ],
+      "quote": {
+        "text": "Beyond Balus lies the great island of ‘Djaba’ — which, in this case, is Java",
+        "page": "p.98"
+      }
+    },
+    {
+      "key": "salahit",
+      "name": "Salahit",
+      "historical_names": [
+        "Salahit",
+        "Salahat"
+      ],
+      "modern_location": "Probably a Javan port (possibly Timor)",
+      "type": "port",
+      "lat": -7.2,
+      "lon": 112.7,
+      "coord_confidence": "approximate",
+      "role": "Source of sandalwood, nard and cloves near Java - probably a Javan port receiving produce from further east; an Arabic 'ultima thule'.",
+      "spices": [
+        "sandalwood",
+        "nard",
+        "cloves"
+      ],
+      "pages": [
+        "p.98-99"
+      ],
+      "quote": {
+        "text": "‘Salahit’, which could have been the sandalwood-producing Timor but was probably just a Javan port to which such produce from further east was shipped",
+        "page": "p.99"
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [
+        "spice-producing islands"
+      ],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "First mentioned by Ibn Khurdadhbih (844-8) as 'spice-producing islands' two weeks' sail beyond Java; cloves, nutmeg and mace remained of elusive origin.",
+      "spices": [
+        "cloves",
+        "nutmeg",
+        "mace"
+      ],
+      "pages": [
+        "p.97-100"
+      ],
+      "quote": {
+        "text": "The first mention of the Spice Islands, or Moluccas, occurs within half a century of the Borobudur reliefs.",
+        "page": "p.97"
+      }
+    },
+    {
+      "key": "champa",
+      "name": "Sanf (Champa)",
+      "historical_names": [
+        "Sanf"
+      ],
+      "modern_location": "Vietnam",
+      "type": "region",
+      "lat": 15.88,
+      "lon": 108.33,
+      "coord_confidence": "region",
+      "role": "Vietnam coast port of call; aloes-wood export area.",
+      "spices": [
+        "aloes-wood"
+      ],
+      "pages": [
+        "p.99",
+        "p.103"
+      ],
+      "quote": {
+        "text": "Sanf (on the Vietnam coast)",
+        "page": "p.103"
+      }
+    },
+    {
+      "key": "haiphong",
+      "name": "Haiphong (Tonking)",
+      "historical_names": [
+        "Tonking"
+      ],
+      "modern_location": "Haiphong, Vietnam",
+      "type": "port",
+      "lat": 20.86,
+      "lon": 106.68,
+      "coord_confidence": "approximate",
+      "role": "North Vietnamese port of call; Tonking exported aloes-wood.",
+      "spices": [
+        "aloes-wood"
+      ],
+      "pages": [
+        "p.99",
+        "p.103"
+      ],
+      "quote": {
+        "text": "Tonking (north Vietnam, then under Chinese rule)",
+        "page": "p.99"
+      }
+    },
+    {
+      "key": "hainan",
+      "name": "Hainan",
+      "historical_names": [],
+      "modern_location": "Hainan, China",
+      "type": "island",
+      "lat": 19.2,
+      "lon": 109.7,
+      "coord_confidence": "region",
+      "role": "Site of 'a very large village of Po-sse' in 748.",
+      "spices": [],
+      "pages": [
+        "p.100"
+      ],
+      "quote": {
+        "text": "‘a very large village of Po-sse’ on the island of Hainan in 748",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "Canton (Guangzhou)",
+      "historical_names": [
+        "Kwang-chou",
+        "Canton"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "exact",
+      "role": "Chinese terminus with a large foreign mercantile community; sacked by Ta-shih and Po-sse (758) and by rebels (878).",
+      "spices": [],
+      "pages": [
+        "p.100-101",
+        "p.103"
+      ],
+      "quote": {
+        "text": "that there was a foreign mercantile community on Chinese soil in which Perso-Arabs were prominent and numerous seems beyond dispute.",
+        "page": "p.101"
+      }
+    },
+    {
+      "key": "china",
+      "name": "China",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "region",
+      "lat": 23.0,
+      "lon": 113.0,
+      "coord_confidence": "region",
+      "role": "Exporter of silk, musk, aloes-wood, porcelain, cinnamon and galanga; home of Buddhist pilgrims who sailed to India.",
+      "spices": [
+        "musk",
+        "aloes-wood",
+        "cinnamon",
+        "galanga"
+      ],
+      "pages": [
+        "p.90",
+        "p.99"
+      ],
+      "quote": {
+        "text": "from China comes white silk, coloured silk, damask silk, musk, aloes-wood, saddles, sables, porcelain, silbanj, cinnamon and galanga",
+        "page": "p.99"
+      }
+    },
+    {
+      "key": "india_holy_land",
+      "name": "India (Buddhist 'holy land')",
+      "historical_names": [],
+      "modern_location": "Ganges plain, India",
+      "type": "region",
+      "lat": 24.7,
+      "lon": 85.0,
+      "coord_confidence": "region",
+      "role": "Destination of Chinese Buddhist pilgrims travelling by sea.",
+      "spices": [],
+      "pages": [
+        "p.90"
+      ],
+      "quote": {
+        "text": "many a Chinese pilgrim’s progress to the Indian ‘holy land’ was by sea",
+        "page": "p.90"
+      }
+    },
+    {
+      "key": "kirman",
+      "name": "Kirman",
+      "historical_names": [],
+      "modern_location": "Kerman, Iran",
+      "type": "inland_city",
+      "lat": 30.28,
+      "lon": 57.08,
+      "coord_confidence": "approximate",
+      "role": "Home of Buzurg's Captain Abhara.",
+      "spices": [],
+      "pages": [
+        "p.104"
+      ],
+      "quote": {
+        "text": "Captain Abhara was a native of Kirman [in Persia]",
+        "page": "p.104"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch06_gulf_china_direct",
+      "name": "Direct Gulf-China sailings ('China ships')",
+      "route_kind": "trade",
+      "waypoints": [
+        "basra",
+        "al_ubullah",
+        "siraf",
+        "strait_of_hormuz",
+        "sohar",
+        "sri_lanka",
+        "strait_of_malacca",
+        "guangzhou"
+      ],
+      "legs": [
+        {
+          "from": "basra",
+          "to": "al_ubullah",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "al_ubullah",
+          "to": "siraf",
+          "mode": "sea_coastal",
+          "note": "down the Gulf"
+        },
+        {
+          "from": "siraf",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "sohar",
+          "mode": "sea_coastal",
+          "note": "Oman"
+        },
+        {
+          "from": "sohar",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": "Arabian Sea to India/Sri Lanka"
+        },
+        {
+          "from": "sri_lanka",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "Bay of Bengal"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "guangzhou",
+          "mode": "sea_open",
+          "note": "South China Sea"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "aloes-wood",
+          "camphor",
+          "cloves",
+          "nutmeg",
+          "cinnamon",
+          "galanga",
+          "musk",
+          "cardamom",
+          "cubeb"
+        ],
+        "other": [
+          "silk",
+          "porcelain"
+        ]
+      },
+      "carriers": [
+        "Persians (Po-sse)",
+        "Arabs (Ta-shih)",
+        "Chinese merchants (probably)"
+      ],
+      "vessels": [
+        "'China ships'",
+        "'Po-sse ships'"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Through voyages in the merchants' own ships without transshipment at intermediate ports (briefly); 'regular' sailings by the mid-9th c.",
+      "period_label": "c. 500-950 CE",
+      "period_start": 500,
+      "period_end": 950,
+      "summary": "Between 500 and 1000 merchants sailing from the Gulf to India or Sri Lanka extended their voyages to south-east Asia and China, and Chinese merchants probably reciprocated, each briefly in their own ships: the first direct spice shipments between the Far East and Arabia. Al-Masudi says 'China ships' once sailed between Oman, Siraf, al-Bahrayn, al-Ubullah, Basra and China; by the mid-9th c. 'regular' sailings linked Iraq with India and China, and Po-sse were settled on Hainan (748) and joined Arabs in sacking Canton (758). Keay cautions that a 'China ship' was not necessarily Chinese.",
+      "evidence": "explicit",
+      "pages": [
+        "p.89-90",
+        "p.100-101"
+      ],
+      "quotes": [
+        {
+          "text": "Between 500 and 1000 AD merchants sailing from the Gulf to India or Sri Lanka first extended their journeys to south-east Asia and China; Chinese merchants probably reciprocated; and each briefly appears to have done so in their own ships",
+          "page": "p.89"
+        },
+        {
+          "text": "‘China ships used to come to the land of Oman and Siraf and the coast of Persia and al-Bahrayn and al-Ubullah and al-Basra, and conversely ships used to go from these places to China.’",
+          "page": "p.101"
+        },
+        {
+          "text": "A century later ‘regular’ sailings are reported, with ‘a great exchange of merchants’ taking place, between Iraq and both India and China.",
+          "page": "p.100"
+        }
+      ]
+    },
+    {
+      "key": "ch06_tigris_baghdad_gulf",
+      "name": "Tigris link from Baghdad to the Gulf",
+      "route_kind": "trade",
+      "waypoints": [
+        "baghdad",
+        "basra"
+      ],
+      "legs": [
+        {
+          "from": "baghdad",
+          "to": "basra",
+          "mode": "river",
+          "note": "Tigris"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "teak (imported for Baghdad's palaces)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "River carriage linking the Abbasid capital to the sea-lanes.",
+      "period_label": "from 762 CE",
+      "period_start": 762,
+      "period_end": 1000,
+      "summary": "Moving the caliphate from landlocked Damascus to Baghdad on the Tigris turned Islam maritime; al-Mansur declared that 'everything on the sea' could reach the city by river. The Abbasid realm used sea-lanes as arteries without state direction or monopoly.",
+      "evidence": "explicit",
+      "pages": [
+        "p.93",
+        "p.103"
+      ],
+      "quotes": [
+        {
+          "text": "‘This is the Tigris; there is no obstacle between us and China; everything on the sea can come to us by [the river],’ the caliph knowingly declared.",
+          "page": "p.93"
+        },
+        {
+          "text": "There was no Arab empire of the Indian Ocean and no enforced monopoly in respect of any particular commodities or the ships that might carry them.",
+          "page": "p.93"
+        }
+      ]
+    },
+    {
+      "key": "ch06_tenth_c_transshipment_network",
+      "name": "10th-century Arab world-Far East network with transshipment",
+      "route_kind": "trade",
+      "waypoints": [
+        "basra",
+        "siraf",
+        "strait_of_hormuz",
+        "sohar",
+        "debal",
+        "cambay",
+        "saymur",
+        "quilon",
+        "cape_comorin",
+        "kedah",
+        "strait_of_malacca",
+        "palembang",
+        "champa",
+        "haiphong",
+        "guangzhou"
+      ],
+      "legs": [
+        {
+          "from": "basra",
+          "to": "siraf",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "siraf",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "sohar",
+          "mode": "sea_coastal",
+          "note": "Oman"
+        },
+        {
+          "from": "sohar",
+          "to": "debal",
+          "mode": "sea_coastal",
+          "note": "Sind ports"
+        },
+        {
+          "from": "debal",
+          "to": "cambay",
+          "mode": "sea_coastal",
+          "note": "Gujarat"
+        },
+        {
+          "from": "cambay",
+          "to": "saymur",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "saymur",
+          "to": "quilon",
+          "mode": "sea_coastal",
+          "note": "Malabar"
+        },
+        {
+          "from": "quilon",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "kedah",
+          "mode": "sea_open",
+          "note": "across the Bay of Bengal to Kalah"
+        },
+        {
+          "from": "kedah",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "palembang",
+          "mode": "sea_coastal",
+          "note": "Palembang (Sumatra)"
+        },
+        {
+          "from": "palembang",
+          "to": "champa",
+          "mode": "sea_open",
+          "note": "South China Sea to Sanf"
+        },
+        {
+          "from": "champa",
+          "to": "haiphong",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "haiphong",
+          "to": "guangzhou",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger",
+          "camphor",
+          "cloves",
+          "nutmeg",
+          "mace",
+          "aloes-wood",
+          "sandalwood",
+          "cinnamon",
+          "cardamom",
+          "cubeb",
+          "musk",
+          "galanga"
+        ],
+        "other": [
+          "silk",
+          "porcelain",
+          "textiles"
+        ]
+      },
+      "carriers": [
+        "shippers and merchants of many nations",
+        "Perso-Arabs",
+        "Indians",
+        "Chinese (occasionally, from the 10th-11th c.)"
+      ],
+      "vessels": [
+        "Indo-Arab sewn ships",
+        "Indian ships",
+        "Chinese junks"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cargoes usually transshipped at intermediate ports; merchants of many nations represented at each place of call; Arab merchants could take connecting passage on Chinese or Indian ships.",
+      "period_label": "10th c. CE",
+      "period_start": 900,
+      "period_end": 1000,
+      "summary": "By the tenth century a trade in spices, silk, porcelain and textiles between the Far East and the Arab world was well established, with places of call from Basra, Apologou, Siraf, Oman and Aden through Sind, Gujarat and Malabar to Palembang, Kalah, Sanf, Haiphong and Canton. Transshipment at these ports was the usual practice (al-Masudi says so for the mid-10th c.), though Arab ships probably ventured to south-east Asia and occasionally China, Indian ships reached Arabia, Africa and China, and Chinese ships began appearing in the Arabian Sea.",
+      "evidence": "explicit",
+      "pages": [
+        "p.99-103"
+      ],
+      "quotes": [
+        {
+          "text": "These ranged from Basra, Apologou, Siraf, Oman and Aden to the various ports of Sind, Gujerat and Malabar, and on the other side of the Bay of Bengal, to Palembang, Kalah (on the Malay peninsula), Sanf (on the Vietnam coast), Haiphong and Canton.",
+          "page": "p.103"
+        },
+        {
+          "text": "Cargoes could be transshipped at any of these ports and this was the usual practice.",
+          "page": "p.103"
+        },
+        {
+          "text": "Indian vessels certainly reached Arabia, Africa and China. And in the early tenth century, but more so from the eleventh century onwards, Chinese vessels began to put in occasional appearances in the Arabian Sea.",
+          "page": "p.103"
+        }
+      ]
+    },
+    {
+      "key": "ch06_chinese_junks_intermediate_ports",
+      "name": "Chinese junk fleets to intermediate ports (Marco Polo/Ibn Battuta era)",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "strait_of_malacca",
+        "malay_coast",
+        "palembang",
+        "sri_lanka",
+        "malabar"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "malay_coast",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "malay_coast",
+          "to": "palembang",
+          "mode": "sea_coastal",
+          "note": "Sumatra"
+        },
+        {
+          "from": "palembang",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "sri_lanka",
+          "to": "malabar",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junks"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Exchange of Far Eastern and Western goods at intermediate ports; Arab merchants bound for China took connecting passage on Chinese or Indian ships.",
+      "period_label": "13th-14th c. CE",
+      "period_start": 1250,
+      "period_end": 1350,
+      "summary": "By the time of Marco Polo and Ibn Battuta large Chinese junk fleets frequented the ports of the Malay peninsula, Sumatra, Sri Lanka and Malabar, where Chinese and Far Eastern merchandise was exchanged for that of Arabia and the West, so neither Arab ships nor Chinese ships needed to cross the whole ocean.",
+      "evidence": "explicit",
+      "pages": [
+        "p.101"
+      ],
+      "quotes": [
+        {
+          "text": "By then large fleets of Chinese junks were frequenting the ports of the Malay peninsula, Sumatra, Sri Lanka and the Malabar coast.",
+          "page": "p.101"
+        },
+        {
+          "text": "Merchandise from China and the Far East was exchanged for that of Arabia and the West at these intermediate ports; there was therefore no need for Arab ships to enter the China Sea or for Chinese ships to cross the Arabian Sea.",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_byzantine_gulf_corridor",
+      "name": "Gulf corridor supplying Byzantium (Persian and Arab suppliers)",
+      "route_kind": "trade",
+      "waypoints": [
+        "barus",
+        "sri_lanka",
+        "strait_of_hormuz",
+        "basra",
+        "constantinople"
+      ],
+      "legs": [
+        {
+          "from": "barus",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "sri_lanka",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "basra",
+          "mode": "sea_coastal",
+          "note": "up the Gulf"
+        },
+        {
+          "from": "basra",
+          "to": "constantinople",
+          "mode": "land",
+          "note": "onward to Byzantium; overland stages not described"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "camphor",
+          "pepper",
+          "cinnamon"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Persians",
+        "Arabs"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Supply via Persian and Arab intermediaries rather than Romano-Greek shippers.",
+      "period_label": "c. 500-750 CE",
+      "period_start": 500,
+      "period_end": 750,
+      "summary": "After Rome, the Byzantine Empire became the West's main spice consumer; Persians and Arabs replaced Romano-Greeks and Ethiopians as suppliers and the Gulf largely replaced the Red Sea as the main corridor. Sassanid hegemony at times reached from the Gulf to the Red Sea and Alexandria. Sumatran camphor reached Byzantine boudoirs. Waypoints beyond the Gulf are schematic.",
+      "evidence": "implied",
+      "pages": [
+        "p.89",
+        "p.92",
+        "p.96"
+      ],
+      "quotes": [
+        {
+          "text": "As the West’s major consumer of spices, the Roman Empire was succeeded by the Byzantine; as its immediate suppliers, Romano-Greeks and Ethiopians gave way to Persians and Arabs; and as the main corridor of supply the Gulf for a while largely replaced the Red Sea.",
+          "page": "p.89"
+        },
+        {
+          "text": "The kudos that a whiff of cool Sumatran camphor lent to a Byzantine boudoir was replicated in Sumatra by a glint of gold thread in the hem of an Indian-woven sarong at the court of Srivijaya.",
+          "page": "p.96"
+        }
+      ]
+    },
+    {
+      "key": "ch06_sri_lanka_gift_to_damascus",
+      "name": "Sri Lankan king's consignment to the Umayyad caliph (c.708)",
+      "route_kind": "tribute",
+      "waypoints": [
+        "sri_lanka",
+        "debal",
+        "strait_of_hormuz",
+        "basra",
+        "damascus"
+      ],
+      "legs": [
+        {
+          "from": "sri_lanka",
+          "to": "debal",
+          "mode": "sea_coastal",
+          "note": "waylaid by pirates off the Sind coast"
+        },
+        {
+          "from": "debal",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": "intended onward route (not completed)"
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "basra",
+          "mode": "sea_coastal",
+          "note": "intended"
+        },
+        {
+          "from": "basra",
+          "to": "damascus",
+          "mode": "land",
+          "note": "intended"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "juvenile girls",
+          "performance artists (human cargo)"
+        ]
+      },
+      "carriers": [
+        "Sri Lankan ship"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal gift consignment.",
+      "period_label": "c. 708 CE",
+      "period_start": 705,
+      "period_end": 710,
+      "summary": "A Sri Lankan king's consignment of girls and performers for the Umayyad caliph in Damascus was seized by pirates off Sind, prompting the first Arab advance into India. The book does not give the intended route beyond Sind; later legs are schematic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.90"
+      ],
+      "quotes": [
+        {
+          "text": "Such a consignment from a king of Sri Lanka to the household of the Ummayad caliph in Damascus prompted the first Arab advance into India of c.708. The Sri Lankan vessel had been waylaid by pirates off the coast of Sind",
+          "page": "p.90"
+        }
+      ]
+    },
+    {
+      "key": "ch06_arab_expedition_debal",
+      "name": "Arab seaborne expedition from Iraq to Debal (c.708-11)",
+      "route_kind": "military",
+      "waypoints": [
+        "basra",
+        "strait_of_hormuz",
+        "debal"
+      ],
+      "legs": [
+        {
+          "from": "basra",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "debal",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "landing-parties",
+          "siege engines"
+        ]
+      },
+      "carriers": [
+        "Arab forces sent by al-Hajjaj"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Seaborne military expedition.",
+      "period_label": "c. 708-711 CE",
+      "period_start": 708,
+      "period_end": 711,
+      "summary": "Al-Hajjaj, the caliph's deputy in Iraq, sent landing-parties and siege engines to Debal by sea; from this bridgehead the Arabs conquered Sind.",
+      "evidence": "explicit",
+      "pages": [
+        "p.90"
+      ],
+      "quotes": [
+        {
+          "text": "Landing-parties, then cumbersome siege engines, were sent to Debal (al-Daybol, near Karachi) by sea; and from this bridgehead the Arab conquest of Sind proceeded apace.",
+          "page": "p.90"
+        }
+      ]
+    },
+    {
+      "key": "ch06_siraf_saymur_fleet",
+      "name": "Buzurg's great fleet from Siraf to Saymur",
+      "route_kind": "voyage",
+      "waypoints": [
+        "siraf",
+        "strait_of_hormuz",
+        "saymur"
+      ],
+      "legs": [
+        {
+          "from": "siraf",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "saymur",
+          "mode": "sea_open",
+          "note": "Arabian Sea crossing"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "cargo of 'inestimable wealth' in sacks and bales"
+        ]
+      },
+      "carriers": [
+        "Perso-Arab merchants and ship-masters"
+      ],
+      "vessels": [
+        "three very large ships carrying 1,200 men"
+      ],
+      "seasonality": "",
+      "duration": "'an unusually speedy voyage'",
+      "method": "Fleet of large undecked ships carrying merchants and cargo; a lifeboat/tender carried.",
+      "period_label": "c. 10th c. CE",
+      "period_start": 900,
+      "period_end": 950,
+      "summary": "Captain Buzurg tells of three huge ships with 1,200 men sailing from Siraf to Saymur that foundered in a storm within sight of their goal because the rain-soaked cargo could not be jettisoned. Keay sees it as an 'entrepot on the move' and notes the loss contributed to the decline of Siraf and Saymur; the largest Arab vessels held 400 men.",
+      "evidence": "explicit",
+      "pages": [
+        "p.91"
+      ],
+      "quotes": [
+        {
+          "text": "Saymur (probably south of Bombay) was spared this make-over when the fleet, nearing the end of an unusually speedy voyage from Siraf (on the Persian side of the Gulf), was caught in a torrential storm.",
+          "page": "p.91"
+        },
+        {
+          "text": "the largest Arab vessels could each accommodate four hundred men (including crew) and at least five hundred manns of merchandise.",
+          "page": "p.91"
+        }
+      ]
+    },
+    {
+      "key": "ch06_buddhist_pilgrims_by_sea",
+      "name": "Chinese Buddhist pilgrims by sea via Sumatra to India",
+      "route_kind": "voyage",
+      "waypoints": [
+        "china",
+        "palembang",
+        "strait_of_malacca",
+        "india_holy_land"
+      ],
+      "legs": [
+        {
+          "from": "china",
+          "to": "palembang",
+          "mode": "sea_open",
+          "note": "South China Sea"
+        },
+        {
+          "from": "palembang",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "india_holy_land",
+          "mode": "unknown",
+          "note": "onward by sea to India"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Chinese Buddhist monks (Fa-Hsien, I-Ching)"
+      ],
+      "vessels": [
+        "merchant ships"
+      ],
+      "seasonality": "",
+      "duration": "Study stops in Sumatra sometimes lasted years",
+      "method": "Passengers on trading vessels.",
+      "period_label": "4th-9th c. CE",
+      "period_start": 400,
+      "period_end": 900,
+      "summary": "From Fa-Hsien (early 5th c.) to I-Ching (late 8th c. in Keay's text), Buddhist monks shuttled between China and India, many by sea rather than over the Himalayas or Silk Road, often studying for years in Sumatra's monasteries. Their passage shows ships growing large enough to carry passengers.",
+      "evidence": "explicit",
+      "pages": [
+        "p.90"
+      ],
+      "quotes": [
+        {
+          "text": "in the fourth to ninth centuries many a Chinese pilgrim’s progress to the Indian ‘holy land’ was by sea.",
+          "page": "p.90"
+        },
+        {
+          "text": "it afforded the consolation of study sessions, sometimes lasting years, in the then flourishing Buddhist monasteries of Sumatra.",
+          "page": "p.90"
+        }
+      ]
+    },
+    {
+      "key": "ch06_iching_voyage",
+      "name": "I-Ching's voyage from China to Sumatra (671) on a Po-sse ship",
+      "route_kind": "voyage",
+      "waypoints": [
+        "china",
+        "palembang"
+      ],
+      "legs": [
+        {
+          "from": "china",
+          "to": "palembang",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Po-sse (Persians, or possibly a Malay/Indonesian people)"
+      ],
+      "vessels": [
+        "Po-sse ship with paired yards and 'five-tiered sails' (junk-like rig)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Passage on a merchant ship.",
+      "period_label": "671 CE",
+      "period_start": 671,
+      "period_end": 671,
+      "summary": "I-Ching sailed from China to Sumatra on a ship of the Po-sse with yards 'a hundred cubits long suspended in pairs' and 'five-tiered sails'; Keay reads the rig as junk-like and suggests it may have been a junk engaged in the 'Po-sse' trade.",
+      "evidence": "explicit",
+      "pages": [
+        "p.94",
+        "p.101"
+      ],
+      "quotes": [
+        {
+          "text": "describes the vessel on which he sailed from China to Sumatra as having yards ‘a hundred cubits long suspended from above in pairs’ and carrying ‘five-tiered sails’. He identifies the ship as a vessel of the Po-sse",
+          "page": "p.94"
+        },
+        {
+          "text": "the vessel on which I-Ching had sailed to Sumatra in 671 could well have been a junk engaged in the ‘Po-sse’ trade",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_indian_fleet_east_africa",
+      "name": "Indian ships from Gujarat and Malabar to east Africa",
+      "route_kind": "trade",
+      "waypoints": [
+        "cambay",
+        "east_africa_coast"
+      ],
+      "legs": [
+        {
+          "from": "cambay",
+          "to": "east_africa_coast",
+          "mode": "sea_open",
+          "note": "from the Gujarat and Malabar coasts"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (Ajanta captain's pots possibly spices or ginger)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Indians"
+      ],
+      "vessels": [
+        "four-masted ship with tall rectangular sails, spinnaker, steering oar and painted eye (Ajanta fresco)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regular sailings (inferred).",
+      "period_label": "7th c. CE",
+      "period_start": 600,
+      "period_end": 700,
+      "summary": "The Ajanta fresco of a four-masted Indian ship makes regular 7th-century sailings from Gujarat and Malabar to east Africa 'scarcely to be doubted'.",
+      "evidence": "implied",
+      "pages": [
+        "p.94-95"
+      ],
+      "quotes": [
+        {
+          "text": "If this stylish vessel was typical of India’s ocean-going fleet in the seventh century, the plausibility of regular sailings from the Gujerat and Malabar coasts to those of east Africa and Indonesia/Malaya can scarcely be doubted.",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch06_indian_fleet_southeast_asia",
+      "name": "Indian ships from Gujarat and Malabar to Indonesia/Malaya",
+      "route_kind": "trade",
+      "waypoints": [
+        "cambay",
+        "malabar",
+        "cape_comorin",
+        "strait_of_malacca",
+        "malay_coast",
+        "indonesian_archipelago"
+      ],
+      "legs": [
+        {
+          "from": "cambay",
+          "to": "malabar",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "malabar",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "Bay of Bengal"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "malay_coast",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "malay_coast",
+          "to": "indonesian_archipelago",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Indian textiles (gold-threaded sarongs prized at Srivijaya)"
+        ]
+      },
+      "carriers": [
+        "Indians"
+      ],
+      "vessels": [
+        "four-masted ship (Ajanta fresco)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regular sailings (inferred); trade, not conquest, spread Indian ideologies.",
+      "period_label": "7th-8th c. CE",
+      "period_start": 600,
+      "period_end": 800,
+      "summary": "Keay infers regular Indian sailings to Indonesia/Malaya from the Ajanta ship; Indian culture spread to south-east Asia through trade, and Indian-woven cloth was prized at the Srivijayan court.",
+      "evidence": "implied",
+      "pages": [
+        "p.95-96"
+      ],
+      "quotes": [
+        {
+          "text": "the plausibility of regular sailings from the Gujerat and Malabar coasts to those of east Africa and Indonesia/Malaya can scarcely be doubted.",
+          "page": "p.95"
+        },
+        {
+          "text": "Trade rather than conquest seems to have provided the external dynamic, imitation rather than enforcement the internal incentive.",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch06_ajanta_inland_route",
+      "name": "Inland trade route past Ajanta to the Gujarat ports",
+      "route_kind": "trade",
+      "waypoints": [
+        "ajanta",
+        "cambay"
+      ],
+      "legs": [
+        {
+          "from": "ajanta",
+          "to": "cambay",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "manufactures"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland road from inland manufacturing centres to the ports.",
+      "period_label": "7th c. CE",
+      "period_start": 600,
+      "period_end": 700,
+      "summary": "Ajanta lies about 200 miles from the Gujarat ports beside one of the trade routes from the inland manufacturing centres.",
+      "evidence": "implied",
+      "pages": [
+        "p.95"
+      ],
+      "quotes": [
+        {
+          "text": "About 200 miles (320km) from the ports of Gujerat but beside one of the trade routes from the manufacturing centres inland, the caves of Ajanta in Maharashtra",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch06_spice_islands_to_java",
+      "name": "Spice Islands to Salahit (Java) by Indonesian ships",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "salahit",
+        "java"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "salahit",
+          "mode": "sea_open",
+          "note": "'two weeks sailing'"
+        },
+        {
+          "from": "salahit",
+          "to": "java",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "nutmeg",
+          "mace",
+          "sandalwood",
+          "nard"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Indonesians"
+      ],
+      "vessels": [
+        "outrigger ships of lashed and sewn timber (Borobudur relief)"
+      ],
+      "seasonality": "",
+      "duration": "two weeks' sailing from Salahit to the spice-producing islands",
+      "method": "Produce from further east shipped to a Javan port (Salahit).",
+      "period_label": "9th c. CE",
+      "period_start": 800,
+      "period_end": 900,
+      "summary": "Ibn Khurdadhbih (844-8) places sandalwood, nard and cloves at Salahit near Java, probably a Javan port receiving produce from further east, and 'spice-producing islands' two weeks' sail beyond - the first mention of the Moluccas. Keay suggests the Borobudur outrigger ships, stitched with coconut fibre, were the vessels still plying the archipelago with cloves, nutmeg, mace and sandalwood.",
+      "evidence": "explicit",
+      "pages": [
+        "p.96-99"
+      ],
+      "quotes": [
+        {
+          "text": "‘The products of this island are coconuts, bananas and sugar-cane; those of Salahit sandalwood, Indian nard and cloves...and two weeks sailing from these islands brings you to the spice-producing islands.’",
+          "page": "p.98"
+        },
+        {
+          "text": "just such vessels were still plying the archipelago laden with cloves, nutmeg, mace and sandalwood when the rest of the world finally woke up to the importance of this easternmost extremity of the spice route.",
+          "page": "p.97"
+        }
+      ]
+    },
+    {
+      "key": "ch06_hadrami_network",
+      "name": "Hadrami trading network to Malabar, the Malay coast and Indonesia",
+      "route_kind": "trade",
+      "waypoints": [
+        "hadramawt",
+        "aden",
+        "malabar",
+        "cape_comorin",
+        "strait_of_malacca",
+        "malay_coast",
+        "indonesian_archipelago"
+      ],
+      "legs": [
+        {
+          "from": "hadramawt",
+          "to": "aden",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "aden",
+          "to": "malabar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "malabar",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "malay_coast",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "malay_coast",
+          "to": "indonesian_archipelago",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "eastern spices",
+          "frankincense",
+          "myrrh"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Hadramis and other south Arabians (shippers and financiers)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diaspora networks of shippers and financiers; profits also from the haj pilgrim trade.",
+      "period_label": "7th-10th c. CE",
+      "period_start": 660,
+      "period_end": 1000,
+      "summary": "South Arabian merchants of Aden, Oman and the Hadramawt redirected their acumen from frankincense to trade round the Indian Ocean; Hadramis were in Malabar ports within a generation of the Prophet and spread to east Africa, the Malay coast and especially Indonesia. Profits from eastern spices and the haj built Yemen's cities.",
+      "evidence": "explicit",
+      "pages": [
+        "p.93-94"
+      ],
+      "quotes": [
+        {
+          "text": "As shippers and financiers, the Hadramis were supposedly represented in the ports of the Malabar coast within a generation of the Prophet’s death, and would soon extend their networks to east Africa, the Malay coast and especially the Indonesian archipelago.",
+          "page": "p.94"
+        },
+        {
+          "text": "It was from the proceeds of this commerce, in eastern spices as much as home-grown gum-resins, along with the pilgrim trade of the haj, that the cities of Yemen would acquire their spectacular skylines",
+          "page": "p.94"
+        }
+      ]
+    },
+    {
+      "key": "ch06_east_africa_arabia",
+      "name": "East Africa to Arabia and the Gulf (gold, slaves, ivory, timber)",
+      "route_kind": "trade",
+      "waypoints": [
+        "east_africa_coast",
+        "cape_guardafui",
+        "hadramawt",
+        "sohar"
+      ],
+      "legs": [
+        {
+          "from": "east_africa_coast",
+          "to": "cape_guardafui",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_guardafui",
+          "to": "hadramawt",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "hadramawt",
+          "to": "sohar",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "gold",
+          "slaves",
+          "ivory",
+          "timber"
+        ]
+      },
+      "carriers": [
+        "Arab-owned vessels",
+        "Hadramis"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regular sailings; bulk slave shipments.",
+      "period_label": "7th-10th c. CE",
+      "period_start": 650,
+      "period_end": 1000,
+      "summary": "Arab-owned vessels made regular sailings to east Africa, whose attractions were gold, slaves, ivory and timber rather than spices; slaves were shipped in bulk, and east Africa occasionally supplied ship timber to the Gulf.",
+      "evidence": "explicit",
+      "pages": [
+        "p.90",
+        "p.94",
+        "p.100",
+        "p.102-103"
+      ],
+      "quotes": [
+        {
+          "text": "But Arab-owned vessels, as well as making regular sailings to east Africa, probably also ventured to south-east Asia and occasionally to the China coast.",
+          "page": "p.103"
+        },
+        {
+          "text": "the attractions of the east African ports are gold, slaves, ivory and timber, not spices.",
+          "page": "p.100"
+        },
+        {
+          "text": "The bulk shipment of slaves from east Africa was a case in point",
+          "page": "p.90"
+        }
+      ]
+    },
+    {
+      "key": "ch06_malabar_gulf_pepper_timber",
+      "name": "Malabar pepper and Indian teak to the Gulf and Baghdad",
+      "route_kind": "trade",
+      "waypoints": [
+        "quilon",
+        "saymur",
+        "strait_of_hormuz",
+        "siraf",
+        "basra",
+        "baghdad"
+      ],
+      "legs": [
+        {
+          "from": "quilon",
+          "to": "saymur",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "saymur",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "siraf",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "siraf",
+          "to": "basra",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "basra",
+          "to": "baghdad",
+          "mode": "river",
+          "note": "Tigris"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "ginger"
+        ],
+        "other": [
+          "teak timber (ballast and shipbuilding)",
+          "branded unsawn teak logs"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Timber as ballast for west-bound cargoes; logs branded with the owner's mark.",
+      "period_label": "9th-10th c. CE",
+      "period_start": 800,
+      "period_end": 1000,
+      "summary": "Ginger and pepper were still shipped in quantity from Malabar, with Quilon replacing Roman Nelcynda. The timberless Gulf shipyards of al-Ubullah and Siraf depended on wood from India's west coast; more than pepper, timber was the ballast of west-bound cargoes, and branded teak was imported in quantity, supposedly building Baghdad's palaces.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100",
+        "p.102-103"
+      ],
+      "quotes": [
+        {
+          "text": "Additionally ginger and especially pepper are still being shipped in quantity from the Malabar coast, though for political and environmental reasons the designated ports have changed.",
+          "page": "p.100"
+        },
+        {
+          "text": "The wood came from the west coast of India or, more rarely, east Africa. More than pepper, timber probably provided the essential ballast for west-bound cargoes between India and the Gulf.",
+          "page": "p.102"
+        },
+        {
+          "text": "unsawn teak so marked, especially long butts, was imported in quantity; Baghdad’s palaces were supposedly built of it.",
+          "page": "p.103"
+        }
+      ]
+    },
+    {
+      "key": "ch06_maldives_coir_gulf",
+      "name": "Maldive coir to Gulf shipyards",
+      "route_kind": "trade",
+      "waypoints": [
+        "maldives",
+        "strait_of_hormuz",
+        "siraf"
+      ],
+      "legs": [
+        {
+          "from": "maldives",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "siraf",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "coir cord"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Imported ship-sewing cord.",
+      "period_label": "9th-10th c. CE",
+      "period_start": 800,
+      "period_end": 1000,
+      "summary": "Gulf shipyards had to import even the coir cord for sewing planks, often from the Maldives.",
+      "evidence": "explicit",
+      "pages": [
+        "p.102"
+      ],
+      "quotes": [
+        {
+          "text": "Even the coir cord used for sewing the timbers together had to be imported, often from the Maldive Islands.",
+          "page": "p.102"
+        }
+      ]
+    },
+    {
+      "key": "ch06_north_india_aromatics_to_ports",
+      "name": "Northern aromatics to the west Indian ports",
+      "route_kind": "trade",
+      "waypoints": [
+        "north_india_himalayas",
+        "cambay",
+        "tana",
+        "saymur"
+      ],
+      "legs": [
+        {
+          "from": "north_india_himalayas",
+          "to": "cambay",
+          "mode": "land",
+          "note": "from northern India, Afghanistan and the Himalayas"
+        },
+        {
+          "from": "cambay",
+          "to": "tana",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "tana",
+          "to": "saymur",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spikenard",
+          "costus",
+          "bdellium"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland supply to coastal ports.",
+      "period_label": "9th-10th c. CE",
+      "period_start": 800,
+      "period_end": 1000,
+      "summary": "Siltation in Gujarat and Sind and Konkan piracy shifted the ports from Barygaza to Saymur, Tana and Cambay, which still received the old northern aromatics.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100"
+      ],
+      "quotes": [
+        {
+          "text": "To their replacements, like Saymur, Tana and Cambay, there still come from northern India, Afghanistan and the Himalayas the spikenard, costus and bdellium of old.",
+          "page": "p.100"
+        }
+      ]
+    },
+    {
+      "key": "ch06_gum_resins_north",
+      "name": "South Arabian and Somali gum-resins north to the Mediterranean",
+      "route_kind": "trade",
+      "waypoints": [
+        "hadramawt",
+        "bab_el_mandeb",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "hadramawt",
+          "to": "bab_el_mandeb",
+          "mode": "unknown",
+          "note": "route not specified"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "alexandria",
+          "mode": "unknown",
+          "note": "Mediterranean destination (Alexandria as representative)"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "frankincense",
+          "myrrh",
+          "lesser gum-resins"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "9th-10th c. CE",
+      "period_start": 800,
+      "period_end": 1000,
+      "summary": "Frankincense, myrrh and lesser gum-resins from south Arabia and the Somali coast were still exported north to the Mediterranean. Route details are not given; waypoints are schematic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100"
+      ],
+      "quotes": [
+        {
+          "text": "And from south Arabia and the Somali coast, frankincense, myrrh and lesser gum-resins are still being exported both north to the Mediterranean and east to India and China.",
+          "page": "p.100"
+        }
+      ]
+    },
+    {
+      "key": "ch06_gum_resins_east",
+      "name": "South Arabian and Somali gum-resins east to India and China",
+      "route_kind": "trade",
+      "waypoints": [
+        "somali_coast",
+        "hadramawt",
+        "malabar",
+        "strait_of_malacca",
+        "guangzhou"
+      ],
+      "legs": [
+        {
+          "from": "somali_coast",
+          "to": "hadramawt",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "hadramawt",
+          "to": "malabar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "malabar",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "guangzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "frankincense",
+          "myrrh",
+          "lesser gum-resins"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "9th-10th c. CE",
+      "period_start": 800,
+      "period_end": 1000,
+      "summary": "The same gum-resins were exported east to India and China. Route details are not given; waypoints are schematic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100"
+      ],
+      "quotes": [
+        {
+          "text": "frankincense, myrrh and lesser gum-resins are still being exported both north to the Mediterranean and east to India and China.",
+          "page": "p.100"
+        }
+      ]
+    },
+    {
+      "key": "ch06_teak_log_gujarat_oman",
+      "name": "Buzurg's teak log: Gujarat (Sindan or Saymur) to Oman",
+      "route_kind": "trade",
+      "waypoints": [
+        "sindan",
+        "sohar"
+      ],
+      "legs": [
+        {
+          "from": "sindan",
+          "to": "sohar",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "teak log (sold for thirty dinars)",
+          "goods bought with proceeds"
+        ]
+      },
+      "carriers": [
+        "Gujarati merchant's agent"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "about two months out and two months back",
+      "method": "Agency trade: an agent sells consigned goods and buys a list of items with the proceeds; logs branded with owner's mark.",
+      "period_label": "10th c. CE",
+      "period_start": 900,
+      "period_end": 1000,
+      "summary": "In Buzurg's tale a Gujarati merchant sends an agent to Oman with a great teak log to sell and a shopping list; the branded log, lost in a storm at Oman, drifts home before the ship returns.",
+      "evidence": "explicit",
+      "pages": [
+        "p.102-103"
+      ],
+      "quotes": [
+        {
+          "text": "A merchant in one of the Gujerati ports — either Sindan or Saymur; the Captain can’t remember which — sends his agent to Oman with a large length of teak and a list of items to be bought with the proceeds of its sale.",
+          "page": "p.102"
+        }
+      ]
+    },
+    {
+      "key": "ch06_abhara_china_voyages",
+      "name": "Captain Abhara's voyages from Persia to China",
+      "route_kind": "voyage",
+      "waypoints": [
+        "kirman",
+        "strait_of_hormuz",
+        "strait_of_malacca",
+        "champa",
+        "guangzhou"
+      ],
+      "legs": [
+        {
+          "from": "kirman",
+          "to": "strait_of_hormuz",
+          "mode": "land",
+          "note": "from the Kirman desert to the sea"
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "via India"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "champa",
+          "mode": "sea_open",
+          "note": "South China Sea, off the Vietnam coast"
+        },
+        {
+          "from": "champa",
+          "to": "guangzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Captain Abhara (Persian)"
+      ],
+      "vessels": [
+        "India ship",
+        "China ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "9th c. CE",
+      "period_start": 800,
+      "period_end": 900,
+      "summary": "Buzurg's Captain Abhara, a Kirman shepherd turned sailor, served on an India ship and a China ship and went to China seven times - remarkable because few survived the voyage there and back. He is found adrift in the South China Sea off Vietnam.",
+      "evidence": "explicit",
+      "pages": [
+        "p.103-104"
+      ],
+      "quotes": [
+        {
+          "text": "Then he became a fisherman and then a sailor on a ship that went to India. Next he was on a China ship. Then he became a captain and sailed the sea in all directions. He went to China seven times.",
+          "page": "p.104"
+        },
+        {
+          "text": "If a man reached China without dying on the way, it was already a miracle.",
+          "page": "p.104"
+        }
+      ]
+    },
+    {
+      "key": "ch06_hijaz_overland_incense",
+      "name": "Hijazi overland incense trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "hadramawt",
+        "mecca",
+        "levant"
+      ],
+      "legs": [
+        {
+          "from": "hadramawt",
+          "to": "mecca",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "mecca",
+          "to": "levant",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "frankincense"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Hijazi Arab families (including the Prophet's)"
+      ],
+      "vessels": [
+        "camel caravans"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland caravan trade.",
+      "period_label": "6th-7th c. CE",
+      "period_start": 550,
+      "period_end": 650,
+      "summary": "The north Arabian Arabs had no maritime tradition, but many Hijazi families, like the Prophet's, were engaged in the overland incense trade; destinations are not specified, so waypoints are schematic.",
+      "evidence": "implied",
+      "pages": [
+        "p.92"
+      ],
+      "quotes": [
+        {
+          "text": "many Hijazi families, like that of the Prophet himself, were actively engaged in the overland incense trade.",
+          "page": "p.92"
+        }
+      ]
+    }
+  ]
+}

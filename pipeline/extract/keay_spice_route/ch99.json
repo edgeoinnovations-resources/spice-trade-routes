@@ -1,0 +1,547 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 99,
+    "label": "Epilogue",
+    "title": "Outsold and Outsourced",
+    "pdf_pages": [289, 296],
+    "printed_pages": "249-256",
+    "summary": "Keay traces how spices lost their place in East-West trade after the Dutch 'golden age' (1630s-1730s). The VOC traded fine spices from Batavia to China, Japan and especially India, often using Asian carriers, but the market was price-sensitive. American spices (vanilla, allspice and especially the chilli, which spread as seed via Europe and the Portuguese to India) undercut the old trade. New stimulants overtook spices in value: Mocha and then Java coffee, Canton tea and West Indian sugar, which itself had first travelled 'courtesy of the spice route'. Transplantation finally broke the Moluccan monopoly. After failed Spanish, Portuguese and English attempts, Pierre Poivre brought nutmeg and clove seedlings from the Philippines, the Moluccas and Ceram (1770) to Mauritius, and from there they spread to Madagascar, Zanzibar, Martinique and Grenada. Later episodes include British seedlings for Bengkulu, New England ships carrying Aceh pepper to Boston, and Singapore's rise as the world's spice entrepôt; today Zanzibar cloves are imported back into Indonesia for kretek cigarettes.",
+    "period_label": "1630s-present (chiefly 17th-19th c.)",
+    "period_start": 1630,
+    "period_end": 2005
+  },
+  "places": [
+    {"key": "batavia", "name": "Batavia", "historical_names": [], "modern_location": "Jakarta, Indonesia", "type": "port", "lat": -6.13, "lon": 106.81, "coord_confidence": "exact", "role": "VOC hub for a thriving but price-sensitive re-export of cloves, cinnamon, nutmeg and pepper to China, Japan and India.", "spices": ["cloves", "cinnamon", "nutmeg", "pepper"], "pages": ["p.249"], "quote": {"text": "A thriving traffic in cloves, cinnamon and nutmeg (and pepper where applicable) from Batavia to China, Japan and especially India resulted; but it was very price-sensitive.", "page": "p.249"}},
+    {"key": "strait_of_malacca", "name": "Strait of Malacca", "historical_names": [], "modern_location": "between Malaysia and Sumatra", "type": "strait", "lat": 3.0, "lon": 100.5, "coord_confidence": "region", "role": "Poivre lost an arm when the British captured his ship near here; chokepoint for Batavia-India traffic.", "spices": [], "pages": ["p.254"], "quote": {"text": "He lost an arm when his vessel was taken by the British near the Malacca Strait", "page": "p.254"}},
+    {"key": "coromandel", "name": "India (Coromandel coast as representative)", "historical_names": [], "modern_location": "Tamil Nadu, India", "type": "region", "lat": 12.5, "lon": 80.1, "coord_confidence": "region", "role": "India, the main Asian market for VOC re-exported spices (ports not named), and later the world's largest chilli producer. Joseph Dupleix's French bid for India was staged from the Coromandel coast.", "spices": ["cloves", "cinnamon", "nutmeg", "chilli"], "pages": ["p.249-250", "p.254"], "quote": {"text": "From the south-east (Coromandel) coast, Joseph Dupleix was staging an ambitious bid for French dominion on the Indian subcontinent", "page": "p.254"}},
+    {"key": "guangzhou", "name": "Canton (Guangzhou)", "historical_names": ["Canton"], "modern_location": "Guangdong, China", "type": "port", "lat": 23.13, "lon": 113.26, "coord_confidence": "exact", "role": "Market for VOC spices, and one of the English Company's busiest ports for tea, whose value came to exceed all the Company's India trade.", "spices": ["cloves", "nutmeg", "cinnamon"], "pages": ["p.249", "p.252"], "quote": {"text": "Canton was now one of the Company’s busier trading ports, and tea was entering mass reckoning.", "page": "p.252"}},
+    {"key": "nagasaki", "name": "Japan (Nagasaki as representative)", "historical_names": [], "modern_location": "Nagasaki, Japan", "type": "port", "lat": 32.74, "lon": 129.87, "coord_confidence": "region", "role": "Asian market for VOC spices shipped from Batavia (no Japanese port is named).", "spices": ["cloves", "cinnamon", "nutmeg"], "pages": ["p.249"], "quote": {"text": "A thriving traffic in cloves, cinnamon and nutmeg (and pepper where applicable) from Batavia to China, Japan and especially India resulted", "page": "p.249"}},
+    {"key": "caribbean", "name": "West Indies", "historical_names": [], "modern_location": "Caribbean", "type": "region", "lat": 19.0, "lon": -70.7, "coord_confidence": "region", "role": "Where Columbus thought he had found cinnamon, rhubarb and pepper. Columbus brought sugar cane here, and it became a sugar-producing region with slave labour supplying Europe.", "spices": ["chilli", "allspice", "sugar"], "pages": ["p.250-251", "p.253"], "quote": {"text": "‘I believe I have found rhubarb and cinnamon,’ Columbus had reported after his first voyage", "page": "p.250"}},
+    {"key": "new_spain", "name": "Mexico (Spanish American mainland)", "historical_names": ["New Spain"], "modern_location": "Mexico (Veracruz as representative point)", "type": "region", "lat": 19.2, "lon": -96.1, "coord_confidence": "region", "role": "The American mainland where the Spanish found native spices such as vanilla and allspice; cacao as a drink was learned from the Aztecs.", "spices": ["vanilla", "allspice", "chilli"], "pages": ["p.250-251"], "quote": {"text": "Vanilla, allspice and the great tribe of capsicums were found only in the Americas.", "page": "p.250"}},
+    {"key": "seville", "name": "Spain (Seville)", "historical_names": [], "modern_location": "Spain", "type": "port", "lat": 37.39, "lon": -5.99, "coord_confidence": "approximate", "role": "Where Columbus's spice samples were dismissed and the European entry point for American products; Seville as representative.", "spices": [], "pages": ["p.250"], "quote": {"text": "Back in Spain his samples of these spices had been rubbished as nothing of the sort, yet the native Americans did indeed have their own spices.", "page": "p.250"}},
+    {"key": "london", "name": "London (England)", "historical_names": [], "modern_location": "England", "type": "port", "lat": 51.51, "lon": -0.08, "coord_confidence": "exact", "role": "Market where vanilla was first recommended as a flavouring, and the destination of EIC tea from Canton.", "spices": ["vanilla"], "pages": ["p.250", "p.252"], "quote": {"text": "in England, Queen Elizabeth’s personal apothecary first recommended them as a flavouring", "page": "p.250"}},
+    {"key": "lisbon", "name": "Lisbon (Portugal)", "historical_names": [], "modern_location": "Portugal", "type": "port", "lat": 38.71, "lon": -9.14, "coord_confidence": "approximate", "role": "Representative point for the Portuguese, credited with spreading the chilli throughout the East.", "spices": ["chilli"], "pages": ["p.250"], "quote": {"text": "thanks to the Portuguese, was spreading throughout the East", "page": "p.250"}},
+    {"key": "cape_of_good_hope", "name": "Cape of Good Hope", "historical_names": [], "modern_location": "Western Cape, South Africa", "type": "cape", "lat": -34.36, "lon": 18.47, "coord_confidence": "exact", "role": "Chokepoint on Cape-route sailings (geography requires it).", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "goa", "name": "Goa (India)", "historical_names": [], "modern_location": "Goa, India", "type": "port", "lat": 15.50, "lon": 73.83, "coord_confidence": "approximate", "role": "Representative Portuguese entry point for the chilli in India (not named in the text); India eventually became the world's largest chilli producer.", "spices": ["chilli"], "pages": ["p.250"], "quote": {"text": "India would eventually become the world’s largest producer.", "page": "p.250"}},
+    {"key": "mocha", "name": "Mocha", "historical_names": [], "modern_location": "Yemen", "type": "port", "lat": 13.32, "lon": 43.25, "coord_confidence": "exact", "role": "South Arabian port that was the only source of coffee in the 1660s; small quantities were shipped by the English and Dutch companies.", "spices": [], "pages": ["p.252"], "quote": {"text": "Coffee in the 1660s came only from southern Arabia. Although small quantities were shipped from the port of Mocha by both English and Dutch East India Companies, most of what reached Europe did so via the Levant.", "page": "p.252"}},
+    {"key": "levant", "name": "Levant", "historical_names": [], "modern_location": "eastern Mediterranean", "type": "region", "lat": 34.5, "lon": 36.0, "coord_confidence": "region", "role": "Route by which most coffee reached Europe in the 1660s. It was also a destination for New England ships' re-exported Sumatran pepper.", "spices": ["pepper"], "pages": ["p.252", "p.256"], "quote": {"text": "most of what reached Europe did so via the Levant.", "page": "p.252"}},
+    {"key": "amsterdam", "name": "Amsterdam", "historical_names": [], "modern_location": "Netherlands", "type": "port", "lat": 52.37, "lon": 4.90, "coord_confidence": "exact", "role": "VOC market where unsold spice stocks were occasionally burnt to hold prices; destination of Java coffee.", "spices": ["cloves", "nutmeg", "mace"], "pages": ["p.249", "p.252"], "quote": {"text": "thanks to continuing ‘extirpations’ in the Spice Islands and the occasional bonfire of unsold stocks in Amsterdam, prices held reasonably steady.", "page": "p.249"}},
+    {"key": "malabar", "name": "Malabar Coast", "historical_names": [], "modern_location": "Kerala, India", "type": "production_region", "lat": 10.8, "lon": 76.1, "coord_confidence": "region", "role": "Where the Dutch first established coffee cultivation before Java.", "spices": ["pepper"], "pages": ["p.252"], "quote": {"text": "The breakthrough came when the Dutch managed to establish coffee cultivation in Malabar and then Java.", "page": "p.252"}},
+    {"key": "preanger", "name": "Preanger uplands", "historical_names": ["Priangan"], "modern_location": "West Java, Indonesia", "type": "production_region", "lat": -6.9, "lon": 107.6, "coord_confidence": "region", "role": "West Java highlands where VOC coffee was first planted in 1696. Coffee soon outstripped pepper, which survived only through mandatory pepper deliveries alongside coffee.", "spices": ["pepper"], "pages": ["p.252"], "quote": {"text": "The first bushes were planted in the Preanger uplands of west Java in 1696 and the first sale of 900 ponds was made in 1711.", "page": "p.252"}},
+    {"key": "java", "name": "Java", "historical_names": [], "modern_location": "Java, Indonesia", "type": "region", "lat": -7.0, "lon": 110.0, "coord_confidence": "region", "role": "Became a VOC coffee and sugar colony, with coffee worth ten times its pepper by the mid-18th century. Today Indonesia imports Zanzibar cloves for kretek cigarettes.", "spices": ["pepper", "cloves"], "pages": ["p.252-253", "p.255"], "quote": {"text": "By the mid-eighteenth century the island’s coffee exports were worth ten times its pepper exports", "page": "p.252"}},
+    {"key": "south_asia", "name": "South Asia (home of sugar cane)", "historical_names": [], "modern_location": "India", "type": "region", "lat": 23.0, "lon": 85.0, "coord_confidence": "region", "role": "Native home of cane sugar, which travelled west 'courtesy of the spice route'.", "spices": ["sugar"], "pages": ["p.253"], "quote": {"text": "Supply remained limited until cane-sugar, a native of south Asia, began its travels courtesy of the spice route.", "page": "p.253"}},
+    {"key": "canary_islands", "name": "Canary Islands", "historical_names": [], "modern_location": "Spain (Atlantic)", "type": "island", "lat": 28.3, "lon": -16.5, "coord_confidence": "region", "role": "Atlantic stage in the westward spread of sugar cane before Columbus took canes to the West Indies.", "spices": ["sugar"], "pages": ["p.253"], "quote": {"text": "It had spread fitfully through Asia and to the Mediterranean and the Canary Islands before Columbus took a few canes to the West Indies.", "page": "p.253"}},
+    {"key": "philippines", "name": "Philippines", "historical_names": [], "modern_location": "Philippines", "type": "region", "lat": 12.0, "lon": 122.5, "coord_confidence": "region", "role": "Where Spain failed to establish cloves. Poivre's base in 1751-3 for his first attempt to obtain seedlings.", "spices": ["cloves", "nutmeg"], "pages": ["p.253-254"], "quote": {"text": "The Spanish had tried and failed to establish cloves in the Philippines.", "page": "p.253"}},
+    {"key": "moluccas", "name": "Moluccas (Spice Islands)", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -1.5, "lon": 128.0, "coord_confidence": "region", "role": "Holders of the clove and nutmeg monopoly until transplantation broke it. Poivre went there in 1754, and the British twice occupied the islands in the Napoleonic wars and took seedlings.", "spices": ["cloves", "nutmeg", "mace"], "pages": ["p.253-255"], "quote": {"text": "The idea of subverting the Moluccan monopoly of cloves and nutmegs by naturalising these spices elsewhere had occurred to many.", "page": "p.253"}},
+    {"key": "banda_islands", "name": "Banda Islands", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -4.53, "lon": 129.90, "coord_confidence": "exact", "role": "Nutmeg islands whose perkeniers were urged to drink coffee; production continues today.", "spices": ["nutmeg", "mace"], "pages": ["p.252", "p.255"], "quote": {"text": "Production continued in Ambon and the Bandas, and it still does.", "page": "p.255"}},
+    {"key": "ambon", "name": "Ambon", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -3.70, "lon": 128.18, "coord_confidence": "exact", "role": "Portuguese-established clove island that acquired nutmeg through the Dutch in the 17th century; an attempt was made to replace clove trees with coffee.", "spices": ["cloves", "nutmeg"], "pages": ["p.252-253", "p.255"], "quote": {"text": "Ambon had acquired its own nutmegs thanks to the Dutch in the seventeenth century.", "page": "p.253"}},
+    {"key": "timor", "name": "Timor", "historical_names": [], "modern_location": "Timor island", "type": "island", "lat": -9.3, "lon": 124.5, "coord_confidence": "region", "role": "Where the Portuguese attempted to grow nutmeg.", "spices": ["nutmeg"], "pages": ["p.253"], "quote": {"text": "they had attempted to do the same with nutmegs in Timor.", "page": "p.253"}},
+    {"key": "ceram", "name": "Ceram (Seram)", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "island", "lat": -3.1, "lon": 129.5, "coord_confidence": "region", "role": "Where Poivre's 1770 expedition was directed to islanders who supplied hundreds of clove and nutmeg seedlings.", "spices": ["cloves", "nutmeg"], "pages": ["p.255"], "quote": {"text": "His two vessels found a disenchanted Dutchman on Ceram who directed them to some disaffected islanders nearby.", "page": "p.255"}},
+    {"key": "bengkulu", "name": "Bengkulu", "historical_names": ["Benkulen"], "modern_location": "Bengkulu, Sumatra, Indonesia", "type": "port", "lat": -3.80, "lon": 102.27, "coord_confidence": "exact", "role": "English settlement where clove and nutmeg trials began in the 1690s. Raffles (1815-20) found both already growing and encouraged more planting, without commercial success.", "spices": ["cloves", "nutmeg", "pepper"], "pages": ["p.253-255"], "quote": {"text": "Thomas Stamford Raffles, during his governorship of Bengkulu in 1815—20, found both cloves and nutmegs already there.", "page": "p.255"}},
+    {"key": "mauritius", "name": "Mauritius (Ile de France)", "historical_names": ["Ile de France"], "modern_location": "Mauritius", "type": "island", "lat": -20.2, "lon": 57.5, "coord_confidence": "region", "role": "French island that Poivre turned into a spice nursery. Its export of seedlings ended the Moluccan monopoly.", "spices": ["cloves", "nutmeg"], "pages": ["p.254-255"], "quote": {"text": "Although their modest export of dried spices made little impression on the overall trade, their export of healthy young seedlings finally ended the Moluccan monopoly.", "page": "p.255"}},
+    {"key": "reunion", "name": "Réunion (Ile de Bourbon)", "historical_names": ["Ile de Bourbon"], "modern_location": "Réunion (France)", "type": "island", "lat": -21.1, "lon": 55.5, "coord_confidence": "region", "role": "Second French island in Poivre's plan to make 'spice islands' of France's Indian Ocean possessions.", "spices": ["cloves", "nutmeg"], "pages": ["p.254"], "quote": {"text": "Poivre’s mission would be to redeem their fortunes by making them spice islands.", "page": "p.254"}},
+    {"key": "madagascar", "name": "Madagascar", "historical_names": [], "modern_location": "Madagascar", "type": "island", "lat": -19.0, "lon": 46.7, "coord_confidence": "region", "role": "Clove cultivation spread here from the Mascarenes by the 1790s.", "spices": ["cloves"], "pages": ["p.255"], "quote": {"text": "By the 1790s cultivation was spreading north to Madagascar and then Zanzibar", "page": "p.255"}},
+    {"key": "zanzibar", "name": "Zanzibar", "historical_names": [], "modern_location": "Tanzania", "type": "production_region", "lat": -6.16, "lon": 39.19, "coord_confidence": "exact", "role": "Still the world's major clove producer. Its cloves now supply Indonesia's kretek cigarettes.", "spices": ["cloves"], "pages": ["p.255"], "quote": {"text": "The Spice Islands still smell of spices, but they come from Zanzibar and are inhaled in cigarettes.", "page": "p.255"}},
+    {"key": "martinique", "name": "Martinique", "historical_names": [], "modern_location": "Martinique (France)", "type": "island", "lat": 14.64, "lon": -61.02, "coord_confidence": "region", "role": "Caribbean island to which spice cultivation spread west from Mauritius.", "spices": ["nutmeg", "cloves"], "pages": ["p.255"], "quote": {"text": "and west to Martinique in the Caribbean and then Grenada (still the major producer of nutmegs and mace).", "page": "p.255"}},
+    {"key": "grenada", "name": "Grenada", "historical_names": [], "modern_location": "Grenada", "type": "production_region", "lat": 12.1, "lon": -61.68, "coord_confidence": "region", "role": "Still the major producer of nutmeg and mace.", "spices": ["nutmeg", "mace"], "pages": ["p.255"], "quote": {"text": "and west to Martinique in the Caribbean and then Grenada (still the major producer of nutmegs and mace).", "page": "p.255"}},
+    {"key": "penang", "name": "Penang", "historical_names": [], "modern_location": "Malaysia", "type": "island", "lat": 5.41, "lon": 100.33, "coord_confidence": "exact", "role": "First British settlement in Malaya (1796 per the text). Pepper was introduced there, but a market proved harder to find than a crop.", "spices": ["pepper"], "pages": ["p.255"], "quote": {"text": "Like the introduction of pepper to Penang, which island had in 1796 become the first British settlement in Malaya", "page": "p.255"}},
+    {"key": "aceh", "name": "Aceh", "historical_names": [], "modern_location": "Sumatra, Indonesia", "type": "production_region", "lat": 5.55, "lon": 95.32, "coord_confidence": "region", "role": "Source of the pepper carried by cut-price New England ships to Boston.", "spices": ["pepper"], "pages": ["p.255-256"], "quote": {"text": "the most successful arm of the spice trade was a cut-price operation involving Aceh’s pepper and American vessels.", "page": "p.255-256"}},
+    {"key": "boston", "name": "Boston", "historical_names": [], "modern_location": "Massachusetts, USA", "type": "port", "lat": 42.36, "lon": -71.06, "coord_confidence": "exact", "role": "New England destination of Sumatran pepper, often reshipped to Europe and the Levant.", "spices": ["pepper"], "pages": ["p.256"], "quote": {"text": "the swift-sailing New England ships carried Sumatran pepper to Boston, often reshipped it to Europe and even the Levant, and still managed to undercut the Dutch.", "page": "p.256"}},
+    {"key": "malay_peninsula", "name": "Malay Peninsula spice gardens", "historical_names": [], "modern_location": "Peninsular Malaysia", "type": "production_region", "lat": 3.5, "lon": 102.0, "coord_confidence": "region", "role": "Spice gardens established here supplied Singapore's market.", "spices": ["pepper", "nutmeg", "cloves"], "pages": ["p.256"], "quote": {"text": "Spice gardens were established on the Malay peninsula, and Singapore did indeed become the world’s major spice market and entrepot. It still is.", "page": "p.256"}},
+    {"key": "singapore", "name": "Singapore", "historical_names": [], "modern_location": "Singapore", "type": "emporium", "lat": 1.29, "lon": 103.85, "coord_confidence": "exact", "role": "Taken by Raffles in 1819. It succeeded Melaka and Batavia as the region's commercial hub and became the world's major spice market, though spices are a negligible share of its trade.", "spices": ["pepper", "nutmeg", "cloves"], "pages": ["p.256"], "quote": {"text": "Raffles’s 1819 seizure of Singapore, and its rapid development as the commercial hub of the region in succession to Melaka and Batavia", "page": "p.256"}}
+  ],
+  "routes": [
+    {
+      "key": "ch99_voc_batavia_india",
+      "name": "VOC spice re-exports from Batavia to India",
+      "route_kind": "trade",
+      "waypoints": ["batavia", "strait_of_malacca", "coromandel"],
+      "legs": [
+        {"from": "batavia", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "coromandel", "mode": "sea_open", "note": "'especially India'; Indian ports not named"}
+      ],
+      "commodities": {"spices": ["cloves", "cinnamon", "nutmeg", "pepper"], "other": []},
+      "carriers": ["Dutch (VOC)", "Asian carriers"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Price-managed re-export from the VOC's production monopoly, with inter-Asian freight often entrusted to Asian carriers. Pricing too low let Asian merchants buy for English, Portuguese, Danish and French re-export to Europe.",
+      "period_label": "c. 1630s-1730s",
+      "period_start": 1630, "period_end": 1740,
+      "summary": "With a near monopoly of fine-spice production, the VOC sold widely in Asia, especially India. The trade was very sensitive to price: too high and cargoes went unsold, too low and Asian buyers bought on behalf of European rivals. That also held down European prices.",
+      "evidence": "explicit",
+      "pages": ["p.249-250"],
+      "quotes": [
+        {"text": "A thriving traffic in cloves, cinnamon and nutmeg (and pepper where applicable) from Batavia to China, Japan and especially India resulted; but it was very price-sensitive.", "page": "p.249"},
+        {"text": "The Dutch pared overheads to a minimum and often entrusted inter-Asian freight to Asian carriers.", "page": "p.250"}
+      ]
+    },
+    {
+      "key": "ch99_voc_batavia_china_japan",
+      "name": "VOC spice re-exports from Batavia to China and Japan",
+      "route_kind": "trade",
+      "waypoints": ["batavia", "guangzhou", "nagasaki"],
+      "legs": [
+        {"from": "batavia", "to": "guangzhou", "mode": "sea_open", "note": "'China' (Canton as representative)"},
+        {"from": "guangzhou", "to": "nagasaki", "mode": "sea_open", "note": "'Japan'; separate destinations, not necessarily one voyage"}
+      ],
+      "commodities": {"spices": ["cloves", "cinnamon", "nutmeg", "pepper"], "other": []},
+      "carriers": ["Dutch (VOC)", "Asian carriers"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Price-managed re-export to Asian markets",
+      "period_label": "c. 1630s-1730s",
+      "period_start": 1630, "period_end": 1740,
+      "summary": "Fine spices from VOC monopoly production also went from Batavia to China and Japan, part of the Asian market the Dutch tried to exploit alongside Europe.",
+      "evidence": "explicit",
+      "pages": ["p.249"],
+      "quotes": [
+        {"text": "A thriving traffic in cloves, cinnamon and nutmeg (and pepper where applicable) from Batavia to China, Japan and especially India resulted", "page": "p.249"}
+      ]
+    },
+    {
+      "key": "ch99_american_spices_to_europe",
+      "name": "American spices (vanilla, allspice) to Europe",
+      "route_kind": "trade",
+      "waypoints": ["new_spain", "seville", "london"],
+      "legs": [
+        {"from": "new_spain", "to": "seville", "mode": "sea_open", "note": "Spanish penetration of the American mainland"},
+        {"from": "seville", "to": "london", "mode": "sea_coastal", "note": "vanilla recommended in England as flavouring"}
+      ],
+      "commodities": {"spices": ["vanilla", "allspice"], "other": ["cacao"]},
+      "carriers": ["Spanish"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import of vanilla pods, initially as a drug",
+      "period_label": "16th c. onwards",
+      "period_start": 1520, "period_end": 1700,
+      "summary": "Vanilla, allspice and capsicums grew only in the Americas. Vanilla pods came to Europe as a drug in the 16th century and then competed with cinnamon among bakers. Allspice combined the flavours of pepper, cloves, nutmeg and cinnamon.",
+      "evidence": "implied",
+      "pages": ["p.250"],
+      "quotes": [
+        {"text": "Vanilla, allspice and the great tribe of capsicums were found only in the Americas.", "page": "p.250"},
+        {"text": "The beans in pod were imported as a drug during the sixteenth century", "page": "p.250"}
+      ]
+    },
+    {
+      "key": "ch99_chilli_diffusion",
+      "name": "Spread of the chilli from the Americas via Europe to India",
+      "route_kind": "trade",
+      "waypoints": ["caribbean", "seville", "lisbon", "cape_of_good_hope", "goa"],
+      "legs": [
+        {"from": "caribbean", "to": "seville", "mode": "sea_open", "note": "Columbus reported 'some kind of pepper'"},
+        {"from": "seville", "to": "lisbon", "mode": "sea_coastal", "note": "established in milder parts of Europe by 1600"},
+        {"from": "lisbon", "to": "cape_of_good_hope", "mode": "sea_open", "note": "spread 'thanks to the Portuguese'"},
+        {"from": "cape_of_good_hope", "to": "goa", "mode": "sea_open", "note": "India (Goa as representative); India later the largest producer"}
+      ],
+      "commodities": {"spices": ["chilli (Capsicum annuum)"], "other": []},
+      "carriers": ["Spanish", "Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diffusion as seed, so no continuing trade was needed: it 'needed neither to be traded nor transported'",
+      "period_label": "c. 1493-1600",
+      "period_start": 1493, "period_end": 1600,
+      "summary": "Keay says the chilli 'turned the spice trade on its head'. It was a culinary pepper that spread as seed and grew wherever there was sun and soil, so it needed no long-distance trade. By 1600 it was established in southern Europe and spreading east through the Portuguese, and it nearly drove long pepper out of cultivation.",
+      "evidence": "implied",
+      "pages": ["p.250"],
+      "quotes": [
+        {"text": "Here was a culinary ‘pepper’ of good flavour, attractive hue, agreeable consistency and sometimes incendiary effect that needed neither to be traded nor transported.", "page": "p.250"},
+        {"text": "By the end of the sixteenth century it was well established in the milder parts of Europe and, thanks to the Portuguese, was spreading throughout the East. India would eventually become the world’s largest producer.", "page": "p.250"}
+      ]
+    },
+    {
+      "key": "ch99_mocha_coffee_levant",
+      "name": "Mocha coffee to Europe via the Levant",
+      "route_kind": "trade",
+      "waypoints": ["mocha", "levant"],
+      "legs": [
+        {"from": "mocha", "to": "levant", "mode": "unknown", "note": "intermediate stages not described"}
+      ],
+      "commodities": {"spices": [], "other": ["coffee"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Traditional Middle Eastern trade; small direct shipments from Mocha by the English and Dutch companies",
+      "period_label": "1660s",
+      "period_start": 1650, "period_end": 1700,
+      "summary": "In the 1660s coffee came only from southern Arabia. The English and Dutch companies shipped small amounts from Mocha, but most of Europe's coffee came via the Levant.",
+      "evidence": "explicit",
+      "pages": ["p.252"],
+      "quotes": [
+        {"text": "Coffee in the 1660s came only from southern Arabia. Although small quantities were shipped from the port of Mocha by both English and Dutch East India Companies, most of what reached Europe did so via the Levant.", "page": "p.252"}
+      ]
+    },
+    {
+      "key": "ch99_java_coffee_amsterdam",
+      "name": "VOC Java coffee: Preanger to Amsterdam",
+      "route_kind": "trade",
+      "waypoints": ["preanger", "batavia", "cape_of_good_hope", "amsterdam"],
+      "legs": [
+        {"from": "preanger", "to": "batavia", "mode": "land", "note": "west Java uplands to the coast (implied)"},
+        {"from": "batavia", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "amsterdam", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper (compulsory small deliveries with coffee)"], "other": ["coffee", "sugar"]},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transplanted plantation crop (via Malabar) replacing spices in VOC returns",
+      "period_label": "1696-mid 18th c.",
+      "period_start": 1696, "period_end": 1760,
+      "summary": "The Dutch grew coffee first in Malabar and then in Java's Preanger uplands from 1696. By the 1730s deliveries were about six million ponds a year, more than pepper by quantity and over twice its value. Keay says the VOC's spice empire had become a coffee colony.",
+      "evidence": "explicit",
+      "pages": ["p.252"],
+      "quotes": [
+        {"text": "The first bushes were planted in the Preanger uplands of west Java in 1696 and the first sale of 900 ponds was made in 1711.", "page": "p.252"},
+        {"text": "In the space of a generation the VOC’s spice empire had turned into a coffee colony.", "page": "p.252"}
+      ]
+    },
+    {
+      "key": "ch99_canton_tea_london",
+      "name": "English East India Company tea: Canton to London",
+      "route_kind": "trade",
+      "waypoints": ["guangzhou", "cape_of_good_hope", "london"],
+      "legs": [
+        {"from": "guangzhou", "to": "cape_of_good_hope", "mode": "sea_open", "note": "South China Sea and Indian Ocean (implied)"},
+        {"from": "cape_of_good_hope", "to": "london", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["tea (green, then Bohea)"]},
+      "carriers": ["English East India Company", "interlopers and foreigners (smuggling into Britain)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Company trade at Canton; perhaps an equal amount carried by interlopers and smuggled",
+      "period_label": "1660s-1770",
+      "period_start": 1660, "period_end": 1770,
+      "summary": "Tea went from presents for courtiers in the 1680s to 200,000 pounds in 1720 and over a million pounds a year a decade later. By 1770 the China trade was worth more than all the English Company's India establishments combined, and tea duties supplied a tenth of British government revenue.",
+      "evidence": "explicit",
+      "pages": ["p.252-253"],
+      "quotes": [
+        {"text": "Canton was now one of the Company’s busier trading ports, and tea was entering mass reckoning.", "page": "p.252"},
+        {"text": "By now the value of the China trade exceeded that of all the English Company’s India establishments put together.", "page": "p.252"}
+      ]
+    },
+    {
+      "key": "ch99_sugar_cane_westward",
+      "name": "Sugar cane's westward travels 'courtesy of the spice route'",
+      "route_kind": "trade",
+      "waypoints": ["south_asia", "levant", "canary_islands", "caribbean", "london"],
+      "legs": [
+        {"from": "south_asia", "to": "levant", "mode": "unknown", "note": "'spread fitfully through Asia and to the Mediterranean'"},
+        {"from": "levant", "to": "canary_islands", "mode": "sea_open", "note": "Mediterranean to the Canaries"},
+        {"from": "canary_islands", "to": "caribbean", "mode": "sea_open", "note": "Columbus took a few canes to the West Indies"},
+        {"from": "caribbean", "to": "london", "mode": "sea_open", "note": "West Indian sugar came substantially to Europe (London as representative)"}
+      ],
+      "commodities": {"spices": ["sugar (once classed as a spice)"], "other": []},
+      "carriers": ["Columbus", "colonists"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diffusion of the cane, then slave-plantation production for the European market",
+      "period_label": "medieval-late 17th c.",
+      "period_start": 1000, "period_end": 1700,
+      "summary": "Cane sugar, once classed as a spice, spread from South Asia through Asia to the Mediterranean and the Canaries, and Columbus took it to the West Indies. Slave-plantation output there boomed in the late 17th century and went to Europe, while Java's sugar mostly went to Asian markets. Sweetened hot drinks helped push spices aside.",
+      "evidence": "explicit",
+      "pages": ["p.253"],
+      "quotes": [
+        {"text": "Supply remained limited until cane-sugar, a native of south Asia, began its travels courtesy of the spice route. It had spread fitfully through Asia and to the Mediterranean and the Canary Islands before Columbus took a few canes to the West Indies.", "page": "p.253"},
+        {"text": "But whereas much of Java’s sugar found ready markets in Asia, that of the West Indies came substantially to Europe.", "page": "p.253"}
+      ]
+    },
+    {
+      "key": "ch99_spanish_clove_philippines",
+      "name": "Spanish attempt to transplant cloves to the Philippines",
+      "route_kind": "trade",
+      "waypoints": ["moluccas", "philippines"],
+      "legs": [
+        {"from": "moluccas", "to": "philippines", "mode": "sea_open", "note": "failed"}
+      ],
+      "commodities": {"spices": ["cloves (seedlings)"], "other": []},
+      "carriers": ["Spanish"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transplantation (failed)",
+      "period_label": "16th-17th c.",
+      "period_start": 1570, "period_end": 1700,
+      "summary": "One of several early attempts to break the Moluccan monopoly by growing spices elsewhere. The Spanish failed to establish cloves in the Philippines.",
+      "evidence": "explicit",
+      "pages": ["p.253"],
+      "quotes": [
+        {"text": "The Spanish had tried and failed to establish cloves in the Philippines.", "page": "p.253"}
+      ]
+    },
+    {
+      "key": "ch99_portuguese_nutmeg_timor",
+      "name": "Portuguese attempt to transplant nutmeg to Timor",
+      "route_kind": "trade",
+      "waypoints": ["banda_islands", "timor"],
+      "legs": [
+        {"from": "banda_islands", "to": "timor", "mode": "sea_open", "note": "source of seedlings not stated"}
+      ],
+      "commodities": {"spices": ["nutmeg (seedlings)"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transplantation (attempted)",
+      "period_label": "16th-17th c.",
+      "period_start": 1550, "period_end": 1700,
+      "summary": "After succeeding with cloves in Ambon, the Portuguese tried to grow nutmeg in Timor.",
+      "evidence": "implied",
+      "pages": ["p.253"],
+      "quotes": [
+        {"text": "The Portuguese had succeeded with cloves in Ambon and its adjacent islands, and they had attempted to do the same with nutmegs in Timor.", "page": "p.253"}
+      ]
+    },
+    {
+      "key": "ch99_dutch_nutmeg_ambon",
+      "name": "Dutch introduction of nutmeg to Ambon",
+      "route_kind": "trade",
+      "waypoints": ["banda_islands", "ambon"],
+      "legs": [
+        {"from": "banda_islands", "to": "ambon", "mode": "sea_open", "note": "source implied"}
+      ],
+      "commodities": {"spices": ["nutmeg (seedlings)"], "other": []},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transplantation within the VOC monopoly zone",
+      "period_label": "17th c.",
+      "period_start": 1600, "period_end": 1700,
+      "summary": "The Dutch gave Ambon its own nutmeg trees in the 17th century.",
+      "evidence": "implied",
+      "pages": ["p.253"],
+      "quotes": [
+        {"text": "Ambon had acquired its own nutmegs thanks to the Dutch in the seventeenth century.", "page": "p.253"}
+      ]
+    },
+    {
+      "key": "ch99_english_seedlings_bengkulu",
+      "name": "Smuggled clove and nutmeg seedlings to English Bengkulu",
+      "route_kind": "trade",
+      "waypoints": ["moluccas", "bengkulu"],
+      "legs": [
+        {"from": "moluccas", "to": "bengkulu", "mode": "sea_open", "note": "1690s via local smugglers; later British seedlings lifted during Napoleonic-war occupations of the Moluccas"}
+      ],
+      "commodities": {"spices": ["cloves (seedlings)", "nutmeg (seedlings)"], "other": []},
+      "carriers": ["local smugglers", "British"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Smuggled seedlings; later lifted under British occupation",
+      "period_label": "1690s-1820",
+      "period_start": 1690, "period_end": 1820,
+      "summary": "From the 1690s the English at Bengkulu experimented with cloves and nutmeg, presumably from smuggled seedlings. The British twice occupied the Moluccas in the Napoleonic wars and took more seedlings, and Raffles found both spices growing at Bengkulu in 1815-20. The plantings failed for lack of a profitable market.",
+      "evidence": "implied",
+      "pages": ["p.253-255"],
+      "quotes": [
+        {"text": "as of the 1690s the English at Bengkulu in Sumatra seem to have experimented with both cloves and nutmeg, the seedlings presumably being obtained through local smugglers.", "page": "p.253-254"},
+        {"text": "Hard on Poivre’s heels, the British during the Napoleonic wars twice occupied the Moluccas and lifted more spice seedlings.", "page": "p.255"}
+      ]
+    },
+    {
+      "key": "ch99_poivre_philippines_1751",
+      "name": "Poivre's first seedling mission: Philippines to Mauritius",
+      "route_kind": "voyage",
+      "waypoints": ["philippines", "mauritius"],
+      "legs": [
+        {"from": "philippines", "to": "mauritius", "mode": "sea_open", "note": "nine nutmeg seedlings, four died en route"}
+      ],
+      "commodities": {"spices": ["nutmeg (seedlings)", "cloves (sought)"], "other": []},
+      "carriers": ["French (Compagnie des Indes)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "two years of effort (1751-3)",
+      "method": "Seedling procurement for transplantation",
+      "period_label": "1751-1753",
+      "period_start": 1751, "period_end": 1753,
+      "summary": "With official backing, Pierre Poivre went to the Philippines in 1751 for clove and nutmeg seedlings. Two years produced nine nutmeg seedlings, four of which died on the way to Mauritius and the rest soon after.",
+      "evidence": "explicit",
+      "pages": ["p.254"],
+      "quotes": [
+        {"text": "With official support, in 1751 he reached the Philippines and from there tried to obtain clove and nutmeg seedlings. Two years of frustration resulted in just nine nutmeg seedlings, four of which drooped and died on the way back to Mauritius.", "page": "p.254"}
+      ]
+    },
+    {
+      "key": "ch99_poivre_moluccas_1754",
+      "name": "Poivre's second seedling mission: Mauritius to the Moluccas and back",
+      "route_kind": "voyage",
+      "waypoints": ["mauritius", "moluccas", "mauritius"],
+      "legs": [
+        {"from": "mauritius", "to": "moluccas", "mode": "sea_open", "note": "1754"},
+        {"from": "moluccas", "to": "mauritius", "mode": "sea_open", "note": "eleven nutmeg trees and some clove seeds; did not survive for propagation"}
+      ],
+      "commodities": {"spices": ["nutmeg (seedlings)", "cloves (seeds)"], "other": []},
+      "carriers": ["French"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Seedling procurement",
+      "period_label": "1754-1755",
+      "period_start": 1754, "period_end": 1756,
+      "summary": "Poivre returned to the Moluccas in 1754 and brought back eleven nutmeg trees and some clove seeds. They apparently died before they could be propagated.",
+      "evidence": "explicit",
+      "pages": ["p.254"],
+      "quotes": [
+        {"text": "He set off again for the Moluccas in 1754; during his absence the surviving five seedlings also died.", "page": "p.254"},
+        {"text": "he secured eleven more little nutmeg trees plus some clove seeds.", "page": "p.254"}
+      ]
+    },
+    {
+      "key": "ch99_poivre_ceram_1770",
+      "name": "Poivre's successful 1770 expedition: Ceram to Mauritius",
+      "route_kind": "voyage",
+      "waypoints": ["mauritius", "ceram", "mauritius"],
+      "legs": [
+        {"from": "mauritius", "to": "ceram", "mode": "sea_open", "note": "two vessels"},
+        {"from": "ceram", "to": "mauritius", "mode": "sea_open", "note": "hundreds of seedlings, thousands of seeds and untreated nutmegs"}
+      ],
+      "commodities": {"spices": ["nutmeg (seedlings, seeds, untreated nuts)", "cloves (seedlings, seeds)"], "other": []},
+      "carriers": ["French"],
+      "vessels": ["two vessels"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Covert procurement from disaffected islanders, getting round the Dutch practice of liming exported nutmegs to sterilise them",
+      "period_label": "1770",
+      "period_start": 1770, "period_end": 1770,
+      "summary": "As intendant of Mauritius and Réunion, Poivre sent two ships which, guided by a disaffected Dutchman on Ceram, loaded hundreds of nutmeg and clove seedlings and thousands of seeds. They were raised successfully, and Mauritius became a spice nursery.",
+      "evidence": "explicit",
+      "pages": ["p.254-255"],
+      "quotes": [
+        {"text": "His two vessels found a disenchanted Dutchman on Ceram who directed them to some disaffected islanders nearby.", "page": "p.255"},
+        {"text": "Hundreds of nutmeg and clove seedlings and thousands of seeds and untreated nutmegs (the Dutch habitually sterilised exportable nuts with lime) were loaded; both ships then returned safely to Mauritius.", "page": "p.255"}
+      ]
+    },
+    {
+      "key": "ch99_mascarene_spice_spread_east_africa",
+      "name": "Clove seedlings spread from Mauritius to Madagascar and Zanzibar",
+      "route_kind": "trade",
+      "waypoints": ["mauritius", "madagascar", "zanzibar"],
+      "legs": [
+        {"from": "mauritius", "to": "madagascar", "mode": "sea_open", "note": "by the 1790s"},
+        {"from": "madagascar", "to": "zanzibar", "mode": "sea_open", "note": "Zanzibar still the world's major clove producer"}
+      ],
+      "commodities": {"spices": ["cloves (seedlings)"], "other": []},
+      "carriers": ["French"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Export of healthy seedlings, which ended the Moluccan monopoly",
+      "period_label": "1790s onwards",
+      "period_start": 1790, "period_end": 1850,
+      "summary": "Seedlings from the Mauritius nursery ended the Moluccan monopoly. By the 1790s cultivation was spreading north to Madagascar and then Zanzibar, which is still the world's main clove producer.",
+      "evidence": "explicit",
+      "pages": ["p.255"],
+      "quotes": [
+        {"text": "their export of healthy young seedlings finally ended the Moluccan monopoly.", "page": "p.255"},
+        {"text": "By the 1790s cultivation was spreading north to Madagascar and then Zanzibar (still the world’s major clove producer)", "page": "p.255"}
+      ]
+    },
+    {
+      "key": "ch99_mascarene_spice_spread_caribbean",
+      "name": "Nutmeg and clove seedlings spread from Mauritius to Martinique and Grenada",
+      "route_kind": "trade",
+      "waypoints": ["mauritius", "cape_of_good_hope", "martinique", "grenada"],
+      "legs": [
+        {"from": "mauritius", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "martinique", "mode": "sea_open", "note": "'west to Martinique in the Caribbean'"},
+        {"from": "martinique", "to": "grenada", "mode": "sea_coastal", "note": "Grenada still the major nutmeg and mace producer"}
+      ],
+      "commodities": {"spices": ["nutmeg (seedlings)", "mace", "cloves"], "other": []},
+      "carriers": ["French"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Seedling transfer",
+      "period_label": "1790s onwards",
+      "period_start": 1790, "period_end": 1850,
+      "summary": "Spice cultivation also spread west to Martinique and then Grenada, which is still the main producer of nutmeg and mace.",
+      "evidence": "explicit",
+      "pages": ["p.255"],
+      "quotes": [
+        {"text": "and west to Martinique in the Caribbean and then Grenada (still the major producer of nutmegs and mace).", "page": "p.255"}
+      ]
+    },
+    {
+      "key": "ch99_zanzibar_cloves_indonesia",
+      "name": "Zanzibar cloves to Indonesia for kretek cigarettes",
+      "route_kind": "trade",
+      "waypoints": ["zanzibar", "java"],
+      "legs": [
+        {"from": "zanzibar", "to": "java", "mode": "sea_open", "note": "Indonesia 'a net importer of cloves'"}
+      ],
+      "commodities": {"spices": ["cloves"], "other": ["tobacco (blended in kretek)"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Modern import trade",
+      "period_label": "modern (c. 2005)",
+      "period_start": 1900, "period_end": 2005,
+      "summary": "In a reversal of the original trade, Indonesia is now a net importer of cloves and consumes more than any other market, mostly smoked in clove-tobacco kretek cigarettes. Many of the cloves come from Zanzibar.",
+      "evidence": "implied",
+      "pages": ["p.255"],
+      "quotes": [
+        {"text": "Yet Indonesia is today a net importer of cloves, consuming more than any other market in the world.", "page": "p.255"},
+        {"text": "The Spice Islands still smell of spices, but they come from Zanzibar and are inhaled in cigarettes.", "page": "p.255"}
+      ]
+    },
+    {
+      "key": "ch99_new_england_aceh_pepper",
+      "name": "New England pepper trade: Aceh to Boston, re-exported to Europe and the Levant",
+      "route_kind": "trade",
+      "waypoints": ["aceh", "cape_of_good_hope", "boston", "levant"],
+      "legs": [
+        {"from": "aceh", "to": "cape_of_good_hope", "mode": "sea_open", "note": "route implied"},
+        {"from": "cape_of_good_hope", "to": "boston", "mode": "sea_open", "note": ""},
+        {"from": "boston", "to": "levant", "mode": "sea_open", "note": "'often reshipped it to Europe and even the Levant'"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": ["American (New England)"],
+      "vessels": ["swift-sailing New England ships"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cut-price private trade with minimal crews and no overheads, undercutting the Dutch",
+      "period_label": "'1890s' per text (probably c. 1790s-1840s)",
+      "period_start": 1790, "period_end": 1900,
+      "summary": "Keay calls this the most successful branch of the late spice trade: fast New England ships with small crews carried Aceh's pepper to Boston and often reshipped it to Europe and the Levant, undercutting the Dutch. The text dates this to 'the 1890s'.",
+      "evidence": "explicit",
+      "pages": ["p.255-256"],
+      "quotes": [
+        {"text": "the most successful arm of the spice trade was a cut-price operation involving Aceh’s pepper and American vessels.", "page": "p.255-256"},
+        {"text": "the swift-sailing New England ships carried Sumatran pepper to Boston, often reshipped it to Europe and even the Levant, and still managed to undercut the Dutch.", "page": "p.256"}
+      ]
+    },
+    {
+      "key": "ch99_singapore_spice_entrepot",
+      "name": "Singapore as the world's spice entrepôt",
+      "route_kind": "trade",
+      "waypoints": ["malay_peninsula", "singapore"],
+      "legs": [
+        {"from": "malay_peninsula", "to": "singapore", "mode": "sea_coastal", "note": "spice gardens on the Malay peninsula supply the market"}
+      ],
+      "commodities": {"spices": ["pepper", "nutmeg", "cloves"], "other": []},
+      "carriers": ["British"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Free-port entrepôt succeeding Melaka and Batavia",
+      "period_label": "1819-present",
+      "period_start": 1819, "period_end": 2005,
+      "summary": "After Raffles took it in 1819, Singapore replaced Melaka and Batavia as the region's commercial hub and became, and remains, the world's major spice market and entrepôt, even though spices are a negligible share of its trade.",
+      "evidence": "implied",
+      "pages": ["p.256"],
+      "quotes": [
+        {"text": "Spice gardens were established on the Malay peninsula, and Singapore did indeed become the world’s major spice market and entrepot. It still is. But as a percentage of its total trade, spices were, and are, negligible.", "page": "p.256"}
+      ]
+    }
+  ]
+}

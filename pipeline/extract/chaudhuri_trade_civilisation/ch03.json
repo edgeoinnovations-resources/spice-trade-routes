@@ -1,0 +1,3852 @@
+{
+ "book_id": "chaudhuri_trade_civilisation",
+ "chapter": {
+  "number": 3,
+  "label": "Chapter 3",
+  "title": "The Portuguese seaborne empire in the Indian Ocean",
+  "pdf_pages": [
+   76,
+   92
+  ],
+  "printed_pages": "63-79",
+  "summary": "Chaudhuri describes the Portuguese breaking into Indian Ocean trade (Dias 1487-8, da Gama 1498-9, Cabral 1500) and the Venetian fear that spices 'which came by way of Cairo' would be diverted round the Cape to Lisbon and Antwerp. He divides the Estado da India into three phases: conquest of key emporia to 1515 (Goa, Malacca, Hormuz, but not Aden); a semi-monopoly of pepper and spices through forts, patrols, cartazes and the annual blockade of Bab al-Mandeb (1515-60); and, after 1560, revival of the Red Sea pepper route through Aceh and blockade-running, while Goa developed the lucrative Macau-Nagasaki silk-for-silver voyage. The chapter maps the Portuguese network from Sofala and Mozambique to Diu, the Malabar ports, Colombo, São Tomé, Hugli, Malacca, the Moluccas, Macau and Nagasaki. It argues that regional and trans-oceanic flows adjusted and redirected themselves rather than being stopped. (OCR lacks printed p.63, the chapter's opening page; p.64 and p.65 are interleaved with the end of Chapter 2 in the PDF.)",
+  "period_label": "1415-1640 (mainly 1498-1600)",
+  "period_start": 1415,
+  "period_end": 1640
+ },
+ "places": [
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Portuguese capital to which the Cape route diverted pepper and spices; base of annual fleets to the Indies; spice trade declared a royal monopoly in 1505.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "p.64",
+    "p.66-69",
+    "p.71"
+   ],
+   "quote": {
+    "text": "In spite of the large volume of pepper and spices brought to Lisbon and marketed through Antwerp",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "port",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "Market through which Lisbon's pepper and spices were sold in northern Europe.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "p.65",
+    "p.69"
+   ],
+   "quote": {
+    "text": "In spite of the large volume of pepper and spices brought to Lisbon and marketed through Antwerp",
+    "page": "p.65"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Mediterranean maritime leader whose monopoly of spices bought at Alexandria and Beirut was threatened by the Cape route; set up a 'Giunta on the Spice Trade' in 1502.",
+   "spices": [
+    "spices",
+    "pepper"
+   ],
+   "pages": [
+    "p.64-65",
+    "p.67",
+    "p.69"
+   ],
+   "quote": {
+    "text": "the spices which should come from Calicut, Cochin, and other places in India to Alexandria or Beyrout, and later come to Venice, and in this place become monopolized",
+    "page": "p.64"
+   }
+  },
+  {
+   "key": "beirut",
+   "name": "Beirut",
+   "historical_names": [
+    "Beyrout"
+   ],
+   "modern_location": "Lebanon",
+   "type": "port",
+   "lat": 33.9,
+   "lon": 35.5,
+   "coord_confidence": "exact",
+   "role": "One of the three traditional Levantine export markets for spices (with Cairo and Alexandria).",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "p.64",
+    "p.67"
+   ],
+   "quote": {
+    "text": "Political troubles in the Ottoman Empire and in Egypt had led to a drastic reduction in the supply of spices available for sale in Cairo, Alexandria, and Beirut, the three traditional export markets in the Levant.",
+    "page": "p.67"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Traditional Levantine spice market; spice prices soared there after the Portuguese irruption, but pepper was plentiful again from the 1550s.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "p.64",
+    "p.67",
+    "p.69",
+    "p.75"
+   ],
+   "quote": {
+    "text": "From the 1550s European dealers began to note that pepper was once again available in substantial quantities in Alexandria and Italy.",
+    "page": "p.75"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "'Grand Cairo', whose Muslim merchants sent great fleets to Calicut every year; one of the three traditional spice markets.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "p.64",
+    "p.67"
+   ],
+   "quote": {
+    "text": "The Muslim traders of Grand Cairo, Gaspar Correa noted, brought to the port every year great fleets of ships",
+    "page": "p.67"
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut (Kozhikode)",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "'The greatest spice market in the Indian Ocean', ruled by the Samudri; da Gama's first destination; bombarded by Cabral in 1500.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "p.64",
+    "p.67-68",
+    "p.79"
+   ],
+   "quote": {
+    "text": "It must have been known in every merchant house from Malacca to Venice that Calicut acted as the greatest spice market in the Indian Ocean.",
+    "page": "p.67"
+   }
+  },
+  {
+   "key": "cochin",
+   "name": "Cochin (Kochi)",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "Malabar source of spices for Venice; later Portuguese base controlling the Malabar trade.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.64",
+    "p.73",
+    "p.77"
+   ],
+   "quote": {
+    "text": "the spices which should come from Calicut, Cochin, and other places in India to Alexandria or Beyrout, and later come to Venice, and in this place become monopolized",
+    "page": "p.64"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [
+    "Goa Dorado"
+   ],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Taken in 1510; capital of the Estado da India and seat of the viceroy; handled horse imports from the Gulf for the Deccan; base of the Great Ship to Macau and Nagasaki; most populous port in India by the 1580s.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.68-69",
+    "p.71",
+    "p.74",
+    "p.76-77"
+   ],
+   "quote": {
+    "text": "Goa itself, according to the author, in the size of its population and the sumptuousness of its buildings was the most important and populous port in India",
+    "page": "p.77"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Captured 1511, the first of Albuquerque's three 'keys'; Portuguese carracks controlled the strait; depended on Javanese rice; attacked by Aceh.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.68-69",
+    "p.71",
+    "p.74-75",
+    "p.77",
+    "p.79"
+   ],
+   "quote": {
+    "text": "The first is Malacca, the second Aden, and the third Hormuz.",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Second 'key' of the Indian Ocean; Albuquerque's attack failed in 1513, the only Portuguese reverse in mastering the sea-lanes.",
+   "spices": [],
+   "pages": [
+    "p.64",
+    "p.69",
+    "p.71"
+   ],
+   "quote": {
+    "text": "The failure of Albuquerque to capture Aden in 1513 was the only reverse suffered by the Portuguese in their effort to master the sea-lanes of the Indian Ocean.",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [
+    "Hurmuz"
+   ],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Third 'key', captured 1515; destination of goods seized by Ottoman corsairs at Muscat (1581).",
+   "spices": [],
+   "pages": [
+    "p.65",
+    "p.69",
+    "p.74",
+    "p.79"
+   ],
+   "quote": {
+    "text": "The first is Malacca, the second Aden, and the third Hormuz.",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "East African gold port that Almeida was ordered to capture and fortify; once a major gold supplier.",
+   "spices": [],
+   "pages": [
+    "p.68",
+    "p.77",
+    "p.79"
+   ],
+   "quote": {
+    "text": "Sofala had once been a major supplier of African gold.",
+    "page": "p.77"
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "East African city-state stormed by the Portuguese under Almeida.",
+   "spices": [],
+   "pages": [
+    "p.68",
+    "p.79"
+   ],
+   "quote": {
+    "text": "Almeida was instructed to capture and fortify Sofala and Kilwa in East Africa. He was to build a fortress on the Angediva Islands off the Konkan coast of India",
+    "page": "p.68"
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique Island",
+   "historical_names": [
+    "Mozambique"
+   ],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "Fortified Portuguese base commanding the East African coast; traded with Cambay in Gujarati cotton cloth.",
+   "spices": [],
+   "pages": [
+    "p.77",
+    "p.79"
+   ],
+   "quote": {
+    "text": "Mozambique under the Portuguese continued to have important commercial links with Cambay, particularly in the sale of Gujarat's cotton cloth.",
+    "page": "p.77"
+   }
+  },
+  {
+   "key": "anjediva",
+   "name": "Angediva Islands",
+   "historical_names": [
+    "Angediva Islands"
+   ],
+   "modern_location": "Anjediva, off Karwar, Karnataka, India",
+   "type": "island",
+   "lat": 14.75,
+   "lon": 74.11,
+   "coord_confidence": "exact",
+   "role": "Islands off the Konkan coast where Almeida was to build a fortress.",
+   "spices": [],
+   "pages": [
+    "p.68"
+   ],
+   "quote": {
+    "text": "Almeida was instructed to capture and fortify Sofala and Kilwa in East Africa. He was to build a fortress on the Angediva Islands off the Konkan coast of India",
+    "page": "p.68"
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "Gujarati island-port of Malik Ayaz; Egyptian-Gujarati fleet defeated off Diu in 1509; Portuguese fort from 1535-8, whole island from 1555.",
+   "spices": [],
+   "pages": [
+    "p.68",
+    "p.71-73",
+    "p.77"
+   ],
+   "quote": {
+    "text": "in the great naval battle off Diu the combined Egyptian and Gujarati ships were defeated and scattered.",
+    "page": "p.68"
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Chaul",
+   "historical_names": [],
+   "modern_location": "Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "Where the Mamluk fleet surprised the Portuguese in 1508; later a Portuguese-settled town.",
+   "spices": [],
+   "pages": [
+    "p.68",
+    "p.77"
+   ],
+   "quote": {
+    "text": "in 1508 the Portuguese faced their greatest naval challenge when a formidable Egyptian fleet under the command of Amir Hussain arrived in Gujarat and joined up with the forces of Malik Ayaz, the governor of the port of Diu.",
+    "page": "p.68"
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay (Khambhat)",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "Gujarati port whose Red Sea trade survived as long as it stayed open; looted in 1530; Portuguese private traders settled from 1509; linked to Mozambique.",
+   "spices": [],
+   "pages": [
+    "p.71-73",
+    "p.77"
+   ],
+   "quote": {
+    "text": "from as early as 1509, Portuguese traders had begun to settle in Cambay and to inter-marry with the local women.",
+    "page": "p.73"
+   }
+  },
+  {
+   "key": "bassein",
+   "name": "Bassein (Vasai)",
+   "historical_names": [],
+   "modern_location": "Vasai, Maharashtra, India",
+   "type": "port",
+   "lat": 19.33,
+   "lon": 72.81,
+   "coord_confidence": "exact",
+   "role": "Ceded 1534; Gujarat's Red Sea-bound ships had to buy cartazes here and pay duties on return.",
+   "spices": [],
+   "pages": [
+    "p.72",
+    "p.77"
+   ],
+   "quote": {
+    "text": "merchantmen bound for the Red Sea from Gujarat were to buy cartazes at Bassein and on the return voyage pay duties there.",
+    "page": "p.72"
+   }
+  },
+  {
+   "key": "bombay",
+   "name": "Bombay",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 18.95,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "Fishing settlement with a deep-water harbour, included in the 1534 cession to the Portuguese.",
+   "spices": [],
+   "pages": [
+    "p.72"
+   ],
+   "quote": {
+    "text": "Included in the treaty was the fishing settlement of Bombay with its deep-water harbour.",
+    "page": "p.72"
+   }
+  },
+  {
+   "key": "daman",
+   "name": "Daman",
+   "historical_names": [],
+   "modern_location": "Daman, India",
+   "type": "port",
+   "lat": 20.42,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "Acquired 1559, completing Portuguese naval control of the Gulf of Cambay.",
+   "spices": [],
+   "pages": [
+    "p.73",
+    "p.77"
+   ],
+   "quote": {
+    "text": "The final naval control of the Gulf of Cambay was completed in 1559 when the small town of Daman, on the opposite side of Diu in the Gulf, was acquired.",
+    "page": "p.73"
+   }
+  },
+  {
+   "key": "surat",
+   "name": "Surat",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 21.17,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "Gujarati port looted and burned by the Portuguese in 1530.",
+   "spices": [],
+   "pages": [
+    "p.72"
+   ],
+   "quote": {
+    "text": "Although the Portuguese forces looted and burned Cambay, Surat, and Rander, the fortress of Diu itself remained impregnable.",
+    "page": "p.72"
+   }
+  },
+  {
+   "key": "deccan",
+   "name": "Up-country Deccan",
+   "historical_names": [],
+   "modern_location": "Deccan plateau (Bijapur as representative), India",
+   "type": "region",
+   "lat": 16.8,
+   "lon": 75.7,
+   "coord_confidence": "region",
+   "role": "Up-country market for horses imported through Goa from the Persian Gulf.",
+   "spices": [],
+   "pages": [
+    "p.69"
+   ],
+   "quote": {
+    "text": "The place handled the bulk of the trade passing into up-country Deccan, particularly the valuable traffic in fine horses imported from the Persian Gulf.",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "colombo",
+   "name": "Colombo",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "port",
+   "lat": 6.94,
+   "lon": 79.84,
+   "coord_confidence": "exact",
+   "role": "Portuguese possession in Ceylon, from which the island was indirectly controlled.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "In Ceylon the Portuguese possessed Colombo and maintained a form of indirect political control over the island through nominal indigenous rulers.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "meliapur",
+   "name": "Meliapur (São Tomé)",
+   "historical_names": [
+    "São Tomé",
+    "Meliapur"
+   ],
+   "modern_location": "Mylapore, Chennai, India",
+   "type": "port",
+   "lat": 13.03,
+   "lon": 80.27,
+   "coord_confidence": "exact",
+   "role": "São Tomé on the Coromandel coast, from which Portuguese merchants organised the supply of printed South Indian textiles to Java and the Spice Islands.",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "The supply of printed South Indian cotton textiles, which were sold in large quantities in Java and the Spice Islands, were organised from Sao Tomé",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "chittagong",
+   "name": "Chittagong",
+   "historical_names": [],
+   "modern_location": "Bangladesh",
+   "type": "port",
+   "lat": 22.33,
+   "lon": 91.83,
+   "coord_confidence": "exact",
+   "role": "Deep-water Bengal port where the Portuguese were allowed to settle.",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "the Portuguese were eventually allowed to settle in Chittagong and Satgaon, the two deep-water ports in the province.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Satgaon / Bengal ports",
+   "historical_names": [],
+   "modern_location": "West Bengal, India",
+   "type": "port",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "exact",
+   "role": "Satgaon, deep-water Bengal port where the Portuguese settled; abandoned c. 1580 because of silting.",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "the Portuguese were eventually allowed to settle in Chittagong and Satgaon, the two deep-water ports in the province.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "hugli",
+   "name": "Hugli",
+   "historical_names": [],
+   "modern_location": "Hooghly-Chinsurah, West Bengal, India",
+   "type": "port",
+   "lat": 22.91,
+   "lon": 88.39,
+   "coord_confidence": "exact",
+   "role": "Portuguese private traders' settlement from c. 1580, the centre of a profitable Bengal network until the Mughal expulsion of 1632.",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "In about 1580 the Portuguese private traders shifted their settlement to a town much further up the river, which later became known as the famous commercial city of Hugli",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [],
+   "modern_location": "Java, Indonesia",
+   "type": "island",
+   "lat": -7.0,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Supplied rice to Malacca; market for South Indian printed cottons; its eastern commercial towns visited by Alvim and Pires in 1513.",
+   "spices": [],
+   "pages": [
+    "p.74-75"
+   ],
+   "quote": {
+    "text": "But Malacca was dependent on rice supplies from Java and it was dangerously close to the military power of the sultans of Johore and the Sumatran kingdom of Acheh.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "aceh",
+   "name": "Aceh",
+   "historical_names": [
+    "Acheh"
+   ],
+   "modern_location": "Banda Aceh, Sumatra",
+   "type": "port",
+   "lat": 5.55,
+   "lon": 95.32,
+   "coord_confidence": "exact",
+   "role": "North Sumatran sultanate whose naval power the Portuguese never curbed; its Red Sea contacts brought Ottoman guns and revived the Red Sea pepper route; attacked Malacca.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.66",
+    "p.74-75"
+   ],
+   "quote": {
+    "text": "the pepper trade began to revive through the Red Sea and the Mediterranean, largely as a result of the Portuguese failure to curb the formidable maritime power of the North Sumatran sultanate in Acheh, combined with the ineffectiveness of the naval blockade in Bab-al-Mandeb.",
+    "page": "p.66"
+   }
+  },
+  {
+   "key": "ambon",
+   "name": "Ambon",
+   "historical_names": [
+    "Amboina"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "port",
+   "lat": -3.7,
+   "lon": 128.18,
+   "coord_confidence": "exact",
+   "role": "One of the four main spice-producing islands whose exports collapsed after the fall of Malacca.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "The export of rare spices from the four main producing islands — Amboina, Banda, Tidore, and Ternate — had collapsed as a result of the fall of Malacca.",
+    "page": "p.75"
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda Islands",
+   "historical_names": [
+    "Banda"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "One of the four main producing islands (nutmeg and mace).",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "The export of rare spices from the four main producing islands — Amboina, Banda, Tidore, and Ternate — had collapsed as a result of the fall of Malacca.",
+    "page": "p.75"
+   }
+  },
+  {
+   "key": "tidore",
+   "name": "Tidore",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.68,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "Clove island where the Portuguese were well received; visited by Magellan's fleet in 1521.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "The Portuguese were well received at both Tidore and Ternate, which were also visited by the Spanish fleet of Magellan in 1521.",
+    "page": "p.75"
+   }
+  },
+  {
+   "key": "ternate",
+   "name": "Ternate",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.79,
+   "lon": 127.37,
+   "coord_confidence": "exact",
+   "role": "Clove island where the Portuguese were well received; visited by Magellan's fleet in 1521.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "The Portuguese were well received at both Tidore and Ternate, which were also visited by the Spanish fleet of Magellan in 1521.",
+    "page": "p.75"
+   }
+  },
+  {
+   "key": "macau",
+   "name": "Macau",
+   "historical_names": [
+    "Macao"
+   ],
+   "modern_location": "China",
+   "type": "port",
+   "lat": 22.19,
+   "lon": 113.54,
+   "coord_confidence": "exact",
+   "role": "Portuguese enclave (Cidade do Nome de Deus) and hub of the silk-for-silver trade with Japan; governed by the Great Ship's captain-general until 1623.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.75-77"
+   ],
+   "quote": {
+    "text": "the Lisbon government allowed only one “Great Ship” to make the annual voyage from Goa to Macau and Nagasaki; the captain-general of the voyage also acted as the temporary governor of Macau",
+    "page": "p.76"
+   }
+  },
+  {
+   "key": "nagasaki",
+   "name": "Nagasaki",
+   "historical_names": [],
+   "modern_location": "Japan",
+   "type": "port",
+   "lat": 32.74,
+   "lon": 129.87,
+   "coord_confidence": "exact",
+   "role": "Japanese terminus of the Great Ship; Japanese silver exported for Chinese silk; Portuguese banned in 1639.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.75-77"
+   ],
+   "quote": {
+    "text": "The Portuguese traders were able to export silver from Japan in return for supplying Chinese silk.",
+    "page": "p.76"
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Muscat",
+   "historical_names": [],
+   "modern_location": "Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "Portuguese-held port looted and burned by the Ottoman corsair Ali Bey in 1581.",
+   "spices": [],
+   "pages": [
+    "p.73-74"
+   ],
+   "quote": {
+    "text": "In the harbour they took a large galliot laden with goods bound for Hurmuz.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "ceuta",
+   "name": "Ceuta",
+   "historical_names": [],
+   "modern_location": "Ceuta, Spanish North Africa",
+   "type": "port",
+   "lat": 35.89,
+   "lon": -5.32,
+   "coord_confidence": "exact",
+   "role": "Moroccan commercial city conquered by Portugal in 1415, the start of the chain of events leading to the Cape route.",
+   "spices": [],
+   "pages": [
+    "p.64"
+   ],
+   "quote": {
+    "text": "The voyage of Bartolomeu Dias round the Cape of Good Hope in 1487-8 was the penultimate act in a chain of chronological events that had begun with Portugal's conquest in 1415 of the Moroccan commercial city of Ceuta.",
+    "page": "p.64"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Almeida's orders: Sofala, Kilwa and the Angediva Islands; Bartolomeu Dias rounds the Cape of Good Hope (1487-8); Cabral's fleet to Calicut and back (1500-1); Cape route: Malabar pepper to Lisbon and Antwerp; Portuguese interception of shipping off Hadramaut (1502-3); Vasco da Gama's first voyage: Lisbon to Calicut via East Africa.",
+   "spices": [],
+   "pages": [
+    "p.64",
+    "p.65",
+    "p.66-67",
+    "p.67",
+    "p.67-68",
+    "p.68",
+    "p.69",
+    "p.71"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "east_africa_coast",
+   "name": "East Africa",
+   "historical_names": [],
+   "modern_location": "East African coast (Swahili coast)",
+   "type": "region",
+   "lat": -4.0,
+   "lon": 39.7,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Goa's chain of forts, patrols and cartazes (1515-60); Vasco da Gama's first voyage: Lisbon to Calicut via East Africa.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.66-67",
+    "p.69"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.35,
+   "coord_confidence": "approx",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Aceh's pepper trade to the Red Sea; Annual Portuguese blockade of Bab al-Mandeb; Annual fleets of Cairo's Muslim merchants to Calicut (Malabar-Red Sea voyages); Goa's chain of forts, patrols and cartazes (1515-60); Gujarat-Red Sea ships under the Bassein cartaz regime (from 1534); Gujarati Red Sea trade from Diu and Cambay; Mamluk fleet to Gujarat and the battles of Chaul and Diu (1508-9); Ottoman bronze guns to Aceh; Portuguese plan to close the Red Sea to spices; Pre-Portuguese spice route: Calicut and Cochin via Cairo to Alexandria and Venice; Revival of the Red Sea pepper route to Alexandria and Italy (from the 1550s).",
+   "spices": [],
+   "pages": [
+    "p.64-65",
+    "p.65-66",
+    "p.66",
+    "p.67",
+    "p.68",
+    "p.68-69",
+    "p.69",
+    "p.71",
+    "p.72",
+    "p.75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "red_sea",
+   "name": "Red Sea",
+   "historical_names": [],
+   "modern_location": "Red Sea",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Aceh's pepper trade to the Red Sea; Annual fleets of Cairo's Muslim merchants to Calicut (Malabar-Red Sea voyages); Gujarat-Red Sea ships under the Bassein cartaz regime (from 1534); Gujarati Red Sea trade from Diu and Cambay; Mamluk fleet to Gujarat and the battles of Chaul and Diu (1508-9); Ottoman bronze guns to Aceh; Portuguese plan to close the Red Sea to spices; Pre-Portuguese spice route: Calicut and Cochin via Cairo to Alexandria and Venice; Revival of the Red Sea pepper route to Alexandria and Italy (from the 1550s).",
+   "spices": [],
+   "pages": [
+    "p.64-65",
+    "p.65-66",
+    "p.66",
+    "p.67",
+    "p.68",
+    "p.68-69",
+    "p.71",
+    "p.72",
+    "p.75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "Western India",
+   "historical_names": [],
+   "modern_location": "West coast of India (generic point)",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 72.8,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Goa's chain of forts, patrols and cartazes (1515-60); Portuguese interception of shipping off Hadramaut (1502-3); Portuguese plan to close the Red Sea to spices; Pre-Portuguese spice route: India to Beirut and Venice; Revival of the Red Sea pepper route to Alexandria and Italy (from the 1550s).",
+   "spices": [],
+   "pages": [
+    "p.64",
+    "p.65",
+    "p.65-66",
+    "p.66",
+    "p.67",
+    "p.68-69",
+    "p.69",
+    "p.75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "levant",
+   "name": "Syrian coast (Mediterranean ports)",
+   "historical_names": [],
+   "modern_location": "Syria / Lebanon coast",
+   "type": "region",
+   "lat": 34.5,
+   "lon": 35.9,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Pre-Portuguese spice route: India to Beirut and Venice.",
+   "spices": [],
+   "pages": [
+    "p.64",
+    "p.67"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Between Iran and Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "approx",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Albuquerque's capture of Hormuz (1515); Goa's chain of forts, patrols and cartazes (1515-60); Persian Gulf horses through Goa to the Deccan; Portuguese shipping from Muscat to Hormuz.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.68-69",
+    "p.69",
+    "p.74"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Albuquerque's capture of Malacca (1511); Goa's annual trade to Bengal (Satgaon and Chittagong); Goa's trade to Chittagong; Gujarat's annual voyage to the East Indies cut off by Malacca's fall; Portuguese private trade network centred on Hugli; The Great Ship: Goa to Macau and Nagasaki.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.69",
+    "p.71",
+    "p.74",
+    "p.75",
+    "p.75-77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.3,
+   "coord_confidence": "approx",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Achenese attacks on Portuguese Malacca; Albuquerque's capture of Malacca (1511); Gujarat's annual voyage to the East Indies cut off by Malacca's fall; São Tomé (Meliapur) printed textiles to Java and the Spice Islands; The Great Ship: Goa to Macau and Nagasaki.",
+   "spices": [],
+   "pages": [
+    "p.66",
+    "p.69",
+    "p.71",
+    "p.74",
+    "p.74-75",
+    "p.75",
+    "p.75-77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hadramawt",
+   "name": "Hadramaut",
+   "historical_names": [],
+   "modern_location": "Hadhramaut, Yemen",
+   "type": "region",
+   "lat": 15.6,
+   "lon": 48.5,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Portuguese interception of shipping off Hadramaut (1502-3).",
+   "spices": [],
+   "pages": [
+    "p.65"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "al_shihr",
+   "name": "al-Shihr",
+   "historical_names": [],
+   "modern_location": "Ash Shihr, Hadhramaut, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.61,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Ottoman corsair Ali Bey's raid from al-Shihr to Muscat (1581).",
+   "spices": [],
+   "pages": [
+    "p.73-74"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ras al-Hadd",
+   "historical_names": [],
+   "modern_location": "Ras al Hadd, Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Ottoman corsair Ali Bey's raid from al-Shihr to Muscat (1581).",
+   "spices": [],
+   "pages": [
+    "p.73-74"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku)",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: São Tomé (Meliapur) printed textiles to Java and the Spice Islands.",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "east_java",
+   "name": "Eastern Java (commercial towns)",
+   "historical_names": [],
+   "modern_location": "north-east Java coast (Gresik/Tuban area), Indonesia",
+   "type": "region",
+   "lat": -7.0,
+   "lon": 112.6,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Alvim and Tomé Pires to Java and on to the Spice Islands (1513).",
+   "spices": [],
+   "pages": [
+    "p.74-75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "indonesian_archipelago",
+   "name": "Indonesian islands",
+   "historical_names": [],
+   "modern_location": "Indonesian archipelago",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 112.0,
+   "coord_confidence": "region",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Javanese and Malay shipping of Banda nutmeg and mace; Javanese and Malay shipping of Moluccan cloves through the archipelago.",
+   "spices": [],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Magellan's Spanish fleet reaches Tidore and Ternate (1521).",
+   "spices": [],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_magellan",
+   "name": "Strait of Magellan",
+   "historical_names": [],
+   "modern_location": "Chile",
+   "type": "strait",
+   "lat": -53.5,
+   "lon": -70.5,
+   "coord_confidence": "approx",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Magellan's Spanish fleet reaches Tidore and Ternate (1521).",
+   "spices": [],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "manila",
+   "name": "Manila",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "port",
+   "lat": 14.59,
+   "lon": 120.97,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: Goa's Far Eastern branch: Macau to the Philippines.",
+   "spices": [],
+   "pages": [
+    "p.66"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mangalore",
+   "name": "Mangalore",
+   "historical_names": [],
+   "modern_location": "Mangaluru, Karnataka, India",
+   "type": "port",
+   "lat": 12.87,
+   "lon": 74.84,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: The Estado da India chain of ports, 1580s (Livro das cidades).",
+   "spices": [],
+   "pages": [
+    "p.77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cannanore",
+   "name": "Cannanore",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 11.87,
+   "lon": 75.37,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: The Estado da India chain of ports, 1580s (Livro das cidades).",
+   "spices": [],
+   "pages": [
+    "p.77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cranganore",
+   "name": "Cranganore",
+   "historical_names": [],
+   "modern_location": "Kodungallur, Kerala, India",
+   "type": "port",
+   "lat": 10.22,
+   "lon": 76.2,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: The Estado da India chain of ports, 1580s (Livro das cidades).",
+   "spices": [],
+   "pages": [
+    "p.77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quilon",
+   "name": "Quilon (Kollam)",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 8.89,
+   "lon": 76.59,
+   "coord_confidence": "exact",
+   "role": "Waypoint (chokepoint or geographic transit point) on: The Estado da India chain of ports, 1580s (Livro das cidades).",
+   "spices": [],
+   "pages": [
+    "p.77"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch03_dias_cape",
+   "name": "Bartolomeu Dias rounds the Cape of Good Hope (1487-8)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown expedition"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1487-8",
+   "period_start": 1487,
+   "period_end": 1488,
+   "summary": "Dias's rounding of the Cape was the penultimate step in a sequence begun by the conquest of Ceuta in 1415, resting on Portuguese experience of the heavy seas of the Atlantic.",
+   "evidence": "explicit",
+   "pages": [
+    "p.64"
+   ],
+   "quotes": [
+    {
+     "text": "The voyage of Bartolomeu Dias round the Cape of Good Hope in 1487-8 was the penultimate act in a chain of chronological events that had begun with Portugal's conquest in 1415 of the Moroccan commercial city of Ceuta.",
+     "page": "p.64"
+    }
+   ]
+  },
+  {
+   "key": "ch03_da_gama_first_voyage",
+   "name": "Vasco da Gama's first voyage: Lisbon to Calicut via East Africa",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "east_africa_coast",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "east_africa_coast",
+     "mode": "sea_coastal",
+     "note": "up the East African coast"
+    },
+    {
+     "from": "east_africa_coast",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1497-9",
+   "period_start": 1497,
+   "period_end": 1499,
+   "summary": "Da Gama's voyage mattered to Lisbon because it linked the East African ports of call with India's west coast, and it went to Calicut, known 'from Malacca to Venice' as the greatest spice market. He returned to Lisbon in 1499.",
+   "evidence": "explicit",
+   "pages": [
+    "p.66-67"
+   ],
+   "quotes": [
+    {
+     "text": "the first expedition of Vasco da Gama was significant to the Lisbon policy makers for the link it made between the ports of call in East Africa and those on the western coast of India",
+     "page": "p.67"
+    },
+    {
+     "text": "It must have been known in every merchant house from Malacca to Venice that Calicut acted as the greatest spice market in the Indian Ocean.",
+     "page": "p.67"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cabral_voyage",
+   "name": "Cabral's fleet to Calicut and back (1500-1)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Indian Ocean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "gold (one caravel from 'the gold-mine')"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown (10 ships)",
+    "syndicates of Portuguese nobles and Italian financiers (3 ships)"
+   ],
+   "vessels": [
+    "13 ships (caravels)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Armed trade: Muslim (Arab) ships and goods to be seized, Indian traders spared; Calicut bombarded for two days",
+   "period_label": "1500-1",
+   "period_start": 1500,
+   "period_end": 1501,
+   "summary": "Cabral left Lisbon on 9 March 1500 with thirteen ships, brought back large quantities of pepper and spices, and bombarded Calicut, showing that unarmed trading in the Indian Ocean was over. In 1501 Venice learned that caravels laden with spices had reached Portugal from Calicut.",
+   "evidence": "explicit",
+   "pages": [
+    "p.64",
+    "p.67-68"
+   ],
+   "quotes": [
+    {
+     "text": "who left Lisbon on 9 March 1500 with thirteen ships, ten of which belonged to the crown and the rest to different syndicates of Portuguese noblemen and Italian financiers.",
+     "page": "p.68"
+    },
+    {
+     "text": "Cabral's voyage is chiefly remembered for the large quantities of pepper and spices brought back to Lisbon and, more ominously for the Asian merchants, for the bombardment of Calicut, which lasted for two days.",
+     "page": "p.68"
+    },
+    {
+     "text": "Three of the said caravels came from Calicut and one from the gold-mine which had a large quantity of gold",
+     "page": "p.64"
+    }
+   ]
+  },
+  {
+   "key": "ch03_venetian_route_alexandria",
+   "name": "Pre-Portuguese spice route: Calicut and Cochin via Cairo to Alexandria and Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "bab_el_mandeb",
+    "red_sea",
+    "cairo",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "red_sea",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "Red Sea to Cairo"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile"
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Mediterranean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "gold and silver (paid by buyers at Venice)"
+    ]
+   },
+   "carriers": [
+    "Muslim merchants of Cairo",
+    "Venetians"
+   ],
+   "vessels": [
+    "annual fleets of the Cairo merchants"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay; Venice monopolised resale to 'all the world'",
+   "period_label": "15th c. - 1500",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "As Priuli wrote in 1501, spices from Calicut, Cochin and other Indian ports went to Alexandria or Beirut and then to Venice, which monopolised them and drew in buyers' gold and silver. The Cape route threatened to divert 'all the spices which came by way of Cairo' to Portugal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.64-65",
+    "p.67"
+   ],
+   "quotes": [
+    {
+     "text": "the spices which should come from Calicut, Cochin, and other places in India to Alexandria or Beyrout, and later come to Venice, and in this place become monopolized",
+     "page": "p.64"
+    },
+    {
+     "text": "all the spices which came by way of Cairo will be controlled in Portugal, because of the caravels which will go to India, to Calicut, and other places to take them",
+     "page": "p.64-65"
+    }
+   ]
+  },
+  {
+   "key": "ch03_venetian_route_beirut",
+   "name": "Pre-Portuguese spice route: India to Beirut and Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "india_west_coast",
+    "levant",
+    "beirut",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "india_west_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "india_west_coast",
+     "to": "levant",
+     "mode": "unknown",
+     "note": "route to the Levant not specified"
+    },
+    {
+     "from": "levant",
+     "to": "beirut",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "beirut",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Mediterranean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "15th c. - 1502",
+   "period_start": 1400,
+   "period_end": 1502,
+   "summary": "Beirut was the second Mediterranean outlet of the Venetian spice trade and one of the three traditional Levantine markets. It was disrupted by Ottoman-Venetian war in 1499-1502. How spices reached Beirut is not described in this chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.64",
+    "p.67"
+   ],
+   "quotes": [
+    {
+     "text": "the spices which should come from Calicut, Cochin, and other places in India to Alexandria or Beyrout, and later come to Venice, and in this place become monopolized",
+     "page": "p.64"
+    },
+    {
+     "text": "Political troubles in the Ottoman Empire and in Egypt had led to a drastic reduction in the supply of spices available for sale in Cairo, Alexandria, and Beirut, the three traditional export markets in the Levant.",
+     "page": "p.67"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cairo_merchants_calicut_fleets",
+   "name": "Annual fleets of Cairo's Muslim merchants to Calicut (Malabar-Red Sea voyages)",
+   "route_kind": "trade",
+   "waypoints": [
+    "red_sea",
+    "bab_el_mandeb",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "red_sea",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Muslim traders of Grand Cairo"
+   ],
+   "vessels": [
+    "great fleets of ships"
+   ],
+   "seasonality": "Every year",
+   "duration": "",
+   "method": "Regular voyages, with the Muslim merchants allied to the Samudri of Calicut",
+   "period_label": "15th c. - c. 1505",
+   "period_start": 1400,
+   "period_end": 1505,
+   "summary": "Every year the Muslim merchants of Cairo brought great fleets to Calicut, where they were friends and supporters of the Samudri. The Portuguese dislocated these regular Malabar-Red Sea voyages, pushing spice prices in Alexandria to great heights.",
+   "evidence": "explicit",
+   "pages": [
+    "p.67"
+   ],
+   "quotes": [
+    {
+     "text": "The Muslim traders of Grand Cairo, Gaspar Correa noted, brought to the port every year great fleets of ships",
+     "page": "p.67"
+    },
+    {
+     "text": "The origin of the scarcity and the dislocation of the regular commercial voyages between Malabar and the Red Sea was of course in the policy adopted by the Portuguese.",
+     "page": "p.67"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cape_route_lisbon_antwerp",
+   "name": "Cape route: Malabar pepper to Lisbon and Antwerp",
+   "route_kind": "trade",
+   "waypoints": [
+    "cochin",
+    "calicut",
+    "cape_of_good_hope",
+    "lisbon",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "calicut",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    },
+    {
+     "from": "lisbon",
+     "to": "antwerp",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown (royal monopoly from 1505)"
+   ],
+   "vessels": [
+    "large annual fleets",
+    "carracks"
+   ],
+   "seasonality": "Annual fleets",
+   "duration": "",
+   "method": "Royal monopoly; diversion of the spice trade from Alexandria and Venice",
+   "period_label": "1501-16th c.",
+   "period_start": 1501,
+   "period_end": 1600,
+   "summary": "Lisbon planned large annual fleets to divert the spice trade round the Cape, and King Manuel made the spice trade a royal monopoly in 1505. Pepper and spices reached Lisbon in large volume and were marketed through Antwerp.",
+   "evidence": "explicit",
+   "pages": [
+    "p.65",
+    "p.67",
+    "p.69",
+    "p.71"
+   ],
+   "quotes": [
+    {
+     "text": "The financial prospects for Portugal in diverting the spice trade around the Cape of Good Hope were clearly apparent to the royal council, and the next few years saw plans for sending out large, annual fleets to the Indies.",
+     "page": "p.67"
+    },
+    {
+     "text": "In spite of the large volume of pepper and spices brought to Lisbon and marketed through Antwerp",
+     "page": "p.65"
+    },
+    {
+     "text": "To the Asian dimension of the Estado da India was added the European one, the diversion of the pepper and spice trade from Alexandria and Venice to Lisbon and Antwerp.",
+     "page": "p.69"
+    },
+    {
+     "text": "By declaring the spice trade a royal monopoly in 1505, Dom Manual made sure that the initial official commitment to India should not pass out of government hands.",
+     "page": "p.71"
+    }
+   ]
+  },
+  {
+   "key": "ch03_red_sea_closure_policy",
+   "name": "Portuguese plan to close the Red Sea to spices",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "india_west_coast",
+    "bab_el_mandeb",
+    "red_sea",
+    "cairo"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "blocked"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": "blocked"
+    },
+    {
+     "from": "red_sea",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "blocked"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices",
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown (blockade)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "A fortress at or near the mouth of the Red Sea to stop spices reaching the Sultan's territory",
+   "period_label": "1505-1515",
+   "period_start": 1505,
+   "period_end": 1515,
+   "summary": "King Manuel's orders to Almeida aimed to cut the Red Sea spice trade with a fortress at its mouth, so that no spices reached the Mamluk Sultan and India could trade only with the Portuguese. The attempt failed at Aden in 1513.",
+   "evidence": "explicit",
+   "pages": [
+    "p.68-69"
+   ],
+   "quotes": [
+    {
+     "text": "by closing it up here they are not able to carry anymore any spices to the territory of the Sultan and everyone in India would lose the illusion of being able to trade anymore except with us.",
+     "page": "p.68"
+    },
+    {
+     "text": "The failure of Albuquerque to capture Aden in 1513 was the only reverse suffered by the Portuguese in their effort to master the sea-lanes of the Indian Ocean.",
+     "page": "p.69"
+    }
+   ]
+  },
+  {
+   "key": "ch03_almeida_east_africa_konkan",
+   "name": "Almeida's orders: Sofala, Kilwa and the Angediva Islands",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "sofala",
+    "kilwa",
+    "anjediva"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sofala",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "anjediva",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Francisco de Almeida's fleet"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1505-9",
+   "period_start": 1505,
+   "period_end": 1509,
+   "summary": "The royal council seemed to have 'a complete key to the emporia trading network'. Almeida was to fortify Sofala and Kilwa and build a fort on the Angediva Islands, and Ceylon and Malacca were proposed in 1506. Kilwa was stormed and its sultan overthrown.",
+   "evidence": "explicit",
+   "pages": [
+    "p.68"
+   ],
+   "quotes": [
+    {
+     "text": "Almeida was instructed to capture and fortify Sofala and Kilwa in East Africa. He was to build a fortress on the Angediva Islands off the Konkan coast of India",
+     "page": "p.68"
+    }
+   ]
+  },
+  {
+   "key": "ch03_mamluk_fleet_1508",
+   "name": "Mamluk fleet to Gujarat and the battles of Chaul and Diu (1508-9)",
+   "route_kind": "military",
+   "waypoints": [
+    "red_sea",
+    "bab_el_mandeb",
+    "diu",
+    "chaul"
+   ],
+   "legs": [
+    {
+     "from": "red_sea",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "diu",
+     "to": "chaul",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Egyptian (Mamluk) fleet under Amir Hussain",
+    "Gujarati forces of Malik Ayaz"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1508-9",
+   "period_start": 1508,
+   "period_end": 1509,
+   "summary": "An Egyptian fleet came to Gujarat, joined Malik Ayaz of Diu, and surprised the Portuguese at Chaul, where Almeida's son was killed. In February 1509 Almeida defeated the combined fleets off Diu.",
+   "evidence": "explicit",
+   "pages": [
+    "p.68"
+   ],
+   "quotes": [
+    {
+     "text": "in 1508 the Portuguese faced their greatest naval challenge when a formidable Egyptian fleet under the command of Amir Hussain arrived in Gujarat and joined up with the forces of Malik Ayaz, the governor of the port of Diu.",
+     "page": "p.68"
+    },
+    {
+     "text": "in the great naval battle off Diu the combined Egyptian and Gujarati ships were defeated and scattered.",
+     "page": "p.68"
+    }
+   ]
+  },
+  {
+   "key": "ch03_gulf_horses_goa_deccan",
+   "name": "Persian Gulf horses through Goa to the Deccan",
+   "route_kind": "trade",
+   "waypoints": [
+    "hormuz",
+    "strait_of_hormuz",
+    "goa",
+    "deccan"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    },
+    {
+     "from": "goa",
+     "to": "deccan",
+     "mode": "land",
+     "note": "up-country"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "fine horses"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "15th-16th c.",
+   "period_start": 1450,
+   "period_end": 1600,
+   "summary": "Goa, taken in 1510, handled most of the trade into the up-country Deccan, especially the valuable traffic in horses from the Persian Gulf. Hormuz stands for the Gulf origin.",
+   "evidence": "explicit",
+   "pages": [
+    "p.68-69"
+   ],
+   "quotes": [
+    {
+     "text": "The place handled the bulk of the trade passing into up-country Deccan, particularly the valuable traffic in fine horses imported from the Persian Gulf.",
+     "page": "p.69"
+    },
+    {
+     "text": "In 1510 the island of Goa was taken from the Adil Shahi dynasty of Bijapur",
+     "page": "p.68-69"
+    }
+   ]
+  },
+  {
+   "key": "ch03_albuquerque_malacca_1511",
+   "name": "Albuquerque's capture of Malacca (1511)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese fleet under Afonso de Albuquerque"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1511",
+   "period_start": 1511,
+   "period_end": 1511,
+   "summary": "Malacca, the first of the 'three keys' of Indian Ocean trade, was captured in 1511. This cut the Gujaratis off from their annual voyage to the East Indies and caused the Moluccan spice export to collapse.",
+   "evidence": "explicit",
+   "pages": [
+    "p.69",
+    "p.71",
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "The first is Malacca, the second Aden, and the third Hormuz.",
+     "page": "p.69"
+    }
+   ]
+  },
+  {
+   "key": "ch03_albuquerque_aden_1513",
+   "name": "Albuquerque's failed attack on Aden (1513)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese fleet under Albuquerque"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1513",
+   "period_start": 1513,
+   "period_end": 1513,
+   "summary": "The failure before Aden was the only reverse in the Portuguese effort to master the sea-lanes, and it left the Red Sea route open.",
+   "evidence": "explicit",
+   "pages": [
+    "p.69",
+    "p.71"
+   ],
+   "quotes": [
+    {
+     "text": "The failure of Albuquerque to capture Aden in 1513 was the only reverse suffered by the Portuguese in their effort to master the sea-lanes of the Indian Ocean.",
+     "page": "p.69"
+    }
+   ]
+  },
+  {
+   "key": "ch03_albuquerque_hormuz_1515",
+   "name": "Albuquerque's capture of Hormuz (1515)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese fleet under Albuquerque"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1515",
+   "period_start": 1515,
+   "period_end": 1515,
+   "summary": "Hormuz, the third 'key', commanded the narrow entrance to the Persian Gulf.",
+   "evidence": "explicit",
+   "pages": [
+    "p.69"
+   ],
+   "quotes": [
+    {
+     "text": "The first is Malacca, the second Aden, and the third Hormuz.",
+     "page": "p.69"
+    }
+   ]
+  },
+  {
+   "key": "ch03_portuguese_raids_arabia_1502",
+   "name": "Portuguese interception of shipping off Hadramaut (1502-3)",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "hadramawt",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "hadramawt",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hadramawt",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese ('Frankish') fleet"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1502-3",
+   "period_start": 1502,
+   "period_end": 1503,
+   "summary": "The Hadrami chronicle records the first appearance of Frankish ships 'en route for India, Hurmuz, and those parts', which took about seven vessels and killed those aboard.",
+   "evidence": "explicit",
+   "pages": [
+    "p.65"
+   ],
+   "quotes": [
+    {
+     "text": "In this year (Radjab) the vessels of the Frank appeared at sea en route for India, Hurmuz, and those parts. They took about seven vessels, killing those on board and making some prisoner.",
+     "page": "p.65"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cartaz_patrol_network",
+   "name": "Goa's chain of forts, patrols and cartazes (1515-60)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "india_west_coast",
+    "strait_of_hormuz",
+    "bab_el_mandeb",
+    "east_africa_coast"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "india_west_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "india_west_coast",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "east_africa_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Estado da India naval patrols"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Semi-monopoly enforced by safe-conduct passes (cartazes), customs duties and regular naval patrol; raids on Gujarat",
+   "period_label": "1515-1560",
+   "period_start": 1515,
+   "period_end": 1560,
+   "summary": "At its height the viceroyalty of Goa enforced a semi-monopoly in pepper and spices through fortified settlements and naval patrols, forcing local traders to buy cartazes and pay customs. Raids punished Gujarat's trade with the Near East.",
+   "evidence": "explicit",
+   "pages": [
+    "p.66",
+    "p.69"
+   ],
+   "quotes": [
+    {
+     "text": "seizing the most profitable ports in East Africa, the Malabar, Konkan, the Persian Gulf, and the strait of Malacca.",
+     "page": "p.66"
+    },
+    {
+     "text": "the viceroyalty of Goa reached the height of its sea-power and was able to enforce a semi-monopoly in the pepper and spice trade.",
+     "page": "p.66"
+    },
+    {
+     "text": "Through a chain of fortified settlements in the Indian Ocean, and backed up by a regular naval patrol, Goa Dorado compelled many local traders to buy safe-conduct passes from the Estado da India and to pay to it customs duties.",
+     "page": "p.66"
+    },
+    {
+     "text": "Raiding expeditions were sent out at frequent intervals to terrorise the prosperous commercial towns of Gujarat and to inflict heavy losses on the profitable trade of the Indian merchants with the Near East.",
+     "page": "p.66"
+    },
+    {
+     "text": "the efforts to eliminate Muslim trade to the Red Sea and East Africa and to compel Indian merchants to buy “cartazes”, or naval passes, from Portuguese officials.",
+     "page": "p.69"
+    }
+   ]
+  },
+  {
+   "key": "ch03_gujarat_east_indies_cut",
+   "name": "Gujarat's annual voyage to the East Indies cut off by Malacca's fall",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "cambay",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace",
+     "pepper"
+    ],
+    "other": [
+     "Gujarati cotton textiles"
+    ]
+   },
+   "carriers": [
+    "Gujarati merchants"
+   ],
+   "vessels": [],
+   "seasonality": "Annual voyage",
+   "duration": "",
+   "method": "",
+   "period_label": "before and after 1511",
+   "period_start": 1450,
+   "period_end": 1530,
+   "summary": "Before 1511 the Gujaratis made an annual voyage to the East Indies via Malacca. The Portuguese capture of Malacca cut it off.",
+   "evidence": "explicit",
+   "pages": [
+    "p.71"
+   ],
+   "quotes": [
+    {
+     "text": "The capture of Malacca had cut off the people of Gujarat from their annual voyage to the East Indies; but, as long as Diu and Cambay remained open, their Red Sea trade could not be effectively stopped.",
+     "page": "p.71"
+    }
+   ]
+  },
+  {
+   "key": "ch03_gujarat_red_sea_diu",
+   "name": "Gujarati Red Sea trade from Diu and Cambay",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "diu",
+    "bab_el_mandeb",
+    "red_sea"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "diu",
+     "mode": "sea_coastal",
+     "note": "Gulf of Cambay"
+    },
+    {
+     "from": "diu",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "cotton textiles"
+    ]
+   },
+   "carriers": [
+    "Gujarati merchants (some with armed warships)"
+   ],
+   "vessels": [],
+   "seasonality": "Trading season (Portuguese blockade timed to it)",
+   "duration": "",
+   "method": "Free Asian trade; continued despite Portuguese blockades",
+   "period_label": "16th c.",
+   "period_start": 1500,
+   "period_end": 1600,
+   "summary": "As long as Diu and Cambay stayed open, Gujarat's Red Sea trade could not be stopped. The Portuguese answered with an annual blockade of Bab al-Mandeb and attempts on Diu.",
+   "evidence": "explicit",
+   "pages": [
+    "p.66",
+    "p.71"
+   ],
+   "quotes": [
+    {
+     "text": "The capture of Malacca had cut off the people of Gujarat from their annual voyage to the East Indies; but, as long as Diu and Cambay remained open, their Red Sea trade could not be effectively stopped.",
+     "page": "p.71"
+    },
+    {
+     "text": "first, to organise a naval blockade of Bab al-Mandeb every year during the trading season and, secondly, to try and capture Diu itself.",
+     "page": "p.71"
+    },
+    {
+     "text": "Even on the other side of the Arabian Sea, where the war squadrons of Goa were most active, the flow of trans-oceanic trade continued.",
+     "page": "p.73"
+    }
+   ]
+  },
+  {
+   "key": "ch03_bab_el_mandeb_blockade",
+   "name": "Annual Portuguese blockade of Bab al-Mandeb",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "bab_el_mandeb"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Estado da India war squadrons"
+   ],
+   "vessels": [],
+   "seasonality": "Every year during the trading season",
+   "duration": "",
+   "method": "Naval blockade",
+   "period_label": "c. 1515-1600",
+   "period_start": 1515,
+   "period_end": 1600,
+   "summary": "Goa sent a blockading squadron to Bab al-Mandeb every trading season. From the 1550s Asian ships often ran it successfully.",
+   "evidence": "explicit",
+   "pages": [
+    "p.71",
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "first, to organise a naval blockade of Bab al-Mandeb every year during the trading season and, secondly, to try and capture Diu itself.",
+     "page": "p.71"
+    },
+    {
+     "text": "In the Indian Ocean the revival of trade through the Red Sea was largely the result of Asian ships successfully running the annual Portuguese blockade of Bab al-Mandeb.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_gujarat_red_sea_bassein_cartaz",
+   "name": "Gujarat-Red Sea ships under the Bassein cartaz regime (from 1534)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "bassein",
+    "bab_el_mandeb",
+    "red_sea"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "bassein",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bassein",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Gujarati merchantmen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Ships bought cartazes at Bassein outward and paid duties there on return",
+   "period_label": "1534 onward",
+   "period_start": 1534,
+   "period_end": 1600,
+   "summary": "Under the 1534 treaty with Sultan Bahadur, Gujarati ships bound for the Red Sea had to buy cartazes at Bassein and pay duties there on the return voyage.",
+   "evidence": "explicit",
+   "pages": [
+    "p.72"
+   ],
+   "quotes": [
+    {
+     "text": "merchantmen bound for the Red Sea from Gujarat were to buy cartazes at Bassein and on the return voyage pay duties there.",
+     "page": "p.72"
+    }
+   ]
+  },
+  {
+   "key": "ch03_red_sea_pepper_revival",
+   "name": "Revival of the Red Sea pepper route to Alexandria and Italy (from the 1550s)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india_west_coast",
+    "bab_el_mandeb",
+    "red_sea",
+    "cairo",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "running the blockade"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "red_sea",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile"
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Mediterranean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "dyes",
+     "cotton and silk textiles"
+    ]
+   },
+   "carriers": [
+    "Asian ships"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Blockade-running; Portuguese semi-monopoly failed",
+   "period_label": "1550s-1600",
+   "period_start": 1550,
+   "period_end": 1600,
+   "summary": "From the mid-sixteenth century, spices, dyes and textiles again flowed through the Red Sea and the Mediterranean. European dealers found pepper plentiful at Alexandria and in Italy because Asian ships ran the annual blockade of Bab al-Mandeb. Venice stands for 'Italy'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.65-66",
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "from the middle of the sixteenth century eastern goods — spices, dyes, and cotton and silk textiles — were once again flowing through the Red Sea and the Mediterranean.",
+     "page": "p.65-66"
+    },
+    {
+     "text": "From the 1550s European dealers began to note that pepper was once again available in substantial quantities in Alexandria and Italy.",
+     "page": "p.75"
+    },
+    {
+     "text": "In the Indian Ocean the revival of trade through the Red Sea was largely the result of Asian ships successfully running the annual Portuguese blockade of Bab al-Mandeb.",
+     "page": "p.75"
+    },
+    {
+     "text": "A more convincing answer probably lies in the fact that the regional and trans-oceanic flows of trade adjusted and redirected themselves.",
+     "page": "p.79"
+    }
+   ]
+  },
+  {
+   "key": "ch03_aceh_red_sea_pepper",
+   "name": "Aceh's pepper trade to the Red Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "aceh",
+    "bab_el_mandeb",
+    "red_sea"
+   ],
+   "legs": [
+    {
+     "from": "aceh",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Achenese shipping"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Independent Asian trade defended by a strong navy",
+   "period_label": "1560-1600",
+   "period_start": 1530,
+   "period_end": 1600,
+   "summary": "The Portuguese failure to curb the North Sumatran sultanate of Aceh, together with the ineffective blockade of Bab al-Mandeb, revived the pepper trade through the Red Sea. Aceh kept close contacts with the Red Sea.",
+   "evidence": "explicit",
+   "pages": [
+    "p.66",
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "the pepper trade began to revive through the Red Sea and the Mediterranean, largely as a result of the Portuguese failure to curb the formidable maritime power of the North Sumatran sultanate in Acheh, combined with the ineffectiveness of the naval blockade in Bab-al-Mandeb.",
+     "page": "p.66"
+    },
+    {
+     "text": "Later, Acheh's close contacts with the Red Sea enabled its rulers to approach the Ottoman government for military equipment.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_ottoman_guns_aceh",
+   "name": "Ottoman bronze guns to Aceh",
+   "route_kind": "military",
+   "waypoints": [
+    "red_sea",
+    "bab_el_mandeb",
+    "aceh"
+   ],
+   "legs": [
+    {
+     "from": "red_sea",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aceh",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "bronze siege guns",
+     "artillery-men"
+    ]
+   },
+   "carriers": [
+    "Ottoman government"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c. (reported 1585)",
+   "period_start": 1540,
+   "period_end": 1585,
+   "summary": "Through its Red Sea contacts, Aceh obtained bronze siege guns from the Ottoman arsenals. Aceh's men-of-war fought many battles with Portuguese carracks.",
+   "evidence": "explicit",
+   "pages": [
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "Later, Acheh's close contacts with the Red Sea enabled its rulers to approach the Ottoman government for military equipment.",
+     "page": "p.75"
+    },
+    {
+     "text": "the Ottomans had supplied the Achenese with bronze guns of a calibre capable of undertaking siege warfare.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_aceh_attacks_malacca",
+   "name": "Achenese attacks on Portuguese Malacca",
+   "route_kind": "military",
+   "waypoints": [
+    "aceh",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "aceh",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Achenese fleets"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1530,
+   "period_end": 1600,
+   "summary": "Portuguese plans to conquer Aceh came to nothing, and instead Malacca had to withstand Achenese attacks.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74-75"
+   ],
+   "quotes": [
+    {
+     "text": "it was Portuguese Malacca that had to withstand Achenese attacks.",
+     "page": "p.75"
+    },
+    {
+     "text": "But Malacca was dependent on rice supplies from Java and it was dangerously close to the military power of the sultans of Johore and the Sumatran kingdom of Acheh.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_ottoman_raid_muscat_1581",
+   "name": "Ottoman corsair Ali Bey's raid from al-Shihr to Muscat (1581)",
+   "route_kind": "military",
+   "waypoints": [
+    "al_shihr",
+    "ras_al_hadd",
+    "muscat"
+   ],
+   "legs": [
+    {
+     "from": "al_shihr",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "muscat",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "a galliot laden with goods bound for Hormuz (seized)"
+    ]
+   },
+   "carriers": [
+    "Ottoman corsair Ali Bey; captain Sinan"
+   ],
+   "vessels": [
+    "Turkish grabs",
+    "galliot",
+    "galleon"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1581",
+   "period_start": 1581,
+   "period_end": 1581,
+   "summary": "Two Turkish grabs with 400 men left al-Shihr for Ras al-Hadd, looted and burned Portuguese Muscat, and seized a galliot of goods bound for Hormuz and a galleon. The war did not always favour the Portuguese.",
+   "evidence": "explicit",
+   "pages": [
+    "p.73-74"
+   ],
+   "quotes": [
+    {
+     "text": "two Turkish grabs arrived before al-Shihr port, their captain Sinan by name; on board there were 200 Turks and a like number of sailors and Indians, bound for Ras al-Hadd to the Franks",
+     "page": "p.73"
+    },
+    {
+     "text": "In the harbour they took a large galliot laden with goods bound for Hurmuz.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_muscat_hormuz_galliot",
+   "name": "Portuguese shipping from Muscat to Hormuz",
+   "route_kind": "trade",
+   "waypoints": [
+    "muscat",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "galliot"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1550,
+   "period_end": 1600,
+   "summary": "The galliot seized at Muscat in 1581 was laden with goods bound for Hormuz, evidence of regular Portuguese coastal traffic between the two.",
+   "evidence": "implied",
+   "pages": [
+    "p.74"
+   ],
+   "quotes": [
+    {
+     "text": "In the harbour they took a large galliot laden with goods bound for Hurmuz.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_saotome_textiles_spice_islands",
+   "name": "São Tomé (Meliapur) printed textiles to Java and the Spice Islands",
+   "route_kind": "trade",
+   "waypoints": [
+    "meliapur",
+    "strait_of_malacca",
+    "java",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "meliapur",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "Bay of Bengal"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "java",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "java",
+     "to": "moluccas",
+     "mode": "sea_coastal",
+     "note": "Java Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace (return)"
+    ],
+    "other": [
+     "printed South Indian cotton textiles"
+    ]
+   },
+   "carriers": [
+    "Portuguese merchants of Meliapur"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th - early 17th c.",
+   "period_start": 1520,
+   "period_end": 1620,
+   "summary": "From São Tomé on the Coromandel coast, Portuguese merchants supplied printed South Indian cottons, sold in large quantities in Java and the Spice Islands. Even the Dutch admitted how hard they worked this business.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74"
+   ],
+   "quotes": [
+    {
+     "text": "The supply of printed South Indian cotton textiles, which were sold in large quantities in Java and the Spice Islands, were organised from Sao Tomé",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_goa_bengal_satgaon",
+   "name": "Goa's annual trade to Bengal (Satgaon and Chittagong)",
+   "route_kind": "trade",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": "Bay of Bengal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese of Goa"
+   ],
+   "vessels": [],
+   "seasonality": "Annual",
+   "duration": "",
+   "method": "Cartaz system rigorously applied to Asian traders of Bengal",
+   "period_label": "16th c. to c. 1580",
+   "period_start": 1530,
+   "period_end": 1580,
+   "summary": "The annual Goa-Bengal trade was more profitable than the Coromandel coasting trade. The Portuguese were eventually allowed to settle at the deep-water ports of Chittagong and Satgaon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74"
+   ],
+   "quotes": [
+    {
+     "text": "The annual trade from Goa to Bengal was even more profitable to the Portuguese than the coastal trade of Coromandel.",
+     "page": "p.74"
+    },
+    {
+     "text": "the Portuguese were eventually allowed to settle in Chittagong and Satgaon, the two deep-water ports in the province.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_goa_chittagong",
+   "name": "Goa's trade to Chittagong",
+   "route_kind": "trade",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "chittagong"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "chittagong",
+     "mode": "sea_open",
+     "note": "Bay of Bengal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese of Goa"
+   ],
+   "vessels": [],
+   "seasonality": "Annual",
+   "duration": "",
+   "method": "",
+   "period_label": "16th - early 17th c.",
+   "period_start": 1530,
+   "period_end": 1632,
+   "summary": "Chittagong was the other deep-water Bengal port where Portuguese settled.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74"
+   ],
+   "quotes": [
+    {
+     "text": "the Portuguese were eventually allowed to settle in Chittagong and Satgaon, the two deep-water ports in the province.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_portuguese_hugli_network",
+   "name": "Portuguese private trade network centred on Hugli",
+   "route_kind": "trade",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "hugli"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "hugli",
+     "mode": "sea_open",
+     "note": "Bay of Bengal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese private traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Control of the only large navigable port in Bengal excluded other Europeans",
+   "period_label": "c. 1580-1632",
+   "period_start": 1580,
+   "period_end": 1632,
+   "summary": "After Satgaon silted up, Portuguese private traders moved upriver to Hugli about 1580 and built a highly profitable network that kept the Dutch and English out of Bengal until the Mughals expelled the Portuguese in 1632.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74"
+   ],
+   "quotes": [
+    {
+     "text": "In about 1580 the Portuguese private traders shifted their settlement to a town much further up the river, which later became known as the famous commercial city of Hugli",
+     "page": "p.74"
+    },
+    {
+     "text": "The legendary wealth of India's eastern province remained out of reach to the Dutch and the English until the Mughals expelled the Portuguese from Bengal in 1632.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_java_rice_malacca",
+   "name": "Javanese rice to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "java",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "Java Sea and Strait"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rice"
+    ]
+   },
+   "carriers": [
+    "Javanese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1511,
+   "period_end": 1600,
+   "summary": "Portuguese Malacca depended on rice from Java, a vulnerability given the nearby power of Johore and Aceh.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74"
+   ],
+   "quotes": [
+    {
+     "text": "But Malacca was dependent on rice supplies from Java and it was dangerously close to the military power of the sultans of Johore and the Sumatran kingdom of Acheh.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_alvim_java_spice_islands",
+   "name": "Alvim and Tomé Pires to Java and on to the Spice Islands (1513)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "melaka",
+    "east_java",
+    "banda_islands",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "east_java",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "east_java",
+     "to": "banda_islands",
+     "mode": "sea_coastal",
+     "note": "Java Sea"
+    },
+    {
+     "from": "banda_islands",
+     "to": "ternate",
+     "mode": "sea_open",
+     "note": "Banda Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "João Lopes de Alvim (with Tomé Pires aboard)",
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1513 onward",
+   "period_start": 1513,
+   "period_end": 1521,
+   "summary": "In 1513 João Lopes de Alvim, with Tomé Pires aboard, visited the ports of Java. From the commercial towns of eastern Java the Portuguese went on to the Spice Islands, where they were well received at Tidore and Ternate. The order of islands is not given.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74-75"
+   ],
+   "quotes": [
+    {
+     "text": "In 1513 João Lopes de Alvim, one of the Portuguese sea-captains to take part in the attack on Malacca, visited the ports of Java.",
+     "page": "p.74-75"
+    },
+    {
+     "text": "From the commercial towns of eastern Java, the Portuguese pushed on to the Spice Islands.",
+     "page": "p.75"
+    },
+    {
+     "text": "the strait commanding the entry to the South China Sea was controlled by heavily armed Portuguese carracks.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_moluccan_cloves_javanese_malay",
+   "name": "Javanese and Malay shipping of Moluccan cloves through the archipelago",
+   "route_kind": "trade",
+   "waypoints": [
+    "ternate",
+    "ambon",
+    "indonesian_archipelago"
+   ],
+   "legs": [
+    {
+     "from": "ternate",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ambon",
+     "to": "indonesian_archipelago",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Javanese",
+    "Malays"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Independent Asian carrying trade outside any Portuguese monopoly",
+   "period_label": "16th c.",
+   "period_start": 1511,
+   "period_end": 1600,
+   "summary": "There was never a real Portuguese monopoly of Moluccan spices: Javanese and Malays kept shipping cloves from the producing islands to the rest of the archipelago.",
+   "evidence": "explicit",
+   "pages": [
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "It was not only that Javanese and Malays continued to ship cloves, nutmeg, and mace from the producing islands to the rest of the archipelago, but Portuguese officials and private merchants were deeply involved in transporting the spices for their own profits.",
+     "page": "p.75"
+    },
+    {
+     "text": "The export of rare spices from the four main producing islands — Amboina, Banda, Tidore, and Ternate — had collapsed as a result of the fall of Malacca.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_banda_nutmeg_javanese_malay",
+   "name": "Javanese and Malay shipping of Banda nutmeg and mace",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "indonesian_archipelago"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "indonesian_archipelago",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Javanese",
+    "Malays"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1511,
+   "period_end": 1600,
+   "summary": "Nutmeg and mace from Banda likewise kept moving to the rest of the archipelago in Javanese and Malay hands.",
+   "evidence": "explicit",
+   "pages": [
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "It was not only that Javanese and Malays continued to ship cloves, nutmeg, and mace from the producing islands to the rest of the archipelago, but Portuguese officials and private merchants were deeply involved in transporting the spices for their own profits.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_portuguese_private_moluccas_malacca",
+   "name": "Portuguese officials' and private merchants' spice carrying from the Moluccas",
+   "route_kind": "trade",
+   "waypoints": [
+    "ternate",
+    "banda_islands",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "ternate",
+     "to": "banda_islands",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "banda_islands",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese officials",
+    "Portuguese private merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Private trade for personal profit alongside the formal crown claim",
+   "period_label": "16th c. (Moluccas ceded to Portugal by Treaty of Zaragoza 1529)",
+   "period_start": 1521,
+   "period_end": 1600,
+   "summary": "Portuguese officials and private merchants were deeply involved in carrying Moluccan spices for their own profit. The destination is not named; Malacca is assumed as the Portuguese hub.",
+   "evidence": "implied",
+   "pages": [
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "It was not only that Javanese and Malays continued to ship cloves, nutmeg, and mace from the producing islands to the rest of the archipelago, but Portuguese officials and private merchants were deeply involved in transporting the spices for their own profits.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_magellan_moluccas",
+   "name": "Magellan's Spanish fleet reaches Tidore and Ternate (1521)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "strait_of_magellan",
+    "tidore"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "strait_of_magellan",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "tidore",
+     "mode": "sea_open",
+     "note": "Pacific"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish crown (Magellan's fleet)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1519-21",
+   "period_start": 1519,
+   "period_end": 1521,
+   "summary": "Tidore and Ternate were visited by Magellan's Spanish fleet in 1521. Spain formally ceded the Moluccas to Portugal by the Treaty of Zaragoza in 1529. Only the arrival is mentioned; the outward route is drawn from geography.",
+   "evidence": "implied",
+   "pages": [
+    "p.75"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese were well received at both Tidore and Ternate, which were also visited by the Spanish fleet of Magellan in 1521.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_great_ship_goa_macau_nagasaki",
+   "name": "The Great Ship: Goa to Macau and Nagasaki",
+   "route_kind": "trade",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka",
+    "macau",
+    "nagasaki"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "macau",
+     "mode": "sea_open",
+     "note": "South China Sea"
+    },
+    {
+     "from": "macau",
+     "to": "nagasaki",
+     "mode": "sea_open",
+     "note": "East China Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese silk cloth and raw silk (to Japan)",
+     "Japanese silver (from Japan)"
+    ]
+   },
+   "carriers": [
+    "Portuguese captain-general (who bought the voyage)",
+    "Japanese daimyos and merchants"
+   ],
+   "vessels": [
+    "one 'Great Ship' per year"
+   ],
+   "seasonality": "Annual voyage",
+   "duration": "",
+   "method": "Crown-licensed annual voyage; Portuguese as intermediaries in China-Japan trade banned by the Ming",
+   "period_label": "1555-1639",
+   "period_start": 1555,
+   "period_end": 1639,
+   "summary": "Only one Great Ship a year was licensed from Goa to Macau and Nagasaki, its captain-general also governing Macau until 1623. This Far Eastern branch was probably more profitable than the pepper monopoly ever was. It ended when Japan banned the Portuguese in 1639.",
+   "evidence": "explicit",
+   "pages": [
+    "p.66",
+    "p.75-77"
+   ],
+   "quotes": [
+    {
+     "text": "the Lisbon government allowed only one “Great Ship” to make the annual voyage from Goa to Macau and Nagasaki; the captain-general of the voyage also acted as the temporary governor of Macau",
+     "page": "p.76"
+    },
+    {
+     "text": "the government of Goa was actively involved in creating a Far Eastern branch of commercial voyages based on the ports of Macao, Nagasaki, and the Philippines.",
+     "page": "p.66"
+    },
+    {
+     "text": "Even then the final edict banning the Portuguese from Japan was made only in 1639.",
+     "page": "p.77"
+    }
+   ]
+  },
+  {
+   "key": "ch03_macau_nagasaki_silk_silver",
+   "name": "Macau-Nagasaki silk-for-silver exchange",
+   "route_kind": "trade",
+   "waypoints": [
+    "macau",
+    "nagasaki"
+   ],
+   "legs": [
+    {
+     "from": "macau",
+     "to": "nagasaki",
+     "mode": "sea_open",
+     "note": "East China Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese silk (to Japan)",
+     "Japanese silver (to China)"
+    ]
+   },
+   "carriers": [
+    "Portuguese of Macau"
+   ],
+   "vessels": [
+    "Great Ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Arbitrage: China needed silver ('dear silver and cheap gold'); Japan's mines produced it; Japan's elite wanted Chinese silk; the Ming embargo excluded direct China-Japan trade",
+   "period_label": "1555-1639",
+   "period_start": 1555,
+   "period_end": 1639,
+   "summary": "The Portuguese exported Japanese silver in return for Chinese silk. They profited from the Ming ban on direct China-Japan trade, Japan's new mercury-amalgamation silver output, and Japanese demand for silk for ceremonial dress.",
+   "evidence": "explicit",
+   "pages": [
+    "p.75-76"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese traders were able to export silver from Japan in return for supplying Chinese silk.",
+     "page": "p.76"
+    },
+    {
+     "text": "the Ming court had placed an embargo on China's direct trade with Japan in the aftermath of piratical raids on its coastal areas",
+     "page": "p.76"
+    },
+    {
+     "text": "the Japanese ruling classes had a clear preference for Chinese silk cloth and raw silk for the manufacture of ceremonial clothing.",
+     "page": "p.76"
+    },
+    {
+     "text": "In 1555 the Jesuit priest Mestre Belchior Nunes Barreto noted in a letter that a Portuguese “Great Ship” had arrived at the port of China from Japan.",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch03_macau_philippines",
+   "name": "Goa's Far Eastern branch: Macau to the Philippines",
+   "route_kind": "trade",
+   "waypoints": [
+    "macau",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "macau",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": "South China Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "late 16th c.",
+   "period_start": 1571,
+   "period_end": 1600,
+   "summary": "Goa's Far Eastern branch of commercial voyages was based on Macau, Nagasaki and the Philippines. Manila stands for the Philippines.",
+   "evidence": "explicit",
+   "pages": [
+    "p.66"
+   ],
+   "quotes": [
+    {
+     "text": "the government of Goa was actively involved in creating a Far Eastern branch of commercial voyages based on the ports of Macao, Nagasaki, and the Philippines.",
+     "page": "p.66"
+    }
+   ]
+  },
+  {
+   "key": "ch03_mozambique_cambay_cloth",
+   "name": "Gujarati cotton cloth from Cambay to Mozambique",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "mozambique_island"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": "Arabian Sea / western Indian Ocean"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Gujarat cotton cloth",
+     "African gold (Sofala)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1500,
+   "period_end": 1600,
+   "summary": "Under the Portuguese, Mozambique kept important commercial links with Cambay, especially in Gujarati cotton cloth. Sofala had once been a major supplier of African gold.",
+   "evidence": "explicit",
+   "pages": [
+    "p.77"
+   ],
+   "quotes": [
+    {
+     "text": "Mozambique under the Portuguese continued to have important commercial links with Cambay, particularly in the sale of Gujarat's cotton cloth.",
+     "page": "p.77"
+    },
+    {
+     "text": "Sofala had once been a major supplier of African gold.",
+     "page": "p.77"
+    }
+   ]
+  },
+  {
+   "key": "ch03_estado_da_india_chain",
+   "name": "The Estado da India chain of ports, 1580s (Livro das cidades)",
+   "route_kind": "trade",
+   "waypoints": [
+    "mozambique_island",
+    "diu",
+    "daman",
+    "bassein",
+    "chaul",
+    "goa",
+    "mangalore",
+    "cannanore",
+    "cranganore",
+    "cochin",
+    "quilon",
+    "colombo",
+    "meliapur",
+    "hugli",
+    "melaka",
+    "macau"
+   ],
+   "legs": [
+    {
+     "from": "mozambique_island",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "diu",
+     "to": "daman",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "daman",
+     "to": "bassein",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bassein",
+     "to": "chaul",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "chaul",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "goa",
+     "to": "mangalore",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mangalore",
+     "to": "cannanore",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cannanore",
+     "to": "cranganore",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cranganore",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cochin",
+     "to": "quilon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "quilon",
+     "to": "colombo",
+     "mode": "sea_coastal",
+     "note": "round Ceylon"
+    },
+    {
+     "from": "colombo",
+     "to": "meliapur",
+     "mode": "sea_coastal",
+     "note": "up the coast of Coromandel"
+    },
+    {
+     "from": "meliapur",
+     "to": "hugli",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hugli",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "melaka",
+     "to": "macau",
+     "mode": "sea_open",
+     "note": "South China Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "spices"
+    ],
+    "other": [
+     "all the commercial goods of the orient and the occident"
+    ]
+   },
+   "carriers": [
+    "Estado da India",
+    "Portuguese settlers and private traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Emporia network of fortified former free ports, cartazes and inter-port trade",
+   "period_label": "1580s",
+   "period_start": 1580,
+   "period_end": 1590,
+   "summary": "A tract of the 1580s lists the Portuguese possessions: Sofala and Mozambique in East Africa; Diu, Daman, Bassein, Chaul and Mangalore; the Malabar ports of Cannanore, Cranganore, Cochin and Quilon; then Ceylon, Coromandel, the Bay of Bengal, Malacca and the South China Sea. Most had been important Asian ports of trade. Hugli and Macau are added from the chapter's wider account.",
+   "evidence": "explicit",
+   "pages": [
+    "p.77"
+   ],
+   "quotes": [
+    {
+     "text": "The whole of the western coast of India was marked by towns either under the direct rule of Goa or having Portuguese settlers in large numbers — Diu, Daman, Bassein, Chaul, and Mangalore; in Malabar, Cannanore, Cranganore, Cochin, and Quilon",
+     "page": "p.77"
+    },
+    {
+     "text": "and so the list went on all the way down to Ceylon, up the coast of Coromandel, across the Bay of Bengal to the strait of Malacca and the South China Sea.",
+     "page": "p.77"
+    },
+    {
+     "text": "The rulers of Sofala, Kilwa, and Mozambique, of Hormuz, Calicut, and Malacca, ruled over territories that were regarded throughout the commercial world of Asia as neutral ground where merchants of different nationalities could freely meet",
+     "page": "p.79"
+    }
+   ]
+  }
+ ]
+}

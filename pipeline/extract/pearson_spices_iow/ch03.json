@@ -1,0 +1,1361 @@
+{
+ "book_id": "pearson_spices_iow",
+ "chapter": {
+  "number": 3,
+  "label": "Article 3",
+  "title": "Spice Prices in the Near East in the 15th Century — E. Ashtor",
+  "pdf_pages": [
+   109,
+   124
+  ],
+  "printed_pages": "69-84 (originally JRAS 1976, pp. 26-41)",
+  "summary": "Ashtor compiles fifteenth-century price series for pepper, cinnamon, ginger and cloves in Alexandria (Egypt) and Damascus/Beirut (Syria), mostly from Venetian merchant price-lists and lawsuits before the Giudici di petizion. These Levantine markets supplied the Venetian Alexandria and Beirut galleys at the autumn spice fair (muda). A sporta of pepper in Alexandria rose from 60-70 dinars around 1400 to 220-250 in 1411-13, then fell, apart from short high cycles in 1435-7 under Barsbay and in 1458-66, to 50-60 ducats in 1478-97. He concludes that Near Eastern spice prices were very low just before Vasco da Gama, and that European prices (Venice, southern France, Galicia) followed the Levantine ones. He also explains weights (sporta, Damascene qintar, collo, carica), net versus 'delivered on the ship' prices, cash versus barter, and forced purchases from the sultan.",
+  "period_label": "15th c. (c. 1400-1500)",
+  "period_start": 1400,
+  "period_end": 1500
+ },
+ "places": [
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Main Egyptian spice market (unless otherwise noted, Egyptian prices are Alexandria's). Served by Venetian Alexandria galleys and the autumn muda. A pepper sporta cost 60-70 dinars c.1400, 220-250 in 1411-13, 40-60 ducats in the 1440s and 50-60 in 1478-97.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "ginger",
+    "cloves"
+   ],
+   "pages": [
+    "p.69",
+    "p.71",
+    "p.77",
+    "p.80"
+   ],
+   "quote": {
+    "text": "A sporta pepper in Alexandria in the first years of the 15th century cost 60-70 dinars, the same as at the end of the 14th century.",
+    "page": "p.77"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Inland Egyptian market, sometimes cheaper than Alexandria (Feb. 1430 pepper 50 ashrafis in Cairo vs 64 in Alexandria). There the sultan sold pepper by force in 1436.",
+   "spices": [
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "p.71",
+    "p.72"
+   ],
+   "quote": {
+    "text": "Feb. 1430 in Cairo 50 ashr., in Alex. 64",
+    "page": "p.72"
+   }
+  },
+  {
+   "key": "damascus",
+   "name": "Damascus",
+   "historical_names": [],
+   "modern_location": "Damascus, Syria",
+   "type": "inland_city",
+   "lat": 33.51,
+   "lon": 36.29,
+   "coord_confidence": "exact",
+   "role": "Main Syrian spice market (Syrian prices refer to Damascus unless stated), weighed by the Damascene qintar of about 180-185 kg. Prices moved in sympathy with Egypt's.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "ginger",
+    "cloves"
+   ],
+   "pages": [
+    "p.69",
+    "p.70",
+    "p.73",
+    "p.77",
+    "p.80"
+   ],
+   "quote": {
+    "text": "If there is no other indication, the Egyptian price-tables refer to the market of Alexandria, and the Syrian to Damascus.",
+    "page": "p.80"
+   }
+  },
+  {
+   "key": "beirut",
+   "name": "Beirut",
+   "historical_names": [
+    "Baruti"
+   ],
+   "modern_location": "Beirut, Lebanon",
+   "type": "port",
+   "lat": 33.9,
+   "lon": 35.5,
+   "coord_confidence": "exact",
+   "role": "Port for Damascus spices and terminus of the Venetian Beirut galleys; prices recorded there 1406-1485.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "ginger",
+    "cloves"
+   ],
+   "pages": [
+    "p.73",
+    "p.74",
+    "p.75",
+    "p.76",
+    "p.79",
+    "p.83"
+   ],
+   "quote": {
+    "text": "emerat (piperem) ad pretium quo venderetur ad terminum galearum Venetorum ad viagium Baruti mude",
+    "page": "p.83"
+   }
+  },
+  {
+   "key": "acre",
+   "name": "Acre",
+   "historical_names": [],
+   "modern_location": "Akko, Israel",
+   "type": "port",
+   "lat": 32.92,
+   "lon": 35.07,
+   "coord_confidence": "exact",
+   "role": "Syrian-Palestinian market where pepper was priced in 1426, 1433 and 1439 (Acre qintar 226 kg).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.74",
+    "p.82"
+   ],
+   "quote": {
+    "text": "summer 1439, Acre 45 duc.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "tripoli_syria",
+   "name": "Tripoli (Syria)",
+   "historical_names": [],
+   "modern_location": "Tripoli, Lebanon",
+   "type": "port",
+   "lat": 34.44,
+   "lon": 35.83,
+   "coord_confidence": "exact",
+   "role": "Pepper bought 'delivered on the ship' here in January 1435 at 62 ducats; Tripoli qintar equal to Damascus qintar.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.74",
+    "p.82"
+   ],
+   "quote": {
+    "text": "Jan. 1435, Tripoli delivered on the ship 62 duc.",
+    "page": "p.74"
+   }
+  },
+  {
+   "key": "ramla",
+   "name": "Ramla",
+   "historical_names": [],
+   "modern_location": "Ramla, Israel",
+   "type": "inland_city",
+   "lat": 31.93,
+   "lon": 34.87,
+   "coord_confidence": "exact",
+   "role": "Market where pepper (1410) and cloves (1432) were priced; Ramla qintar about 252 kg.",
+   "spices": [
+    "pepper",
+    "cloves"
+   ],
+   "pages": [
+    "p.73",
+    "p.76",
+    "p.81"
+   ],
+   "quote": {
+    "text": "1432, Ramla 198 duc.",
+    "page": "p.76"
+   }
+  },
+  {
+   "key": "hamath",
+   "name": "Hamath (Hama)",
+   "historical_names": [
+    "Hamath"
+   ],
+   "modern_location": "Hama, Syria",
+   "type": "inland_city",
+   "lat": 35.13,
+   "lon": 36.75,
+   "coord_confidence": "exact",
+   "role": "Syrian market where Venetians bought ginger in 1411-12.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "p.76"
+   ],
+   "quote": {
+    "text": "1411, Hamath 1 pondo 64 duc.",
+    "page": "p.76"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Venice, Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "'The great emporium' of spices, whose wholesale pepper price (per carica of 120 kg) followed the Levant: 56 ducats in 1406, 150 in 1410, 38.5 in 1441 and 42-49 in 1494-7.",
+   "spices": [
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "p.78",
+    "p.79"
+   ],
+   "quote": {
+    "text": "Naturally price-levels of spices in Venice, the great emporium of this commodity, were most characteristic.",
+    "page": "p.78"
+   }
+  },
+  {
+   "key": "genoa",
+   "name": "Genoa",
+   "historical_names": [],
+   "modern_location": "Genoa, Italy",
+   "type": "port",
+   "lat": 44.41,
+   "lon": 8.93,
+   "coord_confidence": "exact",
+   "role": "Genoese merchants and the Genoese consulate in Alexandria bought pepper (1427, 1472-4).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.71",
+    "p.72",
+    "p.81"
+   ],
+   "quote": {
+    "text": "Oct. 1427 the Genoese buy for 79 duc., half in cash, half by barter",
+    "page": "p.71"
+   }
+  },
+  {
+   "key": "cyprus",
+   "name": "Cyprus",
+   "historical_names": [],
+   "modern_location": "Cyprus (Famagusta as representative point)",
+   "type": "island",
+   "lat": 35.12,
+   "lon": 33.94,
+   "coord_confidence": "region",
+   "role": "Cypriot wheat was bartered for Alexandrian pepper by the archbishop of Cyprus, and the Venetian Cyprus galleys bought Syrian ginger.",
+   "spices": [
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "p.81",
+    "p.83"
+   ],
+   "quote": {
+    "text": "Lawsuit pleaded on 7 March 1486 concerning the barter of wheat of Cyprus at a high price against pepper.",
+    "page": "p.81"
+   }
+  },
+  {
+   "key": "modon",
+   "name": "Modon",
+   "historical_names": [],
+   "modern_location": "Methoni, Peloponnese, Greece",
+   "type": "port",
+   "lat": 36.82,
+   "lon": 21.7,
+   "coord_confidence": "exact",
+   "role": "Venetian Greek port to which ginger was carried from Alexandria on a galea di traffico.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "p.83"
+   ],
+   "quote": {
+    "text": "The pleadings refer to ginger transported to Modon on a galea di traffico, but there can be no doubt that an Alexandrian collo is meant.",
+    "page": "p.83"
+   }
+  },
+  {
+   "key": "rhodes",
+   "name": "Rhodes",
+   "historical_names": [],
+   "modern_location": "Rhodes, Greece",
+   "type": "port",
+   "lat": 36.44,
+   "lon": 28.22,
+   "coord_confidence": "exact",
+   "role": "Source of a 1417 letter ordering purchases of spices at a set price after the muda.",
+   "spices": [
+    "ginger",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.82"
+   ],
+   "quote": {
+    "text": "A letter from Rhodes dated 3 October 1417. The writer asks his correspondent to buy at this price.",
+    "page": "p.82"
+   }
+  },
+  {
+   "key": "marseille",
+   "name": "Southern France (Marseilles)",
+   "historical_names": [],
+   "modern_location": "Marseille, France",
+   "type": "port",
+   "lat": 43.3,
+   "lon": 5.37,
+   "coord_confidence": "exact",
+   "role": "Southern French prices show the same late-fifteenth-century fall in pepper prices.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.78",
+    "p.84"
+   ],
+   "quote": {
+    "text": "This trend is clearly perceptible from the data in documents referring to the prices in countries as distant from each other as southern France and Galicia.",
+    "page": "p.78"
+   }
+  },
+  {
+   "key": "krakow",
+   "name": "Galicia / Kraków",
+   "historical_names": [
+    "Galicia"
+   ],
+   "modern_location": "Kraków, Poland",
+   "type": "inland_city",
+   "lat": 50.06,
+   "lon": 19.94,
+   "coord_confidence": "approximate",
+   "role": "Polish prices (Kraków series) also show pepper cheapening in the second half of the fifteenth century.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.78",
+    "p.84"
+   ],
+   "quote": {
+    "text": "Pepper became cheaper everywhere in the second half of the 15th century.",
+    "page": "p.78"
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Origin of 'salani' cinnamon, a middle grade sold in the Levant.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.82"
+   ],
+   "quote": {
+    "text": "(a) canella lunga or fina; (b) salani (from Ceylon) or mezzana; (c) mabari (from Malabar) or grossa",
+    "page": "p.82"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.0,
+   "coord_confidence": "region",
+   "role": "Origin of 'mabari' (coarse) cinnamon sold in the Levant.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.82"
+   ],
+   "quote": {
+    "text": "(c) mabari (from Malabar) or grossa",
+    "page": "p.82"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon (Portugal)",
+   "historical_names": [],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Home port of Vasco da Gama, whose opening of the sea route caused scarcity and higher prices in the Levant.",
+   "spices": [],
+   "pages": [
+    "p.69",
+    "p.73"
+   ],
+   "quote": {
+    "text": "the discovery of the sea route to India and the ensuing scarcity of spices and other Indian products on the markets of Alexandria and Damascus resulted in their prices rising steeply",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "On the sea route to India opened by da Gama.",
+   "spices": [],
+   "pages": [
+    "p.69"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [],
+   "modern_location": "India (Calicut region)",
+   "type": "region",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "region",
+   "role": "Source of the 'Indian products' whose Levantine supply was disrupted after 1498.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "ginger"
+   ],
+   "pages": [
+    "p.69"
+   ],
+   "quote": {
+    "text": "the discovery of the sea route to India",
+    "page": "p.69"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.74"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch03_alexandria_venice_galleys",
+   "name": "Venetian Alexandria galleys: Alexandria to Venice (autumn muda)",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "state-auctioned Venetian galleys (also cogs); annual convoy"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon (lunga, salani, mabari)",
+     "ginger (beledi, micchino)",
+     "cloves"
+    ],
+    "other": [
+     "European olive oil and other barter goods (outbound)"
+    ]
+   },
+   "carriers": [
+    "Venetian merchants and their factors (fattori)",
+    "galley patrons"
+   ],
+   "vessels": [
+    "Alexandria galleys",
+    "cog"
+   ],
+   "seasonality": "Annual autumn spice fair (muda); prices usually higher in the fall",
+   "duration": "",
+   "method": "Purchases 'da moro a franco' (from Oriental merchants) or 'da franco a franco', paid in cash (cheaper) or by barter (e.g. olive oil). Price quoted net or 'delivered on the ship' (about 10% more). Annual forced purchases from the sultan are excluded from the series.",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Most of Ashtor's Egyptian price data come from Venetian merchants buying in Alexandria for the galley convoys, at the autumn muda when prices peaked. A pepper sporta (about 210-217 kg) cost 60-70 dinars around 1400 and soared to 220-250 in 1411-13. It was 70-80 ducats in 1426-34 and 40-60 in the 1440s, and fell to 50-60 ducats in 1478-97.",
+   "evidence": "explicit",
+   "pages": [
+    "p.70",
+    "p.71",
+    "p.72",
+    "p.73",
+    "p.77",
+    "p.80",
+    "p.81"
+   ],
+   "quotes": [
+    {
+     "text": "So one must try to establish the date by identifying the patrons of the galleys on which the merchandise was shipped",
+     "page": "p.70"
+    },
+    {
+     "text": "But often one can safely infer that the annual autumn spice fair (the so-called muda) is meant.",
+     "page": "p.70"
+    },
+    {
+     "text": "From 1426-34 a sporta pepper cost no more than 70-80 ducats.",
+     "page": "p.77"
+    },
+    {
+     "text": "In 1471-4 a sporta pepper in Alexandria cost 60-70 ducats, but in 1478-97 no more than 50-60.",
+     "page": "p.77"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cairo_alexandria",
+   "name": "Cairo to Alexandria (inland to export market)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "mode not stated"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Price differential between inland and port markets (Cairo cheaper); barter transactions in Cairo (1425).",
+   "period_label": "1425-1436",
+   "period_start": 1425,
+   "period_end": 1436,
+   "summary": "Prices differed between towns of the same country. In February 1430 pepper cost 50 ashrafis in Cairo but 64 in Alexandria, which points to the cost of moving goods from the inland market to the export port.",
+   "evidence": "implied",
+   "pages": [
+    "p.71",
+    "p.72",
+    "p.77"
+   ],
+   "quotes": [
+    {
+     "text": "Sometimes there were even wide differences between the price of a certain product in different towns of the same country.",
+     "page": "p.77"
+    },
+    {
+     "text": "Feb. 1430 in Cairo 50 ashr., in Alex. 64",
+     "page": "p.72"
+    }
+   ]
+  },
+  {
+   "key": "ch03_damascus_beirut_venice",
+   "name": "Damascus via Beirut to Venice (Beirut galleys, muda)",
+   "route_kind": "trade",
+   "waypoints": [
+    "damascus",
+    "beirut",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "damascus",
+     "to": "beirut",
+     "mode": "land",
+     "note": "Damascus prices often quoted 'with expenses in Damascus'"
+    },
+    {
+     "from": "beirut",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Venetian Beirut galleys"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "ginger (beledi of Syria, better quality)",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetian merchants",
+    "galley patrons",
+    "Venetian cottimo"
+   ],
+   "vessels": [
+    "Beirut galleys"
+   ],
+   "seasonality": "Purchases timed to the arrival of the Venetian galleys for the Beirut muda",
+   "duration": "",
+   "method": "Purchase in Damascus (Damascene qintar about 180-185 kg; collo/pondo about 90 kg), carriage to Beirut and shipment on the galleys; prices sometimes fixed 'ad terminum galearum'.",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Syrian prices, mostly for Damascus, come from Venetian merchants supplying the Beirut galleys. Pepper rose before 1410, peaked at about 160-188 ducats in 1413, fell to about 34-45 by 1439-40, and stayed low (about 48-56) in the 1480s. Syrian ginger was dearer than Egyptian because of its better quality, so Europeans bought more ginger in Syria.",
+   "evidence": "explicit",
+   "pages": [
+    "p.70",
+    "p.73",
+    "p.74",
+    "p.78",
+    "p.79",
+    "p.82",
+    "p.83",
+    "p.84"
+   ],
+   "quotes": [
+    {
+     "text": "As the data from Damascus show, the price of pepper had begun to rise before 1410.",
+     "page": "p.77"
+    },
+    {
+     "text": "Ginger in Syria was apparently always more expensive, probably because of the better quality of the merchandise.",
+     "page": "p.78"
+    },
+    {
+     "text": "In a passage of the plea of the defendant one in fact finds the date 1453.",
+     "page": "p.79"
+    }
+   ]
+  },
+  {
+   "key": "ch03_acre_venice",
+   "name": "Pepper bought at Acre for Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "damascus",
+    "acre",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "damascus",
+     "to": "acre",
+     "mode": "land",
+     "note": "assumed supply from Damascus"
+    },
+    {
+     "from": "acre",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "muda (1433)",
+   "duration": "",
+   "method": "Half cash, half barter (1439).",
+   "period_label": "1426-1439",
+   "period_start": 1426,
+   "period_end": 1439,
+   "summary": "Venetians also bought pepper at Acre, recorded in 1426 (80 ducats a pondo), at the muda of 1433 (64.1 ducats) and in summer 1439 (45 ducats). In 1439 payment was half cash, half barter, and the Acre qintar was 226 kg.",
+   "evidence": "implied",
+   "pages": [
+    "p.74",
+    "p.82"
+   ],
+   "quotes": [
+    {
+     "text": "Payment had been half in cash, half by barter. The defendant claims that paying in cash one could have bought at 35 ducats.",
+     "page": "p.82"
+    }
+   ]
+  },
+  {
+   "key": "ch03_tripoli_venice",
+   "name": "Pepper shipped from Tripoli (Syria)",
+   "route_kind": "trade",
+   "waypoints": [
+    "tripoli_syria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "tripoli_syria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "January 1435",
+   "duration": "",
+   "method": "Bought 'delivered on the ship' (4 qintars at 47.5 ducats each).",
+   "period_label": "1435",
+   "period_start": 1435,
+   "period_end": 1435,
+   "summary": "In January 1435 pepper was bought at Tripoli delivered on board ship, at 62 ducats per Damascus-equivalent qintar.",
+   "evidence": "implied",
+   "pages": [
+    "p.74",
+    "p.82"
+   ],
+   "quotes": [
+    {
+     "text": "Jan. 1435, Tripoli delivered on the ship 62 duc.",
+     "page": "p.74"
+    }
+   ]
+  },
+  {
+   "key": "ch03_hamath_ginger",
+   "name": "Ginger bought at Hamath for the Venetian trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "hamath",
+    "tripoli_syria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "hamath",
+     "to": "tripoli_syria",
+     "mode": "land",
+     "note": "outlet port not stated; Tripoli assumed"
+    },
+    {
+     "from": "tripoli_syria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetian merchants (accounts of Donado Soranzo)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase in local (Hamath) dirhams at 31-36 to the ducat.",
+   "period_label": "1411-1412",
+   "period_start": 1411,
+   "period_end": 1412,
+   "summary": "Venetian accounts record ginger bought at Hamath in 1411-12 at 64-66 ducats a pondo. The text does not say which port it was shipped from.",
+   "evidence": "implied",
+   "pages": [
+    "p.76",
+    "p.83"
+   ],
+   "quotes": [
+    {
+     "text": "20 Sept. 1412, Hamath 1 pondo 66 duc.",
+     "page": "p.76"
+    }
+   ]
+  },
+  {
+   "key": "ch03_alexandria_genoa",
+   "name": "Genoese pepper purchases in Alexandria",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "genoa"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "genoa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Genoese merchants",
+    "Genoese consulate in Alexandria"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchases half cash and half barter (1427); the Genoese consulate bought from the sultan ('emir') and from Italian merchants (1472-4).",
+   "period_label": "1427-1474",
+   "period_start": 1427,
+   "period_end": 1474,
+   "summary": "Genoese buyers also traded at Alexandria. In 1472-4 the Genoese consulate bought and resold pepper at about 58-77 ducats a sporta, some of it from the sultan.",
+   "evidence": "implied",
+   "pages": [
+    "p.71",
+    "p.72",
+    "p.81"
+   ],
+   "quotes": [
+    {
+     "text": "Price at which pepper was sold by the Genoese consulate.",
+     "page": "p.81"
+    },
+    {
+     "text": "Oct. 1427 the Genoese buy for 79 duc., half in cash, half by barter",
+     "page": "p.71"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cyprus_wheat_pepper",
+   "name": "Cypriot wheat bartered for Alexandrian pepper",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "cyprus"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "cyprus",
+     "mode": "sea_open",
+     "note": "pepper to Cyprus; wheat to Alexandria"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "Cypriot wheat (exchanged)"
+    ]
+   },
+   "carriers": [
+    "Vittore Marzello, archbishop of Cyprus"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Barter of wheat against pepper, priced at 80 ducats a sporta.",
+   "period_label": "1477-1484",
+   "period_start": 1477,
+   "period_end": 1484,
+   "summary": "A lawsuit of 1486 concerns the archbishop of Cyprus, who bartered Cypriot wheat 'at a high price' for pepper in Alexandria.",
+   "evidence": "explicit",
+   "pages": [
+    "p.72",
+    "p.81"
+   ],
+   "quotes": [
+    {
+     "text": "Lawsuit pleaded on 7 March 1486 concerning the barter of wheat of Cyprus at a high price against pepper.",
+     "page": "p.81"
+    }
+   ]
+  },
+  {
+   "key": "ch03_beirut_cyprus_galleys",
+   "name": "Venetian Cyprus galleys buying Syrian ginger",
+   "route_kind": "trade",
+   "waypoints": [
+    "beirut",
+    "cyprus",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "beirut",
+     "to": "cyprus",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cyprus",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Nicolo Dolfin, captain of the Cyprus galleys"
+   ],
+   "vessels": [
+    "Cyprus galleys"
+   ],
+   "seasonality": "autumn muda 1409",
+   "duration": "",
+   "method": "Large investment in ginger ordered by the galley captain.",
+   "period_label": "1409",
+   "period_start": 1409,
+   "period_end": 1409,
+   "summary": "In 1409 Nicolo Dolfin, captain of the Venetian Cyprus galleys, ordered a large investment in ginger. Prices were recorded in early October and at the muda, including at Beirut (85 and 102 ducats).",
+   "evidence": "implied",
+   "pages": [
+    "p.76",
+    "p.83"
+   ],
+   "quotes": [
+    {
+     "text": "Nicolo Dolfin, who had given the order to invest a great sum in the purchase of ginger when he was captain of the Cyprus galleys, held this post in 1409",
+     "page": "p.83"
+    }
+   ]
+  },
+  {
+   "key": "ch03_alexandria_modon",
+   "name": "Ginger from Alexandria to Modon on a galea di traffico",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "modon"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "modon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetian merchants"
+   ],
+   "vessels": [
+    "galea di traffico"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1491",
+   "period_start": 1491,
+   "period_end": 1491,
+   "summary": "A 1491 lawsuit concerns an Alexandrian collo of ginger carried to Venetian Modon on a galea di traffico, valued at 67 ducats.",
+   "evidence": "explicit",
+   "pages": [
+    "p.75",
+    "p.83"
+   ],
+   "quotes": [
+    {
+     "text": "The pleadings refer to ginger transported to Modon on a galea di traffico, but there can be no doubt that an Alexandrian collo is meant.",
+     "page": "p.83"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cinnamon_ceylon_levant",
+   "name": "Ceylon ('salani') cinnamon to the Levantine markets",
+   "route_kind": "trade",
+   "waypoints": [
+    "sri_lanka",
+    "bab_el_mandeb",
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "route not described in this article"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon (salani / mezzana)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Graded commodity sold per qintar of manns.",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Levantine cinnamon was graded by origin, which implies a trade from Ceylon to Egypt and Syria. 'Salani' (Ceylon) cinnamon was a middle grade, priced at about 25 dinars before 1440 in Egypt against 35 for 'lunga' and 20 for Malabar 'mabari'.",
+   "evidence": "implied",
+   "pages": [
+    "p.74",
+    "p.75",
+    "p.82"
+   ],
+   "quotes": [
+    {
+     "text": "The kinds of cinnamon which are most often mentioned in our documents are the following: (a) canella lunga or fina; (b) salani (from Ceylon) or mezzana; (c) mabari (from Malabar) or grossa",
+     "page": "p.82"
+    }
+   ]
+  },
+  {
+   "key": "ch03_cinnamon_malabar_levant",
+   "name": "Malabar ('mabari') cinnamon to the Levantine markets",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "route not described in this article"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon (mabari / grossa)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "The coarsest Levantine grade, 'mabari', came from Malabar and was the cheapest (about 20 dinars a qintar of manns in Egypt before 1440).",
+   "evidence": "implied",
+   "pages": [
+    "p.74",
+    "p.82"
+   ],
+   "quotes": [
+    {
+     "text": "(c) mabari (from Malabar) or grossa",
+     "page": "p.82"
+    }
+   ]
+  },
+  {
+   "key": "ch03_sultan_forced_sales",
+   "name": "Mamluk forced spice sales to European merchants",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Mamluk sultan",
+    "European merchants (compelled buyers)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Annual compulsory purchases at prices fixed by the sultan; Barsbay's policy caused a short cycle of high prices in 1435-7 (100-120 ducats a sporta).",
+   "period_label": "1430s-1470s",
+   "period_start": 1432,
+   "period_end": 1475,
+   "summary": "Besides market purchases, Europeans had to buy fixed quantities from the sultan every year at arbitrary prices. Ashtor leaves these out of his tables. The sultan bought at 50 and sold at 70-80 ashrafis in 1432, and Barsbay's policy pushed pepper up in 1435-7. Even these forced prices fell over the century.",
+   "evidence": "explicit",
+   "pages": [
+    "p.71",
+    "p.72",
+    "p.77",
+    "p.84"
+   ],
+   "quotes": [
+    {
+     "text": "They comprise only data referring to market prices, whereas prices of the quantities which European merchants were forced to buy annually from the Muslim government have been excluded.",
+     "page": "p.71"
+    },
+    {
+     "text": "In the years 1435-7 the economic policy of Sultan Barsbay resulted in a short cycle of higher prices, a sporta fetching 100-20 ducats.",
+     "page": "p.77"
+    }
+   ]
+  },
+  {
+   "key": "ch03_venice_galicia",
+   "name": "Levantine spice prices transmitted via Venice to Galicia (Poland)",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "krakow"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "krakow",
+     "mode": "land",
+     "note": "transmission route not stated"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Price transmission from Levantine markets to European consumer markets.",
+   "period_label": "second half of 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ashtor argues that European spice prices followed the Levant. Pepper became cheaper everywhere in the later fifteenth century, as far away as Galicia (Kraków price series).",
+   "evidence": "implied",
+   "pages": [
+    "p.78",
+    "p.84"
+   ],
+   "quotes": [
+    {
+     "text": "The data in our tables show that the development of spice prices in 15th-century Europe was closely connected with the movement on Levantine markets.",
+     "page": "p.78"
+    },
+    {
+     "text": "This trend is clearly perceptible from the data in documents referring to the prices in countries as distant from each other as southern France and Galicia.",
+     "page": "p.78"
+    }
+   ]
+  },
+  {
+   "key": "ch03_levant_southern_france",
+   "name": "Levantine spices to southern France (Marseilles)",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "marseille"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "marseille",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "second half of 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Southern French (Marseilles) price data show the same late-fifteenth-century fall in pepper prices that Ashtor finds in the Levant. A Marseilles archive also gives an Alexandria pepper price (55 ducats).",
+   "evidence": "implied",
+   "pages": [
+    "p.72",
+    "p.78",
+    "p.84"
+   ],
+   "quotes": [
+    {
+     "text": "Price fluctuations in spices on the Levantine markets are reflected in Europe.",
+     "page": "p.78"
+    }
+   ]
+  },
+  {
+   "key": "ch03_da_gama_sea_route",
+   "name": "Vasco da Gama's sea route to India and the Levantine price rise",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "india"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "ginger",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese (Vasco da Gama)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Opening of a rival sea route causing scarcity in Alexandria and Damascus.",
+   "period_label": "1497-1500",
+   "period_start": 1497,
+   "period_end": 1500,
+   "summary": "The discovery of the sea route to India made spices scarce in Alexandria and Damascus and prices rose steeply (pepper from 70 to 78-85 ducats in September 1498). Ashtor argues this hit hard because prices had been very low beforehand. The Roteiro of da Gama's voyage records Alexandria prices for 1491-7.",
+   "evidence": "explicit",
+   "pages": [
+    "p.69",
+    "p.73",
+    "p.77"
+   ],
+   "quotes": [
+    {
+     "text": "IT IS A WELL-KNOWN FACT that the discovery of the sea route to India and the ensuing scarcity of spices and other Indian products on the markets of Alexandria and Damascus resulted in their prices rising steeply.",
+     "page": "p.69"
+    },
+    {
+     "text": "in the period immediately preceding the voyage of Vasco da Gama, the price of pepper on the markets of the Near East was very low.",
+     "page": "p.77"
+    }
+   ]
+  }
+ ]
+}

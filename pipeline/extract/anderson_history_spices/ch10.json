@@ -1,0 +1,1004 @@
+{
+ "book_id": "anderson_history_spices",
+ "chapter": {
+  "number": 10,
+  "label": "Chapter 10",
+  "title": "Spice Mixes: Medicinal Compounds, Spiritualism and Eroticism",
+  "pdf_pages": [
+   216,
+   239
+  ],
+  "printed_pages": "PDF 216-239",
+  "summary": "A thematic chapter on compound medicines (mithridatium, Venice treacle/theriac, philonium, hiera picra, laudanum), quack remedies, Ayurveda, ancient herbalism, incense and magic, aphrodisiacs, and a long table of regional culinary spice mixes. Trade and route content is sparse: Venice treacle was imported into England until English apothecaries began making it; Warburg's Tincture from Austria became popular in India; ancient incense came from southern Arabia (frankincense), southern Asia (aloeswood), India and Africa (bdellium) and reached Egypt; Seleucus II sent frankincense, myrrh, cassia, cinnamon and costus to Miletus in 243 BCE; Hernández was sent to the New World in 1570 to find medicinal plants. The spice-mix table records several diffusions: Spanish chili to Nabeul (harissa), tandoori masala from Peshawar to India, vadouvan from French colonial India, and curry's European adoption in the colonial era.",
+  "period_label": "Antiquity - 20th c.",
+  "period_start": -3500,
+  "period_end": 1950
+ },
+ "places": [
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Where the most famous Venice Treacle (theriac) was made from medieval times.",
+   "spices": [
+    "theriac"
+   ],
+   "pages": [
+    "PDF 216",
+    "PDF 217"
+   ],
+   "quote": {
+    "text": "Venice Treacle (the most famous version was made there from medieval times) or ‘Theriac’ was an ancient Greek concoction also used as a poison antidote.",
+    "page": "PDF 216"
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Spain / Morocco",
+   "type": "strait",
+   "lat": 35.95,
+   "lon": -5.6,
+   "coord_confidence": "exact",
+   "role": "Routing chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London (England)",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "English apothecaries began making theriac in the sixteenth-seventeenth centuries; first London Pharmacopoeia 1618.",
+   "spices": [
+    "theriac"
+   ],
+   "pages": [
+    "PDF 216",
+    "PDF 217"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "austria",
+   "name": "Austria (Vienna)",
+   "historical_names": [],
+   "modern_location": "Austria",
+   "type": "inland_city",
+   "lat": 48.21,
+   "lon": 16.37,
+   "coord_confidence": "region",
+   "role": "Home of Dr Carl Warburg, inventor of Warburg's Tincture (mid-19th c.).",
+   "spices": [
+    "saffron",
+    "zedoary"
+   ],
+   "pages": [
+    "PDF 218"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [],
+   "modern_location": "Indian subcontinent",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "Ayurvedic medicine; Warburg's Tincture became popular here; home of many spice mixes.",
+   "spices": [
+    "turmeric",
+    "cardamom",
+    "cinnamon",
+    "black pepper",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 218",
+    "PDF 219",
+    "PDF 226"
+   ],
+   "quote": {
+    "text": "It became popular in India and there may have been some genuine beneficial effect against malarial fevers given the presence of quinine.",
+    "page": "PDF 218"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Routing chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "indus_valley",
+   "name": "Indus Valley",
+   "historical_names": [],
+   "modern_location": "Pakistan / NW India",
+   "type": "region",
+   "lat": 27.3,
+   "lon": 68.1,
+   "coord_confidence": "region",
+   "role": "Oldest incense burners (Indus civilisation, 3300-1300 BCE).",
+   "spices": [
+    "incense"
+   ],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_arabia",
+   "name": "Southern Arabia",
+   "historical_names": [],
+   "modern_location": "Yemen / Dhofar, Oman",
+   "type": "production_region",
+   "lat": 16.0,
+   "lon": 49.0,
+   "coord_confidence": "region",
+   "role": "Source of frankincense, the main incense.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "The main incense sources were frankincense from southern Arabia, aloes wood or agar wood from southern Asia",
+    "page": "PDF 221"
+   }
+  },
+  {
+   "key": "south_asia",
+   "name": "Southern Asia",
+   "historical_names": [],
+   "modern_location": "South / Southeast Asia",
+   "type": "production_region",
+   "lat": 15.0,
+   "lon": 95.0,
+   "coord_confidence": "region",
+   "role": "Source of aloeswood (agarwood).",
+   "spices": [
+    "aloeswood"
+   ],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen / Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Routing chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "egypt",
+   "name": "Egypt",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 31.0,
+   "coord_confidence": "region",
+   "role": "Burned incense from the fourth millennium BCE; imported mandrake, cedar oil, henna, aloe and frankincense for medicine.",
+   "spices": [
+    "frankincense",
+    "myrrh",
+    "aloe",
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 220",
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "Mandrake, cedar oil, henna, aloe and frankincense were among imported plant products used in medicinal treatments.",
+    "page": "PDF 220"
+   }
+  },
+  {
+   "key": "heliopolis",
+   "name": "Heliopolis (Temple of Ra)",
+   "historical_names": [],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.13,
+   "lon": 31.31,
+   "coord_confidence": "exact",
+   "role": "Incense offerings c. 730 BCE.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "PDF 221"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "antioch",
+   "name": "Seleucid court (Antioch)",
+   "historical_names": [
+    "Seleucid Empire"
+   ],
+   "modern_location": "Antakya, Turkey",
+   "type": "inland_city",
+   "lat": 36.2,
+   "lon": 36.16,
+   "coord_confidence": "approximate",
+   "role": "Seleucus II, who sent aromatics to Miletus (origin point not named in the text).",
+   "spices": [],
+   "pages": [
+    "PDF 222"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "miletus",
+   "name": "Miletus",
+   "historical_names": [],
+   "modern_location": "Aydın, Turkey",
+   "type": "port",
+   "lat": 37.53,
+   "lon": 27.28,
+   "coord_confidence": "exact",
+   "role": "Received 10 talents of frankincense, 1 of myrrh and 2 minae each of cassia, cinnamon and costus from Seleucus II in 243 BCE.",
+   "spices": [
+    "frankincense",
+    "myrrh",
+    "cassia",
+    "cinnamon",
+    "costus"
+   ],
+   "pages": [
+    "PDF 222"
+   ],
+   "quote": {
+    "text": "In 243 BCE, Seleucus II sent 10 talents of frankincense, 1 of myrrh, and 2 minae each of cassia, cinnamon and costum to the Anatolian city of Miletus, presumably for use as incense.",
+    "page": "PDF 222"
+   }
+  },
+  {
+   "key": "spain",
+   "name": "Spain",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "region",
+   "lat": 37.4,
+   "lon": -6.0,
+   "coord_confidence": "region",
+   "role": "Sent Hernández to the New World (1570); Spanish introduced chili to Nabeul.",
+   "spices": [
+    "chili"
+   ],
+   "pages": [
+    "PDF 226",
+    "PDF 235"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mexico",
+   "name": "Mexico (New Spain)",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "region",
+   "lat": 19.4,
+   "lon": -99.1,
+   "coord_confidence": "region",
+   "role": "Hernández's search for medicinal plants; chocolate recipe with vanilla and Piper.",
+   "spices": [
+    "cacao",
+    "vanilla"
+   ],
+   "pages": [
+    "PDF 226"
+   ],
+   "quote": {
+    "text": "Francisco Hernández was a physician and naturalist to the king who was sent to the New World in 1570 to look for medicinal plants",
+    "page": "PDF 226"
+   }
+  },
+  {
+   "key": "nabeul",
+   "name": "Nabeul",
+   "historical_names": [],
+   "modern_location": "Tunisia",
+   "type": "port",
+   "lat": 36.45,
+   "lon": 10.73,
+   "coord_confidence": "exact",
+   "role": "Famous for harissa since the sixteenth century, when the Spanish introduced chili.",
+   "spices": [
+    "chili",
+    "harissa"
+   ],
+   "pages": [
+    "PDF 235"
+   ],
+   "quote": {
+    "text": "The coastal town of Nabeul has been famous for its harissa since the sixteenth century, when the Spanish introduced chili during their brief occupation.",
+    "page": "PDF 235"
+   }
+  },
+  {
+   "key": "peshawar",
+   "name": "Peshawar",
+   "historical_names": [],
+   "modern_location": "Pakistan",
+   "type": "inland_city",
+   "lat": 34.01,
+   "lon": 71.58,
+   "coord_confidence": "exact",
+   "role": "Where Kundan Lal Gujral developed the modern tandoori blend in the 1920s.",
+   "spices": [
+    "tandoori masala"
+   ],
+   "pages": [
+    "PDF 228",
+    "PDF 229"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "delhi",
+   "name": "India (Delhi)",
+   "historical_names": [],
+   "modern_location": "Delhi, India",
+   "type": "inland_city",
+   "lat": 28.61,
+   "lon": 77.21,
+   "coord_confidence": "region",
+   "role": "Destination to which Gujral 'imported' tandoori (city not named).",
+   "spices": [
+    "tandoori masala"
+   ],
+   "pages": [
+    "PDF 229"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pondicherry",
+   "name": "French colonial India (Pondicherry)",
+   "historical_names": [],
+   "modern_location": "Puducherry, India",
+   "type": "port",
+   "lat": 11.93,
+   "lon": 79.83,
+   "coord_confidence": "region",
+   "role": "French enclaves (from the seventeenth century) from which vadouvan derives.",
+   "spices": [
+    "vadouvan"
+   ],
+   "pages": [
+    "PDF 236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "france",
+   "name": "France",
+   "historical_names": [],
+   "modern_location": "France",
+   "type": "region",
+   "lat": 46.5,
+   "lon": 2.5,
+   "coord_confidence": "region",
+   "role": "Adopted vadouvan; quatre épices resembles medieval 'poudre fort'.",
+   "spices": [
+    "vadouvan"
+   ],
+   "pages": [
+    "PDF 236"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "musk_region",
+   "name": "Western and southern Asia (musk deer range)",
+   "historical_names": [],
+   "modern_location": "Himalaya / Central Asia",
+   "type": "production_region",
+   "lat": 31.0,
+   "lon": 88.0,
+   "coord_confidence": "region",
+   "role": "Native range of the musk deer; musk used in perfume and medieval cookery.",
+   "spices": [
+    "musk"
+   ],
+   "pages": [
+    "PDF 225",
+    "PDF 226"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch10_venice_treacle_england",
+   "name": "Venice Treacle (theriac) imported into England",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "strait_of_gibraltar",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": "route not described"
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "mixed spices (theriac)"
+    ],
+    "other": [
+     "viper flesh",
+     "molasses"
+    ]
+   },
+   "carriers": [
+    "English apothecaries (later local makers)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Import of a compound medicine, later replaced by local manufacture",
+   "period_label": "medieval - 17th c.",
+   "period_start": 1300,
+   "period_end": 1650,
+   "summary": "Venice Treacle (theriac), the famous Venetian version of Andromachus' antidote, was imported into England until English apothecaries began making it themselves in the sixteenth-seventeenth centuries; a 1612 pamphlet mocked the imported product as made of spice refuse.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 216",
+    "PDF 217"
+   ],
+   "quotes": [
+    {
+     "text": "In the sixteenth and seventeenth centuries, English apothecaries started to make it themselves, and a 1612 pamphlet mocked the imported product",
+     "page": "PDF 216"
+    }
+   ]
+  },
+  {
+   "key": "ch10_warburg_tincture_india",
+   "name": "Warburg's Tincture from Austria to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "austria",
+    "cape_of_good_hope",
+    "india"
+   ],
+   "legs": [
+    {
+     "from": "austria",
+     "to": "cape_of_good_hope",
+     "mode": "unknown",
+     "note": "route not described"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "saffron",
+     "zedoary",
+     "angelica"
+    ],
+    "other": [
+     "quinine",
+     "camphor",
+     "aloes"
+    ]
+   },
+   "carriers": [
+    "Dr Carl Warburg"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Proprietary medicine export",
+   "period_label": "mid-19th c.",
+   "period_start": 1840,
+   "period_end": 1880,
+   "summary": "Warburg's Tincture, a quinine-based fever medicine with saffron and zedoary invented by Dr Carl Warburg of Austria in the mid-nineteenth century, became popular in India.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 218"
+   ],
+   "quotes": [
+    {
+     "text": "Warburg’s Tincture was an invention of Dr Carl Warburg of Austria in the mid-nineteenth century – his product developed a reputation for the treatment of fevers.",
+     "page": "PDF 218"
+    }
+   ]
+  },
+  {
+   "key": "ch10_frankincense_arabia_egypt",
+   "name": "Frankincense from southern Arabia to Egypt",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_arabia",
+    "bab_el_mandeb",
+    "egypt"
+   ],
+   "legs": [
+    {
+     "from": "south_arabia",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "egypt",
+     "mode": "sea_coastal",
+     "note": "Red Sea (route not described)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "myrrh"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Import of incense and medicinal resins",
+   "period_label": "4th millennium BCE onwards",
+   "period_start": -3500,
+   "period_end": -300,
+   "summary": "Egyptians burned incense from the fourth millennium BCE, and frankincense - from southern Arabia, the main incense source - was among the imported plant products used in Egyptian medicine.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 220",
+    "PDF 221"
+   ],
+   "quotes": [
+    {
+     "text": "The main incense sources were frankincense from southern Arabia, aloes wood or agar wood from southern Asia, bdellium (a resin from the tree genus Commiphora of India and Africa)",
+     "page": "PDF 221"
+    }
+   ]
+  },
+  {
+   "key": "ch10_aloeswood_south_asia_west",
+   "name": "Aloeswood from southern Asia to the incense markets of the West",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_asia",
+    "bab_el_mandeb",
+    "egypt"
+   ],
+   "legs": [
+    {
+     "from": "south_asia",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "route not described"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "egypt",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aloeswood"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Incense trade",
+   "period_label": "antiquity",
+   "period_start": -1500,
+   "period_end": 500,
+   "summary": "Aloeswood (agarwood) from southern Asia was one of the main ancient incense sources, alongside cinnamon and cassia, spikenard root and sandalwood.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 221"
+   ],
+   "quotes": [
+    {
+     "text": "The main incense sources were frankincense from southern Arabia, aloes wood or agar wood from southern Asia",
+     "page": "PDF 221"
+    }
+   ]
+  },
+  {
+   "key": "ch10_seleucus_miletus_243",
+   "name": "Seleucus II's gift of aromatics to Miletus (243 BCE)",
+   "route_kind": "tribute",
+   "waypoints": [
+    "antioch",
+    "miletus"
+   ],
+   "legs": [
+    {
+     "from": "antioch",
+     "to": "miletus",
+     "mode": "unknown",
+     "note": "origin not named in the text"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "myrrh",
+     "cassia",
+     "cinnamon",
+     "costus"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Seleucus II"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal donation, presumably for temple incense",
+   "period_label": "243 BCE",
+   "period_start": -243,
+   "period_end": -243,
+   "summary": "In 243 BCE Seleucus II sent 10 talents of frankincense, 1 of myrrh and 2 minae each of cassia, cinnamon and costus to Miletus, presumably for incense; incense use grew in Rome with increased access to exotic aromatics in Imperial times.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 222"
+   ],
+   "quotes": [
+    {
+     "text": "In 243 BCE, Seleucus II sent 10 talents of frankincense, 1 of myrrh, and 2 minae each of cassia, cinnamon and costum to the Anatolian city of Miletus, presumably for use as incense.",
+     "page": "PDF 222"
+    }
+   ]
+  },
+  {
+   "key": "ch10_hernandez_new_world_1570",
+   "name": "Francisco Hernández's medicinal-plant expedition to the New World (1570)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "spain",
+    "mexico"
+   ],
+   "legs": [
+    {
+     "from": "spain",
+     "to": "mexico",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "vanilla",
+     "cacao",
+     "Piper sp."
+    ],
+    "other": [
+     "medicinal plants"
+    ]
+   },
+   "carriers": [
+    "Spanish crown"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal botanical expedition",
+   "period_label": "1570s",
+   "period_start": 1570,
+   "period_end": 1577,
+   "summary": "Hernández, physician and naturalist to the Spanish king, was sent to the New World in 1570 to look for medicinal plants and recorded a stimulating chocolate recipe with vanilla, Piper and Cymbopetalum.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 226"
+   ],
+   "quotes": [
+    {
+     "text": "Francisco Hernández was a physician and naturalist to the king who was sent to the New World in 1570 to look for medicinal plants",
+     "page": "PDF 226"
+    }
+   ]
+  },
+  {
+   "key": "ch10_spanish_chili_nabeul",
+   "name": "Spanish introduce chili to Nabeul (harissa)",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "spain",
+    "nabeul"
+   ],
+   "legs": [
+    {
+     "from": "spain",
+     "to": "nabeul",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "chili"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Introduction during military occupation",
+   "period_label": "16th c.",
+   "period_start": 1535,
+   "period_end": 1574,
+   "summary": "Nabeul in Tunisia has been famous for harissa since the sixteenth century, when the Spanish introduced chili during their brief occupation.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 235"
+   ],
+   "quotes": [
+    {
+     "text": "The coastal town of Nabeul has been famous for its harissa since the sixteenth century, when the Spanish introduced chili during their brief occupation.",
+     "page": "PDF 235"
+    }
+   ]
+  },
+  {
+   "key": "ch10_tandoori_peshawar_india",
+   "name": "Tandoori masala from Peshawar to India",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "peshawar",
+    "delhi"
+   ],
+   "legs": [
+    {
+     "from": "peshawar",
+     "to": "delhi",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "tandoori masala",
+     "garam masala",
+     "ginger",
+     "cayenne"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Kundan Lal Gujral"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Culinary diffusion with a migrating cook",
+   "period_label": "1920s-1940s",
+   "period_start": 1920,
+   "period_end": 1950,
+   "summary": "Kundan Lal Gujral developed the modern tandoori blend and cooking technique in Peshawar in the 1920s and imported it to India.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 228",
+    "PDF 229"
+   ],
+   "quotes": [
+    {
+     "text": "Kundan Lal Gujral developed the modern tandoori blend and technique for cooking meat in Peshawar in the",
+     "page": "PDF 228"
+    }
+   ]
+  },
+  {
+   "key": "ch10_vadouvan_french_india",
+   "name": "Vadouvan from French colonial India to France",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "pondicherry",
+    "cape_of_good_hope",
+    "france"
+   ],
+   "legs": [
+    {
+     "from": "pondicherry",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "france",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "vadouvan",
+     "cumin",
+     "mustard",
+     "fenugreek",
+     "turmeric"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "French"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Colonial culinary diffusion",
+   "period_label": "17th c. onwards",
+   "period_start": 1674,
+   "period_end": 1950,
+   "summary": "The French spice mix vadouvan derives from French colonial India, whose enclaves were established from the seventeenth century.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 236"
+   ],
+   "quotes": [
+    {
+     "text": "Derived from French colonial India (enclaves established from seventeenth century).",
+     "page": "PDF 236"
+    }
+   ]
+  },
+  {
+   "key": "ch10_curry_powder_europe",
+   "name": "Curry powder adopted in Europe in the colonial era",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "india",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "curry powder",
+     "cumin",
+     "turmeric",
+     "coriander",
+     "chili"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "British"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Colonial culinary diffusion",
+   "period_label": "18th c. onwards",
+   "period_start": 1700,
+   "period_end": 1900,
+   "summary": "Curry powder, a generic spice mix based on cumin, turmeric, coriander and chili, has widespread European usage dating to the colonial era; Hannah Glasse gave a recipe 'to make a currey the Indian way'.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 226",
+    "PDF 227"
+   ],
+   "quotes": [
+    {
+     "text": "A generic spice mix with widespread European usage but dating to colonial era.",
+     "page": "PDF 226"
+    }
+   ]
+  }
+ ]
+}

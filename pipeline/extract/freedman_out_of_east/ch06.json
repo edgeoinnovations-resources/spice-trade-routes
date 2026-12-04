@@ -1,0 +1,867 @@
+{
+ "book_id": "freedman_out_of_east",
+ "chapter": {
+  "number": 6,
+  "label": "Chapter 6",
+  "title": "“That Damned Pepper”: Spices and Moral Danger",
+  "pdf_pages": [
+   152,
+   168
+  ],
+  "printed_pages": "PDF 152-168",
+  "summary": "A chapter on moral and economic critiques of spices rather than on routes. Freedman follows the criticism from St. Bernard's attack on Cluny's spiced cuisine, the Cistercian ban on pepper and cinnamon, Wycliffe, Dante and Chaucer, to Ulrich von Hutten and Luther, who complained that spice purchases drained Germany's money to the Fuggers and the king of Portugal ('goods from Calicut and India'). The English Libelle of Englyshe Polycye singles out Genoese pepper and the 'alle spicerye' unloaded from Venetian, Lombard and Florentine galleys as luxuries that drained England of treasure. The geography of supply appears in the critics' sense of distance: spices made a long, costly journey from barely known Asian lands (enriching 'the natives of the farthest East', then the Muslims, then Portugal) only to be eaten in minutes. The chapter closes on transplanting: sugar alone moved from Asia to Cyprus, Sicily, southern Spain, Madeira and the Canaries (foreshadowing the West Indies), saffron flourished in Tuscany and Iberia (exported via Valencia), and other spices proved impossible to grow in Europe, which set up the search for the spice lands.",
+  "period_label": "12th-early 16th c. (with Roman antecedents)",
+  "period_start": 1125,
+  "period_end": 1530
+ },
+ "places": [
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [
+    "Calicut"
+   ],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Named by Luther as the source of the spices and silks whose import drained money out of Germany.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 153-154"
+   ],
+   "quote": {
+    "text": "\"Foreign commerce,\" he wrote, \"brings goods from Calicut and India and such places, goods such as expensive silk and",
+    "page": "PDF 153"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for mapping the Portuguese route; not named in this chapter.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon (Portugal)",
+   "historical_names": [
+    "Portugal"
+   ],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "region",
+   "role": "Seat of the king of Portugal, denounced by von Hutten and Luther as master of the spice trade enriched by German appetites (the text names Portugal, not Lisbon).",
+   "spices": [],
+   "pages": [
+    "PDF 153",
+    "PDF 165"
+   ],
+   "quote": {
+    "text": "The insatiable appetite for spices beggars Germany's economy while enriching the Portuguese monarch.",
+    "page": "PDF 153"
+   }
+  },
+  {
+   "key": "germany",
+   "name": "Germany",
+   "historical_names": [
+    "the German territories",
+    "the Fatherland"
+   ],
+   "modern_location": "Germany (representative point at Nuremberg)",
+   "type": "region",
+   "lat": 49.45,
+   "lon": 11.08,
+   "coord_confidence": "region",
+   "role": "Consuming land whose money, von Hutten complained, flowed to the Fuggers and to Portugal for spices; also the source of the 'dainty spices' taste Saxo blamed for corrupting Denmark.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "cinnamon",
+    "saffron",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 152-153",
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "\"that damned pepper, ginger, cinnamon, saffron, cloves,\" and other spices.",
+    "page": "PDF 152"
+   }
+  },
+  {
+   "key": "denmark",
+   "name": "Denmark",
+   "historical_names": [],
+   "modern_location": "Denmark",
+   "type": "region",
+   "lat": 55.7,
+   "lon": 10.0,
+   "coord_confidence": "region",
+   "role": "For Saxo Grammaticus, a land corrupted by German fine cooking and 'dainty spices'.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "Saxo Grammaticus condemned the \"extravagant riotousness\" and \"effeminate lasciviousness\" of Denmark, where German tastes for fine cooking and \"dainty spices\" were undermining virtue.",
+    "page": "PDF 159"
+   }
+  },
+  {
+   "key": "genoa",
+   "name": "Genoa",
+   "historical_names": [],
+   "modern_location": "Genoa, Italy",
+   "type": "port",
+   "lat": 44.41,
+   "lon": 8.93,
+   "coord_confidence": "exact",
+   "role": "Home of the Genoese merchants who, in the Libelle, supply England with silk, cloth of gold and pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 166"
+   ],
+   "quote": {
+    "text": "The Genoese furnish silk, cloth of gold, and pepper—what might be considered basic luxuries—",
+    "page": "PDF 166"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Venice, Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Home of the Venetian galley merchants who, with Lombards and Florentines, sell England 'alle spicerye', sweet wines and exotic animals in the Libelle.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "England (London)",
+   "historical_names": [
+    "England"
+   ],
+   "modern_location": "England (point placed at London)",
+   "type": "region",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "region",
+   "role": "The importing country of the Libelle of Englyshe Polycye, whose author feared Italian spices and luxuries drained English treasure.",
+   "spices": [
+    "pepper",
+    "spices",
+    "sugar",
+    "turbit",
+    "rhubarb"
+   ],
+   "pages": [
+    "PDF 166-167"
+   ],
+   "quote": {
+    "text": "They are singled out as suppliers of unnecessary yet expensive goods whose popularity drains England of treasure without sustaining real productive needs.",
+    "page": "PDF 166"
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Between Spain and Morocco",
+   "type": "strait",
+   "lat": 35.96,
+   "lon": -5.5,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for mapping Italian sea routes to England; not named in the text.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "flanders",
+   "name": "Flanders",
+   "historical_names": [
+    "Fflaunders"
+   ],
+   "modern_location": "Flanders, Belgium",
+   "type": "region",
+   "lat": 51.0,
+   "lon": 3.5,
+   "coord_confidence": "region",
+   "role": "In the Libelle, the staple market 'to alle nacons of Chrytianté' and England's essential trading partner.",
+   "spices": [],
+   "pages": [
+    "PDF 166"
+   ],
+   "quote": {
+    "text": "\"For Fflaunders is staple [center of the market], as men tell me / To alle nacons of Chrytianté.\"",
+    "page": "PDF 166"
+   }
+  },
+  {
+   "key": "cluny",
+   "name": "Cluny",
+   "historical_names": [],
+   "modern_location": "Cluny, Burgundy, France",
+   "type": "inland_city",
+   "lat": 46.43,
+   "lon": 4.66,
+   "coord_confidence": "exact",
+   "role": "Great abbey whose highly spiced cuisine St. Bernard condemned; said to have 'taught Europe how to cook'.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "cumin"
+   ],
+   "pages": [
+    "PDF 155-157"
+   ],
+   "quote": {
+    "text": "Cluny's high standards of cuisine and the monks' indulgence in multicourse, complicated, and highly spiced meals were scandalous, in Bernard's opinion.",
+    "page": "PDF 156"
+   }
+  },
+  {
+   "key": "siena",
+   "name": "Siena",
+   "historical_names": [],
+   "modern_location": "Siena, Tuscany, Italy",
+   "type": "inland_city",
+   "lat": 43.32,
+   "lon": 11.33,
+   "coord_confidence": "exact",
+   "role": "Home of a circle of spendthrift gourmets fond of cloves; a certain Niccolò brought the fashion for clove-seasoned food there.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "A certain Niccolò was responsible for bringing the extravagant fashion of seasoning food with cloves to Siena.",
+    "page": "PDF 159"
+   }
+  },
+  {
+   "key": "asia_sugar",
+   "name": "Asia (sugar's original habitat)",
+   "historical_names": [],
+   "modern_location": "South/Southeast Asia (representative point; the text says only 'Asian')",
+   "type": "region",
+   "lat": 22.0,
+   "lon": 85.0,
+   "coord_confidence": "region",
+   "role": "Original habitat of sugarcane, the only medieval spice successfully transplanted.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "Sugar was the only medieval spice successfully transplanted from its original Asian habitat.",
+    "page": "PDF 167"
+   }
+  },
+  {
+   "key": "cyprus",
+   "name": "Cyprus",
+   "historical_names": [],
+   "modern_location": "Cyprus",
+   "type": "island",
+   "lat": 35.0,
+   "lon": 33.2,
+   "coord_confidence": "region",
+   "role": "Mediterranean island with sugar plantations by the end of the Middle Ages.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sicily",
+   "name": "Sicily",
+   "historical_names": [],
+   "modern_location": "Sicily, Italy",
+   "type": "island",
+   "lat": 37.5,
+   "lon": 14.2,
+   "coord_confidence": "region",
+   "role": "Mediterranean island with sugar plantations by the end of the Middle Ages.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "sugar plantations were established on Mediterranean islands including Cyprus and Sicily by the end of the Middle Ages.",
+    "page": "PDF 167"
+   }
+  },
+  {
+   "key": "southern_spain",
+   "name": "Southern Spain",
+   "historical_names": [],
+   "modern_location": "Andalusia/Granada coast, Spain",
+   "type": "region",
+   "lat": 36.8,
+   "lon": -4.0,
+   "coord_confidence": "region",
+   "role": "The only part of mainland Europe warm enough for sugarcane.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madeira",
+   "name": "Madeira",
+   "historical_names": [],
+   "modern_location": "Madeira, Portugal",
+   "type": "island",
+   "lat": 32.75,
+   "lon": -16.95,
+   "coord_confidence": "exact",
+   "role": "Atlantic island covered with sugar cultivation in the fifteenth century.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "canary_islands",
+   "name": "Canary Islands",
+   "historical_names": [],
+   "modern_location": "Canary Islands, Spain",
+   "type": "island",
+   "lat": 28.3,
+   "lon": -16.0,
+   "coord_confidence": "region",
+   "role": "Atlantic islands covered with sugar cultivation in the fifteenth century, a foretaste of the West Indies.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "The Canary Islands and Madeira, discovered in the fourteenth century, were covered with sugar cultivation in the course of the fifteenth century",
+    "page": "PDF 167"
+   }
+  },
+  {
+   "key": "west_indies",
+   "name": "West Indies",
+   "historical_names": [],
+   "modern_location": "Caribbean",
+   "type": "region",
+   "lat": 18.5,
+   "lon": -72.0,
+   "coord_confidence": "region",
+   "role": "Later adapted to sugar through colonization and transatlantic slavery.",
+   "spices": [
+    "sugar"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "a foretaste of the fate of the West Indies, which were adapted to growing sugar through colonization and transatlantic slavery, thereby transforming the world.",
+    "page": "PDF 167"
+   }
+  },
+  {
+   "key": "san_gimignano",
+   "name": "San Gimignano (Tuscany)",
+   "historical_names": [],
+   "modern_location": "San Gimignano, Tuscany, Italy",
+   "type": "inland_city",
+   "lat": 43.47,
+   "lon": 11.04,
+   "coord_confidence": "exact",
+   "role": "Commercial center of Tuscany's renowned saffron.",
+   "spices": [
+    "saffron"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "Tuscany had a certain fame for its saffron, with San Gimignano as its commercial center.",
+    "page": "PDF 167"
+   }
+  },
+  {
+   "key": "salas_pallars",
+   "name": "Salàs (Pallars)",
+   "historical_names": [],
+   "modern_location": "Salàs de Pallars, Catalonia, Spain",
+   "type": "production_region",
+   "lat": 42.21,
+   "lon": 0.94,
+   "coord_confidence": "exact",
+   "role": "Pyrenean saffron-growing site whose harvest was destroyed by the rebel Count Hug Roger III of Pallars (1491 trial).",
+   "spices": [
+    "saffron"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "mentions his destruction of the saffron harvest at Salàs.",
+    "page": "PDF 167"
+   }
+  },
+  {
+   "key": "iberian_peninsula",
+   "name": "Iberian Peninsula (saffron lands)",
+   "historical_names": [],
+   "modern_location": "Spain (representative point)",
+   "type": "production_region",
+   "lat": 40.0,
+   "lon": -2.0,
+   "coord_confidence": "region",
+   "role": "By the late fifteenth century famous for saffron exported in quantity through its Mediterranean ports.",
+   "spices": [
+    "saffron"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "valencia",
+   "name": "Valencia",
+   "historical_names": [],
+   "modern_location": "Valencia, Spain",
+   "type": "port",
+   "lat": 39.47,
+   "lon": -0.38,
+   "coord_confidence": "exact",
+   "role": "Chief Mediterranean port for Iberian saffron exports.",
+   "spices": [
+    "saffron"
+   ],
+   "pages": [
+    "PDF 167"
+   ],
+   "quote": {
+    "text": "By this time the Iberian Peninsula was famous for its saffron, and considerable quantities were exported from its Mediterranean ports, especially Valencia.",
+    "page": "PDF 167"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch06_calicut_portugal_germany",
+   "name": "Spices from Calicut via Portugal to Germany (von Hutten and Luther)",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "cape_of_good_hope",
+    "lisbon",
+    "germany"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Cape added for mapping; not named."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "The king of Portugal as 'master of the spice trade'."
+    },
+    {
+     "from": "lisbon",
+     "to": "germany",
+     "mode": "unknown",
+     "note": "Distributed in Germany with the Fuggers as German intermediaries."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "cinnamon",
+     "saffron",
+     "cloves"
+    ],
+    "other": [
+     "silk",
+     "articles of gold"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown",
+    "Fugger merchant house"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal Portuguese trade with German merchant-bankers (the Fuggers) as intermediaries; money flowing out of Germany in exchange.",
+   "period_label": "Early 16th c. (Reformation era)",
+   "period_start": 1500,
+   "period_end": 1530,
+   "summary": "Ulrich von Hutten condemned the Fuggers and the king of Portugal for profiting from Germany's addiction to spices, and Luther complained that foreign commerce brought spices and silks 'from Calicut and India' that drained money from the land. The chain from Calicut through Portugal to German consumers is implied by the two critiques combined. Freedman's text dates Portugal's mastery to 'the early fifteenth century', apparently a slip for the sixteenth.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 152-154",
+    "PDF 165"
+   ],
+   "quotes": [
+    {
+     "text": "Apart from the Fuggers as treacherous German intermediaries, von Hutten denounces the king of Portugal, the master of the spice trade in the early fifteenth century.",
+     "page": "PDF 153"
+    },
+    {
+     "text": "\"Foreign commerce,\" he wrote, \"brings goods from Calicut and India and such places, goods such as expensive silk and",
+     "page": "PDF 153"
+    }
+   ]
+  },
+  {
+   "key": "ch06_genoa_england_pepper",
+   "name": "Genoese pepper and silk to England (Libelle of Englyshe Polycye)",
+   "route_kind": "trade",
+   "waypoints": [
+    "genoa",
+    "strait_of_gibraltar",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "genoa",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_coastal",
+     "note": "Sea route implied; not described."
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "london",
+     "mode": "sea_coastal",
+     "note": "Destination given as England."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "silk",
+     "cloth of gold"
+    ]
+   },
+   "carriers": [
+    "Genoese merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Import of 'basic luxuries' in exchange for English wool, tin and cloth.",
+   "period_label": "Late 15th c. (per Freedman's dating of the poem)",
+   "period_start": 1430,
+   "period_end": 1500,
+   "summary": "The English Libelle of Englyshe Polycye regards the Genoese, who supply silk, cloth of gold and pepper, with suspicion but not outright hostility. The route from Genoa to England is implied; only the merchants and goods are named.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 166"
+   ],
+   "quotes": [
+    {
+     "text": "The Genoese furnish silk, cloth of gold, and pepper—what might be considered basic luxuries—",
+     "page": "PDF 166"
+    }
+   ]
+  },
+  {
+   "key": "ch06_venice_galleys_england",
+   "name": "Venetian, Lombard and Florentine galleys bringing 'alle spicerye' to England",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "strait_of_gibraltar",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_coastal",
+     "note": "Galley route implied; not described."
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "london",
+     "mode": "sea_coastal",
+     "note": "Destination given as England."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "all manner of spices",
+     "turbit",
+     "rhubarb",
+     "sugar"
+    ],
+    "other": [
+     "sweet wines",
+     "apes and marmosets",
+     "'nifles and trifles'"
+    ]
+   },
+   "carriers": [
+    "Venetians",
+    "Lombards",
+    "Florentines"
+   ],
+   "vessels": [
+    "galleys ('great galleons')"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sale of luxury imports unloaded from great galleys, said to drain English treasure.",
+   "period_label": "Late 15th c. (per Freedman's dating of the poem)",
+   "period_start": 1430,
+   "period_end": 1500,
+   "summary": "The Libelle reserves its real contempt for the 'nifles and trifles' sold to England by Venetians, Lombards and Florentines: all manner of spices, sweet wines, exotic animals and imported laxatives such as turbit and rhubarb, loaded off great galleys. The author thought only sugar a justified import. The route itself is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 166-167"
+   ],
+   "quotes": [
+    {
+     "text": "These merchants are denounced for providing \"thynges of complacence\" loaded off their great galleons, including all manner of spices (\"alle spicerye\"), sweet wines, and exotic animals",
+     "page": "PDF 166"
+    }
+   ]
+  },
+  {
+   "key": "ch06_german_taste_to_denmark",
+   "name": "German taste for 'dainty spices' spreading to Denmark (Saxo Grammaticus)",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "germany",
+    "denmark"
+   ],
+   "legs": [
+    {
+     "from": "germany",
+     "to": "denmark",
+     "mode": "land",
+     "note": "Spread of culinary fashion, not a cargo route."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices ('dainty spices')"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Diffusion of spice-using cuisine and taste.",
+   "period_label": "Late 12th-early 13th c.",
+   "period_start": 1186,
+   "period_end": 1218,
+   "summary": "In his largely imaginary history of the early Danes (written 1186-1218), Saxo Grammaticus blamed German fine cooking and 'dainty spices' for corrupting Danish virtue. The route records a spread of spice-using fashion, not a trade route.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 159"
+   ],
+   "quotes": [
+    {
+     "text": "Saxo Grammaticus condemned the \"extravagant riotousness\" and \"effeminate lasciviousness\" of Denmark, where German tastes for fine cooking and \"dainty spices\" were undermining virtue.",
+     "page": "PDF 159"
+    }
+   ]
+  },
+  {
+   "key": "ch06_sugar_transplant_west",
+   "name": "Transplanting sugar from Asia to the Mediterranean and Atlantic islands",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "asia_sugar",
+    "cyprus",
+    "sicily",
+    "southern_spain",
+    "madeira",
+    "canary_islands",
+    "west_indies"
+   ],
+   "legs": [
+    {
+     "from": "asia_sugar",
+     "to": "cyprus",
+     "mode": "unknown",
+     "note": "The text gives no transmission path, only the end result."
+    },
+    {
+     "from": "cyprus",
+     "to": "sicily",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "sicily",
+     "to": "southern_spain",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "southern_spain",
+     "to": "madeira",
+     "mode": "sea_open",
+     "note": "Atlantic islands discovered in the 14th c., planted in the 15th."
+    },
+    {
+     "from": "madeira",
+     "to": "canary_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "canary_islands",
+     "to": "west_indies",
+     "mode": "sea_open",
+     "note": "Through colonization and transatlantic slavery."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "sugar"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transplanting of sugarcane cultivation; plantations; later colonization and slavery.",
+   "period_label": "Late Middle Ages to the colonial era",
+   "period_start": 1300,
+   "period_end": 1550,
+   "summary": "Sugar was the only medieval 'spice' successfully transplanted from Asia: it was grown in southern Spain and on Cyprus and Sicily by the end of the Middle Ages, covered Madeira and the Canaries in the fifteenth century, and foreshadowed the West Indian sugar colonies built on slavery. The order of the waypoints follows the text's progression, not a documented sequence of transfers.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 167"
+   ],
+   "quotes": [
+    {
+     "text": "Sugar was the only medieval spice successfully transplanted from its original Asian habitat.",
+     "page": "PDF 167"
+    },
+    {
+     "text": "The Canary Islands and Madeira, discovered in the fourteenth century, were covered with sugar cultivation in the course of the fifteenth century",
+     "page": "PDF 167"
+    }
+   ]
+  },
+  {
+   "key": "ch06_iberian_saffron_valencia",
+   "name": "Iberian saffron exported through Valencia",
+   "route_kind": "trade",
+   "waypoints": [
+    "iberian_peninsula",
+    "valencia"
+   ],
+   "legs": [
+    {
+     "from": "iberian_peninsula",
+     "to": "valencia",
+     "mode": "land",
+     "note": "Onward Mediterranean destinations not named."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "saffron"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export from Mediterranean ports.",
+   "period_label": "Late 15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Saffron, unlike most spices, grew widely in Europe, including Tuscany (marketed through San Gimignano) and the Pyrenees (Salàs in Pallars). By the late fifteenth century Iberian saffron was exported in considerable quantities from Mediterranean ports, especially Valencia.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 167"
+   ],
+   "quotes": [
+    {
+     "text": "By this time the Iberian Peninsula was famous for its saffron, and considerable quantities were exported from its Mediterranean ports, especially Valencia.",
+     "page": "PDF 167"
+    }
+   ]
+  }
+ ]
+}

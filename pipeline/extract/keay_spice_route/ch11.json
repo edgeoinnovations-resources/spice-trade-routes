@@ -1,0 +1,626 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 11,
+    "label": "Chapter 11",
+    "title": "Pacific Approaches",
+    "pdf_pages": [217, 245],
+    "printed_pages": "185-205",
+    "summary": "Keay follows Portugal's push east of India for the 'fine spices'. Lourenço Almeida reaches Sri Lanka (1506) and a feitoria at Colombo (1518) gives Portugal its most effective monopoly, in cinnamon, which is shipped alongside Malabar pepper via Cochin and Goa. Cloves, nutmeg and mace reached India only via Melaka, so Sequeira (1509-10) and then Albuquerque (1511) went there; Albuquerque took the city because it was 'the headquarters of all the spiceries' that Muslim shippers carried yearly to the Red Sea, Cairo, Mecca and Venice. From Melaka, Abreu's expedition (1511-12) reached Banda, the Moluccas and Ambon, Serrão settled on Ternate, and an annual Portuguese clove flotilla followed. Pires's figures show cloves rising in value roughly 35,000 per cent over the three-stage Moluccas-Melaka-India-Lisbon route. Columbus's and Balboa's westward ventures and Magellan's voyage via the Strait of Magellan, Guam, Cebu and Brunei to Tidore (1519-21) open a rival 'round-America route'.",
+    "period_label": "1492-1521",
+    "period_start": 1492,
+    "period_end": 1521
+  },
+  "places": [
+    {"key": "seville", "name": "Seville", "historical_names": [], "modern_location": "Spain", "type": "port", "lat": 37.39, "lon": -5.99, "coord_confidence": "exact", "role": "Departure port of Magellan's westward expedition to the Moluccas in August 1519.", "spices": [], "pages": ["p.202"], "quote": {"text": "He sailed from Seville in August 1519 with about 250 men in five ships.", "page": "p.202"}},
+    {"key": "caribbean", "name": "Caribbean islands", "historical_names": ["the Indies (as Columbus believed)"], "modern_location": "Caribbean (Hispaniola as representative point)", "type": "region", "lat": 19.0, "lon": -70.7, "coord_confidence": "region", "role": "Columbus insisted the islands he cruised were outlying parts of Asia on the way to the spice islands; contemporaries grew suspicious that they were too near and too big to be the Indies.", "spices": [], "pages": ["p.185-186"], "quote": {"text": "The Caribbean islands, through which he four times cruised, were in his reckoning outlying parts of Asia.", "page": "p.185"}},
+    {"key": "panama_isthmus", "name": "Panama isthmus", "historical_names": [], "modern_location": "Panama", "type": "region", "lat": 9.0, "lon": -79.5, "coord_confidence": "region", "role": "Balboa crossed it in 1513 and claimed the Pacific for Spain as a westward sea-way to the East, reviving Spanish interest in the spice route.", "spices": [], "pages": ["p.186"], "quote": {"text": "in thus claiming for Spain this new westward-leading sea-way to the East, Balboa in effect reaffirmed Spanish interest in contesting not only control of the spice route but its whole trajectory.", "page": "p.186"}},
+    {"key": "lisbon", "name": "Lisbon", "historical_names": [], "modern_location": "Portugal", "type": "port", "lat": 38.71, "lon": -9.14, "coord_confidence": "exact", "role": "Terminus of the Portuguese Cape route; Sequeira's Melaka fleet was assembled here in 1509. Only about a third of Sri Lanka's cinnamon crop reached Lisbon; a bahar of cloves worth just over a cruzado in the Moluccas fetched about 700 cruzados here.", "spices": ["cinnamon", "cloves"], "pages": ["p.187", "p.188", "p.201"], "quote": {"text": "Thus from just over one cruzado in the Moluccas the wholesale price paid for a bahar of cloves had risen to 700 cruzados by the time it reached Lisbon.", "page": "p.201"}},
+    {"key": "cape_of_good_hope", "name": "Cape of Good Hope", "historical_names": [], "modern_location": "Western Cape, South Africa", "type": "cape", "lat": -34.36, "lon": 18.47, "coord_confidence": "exact", "role": "Chokepoint on the Portuguese round-Africa route ('da Gama's round-Africa route'), now challenged by Magellan's round-America route.", "spices": [], "pages": ["p.187", "p.205"], "quote": {"text": "And da Gama’s round-Africa route faced a challenge from Magellan’s round-America route.", "page": "p.205"}},
+    {"key": "madagascar", "name": "Madagascar", "historical_names": [], "modern_location": "Madagascar", "type": "island", "lat": -19.0, "lon": 46.7, "coord_confidence": "region", "role": "Sequeira's Melaka fleet touched here on its way to Cochin.", "spices": [], "pages": ["p.188"], "quote": {"text": "Touching at Madagascar and then Cochin, Diogo Lopes de Sequeira had commandeered local pilots and breezed into the Malacca Strait in 1510.", "page": "p.188"}},
+    {"key": "cochin", "name": "Cochin (Kochi)", "historical_names": [], "modern_location": "Kerala, India", "type": "port", "lat": 9.96, "lon": 76.24, "coord_confidence": "exact", "role": "Base of the Portuguese India governorate (with Goa); Sri Lankan cinnamon was integrated with Malabar pepper and ginger shipped from here; Sequeira picked up pilots here for Melaka.", "spices": ["pepper", "ginger", "cinnamon"], "pages": ["p.187", "p.188"], "quote": {"text": "Within easy reach of both Cochin and Goa, Sri Lanka’s cinnamon exports would be commercially integrated with Malabar’s pepper and ginger", "page": "p.187"}},
+    {"key": "goa", "name": "Goa", "historical_names": [], "modern_location": "India", "type": "port", "lat": 15.50, "lon": 73.83, "coord_confidence": "exact", "role": "Albuquerque's hard-pressed settlement, left behind when he sailed for Melaka in 1511; with Cochin, the base to which Sri Lankan cinnamon was integrated.", "spices": ["cinnamon", "pepper"], "pages": ["p.187", "p.189", "p.192"], "quote": {"text": "Ignoring the putative division of the Estado da India, and deserting his hard-pressed settlement at Goa, he had sailed for Melaka in early 1511.", "page": "p.189"}},
+    {"key": "malabar", "name": "Malabar Coast", "historical_names": [], "modern_location": "Kerala, India", "type": "production_region", "lat": 10.8, "lon": 76.1, "coord_confidence": "region", "role": "Source of the pepper and ginger with which Sri Lanka's cinnamon was commercially integrated under the Portuguese.", "spices": ["pepper", "ginger"], "pages": ["p.187"], "quote": {"text": "Sri Lanka’s cinnamon exports would be commercially integrated with Malabar’s pepper and ginger", "page": "p.187"}},
+    {"key": "cape_comorin", "name": "Cape Comorin", "historical_names": [], "modern_location": "Kanyakumari, Tamil Nadu, India", "type": "cape", "lat": 8.08, "lon": 77.55, "coord_confidence": "exact", "role": "Southern tip of India; Lourenço Almeida was storm-driven past it in 1506; 'the kingdoms east of Cape Comorin' were the destination of Muslim shipping each April.", "spices": [], "pages": ["p.187", "p.190"], "quote": {"text": "young Lourenço Almeida made the first Portuguese passage beyond Cape Comorin by being storm-driven past it without a sighting.", "page": "p.187"}},
+    {"key": "sri_lanka", "name": "Sri Lanka", "historical_names": ["Serendib", "Taprobane", "Ceilan"], "modern_location": "Sri Lanka", "type": "production_region", "lat": 7.8, "lon": 80.7, "coord_confidence": "region", "role": "Source of the best cinnamon; the Portuguese exercised a more effective monopoly in its cinnamon than in any other spice, reducing the bark-peeler caste to bondage, though most of the crop was siphoned off by smugglers.", "spices": ["cinnamon"], "pages": ["p.187"], "quote": {"text": "The island was well known to be the source of the best cinnamon and, partly in the form of tribute, partly in trade, a cargo of the bark was obtained", "page": "p.187"}},
+    {"key": "colombo", "name": "Colombo", "historical_names": [], "modern_location": "Sri Lanka", "type": "port", "lat": 6.94, "lon": 79.84, "coord_confidence": "exact", "role": "Site of the Portuguese feitoria established in 1518, giving largely undisputed access to Sri Lankan cinnamon.", "spices": ["cinnamon"], "pages": ["p.187"], "quote": {"text": "This would be followed by the establishment of a feitoria at Colombo in 1518, the ousting of Muslim rivals from the neighbourhood, and hence a largely undisputed access to as much cinnamon as Europe required.", "page": "p.187"}},
+    {"key": "chaul", "name": "Chaul", "historical_names": [], "modern_location": "Maharashtra, India", "type": "port", "lat": 18.55, "lon": 72.93, "coord_confidence": "exact", "role": "Indian port where cloves fetched 70 cruzados a bahar in the 1520s; in India bulk spice cargoes were broken up for the large Asian market.", "spices": ["cloves"], "pages": ["p.201"], "quote": {"text": "70 cruzados a bahar being the price paid in Chaul in the 1520s. Hereabouts bulk cargoes were broken up; India and its neighbours still consumed far more spices of every description than did Europe.", "page": "p.201"}},
+    {"key": "gujarat", "name": "Gujarat", "historical_names": ["Gujerat"], "modern_location": "Gujarat, India", "type": "region", "lat": 22.0, "lon": 72.0, "coord_confidence": "region", "role": "Home of Gujerati merchants and vessels frequenting Melaka; Gujerati ships were seized by Albuquerque en route to Melaka.", "spices": [], "pages": ["p.188", "p.190"], "quote": {"text": "To his fleet of eighteen ships more were added as Gujerati, Coromandel and Javanese vessels were seized en route.", "page": "p.190"}},
+    {"key": "coromandel", "name": "Coromandel Coast", "historical_names": [], "modern_location": "Tamil Nadu / Andhra Pradesh, India", "type": "region", "lat": 12.5, "lon": 80.1, "coord_confidence": "region", "role": "Its shipping sailed to Melaka in the April season; Coromandel vessels were seized by Albuquerque's fleet.", "spices": [], "pages": ["p.190"], "quote": {"text": "To his fleet of eighteen ships more were added as Gujerati, Coromandel and Javanese vessels were seized en route.", "page": "p.190"}},
+    {"key": "pedir", "name": "Pedir", "historical_names": [], "modern_location": "Pidie, Aceh, Sumatra, Indonesia", "type": "port", "lat": 5.38, "lon": 95.95, "coord_confidence": "approximate", "role": "North Sumatran pepper port at which Albuquerque's fleet called en route to Melaka.", "spices": ["pepper"], "pages": ["p.190"], "quote": {"text": "When calling at the north Sumatran ports of Pasei and Pedir, they could also have secured that island’s now considerable pepper trade.", "page": "p.190"}},
+    {"key": "pasai", "name": "Pasai (Samudra-Pasai)", "historical_names": ["Pasei"], "modern_location": "Aceh, Sumatra, Indonesia", "type": "port", "lat": 5.15, "lon": 97.25, "coord_confidence": "exact", "role": "North Sumatran pepper port at which Albuquerque's fleet called en route to Melaka.", "spices": ["pepper"], "pages": ["p.190"], "quote": {"text": "When calling at the north Sumatran ports of Pasei and Pedir, they could also have secured that island’s now considerable pepper trade.", "page": "p.190"}},
+    {"key": "strait_of_malacca", "name": "Strait of Malacca", "historical_names": ["Malacca Strait"], "modern_location": "between Malaysia and Sumatra", "type": "strait", "lat": 3.0, "lon": 100.5, "coord_confidence": "region", "role": "Strait commanded by Melaka; Albuquerque left ships to police it after the conquest.", "spices": [], "pages": ["p.188", "p.189", "p.192"], "quote": {"text": "Leaving Araujo in command of troops to hold the fortress and of ships to police the strait, Albuquerque had sailed back to India.", "page": "p.192"}},
+    {"key": "melaka", "name": "Melaka (Malacca)", "historical_names": ["Malequa"], "modern_location": "Malaysia", "type": "emporium", "lat": 2.19, "lon": 102.25, "coord_confidence": "exact", "role": "'The Mecca of eastern commerce and the gateway to the Moluccas', the sole channel by which cloves, nutmeg and mace reached India; frequented by Arab, Gujerati, Malabari and Chinese merchants; taken by Albuquerque in 1511 and thereafter the base for Portuguese voyages to the Spice Islands.", "spices": ["cloves", "nutmeg", "mace", "pepper"], "pages": ["p.188-194", "p.199", "p.201"], "quote": {"text": "Whoever is lord of Melaka has his hand on the throat of Venice.", "page": "p.192"}},
+    {"key": "bab_el_mandeb", "name": "Bab el-Mandeb", "historical_names": ["the Straits"], "modern_location": "between Yemen and Djibouti/Eritrea", "type": "strait", "lat": 12.6, "lon": 43.3, "coord_confidence": "exact", "role": "The 'Straits' into the Red Sea through which Muslim shippers carried Melaka's spices every year.", "spices": [], "pages": ["p.191"], "quote": {"text": "the headquarters of all the spiceries and drugs which the Moors carry every year to the Straits [of Bab el-Mandeb into the Red Sea] without our being able to prevent them from doing so", "page": "p.191"}},
+    {"key": "jeddah", "name": "Jeddah", "historical_names": [], "modern_location": "Saudi Arabia", "type": "port", "lat": 21.49, "lon": 39.19, "coord_confidence": "exact", "role": "Not named in this chapter; used as the implied Red Sea landing serving Mecca on the Muslim spice route Albuquerque aimed to ruin.", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "mecca", "name": "Mecca", "historical_names": [], "modern_location": "Saudi Arabia", "type": "inland_city", "lat": 21.42, "lon": 39.83, "coord_confidence": "exact", "role": "With Cairo, a market Albuquerque expected to be ruined by the capture of Melaka.", "spices": [], "pages": ["p.191"], "quote": {"text": "if we take this trade of Melaka away from them, Cairo and Mecca are entirely ruined, and to Venice no spiceries will be conveyed except that which her merchants go and buy in Portugal.", "page": "p.191"}},
+    {"key": "cairo", "name": "Cairo", "historical_names": [], "modern_location": "Egypt", "type": "inland_city", "lat": 30.04, "lon": 31.24, "coord_confidence": "exact", "role": "Mamluk spice market dependent on spices from Melaka carried via the Red Sea.", "spices": [], "pages": ["p.191"], "quote": {"text": "Cairo and Mecca are entirely ruined", "page": "p.191"}},
+    {"key": "alexandria", "name": "Alexandria", "historical_names": [], "modern_location": "Egypt", "type": "port", "lat": 31.20, "lon": 29.92, "coord_confidence": "exact", "role": "Not named in this chapter; implied Mediterranean outlet through which Cairo's spices reached Venice.", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "venice", "name": "Venice", "historical_names": [], "modern_location": "Italy", "type": "port", "lat": 45.44, "lon": 12.33, "coord_confidence": "exact", "role": "European terminus of the Levant spice route, which the Portuguese aimed to strangle by holding Melaka; Venetians would have to buy spices in Portugal.", "spices": [], "pages": ["p.191", "p.192-193"], "quote": {"text": "Whoever is lord of Melaka has his hand on the throat of Venice.", "page": "p.192"}},
+    {"key": "hormuz", "name": "Hormuz", "historical_names": [], "modern_location": "Iran", "type": "port", "lat": 27.10, "lon": 56.45, "coord_confidence": "exact", "role": "Gulf port Albuquerque still had to secure after Melaka.", "spices": [], "pages": ["p.192"], "quote": {"text": "Goa urgently needed relieving and, in the Gulf, Hormuz had yet to be secured.", "page": "p.192"}},
+    {"key": "sumatra", "name": "Sumatra", "historical_names": [], "modern_location": "Sumatra, Indonesia", "type": "region", "lat": 0.0, "lon": 101.5, "coord_confidence": "region", "role": "Its pepper trade was now considerable; Varthema set out from Sumatra for Banda; the Flor del Mar was wrecked off its coast; part of Pires's Melaka circuit.", "spices": ["pepper", "benzoin"], "pages": ["p.190", "p.192-193", "p.194"], "quote": {"text": "She was wrecked on a reef off the coast of Sumatra during the return voyage.", "page": "p.192"}},
+    {"key": "java", "name": "Java", "historical_names": [], "modern_location": "Java, Indonesia", "type": "region", "lat": -7.3, "lon": 110.5, "coord_confidence": "region", "role": "Javanese shipping traditionally uplifted the Moluccan cloves; a stage in Pires's Melaka-China-Moluccas-Java-Sumatra circuit.", "spices": ["cloves"], "pages": ["p.192-193", "p.199"], "quote": {"text": "He probably communicated with Melaka via the Javanese and Makassarese shipping that traditionally uplifted the island’s cloves", "page": "p.199"}},
+    {"key": "mataram", "name": "Mataram", "historical_names": [], "modern_location": "Central Java, Indonesia", "type": "region", "lat": -7.8, "lon": 110.4, "coord_confidence": "approximate", "role": "Javanese state whose overtures Albuquerque answered with ambassadors after taking Melaka.", "spices": [], "pages": ["p.194"], "quote": {"text": "Ambassadors were sent in response to overtures from Mataram (in Java) and Campar (in southern Sumatra); another embassy was despatched to the Thai capital of Ayuthia.", "page": "p.194"}},
+    {"key": "campar", "name": "Campar (Kampar)", "historical_names": ["Campar"], "modern_location": "Riau, Sumatra, Indonesia", "type": "region", "lat": 0.35, "lon": 102.5, "coord_confidence": "approximate", "role": "Sumatran state to which Albuquerque sent ambassadors.", "spices": [], "pages": ["p.194"], "quote": {"text": "Ambassadors were sent in response to overtures from Mataram (in Java) and Campar (in southern Sumatra)", "page": "p.194"}},
+    {"key": "ayutthaya", "name": "Ayutthaya", "historical_names": ["Ayuthia"], "modern_location": "Thailand", "type": "inland_city", "lat": 14.36, "lon": 100.57, "coord_confidence": "exact", "role": "Thai capital to which Albuquerque sent an embassy from Melaka.", "spices": [], "pages": ["p.194"], "quote": {"text": "another embassy was despatched to the Thai capital of Ayuthia.", "page": "p.194"}},
+    {"key": "singapore_strait", "name": "Singapore Strait", "historical_names": [], "modern_location": "Singapore / Riau Islands", "type": "strait", "lat": 1.2, "lon": 104.0, "coord_confidence": "exact", "role": "Chokepoint added for routes between Melaka and China (geography requires it).", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "guangzhou", "name": "Guangzhou (Canton)", "historical_names": ["Canton"], "modern_location": "Guangdong, China", "type": "port", "lat": 23.13, "lon": 113.26, "coord_confidence": "exact", "role": "Destination of Tomé Pires's embassy to 'discover' China; used here also as representative point for 'China' in Melaka's tributary and trading links.", "spices": [], "pages": ["p.189", "p.192-193", "p.194"], "quote": {"text": "King Manuel would set his heart on the ‘discovery’ of China, sending Tomé Pires, author of much the most authoritative account of the Far East, to Canton.", "page": "p.194"}},
+    {"key": "banda_islands", "name": "Banda Islands", "historical_names": ["Bandan"], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -4.53, "lon": 129.90, "coord_confidence": "exact", "role": "Sole source of nutmeg and mace; a cluster of small islands around one volcano run by orang kaya with no sultan; reached by Varthema (by his account) and by Abreu in 1512, and visited by a Portuguese nutmeg fleet in 1514.", "spices": ["nutmeg", "mace"], "pages": ["p.194-199"], "quote": {"text": "Here for the first time, cloves were exclusively awarded to the Moluccas and nutmegs and mace to the Bandas.", "page": "p.195"}},
+    {"key": "moluccas", "name": "Moluccas (north Moluccas, clove islands)", "historical_names": [], "modern_location": "North Maluku, Indonesia", "type": "production_region", "lat": 0.8, "lon": 127.4, "coord_confidence": "region", "role": "Half a dozen clove-producing volcanic islands ruled by rival sultans (chiefly Ternate and Tidore); cloves bartered here for Melaka goods appreciated nearly tenfold on the first leg to Melaka.", "spices": ["cloves"], "pages": ["p.195-205"], "quote": {"text": "the Moluccas were ‘the dwelling place of all evil and have no merit save for cloves’.", "page": "p.197"}},
+    {"key": "ternate", "name": "Ternate", "historical_names": [], "modern_location": "North Maluku, Indonesia", "type": "production_region", "lat": 0.79, "lon": 127.37, "coord_confidence": "exact", "role": "Largest clove-producing island (about 30 tons a year); home of the castaway Francisco Serrão from 1511; a Portuguese flotilla called annually for its cloves from 1515 and a fort was ordered there.", "spices": ["cloves"], "pages": ["p.198-199", "p.204"], "quote": {"text": "Thereafter a Portuguese flotilla called annually for Ternate’s cloves, and Serrao continued to be helpful.", "page": "p.199"}},
+    {"key": "tidore", "name": "Tidore", "historical_names": ["Castile (renamed by its sultan)"], "modern_location": "North Maluku, Indonesia", "type": "production_region", "lat": 0.68, "lon": 127.40, "coord_confidence": "exact", "role": "Rival clove island to Ternate; its sultan welcomed d'Elcano's Spaniards in 1521, declared himself a vassal of Spain and loaded both ships with cloves.", "spices": ["cloves"], "pages": ["p.205"], "quote": {"text": "Cloves sufficient to load both ships were provided, and the foundations for a lasting Hispano-Tidorean — or ‘pan-Castilian’ — alliance were laid.", "page": "p.205"}},
+    {"key": "ambon", "name": "Ambon", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "port", "lat": -3.70, "lon": 128.18, "coord_confidence": "exact", "role": "Sheltered port roughly midway between the Bandas and the Moluccas, without spices of its own but strategically placed; Serrão's letters were collected here in 1514.", "spices": [], "pages": ["p.197", "p.199"], "quote": {"text": "Ambon was handily positioned just short of midway between the Bandas and the Moluccas, and though without spices of its own, was destined to loom large in the grisly tale that would unfold over the next century.", "page": "p.197"}},
+    {"key": "ceram", "name": "Ceram (Seram)", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "island", "lat": -3.1, "lon": 129.5, "coord_confidence": "region", "role": "Larger island adjacent to Ambon.", "spices": [], "pages": ["p.197-198"], "quote": {"text": "Adjacent to the larger island of Ceram, Ambon was handily positioned", "page": "p.197"}},
+    {"key": "makassar", "name": "Makassar", "historical_names": [], "modern_location": "South Sulawesi, Indonesia", "type": "port", "lat": -5.13, "lon": 119.41, "coord_confidence": "exact", "role": "Makassarese shipping, with Javanese, traditionally uplifted Ternate's cloves.", "spices": ["cloves"], "pages": ["p.199"], "quote": {"text": "He probably communicated with Melaka via the Javanese and Makassarese shipping that traditionally uplifted the island’s cloves", "page": "p.199"}},
+    {"key": "rio_de_la_plata", "name": "River Plate estuary", "historical_names": [], "modern_location": "Argentina / Uruguay", "type": "region", "lat": -35.0, "lon": -56.5, "coord_confidence": "region", "role": "Hoped-for channel into the Pacific that disappointed Magellan.", "spices": [], "pages": ["p.202"], "quote": {"text": "Disappointed of a channel into the Pacific via what turned out to be the river Plate estuary, the fleet overwintered on the Atlantic coast of Argentina.", "page": "p.202"}},
+    {"key": "patagonia_coast", "name": "Atlantic coast of Argentina (Magellan's winter quarters)", "historical_names": [], "modern_location": "Puerto San Julián area, Santa Cruz, Argentina", "type": "region", "lat": -49.3, "lon": -67.7, "coord_confidence": "approximate", "role": "Where Magellan's fleet overwintered, lost a ship and faced the first mutiny; the book does not name the harbour.", "spices": [], "pages": ["p.202"], "quote": {"text": "the fleet overwintered on the Atlantic coast of Argentina. A ship was lost on the rocks and the first of several mutinies was barely contained.", "page": "p.202"}},
+    {"key": "strait_of_magellan", "name": "Strait of Magellan", "historical_names": [], "modern_location": "Chile", "type": "strait", "lat": -53.5, "lon": -70.5, "coord_confidence": "exact", "role": "Strait between Patagonia and Tierra del Fuego through which Magellan's three remaining ships entered the Pacific.", "spices": [], "pages": ["p.202"], "quote": {"text": "Named for Magellan, through it the three remaining vessels wriggled into the Pacific fifteen months after they had left Spain.", "page": "p.202"}},
+    {"key": "guam", "name": "Guam", "historical_names": [], "modern_location": "Guam (Mariana Islands)", "type": "island", "lat": 13.44, "lon": 144.79, "coord_confidence": "exact", "role": "First landfall after Magellan's 98-day Pacific crossing; hostile reception.", "spices": [], "pages": ["p.203"], "quote": {"text": "The new landfall was Guam, but receiving a hostile reception, they continued west to the islands that would later be christened the Philippines.", "page": "p.203"}},
+    {"key": "cebu", "name": "Cebu", "historical_names": ["Zzubu"], "modern_location": "Philippines", "type": "island", "lat": 10.32, "lon": 123.89, "coord_confidence": "exact", "role": "Philippine island where Magellan's men found Malay-speakers and Chinese ceramics but no spices; Magellan was killed fighting a neighbouring island on behalf of Cebu's king.", "spices": [], "pages": ["p.203-204"], "quote": {"text": "Here, though there were no spices, the people immediately recognised the spice samples that Magellan, like other navigators, presented for inspection.", "page": "p.203"}},
+    {"key": "brunei", "name": "Brunei", "historical_names": [], "modern_location": "Brunei, Borneo", "type": "port", "lat": 4.94, "lon": 114.95, "coord_confidence": "exact", "role": "Visited by the remnant of Magellan's fleet; camphor, a small kind of cinnamon, Chinese porcelain and junks found, and pilots who knew the Moluccas secured.", "spices": ["camphor", "cinnamon"], "pages": ["p.204"], "quote": {"text": "An excursion of doubtful purpose to Brunei in Borneo yielded more strife and some encouragement. They found camphor and a diminutive kind of cinnamon", "page": "p.204"}}
+  ],
+  "routes": [
+    {
+      "key": "ch11_columbus_westward",
+      "name": "Columbus's westward search for the spice islands",
+      "route_kind": "voyage",
+      "waypoints": ["seville", "caribbean"],
+      "legs": [
+        {"from": "seville", "to": "caribbean", "mode": "sea_open", "note": "Atlantic crossing from Spain (departure port not named; Seville used as representative); 'under a month's sailing'"}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace"], "other": ["pearls (Orinoco delta)", "later Aztec gold and Inca silver"]},
+      "carriers": ["Spanish"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "under a month's sailing from Spain",
+      "method": "Exploration in search of a westward route to the islands 'whence came the cloves, nutmeg and mace'",
+      "period_label": "1492-1506",
+      "period_start": 1492, "period_end": 1506,
+      "summary": "Columbus insisted until his death in 1506 that the Caribbean islands were outlying parts of Asia and that he had opened a route to the clove and nutmeg islands. Contemporaries doubted it: islands reached from Spain in under a month were too near, and too big, to be the Indies.",
+      "evidence": "implied",
+      "pages": ["p.185-186"],
+      "quotes": [
+        {"text": "Vasco da Gama might have found a way to the pepper ports of India, but it was he who had first opened a route to those 7,459 islands in Marco Polo’s ‘Eastern Sea of Chin’ whence came the cloves, nutmeg and mace.", "page": "p.185"},
+        {"text": "any islands that could be reached from Spain in under a month’s sailing were too near to be the Indies.", "page": "p.185"}
+      ]
+    },
+    {
+      "key": "ch11_balboa_panama",
+      "name": "Balboa's crossing of the Panama isthmus to the Pacific",
+      "route_kind": "voyage",
+      "waypoints": ["caribbean", "panama_isthmus"],
+      "legs": [
+        {"from": "caribbean", "to": "panama_isthmus", "mode": "land", "note": "Balboa 'hacked his way across the Panama isthmus' to the Pacific shore (1513)"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Spanish"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland exploration; claim to a westward sea-way to the East",
+      "period_label": "1513",
+      "period_start": 1513, "period_end": 1513,
+      "summary": "In 1513 Balboa crossed the isthmus and claimed the Pacific for Castile. Keay presents this as Spain's re-entry into the spice race: the Pacific was taken for the island-studded 'Sea of Chin' and the Americas as a gateway to the spice islands.",
+      "evidence": "explicit",
+      "pages": ["p.186"],
+      "quotes": [
+        {"text": "in thus claiming for Spain this new westward-leading sea-way to the East, Balboa in effect reaffirmed Spanish interest in contesting not only control of the spice route but its whole trajectory.", "page": "p.186"}
+      ]
+    },
+    {
+      "key": "ch11_almeida_sri_lanka_1506",
+      "name": "Lourenço Almeida's voyage to Sri Lanka",
+      "route_kind": "voyage",
+      "waypoints": ["cochin", "cape_comorin", "sri_lanka"],
+      "legs": [
+        {"from": "cochin", "to": "cape_comorin", "mode": "sea_coastal", "note": "departure point not named; Portuguese India base assumed"},
+        {"from": "cape_comorin", "to": "sri_lanka", "mode": "sea_open", "note": "storm-driven past Cape Comorin without sighting it"}
+      ],
+      "commodities": {"spices": ["cinnamon"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "A cargo of cinnamon bark obtained 'partly in the form of tribute, partly in trade' and an agreement made with one of the island's kings",
+      "period_label": "1506",
+      "period_start": 1506, "period_end": 1506,
+      "summary": "In 1506 a small fleet under Almeida's son made the first Portuguese passage beyond Cape Comorin, blown past it by a storm, and reached Sri Lanka, the source of the best cinnamon. A cargo was obtained and an agreement made with a local king.",
+      "evidence": "explicit",
+      "pages": ["p.187"],
+      "quotes": [
+        {"text": "young Lourenço Almeida made the first Portuguese passage beyond Cape Comorin by being storm-driven past it without a sighting.", "page": "p.187"},
+        {"text": "The island was well known to be the source of the best cinnamon and, partly in the form of tribute, partly in trade, a cargo of the bark was obtained", "page": "p.187"}
+      ]
+    },
+    {
+      "key": "ch11_colombo_cinnamon_lisbon",
+      "name": "Portuguese cinnamon route: Colombo to Lisbon via Cochin and Goa",
+      "route_kind": "trade",
+      "waypoints": ["colombo", "cape_comorin", "cochin", "goa", "cape_of_good_hope", "lisbon"],
+      "legs": [
+        {"from": "colombo", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "cochin", "mode": "sea_coastal", "note": "Sri Lanka 'within easy reach of both Cochin and Goa'"},
+        {"from": "cochin", "to": "goa", "mode": "sea_coastal", "note": "cinnamon combined with Malabar pepper and ginger"},
+        {"from": "goa", "to": "cape_of_good_hope", "mode": "sea_open", "note": "Cape route (implied)"},
+        {"from": "cape_of_good_hope", "to": "lisbon", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["cinnamon", "pepper", "ginger"], "other": []},
+      "carriers": ["Portuguese", "smugglers", "Portuguese officials trading privately"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Feitoria at Colombo from 1518; Muslim rivals ousted; bark-peeler caste reduced to bondage; a nominal royal monopoly, but no more than a third of the crop reached Lisbon, the rest smuggled or traded privately",
+      "period_label": "1518-mid 17th c.",
+      "period_start": 1518, "period_end": 1640,
+      "summary": "After the Colombo feitoria (1518), Portugal had near-undisputed access to Sri Lankan cinnamon, its most effective monopoly in any spice. The cinnamon was integrated with Malabar pepper and ginger shipped from Cochin and Goa. Even so, in the first half of the century no more than a third of the crop reached Lisbon, and the arrangement lasted until the Dutch took over more than a century later.",
+      "evidence": "explicit",
+      "pages": ["p.187"],
+      "quotes": [
+        {"text": "‘As regards cinnamon’, writes C. R. Boxer, ‘the Portuguese were able to exercise a more effective monopoly in this than in any other spice.’", "page": "p.187"},
+        {"text": "In the first half of the century no more than a third of the total crop reached Lisbon, the rest being siphoned off by smugglers and by Portuguese officials acting in a private capacity.", "page": "p.187"},
+        {"text": "Within easy reach of both Cochin and Goa, Sri Lanka’s cinnamon exports would be commercially integrated with Malabar’s pepper and ginger", "page": "p.187"}
+      ]
+    },
+    {
+      "key": "ch11_melaka_india_fine_spices",
+      "name": "Fine spices from Melaka to India's ports",
+      "route_kind": "trade",
+      "waypoints": ["moluccas", "melaka", "strait_of_malacca", "cape_comorin", "malabar"],
+      "legs": [
+        {"from": "moluccas", "to": "melaka", "mode": "sea_coastal", "note": "via the Indonesian archipelago (Melaka 'the gateway to the Moluccas')"},
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "cape_comorin", "mode": "sea_open", "note": "across the Bay of Bengal"},
+        {"from": "cape_comorin", "to": "malabar", "mode": "sea_coastal", "note": "'India's ports' (not individually named)"}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace"], "other": []},
+      "carriers": ["Arab", "Gujerati", "Malabari", "Chinese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Entrepôt trade through Melaka; supply 'beyond the control of India-based shipping'",
+      "period_label": "c. 1498-1511",
+      "period_start": 1498, "period_end": 1511,
+      "summary": "Da Gama and his successors found the availability of cloves, nutmeg and mace in India's ports erratic; all reports agreed these spices reached India only from Melaka. This persuaded King Manuel that Melaka must be 'discovered' and brought into the Portuguese system.",
+      "evidence": "explicit",
+      "pages": ["p.188"],
+      "quotes": [
+        {"text": "They had no clear idea of where the spices originated but were unanimous in reporting that they reached India exclusively from what da Gama called ‘Malequa’.", "page": "p.188"},
+        {"text": "This was Melaka of the eponymous strait, the Mecca of eastern commerce and the gateway to the Moluccas.", "page": "p.188"}
+      ]
+    },
+    {
+      "key": "ch11_melaka_red_sea_venice",
+      "name": "Muslim spice route: Melaka to the Red Sea, Cairo, Mecca and Venice",
+      "route_kind": "trade",
+      "waypoints": ["melaka", "strait_of_malacca", "bab_el_mandeb", "jeddah", "cairo", "alexandria", "venice"],
+      "legs": [
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "bab_el_mandeb", "mode": "sea_open", "note": "carried 'every year to the Straits'"},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": "Red Sea; Jeddah implied as port for Mecca"},
+        {"from": "jeddah", "to": "cairo", "mode": "unknown", "note": "implied; text names Cairo and Mecca as markets"},
+        {"from": "cairo", "to": "alexandria", "mode": "river", "note": "implied Nile/Mediterranean outlet"},
+        {"from": "alexandria", "to": "venice", "mode": "sea_open", "note": "Venetian purchases"}
+      ],
+      "commodities": {"spices": ["spiceries", "drugs"], "other": []},
+      "carriers": ["'Moors' (Muslim merchants)", "Venetians"],
+      "vessels": [],
+      "seasonality": "annual",
+      "duration": "",
+      "method": "Annual Muslim shipping from Melaka, 'this ancient market', to the Red Sea; Albuquerque aimed to cut it at its source",
+      "period_label": "to 1511",
+      "period_start": 1400, "period_end": 1511,
+      "summary": "In his speech before the storming of Melaka, Albuquerque called the city the headquarters of the spices Muslim merchants carried each year to Bab el-Mandeb. Taking it would ruin Cairo and Mecca and force Venice to buy its spices in Portugal.",
+      "evidence": "explicit",
+      "pages": ["p.191", "p.192-193"],
+      "quotes": [
+        {"text": "it is the headquarters of all the spiceries and drugs which the Moors carry every year to the Straits [of Bab el-Mandeb into the Red Sea] without our being able to prevent them from doing so", "page": "p.191"},
+        {"text": "if we take this trade of Melaka away from them, Cairo and Mecca are entirely ruined, and to Venice no spiceries will be conveyed except that which her merchants go and buy in Portugal.", "page": "p.191"}
+      ]
+    },
+    {
+      "key": "ch11_india_melaka_april_shipping",
+      "name": "Gujerati and Coromandel shipping to Melaka in the April season",
+      "route_kind": "trade",
+      "waypoints": ["gujarat", "cape_comorin", "coromandel", "strait_of_malacca", "melaka"],
+      "legs": [
+        {"from": "gujarat", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "coromandel", "mode": "sea_coastal", "note": ""},
+        {"from": "coromandel", "to": "strait_of_malacca", "mode": "sea_open", "note": "across the Bay of Bengal"},
+        {"from": "strait_of_malacca", "to": "melaka", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Gujerati", "Coromandel", "Javanese", "Arab", "Malabari", "Chinese"],
+      "vessels": ["junk"],
+      "seasonality": "April: 'the season when the Moors navigate to the kingdoms... east of Cape Comorin'",
+      "duration": "",
+      "method": "Seasonal monsoon shipping to the Melaka emporium; Albuquerque seized such vessels en route",
+      "period_label": "early 16th c.",
+      "period_start": 1500, "period_end": 1511,
+      "summary": "Albuquerque's fleet sailed in April, when Muslim shipping was heading east of Cape Comorin, and seized Gujerati, Coromandel and Javanese vessels as it went. Melaka was known to be frequented by Arab, Gujerati, Malabari and Chinese merchants.",
+      "evidence": "explicit",
+      "pages": ["p.188", "p.190"],
+      "quotes": [
+        {"text": "‘It was the season [April] when the Moors navigate to the kingdoms... which lie to the east of Cape Comorin,’", "page": "p.190"},
+        {"text": "It was known to be ruled by a Muslim sultan, to be frequented by Arab, Gujerati, Malabari and Chinese merchants (among others), and to be a port of exceptional trade.", "page": "p.188"}
+      ]
+    },
+    {
+      "key": "ch11_sequeira_melaka_1509",
+      "name": "Sequeira's voyage from Lisbon to Melaka",
+      "route_kind": "voyage",
+      "waypoints": ["lisbon", "cape_of_good_hope", "madagascar", "cochin", "cape_comorin", "strait_of_malacca", "melaka"],
+      "legs": [
+        {"from": "lisbon", "to": "cape_of_good_hope", "mode": "sea_open", "note": "fleet assembled in Lisbon 1509"},
+        {"from": "cape_of_good_hope", "to": "madagascar", "mode": "sea_coastal", "note": "touched at Madagascar"},
+        {"from": "madagascar", "to": "cochin", "mode": "sea_open", "note": "local pilots commandeered"},
+        {"from": "cochin", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "strait_of_malacca", "mode": "sea_open", "note": ""},
+        {"from": "strait_of_malacca", "to": "melaka", "mode": "sea_coastal", "note": "arrived 1510 (per text)"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Attempt to set up a feitoria under the sultan's permission; it was attacked and its men taken hostage",
+      "period_label": "1509-1510",
+      "period_start": 1509, "period_end": 1510,
+      "summary": "A fleet assigned to Melaka left Lisbon in 1509 under Diogo Lopes de Sequeira, who was meant to govern a separate Far East governorate. He touched at Madagascar and Cochin, took on pilots and reached Melaka, where a small feitoria was allowed and then attacked. His four ships bombarded the city and withdrew.",
+      "evidence": "explicit",
+      "pages": ["p.188-189"],
+      "quotes": [
+        {"text": "Touching at Madagascar and then Cochin, Diogo Lopes de Sequeira had commandeered local pilots and breezed into the Malacca Strait in 1510.", "page": "p.188"}
+      ]
+    },
+    {
+      "key": "ch11_albuquerque_melaka_1511",
+      "name": "Albuquerque's conquest voyage from Goa to Melaka",
+      "route_kind": "military",
+      "waypoints": ["goa", "cape_comorin", "pedir", "pasai", "strait_of_malacca", "melaka"],
+      "legs": [
+        {"from": "goa", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "pedir", "mode": "sea_open", "note": "Gujerati, Coromandel and Javanese vessels seized en route"},
+        {"from": "pedir", "to": "pasai", "mode": "sea_coastal", "note": "north Sumatran pepper ports"},
+        {"from": "pasai", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "melaka", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": ["eighteen ships plus seized vessels", "Chinese junks (in Melaka harbour)"],
+      "seasonality": "April 1511; the assault was pressed as 'the westward sailing season was approaching'",
+      "duration": "",
+      "method": "Conquest: harbour shipping burned, bridge stormed, city sacked, fort built from the mosque's stone",
+      "period_label": "1511",
+      "period_start": 1511, "period_end": 1511,
+      "summary": "Leaving Goa in early 1511, Albuquerque sailed to Melaka with eighteen ships, adding prizes and calling at the Sumatran pepper ports of Pasei and Pedir. After failed negotiations he stormed and sacked the city. Keay presents it as the capture of the great spice entrepôt and the furthest of the Estado da India's landward bastions.",
+      "evidence": "explicit",
+      "pages": ["p.189-192"],
+      "quotes": [
+        {"text": "To his fleet of eighteen ships more were added as Gujerati, Coromandel and Javanese vessels were seized en route.", "page": "p.190"},
+        {"text": "When calling at the north Sumatran ports of Pasei and Pedir, they could also have secured that island’s now considerable pepper trade.", "page": "p.190"}
+      ]
+    },
+    {
+      "key": "ch11_flor_del_mar_return",
+      "name": "Albuquerque's return from Melaka and the wreck of the Flor del Mar",
+      "route_kind": "military",
+      "waypoints": ["melaka", "strait_of_malacca", "sumatra", "goa"],
+      "legs": [
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "sumatra", "mode": "sea_coastal", "note": "Flor del Mar wrecked on a reef off the Sumatran coast"},
+        {"from": "sumatra", "to": "goa", "mode": "sea_open", "note": "Albuquerque 'sailed back to India'; Goa needed relieving"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": ["plunder of Melaka", "silk", "sandalwood", "aloes-wood"]},
+      "carriers": ["Portuguese"],
+      "vessels": ["Flor del Mar (flagship)", "two captured Moorish ships"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Return with plunder; the losses made up by capturing two Muslim cargo ships",
+      "period_label": "1511-1512",
+      "period_start": 1511, "period_end": 1512,
+      "summary": "Albuquerque returned to India with Melaka's plunder aboard the Flor del Mar, which was wrecked off Sumatra. The expedition still turned a profit by seizing two Muslim ships carrying pepper, silk, sandalwood and aloes-wood.",
+      "evidence": "explicit",
+      "pages": ["p.192"],
+      "quotes": [
+        {"text": "She was wrecked on a reef off the coast of Sumatra during the return voyage.", "page": "p.192"},
+        {"text": "‘Had not Our Lord succoured them [the survivors] with [the capture of] two large Moorish ships... laden with pepper and silk, sandalwood and aloes-wood’, the men might have starved", "page": "p.192"}
+      ]
+    },
+    {
+      "key": "ch11_pires_melaka_circuit",
+      "name": "Pires's Melaka circuit: Melaka-China-Moluccas-Java-Sumatra",
+      "route_kind": "trade",
+      "waypoints": ["melaka", "singapore_strait", "guangzhou", "moluccas", "java", "sumatra", "melaka"],
+      "legs": [
+        {"from": "melaka", "to": "singapore_strait", "mode": "sea_coastal", "note": ""},
+        {"from": "singapore_strait", "to": "guangzhou", "mode": "sea_open", "note": "'China' (port unnamed; Canton as representative)"},
+        {"from": "guangzhou", "to": "moluccas", "mode": "sea_open", "note": "'from China to the Moluccas'"},
+        {"from": "moluccas", "to": "java", "mode": "sea_coastal", "note": ""},
+        {"from": "java", "to": "sumatra", "mode": "sea_coastal", "note": ""},
+        {"from": "sumatra", "to": "melaka", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace", "benzoin", "musk"], "other": ["garlic and onions"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "Melaka as 'the end of the [Indian] monsoon and the beginning of another'",
+      "duration": "",
+      "method": "Emporium trade meeting the monsoon systems at Melaka",
+      "period_label": "c. 1512-1515",
+      "period_start": 1512, "period_end": 1515,
+      "summary": "Tomé Pires, who reached Melaka in 1512, described it as made for merchandise and sitting where one monsoon system met the next. Whoever held it controlled a circuit running to China, the Moluccas, Java, Sumatra and back.",
+      "evidence": "explicit",
+      "pages": ["p.192-193"],
+      "quotes": [
+        {"text": "‘made for merchandise, fitter than any other in the world, the end of the [Indian] monsoon and the beginning of another’.", "page": "p.192"},
+        {"text": "from Melaka to China, and from China to the Moluccas, and from the Moluccas to Java, and from Java back to Sumatra and Melaka, [all] is in our power.", "page": "p.192-193"}
+      ]
+    },
+    {
+      "key": "ch11_melaka_china_tribute",
+      "name": "Melaka's tributary link to China",
+      "route_kind": "tribute",
+      "waypoints": ["melaka", "singapore_strait", "guangzhou"],
+      "legs": [
+        {"from": "melaka", "to": "singapore_strait", "mode": "sea_coastal", "note": ""},
+        {"from": "singapore_strait", "to": "guangzhou", "mode": "sea_open", "note": "to 'the king of Cini' (Chinese emperor); port of entry not named"}
+      ],
+      "commodities": {"spices": [], "other": ["tribute"]},
+      "carriers": ["Malay", "Chinese"],
+      "vessels": ["junk"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Tribute to the Chinese emperor, reflecting Melaka's debt to the Zheng He (Cheng-ho) voyages; the fugitive sultan's appeal to Beijing in 1511 brought 'only fair words'",
+      "period_label": "c. 1430-1511",
+      "period_start": 1430, "period_end": 1511,
+      "summary": "Varthema reported that Melaka paid tribute to China, whose emperor had had it built about eighty years earlier. Keay connects this to the Zheng He voyages. After the conquest, the sultan's appeal to Beijing produced nothing, as China was by then indifferent to maritime trade.",
+      "evidence": "explicit",
+      "pages": ["p.189", "p.192"],
+      "quotes": [
+        {"text": "paid tribute to ‘the king of Cini [China], who caused this place to be built about eighty years ago’.", "page": "p.189"},
+        {"text": "It was a waste of time: Beijing was still indifferent to maritime trade. Instead of tall junks there came from China only fair words", "page": "p.192"}
+      ]
+    },
+    {
+      "key": "ch11_pires_to_canton",
+      "name": "Tomé Pires's embassy from Melaka to Canton",
+      "route_kind": "voyage",
+      "waypoints": ["melaka", "singapore_strait", "guangzhou"],
+      "legs": [
+        {"from": "melaka", "to": "singapore_strait", "mode": "sea_coastal", "note": ""},
+        {"from": "singapore_strait", "to": "guangzhou", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic and commercial 'discovery' of China; in the Far East the Portuguese acted as businessmen rather than conquerors",
+      "period_label": "after 1511",
+      "period_start": 1511, "period_end": 1520,
+      "summary": "Once news of Melaka's fall reached Lisbon, King Manuel sent Tomé Pires to Canton to 'discover' China. Keay sets this within an accommodating Far East policy, which also included embassies from Melaka to Mataram, Campar and Ayutthaya.",
+      "evidence": "explicit",
+      "pages": ["p.193-194"],
+      "quotes": [
+        {"text": "King Manuel would set his heart on the ‘discovery’ of China, sending Tomé Pires, author of much the most authoritative account of the Far East, to Canton.", "page": "p.194"},
+        {"text": "‘in the Atlantic they were explorers, in the Indian Ocean they were conquerors, and in the Far East they were businessmen.’", "page": "p.194"}
+      ]
+    },
+    {
+      "key": "ch11_varthema_banda_moluccas",
+      "name": "Varthema's (claimed) voyage from Sumatra to Banda and the Moluccas",
+      "route_kind": "voyage",
+      "waypoints": ["sumatra", "banda_islands", "moluccas"],
+      "legs": [
+        {"from": "sumatra", "to": "banda_islands", "mode": "sea_coastal", "note": "claimed 15 days and 300 miles, really c. 1,000 miles and a month; passed 'about twenty' islands"},
+        {"from": "banda_islands", "to": "moluccas", "mode": "sea_open", "note": "'a further twelve days' sailing to the north'"}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace", "cloves"], "other": []},
+      "carriers": ["hired local boats and crews"],
+      "vessels": ["hired boats"],
+      "seasonality": "",
+      "duration": "Claimed 15 days Sumatra-Banda (more like a month); 12 days Banda-Moluccas",
+      "method": "Hired boats; reconnaissance or 'commercial espionage'",
+      "period_label": "c. 1505",
+      "period_start": 1505, "period_end": 1505,
+      "summary": "The Bolognese Ludovico di Varthema claimed to have sailed from Sumatra to Banda and on to the Moluccas, perhaps around 1505. Keay suspects he understated the distance to discourage Spanish interest. His account was the first to place cloves only in the Moluccas and nutmeg and mace only in the Bandas, and it inspired Albuquerque's expedition.",
+      "evidence": "explicit",
+      "pages": ["p.189-190", "p.194-195"],
+      "quotes": [
+        {"text": "The voyage had lasted ‘fifteen days’. Like the ‘300 miles’, this was probably a deliberate understatement; the distance was more like 1,000 miles (1,600km) and the sailing time a month", "page": "p.195"},
+        {"text": "A further twelve days’ sailing to the north brought them to the Moluccas.", "page": "p.195"},
+        {"text": "Here for the first time, cloves were exclusively awarded to the Moluccas and nutmegs and mace to the Bandas.", "page": "p.195"}
+      ]
+    },
+    {
+      "key": "ch11_abreu_expedition_1511",
+      "name": "Abreu's expedition from Melaka to Banda, the Moluccas and Ambon",
+      "route_kind": "voyage",
+      "waypoints": ["melaka", "java", "banda_islands", "moluccas", "ambon", "melaka"],
+      "legs": [
+        {"from": "melaka", "to": "java", "mode": "sea_coastal", "note": "route via the Java Sea implied, not stated"},
+        {"from": "java", "to": "banda_islands", "mode": "sea_coastal", "note": "'made first for Banda'; Serrão's ship lost and replaced by a purchased junk"},
+        {"from": "banda_islands", "to": "moluccas", "mode": "sea_open", "note": "'proceeded to the Moluccas themselves'"},
+        {"from": "moluccas", "to": "ambon", "mode": "sea_open", "note": ""},
+        {"from": "ambon", "to": "melaka", "mode": "sea_coastal", "note": "'sailed west again back to Melaka'"}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace", "cloves"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": ["three ships", "supply-junk", "purchased junk"],
+      "seasonality": "",
+      "duration": "possibly a month at Banda",
+      "method": "Commercial reconnaissance: no prizes, no landings except to buy spices; no feitoria established",
+      "period_label": "1511-1512",
+      "period_start": 1511, "period_end": 1512,
+      "summary": "In late 1511 Albuquerque sent Antonio d'Abreu from Melaka, following Varthema's itinerary. Abreu loaded nutmeg, mace and some forwarded cloves at Banda, visited the Moluccas, noted Ambon's strategic value and returned west to Melaka. Keay calls it no more than a commercial reconnaissance.",
+      "evidence": "explicit",
+      "pages": ["p.194-197"],
+      "quotes": [
+        {"text": "To this end Albuquerque had in late 1511 sent from Melaka a fleet of three ships plus a supply-junk under the command of Antonio d’Abreu.", "page": "p.194"},
+        {"text": "Abreu possibly stayed a month while he loaded nutmegs and mace along with some cloves that had been forwarded from the Moluccas.", "page": "p.196"},
+        {"text": "Making a note of its strategic potential, Abreu sailed west again back to Melaka.", "page": "p.197"}
+      ]
+    },
+    {
+      "key": "ch11_moluccas_banda_clove_forwarding",
+      "name": "Cloves forwarded from the Moluccas to Banda",
+      "route_kind": "trade",
+      "waypoints": ["moluccas", "banda_islands"],
+      "legs": [
+        {"from": "moluccas", "to": "banda_islands", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["cloves"], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Inter-island forwarding: Bandanese exchanged nutmeg for goods with any visitor and held some Moluccan cloves",
+      "period_label": "c. 1512",
+      "period_start": 1500, "period_end": 1512,
+      "summary": "Abreu found some cloves at Banda that had been forwarded from the Moluccas, which shows a regional relay that let Banda supply both fine spices. The Bandanese welcomed anyone with goods to exchange.",
+      "evidence": "explicit",
+      "pages": ["p.196"],
+      "quotes": [
+        {"text": "Abreu possibly stayed a month while he loaded nutmegs and mace along with some cloves that had been forwarded from the Moluccas.", "page": "p.196"},
+        {"text": "They welcomed anyone with goods to exchange for their only exportable commodity", "page": "p.196"}
+      ]
+    },
+    {
+      "key": "ch11_ternate_cloves_javanese_makassarese",
+      "name": "Ternate cloves carried by Javanese and Makassarese shipping to Melaka",
+      "route_kind": "trade",
+      "waypoints": ["ternate", "makassar", "java", "melaka"],
+      "legs": [
+        {"from": "ternate", "to": "makassar", "mode": "sea_coastal", "note": "order of calls not stated"},
+        {"from": "makassar", "to": "java", "mode": "sea_coastal", "note": ""},
+        {"from": "java", "to": "melaka", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["cloves"], "other": []},
+      "carriers": ["Javanese", "Makassarese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Traditional indigenous carrying trade that 'uplifted' the cloves; also carried Serrão's correspondence",
+      "period_label": "traditional, to 1510s",
+      "period_start": 1400, "period_end": 1520,
+      "summary": "Javanese and Makassarese shipping traditionally carried Ternate's cloves, and Serrão probably sent his letters to Melaka the same way. Keay notes elsewhere that the Portuguese clamp-down on such local carriers drove up prices at source.",
+      "evidence": "explicit",
+      "pages": ["p.199", "p.201"],
+      "quotes": [
+        {"text": "He probably communicated with Melaka via the Javanese and Makassarese shipping that traditionally uplifted the island’s cloves", "page": "p.199"},
+        {"text": "the consequence not of an increase in demand resulting from Portuguese access but of a decrease in shipping resulting from the Portuguese clamp-down on local carriers.", "page": "p.201"}
+      ]
+    },
+    {
+      "key": "ch11_portuguese_banda_nutmeg_1514",
+      "name": "Portuguese nutmeg fleet to the Bandas, calling at Ambon",
+      "route_kind": "trade",
+      "waypoints": ["melaka", "banda_islands", "ambon", "melaka"],
+      "legs": [
+        {"from": "melaka", "to": "banda_islands", "mode": "sea_coastal", "note": ""},
+        {"from": "banda_islands", "to": "ambon", "mode": "sea_open", "note": "collected Serrão's letters at Ambon"},
+        {"from": "ambon", "to": "melaka", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct purchase voyage; did not call at Ternate",
+      "period_label": "1514",
+      "period_start": 1514, "period_end": 1514,
+      "summary": "In 1514 a Portuguese fleet went to the Bandas for nutmeg and picked up Serrão's letters at Ambon, without calling at Ternate. Keay says the Bandas then 'enjoyed the enormous benefit of their neglect' while Portuguese attention fixed on the clove islands.",
+      "evidence": "explicit",
+      "pages": ["p.198-199"],
+      "quotes": [
+        {"text": "The fleet that collected his letters from Ambon in 1514 had been to the Bandas for nutmegs; it did not call at Ternate and the north Moluccas.", "page": "p.199"}
+      ]
+    },
+    {
+      "key": "ch11_portuguese_ternate_clove_flotilla",
+      "name": "Annual Portuguese clove flotilla, Melaka to Ternate",
+      "route_kind": "trade",
+      "waypoints": ["melaka", "ternate", "melaka"],
+      "legs": [
+        {"from": "melaka", "to": "ternate", "mode": "sea_coastal", "note": "through the archipelago"},
+        {"from": "ternate", "to": "melaka", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["cloves"], "other": ["textiles, utensils and trinkets (outward barter goods)"]},
+      "carriers": ["Portuguese"],
+      "vessels": ["junk"],
+      "seasonality": "annual",
+      "duration": "",
+      "method": "Annual flotilla; Serrão helped obtain cargoes; Melaka goods bartered for cloves; a fort ordered at Ternate by c.1521",
+      "period_label": "1515 onwards",
+      "period_start": 1515, "period_end": 1522,
+      "summary": "In 1515 two junks under Portuguese command loaded cloves at Ternate with Serrão's help. After that a Portuguese flotilla called every year. By 1521, worry about Magellan had led Lisbon to order a fort and appoint a governor on Ternate.",
+      "evidence": "explicit",
+      "pages": ["p.199", "p.204"],
+      "quotes": [
+        {"text": "In the following year a couple of junks under Portuguese command did pay a visit. Serrao helped them to obtain a cargo of cloves but himself stayed put.", "page": "p.199"},
+        {"text": "Thereafter a Portuguese flotilla called annually for Ternate’s cloves, and Serrao continued to be helpful.", "page": "p.199"}
+      ]
+    },
+    {
+      "key": "ch11_clove_price_chain_lisbon",
+      "name": "Three-stage clove route: Moluccas to Melaka, India and Lisbon",
+      "route_kind": "trade",
+      "waypoints": ["moluccas", "melaka", "strait_of_malacca", "cape_comorin", "chaul", "cape_of_good_hope", "lisbon"],
+      "legs": [
+        {"from": "moluccas", "to": "melaka", "mode": "sea_coastal", "note": "stage 1: bahar bought for goods worth 500 reis, sold in Melaka for 9-12 cruzados"},
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "cape_comorin", "mode": "sea_open", "note": "stage 2"},
+        {"from": "cape_comorin", "to": "chaul", "mode": "sea_coastal", "note": "70 cruzados a bahar at Chaul in the 1520s; bulk cargoes broken up in India"},
+        {"from": "chaul", "to": "cape_of_good_hope", "mode": "sea_open", "note": "stage 3"},
+        {"from": "cape_of_good_hope", "to": "lisbon", "mode": "sea_open", "note": "about 700 cruzados a bahar in Lisbon"}
+      ],
+      "commodities": {"spices": ["cloves"], "other": ["textiles, utensils and trinkets (exchange goods from Melaka)"]},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Barter at source, then resale at each stage; prices rose roughly tenfold per stage (about 35,000 per cent overall) before freight, losses and duties",
+      "period_label": "c. 1515-1520s",
+      "period_start": 1515, "period_end": 1529,
+      "summary": "From Pires's figures, a bahar of cloves bought in the Moluccas with Melaka goods worth 500 reis rose nearly tenfold by Melaka, about sixfold more by India (70 cruzados at Chaul) and tenfold again by Lisbon (about 700 cruzados). India consumed far more spices than Europe, so bulk cargoes were broken up there. Freight, losses and duties ate into the margin, but Keay calls the profits 'wondrous'.",
+      "evidence": "explicit",
+      "pages": ["p.201"],
+      "quotes": [
+        {"text": "merchandise (usually textiles, utensils and trinkets) bought in Melaka for 500 reis could be exchanged for a bahar (around 600 pounds/270kg) of cloves in the Moluccas", "page": "p.201"},
+        {"text": "the value of the cloves had appreciated nearly ten times, five thousand per cent, on just the first leg of the usually three-stage voyage to Lisbon.", "page": "p.201"},
+        {"text": "Thus from just over one cruzado in the Moluccas the wholesale price paid for a bahar of cloves had risen to 700 cruzados by the time it reached Lisbon.", "page": "p.201"}
+      ]
+    },
+    {
+      "key": "ch11_magellan_westward_1519",
+      "name": "Magellan-d'Elcano voyage: Seville to the Moluccas by the round-America route",
+      "route_kind": "voyage",
+      "waypoints": ["seville", "rio_de_la_plata", "patagonia_coast", "strait_of_magellan", "guam", "cebu", "brunei", "tidore"],
+      "legs": [
+        {"from": "seville", "to": "rio_de_la_plata", "mode": "sea_open", "note": "Atlantic; August 1519"},
+        {"from": "rio_de_la_plata", "to": "patagonia_coast", "mode": "sea_coastal", "note": "overwintered; a ship lost and a mutiny"},
+        {"from": "patagonia_coast", "to": "strait_of_magellan", "mode": "sea_coastal", "note": "a second ship deserted"},
+        {"from": "strait_of_magellan", "to": "guam", "mode": "sea_open", "note": "98 days across the Pacific; scurvy and starvation"},
+        {"from": "guam", "to": "cebu", "mode": "sea_open", "note": "Magellan killed fighting a neighbouring island"},
+        {"from": "cebu", "to": "brunei", "mode": "sea_coastal", "note": "one ship burnt; pilots for the Moluccas secured"},
+        {"from": "brunei", "to": "tidore", "mode": "sea_coastal", "note": "Moluccas sighted 6 November 1521 under d'Elcano"}
+      ],
+      "commodities": {"spices": ["cloves", "camphor", "cinnamon"], "other": []},
+      "carriers": ["Spanish", "Portuguese officers"],
+      "vessels": ["five small ships (largest c.145 tons)", "Trinidad", "Victoria"],
+      "seasonality": "",
+      "duration": "Pacific entered 15 months after leaving Spain; 98 days across the Pacific; 25 months less two days to the Moluccas",
+      "method": "Royal and private Spanish-financed expedition aimed at 'the rerouting of the spice trade'; at Tidore the sultan, rival of Ternate, became Spain's vassal and supplied cloves",
+      "period_label": "1519-1521",
+      "period_start": 1519, "period_end": 1521,
+      "summary": "Magellan, a Portuguese defector encouraged by Serrão's letters and by Tordesillas arguments that the Moluccas were in Spain's half, sailed from Seville in 1519 to reach the clove islands from the east. After the River Plate, a Patagonian winter, the strait and a starving Pacific crossing, the fleet reached Guam and the Philippines, where Magellan was killed. Under d'Elcano the two surviving ships went via Brunei to Tidore and loaded cloves. Keay says this set Magellan's 'round-America route' against da Gama's round-Africa route.",
+      "evidence": "explicit",
+      "pages": ["p.200-205"],
+      "quotes": [
+        {"text": "In undertaking to sail round the Americas and on to the East, Magellan’s accepted objective was the rerouting of the spice trade.", "page": "p.202"},
+        {"text": "Ninety-eight days and two uninhabited atolls later, having recrossed the equator and steered by the stars for longer even than da Gama, they sighted land again", "page": "p.202-203"},
+        {"text": "Cloves sufficient to load both ships were provided, and the foundations for a lasting Hispano-Tidorean — or ‘pan-Castilian’ — alliance were laid.", "page": "p.205"},
+        {"text": "And da Gama’s round-Africa route faced a challenge from Magellan’s round-America route.", "page": "p.205"}
+      ]
+    }
+  ]
+}

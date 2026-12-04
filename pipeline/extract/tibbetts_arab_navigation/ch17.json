@@ -1,0 +1,2408 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 4,
+  "label": "Part IV.4",
+  "title": "The African Coasts",
+  "pdf_pages": [
+   451,
+   468
+  ],
+  "printed_pages": "421-438",
+  "summary": "Tibbetts follows the navigators down the African coast from Bab al-Mandab: the Gulf of Aden coast (Zaila', the capital port of the region, Quriat al-Shaikh, Berbera, Siyara, Mait, Ras Failak) with Sulaiman's bearings from Aden; round Cape Guardafui (Ras Jardafun) and Hafun down the Somali coast to Saif al-Tawil, where ships from India first sighted Africa, and the Banadir ports Mogadishu, Merca and Brava; then the Bajun islands, Malindi, Mombasa (by far the most important port), Pemba, Zanzibar, Mafia and Kilwa, and south to Mozambique, the Zambezi (Cuama), Sofala - famed for the gold of the interior and its king Munamunawi (Monomotapa) - and Cape Corrientes, which the texts confirm as the limit of Arab penetration. Madagascar (al-Qumr) was known in detail only north of about 18 S, with a Zanj pilot's bearings for both coasts; the Comoros and Seychelles (Zarin islands) are also identified. The section ends with a precis of the route in Ibn Majid's Leningrad poem al-Sofaliya from India via Socotra to Saif al-Tawil and down the Mrima coast through the Zanzibar and Mafia channels to Kilwa harbour.",
+  "period_label": "Late 15th-early 16th c. (Ibn Majid, Sulaiman al-Mahri)",
+  "period_start": 1450,
+  "period_end": 1520
+ },
+ "places": [
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Darzīna (Sulaiman)"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Starting point for Sulaiman's bearings to the Somali coast.",
+   "spices": [],
+   "pages": [
+    "p.422-423"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bāb al-Mandab",
+   "historical_names": [
+    "Bāb al-Mandab"
+   ],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.35,
+   "coord_confidence": "exact",
+   "role": "Start of the navigators' sailing description of the African coasts southward.",
+   "spices": [],
+   "pages": [
+    "p.422"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_birr",
+   "name": "Ra's Birr",
+   "historical_names": [
+    "Ra's Birr"
+   ],
+   "modern_location": "Ras Bir, northern end of the Gulf of Tadjoura, Djibouti",
+   "type": "cape",
+   "lat": 11.98,
+   "lon": 43.42,
+   "coord_confidence": "approximate",
+   "role": "Important cape at the north of the Bay of Tajura (4 3/4 P.S. Minhaj, 4 1/2 'Umda), WSW of Aden.",
+   "spices": [],
+   "pages": [
+    "p.422"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tajura",
+   "name": "Tajūra (the bay)",
+   "historical_names": [
+    "Tajūra"
+   ],
+   "modern_location": "Gulf of Tadjoura, Djibouti",
+   "type": "region",
+   "lat": 11.75,
+   "lon": 43.0,
+   "coord_confidence": "region",
+   "role": "The Gulf of Tadjoura, SW of Aden at 4 1/2 or 4 1/4 P.S.",
+   "spices": [],
+   "pages": [
+    "p.422"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zaila",
+   "name": "Zaila'",
+   "historical_names": [
+    "Zaila'",
+    "Zayāli' (the region)"
+   ],
+   "modern_location": "Zeila, Somaliland",
+   "type": "port",
+   "lat": 11.35,
+   "lon": 43.47,
+   "coord_confidence": "exact",
+   "role": "The important port of the time and capital of the region, mentioned numerous times; placed at 4 1/2 P.S. in the Minhaj; sheltered by islands of which Sulaiman names 'Aibāt.",
+   "spices": [],
+   "pages": [
+    "p.422"
+   ],
+   "quote": {
+    "text": "Zaila‘ was the important port of the time and the capital of the region and mentioned numerous times by the navigators",
+    "page": "p.422"
+   }
+  },
+  {
+   "key": "jebel_al_miss",
+   "name": "Quriat al-Shaikh",
+   "historical_names": [
+    "Quriat al-Shaikh"
+   ],
+   "modern_location": "El-Sheikh, coast NW of Bulhar, Somaliland",
+   "type": "port",
+   "lat": 10.5,
+   "lon": 44.2,
+   "coord_confidence": "approximate",
+   "role": "A fairly important port in the navigators' time, since vanished; SSW of Aden, SE by S of Zaila', S by W of Khanzira and due west of Berbera (Sulaiman), at 3 3/4 P.S., below the black al-Miss mountains (Jebel Elmis).",
+   "spices": [],
+   "pages": [
+    "p.422-423"
+   ],
+   "quote": {
+    "text": "Quriat al-Shaikh which seems to have been a fairly important port at the time of the navigators, but has completely disappeared from all modern maps",
+    "page": "p.422"
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Barbara (Berbera)",
+   "historical_names": [
+    "Barbara",
+    "al-Khor al-Sa'īd"
+   ],
+   "modern_location": "Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "exact",
+   "role": "Mentioned only once or twice by the navigators, but gave its name to the region and to the whole Gulf of Aden.",
+   "spices": [],
+   "pages": [
+    "p.423"
+   ],
+   "quote": {
+    "text": "Barbara is only mentioned once or twice by the navigators, hence cannot have been one of their more important rendezvous",
+    "page": "p.423"
+   }
+  },
+  {
+   "key": "siyara",
+   "name": "Siyāra",
+   "historical_names": [
+    "Siyāra"
+   ],
+   "modern_location": "Ruined town 18 miles east of Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.52,
+   "lon": 45.28,
+   "coord_confidence": "approximate",
+   "role": "A port whose sailing season differed from that of Zaila' according to Ibn Majid.",
+   "spices": [],
+   "pages": [
+    "p.423"
+   ],
+   "quote": {
+    "text": "Siyara a port whose season differs from that of Zaila‘ according to Ibn Majid",
+    "page": "p.423"
+   }
+  },
+  {
+   "key": "ras_khanzira",
+   "name": "Ra's Khanzīra (Anf Khanzīra, 'the Pig's nose')",
+   "historical_names": [
+    "Ra's Khanzīra",
+    "Anf Khanzīra"
+   ],
+   "modern_location": "Ras Khanzira, Somaliland",
+   "type": "cape",
+   "lat": 10.85,
+   "lon": 45.8,
+   "coord_confidence": "approximate",
+   "role": "Cape at 4 P.S.",
+   "spices": [],
+   "pages": [
+    "p.423"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mait",
+   "name": "Mait",
+   "historical_names": [
+    "Mait"
+   ],
+   "modern_location": "Maydh, Sanaag, Somaliland",
+   "type": "port",
+   "lat": 10.98,
+   "lon": 47.1,
+   "coord_confidence": "exact",
+   "role": "Harbour at 4 1/2 P.S. (Minhaj).",
+   "spices": [],
+   "pages": [
+    "p.423"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_failak",
+   "name": "Ra's Failak (Ras Alula)",
+   "historical_names": [
+    "Ra's Failak",
+    "Cabo de Feliz (Portuguese)"
+   ],
+   "modern_location": "Ras Alula, Somalia",
+   "type": "cape",
+   "lat": 11.95,
+   "lon": 50.75,
+   "coord_confidence": "approximate",
+   "role": "Northernmost point of the Somali coast (4 3/4 P.S.); Ibn Majid's boundary between Berbera and Somaliland.",
+   "spices": [],
+   "pages": [
+    "p.422-423"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Ra's Jardafūn (Cape Guardafui)",
+   "historical_names": [
+    "Ra's Jardafūn",
+    "al-Ra's al-Aḥmar (once, Sulaiman)"
+   ],
+   "modern_location": "Cape Guardafui (Ras Asir), Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "The Horn of Africa, placed at 4 1/2 P.S.; start of the bearings to Mogadishu.",
+   "spices": [],
+   "pages": [
+    "p.424",
+    "p.427"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hafun",
+   "name": "Hāfūnī (Ras Hafun)",
+   "historical_names": [
+    "Hāfūnī",
+    "Batn Halūla (the bay beyond)"
+   ],
+   "modern_location": "Ras Hafun, Somalia",
+   "type": "cape",
+   "lat": 10.43,
+   "lon": 51.4,
+   "coord_confidence": "exact",
+   "role": "Placed at 3 3/4 P.S.; the bay beyond it was Batn Halūla (3 1/2 P.S.).",
+   "spices": [],
+   "pages": [
+    "p.424"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bandar_kaws",
+   "name": "Bandar Kaws (Bender Beila)",
+   "historical_names": [
+    "Bandar Kaws",
+    "Bandel Caus (Portuguese)"
+   ],
+   "modern_location": "Bender Beila, Puntland, Somalia",
+   "type": "port",
+   "lat": 9.49,
+   "lon": 50.81,
+   "coord_confidence": "approximate",
+   "role": "'Harbour for the SW monsoon' at 3 1/2 P.S. (Minhaj), probably Bender Beila, an anchorage in that monsoon.",
+   "spices": [],
+   "pages": [
+    "p.425"
+   ],
+   "quote": {
+    "text": "The name means a harbour for the SW monsoon and the obvious place is Bender Beila",
+    "page": "p.425"
+   }
+  },
+  {
+   "key": "saif_al_tawil",
+   "name": "Saif al-Ṭawīl ('long beach')",
+   "historical_names": [
+    "Saif al-Ṭawīl",
+    "al-Ṭabaqāt (nearby 'layers of sand')"
+   ],
+   "modern_location": "Somali coast in the region of Obbia (Hobyo)",
+   "type": "region",
+   "lat": 5.3,
+   "lon": 48.5,
+   "coord_confidence": "region",
+   "role": "The most important feature of the Somali coast: where ships sighted Africa when coming from India; at 1 P.S. or 8 L.B., somewhere between Obbia and Itala (other authorities place it further north).",
+   "spices": [],
+   "pages": [
+    "p.426",
+    "p.429",
+    "p.436"
+   ],
+   "quote": {
+    "text": "it was here that ships sighted the African coast when coming from India",
+    "page": "p.426"
+   }
+  },
+  {
+   "key": "muruti",
+   "name": "Murūtī / 'Alī Murūtī (Collina Murot)",
+   "historical_names": [
+    "Murūtī",
+    "'Alī Murūtī"
+   ],
+   "modern_location": "Hill south of Itala (Adale), Somalia",
+   "type": "cape",
+   "lat": 2.65,
+   "lon": 46.2,
+   "coord_confidence": "approximate",
+   "role": "At 6 L.B.; marked the end of the Banadir coast, beyond which the inhospitable Somali coast began when coming from the south.",
+   "spices": [],
+   "pages": [
+    "p.427"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "warsheikh",
+   "name": "Jurjīr (Warsheikh)",
+   "historical_names": [
+    "Jurjīr"
+   ],
+   "modern_location": "Warsheikh, Somalia",
+   "type": "port",
+   "lat": 2.3,
+   "lon": 45.8,
+   "coord_confidence": "exact",
+   "role": "Northernmost Banadir port (5 3/4 L.B.); the 'Umda begins the Zanj coast here.",
+   "spices": [],
+   "pages": [
+    "p.422",
+    "p.427-428"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mogadishu",
+   "name": "Maqdishū (Mogadishu)",
+   "historical_names": [
+    "Maqdishū"
+   ],
+   "modern_location": "Mogadishu, Somalia",
+   "type": "port",
+   "lat": 2.04,
+   "lon": 45.34,
+   "coord_confidence": "exact",
+   "role": "The most important port of the area then and now (5 1/2 L.B.), mentioned by all texts.",
+   "spices": [],
+   "pages": [
+    "p.428"
+   ],
+   "quote": {
+    "text": "Mogadishu, the most important port in this area, then and now comes next",
+    "page": "p.428"
+   }
+  },
+  {
+   "key": "merca",
+   "name": "Marka (Merca)",
+   "historical_names": [
+    "Marka"
+   ],
+   "modern_location": "Merca, Somalia",
+   "type": "port",
+   "lat": 1.71,
+   "lon": 44.77,
+   "coord_confidence": "exact",
+   "role": "At 5 1/4 L.B.; a day and a night from Brava.",
+   "spices": [],
+   "pages": [
+    "p.428"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brava",
+   "name": "Barāwa (Brava)",
+   "historical_names": [
+    "Barāwa"
+   ],
+   "modern_location": "Barawe, Somalia",
+   "type": "port",
+   "lat": 1.11,
+   "lon": 44.03,
+   "coord_confidence": "exact",
+   "role": "At 5 L.B.; recognised by its seven sandhills with the harbour under the fourth.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "juba_mouth",
+   "name": "al-Jubb (mouth of the Juba)",
+   "historical_names": [
+    "al-Jubb",
+    "Malwān (nearby)"
+   ],
+   "modern_location": "Mouth of the Juba river, Somalia",
+   "type": "port",
+   "lat": -0.25,
+   "lon": 42.63,
+   "coord_confidence": "approximate",
+   "role": "At 4 L.B.; 4 zam from Brava in the Sofaliya.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "faza",
+   "name": "Fāz'alī (Faza)",
+   "historical_names": [
+    "Fāz'alī"
+   ],
+   "modern_location": "Faza, Pate Island, Kenya",
+   "type": "port",
+   "lat": -2.05,
+   "lon": 41.1,
+   "coord_confidence": "approximate",
+   "role": "'Fazi island north of Pate' on the Sofaliya route.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pate",
+   "name": "Batā / Batta (Pate)",
+   "historical_names": [
+    "Batā",
+    "Batta"
+   ],
+   "modern_location": "Pate Island, Kenya",
+   "type": "port",
+   "lat": -2.1,
+   "lon": 41.0,
+   "coord_confidence": "approximate",
+   "role": "One of the Bajun islands; 3 L.B. in Sulaiman (with Kitāwa), 5 3/4 L.B. in the Sofaliya.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "manda_kitau",
+   "name": "Kitāwa (Kitau, Manda)",
+   "historical_names": [
+    "Kitāwa"
+   ],
+   "modern_location": "Kitau, Manda Island, Kenya",
+   "type": "port",
+   "lat": -2.27,
+   "lon": 40.96,
+   "coord_confidence": "approximate",
+   "role": "A town on Manda island, not the cape near Malindi.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lamu",
+   "name": "Lāmūh (Lamu)",
+   "historical_names": [
+    "Lāmūh"
+   ],
+   "modern_location": "Lamu, Kenya",
+   "type": "port",
+   "lat": -2.27,
+   "lon": 40.9,
+   "coord_confidence": "exact",
+   "role": "Named only in the Sofaliya.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kipini",
+   "name": "al-Huzā'ī (Kipini?)",
+   "historical_names": [
+    "al-Huzā'ī"
+   ],
+   "modern_location": "Kipini, mouth of the Tana river, Kenya",
+   "type": "port",
+   "lat": -2.53,
+   "lon": 40.53,
+   "coord_confidence": "approximate",
+   "role": "A place south of Pate at 5 1/4 L.B. in the Sofaliya, possibly Kipini at the Tana mouth.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_ngomeni",
+   "name": "Kilūma (Ras Ngomeni)",
+   "historical_names": [
+    "Kilūma",
+    "Batn Shikā (the bay, Formosa Bay?)"
+   ],
+   "modern_location": "Ras Ngomeni, Kenya",
+   "type": "cape",
+   "lat": -2.98,
+   "lon": 40.23,
+   "coord_confidence": "approximate",
+   "role": "Cape at the end of the bay (Formosa Bay) on the Sofaliya route.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [
+    "Malindi"
+   ],
+   "modern_location": "Malindi, Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "exact",
+   "role": "Perhaps next in importance after Mombasa, but mentioned only twice by Sulaiman and once in the Sofaliya (2 1/2 L.B.).",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kilifi",
+   "name": "Kilīfī (and Mangī Huzn)",
+   "historical_names": [
+    "Kilīfī",
+    "Mangī Huzn / Juzur (Mangea hill)"
+   ],
+   "modern_location": "Kilifi, Kenya",
+   "type": "port",
+   "lat": -3.63,
+   "lon": 39.85,
+   "coord_confidence": "exact",
+   "role": "Kilifi and its mountain Mangi Huzn (Mangea), a landfall mark.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mtwapa",
+   "name": "Khor Mtwapa",
+   "historical_names": [
+    "Mtwapa"
+   ],
+   "modern_location": "Mtwapa creek, Kenya",
+   "type": "port",
+   "lat": -3.95,
+   "lon": 39.75,
+   "coord_confidence": "exact",
+   "role": "Estuary on the Sofaliya route north of Mombasa.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Manbasa (Mombasa)",
+   "historical_names": [
+    "Manbasa"
+   ],
+   "modern_location": "Mombasa, Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "By far the most important port in the area (2 L.B.); in the Minhaj the Sawahil coast begins here.",
+   "spices": [],
+   "pages": [
+    "p.422",
+    "p.428"
+   ],
+   "quote": {
+    "text": "Mombasa needs no other explanation, it seems to have been by far the most important port in the area",
+    "page": "p.428"
+   }
+  },
+  {
+   "key": "wasini",
+   "name": "Wāsīnī (Wasini Island)",
+   "historical_names": [
+    "Wāsīnī"
+   ],
+   "modern_location": "Wasini Island, Kenya",
+   "type": "island",
+   "lat": -4.66,
+   "lon": 39.37,
+   "coord_confidence": "exact",
+   "role": "Important for bearings: due south from here to Kilwa; 1 1/2 zam from Mombasa.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quote": {
+    "text": "Wassini Island north-west of Pemba at the southern extremity of the Kenya coastline seems to be important for bearings",
+    "page": "p.428"
+   }
+  },
+  {
+   "key": "pemba",
+   "name": "al-Khuḍrā (Pemba)",
+   "historical_names": [
+    "al-Khuḍrā",
+    "'the green island'",
+    "Minshār (its southern cape?)"
+   ],
+   "modern_location": "Pemba Island, Tanzania",
+   "type": "island",
+   "lat": -5.1,
+   "lon": 39.75,
+   "coord_confidence": "region",
+   "role": "At 1 L.B.; the route passed between Pemba and the mainland because of dangers on the island's east coast.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.436-437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_nungwi",
+   "name": "Ra's al-Ḥumām ('Cape of Doves')",
+   "historical_names": [
+    "Ra's al-Ḥumām"
+   ],
+   "modern_location": "Ras Nungwi, northern cape of Zanzibar",
+   "type": "cape",
+   "lat": -5.72,
+   "lon": 39.3,
+   "coord_confidence": "approximate",
+   "role": "Northern cape of Zanzibar reached S by W from the Pemba channel.",
+   "spices": [],
+   "pages": [
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [
+    "Zanjibār"
+   ],
+   "modern_location": "Zanzibar, Tanzania",
+   "type": "island",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "region",
+   "role": "Well known to the Arabs; described by Ibn Majid as one of the large islands of the world, though not named by Sulaiman.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kizimkazi",
+   "name": "Kamandāsī (Makundashi / Kizimkazi)",
+   "historical_names": [
+    "Kamandāsī"
+   ],
+   "modern_location": "Southern Zanzibar",
+   "type": "cape",
+   "lat": -6.44,
+   "lon": 39.47,
+   "coord_confidence": "approximate",
+   "role": "Cape at the south of Zanzibar from which the route continued south.",
+   "spices": [],
+   "pages": [
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sinda_islands",
+   "name": "Sinda islands",
+   "historical_names": [
+    "Sinda"
+   ],
+   "modern_location": "Sinda islands east of Dar es Salaam",
+   "type": "island",
+   "lat": -6.85,
+   "lon": 39.45,
+   "coord_confidence": "approximate",
+   "role": "Five islands east of Dar es Salaam reached ESE / SE by E from southern Zanzibar.",
+   "spices": [],
+   "pages": [
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "latham_island",
+   "name": "Jazīrat al-Kāfir (Latham Island / Fungu Kizimkazi)",
+   "historical_names": [
+    "Jazīrat al-Kāfir"
+   ],
+   "modern_location": "Latham Island (Fungu Kizimkazi), Tanzania",
+   "type": "island",
+   "lat": -6.9,
+   "lon": 39.93,
+   "coord_confidence": "approximate",
+   "role": "Reached in 2 zam SSE from southern Zanzibar.",
+   "spices": [],
+   "pages": [
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kwale_island",
+   "name": "Kwāle island",
+   "historical_names": [
+    "Kwāle"
+   ],
+   "modern_location": "Kwale Island, Tanzania coast",
+   "type": "island",
+   "lat": -7.38,
+   "lon": 39.45,
+   "coord_confidence": "approximate",
+   "role": "Island passed before crossing to Mafia (1 zam SE by E).",
+   "spices": [],
+   "pages": [
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "shungu_mbili",
+   "name": "Mashaikhi-ābilī (Shungu mbili)",
+   "historical_names": [
+    "Mashaikhi-ābilī"
+   ],
+   "modern_location": "Shungimbili island group, Mafia channel, Tanzania",
+   "type": "island",
+   "lat": -7.72,
+   "lon": 39.4,
+   "coord_confidence": "approximate",
+   "role": "Island group at the head of the Mafia channel, where the Arab route joins the Admiralty route.",
+   "spices": [],
+   "pages": [
+    "p.437-438"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mafia",
+   "name": "Manfiya (Mafia)",
+   "historical_names": [
+    "Manfiya",
+    "Monfia (Portuguese)"
+   ],
+   "modern_location": "Mafia Island, Tanzania",
+   "type": "island",
+   "lat": -7.85,
+   "lon": 39.75,
+   "coord_confidence": "region",
+   "role": "Island at 12 G.B. (Sulaiman); the channel between it and the mainland led south to Kilwa.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.437-438"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_fanjove",
+   "name": "Hanash (South Fanjove I.)",
+   "historical_names": [
+    "Hanash",
+    "al-Hanashān (bank 2 zam south)"
+   ],
+   "modern_location": "South Fanjove Island, Tanzania",
+   "type": "island",
+   "lat": -8.57,
+   "lon": 39.62,
+   "coord_confidence": "approximate",
+   "role": "Last island before Kilwa; Songo Songo was left on the right.",
+   "spices": [],
+   "pages": [
+    "p.438"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kalwa (Kilwa Kisiwani)",
+   "historical_names": [
+    "Kalwa",
+    "Wamīza (Sulaiman: 'Wamiza which is Kilwa')"
+   ],
+   "modern_location": "Kilwa Kisiwani, Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "At 11 G.B. (Sulaiman); due south of Wasini and NNW of Sanjaji; end-point of the Sofaliya's detailed Mrima route.",
+   "spices": [],
+   "pages": [
+    "p.428-429",
+    "p.438"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Malanbūnī / Masanbījī (Mozambique)",
+   "historical_names": [
+    "Malanbūnī",
+    "Masanbījī"
+   ],
+   "modern_location": "Mozambique Island / Lumbo, Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "At 8 G.B.; Malanbuni appears to have been the main port here for the Arabs.",
+   "spices": [],
+   "pages": [
+    "p.429"
+   ],
+   "quote": {
+    "text": "It therefore seems that Malanbuni was the main port here as far as the Arabs were concerned",
+    "page": "p.429"
+   }
+  },
+  {
+   "key": "moma",
+   "name": "Mūma (Moma)",
+   "historical_names": [
+    "Mūma"
+   ],
+   "modern_location": "Moma, Mozambique",
+   "type": "port",
+   "lat": -16.75,
+   "lon": 39.22,
+   "coord_confidence": "approximate",
+   "role": "According to the Sofaliya Muslims were found among the people as far south as here, Kuwāma being infidel.",
+   "spices": [],
+   "pages": [
+    "p.430"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zambezi_cuama",
+   "name": "Khor Kuwāma (Rio Cuama, Zambezi)",
+   "historical_names": [
+    "Kuwāma"
+   ],
+   "modern_location": "Main mouth of the Zambezi, Mozambique",
+   "type": "port",
+   "lat": -18.85,
+   "lon": 36.3,
+   "coord_confidence": "approximate",
+   "role": "Estuary at 7 G.B.; the coast from Mozambique to Beira was 'the estuaries' (al-Akhwār).",
+   "spices": [],
+   "pages": [
+    "p.429-430"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sufāla (Sofala)",
+   "historical_names": [
+    "Sufāla",
+    "Ard Sufāla (the district)"
+   ],
+   "modern_location": "Sofala, Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Important as the last port on the African coast (6 G.B.), giving its name to the district; famous for the gold of the interior.",
+   "spices": [],
+   "pages": [
+    "p.430"
+   ],
+   "quote": {
+    "text": "Sofala itself important as the last port on the African coast occurs at 6° G.B. and is mentioned by all the texts",
+    "page": "p.430"
+   }
+  },
+  {
+   "key": "zimbabwe",
+   "name": "Zabnāwī (Zimbabwe / Monomotapa)",
+   "historical_names": [
+    "Zabnāwī",
+    "Munāmunāwī (its king)"
+   ],
+   "modern_location": "Great Zimbabwe region, Zimbabwe",
+   "type": "production_region",
+   "lat": -20.27,
+   "lon": 30.93,
+   "coord_confidence": "region",
+   "role": "Gold-producing interior behind Sofala, whose king Munamunawi recalls the Portuguese Monomotapa.",
+   "spices": [],
+   "pages": [
+    "p.430"
+   ],
+   "quote": {
+    "text": "The Sofaliya goes into detail about the gold of the interior for which it was famous",
+    "page": "p.430"
+   }
+  },
+  {
+   "key": "chiloane",
+   "name": "Kilwānī (Chiloane)",
+   "historical_names": [
+    "Kilwānī"
+   ],
+   "modern_location": "Chiloane island, Mozambique",
+   "type": "island",
+   "lat": -20.62,
+   "lon": 35.2,
+   "coord_confidence": "approximate",
+   "role": "At 5 G.B.",
+   "spices": [],
+   "pages": [
+    "p.430"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "benguera",
+   "name": "Qanbāra (Benguera I.?)",
+   "historical_names": [
+    "Qanbāra"
+   ],
+   "modern_location": "Benguera Island, Bazaruto archipelago, Mozambique",
+   "type": "island",
+   "lat": -21.85,
+   "lon": 35.43,
+   "coord_confidence": "approximate",
+   "role": "At 4 G.B.; Tibbetts identifies it with Benguera rather than Tomaschek's inland Fumbaxa.",
+   "spices": [],
+   "pages": [
+    "p.430"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_corrientes",
+   "name": "Sarbūwa (Cape Corrientes?) / Ra's Karant",
+   "historical_names": [
+    "Sarbūwa",
+    "Saryūh",
+    "Ra's Karant"
+   ],
+   "modern_location": "Cape Corrientes, Mozambique",
+   "type": "cape",
+   "lat": -24.03,
+   "lon": 35.53,
+   "coord_confidence": "approximate",
+   "role": "The 'end of the coast to the south' at 3 G.B. in the 'Umda, where the coast turns; Cape Corrientes, claimed by the Portuguese as the southern limit of Arab penetration, a claim the texts more or less substantiate.",
+   "spices": [],
+   "pages": [
+    "p.430-431"
+   ],
+   "quote": {
+    "text": "Cape Corrientes which the Portuguese claim was the southern limit of Arab penetration, a claim which is more or less substantiated by all the texts",
+    "page": "p.431"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Ra's Būnas Farans (Cape of Good Hope)",
+   "historical_names": [
+    "Ra's Būnas Farans"
+   ],
+   "modern_location": "Cape of Good Hope, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Known to Sulaiman from the Franks (Portuguese): the coast turns north and west where the Great Bear is 7 isba' below the horizon.",
+   "spices": [],
+   "pages": [
+    "p.431"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Suquṭrā (Socotra)",
+   "historical_names": [
+    "Suquṭrā"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "region",
+   "role": "Cleared on the Sofaliya route from India before the course SW by S to Africa.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "India (west coast)",
+   "historical_names": [
+    "al-Hind"
+   ],
+   "modern_location": "West coast of India",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 73.9,
+   "coord_confidence": "region",
+   "role": "Origin of the Sofaliya's routes to Africa; the poem does not tie them to a single port in this precis.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_milh",
+   "name": "Ra's al-Milḥ (Cap d'Ambre)",
+   "historical_names": [
+    "Ra's al-Milḥ",
+    "Cabo de Natal (Portuguese)"
+   ],
+   "modern_location": "Cap d'Ambre, northern tip of Madagascar",
+   "type": "cape",
+   "lat": -11.95,
+   "lon": 49.27,
+   "coord_confidence": "exact",
+   "role": "Northernmost point of Madagascar at 11 G.B., starting point of the Zanj pilot's bearings for both coasts.",
+   "spices": [],
+   "pages": [
+    "p.432-433"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "al-Qumr (Madagascar)",
+   "historical_names": [
+    "al-Qumr"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Known to the Arabs in detail only as far as about 18 S; Arab settlements down the east coast and the north-west coast; 'on the borders of the inhabited regions of the world' (Ibn Majid).",
+   "spices": [],
+   "pages": [
+    "p.432-433"
+   ],
+   "quote": {
+    "text": "it would seem that the Arab sailors knew the coasts of the island well as far south as latitude 18° S.",
+    "page": "p.432"
+   }
+  },
+  {
+   "key": "sada_madagascar",
+   "name": "Sa'da (Fort de Sada)",
+   "historical_names": [
+    "Sa'da",
+    "Cada (early European maps)"
+   ],
+   "modern_location": "North-west Madagascar, north of the Baie de Mahajamba",
+   "type": "port",
+   "lat": -14.9,
+   "lon": 47.5,
+   "coord_confidence": "approximate",
+   "role": "Place at 10 G.B. in the Sofaliya, north of Langani; destination of the route from the Pemba-Zanzibar channel.",
+   "spices": [],
+   "pages": [
+    "p.433",
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "langani",
+   "name": "Langānī / Lūlijān (Nosy Longany)",
+   "historical_names": [
+    "Langānī",
+    "Lūlijān",
+    "Lulangane / Manzalage Velha (Portuguese)"
+   ],
+   "modern_location": "Nosy Longany, Baie de Mahajamba, Madagascar",
+   "type": "port",
+   "lat": -15.3,
+   "lon": 47.05,
+   "coord_confidence": "approximate",
+   "role": "Harbour at 10 G.B. on the west coast, dangerous to shipping, with ruins of an old Arab fort.",
+   "spices": [],
+   "pages": [
+    "p.433"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "majunga",
+   "name": "Manzalājī (Majunga)",
+   "historical_names": [
+    "Manzalājī",
+    "Manzalage Nova (Portuguese)"
+   ],
+   "modern_location": "Mahajanga, Madagascar",
+   "type": "port",
+   "lat": -15.72,
+   "lon": 46.32,
+   "coord_confidence": "exact",
+   "role": "Important port on the west coast.",
+   "spices": [],
+   "pages": [
+    "p.433"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "maintirano",
+   "name": "Anāmil (River Namela / Maintirano)",
+   "historical_names": [
+    "Anāmil"
+   ],
+   "modern_location": "Maintirano, Madagascar",
+   "type": "port",
+   "lat": -18.06,
+   "lon": 44.03,
+   "coord_confidence": "approximate",
+   "role": "River Namela on the west coast, the present port of Maintirano.",
+   "spices": [],
+   "pages": [
+    "p.433"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "diego_suarez",
+   "name": "Bandar Banī Ismā'īl (Diego Suarez)",
+   "historical_names": [
+    "Bandar Banī Ismā'īl"
+   ],
+   "modern_location": "Antsiranana (Diego Suarez), Madagascar",
+   "type": "port",
+   "lat": -12.28,
+   "lon": 49.29,
+   "coord_confidence": "exact",
+   "role": "Harbour at 10 G.B. on the north-east coast.",
+   "spices": [],
+   "pages": [
+    "p.434"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vohemar",
+   "name": "Bīmārūh (Vohemar)",
+   "historical_names": [
+    "Bīmārūh",
+    "Bemaro (Portuguese)"
+   ],
+   "modern_location": "Vohemar (Iharana), Madagascar",
+   "type": "port",
+   "lat": -13.36,
+   "lon": 50.0,
+   "coord_confidence": "exact",
+   "role": "At 9 G.B.",
+   "spices": [],
+   "pages": [
+    "p.434"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ile_sainte_marie",
+   "name": "Jazīrat al-'Ain (Île Sainte-Marie?)",
+   "historical_names": [
+    "Jazīrat al-'Ain",
+    "al-'Anbar (Sidi Celebi)"
+   ],
+   "modern_location": "Île Sainte-Marie (Nosy Boraha), Madagascar",
+   "type": "island",
+   "lat": -17.0,
+   "lon": 49.85,
+   "coord_confidence": "approximate",
+   "role": "At 8 G.B.; Tibbetts prefers Île Sainte-Marie to Tomaschek's Angontsy.",
+   "spices": [],
+   "pages": [
+    "p.434"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "comoros",
+   "name": "Comoro Islands (Angazīja, Mulālī, Damūnī, Māwatī)",
+   "historical_names": [
+    "Angazīja",
+    "Mulālī",
+    "Damūnī",
+    "Māwatī"
+   ],
+   "modern_location": "Comoros and Mayotte",
+   "type": "island",
+   "lat": -12.2,
+   "lon": 44.2,
+   "coord_confidence": "region",
+   "role": "Detailed by Sulaiman and the Sofaliya; the route from Zanzibar to Sa'da passed them by.",
+   "spices": [],
+   "pages": [
+    "p.435",
+    "p.437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seychelles",
+   "name": "Zārīn islands (Seychelles)",
+   "historical_names": [
+    "Zārīn"
+   ],
+   "modern_location": "Seychelles",
+   "type": "island",
+   "lat": -4.6,
+   "lon": 55.5,
+   "coord_confidence": "region",
+   "role": "Seven islands at 2 L.B., 60 zam from the coast of Africa, due east of Mombasa.",
+   "spices": [],
+   "pages": [
+    "p.435"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch17_bab_zaila_coast",
+   "name": "Bab al-Mandab south-west along the coast to Zaila'",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "ras_birr",
+    "tajura",
+    "zaila"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "ras_birr",
+     "mode": "sea_coastal",
+     "note": "past Injār (Anghar) opposite Bab al-Mandab and the hill Jīn (Ghen)"
+    },
+    {
+     "from": "ras_birr",
+     "to": "tajura",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "tajura",
+     "to": "zaila",
+     "mode": "sea_coastal",
+     "note": "islands sheltering Zaila' harbour (Sulaiman names 'Aibāt)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal sailing with Sulaiman's bearings from Aden: Jīn W by S (also WSW) of Aden; Ra's Birr WSW of Aden; Tajūra SW of Aden. Latitudes: Jīn 4 3/4 P.S. ('Umda); Ra's Birr 4 3/4 (Minhaj) / 4 1/2 ('Umda); Tajūra 4 1/2 or 4 1/4; Zaila' 4 1/2 (Minhaj). Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "Sailing south down the African coast from Bab al-Mandab, the navigators note Injār (Anghar), the hill Jīn, the cape Ra's Birr at the north of the Bay of Tajūra, the bay itself, and Zaila', the important port and capital of the region, sheltered by islands.",
+   "evidence": "explicit",
+   "pages": [
+    "p.422"
+   ],
+   "quotes": [
+    {
+     "text": "Sailing southwards down the coasts of Africa from Bab al-Mandab the first feature mentioned by the navigators is Injar",
+     "page": "p.422"
+    },
+    {
+     "text": "Zaila‘ was the important port of the time and the capital of the region and mentioned numerous times by the navigators",
+     "page": "p.422"
+    }
+   ]
+  },
+  {
+   "key": "ch17_aden_quriat_crossing",
+   "name": "Aden across the Gulf to Quriat al-Shaikh",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "jebel_al_miss"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "jebel_al_miss",
+     "mode": "sea_open",
+     "note": "SSW from Aden"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Cross-gulf bearing: Quriat al-Shaikh SSW of Aden, at 3 3/4 P.S. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "Sulaiman fixes the vanished port of Quriat al-Shaikh by bearings: SSW of Aden, SE by S of Zaila', S by W of Khanzira and due west of Berbera, below the black al-Miss mountains. It seems to have been a fairly important port in the navigators' time.",
+   "evidence": "explicit",
+   "pages": [
+    "p.422-423"
+   ],
+   "quotes": [
+    {
+     "text": "It is however SSW of Aden, SE by S of Zaila‘, S by W of Khanzira and due west of Berbera according to Sulaiman",
+     "page": "p.422-423"
+    }
+   ]
+  },
+  {
+   "key": "ch17_zaila_guardafui_coast",
+   "name": "Zaila' east along the Berbera coast to Cape Guardafui",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zaila",
+    "jebel_al_miss",
+    "berbera",
+    "siyara",
+    "ras_khanzira",
+    "mait",
+    "ras_failak",
+    "cape_guardafui"
+   ],
+   "legs": [
+    {
+     "from": "zaila",
+     "to": "jebel_al_miss",
+     "mode": "sea_coastal",
+     "note": "SE by S from Zaila' to Quriat al-Shaikh, past Ra's Maskan"
+    },
+    {
+     "from": "jebel_al_miss",
+     "to": "berbera",
+     "mode": "sea_coastal",
+     "note": "the coast lies due west and east"
+    },
+    {
+     "from": "berbera",
+     "to": "siyara",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "siyara",
+     "to": "ras_khanzira",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_khanzira",
+     "to": "mait",
+     "mode": "sea_coastal",
+     "note": "Hajarāt and the doubtful al-Dabbāghāt / Jibāl Kohl: a tricky piece of sailing in the Gulf of Berbera"
+    },
+    {
+     "from": "mait",
+     "to": "ras_failak",
+     "mode": "sea_coastal",
+     "note": "past Ba'ād"
+    },
+    {
+     "from": "ras_failak",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "past Bandar Mūsā where the coast turns south"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "Siyāra's sailing season differed from that of Zaila' (Ibn Majid)",
+   "duration": "",
+   "method": "Coastal sailing by capes and harbours. Latitudes (P.S.): Ra's Maskan 4; Quriat al-Shaikh and Berbera 3 3/4; Ra's Khanzīra 4; Mait 4 1/2 (Minhaj); Hajarāt 4 1/2 ('Umda), WSW of Failak and ESE of Aden; Ra's Failak 4 3/4; Bandar Mūsā 4 1/2; Ra's Jardafūn 4 1/2. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "The Berbera coast is described point by point: Ra's Maskan, the port of Quriat al-Shaikh, Berbera (which gave its name to the region and the Gulf of Aden but was rarely visited), Siyāra (whose season differed from Zaila's), Ra's Khanzīra, the harbour of Mait, and Ra's Failak (Ras Alula), the northernmost point of the Somali coast, before Bandar Mūsā and the Horn, Ra's Jardafūn.",
+   "evidence": "explicit",
+   "pages": [
+    "p.422-424"
+   ],
+   "quotes": [
+    {
+     "text": "Siyara a port whose season differs from that of Zaila‘ according to Ibn Majid",
+     "page": "p.423"
+    },
+    {
+     "text": "They are connected with a tricky piece of sailing in the Gulf of Berbera",
+     "page": "p.423"
+    }
+   ]
+  },
+  {
+   "key": "ch17_india_socotra_saif_al_tawil",
+   "name": "India to Africa via Socotra: landfall at Saif al-Tawil (al-Sofaliya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "socotra",
+    "saif_al_tawil"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "monsoon crossing of the Arabian Sea (course from India not detailed in the precis)"
+    },
+    {
+     "from": "socotra",
+     "to": "saif_al_tawil",
+     "mode": "sea_open",
+     "note": "after clearing Socotra SW by S, then SW, to al-Ṭabaqāt or Saif al-Ṭawīl"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Open-sea crossing by compass bearing to a coastal landfall: SW by S then SW after Socotra. Saif al-Ṭawīl at 1 P.S. or 8 L.B.; al-Ṭabaqāt 1 3/4 P.S. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "Ibn Majid's Leningrad poem al-Sofaliya describes in detail the routes from India to Africa. After clearing Socotra a ship sails SW by S and then SW to reach the African mainland at al-Ṭabaqāt or Saif al-Ṭawīl, the 'long beach' where ships coming from India sighted Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "p.426",
+    "p.429",
+    "p.435-436"
+   ],
+   "quotes": [
+    {
+     "text": "After clearing Soqotra one sails SW by S and then SW to reach the African mainland at al-Tabaqat or Saif al-Tawil",
+     "page": "p.436"
+    },
+    {
+     "text": "it was here that ships sighted the African coast when coming from India",
+     "page": "p.426"
+    }
+   ]
+  },
+  {
+   "key": "ch17_guardafui_mogadishu",
+   "name": "Cape Guardafui down the Somali coast to Mogadishu",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_guardafui",
+    "hafun",
+    "bandar_kaws",
+    "saif_al_tawil",
+    "muruti",
+    "warsheikh",
+    "mogadishu"
+   ],
+   "legs": [
+    {
+     "from": "cape_guardafui",
+     "to": "hafun",
+     "mode": "sea_coastal",
+     "note": "past the Gulf of Binna"
+    },
+    {
+     "from": "hafun",
+     "to": "bandar_kaws",
+     "mode": "sea_coastal",
+     "note": "past the bay Batn Halūla"
+    },
+    {
+     "from": "bandar_kaws",
+     "to": "saif_al_tawil",
+     "mode": "sea_coastal",
+     "note": "SSW"
+    },
+    {
+     "from": "saif_al_tawil",
+     "to": "muruti",
+     "mode": "sea_coastal",
+     "note": "bearing changes from SSW to SW at Fusht Muqbil (offshore rock, probably near Ra's Aswad); past the two Hayārab"
+    },
+    {
+     "from": "muruti",
+     "to": "warsheikh",
+     "mode": "sea_coastal",
+     "note": "Banadir coast begins"
+    },
+    {
+     "from": "warsheikh",
+     "to": "mogadishu",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "Bandar Kaws gave anchorage in the SW monsoon",
+   "duration": "",
+   "method": "Coastal sailing on SSW then SW bearings, using Sulaiman's latitude lists. Latitudes: Ra's Jardafūn 4 1/2 P.S.; Hāfūnī 3 3/4; Batn Halūla 3 1/2; Bandar Kaws 3 1/2 (Minhaj); Saif al-Ṭawīl 1 P.S. or 8 L.B.; Fusht Muqbil 7 L.B.; Murūtī 6 L.B.; Jurjīr 5 3/4 L.B.; Mogadishu 5 1/2 L.B. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "From Guardafui the texts list the Somali coast by latitude: Hāfūnī, Batn Halūla, Bandar Kaws (a SW-monsoon harbour), a string of unidentifiable capes and beaches, Saif al-Ṭawīl, the offshore hazard Fusht Muqbil where the course changed from SSW to SW, the two Hayārab, and 'Alī Murūtī, the end of the inhospitable coast, before the Banadir ports of Warsheikh and Mogadishu.",
+   "evidence": "explicit",
+   "pages": [
+    "p.424-428"
+   ],
+   "quotes": [
+    {
+     "text": "The fact that when sailing from Guardafui to Mogadishu it was here that one changed bearings from SSW to SW",
+     "page": "p.427"
+    },
+    {
+     "text": "The name means a harbour for the SW monsoon and the obvious place is Bender Beila",
+     "page": "p.425"
+    }
+   ]
+  },
+  {
+   "key": "ch17_banadir_to_mombasa",
+   "name": "Mogadishu, Brava and the Bajun islands to Mombasa (al-Sofaliya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mogadishu",
+    "merca",
+    "brava",
+    "juba_mouth",
+    "faza",
+    "pate",
+    "manda_kitau",
+    "lamu",
+    "kipini",
+    "ras_ngomeni",
+    "malindi",
+    "kilifi",
+    "mtwapa",
+    "mombasa"
+   ],
+   "legs": [
+    {
+     "from": "mogadishu",
+     "to": "merca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "merca",
+     "to": "brava",
+     "mode": "sea_coastal",
+     "note": "a day and a night from Merca"
+    },
+    {
+     "from": "brava",
+     "to": "juba_mouth",
+     "mode": "sea_coastal",
+     "note": "SW by W to Batn Shikā; Juba 4 zam from Brava"
+    },
+    {
+     "from": "juba_mouth",
+     "to": "faza",
+     "mode": "sea_coastal",
+     "note": "past Malwān"
+    },
+    {
+     "from": "faza",
+     "to": "pate",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pate",
+     "to": "manda_kitau",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "manda_kitau",
+     "to": "lamu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "lamu",
+     "to": "kipini",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kipini",
+     "to": "ras_ngomeni",
+     "mode": "sea_coastal",
+     "note": "SW or SW by S; the coast disappears in a bay to the right (Formosa Bay); island Zalwīlūl opposite Kipini"
+    },
+    {
+     "from": "ras_ngomeni",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malindi",
+     "to": "kilifi",
+     "mode": "sea_coastal",
+     "note": "Kilifi's mountain Mangī Huzn (Mangea) as landfall mark"
+    },
+    {
+     "from": "kilifi",
+     "to": "mtwapa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mtwapa",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Merca to Brava a day and a night; Brava to Juba 4 zam; Brava to the Kenya coast c. 20 zam",
+   "method": "Coastal and offshore sailing: SSW/SW/SW by S to Mogadishu and Brava; SW by W to Batn Shikā; SW or SW by S to Wasini; 20 zam SW by S from Brava then W by S or WSW to Mangi Huzn. Latitudes: Mogadishu 5 1/2, Merca 5 1/4, Brava 5 L.B. (Sulaiman); Malwān/al-Jubb 4, Kitāwa/Batā 3, Mombasa 2 L.B. (Sulaiman); Pate 5 3/4, Malindi 2 1/2 L.B. (Sofaliya). Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "The Sofaliya takes the ship from Mogadishu and Brava (known by its seven sandhills) along the Bajun islands - Faza, Pate, Kitau on Manda, Lamu - past the Tana mouth and Formosa Bay to Kilūma (Ras Ngomeni), Malindi, Kilifi with its mountain Mangī Huzn, the Mtwapa estuary and Mombasa. 20 zam SW by S from Brava should bring the ship to the coast; if not, turn W by S or WSW until Mangī Huzn is seen.",
+   "evidence": "explicit",
+   "pages": [
+    "p.428",
+    "p.436"
+   ],
+   "quotes": [
+    {
+     "text": "Thus 20 zam SW by S from Barawa should bring you to the coast but if not turn W by S or WSW until you see Mangi Huzn in the distance",
+     "page": "p.436"
+    },
+    {
+     "text": "Merca comes next at 5¼° L.B. as Marka and a day and a night from this (Sofaliya) is Brava",
+     "page": "p.428"
+    }
+   ]
+  },
+  {
+   "key": "ch17_mombasa_zanzibar",
+   "name": "Mombasa to Wasini, the Pemba channel and Zanzibar (al-Sofaliya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mombasa",
+    "wasini",
+    "pemba",
+    "ras_nungwi",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "mombasa",
+     "to": "wasini",
+     "mode": "sea_coastal",
+     "note": "SSW, 1 1/2 zam"
+    },
+    {
+     "from": "wasini",
+     "to": "pemba",
+     "mode": "sea_coastal",
+     "note": "between al-Khuḍrā (Pemba) and the mainland, as there are more dangers on the island's east coast"
+    },
+    {
+     "from": "pemba",
+     "to": "ras_nungwi",
+     "mode": "sea_coastal",
+     "note": "S by W to Ra's al-Ḥumām, leaving Minshār (south cape of Pemba) on the east"
+    },
+    {
+     "from": "ras_nungwi",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": "side of Zanzibar not clear in the text"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Mombasa to Wasini 1 1/2 zam",
+   "method": "Coastal pilotage by compass bearings (SSW, S by W) and capes; Pemba (al-Khuḍrā) at 1 L.B. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "From Mombasa one sails SSW to Wasini, 1 1/2 zam, then between Pemba and the mainland, and S by W to Ra's al-Ḥumām, the northern cape of Zanzibar. The text is unclear on which side of Zanzibar the route continues.",
+   "evidence": "explicit",
+   "pages": [
+    "p.436-437"
+   ],
+   "quotes": [
+    {
+     "text": "Then one sails SSW to Wasini which is 1½ zam from Mombasa",
+     "page": "p.436"
+    },
+    {
+     "text": "The route from here goes between al-Khudra (Pemba) and the mainland for there are more dangers on the east coast of the island",
+     "page": "p.436"
+    }
+   ]
+  },
+  {
+   "key": "ch17_zanzibar_mafia_kilwa",
+   "name": "Zanzibar through the Mafia channel to Kilwa harbour (al-Sofaliya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zanzibar",
+    "kizimkazi",
+    "sinda_islands",
+    "kwale_island",
+    "shungu_mbili",
+    "mafia",
+    "south_fanjove",
+    "kilwa"
+   ],
+   "legs": [
+    {
+     "from": "zanzibar",
+     "to": "kizimkazi",
+     "mode": "sea_coastal",
+     "note": "to the south cape Kamandāsī, leaving Mashwa (Pungume?) on the left"
+    },
+    {
+     "from": "kizimkazi",
+     "to": "sinda_islands",
+     "mode": "sea_coastal",
+     "note": "ESE or SE by E (alternatively SSE 2 zam to Jazīrat al-Kāfir / Latham I.)"
+    },
+    {
+     "from": "sinda_islands",
+     "to": "kwale_island",
+     "mode": "sea_coastal",
+     "note": "SSE until the Sinda islands are out of sight, then S to Ra's al-Fīl; past al-Matrad and Shali / Molali"
+    },
+    {
+     "from": "kwale_island",
+     "to": "shungu_mbili",
+     "mode": "sea_coastal",
+     "note": "1 zam SE by E to Mafia's channel, then E by S or ESE"
+    },
+    {
+     "from": "shungu_mbili",
+     "to": "mafia",
+     "mode": "sea_coastal",
+     "note": "SSE towards Mafia to an unnamed zahra (Maduvi), then due S past Baida (Boydu)"
+    },
+    {
+     "from": "mafia",
+     "to": "south_fanjove",
+     "mode": "sea_coastal",
+     "note": "S or S by W past Manji (Mange I.), islands of Mafia's chain on the left, Songo Songo on the right"
+    },
+    {
+     "from": "south_fanjove",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": "S or S by W to the right of the bank al-Hanashān, then WSW into Kilwa harbour"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [
+    "dhow"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inshore pilotage by compass bearings in zam: ESE/SE by E or SSE 2 zam from Zanzibar; SW by W from Jazīrat al-Kāfir to Ra's al-Fīl; 1 zam SE by E to Mafia; S or S by W from Mafia and Hanash; WSW into Kilwa. Mafia 12 G.B., Kilwa ('Wamīza') 11 G.B. (Sulaiman). Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "The most detailed part of the Sofaliya is the route from Zanzibar through the Mafia channel to Kilwa: from the south cape of Zanzibar to the Sinda islands, south to Ra's al-Fīl, past Kwale to Shungu mbili, through the channel between Mafia and the mainland (closer inshore than the Admiralty route but probably safe for dhows), then south past Mange, leaving Songo Songo to the right, to Hanash (South Fanjove) and WSW into Kilwa harbour. Sulaiman adds that Kilwa lies due south of Wasini.",
+   "evidence": "explicit",
+   "pages": [
+    "p.428-429",
+    "p.437-438"
+   ],
+   "quotes": [
+    {
+     "text": "This route is closer to the mainland than the normal Admiralty route from Kimbiji to Mafia but probably safe for dhows",
+     "page": "p.437"
+    },
+    {
+     "text": "WSW then brings one to Kilwa harbour",
+     "page": "p.438"
+    },
+    {
+     "text": "from here it is due south to Kilwa (if you do not try to sail it)",
+     "page": "p.428"
+    }
+   ]
+  },
+  {
+   "key": "ch17_zanzibar_madagascar",
+   "name": "Pemba-Zanzibar passage to Madagascar and Sa'da",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_nungwi",
+    "sada_madagascar"
+   ],
+   "legs": [
+    {
+     "from": "ras_nungwi",
+     "to": "sada_madagascar",
+     "mode": "sea_open",
+     "note": "SE by E between the capes of Pemba and Zanzibar, missing the Comoro islands"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "Monsoon dates for sailing to and from Madagascar are given in the Fawā'id (not specified here)",
+   "duration": "",
+   "method": "Open-sea crossing on a single bearing, SE by E. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "A route passes between Ra's al-Ḥumām (north Zanzibar) and Minshār (south Pemba) SE by E to Madagascar and Sa'da, thus missing the Comoros; the passage between the islands is full of dangers. Ibn Majid also gives the monsoon dates for sailing to and from Madagascar in the Fawā'id and other crossings to it in the Sofaliya.",
+   "evidence": "explicit",
+   "pages": [
+    "p.433",
+    "p.437"
+   ],
+   "quotes": [
+    {
+     "text": "A route passes between these two capes SE by E to Madagascar and Sa‘da (thus missing the Comoro Is.), but the passage between the islands is full of dangers",
+     "page": "p.437"
+    }
+   ]
+  },
+  {
+   "key": "ch17_kilwa_sofala_corrientes",
+   "name": "South from Kilwa by Mozambique and Sofala to Cape Corrientes",
+   "route_kind": "navigation",
+   "waypoints": [
+    "kilwa",
+    "mozambique_island",
+    "moma",
+    "zambezi_cuama",
+    "sofala",
+    "chiloane",
+    "benguera",
+    "cape_corrientes"
+   ],
+   "legs": [
+    {
+     "from": "kilwa",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "past Ra's Samik (C. Delgado?) and Sanjājī / Bandar Darwīsh; Sanjājī NNW-SSE of Kilwa"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "moma",
+     "mode": "sea_coastal",
+     "note": "al-Akhwār, 'the estuaries'"
+    },
+    {
+     "from": "moma",
+     "to": "zambezi_cuama",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "zambezi_cuama",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sofala",
+     "to": "chiloane",
+     "mode": "sea_coastal",
+     "note": "past Sāwa / Sābiḥ islands at the Save mouth"
+    },
+    {
+     "from": "chiloane",
+     "to": "benguera",
+     "mode": "sea_coastal",
+     "note": "past Wasikā and Mulābanī"
+    },
+    {
+     "from": "benguera",
+     "to": "cape_corrientes",
+     "mode": "sea_coastal",
+     "note": "where the coast turns north and west"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab mu'allims (navigators)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal sailing by Great-Bear latitudes (Sulaiman): Kilwa 11 G.B.; Ra's Samik 10; Sanjājī 9; Mozambique 8; Kuwāma 7; Sofala 6; Kilwānī 5; Qanbāra 4; Sarbūwa 3 ('Umda); Wān/Wāza 2. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "Sulaiman's latitude list and the Sofaliya carry the coast south from Kilwa by Mozambique (Malanbūnī, the Arabs' main port there), Moma (the southern limit of Muslims among the people), the Zambezi mouth (Kuwāma), Sofala - the last port of the coast - and Chiloane and Qanbāra to Sarbūwa, which Tibbetts takes for Cape Corrientes, the limit of Arab penetration. The Sofaliya describes the routes from India down the African coast to Sofala.",
+   "evidence": "explicit",
+   "pages": [
+    "p.429-431",
+    "p.436"
+   ],
+   "quotes": [
+    {
+     "text": "the Sofaliya says that Muslims are found among the people as far south as here—Kuwama being infidel",
+     "page": "p.430"
+    },
+    {
+     "text": "The concentration of these names north of Corrientes seems to imply that this cape was really the limit of Arab penetration",
+     "page": "p.431"
+    }
+   ]
+  },
+  {
+   "key": "ch17_sofala_gold",
+   "name": "Gold of the interior to Sofala",
+   "route_kind": "trade",
+   "waypoints": [
+    "zimbabwe",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "zimbabwe",
+     "to": "sofala",
+     "mode": "land",
+     "note": "from the gold country of King Munāmunāwī of Zabnāwī; a gold mine at Wādihurya above Sofala"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [
+    "African interior kingdoms",
+    "Sofala traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Gold brought from the interior to the coastal port",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "The Sofaliya goes into detail about the gold of Sofala's interior, mentioning Munāmunāwī, King of Zabnāwī (cf. Monomotapa and Zimbabwe), and Wādihurya above Sofala, which has a gold mine. In the 15th century Sofala's exports were controlled by Kilwa.",
+   "evidence": "explicit",
+   "pages": [
+    "p.430"
+   ],
+   "quotes": [
+    {
+     "text": "The Sofaliya goes into detail about the gold of the interior for which it was famous",
+     "page": "p.430"
+    },
+    {
+     "text": "Wadihurya? which, if it is a place, is above Sofala and has a mine of gold",
+     "page": "p.430"
+    }
+   ]
+  },
+  {
+   "key": "ch17_sulaiman_cape_bearings",
+   "name": "Sulaiman's bearings from Wasini to the Cape of Good Hope",
+   "route_kind": "navigation",
+   "waypoints": [
+    "wasini",
+    "cape_corrientes",
+    "cape_of_good_hope"
+   ],
+   "legs": [
+    {
+     "from": "wasini",
+     "to": "cape_corrientes",
+     "mode": "sea_coastal",
+     "note": "due south from Wasini to 3 G.B. (Ra's Karant = Corrientes)"
+    },
+    {
+     "from": "cape_corrientes",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": "SW to -7 G.B. (Ra's Būnas Farans)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Sulaiman al-Mahri (from Portuguese information)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal bearings: due S to 3 G.B., then SW to -7 G.B. (Great Bear below the horizon). Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "early 16th c.",
+   "period_start": 1500,
+   "period_end": 1520,
+   "summary": "In the Minhaj Sulaiman gives a brief and inaccurate note on the bearings of the east African coast, apparently drawing on the Franks (Portuguese): due south from Wasini to 3 G.B., where is Ra's Karant (Corrientes), then SW to -7 G.B. at Ra's Būnas Farans, the Cape of Good Hope.",
+   "evidence": "explicit",
+   "pages": [
+    "p.431"
+   ],
+   "quotes": [
+    {
+     "text": "from Wasini to 3° G.B. the coast continued due south—here was Ra’s Karant (i.e. Corrientes) and it then went SW to —7° G.B.",
+     "page": "p.431"
+    }
+   ]
+  },
+  {
+   "key": "ch17_madagascar_west_coast",
+   "name": "Madagascar west coast from Ra's al-Milḥ (Zanj pilot's bearings)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_milh",
+    "sada_madagascar",
+    "langani",
+    "majunga",
+    "maintirano"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_milh",
+     "to": "sada_madagascar",
+     "mode": "sea_coastal",
+     "note": "SW by S from Ra's al-Milḥ to 6 G.B.; coast clear of dangers to 6 G.B."
+    },
+    {
+     "from": "sada_madagascar",
+     "to": "langani",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "langani",
+     "to": "majunga",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "majunga",
+     "to": "maintirano",
+     "mode": "sea_coastal",
+     "note": "then S by W; dangers two or more zam off the coast south of 6 G.B."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Zanj pilot (cited by Sulaiman)",
+    "Arab settlers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal bearings from a Zanj pilot: SW by S, then S by W. Latitudes: Ra's al-Milḥ 11 G.B.; Sa'da and Langānī 10; Bandar al-Nīb (Boene) 8; Malawīnī 7; Bandar Sha'bān 6. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "Sulaiman follows a Zanj pilot: from Ra's al-Milḥ (Cap d'Ambre) the west coast runs SW by S to 6 G.B. and then S by W, clear of dangers as far as 6 G.B. and dangerous for two or more zam offshore beyond. Its harbours include Sa'da, Langānī (Nosy Longany, an old Arab fort), Manzalājī (Majunga) and Anāmil (Maintirano). South of about 18 S the names become doubtful.",
+   "evidence": "explicit",
+   "pages": [
+    "p.432-433"
+   ],
+   "quotes": [
+    {
+     "text": "On the west coast the same authority states that from Ra’s Milh to latitude 6° G.B. the bearing is SW by S and then it continues S by W to the end of the island",
+     "page": "p.432"
+    }
+   ]
+  },
+  {
+   "key": "ch17_madagascar_east_coast",
+   "name": "Madagascar east coast from Ra's al-Milḥ (Zanj pilot's bearings)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_milh",
+    "diego_suarez",
+    "vohemar",
+    "ile_sainte_marie"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_milh",
+     "to": "diego_suarez",
+     "mode": "sea_coastal",
+     "note": "due south from Ra's al-Milḥ to 8 G.B."
+    },
+    {
+     "from": "diego_suarez",
+     "to": "vohemar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "vohemar",
+     "to": "ile_sainte_marie",
+     "mode": "sea_coastal",
+     "note": "then S by W to the end of the island"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Zanj pilot (cited by Sulaiman)",
+    "Arab settlers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal bearings: due S, then S by W. Latitudes: Bandar Banī Ismā'īl 10 G.B.; Bīmārūh 9; Jazīrat al-'Ain 8; Naitam 7; Mankāra 6. Latitudes in isba' of star altitude as given by the texts: P.S. = Pole Star, L.B. and G.B. = the Lesser and Great Bear measures used south of the equator (Tibbetts's abbreviations).",
+   "period_label": "15th c. (Ibn Majid and Sulaiman al-Mahri)",
+   "period_start": 1450,
+   "period_end": 1520,
+   "summary": "On the east coast Sulaiman prefers the Zanj pilot's bearings (the 'Umda's vary from WSW to due south): due south from Ra's al-Milḥ to 8 G.B. and S by W thereafter, past Bandar Banī Ismā'īl (Diego Suarez), Bīmārūh (Vohemar) and Jazīrat al-'Ain (probably Île Sainte-Marie). Beyond, Mankāra (Mangoro or Manakara) is the last definite name.",
+   "evidence": "explicit",
+   "pages": [
+    "p.432",
+    "p.434"
+   ],
+   "quotes": [
+    {
+     "text": "Sulaiman prefers to follow a Zanj pilot who says that from Ra’s Milh (C. Ambre) at 11° G.B. to the latitude 8° G.B., it is due south and from there to the end it is S by W",
+     "page": "p.432"
+    }
+   ]
+  }
+ ]
+}

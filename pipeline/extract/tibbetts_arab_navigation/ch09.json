@@ -1,0 +1,2213 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 8,
+  "label": "Eighth Fā'ida",
+  "title": "Signs for landfalls (isharat) and ship management: the pilot's duties, typhoons, sea-signs (weed, snakes, birds) and the landfalls of the west coast of India",
+  "pdf_pages": [
+   222,
+   233
+  ],
+  "printed_pages": "192-203",
+  "summary": "Ibn Majid turns to the practical duties of the mu'allim: checking the ship and compass, managing passengers and crew, choosing the right season, never overloading, praying, and never leaving the helmsman alone. He describes the dangerous typhoon around the 40th day of the year (about late December) and the sea-signs used as position fixes. Weed lies off north Soqotra and from Ra's al-Fal to the Gulf of Cambay. Sea snakes run from 10 to 5 isba' and 'cannot be missed' between Malabar and the Somali coast, and birds appear near Soqotra. He also mentions a bank toward Soqotra where ambergris is found. The longest section is a coastal pilot for the west coast of India from Gujarat to Comorin: landmarks, harbours usable in the closed (monsoon) season, distances in zam and depths in fathoms. It covers Girnar and Chorwad ('the land of the betel nut'), Bombay (Mahim), Chaul, Dabhol, Goa (Sindabur), Honavar, Bhatkal, Mount Eli, Cannanore, Calicut, Cochin and Quilon. At Calicut he notes Gujarati ships in one harbour and 'Meccan ships' in the large harbour, and he warns of the canoe-borne Kabkuri people between Cochin and Quilon. The routes his Hadiya poem covers run from Ra's al-Hadd, Hormuz, Makran, Yemen and Mecca to the Gujarat landfalls.",
+  "period_label": "Late 15th century (Fawa'id completed A.H. 895 / 1490 CE)",
+  "period_start": 1460,
+  "period_end": 1490
+ },
+ "places": [
+  {
+   "key": "hormuz",
+   "name": "Hormuz (Jurun)",
+   "historical_names": [
+    "Hormuz",
+    "Jurun"
+   ],
+   "modern_location": "Hormuz Island, Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "A starting point of the routes to the Gujarat landfalls in the Hadiya poem, and of voyages to Calicut. Jurun is the island of Hormuz (Tibbetts p.447).",
+   "spices": [],
+   "pages": [
+    "p.198",
+    "p.199",
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "larak",
+   "name": "Larak",
+   "historical_names": [
+    "Larak"
+   ],
+   "modern_location": "Larak Island, Strait of Hormuz, Iran",
+   "type": "island",
+   "lat": 26.86,
+   "lon": 56.36,
+   "coord_confidence": "exact",
+   "role": "Island south of Hormuz; the Larak–Jurun crossing is Ibn Majid's yardstick for about 1 zam.",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ra's al-Hadd (al-Atwah coast)",
+   "historical_names": [
+    "al-Atwah",
+    "Ra's al-Hadd"
+   ],
+   "modern_location": "Ras al-Hadd and the coast south to Masira, Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "'Al-Atwah' is the coast from Ra's al-Hadd to Masira (Tibbetts p.204/444), one of the origins of the Hadiya routes to Gujarat.",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "makran_coast",
+   "name": "Makran coast",
+   "historical_names": [
+    "Mekran"
+   ],
+   "modern_location": "Makran coast, Iran/Pakistan",
+   "type": "region",
+   "lat": 25.3,
+   "lon": 60.6,
+   "coord_confidence": "region",
+   "role": "An origin of the routes to Gujarat covered by the Hadiya poem.",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden (Yemen)",
+   "historical_names": [
+    "Yemen",
+    "Aden"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Representative point for 'Yemen', an origin of the Hadiya routes to Gujarat.",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab",
+   "historical_names": [
+    "Bab al-Mandam",
+    "al-Bab"
+   ],
+   "modern_location": "Bab el-Mandeb strait",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint for Red Sea shipping to India.",
+   "spices": [],
+   "pages": [
+    "p.197",
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jidda",
+   "historical_names": [
+    "Jidda"
+   ],
+   "modern_location": "Jeddah, Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Port of Mecca for the 'Meccan ships' and the pilgrim traffic.",
+   "spices": [],
+   "pages": [
+    "p.197",
+    "p.198",
+    "p.202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [
+    "Mecca",
+    "the house of God"
+   ],
+   "modern_location": "Mecca, Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "Destination for which the Somali-coast landfalls are needed, and an origin of the Hadiya routes; 'Meccan ships' are seen at Calicut.",
+   "spices": [],
+   "pages": [
+    "p.197",
+    "p.198",
+    "p.202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu / Madwara (Diu Head)",
+   "historical_names": [
+    "Diu",
+    "Madwara"
+   ],
+   "modern_location": "Diu and Diu Head, Gujarat, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "Ibn Majid says the landfalls of Gujarat, Diu and Madwara (Diu Head) 'are used considerably by all travellers'. Also the point of departure for the closed-season harbours down the coast.",
+   "spices": [],
+   "pages": [
+    "p.197",
+    "p.198",
+    "p.199"
+   ],
+   "quote": {
+    "text": "these landfalls of Gujerat, Diu and Madwara are used considerably by all travellers.",
+    "page": "p.198"
+   }
+  },
+  {
+   "key": "girnar",
+   "name": "Jabal Jalnar (Girnar)",
+   "historical_names": [
+    "Jabal Jalnar",
+    "Jabal Jalnar (Girnar)"
+   ],
+   "modern_location": "Girnar, Junagadh, Gujarat, India",
+   "type": "region",
+   "lat": 21.52,
+   "lon": 70.53,
+   "coord_confidence": "exact",
+   "role": "The single mountain by which all Gujarat landfalls can be made (Tibbetts p.450-1).",
+   "spices": [],
+   "pages": [
+    "p.197"
+   ],
+   "quote": {
+    "text": "The landfalls of Gujerat can all be made by using one guide, the mountain of Jalnar.",
+    "page": "p.197"
+   }
+  },
+  {
+   "key": "chorwad",
+   "name": "Shirawan (Chorwad)",
+   "historical_names": [
+    "Shirawan",
+    "Shurawan",
+    "Shirawan (Chorwad)"
+   ],
+   "modern_location": "Chorwad, Saurashtra coast, Gujarat, India",
+   "type": "production_region",
+   "lat": 21.02,
+   "lon": 70.25,
+   "coord_confidence": "approximate",
+   "role": "'The land of the betel nut'; located by the bearing of Girnar (Tibbetts p.450).",
+   "spices": [],
+   "pages": [
+    "p.197"
+   ],
+   "quote": {
+    "text": "If you see its peak as one piece to the NE of you then you are in Shirawan, the land of the betel nut",
+    "page": "p.197"
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Gulf of Cambay (Zahar Kanbaya)",
+   "historical_names": [
+    "Zahar Kanbaya",
+    "Khor Kanbaya"
+   ],
+   "modern_location": "Gulf of Khambhat, Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "Floating weed is found from Ra's al-Fal 'as far as Zahar Kanbaya'. Ibn Majid skips its signs 'because they do not occur annually'. Representative point for Gujarati shipping.",
+   "spices": [],
+   "pages": [
+    "p.196",
+    "p.198",
+    "p.201-202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "shabra",
+   "name": "al-Shabra",
+   "historical_names": [
+    "Shabra"
+   ],
+   "modern_location": "Sultanpur shoal (tentative), Gulf of Khambhat, Gujarat",
+   "type": "strait",
+   "lat": 21.45,
+   "lon": 72.35,
+   "coord_confidence": "approximate",
+   "role": "An uncovered bank in the Gulf of Cambay (Tibbetts p.451), the destination of 'those who travel to Shabra'.",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dumas",
+   "name": "Dunbas (Dumas)",
+   "historical_names": [
+    "Dunbas"
+   ],
+   "modern_location": "Dumas, near the Tapti river mouth (Gulf of Surat), Gujarat",
+   "type": "port",
+   "lat": 21.08,
+   "lon": 72.71,
+   "coord_confidence": "exact",
+   "role": "Coconut plantations run continuously from Nawsari to Dunbas (Tibbetts p.452).",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dahanu",
+   "name": "Dahni (Dahanu)",
+   "historical_names": [
+    "Dahni"
+   ],
+   "modern_location": "Dahanu, Maharashtra, India",
+   "type": "port",
+   "lat": 19.97,
+   "lon": 72.73,
+   "coord_confidence": "exact",
+   "role": "Its 'lighthouse' is the sign for those leaving Jabal Din behind and aiming for Malabar.",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "agashi",
+   "name": "Hajasi (Agashi bay)",
+   "historical_names": [
+    "Hajasi",
+    "Hajasi (Agashi bay)"
+   ],
+   "modern_location": "Agashi bay, north of Dharavi island, Maharashtra",
+   "type": "port",
+   "lat": 19.47,
+   "lon": 72.76,
+   "coord_confidence": "approximate",
+   "role": "Bay with a wooded islet at its entrance (Tibbetts p.452-3).",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dahrawi",
+   "name": "Dahrawi (Dharavi island)",
+   "historical_names": [
+    "Dahrawi"
+   ],
+   "modern_location": "Dharavi island, seaward of Salsette, north of Mumbai",
+   "type": "island",
+   "lat": 19.23,
+   "lon": 72.8,
+   "coord_confidence": "approximate",
+   "role": "Landmark north of Bombay (Tibbetts p.453).",
+   "spices": [],
+   "pages": [
+    "p.198"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mahim",
+   "name": "Maha'im (Mahim)",
+   "historical_names": [
+    "Maha'im",
+    "Maha'im (Mahim)"
+   ],
+   "modern_location": "Mahim, Mumbai, India",
+   "type": "port",
+   "lat": 19.04,
+   "lon": 72.84,
+   "coord_confidence": "exact",
+   "role": "Gulf and harbour recognised by its coconuts and the Nal Qaisir tower (Worli point); latitude confirmed at 9 isba'. Tibbetts thinks it was the port for Tana. Manbayah (Bombay) lies to the south.",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "There the latitude is confirmed at 9° P.S.",
+    "page": "p.199"
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Chaul (Shaiyul)",
+   "historical_names": [
+    "Shaiyul",
+    "Khor Shaiyul"
+   ],
+   "modern_location": "Chaul, Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "Estuary south of Qandil (Khandari Island) (Tibbetts p.454).",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "danda_rajpuri",
+   "name": "Danda",
+   "historical_names": [
+    "Danda"
+   ],
+   "modern_location": "Janjira river mouth / Rajapuri, Maharashtra",
+   "type": "port",
+   "lat": 18.3,
+   "lon": 72.96,
+   "coord_confidence": "approximate",
+   "role": "Gulf 'where the closing of the sea begins'; a good harbour in the closed season (Tibbetts p.454).",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gogha",
+   "name": "Jajah (Gogha)",
+   "historical_names": [
+    "Jajah",
+    "Jijah",
+    "Jajah (Gogha)"
+   ],
+   "modern_location": "Gogha, Gulf of Khambhat, Gujarat",
+   "type": "port",
+   "lat": 21.68,
+   "lon": 72.28,
+   "coord_confidence": "exact",
+   "role": "Entrance of the Gulf of Cambay, passed when sailing from Diu toward Danda (Tibbetts p.451).",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bankot",
+   "name": "Mahar (Bankot river)",
+   "historical_names": [
+    "Mahar",
+    "Mahari",
+    "Mahar (Bankot river)"
+   ],
+   "modern_location": "Bankot river mouth, Maharashtra",
+   "type": "port",
+   "lat": 17.98,
+   "lon": 73.05,
+   "coord_confidence": "approximate",
+   "role": "Coastal mark north of Dabul (Tibbetts p.454).",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dabhol",
+   "name": "Dabul (Dabhol)",
+   "historical_names": [
+    "Dabul",
+    "Dabil",
+    "Dabul (Dabhol)"
+   ],
+   "modern_location": "Dabhol, Maharashtra, India",
+   "type": "port",
+   "lat": 17.59,
+   "lon": 73.17,
+   "coord_confidence": "exact",
+   "role": "One of the most famous west-coast harbours, recognised by the hills Harramarwaza to the north and Hanzawali (Anjanvel) to the south; a closed-season harbour.",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_burya",
+   "name": "Cape Burya (Boria Headland)",
+   "historical_names": [
+    "Burya",
+    "Ard Burya",
+    "Cape Burya (Boria Headland)"
+   ],
+   "modern_location": "Boria headland south of Dabhol, Maharashtra",
+   "type": "cape",
+   "lat": 17.4,
+   "lon": 73.19,
+   "coord_confidence": "approximate",
+   "role": "Headland about 1 zam off the Dabul estuary (Tibbetts p.454).",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sajwan",
+   "name": "Sajwan",
+   "historical_names": [
+    "Sajwan"
+   ],
+   "modern_location": "Vijayadurg or Deogad, Maharashtra (tentative)",
+   "type": "port",
+   "lat": 16.56,
+   "lon": 73.33,
+   "coord_confidence": "approximate",
+   "role": "Bay with a cape to port on entering and plantations to starboard; beyond it the coast is 'all mountains'. A closed-season harbour (Tibbetts p.455).",
+   "spices": [],
+   "pages": [
+    "p.199",
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malvan",
+   "name": "Sanjaisar and Dandabasi (Malvan)",
+   "historical_names": [
+    "Sanjaisar",
+    "Dandabasi"
+   ],
+   "modern_location": "Sindhudurg/Malvan bay and Vingorla rocks area, Maharashtra (tentative)",
+   "type": "island",
+   "lat": 16.04,
+   "lon": 73.46,
+   "coord_confidence": "approximate",
+   "role": "Island groups at the southern limit of the mountains beyond Sajwan (Tibbetts p.455).",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa (Juwah Sindabir)",
+   "historical_names": [
+    "Sindabir",
+    "Juwah Sindabir",
+    "Sindabur"
+   ],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Most important place on the Tuluva coast; 'its estuary which you can enter in the closed season' (Tibbetts p.455).",
+   "spices": [],
+   "pages": [
+    "p.199",
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sadashivgad",
+   "name": "Suwaisira",
+   "historical_names": [
+    "Suwaisira",
+    "Siyura"
+   ],
+   "modern_location": "Sadashivgad (Karwar), Karnataka (tentative)",
+   "type": "port",
+   "lat": 14.86,
+   "lon": 74.12,
+   "coord_confidence": "approximate",
+   "role": "Well-known place after Sindabur (Tibbetts p.455).",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "anjediva",
+   "name": "Azadiyu (Anjediva)",
+   "historical_names": [
+    "Azadiyu",
+    "Azadiyi"
+   ],
+   "modern_location": "Anjediva Island, off Karwar, India",
+   "type": "island",
+   "lat": 14.76,
+   "lon": 74.11,
+   "coord_confidence": "exact",
+   "role": "Small island important for bearings; a closed-season harbour (Tibbetts p.456).",
+   "spices": [],
+   "pages": [
+    "p.199",
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "honavar",
+   "name": "Hunnawar (Honavar)",
+   "historical_names": [
+    "Hunnawar"
+   ],
+   "modern_location": "Honnavar, Karnataka, India",
+   "type": "port",
+   "lat": 14.28,
+   "lon": 74.44,
+   "coord_confidence": "exact",
+   "role": "Gulf with Khairazan island off it and the Qarahil al-Salan mountain above it.",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "matrail",
+   "name": "Matra'il al-Bahriya (Netrani)",
+   "historical_names": [
+    "Matra'il"
+   ],
+   "modern_location": "Netrani (Pigeon Island), off Bhatkal, Karnataka",
+   "type": "island",
+   "lat": 14.02,
+   "lon": 74.33,
+   "coord_confidence": "approximate",
+   "role": "Islands 'over the Gulf of Badqala', the starting mark for the 10-12 zam run to Mount Eli (Tibbetts p.456).",
+   "spices": [],
+   "pages": [
+    "p.200",
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bhatkal",
+   "name": "Badqala (Bhatkal)",
+   "historical_names": [
+    "Badqala"
+   ],
+   "modern_location": "Bhatkal, Karnataka, India",
+   "type": "port",
+   "lat": 13.99,
+   "lon": 74.55,
+   "coord_confidence": "exact",
+   "role": "Important port; from here to Qanbalah the coast is free of danger in 15 fathoms.",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "baindur",
+   "name": "Bahindir (Baindur)",
+   "historical_names": [
+    "Bahindir",
+    "Bahindir (Baindur)"
+   ],
+   "modern_location": "Baindur, Karnataka",
+   "type": "port",
+   "lat": 13.87,
+   "lon": 74.62,
+   "coord_confidence": "exact",
+   "role": "Coast below the 'dome' landmark, at 5 and a fraction isba' P.S. (Tibbetts p.456).",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barcelore",
+   "name": "Basarir (Barcelore)",
+   "historical_names": [
+    "Basarir",
+    "Basarur",
+    "Abu Sarur",
+    "Basarir (Barcelore)"
+   ],
+   "modern_location": "Basrur (Barcelore), near Kundapur, Karnataka",
+   "type": "port",
+   "lat": 13.63,
+   "lon": 74.74,
+   "coord_confidence": "exact",
+   "role": "Port at the northern end of the Qartal mountain (Tibbetts p.456).",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barkur",
+   "name": "Faknir (Barkur / Bacanor)",
+   "historical_names": [
+    "Faknir",
+    "Faknur",
+    "Faknir (Barkur / Bacanor)"
+   ],
+   "modern_location": "Barkur (Bacanor), Karnataka",
+   "type": "port",
+   "lat": 13.47,
+   "lon": 74.75,
+   "coord_confidence": "exact",
+   "role": "Recognised by the hump of Qartal and small red hills near the coast (Tibbetts p.456).",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mangalore",
+   "name": "Manjalir (Mangalore)",
+   "historical_names": [
+    "Khor Manjalir",
+    "Manjalir"
+   ],
+   "modern_location": "Mangaluru, Karnataka, India",
+   "type": "port",
+   "lat": 12.87,
+   "lon": 74.84,
+   "coord_confidence": "exact",
+   "role": "Tibbetts calls it 'the port par excellence of Malabar' (p.456).",
+   "spices": [],
+   "pages": [
+    "p.200"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "qanbalah",
+   "name": "Qanbalah (Hili Dari')",
+   "historical_names": [
+    "Qanbalah",
+    "Hili Dari'"
+   ],
+   "modern_location": "Kumbla, Kerala",
+   "type": "cape",
+   "lat": 12.59,
+   "lon": 74.95,
+   "coord_confidence": "approximate",
+   "role": "Steep mountain after Mangalore, 3-4 zam before Hili Ra's (Tibbetts p.456).",
+   "spices": [],
+   "pages": [
+    "p.200",
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mount_delly",
+   "name": "Hili Ra's (Mount Eli / Mount Delly)",
+   "historical_names": [
+    "Hili",
+    "Hili Ra's",
+    "Hili Ra's (Mount Eli / Mount Delly)"
+   ],
+   "modern_location": "Ezhimala (Mount Delly), Kerala",
+   "type": "cape",
+   "lat": 12.03,
+   "lon": 75.21,
+   "coord_confidence": "exact",
+   "role": "'A most important cape and landmark on the Malabar coast' (Tibbetts p.457), 10-12 zam from Matra'il.",
+   "spices": [],
+   "pages": [
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "baliapatam",
+   "name": "Khor Balapatan",
+   "historical_names": [
+    "Balapatan"
+   ],
+   "modern_location": "Valapattanam river, north of Kannur, Kerala",
+   "type": "port",
+   "lat": 11.93,
+   "lon": 75.32,
+   "coord_confidence": "exact",
+   "role": "Estuary between Hili and Cannanore (Tibbetts p.457).",
+   "spices": [],
+   "pages": [
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cannanore",
+   "name": "Kananur (Cannanore)",
+   "historical_names": [
+    "Kananur"
+   ],
+   "modern_location": "Kannur, Kerala",
+   "type": "port",
+   "lat": 11.87,
+   "lon": 75.37,
+   "coord_confidence": "exact",
+   "role": "Bay and cape beyond the five dangerous capes south of Hili.",
+   "spices": [],
+   "pages": [
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dharmapatam",
+   "name": "Darmapatan",
+   "historical_names": [
+    "Darmapatan"
+   ],
+   "modern_location": "Dharmadam, Kerala",
+   "type": "port",
+   "lat": 11.78,
+   "lon": 75.47,
+   "coord_confidence": "exact",
+   "role": "Estuary south of Cannanore (Tibbetts p.457).",
+   "spices": [],
+   "pages": [
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mahe",
+   "name": "Mili 'Alwa (Mahé?)",
+   "historical_names": [
+    "Mili 'Alwa"
+   ],
+   "modern_location": "Mahé (or Tellicherry), Kerala/Puducherry (tentative)",
+   "type": "port",
+   "lat": 11.7,
+   "lon": 75.53,
+   "coord_confidence": "approximate",
+   "role": "Coastal place between Darmapatan and Badfattan (Tibbetts p.457).",
+   "spices": [],
+   "pages": [
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "badagara",
+   "name": "Badfattan",
+   "historical_names": [
+    "Badfattan"
+   ],
+   "modern_location": "Vadakara (Badagara), Kerala (tentative)",
+   "type": "port",
+   "lat": 11.6,
+   "lon": 75.59,
+   "coord_confidence": "approximate",
+   "role": "One of Ibn Battuta's ports; its 'dome' landmark appears NE when making landfall from the sea (Tibbetts p.457).",
+   "spices": [],
+   "pages": [
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pandarani",
+   "name": "Fandarina",
+   "historical_names": [
+    "Fandarina"
+   ],
+   "modern_location": "Pantalayini (Panderani), near Koyilandy, Kerala",
+   "type": "port",
+   "lat": 11.45,
+   "lon": 75.69,
+   "coord_confidence": "exact",
+   "role": "Port north of Calicut (Tibbetts p.457).",
+   "spices": [],
+   "pages": [
+    "p.201"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Kalikit (Calicut)",
+   "historical_names": [
+    "Kalikit"
+   ],
+   "modern_location": "Kozhikode, Kerala",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Ibn Majid gives detailed directions for entering at night by the steep wooded hill. Gujarati ships lie in one harbour and 'the Meccan ships in the large harbour'. Ships from Hormuz anchor in 4-5 fathoms.",
+   "spices": [],
+   "pages": [
+    "p.201-202"
+   ],
+   "quote": {
+    "text": "Sometimes you will see ships in the Gujerati harbour and you can see the Meccan ships in the large harbour especially in the moonlight",
+    "page": "p.201-202"
+   }
+  },
+  {
+   "key": "ponnani",
+   "name": "Fannani (Ponnani)",
+   "historical_names": [
+    "Fannani"
+   ],
+   "modern_location": "Ponnani, Kerala",
+   "type": "port",
+   "lat": 10.77,
+   "lon": 75.92,
+   "coord_confidence": "exact",
+   "role": "Where the coconut plantations south of Calicut end (Tibbetts p.458).",
+   "spices": [],
+   "pages": [
+    "p.202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cochin",
+   "name": "Koshi (Cochin)",
+   "historical_names": [
+    "Koshi"
+   ],
+   "modern_location": "Kochi, Kerala",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "North end of the Kabkuri people's range.",
+   "spices": [],
+   "pages": [
+    "p.202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alleppey",
+   "name": "Gulf of Kabkuri (Alleppey coast)",
+   "historical_names": [
+    "al-Kabkiri",
+    "Kab Kuri",
+    "Gulf of Kabkuri (Alleppey coast)"
+   ],
+   "modern_location": "Coast near Alappuzha (Alleppey), Kerala",
+   "type": "region",
+   "lat": 9.49,
+   "lon": 76.33,
+   "coord_confidence": "approximate",
+   "role": "Home of the Kabkiri, about 1,000 men in canoes 'of both land and sea' under their own rulers, of whom pilots must beware. Tibbetts (p.458) places them near Alleppey.",
+   "spices": [],
+   "pages": [
+    "p.202"
+   ],
+   "quote": {
+    "text": "They are a people ruled by their own rulers and number about a 1000 men and are a people of both land and sea with small boats (canoes)",
+    "page": "p.202"
+   }
+  },
+  {
+   "key": "quilon",
+   "name": "Kulam (Quilon)",
+   "historical_names": [
+    "Kulam",
+    "Kilam"
+   ],
+   "modern_location": "Kollam, Kerala",
+   "type": "port",
+   "lat": 8.89,
+   "lon": 76.59,
+   "coord_confidence": "exact",
+   "role": "After Quilon the coast turns SSE/SE toward Comorin.",
+   "spices": [],
+   "pages": [
+    "p.202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Kumhara (Cape Comorin)",
+   "historical_names": [
+    "Kumhara"
+   ],
+   "modern_location": "Kanyakumari, Tamil Nadu",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "End of the coastal route; at night in the easterly monsoon 'take the route to the limits of Kumhara'.",
+   "spices": [],
+   "pages": [
+    "p.202"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Mulaibar (Malabar)",
+   "historical_names": [
+    "Mulaibar",
+    "Munaibar"
+   ],
+   "modern_location": "Malabar Coast, Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Starting region of the crossing to Somalia along which sea snakes are a sure sign.",
+   "spices": [],
+   "pages": [
+    "p.196"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "somali_coast",
+   "name": "Somali coast",
+   "historical_names": [
+    "Somalia"
+   ],
+   "modern_location": "East coast of Somalia (around Ras Hafun)",
+   "type": "region",
+   "lat": 10.0,
+   "lon": 51.0,
+   "coord_confidence": "region",
+   "role": "Its landfalls are needed 'for reaching the house of God (Mecca)'. Signs (birds, fish, weed) are seen within 4 zam of it.",
+   "spices": [],
+   "pages": [
+    "p.196",
+    "p.197"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [
+    "Ra's Jardafun"
+   ],
+   "modern_location": "Ras Asir, Somalia",
+   "type": "cape",
+   "lat": 11.82,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Chokepoint between the Somali coast and the Gulf of Aden (geography).",
+   "spices": [],
+   "pages": [
+    "p.197"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Soqotra",
+   "historical_names": [
+    "Soqotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "region",
+   "role": "Weed is found on its north coast. The Umm al-Sanani bird is usually seen to the south of it; between Soqotra and the mainland neither it nor the Munji is reliably seen.",
+   "spices": [],
+   "pages": [
+    "p.196",
+    "p.197"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_fal",
+   "name": "Ra's al-Fal",
+   "historical_names": [
+    "Ra's al-Fal"
+   ],
+   "modern_location": "Northern Laccadives (Cherbaniani reef), India",
+   "type": "cape",
+   "lat": 12.3,
+   "lon": 71.87,
+   "coord_confidence": "approximate",
+   "role": "Weed is found from Ra's al-Fal to the Gulf of Cambay over an undersea bank. A reef believed to run from Madagascar to between al-Fal and Soqotra yields amber (ambergris).",
+   "spices": [],
+   "pages": [
+    "p.196",
+    "p.197"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch09_hormuz_makran_gujarat",
+   "name": "Hormuz and the Makran coast to the Gujarat landfalls (Hadiya poem)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "makran_coast",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "makran_coast",
+     "mode": "sea_coastal",
+     "note": "along the Persian/Makran coast"
+    },
+    {
+     "from": "makran_coast",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": "landfall on Gujarat (Diu, Madwara) guided by Mt Girnar (Jalnar)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Not dated in this Fa'ida.",
+   "duration": "",
+   "method": "Landfalls by landmarks: Girnar seen as one peak to the NE puts you off Chorwad (Shirawan); as two peaks further east, Chorwad is to the west.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid says his Hadiya poem gathers the signs for those who travel to the Gujarat landfalls from Hormuz and Makran (among other origins). He adds that all Gujarat landfalls can be made from the single landmark of Girnar.",
+   "evidence": "explicit",
+   "pages": [
+    "p.197-198"
+   ],
+   "quotes": [
+    {
+     "text": "collecting in it all for those who would travel by this road from al-Atwah and Hormuz and Mekran, Yemen and Mecca, [f. 60r] and by the roads of Konkan, all useful things and signs",
+     "page": "p.198"
+    },
+    {
+     "text": "The landfalls of Gujerat can all be made by using one guide, the mountain of Jalnar.",
+     "page": "p.197"
+    }
+   ]
+  },
+  {
+   "key": "ch09_atwah_gujarat",
+   "name": "Ra's al-Hadd (al-Atwah coast) to the Gujarat landfalls (Hadiya poem)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing to Gujarat, Diu and Madwara"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Not dated in this Fa'ida.",
+   "duration": "",
+   "method": "Landmark landfalls (Girnar, Diu Head); see the Hadiya poem.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "One of the routes covered by the Hadiya poem: from the al-Atwah coast of Oman (Ra's al-Hadd to Masira) across to the Gujarat landfalls, which Ibn Majid says 'are used considerably by all travellers'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.198"
+   ],
+   "quotes": [
+    {
+     "text": "collecting in it all for those who would travel by this road from al-Atwah and Hormuz and Mekran, Yemen and Mecca",
+     "page": "p.198"
+    },
+    {
+     "text": "these landfalls of Gujerat, Diu and Madwara are used considerably by all travellers.",
+     "page": "p.198"
+    }
+   ]
+  },
+  {
+   "key": "ch09_red_sea_gujarat",
+   "name": "Mecca (Jidda) and Yemen to the Gujarat landfalls (Hadiya poem)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mecca",
+    "jeddah",
+    "bab_el_mandeb",
+    "aden",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "mecca",
+     "to": "jeddah",
+     "mode": "land",
+     "note": "Mecca's port"
+    },
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing to Gujarat"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Not dated in this Fa'ida.",
+   "duration": "",
+   "method": "Landmark landfalls (Girnar, Diu Head).",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "The Hadiya poem also covers routes from Yemen and from Mecca to the Gujarat landfalls. The Red Sea and Gulf of Aden legs follow from the geography.",
+   "evidence": "explicit",
+   "pages": [
+    "p.198"
+   ],
+   "quotes": [
+    {
+     "text": "collecting in it all for those who would travel by this road from al-Atwah and Hormuz and Mekran, Yemen and Mecca",
+     "page": "p.198"
+    }
+   ]
+  },
+  {
+   "key": "ch09_cambay_to_konkan",
+   "name": "Gulf of Cambay south along the Gujarat–Konkan coast to Bombay (Mahim), Chaul and Danda",
+   "route_kind": "navigation",
+   "waypoints": [
+    "shabra",
+    "dumas",
+    "dahanu",
+    "agashi",
+    "dahrawi",
+    "mahim",
+    "chaul",
+    "danda_rajpuri"
+   ],
+   "legs": [
+    {
+     "from": "shabra",
+     "to": "dumas",
+     "mode": "sea_coastal",
+     "note": "landmarks Jabal Din and Farinth (Parnera hill); coconut plantations from Nawsari to Dunbas"
+    },
+    {
+     "from": "dumas",
+     "to": "dahanu",
+     "mode": "sea_coastal",
+     "note": "losing sight of Jabal Din, the 'lighthouse' of Dahni is the sign for those bound for Malabar"
+    },
+    {
+     "from": "dahanu",
+     "to": "agashi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "agashi",
+     "to": "dahrawi",
+     "mode": "sea_coastal",
+     "note": "high mountains of Bhiwandi and al-Qil inland"
+    },
+    {
+     "from": "dahrawi",
+     "to": "mahim",
+     "mode": "sea_coastal",
+     "note": "past Khor al-Milh (Manori creek) and Khor Fali (Malad creek)"
+    },
+    {
+     "from": "mahim",
+     "to": "chaul",
+     "mode": "sea_coastal",
+     "note": "past Manbayah (Bombay), Shahbar, Anfalis hill and Qandil (Khandari I.)"
+    },
+    {
+     "from": "chaul",
+     "to": "danda_rajpuri",
+     "mode": "sea_coastal",
+     "note": "Danda is where 'the closing of the sea begins'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Not dated; Danda marks the start of the closed (monsoon) season harbours.",
+   "duration": "",
+   "method": "Coastal pilotage by landmarks (hills, plantations, a tower on Worli point); Pole Star latitude at Mahim 9 isba', Suhail and al-Sulbar 4 and a fraction by local measurement.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid's sailing directions for the Gujarat and northern Konkan coast, for ships coming from the Gulf of Cambay and bound south for Malabar. Landmarks include the Dahanu 'lighthouse', the islands and creeks round Bombay, the Mahim harbour mark at Worli and the estuaries of Chaul and Danda.",
+   "evidence": "explicit",
+   "pages": [
+    "p.198-199"
+   ],
+   "quotes": [
+    {
+     "text": "An indication for those who travel to Shabra, is Jabal Din and also Farinth and the plantations are continuous from Nawsari to Dunbas which is near the Gulf of Surat.",
+     "page": "p.198"
+    },
+    {
+     "text": "When you lose sight of Din and you are aiming for Munaibar, the sign is the lighthouse of Dahni.",
+     "page": "p.198"
+    },
+    {
+     "text": "There the latitude is confirmed at 9° P.S.",
+     "page": "p.199"
+    }
+   ]
+  },
+  {
+   "key": "ch09_closed_season_harbours",
+   "name": "Diu to Anjediva: the harbours of the closed season",
+   "route_kind": "navigation",
+   "waypoints": [
+    "diu",
+    "gogha",
+    "danda_rajpuri",
+    "dabhol",
+    "sajwan",
+    "goa",
+    "anjediva"
+   ],
+   "legs": [
+    {
+     "from": "diu",
+     "to": "gogha",
+     "mode": "sea_coastal",
+     "note": "stern to the entrance of the Gulf of Cambay"
+    },
+    {
+     "from": "gogha",
+     "to": "danda_rajpuri",
+     "mode": "sea_open",
+     "note": "'taka' (cross) over to Danda"
+    },
+    {
+     "from": "danda_rajpuri",
+     "to": "dabhol",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "dabhol",
+     "to": "sajwan",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sajwan",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": "Gulf of Juwah Sindabir"
+    },
+    {
+     "from": "goa",
+     "to": "anjediva",
+     "mode": "sea_coastal",
+     "note": "beyond is the Fandarina reef where waves break in the Bishkal rains"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Closed season = the height of the SW monsoon when the Indian west-coast ports were shut (Tibbetts p.363-365); it ended with the Bishkal/Elephanta rains at the end of September or early October (Tibbetts p.368).",
+   "duration": "",
+   "method": "Coastal pilotage; a list of harbours usable as shelter during the closed season, with a warning against the 6-fathom shoal of Fandarina.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid lists the west-coast harbours that can be used in the closed monsoon season. From Diu the route crosses the mouth of the Gulf of Cambay to Danda, then runs past Dabhol, Sajwan, Goa and Anjediva. He warns against sheltering at the Fandarina reef.",
+   "evidence": "explicit",
+   "pages": [
+    "p.199"
+   ],
+   "quotes": [
+    {
+     "text": "When you have passed the harbour of Diu and set your stern to the entrance of the gulf, i.e. Jajah and when you have passed that, [f. 60v] then “taka” over Danda.",
+     "page": "p.199"
+    },
+    {
+     "text": "These are the harbours in the closed season.",
+     "page": "p.199"
+    }
+   ]
+  },
+  {
+   "key": "ch09_konkan_tuluva_coast",
+   "name": "Danda to Bhatkal along the Konkan and Tuluva coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "danda_rajpuri",
+    "bankot",
+    "dabhol",
+    "ras_burya",
+    "sajwan",
+    "malvan",
+    "goa",
+    "sadashivgad",
+    "anjediva",
+    "honavar",
+    "bhatkal"
+   ],
+   "legs": [
+    {
+     "from": "danda_rajpuri",
+     "to": "bankot",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bankot",
+     "to": "dabhol",
+     "mode": "sea_coastal",
+     "note": "past Anzalna (Anjurli); Dabul recognised by Harramarwaza hill N and Hanzawali (Anjanvel) S"
+    },
+    {
+     "from": "dabhol",
+     "to": "ras_burya",
+     "mode": "sea_coastal",
+     "note": "Cape Burya about 1 zam off the estuary"
+    },
+    {
+     "from": "ras_burya",
+     "to": "sajwan",
+     "mode": "sea_coastal",
+     "note": "many mountains, row on row"
+    },
+    {
+     "from": "sajwan",
+     "to": "malvan",
+     "mode": "sea_coastal",
+     "note": "islands of Sanjaisar and Dandabasi"
+    },
+    {
+     "from": "malvan",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": "Sindabir estuary can be entered in the closed season"
+    },
+    {
+     "from": "goa",
+     "to": "sadashivgad",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sadashivgad",
+     "to": "anjediva",
+     "mode": "sea_coastal",
+     "note": "Qarahil al-Salan visible from sea at 6 to 5 and a fraction isba'"
+    },
+    {
+     "from": "anjediva",
+     "to": "honavar",
+     "mode": "sea_coastal",
+     "note": "Khairazan island off the Gulf of Hunnawar"
+    },
+    {
+     "from": "honavar",
+     "to": "bhatkal",
+     "mode": "sea_coastal",
+     "note": "Matra'il islands over Bhatkal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Goa (Sindabir) can be entered in the closed season. Closed season = the height of the SW monsoon when the Indian west-coast ports were shut (Tibbetts p.363-365); it ended with the Bishkal/Elephanta rains at the end of September or early October (Tibbetts p.368).",
+   "duration": "",
+   "method": "Coastal pilotage by mountains, bays and estuaries; Qarahil al-Salan visible at Pole Star 6 to 5 and a fraction isba'.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A continuous coastal pilot from Danda south past Dabhol, Boria headland, Sajwan, the Malvan islands, Goa (Sindabur), Sadashivgad, Anjediva and Honavar to Bhatkal. Each harbour is identified by its hills and capes.",
+   "evidence": "explicit",
+   "pages": [
+    "p.199-200"
+   ],
+   "quotes": [
+    {
+     "text": "Whenever [you have passed] Danda and Mahar and Anzalna, you come to the Gulf of Dabil",
+     "page": "p.199"
+    },
+    {
+     "text": "When you travel further, you come to Sindabir and its estuary which you can enter in the closed season.",
+     "page": "p.200"
+    }
+   ]
+  },
+  {
+   "key": "ch09_bhatkal_mount_eli",
+   "name": "Bhatkal (Matra'il) to Mount Eli (Hili): 10-12 zam",
+   "route_kind": "navigation",
+   "waypoints": [
+    "matrail",
+    "bhatkal",
+    "baindur",
+    "barcelore",
+    "barkur",
+    "mangalore",
+    "qanbalah",
+    "mount_delly"
+   ],
+   "legs": [
+    {
+     "from": "matrail",
+     "to": "bhatkal",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bhatkal",
+     "to": "baindur",
+     "mode": "sea_coastal",
+     "note": "free of dangers to Qanbalah: keep in 15 fathoms"
+    },
+    {
+     "from": "baindur",
+     "to": "barcelore",
+     "mode": "sea_coastal",
+     "note": "the 'dome' over Bahindir"
+    },
+    {
+     "from": "barcelore",
+     "to": "barkur",
+     "mode": "sea_coastal",
+     "note": "mountain of Qartal, small red hills near the coast"
+    },
+    {
+     "from": "barkur",
+     "to": "mangalore",
+     "mode": "sea_coastal",
+     "note": "no peaks or low areas to the borders of Hili"
+    },
+    {
+     "from": "mangalore",
+     "to": "qanbalah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qanbalah",
+     "to": "mount_delly",
+     "mode": "sea_coastal",
+     "note": "3-4 zam with a good wind once Qanbalah is on the port bow"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Matra'il to the mountain: nearly 12 zam in a changing wind, 10 zam in a good wind; Qanbalah to Hili Ra's 3-4 zam",
+   "method": "Depth 15 fathoms from Bhatkal; Bahindir at 5 and a fraction isba' P.S.; landmarks Qartal and Qanbalah.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "From the Matra'il islands off Bhatkal, Ibn Majid runs the coast past Baindur, Barcelore, Barkur and Mangalore to Kumbla (Qanbalah, also called Hili Dari') and Mount Eli (Hili Ra's), with distances in zam that depend on the wind.",
+   "evidence": "explicit",
+   "pages": [
+    "p.200-201"
+   ],
+   "quotes": [
+    {
+     "text": "After this comes Badqala itself and from there to the borders of Qanbalah it is free from dangerous spots, so take 15 fathoms",
+     "page": "p.200"
+    },
+    {
+     "text": "From Matra’il which is over the Gulf of Badqala to this mountain is nearly 12 zam in a changing wind or 10 zam [in a good wind].",
+     "page": "p.201"
+    }
+   ]
+  },
+  {
+   "key": "ch09_mount_eli_calicut",
+   "name": "Mount Eli (Hili) via Cannanore to Calicut",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mount_delly",
+    "baliapatam",
+    "cannanore",
+    "dharmapatam",
+    "mahe",
+    "badagara",
+    "pandarani",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "mount_delly",
+     "to": "baliapatam",
+     "mode": "sea_coastal",
+     "note": "five dangerous capes with plantations; Mahrawi"
+    },
+    {
+     "from": "baliapatam",
+     "to": "cannanore",
+     "mode": "sea_coastal",
+     "note": "Cape Kananur beyond the bay"
+    },
+    {
+     "from": "cannanore",
+     "to": "dharmapatam",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "dharmapatam",
+     "to": "mahe",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mahe",
+     "to": "badagara",
+     "mode": "sea_coastal",
+     "note": "dome of Badfattan NE when making landfall; Kakadiyih island offshore"
+    },
+    {
+     "from": "badagara",
+     "to": "pandarani",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pandarani",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": "via Qab Qat and Fairaghaib (unidentified for certain)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal pilotage; at Calicut enter by night using the steep wooded hill, anchoring until morning if in a large ship.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "The Malabar pepper coast proper: from Mount Eli past Baliapatam and Cannanore, then Dharmadam, Mahé, Badagara and Pandarani to Calicut. Ibn Majid gives a night-entry mark for Calicut.",
+   "evidence": "explicit",
+   "pages": [
+    "p.201"
+   ],
+   "quotes": [
+    {
+     "text": "When you depart from Hili Ra’s you aim for the Bay of Kananūr and between this and Hili are five prominent capes surrounded by dangers",
+     "page": "p.201"
+    },
+    {
+     "text": "Whenever you follow the coast from Kananūr you come to Darmapatan, then Mili ‘Alwa, then Badfattan, then Fandarina, then Qab Qat, then Fairaghaib and then Kalikit.",
+     "page": "p.201"
+    }
+   ]
+  },
+  {
+   "key": "ch09_hormuz_calicut",
+   "name": "Hormuz to Calicut: approach and anchorage",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing; on arrival take 5 (or 4) fathoms until the hill bears NNE, then close to 4 and a fraction fathoms"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab and Persian Gulf shipping (Hormuz)"
+   ],
+   "vessels": [],
+   "seasonality": "For ships coming 'not upon the Dimani wind', which Ibn Majid here defines as 'from the New Year for 100 days' (the Nairuz year began in mid-November in his time, Tibbetts p.149 n.104). In a strong north wind, weigh anchor and stand out to sea at night.",
+   "duration": "",
+   "method": "Soundings 5-4 fathoms; hill bearing NNE, then N by E and N; anchor in 5 to 4 and a fraction fathoms with the hill NE or NE by N; in a strong north wind sail out with the jawsh to starboard.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid gives directions for ships arriving at Calicut from Hormuz and elsewhere outside the Dimani wind: depths, the bearing of the hill, anchorage, and what to do if a north wind threatens to drive the ship onto the rocks.",
+   "evidence": "explicit",
+   "pages": [
+    "p.201-202"
+   ],
+   "quotes": [
+    {
+     "text": "When you come from Hormuz and other places, not upon the Dimani wind (which is from the New Year for 100 days) take water of 5 fathoms (or 4) until the hill is NNE of you",
+     "page": "p.201"
+    }
+   ]
+  },
+  {
+   "key": "ch09_gujarat_calicut",
+   "name": "Gujarati shipping at Calicut",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": "down the west coast of India"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Gujarati merchants/shipping"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Gujarati ships lie in their own ('Gujerati') harbour at Calicut.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid mentions Gujarati ships in their own harbour at Calicut, which implies a regular Gujarat–Calicut trade. Gujarat is represented here by Cambay; the text names no Gujarati port of origin.",
+   "evidence": "implied",
+   "pages": [
+    "p.201-202"
+   ],
+   "quotes": [
+    {
+     "text": "Sometimes you will see ships in the Gujerati harbour and you can see the Meccan ships in the large harbour especially in the moonlight",
+     "page": "p.201-202"
+    }
+   ]
+  },
+  {
+   "key": "ch09_mecca_calicut",
+   "name": "'Meccan ships' from the Red Sea to Calicut",
+   "route_kind": "trade",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing to Malabar"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Meccan (Red Sea) shipping"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Meccan ships anchor in the large harbour of Calicut.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "The 'Meccan ships' Ibn Majid sees in Calicut's large harbour imply the Red Sea–Malabar trade between Jidda (Mecca's port) and Calicut. The text gives no intermediate stops.",
+   "evidence": "implied",
+   "pages": [
+    "p.202"
+   ],
+   "quotes": [
+    {
+     "text": "Sometimes you will see ships in the Gujerati harbour and you can see the Meccan ships in the large harbour especially in the moonlight",
+     "page": "p.201-202"
+    }
+   ]
+  },
+  {
+   "key": "ch09_calicut_comorin",
+   "name": "Calicut south to Quilon and Cape Comorin",
+   "route_kind": "navigation",
+   "waypoints": [
+    "calicut",
+    "ponnani",
+    "cochin",
+    "alleppey",
+    "quilon",
+    "cape_comorin"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "ponnani",
+     "mode": "sea_coastal",
+     "note": "plantations end near Fannani"
+    },
+    {
+     "from": "ponnani",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cochin",
+     "to": "alleppey",
+     "mode": "sea_coastal",
+     "note": "beware the canoe-borne Kabkiri between Cochin and Quilon"
+    },
+    {
+     "from": "alleppey",
+     "to": "quilon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "quilon",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "coast turns SSE, SE or SE by E; swerve from each cape in the easterly monsoon; at night keep out toward the limits of Kumhara"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Capes are a danger 'in the easterly monsoon' (NE monsoon).",
+   "duration": "",
+   "method": "Coastal pilotage; bearings SSE/SE/SE by E from Quilon to Comorin.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "South of Calicut the coconut plantations give way to bare trees at Ponnani. Pilots must watch for the Kabkiri canoe people between Cochin and Quilon. Beyond Quilon the coast turns south-east to Cape Comorin, and ships should stand off the capes in the easterly monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.202"
+   ],
+   "quotes": [
+    {
+     "text": "When you leave Kalikit, the plantations last until you are near Fannani, then they come to an end",
+     "page": "p.202"
+    },
+    {
+     "text": "Then the coast turns SSE or SE or sometimes SE by E; every cape comes out to you so that you must swerve from it immediately you see it in the easterly monsoon",
+     "page": "p.202"
+    }
+   ]
+  },
+  {
+   "key": "ch09_malabar_somalia",
+   "name": "Malabar to the Somali coast (sea-snake signs)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "somali_coast"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "somali_coast",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing; sea snakes between 10 and 5 isba' are a sure sign; birds, fish and weed within 4 zam of the Somali coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Landfall by sea-signs (isharat): sea snakes, large Luzzaq, al-Munji and Kuraik; the plumb-line is the best indicator.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid says the sea snake 'cannot be missed' on the crossing from Malabar to Somalia. He lists the birds, fish and weed that announce the Somali coast, seen within 4 zam of land.",
+   "evidence": "explicit",
+   "pages": [
+    "p.196-197"
+   ],
+   "quotes": [
+    {
+     "text": "The sea snake cannot be missed by anyone who travels from Mulaibar to Somalia.",
+     "page": "p.196"
+    },
+    {
+     "text": "We have seen all these signs not more than 4 zam away from the Somali coast with a good wind, or even less in a fast ship.",
+     "page": "p.197"
+    }
+   ]
+  },
+  {
+   "key": "ch09_somalia_mecca",
+   "name": "Somali-coast landfalls on the way to Mecca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "somali_coast",
+    "cape_guardafui",
+    "bab_el_mandeb",
+    "jeddah",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "somali_coast",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "through the Gulf of Aden"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea"
+    },
+    {
+     "from": "jeddah",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Pilgrim and merchant shipping"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Somali-coast landfalls used as fixes for the voyage to the Red Sea.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid notes that the Somali-coast landfalls are 'needed for reaching the house of God (Mecca) or other places'. This implies ships from India making the Somali coast and then running through the Gulf of Aden and up the Red Sea to Jidda for Mecca. Tibbetts says the sentence does not fit its context.",
+   "evidence": "implied",
+   "pages": [
+    "p.197"
+   ],
+   "quotes": [
+    {
+     "text": "(The landfalls of the Somali coast are repeated for they are all landfalls needed for reaching the house of God (Mecca) or other places.)",
+     "page": "p.197"
+    }
+   ]
+  },
+  {
+   "key": "ch09_larak_jurun",
+   "name": "Larak to Jurun (Hormuz): about 1 zam",
+   "route_kind": "navigation",
+   "waypoints": [
+    "larak",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "larak",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": "about 1 zam"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "about 1 zam",
+   "method": "Used as a yardstick for distance (1 zam).",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Describing Cape Burya off Dabhol, Ibn Majid compares a distance of about 1 zam with the familiar run from Larak to Jurun (Hormuz island) in the Strait of Hormuz.",
+   "evidence": "explicit",
+   "pages": [
+    "p.199"
+   ],
+   "quotes": [
+    {
+     "text": "meets Cape Burya below you a little distance off (the amount of 1 zam) [similar to the journey] as you come from Larak to Jurin",
+     "page": "p.199"
+    }
+   ]
+  }
+ ]
+}

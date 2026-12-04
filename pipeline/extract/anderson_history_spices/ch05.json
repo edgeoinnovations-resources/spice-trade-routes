@@ -1,0 +1,2502 @@
+{
+ "book_id": "anderson_history_spices",
+ "chapter": {
+  "number": 5,
+  "label": "Chapter 5",
+  "title": "The Ginger Family",
+  "pdf_pages": [
+   118,
+   134
+  ],
+  "printed_pages": "PDF 118-134",
+  "summary": "Botanical and trade history of the Zingiberaceae: ginger, turmeric, galangal, zedoary, cardamom, black cardamom and grains of paradise. Anderson places ginger's native range from India to south-central China, turmeric and cardamom in India (cardamom chiefly Malabar) and grains of paradise on the West African coast, and argues from false classical provenances (Troglodytica, Armenia, Media) that ginger reached Rome via the Red Sea and Persian Gulf while amomum and cardamom also moved overland via the Silk Roads. Medieval Europe obtained ginger through Arab traders and the Alexandria-Venice link; grains of paradise crossed the Sahara or came by sea, then via Portuguese West African trade. Early modern episodes include Linschoten's account of Indian ginger exports, EIC turmeric from Bengal, the transplanting of ginger to the West Indies (Hispaniola and Jamaica shipments to Seville/Europe) and of grains of paradise to Surinam and Guyana.",
+  "period_label": "c. 2500 BCE - 18th c. (with modern production notes)",
+  "period_start": -2500,
+  "period_end": 1800
+ },
+ "places": [
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [],
+   "modern_location": "Indian subcontinent",
+   "type": "production_region",
+   "lat": 21.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "Native home of turmeric and cardamom and (with south-central China) probably of ginger; source of spices introduced to Babylon and later transplanted to the West Indies.",
+   "spices": [
+    "ginger",
+    "turmeric",
+    "cardamom",
+    "galangal",
+    "zedoary"
+   ],
+   "pages": [
+    "PDF 119",
+    "PDF 120",
+    "PDF 121"
+   ],
+   "quote": {
+    "text": "The plant is probably native to India and further eastwards to south central China, though is now widely distributed in the tropics.",
+    "page": "PDF 119"
+   }
+  },
+  {
+   "key": "south_china",
+   "name": "South-central / southern China",
+   "historical_names": [
+    "China"
+   ],
+   "modern_location": "Southern China",
+   "type": "production_region",
+   "lat": 25.0,
+   "lon": 108.0,
+   "coord_confidence": "region",
+   "role": "Eastern part of ginger's probable native range; Linschoten says the sweeter-smelling lesser galangal came from China; Marco Polo noted ginger and turmeric there.",
+   "spices": [
+    "ginger",
+    "galangal",
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 119",
+    "PDF 125",
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "the sweeter-smelling lesser galangal coming from China",
+    "page": "PDF 129"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Linschoten's source of the best and most exported ginger; cardamom 'mainly grew in Malabar'.",
+   "spices": [
+    "ginger",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 119",
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "Ginger groweth in manie places of India, yet the best, & most caryed abroad, is that which groweth in the coast of Malabar.",
+    "page": "PDF 119"
+   }
+  },
+  {
+   "key": "eastern_himalaya",
+   "name": "Himalayan India, Nepal and southern China",
+   "historical_names": [],
+   "modern_location": "Eastern Himalaya",
+   "type": "production_region",
+   "lat": 27.5,
+   "lon": 88.5,
+   "coord_confidence": "region",
+   "role": "Native area of black cardamom (Amomum subulatum).",
+   "spices": [
+    "black cardamom"
+   ],
+   "pages": [
+    "PDF 120"
+   ],
+   "quote": {
+    "text": "black cardamom (Amomum subulatum), the latter being native to the Himalayan areas of India, Nepal and southern China.",
+    "page": "PDF 120"
+   }
+  },
+  {
+   "key": "guinea_coast",
+   "name": "West African coastal belt (Guinea to Angola)",
+   "historical_names": [
+    "Melegueta coast"
+   ],
+   "modern_location": "Coastal West Africa",
+   "type": "production_region",
+   "lat": 6.0,
+   "lon": -9.0,
+   "coord_confidence": "region",
+   "role": "Native home of grains of paradise (melegueta pepper), exported across the Sahara or by sea; exploited by Portuguese traders from the late fifteenth century.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 120",
+    "PDF 134"
+   ],
+   "quote": {
+    "text": "The reed-like plant is a biennial native to the West African coastal belt from Guinea to Angola",
+    "page": "PDF 120"
+   }
+  },
+  {
+   "key": "farmana",
+   "name": "Farmana",
+   "historical_names": [],
+   "modern_location": "Haryana, India",
+   "type": "inland_city",
+   "lat": 29.03,
+   "lon": 76.3,
+   "coord_confidence": "approximate",
+   "role": "Harappan site giving the first direct evidence of cooked ginger and turmeric (second half of third millennium BCE).",
+   "spices": [
+    "ginger",
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 121"
+   ],
+   "quote": {
+    "text": "analysis of dental calculus from cattle teeth at Farmana, India, provided the first direct evidence of cooked ginger and turmeric.",
+    "page": "PDF 121"
+   }
+  },
+  {
+   "key": "babylon",
+   "name": "Babylon",
+   "historical_names": [],
+   "modern_location": "Hillah, Iraq",
+   "type": "inland_city",
+   "lat": 32.54,
+   "lon": 44.42,
+   "coord_confidence": "exact",
+   "role": "Turmeric and cardamom cultivated there from the eighteenth century BCE, introduced from India.",
+   "spices": [
+    "turmeric",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 121"
+   ],
+   "quote": {
+    "text": "turmeric and cardamom were cultivated as early as the eighteenth century BCE in Babylon",
+    "page": "PDF 121"
+   }
+  },
+  {
+   "key": "nineveh",
+   "name": "Nineveh",
+   "historical_names": [],
+   "modern_location": "Mosul, Iraq",
+   "type": "inland_city",
+   "lat": 36.36,
+   "lon": 43.15,
+   "coord_confidence": "exact",
+   "role": "Ashurbanipal's library scroll of aromatic plants included turmeric and cardamom.",
+   "spices": [
+    "turmeric",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 121"
+   ],
+   "quote": {
+    "text": "Both were included in the scroll listing aromatic plants from the great Assyrian library at Nineveh",
+    "page": "PDF 121"
+   }
+  },
+  {
+   "key": "troglodytica",
+   "name": "Troglodytica ('Troglodytical Arabia')",
+   "historical_names": [
+    "Troglodytical Arabia"
+   ],
+   "modern_location": "South-western (African) coast of the Red Sea",
+   "type": "region",
+   "lat": 18.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Pliny and Dioscorides wrongly claimed ginger grew here; Anderson reads the false provenance as proof that ginger came from India via the Red Sea.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 122"
+   ],
+   "quote": {
+    "text": "Both Pliny and Dioscorides have suggested that ginger was grown in ‘Troglodytical Arabia’ (i.e. the south-western coast of the Red Sea).",
+    "page": "PDF 122"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen / Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Red Sea route (chokepoint added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran / Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Persian Gulf (chokepoint added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "persian_gulf",
+   "name": "Persian Gulf",
+   "historical_names": [],
+   "modern_location": "Persian Gulf",
+   "type": "region",
+   "lat": 27.5,
+   "lon": 51.0,
+   "coord_confidence": "region",
+   "role": "Probable second route for Indian ginger to the West in antiquity.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 122",
+    "PDF 124"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Roman customs point (Alexandrian Tariff of Marcus Aurelius listing amomum, ginger, cardamom) and medieval middleman port shipping ginger to Venice.",
+   "spices": [
+    "ginger",
+    "cardamom",
+    "amomum",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 124",
+    "PDF 132"
+   ],
+   "quote": {
+    "text": "in November 1496 four ships arrived in Venice from Alexandria carrying over 2 million kg of spices",
+    "page": "PDF 124"
+   }
+  },
+  {
+   "key": "rome",
+   "name": "Rome",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "inland_city",
+   "lat": 41.9,
+   "lon": 12.5,
+   "coord_confidence": "exact",
+   "role": "Major consumer of ginger (Apicius) and importer of cardamom; Pliny lamented the cost of ginger.",
+   "spices": [
+    "ginger",
+    "cardamom",
+    "amomum"
+   ],
+   "pages": [
+    "PDF 122",
+    "PDF 123",
+    "PDF 132"
+   ],
+   "quote": {
+    "text": "Ginger was documented in Europe in the first century CE from Roman trade with India.",
+    "page": "PDF 123"
+   }
+  },
+  {
+   "key": "muziris",
+   "name": "Muziris (Pattanam)",
+   "historical_names": [
+    "Pattanam"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 10.15,
+   "lon": 76.21,
+   "coord_confidence": "exact",
+   "role": "Cardamom remains at Pattanam imply some export of cardamom to Rome alongside pepper; the only Indian archaeological record of cardamom.",
+   "spices": [
+    "cardamom",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 123",
+    "PDF 132"
+   ],
+   "quote": {
+    "text": "There is only a single Indian archaeological record of cardamom – from excavations in early historic Pattanam (Muziris).",
+    "page": "PDF 132"
+   }
+  },
+  {
+   "key": "media",
+   "name": "Media",
+   "historical_names": [],
+   "modern_location": "North-western Iran",
+   "type": "region",
+   "lat": 35.0,
+   "lon": 48.5,
+   "coord_confidence": "region",
+   "role": "Claimed by Pliny and Dioscorides as a source of amomum and cardamom - read by Anderson as a sign of the overland route.",
+   "spices": [
+    "amomum",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 122"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "armenia",
+   "name": "Armenia (Otene, Gorduene)",
+   "historical_names": [
+    "Otene",
+    "Gorduene"
+   ],
+   "modern_location": "Armenian highlands",
+   "type": "region",
+   "lat": 39.5,
+   "lon": 44.5,
+   "coord_confidence": "region",
+   "role": "False provenance of amomum and cardamom pointing to an overland export route.",
+   "spices": [
+    "amomum",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 122"
+   ],
+   "quote": {
+    "text": "Amomum is produced, also [i.e. as well as from India], in that part of Armenia which is known as Otene; as, also, in Media and Pontus",
+    "page": "PDF 122"
+   }
+  },
+  {
+   "key": "pontus",
+   "name": "Pontus",
+   "historical_names": [],
+   "modern_location": "Black Sea coast of Turkey",
+   "type": "region",
+   "lat": 40.7,
+   "lon": 36.5,
+   "coord_confidence": "region",
+   "role": "Named by Pliny and Dioscorides as a source of amomum.",
+   "spices": [
+    "amomum"
+   ],
+   "pages": [
+    "PDF 122"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "commagene",
+   "name": "Commagene",
+   "historical_names": [],
+   "modern_location": "South-eastern Turkey",
+   "type": "region",
+   "lat": 37.75,
+   "lon": 38.3,
+   "coord_confidence": "region",
+   "role": "Named by Dioscorides as a source of cardamom.",
+   "spices": [
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 122"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "luoyang",
+   "name": "Luoyang",
+   "historical_names": [],
+   "modern_location": "Henan, China",
+   "type": "inland_city",
+   "lat": 34.62,
+   "lon": 112.45,
+   "coord_confidence": "exact",
+   "role": "Chinese capital from which caravans departed westwards with ginger, cassia and cinnamon by the second century CE.",
+   "spices": [
+    "ginger",
+    "cassia",
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 124"
+   ],
+   "quote": {
+    "text": "By the second century CE, caravans regularly departed the then Chinese capital city of Luoyang with ginger, cassia, cassia leaf and cinnamon.",
+    "page": "PDF 124"
+   }
+  },
+  {
+   "key": "central_asia",
+   "name": "Central Asian Silk Road",
+   "historical_names": [
+    "Silk Road"
+   ],
+   "modern_location": "Central Asia",
+   "type": "region",
+   "lat": 39.6,
+   "lon": 66.9,
+   "coord_confidence": "region",
+   "role": "Overland corridor by which spices moved towards the West (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 123",
+    "PDF 124"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "myos_hormos",
+   "name": "Quseir al-Qadim / Myos Hormos",
+   "historical_names": [
+    "Myos Hormos"
+   ],
+   "modern_location": "Red Sea coast, Egypt",
+   "type": "port",
+   "lat": 26.15,
+   "lon": 34.25,
+   "coord_confidence": "exact",
+   "role": "Ginger and cardamom remains dating from 1050 to 1500 CE.",
+   "spices": [
+    "ginger",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 125"
+   ],
+   "quote": {
+    "text": "Ginger and cardamom remains were found at the old trading port of Quseir al-Qadim/Myos Hormos on the Red Sea coast of Egypt dating from 1050 to 1500 CE.",
+    "page": "PDF 125"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Middleman importer of Arab-supplied ginger and pepper from Alexandria.",
+   "spices": [
+    "ginger",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 124"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "constantinople",
+   "name": "Constantinople",
+   "historical_names": [],
+   "modern_location": "Istanbul, Turkey",
+   "type": "port",
+   "lat": 41.01,
+   "lon": 28.98,
+   "coord_confidence": "exact",
+   "role": "One of the middleman markets supplied with ginger by Arab traders in the medieval period.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 124"
+   ],
+   "quote": {
+    "text": "This is likely to be due to Arab traders supplying middlemen in Constantinople, Venice and Alexandria.",
+    "page": "PDF 124"
+   }
+  },
+  {
+   "key": "cambrai",
+   "name": "Cambrai",
+   "historical_names": [],
+   "modern_location": "Nord, France",
+   "type": "inland_city",
+   "lat": 50.18,
+   "lon": 3.23,
+   "coord_confidence": "exact",
+   "role": "Market where 'Corby Abbey' bought 70lb of ginger in the 960s.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 124"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "corbie_abbey",
+   "name": "Corby (Corbie) Abbey",
+   "historical_names": [
+    "Corby Abbey"
+   ],
+   "modern_location": "Corbie, Somme, France (identification assumed)",
+   "type": "inland_city",
+   "lat": 49.91,
+   "lon": 2.51,
+   "coord_confidence": "approximate",
+   "role": "Monastic buyer of ginger and other spices from Cambrai in the 960s.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 124"
+   ],
+   "quote": {
+    "text": "In the 960s, Corby Abbey bought 70lb ginger from Cambrai, among other spices.",
+    "page": "PDF 124"
+   }
+  },
+  {
+   "key": "quilon",
+   "name": "Kollam (Quilon)",
+   "historical_names": [
+    "Columbine (colombyne)"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 8.89,
+   "lon": 76.59,
+   "coord_confidence": "exact",
+   "role": "Source of 'columbine' ginger, prized in medieval Europe (Ménagier de Paris; John Russell).",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 126",
+    "PDF 127"
+   ],
+   "quote": {
+    "text": "1lb of columbine ginger (i.e. ginger from Kollam, India)",
+    "page": "PDF 126"
+   }
+  },
+  {
+   "key": "paris",
+   "name": "Paris",
+   "historical_names": [],
+   "modern_location": "France",
+   "type": "inland_city",
+   "lat": 48.86,
+   "lon": 2.35,
+   "coord_confidence": "exact",
+   "role": "Consumer of columbine and 'Mecca' ginger in the late fourteenth-century Ménagier de Paris.",
+   "spices": [
+    "ginger",
+    "cinnamon",
+    "cloves",
+    "long pepper",
+    "galangal",
+    "mace"
+   ],
+   "pages": [
+    "PDF 126"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [],
+   "modern_location": "Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "'Mesche' (Mecca) ginger - a false provenance reflecting the Arabian trade route.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 126"
+   ],
+   "quote": {
+    "text": "¼lb of mesche ginger (i.e. Mecca ginger, another false provenance)",
+    "page": "PDF 126"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -7.5,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Source of greater galangal according to Linschoten; Mandeville located ginger, cloves, cinnamon, zedoary, nutmeg and mace there.",
+   "spices": [
+    "galangal",
+    "ginger",
+    "zedoary"
+   ],
+   "pages": [
+    "PDF 126",
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Malaysia / Indonesia",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.5,
+   "coord_confidence": "exact",
+   "role": "Chokepoint between the South China Sea / Java Sea and the Bay of Bengal (added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Linschoten's base; he describes Goan use of ginger and cardamom and Indian imports of galangal.",
+   "spices": [
+    "ginger",
+    "cardamom",
+    "galangal"
+   ],
+   "pages": [
+    "PDF 125",
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal",
+   "historical_names": [
+    "Bengala"
+   ],
+   "modern_location": "West Bengal, India / Bangladesh",
+   "type": "region",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "region",
+   "role": "Source of ginger conserved in sugar (Linschoten) and of EIC turmeric exports from 1657.",
+   "spices": [
+    "ginger",
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "There is likewise much ginger conserved in Suger [coming out] of Bengala.",
+    "page": "PDF 129"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Destination for late sixteenth-century Indian ginger exports.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "persia",
+   "name": "Persia",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "region",
+   "lat": 32.0,
+   "lon": 53.0,
+   "coord_confidence": "region",
+   "role": "Destination for late sixteenth-century Indian ginger exports.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "red_sea",
+   "name": "Red Sea / Arabia",
+   "historical_names": [
+    "Arabia"
+   ],
+   "modern_location": "Red Sea coasts",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 38.8,
+   "coord_confidence": "region",
+   "role": "Destination for late sixteenth-century Indian ginger exports.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Cape route chokepoint for Portuguese and English East India shipping (added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Received little Indian ginger because of customs duties; pepper prices fell there after Portuguese exploitation of West African grains of paradise.",
+   "spices": [
+    "ginger",
+    "grains of paradise",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 129",
+    "PDF 134"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Home of the Pepperers' Guild and destination of EIC turmeric shipments from Bengal.",
+   "spices": [
+    "turmeric",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 125",
+    "PDF 129"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "spain",
+   "name": "Spain (al-Andalus)",
+   "historical_names": [
+    "al-Andalus"
+   ],
+   "modern_location": "Spain",
+   "type": "region",
+   "lat": 37.5,
+   "lon": -4.5,
+   "coord_confidence": "region",
+   "role": "First European country to use turmeric, introduced by the Arabs.",
+   "spices": [
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 130"
+   ],
+   "quote": {
+    "text": "Spain was the first European country to use turmeric, introduced by Arabs",
+    "page": "PDF 130"
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas / East Indies",
+   "historical_names": [
+    "Spice Islands"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Represents the VOC's East Indies sources of the spices used in speculaas.",
+   "spices": [
+    "nutmeg",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 131"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "amsterdam",
+   "name": "Amsterdam",
+   "historical_names": [],
+   "modern_location": "Netherlands",
+   "type": "port",
+   "lat": 52.37,
+   "lon": 4.9,
+   "coord_confidence": "exact",
+   "role": "Representative VOC home port for spices reaching the Low Countries.",
+   "spices": [
+    "ginger",
+    "cinnamon",
+    "pepper",
+    "cardamom",
+    "nutmeg",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 131"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hispaniola",
+   "name": "Hispaniola",
+   "historical_names": [],
+   "modern_location": "Dominican Republic / Haiti",
+   "type": "island",
+   "lat": 18.9,
+   "lon": -70.5,
+   "coord_confidence": "region",
+   "role": "Significant sixteenth-century ginger producer exporting to Seville.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 131"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "santo_domingo",
+   "name": "Santo Domingo ('Santa Domingo')",
+   "historical_names": [
+    "Santa Domingo"
+   ],
+   "modern_location": "Dominican Republic",
+   "type": "port",
+   "lat": 18.47,
+   "lon": -69.89,
+   "coord_confidence": "exact",
+   "role": "Port whose ginger in 1592 was five times cheaper than ginger from Calicut.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 131"
+   ],
+   "quote": {
+    "text": "in 1592, ginger from Santa Domingo was five times less than that from Calicut.",
+    "page": "PDF 131"
+   }
+  },
+  {
+   "key": "jamaica",
+   "name": "Jamaica",
+   "historical_names": [],
+   "modern_location": "Jamaica",
+   "type": "island",
+   "lat": 18.1,
+   "lon": -77.3,
+   "coord_confidence": "region",
+   "role": "Ginger exporter to Europe from the sixteenth century; turmeric introduced 1783.",
+   "spices": [
+    "ginger",
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 131"
+   ],
+   "quote": {
+    "text": "Jamaica has been a significant producer and exporter since that time.",
+    "page": "PDF 131"
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Destination of Hispaniola ginger, 22,000 quintales 1576-94.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 131"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Indian ginger source used as price comparison with cheaper West Indian ginger in 1592.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 131"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sahara",
+   "name": "Sahara (trans-Saharan caravan route)",
+   "historical_names": [],
+   "modern_location": "Sahara Desert",
+   "type": "region",
+   "lat": 22.0,
+   "lon": 2.0,
+   "coord_confidence": "region",
+   "role": "Crossed by camel trains carrying grains of paradise from West Africa towards Italy.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 134"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "italy",
+   "name": "Italy",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "region",
+   "lat": 42.5,
+   "lon": 12.5,
+   "coord_confidence": "region",
+   "role": "Destination of trans-Saharan grains of paradise.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 134"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "suriname",
+   "name": "Surinam",
+   "historical_names": [],
+   "modern_location": "Suriname",
+   "type": "production_region",
+   "lat": 4.0,
+   "lon": -56.0,
+   "coord_confidence": "region",
+   "role": "Grains of paradise cultivated there after introduction to South America.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 134"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guyana",
+   "name": "Guyana",
+   "historical_names": [],
+   "modern_location": "Guyana",
+   "type": "production_region",
+   "lat": 5.0,
+   "lon": -58.9,
+   "coord_confidence": "region",
+   "role": "Grains of paradise cultivated there after introduction to South America.",
+   "spices": [
+    "grains of paradise"
+   ],
+   "pages": [
+    "PDF 134"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka (Taprobane)",
+   "historical_names": [
+    "Tabropane"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Ptolemy listed ginger among its products in the second century CE.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 121"
+   ],
+   "quote": {
+    "text": "The country produces rice, honey, ginger, beryl, hyacinth …",
+    "page": "PDF 121"
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": 0.0,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Marco Polo noted ginger there.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "PDF 125"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guatemala",
+   "name": "Guatemala",
+   "historical_names": [],
+   "modern_location": "Guatemala",
+   "type": "production_region",
+   "lat": 15.5,
+   "lon": -90.3,
+   "coord_confidence": "region",
+   "role": "Biggest commercial producer of cardamom today (no transplant history given).",
+   "spices": [
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 133"
+   ],
+   "quote": {
+    "text": "Guatemala is the biggest commercial producer of cardamom today.",
+    "page": "PDF 133"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch05_india_babylon_turmeric_cardamom",
+   "name": "Turmeric and cardamom introduced from India to Babylon",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "india",
+    "babylon",
+    "nineveh"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "babylon",
+     "mode": "unknown",
+     "note": "route not specified"
+    },
+    {
+     "from": "babylon",
+     "to": "nineveh",
+     "mode": "unknown",
+     "note": "listed in Ashurbanipal's library at Nineveh"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "turmeric",
+     "cardamom"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Introduction of plants for cultivation (book says they must have come from India)",
+   "period_label": "18th c. BCE - 7th c. BCE",
+   "period_start": -1800,
+   "period_end": -630,
+   "summary": "Anderson reports that turmeric and cardamom were already cultivated in Babylon by the eighteenth century BCE and must have been introduced from India where they were native; both appear in the aromatic-plant scroll of Ashurbanipal's library at Nineveh.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 121"
+   ],
+   "quotes": [
+    {
+     "text": "turmeric and cardamom were cultivated as early as the eighteenth century BCE in Babylon and that they must have been introduced from India, where they were indigenous.",
+     "page": "PDF 121"
+    }
+   ]
+  },
+  {
+   "key": "ch05_india_red_sea_ginger_rome",
+   "name": "Indian ginger to Rome via the Red Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "troglodytica",
+    "alexandria",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "troglodytica",
+     "mode": "sea_coastal",
+     "note": "Red Sea; Troglodytica wrongly reported as the source"
+    },
+    {
+     "from": "troglodytica",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "to Egypt/Alexandria (Alexandrian Tariff lists ginger)"
+    },
+    {
+     "from": "alexandria",
+     "to": "rome",
+     "mode": "sea_open",
+     "note": "Mediterranean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "amomum",
+     "cardamom"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab traders",
+    "Persian traders",
+    "Indians (probably)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Imported by third-party middlemen who disguised the real sources; subject to Roman import duty",
+   "period_label": "1st-6th c. CE",
+   "period_start": 1,
+   "period_end": 533,
+   "summary": "Anderson argues that Pliny's and Dioscorides' false claim that ginger grew in 'Troglodytical Arabia' proves it came from India by the Red Sea; its absence from the Periplus implies carriage by Arab, Persian or Indian third parties. Ginger, amomum and cardamom were taxed at Alexandria (Alexandrian Tariff, Justinian's Digest) and ginger became Rome's most important Far Eastern spice after pepper.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 122",
+    "PDF 123",
+    "PDF 124"
+   ],
+   "quotes": [
+    {
+     "text": "More importantly, the error proves the route by which ginger was imported from India, i.e. by the Red Sea route certainly and probably also via the Persian Gulf.",
+     "page": "PDF 122"
+    },
+    {
+     "text": "The absence of ginger from the lists of imported goods in the Periplus implies that it was imported by third parties – probably Arab or Persian traders, or by Indians themselves.",
+     "page": "PDF 122"
+    }
+   ]
+  },
+  {
+   "key": "ch05_india_persian_gulf_ginger",
+   "name": "Indian ginger westwards via the Persian Gulf",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "strait_of_hormuz",
+    "persian_gulf"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "persian_gulf",
+     "mode": "sea_coastal",
+     "note": "onward route not specified"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab or Persian traders (probably)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Middleman trade",
+   "period_label": "Classical era (1st-3rd c. CE)",
+   "period_start": 1,
+   "period_end": 300,
+   "summary": "Anderson considers that ginger probably also reached the West from India via the Persian Gulf, alongside the certain Red Sea route; the 'much larger quantities' of spices shipped from India to the West went via the Red Sea and Persian Gulf.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 122",
+    "PDF 124"
+   ],
+   "quotes": [
+    {
+     "text": "in addition to the much larger quantities of spices shipped directly from India to the West via the Red Sea and Persian Gulf.",
+     "page": "PDF 124"
+    }
+   ]
+  },
+  {
+   "key": "ch05_overland_amomum_cardamom",
+   "name": "Overland (Silk Roads) route for amomum and cardamom",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "media",
+    "armenia",
+    "pontus",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "media",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "media",
+     "to": "armenia",
+     "mode": "land",
+     "note": "Otene / Gorduene named as false sources"
+    },
+    {
+     "from": "armenia",
+     "to": "pontus",
+     "mode": "land",
+     "note": "Pontus/Bosphorus named as sources"
+    },
+    {
+     "from": "pontus",
+     "to": "rome",
+     "mode": "unknown",
+     "note": "to the Graeco-Roman world"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "amomum",
+     "cardamom"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland caravan transit; source places named after the transit regions",
+   "period_label": "Graeco-Roman era",
+   "period_start": -300,
+   "period_end": 300,
+   "summary": "Following Warmington, Anderson reads classical claims that amomum and cardamom grew in Armenia, Media, Pontus, Commagene and the Bosphorus as epithets revealing the land route by which they arrived, pointing to an overland export via the Silk Roads in the Graeco-Roman era.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 122",
+    "PDF 123"
+   ],
+   "quotes": [
+    {
+     "text": "These all point strongly to an overland export route via the Silk Roads for amomum and cardamom in the Graeco-Roman era.",
+     "page": "PDF 123"
+    },
+    {
+     "text": "Dioscorides said that amomum came from Armenia, Media and Pontus, while cardamom came from Commagene, Armenia and the Bosphorus, as well as India and Arabia.",
+     "page": "PDF 122"
+    }
+   ]
+  },
+  {
+   "key": "ch05_muziris_rome_cardamom",
+   "name": "Cardamom with pepper from Muziris to Rome",
+   "route_kind": "trade",
+   "waypoints": [
+    "muziris",
+    "bab_el_mandeb",
+    "alexandria",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "muziris",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "via the Red Sea and Egypt"
+    },
+    {
+     "from": "alexandria",
+     "to": "rome",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cardamom",
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Shipped alongside pepper exports",
+   "period_label": "early centuries CE",
+   "period_start": 1,
+   "period_end": 300,
+   "summary": "Cardamom remains at Pattanam (Muziris) imply that at least some cardamom went to Rome with pepper via the Red Sea, even though the Periplus does not list it.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 123",
+    "PDF 132"
+   ],
+   "quotes": [
+    {
+     "text": "cardamom remains have been found at Pattanam (the site of Muziris on the Malabar coast from where pepper was exported to Rome), which implies that there was at least some export of cardamom to Rome in the early centuries CE",
+     "page": "PDF 123"
+    }
+   ]
+  },
+  {
+   "key": "ch05_luoyang_silk_road_ginger",
+   "name": "Caravans from Luoyang westwards with ginger and cassia",
+   "route_kind": "trade",
+   "waypoints": [
+    "luoyang",
+    "central_asia",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "luoyang",
+     "to": "central_asia",
+     "mode": "land",
+     "note": "Silk Road"
+    },
+    {
+     "from": "central_asia",
+     "to": "rome",
+     "mode": "unknown",
+     "note": "destination given only as 'the West'"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "cassia",
+     "cassia leaf",
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "caravan"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland caravan trade",
+   "period_label": "2nd c. CE and after",
+   "period_start": 100,
+   "period_end": 600,
+   "summary": "By the second century CE caravans regularly left Luoyang carrying ginger, cassia and cinnamon west along the Silk Road during and after the Roman era, though volumes were smaller than the sea trade from India.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 124"
+   ],
+   "quotes": [
+    {
+     "text": "By the second century CE, caravans regularly departed the then Chinese capital city of Luoyang with ginger, cassia, cassia leaf and cinnamon.",
+     "page": "PDF 124"
+    },
+    {
+     "text": "These and other spices were moving along the Silk Road towards the West both during and after the Roman era",
+     "page": "PDF 124"
+    }
+   ]
+  },
+  {
+   "key": "ch05_medieval_alexandria_venice_ginger",
+   "name": "Medieval ginger via the Red Sea, Alexandria and Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "myos_hormos",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "myos_hormos",
+     "mode": "sea_coastal",
+     "note": "Red Sea; ginger and cardamom remains at Quseir al-Qadim 1050-1500"
+    },
+    {
+     "from": "myos_hormos",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "four ships in November 1496"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "pepper",
+     "cardamom"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab traders",
+    "Venetian middlemen"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Arab traders supplied middlemen in Constantinople, Venice and Alexandria",
+   "period_label": "c. 1050-1500",
+   "period_start": 1050,
+   "period_end": 1500,
+   "summary": "Before the Cape route, Europe's heavy medieval use of ginger was supplied by Arab traders through middlemen in Alexandria, Venice and Constantinople. Ginger and cardamom remains at Quseir al-Qadim (1050-1500) mark the Red Sea leg; in November 1496 four ships brought over 2 million kg of spices, including 288,524kg of ginger, from Alexandria to Venice.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 124",
+    "PDF 125"
+   ],
+   "quotes": [
+    {
+     "text": "This is likely to be due to Arab traders supplying middlemen in Constantinople, Venice and Alexandria.",
+     "page": "PDF 124"
+    },
+    {
+     "text": "in November 1496 four ships arrived in Venice from Alexandria carrying over 2 million kg of spices, of which 1,363,934kg were pepper and 288,524kg ginger.",
+     "page": "PDF 124"
+    }
+   ]
+  },
+  {
+   "key": "ch05_cambrai_corbie_ginger",
+   "name": "Cambrai to Corby Abbey ginger purchase",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambrai",
+    "corbie_abbey"
+   ],
+   "legs": [
+    {
+     "from": "cambrai",
+     "to": "corbie_abbey",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": [
+     "other spices"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase by a monastery at a regional market",
+   "period_label": "960s",
+   "period_start": 960,
+   "period_end": 969,
+   "summary": "In the 960s Corby Abbey bought 70lb of ginger and other spices from Cambrai, showing ginger's availability in north-western Europe well before the Norman conquest.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 124"
+   ],
+   "quotes": [
+    {
+     "text": "In the 960s, Corby Abbey bought 70lb ginger from Cambrai, among other spices.",
+     "page": "PDF 124"
+    }
+   ]
+  },
+  {
+   "key": "ch05_quilon_paris_columbine_ginger",
+   "name": "Columbine ginger from Kollam to Paris",
+   "route_kind": "trade",
+   "waypoints": [
+    "quilon",
+    "bab_el_mandeb",
+    "alexandria",
+    "paris"
+   ],
+   "legs": [
+    {
+     "from": "quilon",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "intermediate stages not specified"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "Red Sea / Egypt (book's general medieval route)"
+    },
+    {
+     "from": "alexandria",
+     "to": "paris",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Named-provenance grades of ginger (columbine, mesche) sold in European markets",
+   "period_label": "late 14th-15th c.",
+   "period_start": 1380,
+   "period_end": 1470,
+   "summary": "The Ménagier de Paris wedding feast used 'columbine' ginger, i.e. ginger from Kollam, and 'mesche' (Mecca) ginger, a false provenance; John Russell rated columbine ginger best. The intermediate route is not described here and is reconstructed from the chapter's medieval Alexandria supply line.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 126",
+    "PDF 127"
+   ],
+   "quotes": [
+    {
+     "text": "1lb of columbine ginger (i.e. ginger from Kollam, India), ¼lb of mesche ginger (i.e. Mecca ginger, another false provenance)",
+     "page": "PDF 126"
+    },
+    {
+     "text": "For good gynger colombyne / is best to drynke and ete;",
+     "page": "PDF 127"
+    }
+   ]
+  },
+  {
+   "key": "ch05_china_india_lesser_galangal",
+   "name": "Lesser galangal from China to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_china",
+    "strait_of_malacca",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "south_china",
+     "to": "strait_of_malacca",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "goa",
+     "mode": "unknown",
+     "note": "to India (Linschoten)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "lesser galangal"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Import into India",
+   "period_label": "late 16th c.",
+   "period_start": 1580,
+   "period_end": 1596,
+   "summary": "Linschoten (1596) reported that the sweeter-smelling lesser galangal used in India came from China; galangal was also cultivated in Indian gardens.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 129"
+   ],
+   "quotes": [
+    {
+     "text": "Linschoten also commented on the provenance of galangal – the sweeter-smelling lesser galangal coming from China and the less-attractive greater galangal from Java.",
+     "page": "PDF 129"
+    }
+   ]
+  },
+  {
+   "key": "ch05_java_india_greater_galangal",
+   "name": "Greater galangal from Java to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "java",
+    "strait_of_malacca",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "strait_of_malacca",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "goa",
+     "mode": "unknown",
+     "note": "to India (Linschoten)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "greater galangal"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Import into India",
+   "period_label": "late 16th c.",
+   "period_start": 1580,
+   "period_end": 1596,
+   "summary": "Linschoten reported the less-attractive greater galangal came to India from Java.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 129"
+   ],
+   "quotes": [
+    {
+     "text": "the less-attractive greater galangal from Java",
+     "page": "PDF 129"
+    }
+   ]
+  },
+  {
+   "key": "ch05_india_hormuz_persia_ginger",
+   "name": "Indian ginger to Hormuz and Persia",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "strait_of_hormuz",
+    "hormuz",
+    "persia"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hormuz",
+     "to": "persia",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "conserved ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export trade",
+   "period_label": "late 16th c.",
+   "period_start": 1580,
+   "period_end": 1596,
+   "summary": "According to Linschoten, Indian ginger (the best from Malabar, conserved ginger from Bengal) was exported widely to Hormuz, Persia, Arabia and the Red Sea in a period of declining Portuguese monopoly.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 119",
+    "PDF 129"
+   ],
+   "quotes": [
+    {
+     "text": "It was exported widely to the Red Sea, Hormuz, Arabia and Persia, but not much to Portugal due to the customs duties imposed, other than on Indian ships.",
+     "page": "PDF 129"
+    }
+   ]
+  },
+  {
+   "key": "ch05_india_red_sea_arabia_ginger",
+   "name": "Indian ginger to the Red Sea and Arabia",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "red_sea"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export trade",
+   "period_label": "late 16th c.",
+   "period_start": 1580,
+   "period_end": 1596,
+   "summary": "Linschoten's India exported ginger widely to the Red Sea and Arabia.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 129"
+   ],
+   "quotes": [
+    {
+     "text": "It was exported widely to the Red Sea, Hormuz, Arabia and Persia",
+     "page": "PDF 129"
+    }
+   ]
+  },
+  {
+   "key": "ch05_india_lisbon_ginger_customs",
+   "name": "Indian ginger to Portugal restricted by customs duties",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "malabar",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Indian ships (exempt)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Customs duties deterred export to Portugal except on Indian ships",
+   "period_label": "late 16th c.",
+   "period_start": 1580,
+   "period_end": 1596,
+   "summary": "Little Indian ginger went to Portugal in the late sixteenth century because of customs duties, other than on Indian ships - a sign of the decline of the Portuguese monopoly.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 129"
+   ],
+   "quotes": [
+    {
+     "text": "but not much to Portugal due to the customs duties imposed, other than on Indian ships. This was a period of decline of the former Portuguese monopoly.",
+     "page": "PDF 129"
+    }
+   ]
+  },
+  {
+   "key": "ch05_eic_bengal_turmeric_london",
+   "name": "English East India Company turmeric from Bengal",
+   "route_kind": "trade",
+   "waypoints": [
+    "bengal_satgaon",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "turmeric"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Company export; modest demand",
+   "period_label": "1657-1680s",
+   "period_start": 1657,
+   "period_end": 1690,
+   "summary": "Turmeric was a modest Bengal export of the English East India Company: 5-10 tons demanded in 1657, 30 tons in 1659, rising to 250 tons for a few years in the early 1680s before the directors cut back a 'dull commodity'.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 129",
+    "PDF 130"
+   ],
+   "quotes": [
+    {
+     "text": "Turmeric was one of the export commodities from Bengal of the English East India Company, though relatively modest – the company’s demand in 1657 was only 5 or 10 tons, increasing to 30 tons in 1659.",
+     "page": "PDF 129"
+    }
+   ]
+  },
+  {
+   "key": "ch05_turmeric_arabs_spain",
+   "name": "Turmeric introduced to Spain by the Arabs",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "india",
+    "spain"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "spain",
+     "mode": "unknown",
+     "note": "route not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "turmeric"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arabs"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Introduction of a spice to Europe",
+   "period_label": "medieval (date not given)",
+   "period_start": 711,
+   "period_end": 1492,
+   "summary": "Spain was the first European country to use turmeric, introduced by the Arabs; it was known in England by the seventeenth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 130"
+   ],
+   "quotes": [
+    {
+     "text": "Spain was the first European country to use turmeric, introduced by Arabs, and it was certainly known in England by the seventeenth century.",
+     "page": "PDF 130"
+    }
+   ]
+  },
+  {
+   "key": "ch05_voc_spices_low_countries",
+   "name": "VOC spices to the Low Countries (speculaas spices)",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "East Indies to the Cape (route not described here)"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "cinnamon",
+     "pepper",
+     "cardamom",
+     "nutmeg",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Dutch East India Company (VOC)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Company import",
+   "period_label": "17th c.",
+   "period_start": 1602,
+   "period_end": 1700,
+   "summary": "Speculaas biscuits probably date from the seventeenth century, when ginger, cinnamon, pepper, cardamom, nutmeg and cloves became widely available in the Low Countries via the VOC.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 131"
+   ],
+   "quotes": [
+    {
+     "text": "The biscuits probably date from the seventeenth century, when these spices became widely available via the Dutch East India Company (VOC).",
+     "page": "PDF 131"
+    }
+   ]
+  },
+  {
+   "key": "ch05_ginger_to_west_indies",
+   "name": "Ginger transplanted to the Americas and West Indies",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "india",
+    "hispaniola",
+    "jamaica"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "hispaniola",
+     "mode": "unknown",
+     "note": "route and agents not described"
+    },
+    {
+     "from": "hispaniola",
+     "to": "jamaica",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transplanting for plantation production",
+   "period_label": "16th c.",
+   "period_start": 1500,
+   "period_end": 1600,
+   "summary": "Ginger was introduced to the Americas and West Indies in the sixteenth century; Hispaniola and Jamaica became significant producers and exporters.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 131"
+   ],
+   "quotes": [
+    {
+     "text": "Ginger was introduced to the Americas and West Indies in the sixteenth century",
+     "page": "PDF 131"
+    }
+   ]
+  },
+  {
+   "key": "ch05_hispaniola_seville_ginger",
+   "name": "Hispaniola ginger to Seville",
+   "route_kind": "trade",
+   "waypoints": [
+    "santo_domingo",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "santo_domingo",
+     "to": "seville",
+     "mode": "sea_open",
+     "note": "Atlantic crossing"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Colonial export",
+   "period_label": "1576-1594",
+   "period_start": 1576,
+   "period_end": 1594,
+   "summary": "Hispaniola sent 22,000 quintales of ginger to Seville in 1576-94; West Indian ginger was far cheaper than Indian, Santo Domingo ginger costing a fifth of Calicut's in 1592.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 131"
+   ],
+   "quotes": [
+    {
+     "text": "Hispaniola also became a significant ginger producer in the sixteenth century, sending 22,000 quintales (1 quintal = c. 46kg) to Seville from 1576 to 1594.",
+     "page": "PDF 131"
+    },
+    {
+     "text": "in 1592, ginger from Santa Domingo was five times less than that from Calicut.",
+     "page": "PDF 131"
+    }
+   ]
+  },
+  {
+   "key": "ch05_jamaica_europe_ginger",
+   "name": "Jamaican ginger to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "jamaica",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "jamaica",
+     "to": "seville",
+     "mode": "sea_open",
+     "note": "book says only 'to Europe'; Seville used as representative destination"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Colonial export",
+   "period_label": "1547 onwards",
+   "period_start": 1547,
+   "period_end": 1800,
+   "summary": "Anderson states that in 1547 Jamaica exported over 2 million pounds of ginger to Europe and has been a significant producer and exporter ever since; the European destination port is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 131"
+   ],
+   "quotes": [
+    {
+     "text": "in 1547 Jamaica exported over 2 million pounds of ginger to Europe. Jamaica has been a significant producer and exporter since that time.",
+     "page": "PDF 131"
+    }
+   ]
+  },
+  {
+   "key": "ch05_turmeric_to_jamaica",
+   "name": "Turmeric introduced to Jamaica",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "india",
+    "jamaica"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "jamaica",
+     "mode": "unknown",
+     "note": "route and agents not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "turmeric"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transplanting",
+   "period_label": "1783",
+   "period_start": 1783,
+   "period_end": 1783,
+   "summary": "Turmeric was introduced to Jamaica in 1783.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 131"
+   ],
+   "quotes": [
+    {
+     "text": "Turmeric was introduced to Jamaica in 1783.",
+     "page": "PDF 131"
+    }
+   ]
+  },
+  {
+   "key": "ch05_trans_saharan_grains_of_paradise",
+   "name": "Grains of paradise across the Sahara to Italy",
+   "route_kind": "trade",
+   "waypoints": [
+    "guinea_coast",
+    "sahara",
+    "italy"
+   ],
+   "legs": [
+    {
+     "from": "guinea_coast",
+     "to": "sahara",
+     "mode": "land",
+     "note": "camel train"
+    },
+    {
+     "from": "sahara",
+     "to": "italy",
+     "mode": "unknown",
+     "note": "thence to Italy"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "grains of paradise"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "camel train"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Caravan trade",
+   "period_label": "13th-15th c.",
+   "period_start": 1200,
+   "period_end": 1500,
+   "summary": "Grains of paradise, popular in medieval Europe from the thirteenth century, were carried from West Africa by camel train across the Sahara and then to Italy, or alternatively by ship; the spice was expensive in the fourteenth and fifteenth centuries.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 134"
+   ],
+   "quotes": [
+    {
+     "text": "Transport to Europe from West Africa was by camel train through the Sahara Desert and thence to Italy, or by ship.",
+     "page": "PDF 134"
+    }
+   ]
+  },
+  {
+   "key": "ch05_west_africa_lisbon_grains_of_paradise",
+   "name": "Portuguese grains of paradise from the West African coast",
+   "route_kind": "trade",
+   "waypoints": [
+    "guinea_coast",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "guinea_coast",
+     "to": "lisbon",
+     "mode": "sea_coastal",
+     "note": "along the West African coast"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "grains of paradise"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese traders"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct maritime trade bypassing the Sahara caravans",
+   "period_label": "late 15th c.",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "In the later fifteenth century Portuguese traders began exploiting grains of paradise along the West African coast; the sudden abundance lowered black pepper prices in Lisbon and the price of grains of paradise itself.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 134"
+   ],
+   "quotes": [
+    {
+     "text": "In the latter part of the fifteenth century, Portuguese traders started to exploit the spice along the West African coast. The sudden abundance led to a steep decline in black pepper prices in Lisbon",
+     "page": "PDF 134"
+    }
+   ]
+  },
+  {
+   "key": "ch05_grains_of_paradise_to_south_america",
+   "name": "Grains of paradise transplanted to Surinam and Guyana",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "guinea_coast",
+    "suriname",
+    "guyana"
+   ],
+   "legs": [
+    {
+     "from": "guinea_coast",
+     "to": "suriname",
+     "mode": "unknown",
+     "note": "date and agents not given"
+    },
+    {
+     "from": "suriname",
+     "to": "guyana",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "grains of paradise"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transplanting for cultivation",
+   "period_label": "date not given (colonial era)",
+   "period_start": 1600,
+   "period_end": 1900,
+   "summary": "After the plant was introduced into South America it was cultivated in Surinam and Guyana; no date is given.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 134"
+   ],
+   "quotes": [
+    {
+     "text": "After the plant was introduced into South America, it was cultivated in Surinam and Guyana.",
+     "page": "PDF 134"
+    }
+   ]
+  }
+ ]
+}

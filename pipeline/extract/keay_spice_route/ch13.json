@@ -1,0 +1,666 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 13,
+    "label": "Chapter 13",
+    "title": "Infected by Spices",
+    "pdf_pages": [267, 288],
+    "printed_pages": "227-248",
+    "summary": "Keay opens with how spice cargoes were packed: the VOC's Ceulen (Batavia to Holland, 1697) carried pepper as ballast and cloves behind a bulkhead under layers of chinaware, textiles and cinnamon. Lancaster's first English East India Company voyage (1601-3) went via Aceh and the Malacca Strait to Bantam, where it opened the first English factory, and its pepper flooded London. Pepper became a bulk commodity, so the Dutch turned to the monopolisable 'fine spices' and set out to control production rather than shipping. They took Ambon and Tidore from the Portuguese (1605), eradicated cloves outside Ambon ('Extirpation'), and Coen depopulated the Bandas (1621) to create slave-worked nutmeg perken. English nutmeg trading from Run and Ai via Makassar to Bantam ended with the Amboina Massacre (1623) and the Peace of Breda (1667). The VOC then took Melaka (1641), diverted its trade to Batavia, seized Portuguese Sri Lanka, Coromandel and Malabar (1638-62) and founded the Cape settlement (1652). Shipments of fine spices through the Malacca Strait to India restored the axis of the ancient spice route, while the English turned to Indian cottons and bases at Madras, Bombay and Calcutta.",
+    "period_label": "1599-c.1700 (with a glance to 1800)",
+    "period_start": 1599,
+    "period_end": 1800
+  },
+  "places": [
+    {"key": "batavia", "name": "Batavia (Jacatra, Jakarta)", "historical_names": ["Jacatra"], "modern_location": "Jakarta, Indonesia", "type": "port", "lat": -6.13, "lon": 106.81, "coord_confidence": "exact", "role": "VOC headquarters after the move from Bantam (1611 per the text). Melaka's trade was diverted here after 1641 and it grew into the 'Queen of the Indies'. Return fleets such as the Ceulen sailed from here.", "spices": ["pepper", "cloves", "nutmeg", "mace", "cinnamon"], "pages": ["p.228", "p.241", "p.244", "p.246-247"], "quote": {"text": "Its trade was largely diverted to Batavia, which city then grew into a ‘Queen of the Indies’ worthy of being the VOC’s headquarters.", "page": "p.246"}},
+    {"key": "sunda_strait", "name": "Sunda Strait", "historical_names": [], "modern_location": "between Java and Sumatra, Indonesia", "type": "strait", "lat": -5.9, "lon": 105.8, "coord_confidence": "exact", "role": "Usually the quicker route for direct sailings between Amsterdam and Batavia; Lancaster passed through it to Bantam.", "spices": [], "pages": ["p.231", "p.247"], "quote": {"text": "Direct sailings between Amsterdam and Batavia were often quicker via the Sunda Strait between Java and Sumatra than via the Malacca Strait.", "page": "p.247"}},
+    {"key": "cape_of_good_hope", "name": "Cape of Good Hope", "historical_names": [], "modern_location": "Western Cape, South Africa", "type": "cape", "lat": -34.36, "lon": 18.47, "coord_confidence": "exact", "role": "Rounded by every Cape-route fleet; Lancaster provisioned here and nearly came to grief off it on his return.", "spices": [], "pages": ["p.230-231"], "quote": {"text": "Stopping to provision at the Cape and in Madagascar, he set a course for Aceh at the tip of Sumatra.", "page": "p.230"}},
+    {"key": "cape_town", "name": "Cape settlement (Table Bay)", "historical_names": [], "modern_location": "Cape Town, South Africa", "type": "port", "lat": -33.92, "lon": 18.42, "coord_confidence": "exact", "role": "First European settlement at the Cape, founded by the Dutch in 1652 to service shipping round Africa.", "spices": [], "pages": ["p.247"], "quote": {"text": "to service the volume of shipping passing round the tip of Africa, the Dutch established the first European settlement at the Cape in 1652.", "page": "p.247"}},
+    {"key": "amsterdam", "name": "Amsterdam (Holland)", "historical_names": [], "modern_location": "Netherlands", "type": "port", "lat": 52.37, "lon": 4.90, "coord_confidence": "exact", "role": "VOC sales market in Holland, where nutmeg sold at about 12,000 per cent of the Banda price and pepper sometimes sold at a loss.", "spices": ["nutmeg", "mace", "pepper"], "pages": ["p.228", "p.233", "p.243", "p.247"], "quote": {"text": "the VOC sold in Amsterdam at around twelve thousand per cent of the price paid in the Bandas", "page": "p.243"}},
+    {"key": "london", "name": "London", "historical_names": [], "modern_location": "England", "type": "port", "lat": 51.51, "lon": -0.08, "coord_confidence": "exact", "role": "Home of the English East India Company. Lancaster's million pounds of pepper unloaded here in 1603 crashed the price from 8s. to 1s. 2d.; re-exports later took four-fifths of the Company's pepper.", "spices": ["pepper"], "pages": ["p.230-232", "p.233"], "quote": {"text": "The price per pound in London, which in the previous decade had soared to eight shillings, plummeted to 1s. 2d.", "page": "p.232"}},
+    {"key": "madagascar", "name": "Madagascar", "historical_names": [], "modern_location": "Madagascar", "type": "island", "lat": -19.0, "lon": 46.7, "coord_confidence": "region", "role": "Provisioning stop for Lancaster's 1601 voyage.", "spices": [], "pages": ["p.230"], "quote": {"text": "Stopping to provision at the Cape and in Madagascar, he set a course for Aceh at the tip of Sumatra.", "page": "p.230"}},
+    {"key": "aceh", "name": "Aceh", "historical_names": [], "modern_location": "Banda Aceh, Sumatra, Indonesia", "type": "port", "lat": 5.55, "lon": 95.32, "coord_confidence": "exact", "role": "Sumatran sultanate 'awash with pepper', recommended by John Davis. It was Lancaster's first port of call, where pepper cost nearly threepence a pound against the expected penny ha'penny.", "spices": ["pepper"], "pages": ["p.230-231"], "quote": {"text": "He found the place awash with pepper and the Portuguese in Melaka too ill supplied with shipping to interfere.", "page": "p.230"}},
+    {"key": "strait_of_malacca", "name": "Strait of Malacca", "historical_names": [], "modern_location": "between Malaysia and Sumatra", "type": "strait", "lat": 3.0, "lon": 100.5, "coord_confidence": "region", "role": "Lancaster seized a Portuguese carrack at its mouth. After 1641 the VOC controlled it from Batavia and routed Dutch fine spices through it to India again.", "spices": ["cloves", "nutmeg", "mace"], "pages": ["p.231", "p.246-247"], "quote": {"text": "shipments of cloves, nutmegs and mace again passed through the Malacca Strait to India, much as they had in the days of Marco Polo.", "page": "p.247"}},
+    {"key": "sumatra_west_coast", "name": "West coast of Sumatra", "historical_names": [], "modern_location": "West Sumatra / Bengkulu, Indonesia", "type": "region", "lat": -1.5, "lon": 100.0, "coord_confidence": "region", "role": "Pepper coast where Lancaster's second ship loaded more pepper and which he sailed down to the Sunda Strait.", "spices": ["pepper"], "pages": ["p.231"], "quote": {"text": "with another to follow after loading more pepper on the Sumatran coast", "page": "p.231"}},
+    {"key": "banten", "name": "Bantam (Banten)", "historical_names": ["Bantam"], "modern_location": "West Java, Indonesia", "type": "port", "lat": -6.03, "lon": 106.16, "coord_confidence": "exact", "role": "Pepper port where the Dutch had already set up and Lancaster founded the English Company's first factory (1602). The VOC later moved to Jacatra, and the English were out of Java by 1683.", "spices": ["pepper", "nutmeg", "mace"], "pages": ["p.231", "p.235", "p.238", "p.241", "p.245"], "quote": {"text": "Lancaster followed suit, so establishing the English Company’s first ‘factory’ in the East.", "page": "p.231"}},
+    {"key": "levant", "name": "Levant (eastern Mediterranean)", "historical_names": [], "modern_location": "eastern Mediterranean", "type": "region", "lat": 34.5, "lon": 36.0, "coord_confidence": "region", "role": "By 1615 a destination for English pepper exports rather than a source.", "spices": ["pepper"], "pages": ["p.232"], "quote": {"text": "by 1615 London’s Levant Company, instead of importing pepper from the eastern Mediterranean, was exporting it to the eastern Mediterranean.", "page": "p.232"}},
+    {"key": "strait_of_gibraltar", "name": "Strait of Gibraltar", "historical_names": [], "modern_location": "Spain / Morocco", "type": "strait", "lat": 35.95, "lon": -5.6, "coord_confidence": "exact", "role": "Chokepoint added for English pepper re-exports to the Levant (geography requires it).", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "japan", "name": "Japan (Dutch factory)", "historical_names": [], "modern_location": "Japan (Nagasaki area)", "type": "region", "lat": 32.74, "lon": 129.87, "coord_confidence": "region", "role": "Source of the Japanese copper in VOC return cargoes. The Dutch factory there recruited the samurai executioners used in Banda, and Dutch trade with Japan was the VOC's most lucrative.", "spices": [], "pages": ["p.228", "p.242", "p.246"], "quote": {"text": "Likewise in east Asia, where Dutch trade with Japan was, while it lasted, the most lucrative in the VOC’s entire portfolio.", "page": "p.246"}},
+    {"key": "ayutthaya", "name": "Siam (Ayutthaya)", "historical_names": [], "modern_location": "Thailand", "type": "inland_city", "lat": 14.36, "lon": 100.57, "coord_confidence": "region", "role": "Source of the Siamese tin used as ballast in VOC return ships.", "spices": [], "pages": ["p.228"], "quote": {"text": "four hundred chests of Japanese copper, 134 pieces of Siamese tin", "page": "p.228"}},
+    {"key": "banda_islands", "name": "Banda Islands", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -4.53, "lon": 129.90, "coord_confidence": "exact", "role": "Sole source of nutmeg and mace. Visited by the Dutch from 1599, contested with the English until Coen's 1621 conquest and depopulation, then divided into 68 slave-worked perken under a VOC monopoly.", "spices": ["nutmeg", "mace"], "pages": ["p.233-234", "p.238-243"], "quote": {"text": "the now empty islands were divided into sixty-eight perken, or plots, each perk being leased to a perkenier, or plot-holder, along with twenty-five slaves to work it.", "page": "p.242"}},
+    {"key": "banda_naira", "name": "Banda Naira (Neira)", "historical_names": ["Naira", "Neira"], "modern_location": "Banda Islands, Maluku, Indonesia", "type": "island", "lat": -4.525, "lon": 129.897, "coord_confidence": "exact", "role": "Central island giving shelter to ships; site of Dutch Fort Nassau (1609) and Fort Belgica, and declared under Dutch sovereignty in 1609.", "spices": ["nutmeg", "mace"], "pages": ["p.239-240"], "quote": {"text": "Naira was one in a cluster of three islands that formed the central nucleus of the Bandas and afforded shelter to visiting ships", "page": "p.239"}},
+    {"key": "great_banda", "name": "Great Banda (Lonthor)", "historical_names": ["Lonthor"], "modern_location": "Banda Islands, Maluku, Indonesia", "type": "island", "lat": -4.55, "lon": 129.92, "coord_confidence": "exact", "role": "Long ridge blanketed in nutmeg trees; first target of Coen's 1621 assault.", "spices": ["nutmeg", "mace"], "pages": ["p.239", "p.242"], "quote": {"text": "Great Banda (or Lonthor) comprised a long shaggy ridge blanketed in nutmeg trees", "page": "p.239"}},
+    {"key": "pulo_ai", "name": "Pulo Ai (Ay)", "historical_names": ["Puloway", "Ay", "Wai", "Weh"], "modern_location": "Banda Islands, Maluku, Indonesia", "type": "island", "lat": -4.52, "lon": 129.77, "coord_confidence": "exact", "role": "Westerly Banda island where the English kept a token presence from 1601, shipping nutmeg and mace to Bantam; overrun by the Dutch by 1616.", "spices": ["nutmeg", "mace"], "pages": ["p.238-240"], "quote": {"text": "both being steep-sided, densely forested, hemmed about by coral reefs and unapproachable during the monsoon months.", "page": "p.239"}},
+    {"key": "pulo_run", "name": "Pulo Run (Roon)", "historical_names": ["Pularoone", "Roon"], "modern_location": "Banda Islands, Maluku, Indonesia", "type": "island", "lat": -4.55, "lon": 129.68, "coord_confidence": "exact", "role": "England's first eastern possession (1616), held by Courthope until 1620; later depopulated and stripped of nutmeg trees, and ceded at Breda (1667).", "spices": ["nutmeg", "mace"], "pages": ["p.238-241", "p.245"], "quote": {"text": "Thus did England too, and hence the future British Empire, gain its first possession in the East.", "page": "p.240"}},
+    {"key": "ternate", "name": "Ternate", "historical_names": [], "modern_location": "North Maluku, Indonesia", "type": "production_region", "lat": 0.79, "lon": 127.37, "coord_confidence": "exact", "role": "Clove island whose Sultan Said welcomed the Dutch in 1599. Allied with the VOC against Tidore in 1605, but under 'Extirpation' its clove growing was suppressed.", "spices": ["cloves"], "pages": ["p.233-237"], "quote": {"text": "Less favoured villages, especially in the north Moluccas, were forbidden to cultivate cloves on pain of death and destruction.", "page": "p.237"}},
+    {"key": "tidore", "name": "Tidore", "historical_names": [], "modern_location": "North Maluku, Indonesia", "type": "production_region", "lat": 0.68, "lon": 127.40, "coord_confidence": "exact", "role": "Site of the Hispano-Portuguese fort taken by the Dutch in 1605; source of the clove seedlings transplanted to Ambon; Spanish outpost until 1648.", "spices": ["cloves"], "pages": ["p.234", "p.236-237"], "quote": {"text": "The Spanish would retain an outpost in Tidore until 1648, but the Dutch position was by far the stronger", "page": "p.237"}},
+    {"key": "moluccas", "name": "North Moluccas", "historical_names": [], "modern_location": "North Maluku, Indonesia", "type": "production_region", "lat": 0.8, "lon": 127.4, "coord_confidence": "region", "role": "Original clove islands. Their output was deliberately suppressed by Dutch punitive expeditions from about 1630, and spices 'smuggled' from them still reached English holds via Makassar and Borneo.", "spices": ["cloves"], "pages": ["p.237", "p.245"], "quote": {"text": "Under a policy succinctly known as ‘Extirpation’, clove-farming villages were burnt, clove pickers hunted down by the hundred, and clove trees uprooted in their tens of thousands.", "page": "p.237"}},
+    {"key": "ambon", "name": "Ambon (Amboyna)", "historical_names": ["Amboyna", "Amboina"], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -3.70, "lon": 128.18, "coord_confidence": "exact", "role": "Portuguese headquarters in the Spice Islands from about 1570, where clove culture was introduced. Taken by the VOC in 1605 (Castle Victoria), it became the VOC's designated clove island and was the scene of the 1623 Amboina Massacre.", "spices": ["cloves"], "pages": ["p.234-237", "p.243-244"], "quote": {"text": "Favoured villages, especially in Ambon, were forced to cultivate cloves and nothing else, so rendering them dependent on the Dutch for all foodstuffs.", "page": "p.237"}},
+    {"key": "ceram", "name": "Ceram (Seram)", "historical_names": [], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -3.1, "lon": 129.5, "coord_confidence": "region", "role": "Large island with wild clove stock improved for cultivation. Its unadministered parts suffered Dutch punitive expeditions, and it supplied slaves for the Banda perken.", "spices": ["cloves"], "pages": ["p.234", "p.237", "p.242"], "quote": {"text": "the improvement of wild stock indigenous to the dense forests of Ceram, the large but little explored island that all but engulfs Ambon.", "page": "p.234"}},
+    {"key": "new_guinea", "name": "New Guinea", "historical_names": [], "modern_location": "New Guinea", "type": "region", "lat": -4.0, "lon": 138.0, "coord_confidence": "region", "role": "Source, with Ceram, of slaves imported to work the Banda nutmeg perken.", "spices": [], "pages": ["p.242"], "quote": {"text": "The slaves were imported, mostly from the jungles of Ceram, New Guinea and other unadministered islands", "page": "p.242"}},
+    {"key": "makassar", "name": "Makassar", "historical_names": [], "modern_location": "South Sulawesi, Indonesia", "type": "port", "lat": -5.13, "lon": 119.41, "coord_confidence": "exact", "role": "Sulawesi port-city 'renowned for its cartaz-busting impertinence'. It was a traditional trading partner of the Bandas, a relay for English nutmeg shipments to Bantam, and an outlet for 'smuggled' Moluccan spices.", "spices": ["nutmeg", "mace", "cloves"], "pages": ["p.238", "p.245"], "quote": {"text": "Thence mace and nutmegs were shipped back to Bantam, mostly by hired junk and prahu and often via Makassar.", "page": "p.238"}},
+    {"key": "java", "name": "Java", "historical_names": [], "modern_location": "Java, Indonesia", "type": "region", "lat": -7.0, "lon": 110.0, "coord_confidence": "region", "role": "Its traders were traditional partners of the Bandanese. Deported Bandanese were sold into slavery here.", "spices": ["nutmeg", "mace"], "pages": ["p.238", "p.242"], "quote": {"text": "some being traditional trading partners from Java and Makassar (a Sulawesi port-city renowned for its cartaz-busting impertinence)", "page": "p.238"}},
+    {"key": "manila", "name": "Manila", "historical_names": [], "modern_location": "Philippines", "type": "port", "lat": 14.59, "lon": 120.97, "coord_confidence": "exact", "role": "Base of the Spanish expedition that briefly drove the Dutch from the north Moluccas in 1606.", "spices": [], "pages": ["p.237"], "quote": {"text": "Though a Spanish expedition from Manila would drive them out of the north Moluccas in 1606, they would be back in Ternate by the end of that year.", "page": "p.237"}},
+    {"key": "borneo", "name": "Borneo", "historical_names": [], "modern_location": "Borneo", "type": "region", "lat": -1.5, "lon": 114.5, "coord_confidence": "region", "role": "Outlet, with Makassar, for Moluccan spices 'smuggled' by prahu and pinnace into English hands; source of edible birds' nests.", "spices": ["cloves", "nutmeg"], "pages": ["p.228", "p.245"], "quote": {"text": "Spices from the Moluccas, ‘smuggled’, as the Dutch would have it, by prahu and pinnace to Makassar and Borneo, still found their way in limited quantities into English holds.", "page": "p.245"}},
+    {"key": "bengkulu", "name": "Bengkulu (Benkulen; Fort York / Fort Marlborough)", "historical_names": ["Benkulen", "Fort York", "Fort Marlborough"], "modern_location": "Bengkulu, Sumatra, Indonesia", "type": "port", "lat": -3.80, "lon": 102.27, "coord_confidence": "exact", "role": "English East India Company pepper factory in south-west Sumatra after the loss of Bantam; the source of much of Bantam's pepper. A place of little profit and ill repute.", "spices": ["pepper"], "pages": ["p.245"], "quote": {"text": "pepper, even after the loss of Bantam, still justified an East India Company factory at Bengkulu (Benkulen) at the south-west end of Sumatra — which was where much of Bantam’s stock came from anyway.", "page": "p.245"}},
+    {"key": "melaka", "name": "Melaka (Malacca)", "historical_names": [], "modern_location": "Malaysia", "type": "emporium", "lat": 2.19, "lon": 102.25, "coord_confidence": "exact", "role": "Still a major spice entrepôt, especially for spices bound for China, when the Dutch took it in 1641; its trade was then diverted to Batavia.", "spices": ["cloves", "nutmeg", "mace"], "pages": ["p.230", "p.246-247"], "quote": {"text": "Melaka, the third of Albuquerque’s great bastions and still a major entrepot for spices, especially those destined for China, was taken by the Dutch in 1641.", "page": "p.246"}},
+    {"key": "guangzhou", "name": "China (Canton as representative)", "historical_names": [], "modern_location": "Guangdong, China", "type": "port", "lat": 23.13, "lon": 113.26, "coord_confidence": "region", "role": "Destination of many spices passing through Melaka; later the source of tea that came to exceed the English Company's other imports. The book names no Chinese port.", "spices": ["cloves", "nutmeg", "mace"], "pages": ["p.246"], "quote": {"text": "still a major entrepot for spices, especially those destined for China", "page": "p.246"}},
+    {"key": "hormuz", "name": "Hormuz", "historical_names": [], "modern_location": "Iran", "type": "port", "lat": 27.10, "lon": 56.45, "coord_confidence": "exact", "role": "The Estado da India's western bastion, which fell to an Anglo-Persian attack in 1621.", "spices": [], "pages": ["p.246"], "quote": {"text": "Hormuz, the estado’s western bastion at the mouth of the Persian Gulf, fell to a joint Anglo-Persian attack in 1621", "page": "p.246"}},
+    {"key": "kandy", "name": "Kandy", "historical_names": [], "modern_location": "Sri Lanka", "type": "inland_city", "lat": 7.29, "lon": 80.63, "coord_confidence": "exact", "role": "Sri Lankan kingdom that fought the Portuguese in the 1630s and allied with the Dutch.", "spices": ["cinnamon"], "pages": ["p.247"], "quote": {"text": "Heavy fighting in the 1630s between the Portuguese and the kingdom of Kandy left the Portuguese enfeebled and Kandy anxious for an ally.", "page": "p.247"}},
+    {"key": "batticaloa", "name": "Batticaloa", "historical_names": [], "modern_location": "Eastern Province, Sri Lanka", "type": "port", "lat": 7.71, "lon": 81.69, "coord_confidence": "exact", "role": "First Portuguese position in Sri Lanka taken by the Dutch, in 1638. The text places it on the west coast, but it is on the east coast.", "spices": ["cinnamon"], "pages": ["p.247"], "quote": {"text": "expelling the Portuguese from Batticaloa on the west coast in 1638", "page": "p.247"}},
+    {"key": "colombo", "name": "Colombo", "historical_names": [], "modern_location": "Sri Lanka", "type": "port", "lat": 6.94, "lon": 79.84, "coord_confidence": "exact", "role": "Portuguese cinnamon centre that fell to the VOC after a long siege in 1656.", "spices": ["cinnamon"], "pages": ["p.235", "p.247"], "quote": {"text": "Colombo fell after a long siege in 1656", "page": "p.247"}},
+    {"key": "sri_lanka", "name": "Sri Lanka (Ceylon)", "historical_names": ["Ceylon"], "modern_location": "Sri Lanka", "type": "production_region", "lat": 7.8, "lon": 80.7, "coord_confidence": "region", "role": "Source of the famous cinnamon that the VOC took over from the Portuguese (1638-58); pepper cultivation also spread here.", "spices": ["cinnamon", "pepper"], "pages": ["p.232", "p.247"], "quote": {"text": "Indian pepper as well as Sri Lankan cinnamon was thus added to the VOC’s portfolio of spices", "page": "p.247"}},
+    {"key": "tuticorin", "name": "Tuticorin", "historical_names": [], "modern_location": "Thoothukudi, Tamil Nadu, India", "type": "port", "lat": 8.79, "lon": 78.13, "coord_confidence": "exact", "role": "Coromandel port taken by the Dutch from the Portuguese in about 1658.", "spices": [], "pages": ["p.247"], "quote": {"text": "The Coromandel ports of Tuticorin and Negapatnam were taken a year later", "page": "p.247"}},
+    {"key": "nagapattinam", "name": "Negapatnam (Nagapattinam)", "historical_names": ["Negapatnam"], "modern_location": "Tamil Nadu, India", "type": "port", "lat": 10.77, "lon": 79.84, "coord_confidence": "exact", "role": "Coromandel port taken by the Dutch from the Portuguese in about 1658.", "spices": [], "pages": ["p.247"], "quote": {"text": "The Coromandel ports of Tuticorin and Negapatnam were taken a year later", "page": "p.247"}},
+    {"key": "cape_comorin", "name": "Cape Comorin", "historical_names": [], "modern_location": "Kanyakumari, Tamil Nadu, India", "type": "cape", "lat": 8.08, "lon": 77.55, "coord_confidence": "exact", "role": "Chokepoint added for routes between Coromandel/Sri Lanka and Malabar (geography requires it).", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "quilon", "name": "Quilon (Kollam)", "historical_names": [], "modern_location": "Kerala, India", "type": "port", "lat": 8.89, "lon": 76.59, "coord_confidence": "exact", "role": "Malabar pepper port taken by the Dutch in 1661-2.", "spices": ["pepper"], "pages": ["p.247"], "quote": {"text": "those of Malabar — Quilon, Cannanore and Cochin — in 1661—2.", "page": "p.247"}},
+    {"key": "cochin", "name": "Cochin (Kochi)", "historical_names": [], "modern_location": "Kerala, India", "type": "port", "lat": 9.96, "lon": 76.24, "coord_confidence": "exact", "role": "Malabar pepper port taken by the Dutch in 1661-2.", "spices": ["pepper"], "pages": ["p.235", "p.247"], "quote": {"text": "those of Malabar — Quilon, Cannanore and Cochin — in 1661—2.", "page": "p.247"}},
+    {"key": "cannanore", "name": "Cannanore", "historical_names": [], "modern_location": "Kerala, India", "type": "port", "lat": 11.87, "lon": 75.37, "coord_confidence": "exact", "role": "Malabar pepper port taken by the Dutch in 1661-2.", "spices": ["pepper"], "pages": ["p.247"], "quote": {"text": "those of Malabar — Quilon, Cannanore and Cochin — in 1661—2.", "page": "p.247"}},
+    {"key": "malabar", "name": "Malabar Coast", "historical_names": [], "modern_location": "Kerala, India", "type": "production_region", "lat": 10.8, "lon": 76.1, "coord_confidence": "region", "role": "Pepper coast where cultivation was being extended north towards Goa. VOC posts here matched the English Company's, and Dutch fine spices were again shipped here via the Malacca Strait.", "spices": ["pepper"], "pages": ["p.232", "p.246-247"], "quote": {"text": "To meet the growing demand, cultivation was being extended up the Malabar coast towards Goa, across the water to Sri Lanka and Malaya", "page": "p.232-233"}},
+    {"key": "madras", "name": "Madras (Chennai)", "historical_names": [], "modern_location": "Chennai, Tamil Nadu, India", "type": "port", "lat": 13.08, "lon": 80.29, "coord_confidence": "exact", "role": "Acquired and fortified by the English East India Company in 1640 as it turned to Indian cottons.", "spices": [], "pages": ["p.246"], "quote": {"text": "Madras (Chennai) was acquired and fortified in 1640, Bombay (Mumbai) in 1668, and Calcutta (Kolkata) in 1689.", "page": "p.246"}},
+    {"key": "bombay", "name": "Bombay (Mumbai)", "historical_names": [], "modern_location": "Mumbai, India", "type": "port", "lat": 18.95, "lon": 72.83, "coord_confidence": "exact", "role": "Passed to the English as part of Catherine of Braganza's dowry; acquired in 1668.", "spices": [], "pages": ["p.246"], "quote": {"text": "Bombay passed peacefully to the English as part of the dowry of Charles II’s bride, Catherine of Braganza.", "page": "p.246"}},
+    {"key": "calcutta", "name": "Calcutta (Kolkata)", "historical_names": [], "modern_location": "Kolkata, West Bengal, India", "type": "port", "lat": 22.57, "lon": 88.36, "coord_confidence": "exact", "role": "Acquired by the English Company in 1689.", "spices": [], "pages": ["p.246"], "quote": {"text": "Madras (Chennai) was acquired and fortified in 1640, Bombay (Mumbai) in 1668, and Calcutta (Kolkata) in 1689.", "page": "p.246"}},
+    {"key": "singapore", "name": "Singapore", "historical_names": [], "modern_location": "Singapore", "type": "port", "lat": 1.29, "lon": 103.85, "coord_confidence": "exact", "role": "Named as one of the few new ports added to the old spice sea-lanes after the 17th century.", "spices": [], "pages": ["p.248"], "quote": {"text": "Save for the addition of a few new ports, like Singapore, spices would continue to travel west along the sea-lanes pioneered by Hippalos, da Gama, Dias and d’Elcano.", "page": "p.248"}}
+  ],
+  "routes": [
+    {
+      "key": "ch13_ceulen_batavia_holland",
+      "name": "VOC return voyage of the Ceulen: Batavia to Holland",
+      "route_kind": "trade",
+      "waypoints": ["batavia", "sunda_strait", "cape_of_good_hope", "amsterdam"],
+      "legs": [
+        {"from": "batavia", "to": "sunda_strait", "mode": "sea_coastal", "note": "January 1697 (strait implied)"},
+        {"from": "sunda_strait", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "amsterdam", "mode": "sea_open", "note": "'for Holland' (Amsterdam as representative)"}
+      ],
+      "commodities": {"spices": ["black pepper (580,000 ponds, loose, as ballast)", "white pepper", "ginger", "nutmeg", "cloves (312 bags behind a bulkhead)", "cardamom", "cinnamon (baled, top three layers)", "benzoin"], "other": ["Japanese copper", "Siamese tin", "sappan-wood (brazil-wood)", "saltpetre", "chinaware", "cottons", "silk yarn", "drugs", "indigo", "birds' nests", "civet", "Chinese tea"]},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": ["Ceulen, East Indiaman of c.300 tons, forty guns"],
+      "seasonality": "departed January",
+      "duration": "",
+      "method": "Stowage system: dense goods and loose pepper as ballast, saltpetre and spices as dunnage, cargo proper in six roped layers; officers' private goods in cabins",
+      "period_label": "1697 (typical of the 17th century)",
+      "period_start": 1697, "period_end": 1697,
+      "summary": "The Ceulen's hold, which Glamann calls typical of VOC return ships, shows how spices travelled. Loose black pepper (about the ship's own weight) went in with Japanese copper and Siamese tin as ballast. Cloves were walled off behind a bulkhead, and chinaware, textiles and finally baled cinnamon were stacked on top. Keay stresses that no ship carried only spices.",
+      "evidence": "explicit",
+      "pages": ["p.227-229"],
+      "quotes": [
+        {"text": "No ships plied the spice route loaded only with spices.", "page": "p.227"},
+        {"text": "when she sailed from Batavia (Jakarta) for Holland in January 1697, her crew numbered 105", "page": "p.228"},
+        {"text": "a hefty 580,000 ponds of loose black pepper (which was about the same weight as the ship itself). This was just the ballast.", "page": "p.228"},
+        {"text": "‘The cargo of the Ceulen,’ says Glamann, was ‘typical of a large number of the returning ships’.", "page": "p.229"}
+      ]
+    },
+    {
+      "key": "ch13_davis_aceh_1599",
+      "name": "Second Dutch (de Houtman) voyage to Aceh with John Davis as pilot",
+      "route_kind": "voyage",
+      "waypoints": ["amsterdam", "cape_of_good_hope", "aceh"],
+      "legs": [
+        {"from": "amsterdam", "to": "cape_of_good_hope", "mode": "sea_open", "note": "departure port not named"},
+        {"from": "cape_of_good_hope", "to": "aceh", "mode": "sea_open", "note": "arrived 1599; de Houtman and 68 men killed by the Acehnese"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": ["Dutch", "English pilot (John Davis)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Trading visit for pepper; it ended in a massacre, but Davis's report shaped English plans",
+      "period_label": "1598-1600",
+      "period_start": 1598, "period_end": 1600,
+      "summary": "On de Houtman's second voyage (1599), Davis found Aceh awash with pepper and the Portuguese at Melaka too short of ships to interfere. De Houtman was killed there, but the sultan favoured the English. Davis recommended Aceh to the new English East India Company.",
+      "evidence": "explicit",
+      "pages": ["p.230"],
+      "quotes": [
+        {"text": "John Davis, the Arctic explorer, had been to Aceh in 1599 as pilot on de Houten’s second voyage. He found the place awash with pepper and the Portuguese in Melaka too ill supplied with shipping to interfere.", "page": "p.230"}
+      ]
+    },
+    {
+      "key": "ch13_lancaster_first_eic_voyage",
+      "name": "Lancaster's first East India Company voyage: London-Aceh-Bantam-London",
+      "route_kind": "trade",
+      "waypoints": ["london", "cape_of_good_hope", "madagascar", "aceh", "strait_of_malacca", "aceh", "sumatra_west_coast", "sunda_strait", "banten", "cape_of_good_hope", "london"],
+      "legs": [
+        {"from": "london", "to": "cape_of_good_hope", "mode": "sea_open", "note": "1601; four 'tall ships', £27,000 in coin and merchandise"},
+        {"from": "cape_of_good_hope", "to": "madagascar", "mode": "sea_coastal", "note": "provisioning"},
+        {"from": "madagascar", "to": "aceh", "mode": "sea_open", "note": "pepper nearly 3d. a pound"},
+        {"from": "aceh", "to": "strait_of_malacca", "mode": "sea_coastal", "note": "seized a Portuguese carrack laden with Indian textiles at the strait's mouth"},
+        {"from": "strait_of_malacca", "to": "aceh", "mode": "sea_coastal", "note": "doubled back; one ship sent home"},
+        {"from": "aceh", "to": "sumatra_west_coast", "mode": "sea_coastal", "note": "down the west coast; another ship loaded pepper on the Sumatran coast"},
+        {"from": "sumatra_west_coast", "to": "sunda_strait", "mode": "sea_coastal", "note": ""},
+        {"from": "sunda_strait", "to": "banten", "mode": "sea_coastal", "note": "first English factory founded; factors left behind"},
+        {"from": "banten", "to": "cape_of_good_hope", "mode": "sea_open", "note": "near-disaster off the Cape"},
+        {"from": "cape_of_good_hope", "to": "london", "mode": "sea_open", "note": "all four ships home in 1603; about a million pounds of pepper"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": ["Indian textiles (captured)", "coin"]},
+      "carriers": ["English East India Company"],
+      "vessels": ["four 'tall ships'", "captured Portuguese carrack"],
+      "seasonality": "",
+      "duration": "1601-1603",
+      "method": "Purchase of pepper funded partly by piracy disguised as the work of Aceh's corsairs; establishment of a factory with resident factors",
+      "period_label": "1601-1603",
+      "period_start": 1601, "period_end": 1603,
+      "summary": "Lancaster sailed via the Cape and Madagascar to Aceh, financed purchases by seizing a Portuguese textile carrack, loaded pepper along Sumatra, and passed the Sunda Strait to Bantam to found the first English factory. About a million pounds of pepper, a quarter of Europe's annual consumption, reached London in 1603 and crashed the price. The Dutch landed three times as much that year.",
+      "evidence": "explicit",
+      "pages": ["p.230-232"],
+      "quotes": [
+        {"text": "Stopping to provision at the Cape and in Madagascar, he set a course for Aceh at the tip of Sumatra.", "page": "p.230"},
+        {"text": "Lancaster augmented the value of his trading capital by seizing a Portuguese carrack laden with Indian textiles at the mouth of the Malacca Strait.", "page": "p.231"},
+        {"text": "Lancaster doubled back to Aceh and, with fond farewells to the sultan, sailed down the island’s west coast and through the Sunda Strait to Bantam in Java.", "page": "p.231"},
+        {"text": "something like a million pounds (0.5 million kg) of pepper were triumphantly unloaded. At the time this represented about a quarter of Europe’s entire annual consumption.", "page": "p.231"}
+      ]
+    },
+    {
+      "key": "ch13_english_pepper_reexport_levant",
+      "name": "English pepper re-exported to the eastern Mediterranean",
+      "route_kind": "trade",
+      "waypoints": ["london", "strait_of_gibraltar", "levant"],
+      "legs": [
+        {"from": "london", "to": "strait_of_gibraltar", "mode": "sea_open", "note": ""},
+        {"from": "strait_of_gibraltar", "to": "levant", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": ["English (Levant Company)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Re-export, which eventually took four-fifths of the English Company's pepper imports (more for the Dutch); the reversal of the old Levant flow",
+      "period_label": "by 1615",
+      "period_start": 1609, "period_end": 1650,
+      "summary": "Cheap Cape-route pepper ended Red Sea competition. By 1615 London's Levant Company was sending pepper to the eastern Mediterranean rather than importing it from there. Re-exports to the rest of Europe absorbed most of the companies' pepper.",
+      "evidence": "explicit",
+      "pages": ["p.232"],
+      "quotes": [
+        {"text": "by 1615 London’s Levant Company, instead of importing pepper from the eastern Mediterranean, was exporting it to the eastern Mediterranean.", "page": "p.232"},
+        {"text": "the re-export of spices to elsewhere in Europe, which would eventually account for four-fifths of the English Company’s pepper imports and still more of the Dutch Company’s", "page": "p.232"}
+      ]
+    },
+    {
+      "key": "ch13_van_neck_detachment_spice_islands",
+      "name": "First Dutch ships in the Spice Islands: van Neck's detachment to Banda and Ternate",
+      "route_kind": "voyage",
+      "waypoints": ["banten", "banda_islands", "ternate"],
+      "legs": [
+        {"from": "banten", "to": "banda_islands", "mode": "sea_coastal", "note": "detachment from van Neck's Bantam fleet (departure point implied); orang kaya provided a cargo"},
+        {"from": "banda_islands", "to": "ternate", "mode": "sea_open", "note": "Sultan Said came out in a royal fleet of kora-kora"}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace", "cloves"], "other": []},
+      "carriers": ["Dutch"],
+      "vessels": ["kora-kora (long canoes, up to a hundred paddlers)"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Trading visit presented as ending Portuguese pretensions; navigation by van Linschoten's maps",
+      "period_label": "1599 (second visit 1601)",
+      "period_start": 1599, "period_end": 1601,
+      "summary": "A detachment of van Neck's 1598-9 fleet was the first Dutch presence in the Spice Islands. At Banda the orang kaya supplied a cargo, and at Ternate Sultan Said was rowed out by kora-kora to greet them. Keay says this gave Amsterdam a well-founded claim to precedence over London in the fine-spice trade.",
+      "evidence": "explicit",
+      "pages": ["p.233-234"],
+      "quotes": [
+        {"text": "Calling at both the mace-and-nutmeg Banda Islands and at clove-producing Ternate, the Dutch announced that they had come to end Portuguese pretensions", "page": "p.233-234"},
+        {"text": "Banda’s orang kaya (leading citizens or village chiefs) had provided a cargo.", "page": "p.234"}
+      ]
+    },
+    {
+      "key": "ch13_clove_transplant_tidore_ambon",
+      "name": "Clove seedlings transplanted from Tidore to Ambon",
+      "route_kind": "trade",
+      "waypoints": ["tidore", "ambon"],
+      "legs": [
+        {"from": "tidore", "to": "ambon", "mode": "sea_open", "note": "plus improvement of wild Ceram stock"}
+      ],
+      "commodities": {"spices": ["cloves (seedlings)"], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transplantation of seedlings to create clove culture for Christian converts around the new Portuguese headquarters",
+      "period_label": "c. 1570s",
+      "period_start": 1570, "period_end": 1599,
+      "summary": "After moving their Spice Islands headquarters to Ambon about thirty years before 1599, the Portuguese introduced clove growing there using seedlings from Tidore and improved wild stock from Ceram. Keay calls this the clove's 'first island-hop', ending the north Moluccan monopoly. It later allowed the Dutch to concentrate clove growing on Ambon.",
+      "evidence": "explicit",
+      "pages": ["p.234"],
+      "quotes": [
+        {"text": "This seems to have involved the transplantation of seedlings from Tidore as well as the improvement of wild stock indigenous to the dense forests of Ceram", "page": "p.234"},
+        {"text": "cloves had thus performed their first island-hop; European initiative had ended the north Moluccan monopoly of one of the most valuable spices", "page": "p.234"}
+      ]
+    },
+    {
+      "key": "ch13_middleton_red_dragon_1605",
+      "name": "Middleton's second EIC voyage: Bantam to Ambon and Ternate (Red Dragon)",
+      "route_kind": "trade",
+      "waypoints": ["banten", "ambon", "ternate", "banten"],
+      "legs": [
+        {"from": "banten", "to": "ambon", "mode": "sea_coastal", "note": "two ships left at Bantam to load pepper; crews dying of dysentery"},
+        {"from": "ambon", "to": "ternate", "mode": "sea_open", "note": "Ambon's cloves lost when the Dutch took Castle Victoria"},
+        {"from": "ternate", "to": "banten", "mode": "sea_coastal", "note": "part-load of cloves only; ordered away after the Dutch took Tidore"}
+      ],
+      "commodities": {"spices": ["cloves", "pepper"], "other": []},
+      "carriers": ["English East India Company"],
+      "vessels": ["Red Dragon", "Ascension"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Attempted purchase of fine spices relying on Drake's 'treaty' with Ternate; thwarted by Dutch conquest",
+      "period_label": "1604-1606",
+      "period_start": 1604, "period_end": 1606,
+      "summary": "Middleton left two ships loading pepper at Bantam and took two to Ambon for cloves. He had just obtained permission to buy when van der Hagen's VOC fleet took the fort. He then got only a part-load at Ternate before the Dutch took Tidore and had him expelled.",
+      "evidence": "explicit",
+      "pages": ["p.234-236"],
+      "quotes": [
+        {"text": "Coming from Bantam, where he had left two ships to load with pepper, Middleton had taken his other two vessels to seek out the finer spices so desired by the Company’s directors.", "page": "p.235"},
+        {"text": "Only a part-load of cloves had been hauled aboard the Red Dragon before the Dutch fleet, in uneasy alliance with Ternate’s sultan, anchored before the Portuguese fort on Tidore.", "page": "p.236"}
+      ]
+    },
+    {
+      "key": "ch13_ascension_bandas_1605",
+      "name": "EIC ships cruising the Bandas for nutmeg (Ascension 1605, Hector 1609, Expedition 1610)",
+      "route_kind": "trade",
+      "waypoints": ["ambon", "banda_islands"],
+      "legs": [
+        {"from": "ambon", "to": "banda_islands", "mode": "sea_open", "note": "'only a day and a half's sailing'"}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace"], "other": []},
+      "carriers": ["English East India Company"],
+      "vessels": ["Ascension", "Hector", "Expedition"],
+      "seasonality": "",
+      "duration": "a day and a half from Ambon",
+      "method": "Purchase from Bandanese orang kaya despite Dutch 'exclusive' agreements",
+      "period_label": "1605-1610",
+      "period_start": 1605, "period_end": 1610,
+      "summary": "The Ascension was sent post-haste from Ambon to the Bandas, a day and a half away, to get nutmeg ahead of the Dutch. Later EIC ships cruised the islands 'with impunity'. The Dutch claimed exclusive rights from 1605, but the Bandanese sold to all comers.",
+      "evidence": "explicit",
+      "pages": ["p.236", "p.238-239"],
+      "quotes": [
+        {"text": "One ship, the Ascension, was accordingly sent post-haste to the Bandas; meanwhile Middleton in the Red Dragon made heavy weather en route to Ternate.", "page": "p.236"},
+        {"text": "The Bandas being only a day and a half’s sailing from now Dutch Ambon", "page": "p.238"},
+        {"text": "Meanwhile the Ascension in 1605, then the Hector in 1609 and the Expedition in 1610 cruised with impunity about the islands", "page": "p.239"}
+      ]
+    },
+    {
+      "key": "ch13_van_der_hagen_conquest_1605",
+      "name": "Van der Hagen's VOC fleet ejects the Portuguese from Ambon and Tidore",
+      "route_kind": "military",
+      "waypoints": ["ambon", "tidore"],
+      "legs": [
+        {"from": "ambon", "to": "tidore", "mode": "sea_open", "note": "Castle Victoria taken without a shot; three-day bombardment of Tidore fort, which exploded; part of the fleet went to the Bandas"}
+      ],
+      "commodities": {"spices": ["cloves"], "other": []},
+      "carriers": ["Dutch (VOC)", "Ternatean allies"],
+      "vessels": ["VOC fleet, over 1,500 men"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest to secure exclusive control of the clove trade",
+      "period_label": "1605",
+      "period_start": 1605, "period_end": 1605,
+      "summary": "Ordered to eject the Portuguese from all the Spice Islands, van der Hagen's fleet took Ambon's Castle Victoria peacefully and then stormed Tidore's fort with Ternatean help. Keay says this began a chain of Dutch takeovers that within half a century included Melaka, Colombo and Cochin, and gave the Dutch control of the clove trade.",
+      "evidence": "explicit",
+      "pages": ["p.235-237"],
+      "quotes": [
+        {"text": "a vast VOC fleet commanded by Steven van der Hagen, carrying over fifteen hundred men, and under orders to eject the Portuguese from all the Spice Islands.", "page": "p.235"},
+        {"text": "Castle Victoria thus passed from the Estado da India to the VOC without a shot being fired.", "page": "p.235"}
+      ]
+    },
+    {
+      "key": "ch13_spanish_manila_moluccas_1606",
+      "name": "Spanish expedition from Manila to the north Moluccas",
+      "route_kind": "military",
+      "waypoints": ["manila", "ternate"],
+      "legs": [
+        {"from": "manila", "to": "ternate", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["cloves"], "other": []},
+      "carriers": ["Spanish"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Military expedition; Spain then held an outpost on Tidore until 1648",
+      "period_label": "1606-1648",
+      "period_start": 1606, "period_end": 1648,
+      "summary": "A Spanish expedition from Manila briefly drove the Dutch from the north Moluccas in 1606, but they were back on Ternate by year's end. Spain kept a Tidore outpost until 1648, though the Dutch held the stronger position.",
+      "evidence": "explicit",
+      "pages": ["p.237"],
+      "quotes": [
+        {"text": "Though a Spanish expedition from Manila would drive them out of the north Moluccas in 1606, they would be back in Ternate by the end of that year.", "page": "p.237"}
+      ]
+    },
+    {
+      "key": "ch13_extirpation_clove_restriction",
+      "name": "'Extirpation': clove growing confined to Ambon",
+      "route_kind": "ban_or_diversion",
+      "waypoints": ["moluccas", "ceram", "ambon"],
+      "legs": [
+        {"from": "moluccas", "to": "ceram", "mode": "sea_open", "note": "punitive expeditions against north Moluccan and unadministered Ceram clove villages"},
+        {"from": "ceram", "to": "ambon", "mode": "sea_coastal", "note": "production concentrated in favoured Ambon villages"}
+      ],
+      "commodities": {"spices": ["cloves"], "other": ["foodstuffs (supplied by the Dutch to clove-only villages)"]},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Production monopoly: clove trees uprooted and villages burnt outside designated areas; designated villages forced into clove monoculture and debt bondage",
+      "period_label": "c. 1630 onwards",
+      "period_start": 1630, "period_end": 1700,
+      "summary": "As Ambon and Ceram's output rose, the VOC treated north Moluccan cloves as unwelcome competition. From about 1630 its expeditions burnt villages and uprooted clove trees by the tens of thousands, banning growing in the north Moluccas and forcing Ambon villages into clove monoculture. The aim was to match supply to demand and keep prices high. Keay doubts the policy even paid once enforcement costs are counted.",
+      "evidence": "explicit",
+      "pages": ["p.233", "p.237"],
+      "quotes": [
+        {"text": "since, as the Portuguese had discovered, controlling the spice trade by policing the movement of spices was expensive and not always effective, the obvious answer lay in controlling production.", "page": "p.233"},
+        {"text": "Under a policy succinctly known as ‘Extirpation’, clove-farming villages were burnt, clove pickers hunted down by the hundred, and clove trees uprooted in their tens of thousands.", "page": "p.237"},
+        {"text": "Less favoured villages, especially in the north Moluccas, were forbidden to cultivate cloves on pain of death and destruction.", "page": "p.237"}
+      ]
+    },
+    {
+      "key": "ch13_banda_traditional_partners",
+      "name": "Bandanese nutmeg sold to traditional Javanese and Makassarese traders",
+      "route_kind": "trade",
+      "waypoints": ["banda_islands", "makassar", "java"],
+      "legs": [
+        {"from": "banda_islands", "to": "makassar", "mode": "sea_open", "note": ""},
+        {"from": "makassar", "to": "java", "mode": "sea_coastal", "note": "Java and Makassar named as traditional partners; sequence not stated"}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace"], "other": []},
+      "carriers": ["Javanese", "Makassarese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Free sale by orang kaya to all comers in defiance of Dutch exclusive contracts; Makassar 'cartaz-busting'",
+      "period_label": "to 1621",
+      "period_start": 1500, "period_end": 1621,
+      "summary": "The Bandanese ignored the Dutch exclusive treaties, which no single body of orang kaya could enforce, and kept selling nutmeg and mace to traditional partners from Java and Makassar and to the English.",
+      "evidence": "explicit",
+      "pages": ["p.238"],
+      "quotes": [
+        {"text": "the Bandanese continued to sell to all-comers, some being traditional trading partners from Java and Makassar (a Sulawesi port-city renowned for its cartaz-busting impertinence) and others being representatives of the English East India Company.", "page": "p.238"}
+      ]
+    },
+    {
+      "key": "ch13_english_run_ai_bantam_nutmeg",
+      "name": "English nutmeg and mace from Pulo Run and Pulo Ai to Bantam via Makassar",
+      "route_kind": "trade",
+      "waypoints": ["banten", "pulo_ai", "pulo_run", "makassar", "banten"],
+      "legs": [
+        {"from": "banten", "to": "pulo_ai", "mode": "sea_coastal", "note": "1601: factors left at Bantam by Lancaster sailed east for nutmegs"},
+        {"from": "pulo_ai", "to": "pulo_run", "mode": "sea_coastal", "note": "token English presence on both westerly islands"},
+        {"from": "pulo_run", "to": "makassar", "mode": "sea_open", "note": "hired junk and prahu, often via Makassar; islands unapproachable in the monsoon months"},
+        {"from": "makassar", "to": "banten", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace"], "other": []},
+      "carriers": ["English East India Company factors", "hired Asian crews"],
+      "vessels": ["hired junk", "prahu"],
+      "seasonality": "Run and Ai unapproachable during the monsoon months",
+      "duration": "",
+      "method": "Small factory presence and purchase from orang kaya, shipped by hired local craft; protected by Bandanese hostility to the Dutch",
+      "period_label": "1601-1620",
+      "period_start": 1601, "period_end": 1620,
+      "summary": "From 1601 a few English factors from Bantam held Pulo Ai and Pulo Run and shipped nutmeg and mace back to Bantam, mostly in hired junks and prahus and often via Makassar. Run became England's first eastern possession (1616) and was defended by Courthope until his death in 1620. The English gave up all Spice Island rights at Breda in 1667.",
+      "evidence": "explicit",
+      "pages": ["p.238-241", "p.245"],
+      "quotes": [
+        {"text": "Thence mace and nutmegs were shipped back to Bantam, mostly by hired junk and prahu and often via Makassar.", "page": "p.238"},
+        {"text": "both being steep-sided, densely forested, hemmed about by coral reefs and unapproachable during the monsoon months.", "page": "p.239"}
+      ]
+    },
+    {
+      "key": "ch13_coen_banda_conquest_1621",
+      "name": "Coen's conquest and depopulation of the Bandas",
+      "route_kind": "military",
+      "waypoints": ["batavia", "great_banda", "pulo_ai", "pulo_run"],
+      "legs": [
+        {"from": "batavia", "to": "great_banda", "mode": "sea_open", "note": "early 1621"},
+        {"from": "great_banda", "to": "pulo_ai", "mode": "sea_coastal", "note": "Ai's islanders suffered a similar fate"},
+        {"from": "pulo_ai", "to": "pulo_run", "mode": "sea_coastal", "note": "Run later de-nutmegged and depopulated"}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace"], "other": ["enslaved Bandanese deported to Java"]},
+      "carriers": ["Dutch (VOC)", "Japanese mercenaries"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest, deportation and slavery to clear the islands for a production monopoly",
+      "period_label": "1621",
+      "period_start": 1621, "period_end": 1621,
+      "summary": "In early 1621 Coen sailed for the Bandas to impose a 'final solution'. Of perhaps fifteen thousand inhabitants about a thousand survived in the islands. Most were deported and sold as slaves in Java, and forty-four orang kaya were executed by samurai from the Dutch factory in Japan.",
+      "evidence": "explicit",
+      "pages": ["p.241-242"],
+      "quotes": [
+        {"text": "In early 1621, just weeks after Courthope’s death, he sailed for the Bandas to supervise their ‘final solution’.", "page": "p.242"},
+        {"text": "Most were deported and then sold into slavery in Java.", "page": "p.242"}
+      ]
+    },
+    {
+      "key": "ch13_voc_nutmeg_monopoly_banda_amsterdam",
+      "name": "VOC nutmeg and mace monopoly: Banda perken to Amsterdam",
+      "route_kind": "trade",
+      "waypoints": ["banda_naira", "batavia", "sunda_strait", "cape_of_good_hope", "amsterdam"],
+      "legs": [
+        {"from": "banda_naira", "to": "batavia", "mode": "sea_coastal", "note": "via Java Sea (implied)"},
+        {"from": "batavia", "to": "sunda_strait", "mode": "sea_coastal", "note": ""},
+        {"from": "sunda_strait", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "amsterdam", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["nutmeg", "mace"], "other": ["slaves imported to Banda from Ceram and New Guinea"]},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Plantation monopoly: 68 perken leased to perkeniers with 25 slaves each, delivering at fixed prices; sold in Amsterdam at c. 12,000% of the Banda price",
+      "period_label": "1621 onwards",
+      "period_start": 1621, "period_end": 1800,
+      "summary": "Coen divided the emptied Bandas into sixty-eight perken worked by imported slaves under a draconian penal code, supplying the VOC with nutmeg and mace at fixed prices. The monopoly was 'moderately effective', and the VOC sold in Amsterdam at about 12,000 per cent of the Banda price.",
+      "evidence": "implied",
+      "pages": ["p.242-243"],
+      "quotes": [
+        {"text": "To provide the VOC with nutmegs and mace in reliable quantities and at fixed prices, the now empty islands were divided into sixty-eight perken, or plots", "page": "p.242"},
+        {"text": "The monopoly was moderately effective, the VOC sold in Amsterdam at around twelve thousand per cent of the price paid in the Bandas", "page": "p.243"}
+      ]
+    },
+    {
+      "key": "ch13_moluccan_smuggling_makassar_borneo",
+      "name": "Moluccan spices 'smuggled' by prahu to Makassar and Borneo for English buyers",
+      "route_kind": "trade",
+      "waypoints": ["moluccas", "makassar", "borneo"],
+      "legs": [
+        {"from": "moluccas", "to": "makassar", "mode": "sea_open", "note": "prahu and pinnace"},
+        {"from": "makassar", "to": "borneo", "mode": "sea_open", "note": "Makassar and Borneo are alternative outlets, not necessarily sequential"}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace"], "other": []},
+      "carriers": ["Asian traders (prahu, pinnace)", "English buyers"],
+      "vessels": ["prahu", "pinnace"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Contraband trade evading the VOC monopoly",
+      "period_label": "after 1624",
+      "period_start": 1624, "period_end": 1700,
+      "summary": "After the English Company left the Moluccas in 1624 and pulled back westward, limited quantities of Moluccan spices still reached English ships, carried by prahu and pinnace to Makassar and Borneo. The Dutch called this smuggling.",
+      "evidence": "explicit",
+      "pages": ["p.245"],
+      "quotes": [
+        {"text": "Spices from the Moluccas, ‘smuggled’, as the Dutch would have it, by prahu and pinnace to Makassar and Borneo, still found their way in limited quantities into English holds.", "page": "p.245"}
+      ]
+    },
+    {
+      "key": "ch13_bengkulu_pepper",
+      "name": "South-west Sumatran pepper: Bengkulu to Bantam and the English Company",
+      "route_kind": "trade",
+      "waypoints": ["bengkulu", "sunda_strait", "banten"],
+      "legs": [
+        {"from": "bengkulu", "to": "sunda_strait", "mode": "sea_coastal", "note": ""},
+        {"from": "sunda_strait", "to": "banten", "mode": "sea_coastal", "note": "much of Bantam's stock came from here; after 1683 the EIC bought directly at its Bengkulu factory"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": ["English East India Company"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Factory purchase of pepper at source (Fort York / Fort Marlborough)",
+      "period_label": "17th-18th c.",
+      "period_start": 1600, "period_end": 1800,
+      "summary": "Much of Bantam's pepper had come from south-west Sumatra. After the English were forced out of Java in 1683, a Company factory at Bengkulu kept them in the pepper trade, though it brought little profit and had an evil reputation.",
+      "evidence": "explicit",
+      "pages": ["p.245"],
+      "quotes": [
+        {"text": "pepper, even after the loss of Bantam, still justified an East India Company factory at Bengkulu (Benkulen) at the south-west end of Sumatra — which was where much of Bantam’s stock came from anyway.", "page": "p.245"}
+      ]
+    },
+    {
+      "key": "ch13_melaka_china_spices",
+      "name": "Melaka as entrepôt for spices bound for China",
+      "route_kind": "trade",
+      "waypoints": ["melaka", "singapore", "guangzhou"],
+      "legs": [
+        {"from": "melaka", "to": "singapore", "mode": "sea_coastal", "note": "Singapore Strait (point used as chokepoint)"},
+        {"from": "singapore", "to": "guangzhou", "mode": "sea_open", "note": "'destined for China'; port not named"}
+      ],
+      "commodities": {"spices": ["spices"], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Entrepôt re-export",
+      "period_label": "to 1641",
+      "period_start": 1511, "period_end": 1641,
+      "summary": "Until 1641 Portuguese Melaka was still a major spice entrepôt, especially for spices going to China.",
+      "evidence": "explicit",
+      "pages": ["p.246"],
+      "quotes": [
+        {"text": "Melaka, the third of Albuquerque’s great bastions and still a major entrepot for spices, especially those destined for China, was taken by the Dutch in 1641.", "page": "p.246"}
+      ]
+    },
+    {
+      "key": "ch13_melaka_trade_diverted_batavia",
+      "name": "Dutch capture of Melaka and diversion of its trade to Batavia",
+      "route_kind": "ban_or_diversion",
+      "waypoints": ["melaka", "strait_of_malacca", "batavia"],
+      "legs": [
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "batavia", "mode": "sea_coastal", "note": "trade largely diverted to Batavia"}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace", "pepper"], "other": []},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest followed by deliberate diversion of entrepôt trade to the company capital",
+      "period_label": "1641",
+      "period_start": 1641, "period_end": 1700,
+      "summary": "The Dutch capture of Melaka in 1641 again transferred control of the spice route, but this time ended the port's fame. Its trade was largely diverted to Batavia, and from there the VOC controlled the Malacca Strait into the Indian Ocean.",
+      "evidence": "explicit",
+      "pages": ["p.246-247"],
+      "quotes": [
+        {"text": "Again it signalled a transfer of control over the spice route, the only difference being that this time the port’s fame was not celebrated but terminated.", "page": "p.246"},
+        {"text": "Its trade was largely diverted to Batavia, which city then grew into a ‘Queen of the Indies’ worthy of being the VOC’s headquarters.", "page": "p.246"}
+      ]
+    },
+    {
+      "key": "ch13_voc_sri_lanka_coromandel_conquest",
+      "name": "VOC fleets from Batavia take Portuguese Sri Lanka and Coromandel",
+      "route_kind": "military",
+      "waypoints": ["batavia", "strait_of_malacca", "batticaloa", "colombo", "tuticorin", "nagapattinam"],
+      "legs": [
+        {"from": "batavia", "to": "strait_of_malacca", "mode": "sea_coastal", "note": "'through the strait... VOC fleets from Batavia poured forth'"},
+        {"from": "strait_of_malacca", "to": "batticaloa", "mode": "sea_open", "note": "1638, in alliance with Kandy"},
+        {"from": "batticaloa", "to": "colombo", "mode": "sea_coastal", "note": "Colombo fell 1656"},
+        {"from": "colombo", "to": "tuticorin", "mode": "sea_coastal", "note": "c.1658"},
+        {"from": "tuticorin", "to": "nagapattinam", "mode": "sea_coastal", "note": "c.1658"}
+      ],
+      "commodities": {"spices": ["cinnamon"], "other": []},
+      "carriers": ["Dutch (VOC)", "Kandyan allies"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest of Portuguese bastions to engross Sri Lanka's cinnamon",
+      "period_label": "1638-1658",
+      "period_start": 1638, "period_end": 1658,
+      "summary": "Once the English and Portuguese had been expelled from the Spice Islands, the VOC allied with Kandy and took Batticaloa (1638) and Colombo (1656), becoming 'complete masters' of Portuguese Ceylon in 1657. It took Tuticorin and Negapatnam soon after. The cinnamon was added to the VOC's spices, though it was never as tightly monopolised as cloves and nutmeg.",
+      "evidence": "explicit",
+      "pages": ["p.247"],
+      "quotes": [
+        {"text": "through the strait, over the next two decades, VOC fleets from Batavia poured forth to relieve the Portuguese of their estado in Sri Lanka, the Coromandel coast of Tamil Nadu and the Malabar coast of Kerala.", "page": "p.247"},
+        {"text": "expelling the Portuguese from Batticaloa on the west coast in 1638", "page": "p.247"},
+        {"text": "Colombo fell after a long siege in 1656", "page": "p.247"}
+      ]
+    },
+    {
+      "key": "ch13_voc_malabar_conquest",
+      "name": "VOC capture of the Malabar pepper ports",
+      "route_kind": "military",
+      "waypoints": ["batavia", "strait_of_malacca", "cape_comorin", "quilon", "cochin", "cannanore"],
+      "legs": [
+        {"from": "batavia", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "cape_comorin", "mode": "sea_open", "note": ""},
+        {"from": "cape_comorin", "to": "quilon", "mode": "sea_coastal", "note": "1661-2"},
+        {"from": "quilon", "to": "cochin", "mode": "sea_coastal", "note": "1661-2"},
+        {"from": "cochin", "to": "cannanore", "mode": "sea_coastal", "note": "1661-2"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": []},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest of Portuguese Malabar ports, adding Indian pepper to the VOC portfolio without an effective monopoly",
+      "period_label": "1661-1662",
+      "period_start": 1661, "period_end": 1662,
+      "summary": "In 1661-2 the VOC took the Portuguese Malabar ports of Quilon, Cannanore and Cochin. Indian pepper joined its portfolio, though it could never control pepper as it did the fine spices.",
+      "evidence": "explicit",
+      "pages": ["p.247"],
+      "quotes": [
+        {"text": "The Coromandel ports of Tuticorin and Negapatnam were taken a year later, those of Malabar — Quilon, Cannanore and Cochin — in 1661—2.", "page": "p.247"},
+        {"text": "Indian pepper as well as Sri Lankan cinnamon was thus added to the VOC’s portfolio of spices", "page": "p.247"}
+      ]
+    },
+    {
+      "key": "ch13_amsterdam_batavia_cape_sunda",
+      "name": "VOC direct route: Amsterdam to Batavia via the Cape and Sunda Strait",
+      "route_kind": "trade",
+      "waypoints": ["amsterdam", "cape_town", "sunda_strait", "batavia"],
+      "legs": [
+        {"from": "amsterdam", "to": "cape_town", "mode": "sea_open", "note": "Cape settlement founded 1652 to service the shipping"},
+        {"from": "cape_town", "to": "sunda_strait", "mode": "sea_open", "note": "often quicker than via the Malacca Strait"},
+        {"from": "sunda_strait", "to": "batavia", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper", "cloves", "nutmeg", "mace", "cinnamon"], "other": ["textiles", "silks", "tea", "coffee", "sugar"]},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": ["East Indiaman"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regular company fleets, with tonnage growing from about four Portuguese returns a year (1590s) to about ten Dutch and English Indiamen (1620) and more",
+      "period_label": "17th c.",
+      "period_start": 1602, "period_end": 1800,
+      "summary": "Direct VOC sailings between Amsterdam and Batavia usually used the Sunda Strait. The Cape settlement of 1652 was founded to service this traffic. Growing tonnage made bulkier, lower-value goods worth carrying and pushed spices down the hold, so by the 1660s-1690s spices fell from half to a quarter of VOC import value.",
+      "evidence": "explicit",
+      "pages": ["p.229-230", "p.247"],
+      "quotes": [
+        {"text": "Direct sailings between Amsterdam and Batavia were often quicker via the Sunda Strait between Java and Sumatra than via the Malacca Strait.", "page": "p.247"},
+        {"text": "In the early 1590s an average of perhaps four Portuguese vessels had returned from the East every year. By 1620 around ten Dutch and English Indiamen, plus whatever the Portuguese could manage, were annually homeward bound", "page": "p.230"}
+      ]
+    },
+    {
+      "key": "ch13_dutch_fine_spices_malacca_strait_india",
+      "name": "Dutch fine spices via the Malacca Strait to India: the ancient axis restored",
+      "route_kind": "trade",
+      "waypoints": ["banda_islands", "ambon", "batavia", "melaka", "strait_of_malacca", "cape_comorin", "malabar"],
+      "legs": [
+        {"from": "banda_islands", "to": "ambon", "mode": "sea_open", "note": "nutmeg and mace"},
+        {"from": "ambon", "to": "batavia", "mode": "sea_coastal", "note": "cloves (collection via Batavia implied)"},
+        {"from": "batavia", "to": "melaka", "mode": "sea_coastal", "note": ""},
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": "round the Malay Peninsula"},
+        {"from": "strait_of_malacca", "to": "cape_comorin", "mode": "sea_open", "note": ""},
+        {"from": "cape_comorin", "to": "malabar", "mode": "sea_coastal", "note": "'to India' (ports unspecified)"}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace"], "other": []},
+      "carriers": ["Dutch (VOC)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "VOC intra-Asian supply of fine spices to the Asian market",
+      "period_label": "after 1641",
+      "period_start": 1641, "period_end": 1800,
+      "summary": "Holding Melaka reopened the route from the archipelago round the Malay Peninsula to India, which Keay calls 'the essence and axis of the ancient spice route'. As the Dutch supplied Asia as well as Europe, cloves, nutmeg and mace again went through the Malacca Strait to India as in Marco Polo's day. Keay says Dutch expansion followed the old route west so closely that it 'might have been reinstating it'.",
+      "evidence": "explicit",
+      "pages": ["p.247-248"],
+      "quotes": [
+        {"text": "But control of Melaka had reopened the routing from the archipelago round the Malay Peninsula to India that had been the essence and axis of the ancient spice route.", "page": "p.247"},
+        {"text": "shipments of cloves, nutmegs and mace again passed through the Malacca Strait to India, much as they had in the days of Marco Polo.", "page": "p.247"},
+        {"text": "Save for the addition of a few new ports, like Singapore, spices would continue to travel west along the sea-lanes pioneered by Hippalos, da Gama, Dias and d’Elcano.", "page": "p.248"}
+      ]
+    }
+  ]
+}

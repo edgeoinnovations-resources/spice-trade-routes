@@ -1,0 +1,5870 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": null,
+  "label": "Part III",
+  "title": "Navigational Theory: isharat (signs), majra (bearings and the compass), qiyas (star altitudes), masafa (distances), monsoons and siyasat",
+  "pdf_pages": [
+   299,
+   422
+  ],
+  "printed_pages": "269-392",
+  "summary": "Tibbetts's commentary on the theory behind the Arab pilot texts of Ibn Majid, Sulaiman al-Mahri and Sidi Celebi. He explains the three kinds of route (dira): coastal, direct across a sea (matlaq) and with a change of bearing at a set latitude (iqtida'). He then covers sea signs (birds, sea-snakes, currents, soundings), the 32-point star compass and the faulty tirfa reckoning of 'raising the Pole' in zam, and latitude-finding by Pole Star and many star pairs measured in isba'. Sulaiman's tables of east-west distances (masafat) span the ocean from Africa to Sumatra and Java. The monsoon section reconstructs the sailing dates (mawasim) from the Yemen, Oman, India, Bengal, Malacca, China and East Africa, and notes Ibn Majid's own out-of-season voyages. It ends with the pilot's handling of crew, merchants and ship. Spices and cargoes are hardly mentioned; the value for the spice routes lies in the timing, courses and distances of the voyages that carried them.",
+  "period_label": "c. 1460-1553 (Ibn Majid to Sidi Celebi), with earlier references from the 9th to 13th c.",
+  "period_start": 840,
+  "period_end": 1553
+ },
+ "places": [
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Shamsan (its mountain)"
+   ],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Main departure port of the Yemen for India, Malacca and Africa; its monsoon seasons (April and the Damani season of August-September) are discussed at length. Sulaiman calls Aden a 'source' of the Azyab (NE) wind, and the Gulf of Aden had an east wind for seven months, so ships could be held up there for a year.",
+   "spices": [],
+   "pages": [
+    "p.287",
+    "p.357-359",
+    "p.368",
+    "p.372-373",
+    "p.378"
+   ],
+   "quote": {
+    "text": "The general result was that ships based on Aden preferred to sail in the Damani season leaving in August even when sailing as far as Malacca, although there was a sailing season from Aden in April.",
+    "page": "p.368"
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jidda",
+   "historical_names": [
+    "Jidda"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Red Sea port of Mecca. Departures used several short legs to clear coastal shallows; the usual sailing time was July-August in the 'Awali winds, and ships from Malacca could reach almost to Jidda on one wind.",
+   "spices": [],
+   "pages": [
+    "p.276",
+    "p.339",
+    "p.368-371",
+    "p.373-376"
+   ],
+   "quote": {
+    "text": "Actual dates for leaving Jidda are given by Ibn Majid in his twelfth fa'ida showing that the usual sailing time was during July and August during the 'Awali winds.",
+    "page": "p.373"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Soqotra",
+   "historical_names": [
+    "Soqotra",
+    "Sogotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "exact",
+   "role": "Key mid-ocean landmark. The normal route from Aden to India passed south of it; its south side was dangerous from late April because of the strong easterly current of the SW monsoon. Sailing to and from it from Shihr, Hairij, Fartak and Zafar had its own seasons.",
+   "spices": [],
+   "pages": [
+    "p.284",
+    "p.286-287",
+    "p.364",
+    "p.374-375",
+    "p.379-380"
+   ],
+   "quote": {
+    "text": "The first danger which is given by all three texts is to beware of the south side of Soqotra from the last quarter of April.",
+    "page": "p.379"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [
+    "Zurun (normally)"
+   ],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Persian Gulf port from which Ibn Majid made several out-of-season voyages to the Yemen and Jidda; ships from Hormuz met China ships in Malacca, and from Hormuz the whole NE monsoon could be used to sail south-east towards Sind.",
+   "spices": [],
+   "pages": [
+    "p.356-357",
+    "p.372",
+    "p.374",
+    "p.376-377"
+   ],
+   "quote": {
+    "text": "Ibn Majid himself had sailed from Hormuz towards the end of March and had reached Jidda but only by sailing right round Soqotra",
+    "page": "p.374"
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Maskat (Muscat)",
+   "historical_names": [
+    "Maskat"
+   ],
+   "modern_location": "Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "Omani port identified partly by the high red island al-Fahl; Ibn Majid says it was never closed to shipping bound for India, but the winter shimal from the Oman mountains could stop ships reaching it.",
+   "spices": [],
+   "pages": [
+    "p.277-278",
+    "p.342",
+    "p.380"
+   ],
+   "quote": {
+    "text": "a strong wind, the shimal, blows from the north-west from the mountains of Oman and so hinders one from reaching Qalhat and Maskat, unless one is particularly careful.",
+    "page": "p.380"
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu (Madwara)",
+   "historical_names": [
+    "Madwara"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "Tibbetts identifies Madwara, the southern tip of the Kathiawar peninsula, with Diu. It is the goal of several worked examples of tirfa sailing from Ra's al-Hadd and from the waters off Hili, and a good landfall in Gujarat in late May.",
+   "spices": [],
+   "pages": [
+    "p.286",
+    "p.306",
+    "p.309",
+    "p.358",
+    "p.381"
+   ],
+   "quote": {
+    "text": "From a position 36 zam off Hili, one would normally reach Madwara (i.e. Diu) by sailing 5 tirfa (40 zam) due north and then 1 tirfa NE (16 zam) a total of 56 zam.",
+    "page": "p.309"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa (Juwah Sindabur)",
+   "historical_names": [
+    "Juwah Sindabir",
+    "Sindabur"
+   ],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "West Indian end of the 6.5 isba' masafa (east-west distance) from Fartak.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "Fartak-Juwah Sindabir, 114 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay (Kanbaya)",
+   "historical_names": [
+    "Kanbaya"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "The Gulf of Cambay is an area of strong currents/tides and shallow water where depths are given in fathoms; small ships could sail from Konkan to Cambay even in the closed season.",
+   "spices": [],
+   "pages": [
+    "p.279",
+    "p.284",
+    "p.377"
+   ],
+   "quote": {
+    "text": "Ibn Majid states that one could sail from Konkan to Cambay with small ships when the sea was closed.",
+    "page": "p.377"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Eastern hub of the monsoon schedules: China ships reached it on the NE monsoon and met ships from Hormuz and Mecca (via Gujarat); Aden ships sailed there in the Damani season; ships could sail from Malacca almost to Jidda on one wind.",
+   "spices": [],
+   "pages": [
+    "p.364",
+    "p.368-369",
+    "p.371",
+    "p.376",
+    "p.381"
+   ],
+   "quote": {
+    "text": "In Malacca one meets ships coming from Hormuz and Mecca. These must have been the ships which set out from Gujerat around the middle of September.",
+    "page": "p.376"
+   }
+  },
+  {
+   "key": "kedah",
+   "name": "Kedah",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 5.85,
+   "lon": 100.36,
+   "coord_confidence": "exact",
+   "role": "Ibn Majid gives Kedah's distance to Jamis Fila as 28 zam (according to the Cholas) and to Penang as 4 zam.",
+   "spices": [],
+   "pages": [
+    "p.358"
+   ],
+   "quote": {
+    "text": "Thus he gives the distances Kedah-Jamis fila as 28 zam (according to the Cholas) and Kedah-Pulau Penang 4 zam and Penang-Pulau Perak as 4 zam.",
+    "page": "p.358"
+   }
+  },
+  {
+   "key": "pasai",
+   "name": "Samudra-Pasai (Bandar Sumatra)",
+   "historical_names": [
+    "Bandar Sumatra",
+    "Samoedra-Pase"
+   ],
+   "modern_location": "Aceh, Sumatra",
+   "type": "port",
+   "lat": 5.15,
+   "lon": 97.25,
+   "coord_confidence": "exact",
+   "role": "Western end of a short masafa across the Malacca Strait to Dingding.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "Bandar Sumatra (Samoedra-Pase)-Dingding (Malaya), 13 zam",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "barus",
+   "name": "Fansur (Barus)",
+   "historical_names": [
+    "Fansur",
+    "Fansir"
+   ],
+   "modern_location": "North Sumatra, Indonesia",
+   "type": "port",
+   "lat": 2.01,
+   "lon": 98.4,
+   "coord_confidence": "exact",
+   "role": "Sumatran end of the 6 isba' (Little Bear) ocean masafa from 'Ali Muriti in Somaliland.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "6° L.B. 'Ali Muriti-Fansur, 248 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Mombasa",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "African end of the 2 isba' (Little Bear) ocean masafa to Java; the Zarin islands (Seychelles) lie due east of it.",
+   "spices": [],
+   "pages": [
+    "p.359-360"
+   ],
+   "quote": {
+    "text": "2° L.B. Mombasa-Shinda (Java), 306 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [
+    "Zanj (coast)"
+   ],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Reference point for the African sailings: ships from India, Zafar and Sumatra had to arrive before the SW monsoon set in there (as early as March), and the NE monsoon was often too weak to reach it.",
+   "spices": [],
+   "pages": [
+    "p.369",
+    "p.377-378"
+   ],
+   "quote": {
+    "text": "Travel between India and Africa should be begun not later than the end of the first week of February so as to arrive in Zanzibar before the advent of the SW monsoon",
+    "page": "p.377"
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "Sulaiman gives sailing seasons from Kilwa to Sofala and back.",
+   "spices": [],
+   "pages": [
+    "p.364"
+   ],
+   "quote": {
+    "text": "Similarly Sulaiman mentions the seasons from Kilwa to Sofala and back",
+    "page": "p.364"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Southern end of Sulaiman's Kilwa-Sofala seasons.",
+   "spices": [],
+   "pages": [
+    "p.364"
+   ],
+   "quote": {
+    "text": "Similarly Sulaiman mentions the seasons from Kilwa to Sofala and back",
+    "page": "p.364"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar",
+   "historical_names": [
+    "Munaibar (Mangalore district)"
+   ],
+   "modern_location": "Kerala/Karnataka coast, India",
+   "type": "region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Coast whose sailing season ended with the Bishkal rains ('rain of the Elephant'); Malabar's closed season began in the second week of April and its eastward season ran 10 days later than Gujarat's. Ibn Majid gives a table of sailings from Malabar to Arabia and a voyage from Malabar to Sind out across the Arabian Sea.",
+   "spices": [],
+   "pages": [
+    "p.368",
+    "p.373",
+    "p.375-377"
+   ],
+   "quote": {
+    "text": "He then gives a table of results of sailing from Malabar at 10 days intervals: the 1st March is safe but a month later is definitely tricky",
+    "page": "p.375"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Destination of al-Qibjaqi's voyage of 1242 from Tripoli in Syria, the earliest Arabic record of a ship using a magnetic needle.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "when he sailed from Tripoli in Syria to Alexandria (in A.D. 1242) the ship used a magnetic needle floating on water.",
+    "page": "p.290"
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal",
+   "historical_names": [
+    "Bengal"
+   ],
+   "modern_location": "West Bengal / Bangladesh",
+   "type": "region",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "region",
+   "role": "Ships from Bengal had to leave westward by 1 January (end of January at the latest); ships from Gujarat and Malabar reached Bengal on the SW monsoon. The first sign of approaching Bengal was strong currents. Point is representative (Satgaon).",
+   "spices": [],
+   "pages": [
+    "p.284",
+    "p.367",
+    "p.376-377"
+   ],
+   "quote": {
+    "text": "From Bengal one must start out by the 1st January to catch the favourable seasons in both of the seas.",
+    "page": "p.376"
+   }
+  },
+  {
+   "key": "chittagong",
+   "name": "Chittagong (Shatijam)",
+   "historical_names": [
+    "Shatijam",
+    "Shati-Jam"
+   ],
+   "modern_location": "Bangladesh",
+   "type": "port",
+   "lat": 22.33,
+   "lon": 91.83,
+   "coord_confidence": "exact",
+   "role": "Port whose entrance depths are given in fathoms; eastern end of the 11 isba' masafa from Lakifar, calculated with Sundib as the intermediary point.",
+   "spices": [],
+   "pages": [
+    "p.279",
+    "p.357",
+    "p.359"
+   ],
+   "quote": {
+    "text": "11° P.S. Lakifar-Shatijam, 18 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "galle",
+   "name": "South of Ceylon (Galle as representative point)",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "port",
+   "lat": 6.03,
+   "lon": 80.22,
+   "coord_confidence": "approximate",
+   "role": "Used only as a representative point for routes that round Ceylon to the south; Tibbetts says ships rounded Ceylon to cross the Bay of Bengal and that strong westerlies south of Ceylon helped late voyages to Sumatra. Galle itself is not named in this chapter.",
+   "spices": [],
+   "pages": [
+    "p.371",
+    "p.377"
+   ],
+   "quote": {
+    "text": "Then one rounds Ceylon in time for the SW monsoon which is felt in May at this latitude and which carries one across the Bay of Bengal.",
+    "page": "p.377"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab",
+   "historical_names": [
+    "Bab al-Mandab",
+    "the Bab"
+   ],
+   "modern_location": "Strait between Yemen and Djibouti/Eritrea",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.4,
+   "coord_confidence": "exact",
+   "role": "The Red Sea's north wind (Shamal) reached the southern Red Sea only from May to September, so ships could leave the Red Sea through the strait only then; for the rest of the year one could only sail in the opposite direction.",
+   "spices": [],
+   "pages": [
+    "p.358",
+    "p.368-369",
+    "p.372",
+    "p.375"
+   ],
+   "quote": {
+    "text": "Therefore from May to September it was possible to sail from the Red Sea through the straits of Bab al-Mandeb out into the Indian Ocean.",
+    "page": "p.368"
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran/Oman",
+   "type": "strait",
+   "lat": 26.55,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Chokepoint for voyages out of the Persian Gulf from Hormuz.",
+   "spices": [],
+   "pages": [
+    "p.374",
+    "p.376-377"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [],
+   "modern_location": "Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Prominent cape recognised by Munji and Kuraik birds; ships from Aden to Africa had to round it on the last westerlies, and landfalls there and at Ra's al-Hadd were made at the same dates (11 April-1 May).",
+   "spices": [],
+   "pages": [
+    "p.287-288",
+    "p.320",
+    "p.378",
+    "p.381"
+   ],
+   "quote": {
+    "text": "From Aden and the Yemen you should leave in the middle of October in order to round Cape Guardafui on the last of the westerly winds in the Gulf",
+    "page": "p.378"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Malaysia/Sumatra",
+   "type": "strait",
+   "lat": 4.0,
+   "lon": 99.6,
+   "coord_confidence": "approximate",
+   "role": "The route through the straits was described by all three navigators with soundings and bearings on islands and coastal mountains.",
+   "spices": [],
+   "pages": [
+    "p.279"
+   ],
+   "quote": {
+    "text": "the route through the Malacca straits, the latter received full treatment from all three navigators with constant references to the depth and bearings on islands and coastal mountains.",
+    "page": "p.279"
+   }
+  },
+  {
+   "key": "singapore_strait",
+   "name": "Singapore Strait",
+   "historical_names": [],
+   "modern_location": "Singapore/Indonesia",
+   "type": "strait",
+   "lat": 1.2,
+   "lon": 104.0,
+   "coord_confidence": "approximate",
+   "role": "Chokepoint added for routes between Malacca and China or Java.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait",
+   "historical_names": [
+    "Sunda Bari"
+   ],
+   "modern_location": "Indonesia",
+   "type": "strait",
+   "lat": -5.95,
+   "lon": 105.85,
+   "coord_confidence": "exact",
+   "role": "Eastern end of the 3 isba' (Little Bear) ocean masafa from Kitawa in East Africa.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "3° L.B. Kitawa-Sunda Strait, 292 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ra's al-Hadd",
+   "historical_names": [
+    "al-Hadd"
+   ],
+   "modern_location": "Easternmost cape of Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "Standard reference latitude (11 isba' of the Pole Star) and starting point of the worked tirfa examples and the base-line masafa to Ra's Zajd. Dangerous to approach in the NE monsoon (mid-November to end of January) and in the days of the Dafana wind.",
+   "spices": [],
+   "pages": [
+    "p.277",
+    "p.306-307",
+    "p.340-342",
+    "p.356-358",
+    "p.369",
+    "p.380-381"
+   ],
+   "quote": {
+    "text": "Another area which all three texts treat as dangerous is the cape of Ra's al-Hadd during the main part of the NE monsoon, i.e. from mid-November to the end of January.",
+    "page": "p.380"
+   }
+  },
+  {
+   "key": "ras_zajd",
+   "name": "Ra's Zajd (Cape Dwarka)",
+   "historical_names": [
+    "Zajd",
+    "Ra's Zajd",
+    "Punto de jaquete (Portuguese)"
+   ],
+   "modern_location": "Dwarka / Jagat Point, Gujarat, India",
+   "type": "cape",
+   "lat": 22.24,
+   "lon": 68.96,
+   "coord_confidence": "approximate",
+   "role": "Indian cape at the same latitude (11 isba') as Ra's al-Hadd; the Hadd-Zajd distance was Sulaiman's base-line masafa. Tibbetts (Part IV) identifies Zajd with Cape Dwarka.",
+   "spices": [],
+   "pages": [
+    "p.306-307",
+    "p.356-358"
+   ],
+   "quote": {
+    "text": "11° P.S. Ra's al-Hadd-Ra's Zajd, 42 zam",
+    "page": "p.358"
+   }
+  },
+  {
+   "key": "karachi",
+   "name": "Karachi",
+   "historical_names": [],
+   "modern_location": "Sindh, Pakistan",
+   "type": "port",
+   "lat": 24.85,
+   "lon": 66.99,
+   "coord_confidence": "exact",
+   "role": "Intermediary point for the double-tirfa calculation of the Hadd-Zajd masafa, on routes 'so frequented' that their bearings were well authenticated.",
+   "spices": [],
+   "pages": [
+    "p.357"
+   ],
+   "quote": {
+    "text": "Therefore the usual way of measuring the masafa between Ra's al-Hadd and Ra's Zajd is to use a double tirfa calculation using Karachi as the intermediary point.",
+    "page": "p.357"
+   }
+  },
+  {
+   "key": "mount_delly",
+   "name": "Ra's Hili (Mount Delly)",
+   "historical_names": [
+    "Hili",
+    "Ra's Hili",
+    "Ra's Hili (Mount Delly)"
+   ],
+   "modern_location": "Mount Delly (Ezhimala), Kerala, India",
+   "type": "cape",
+   "lat": 12.03,
+   "lon": 75.2,
+   "coord_confidence": "exact",
+   "role": "Major Malabar landmark at 4.5 isba' of the Pole Star, used as the starting latitude for Ibn Majid's examples of sailing north to Diu and as the coastal end of a Laccadives masafa.",
+   "spices": [],
+   "pages": [
+    "p.306",
+    "p.309",
+    "p.352",
+    "p.360"
+   ],
+   "quote": {
+    "text": "Shitalakum (Laccadives)-Ra's-Hili (Malabar), 17 zam (also 16 zam)",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "ras_al_fal",
+   "name": "Ra's al-Fal (northern tip of the Laccadives)",
+   "historical_names": [
+    "Ra's al-Fal"
+   ],
+   "modern_location": "Northern Lakshadweep (Cherbaniani reef area), India",
+   "type": "island",
+   "lat": 12.3,
+   "lon": 71.88,
+   "coord_confidence": "approximate",
+   "role": "Northern tip of the Laccadives; goal of Ibn Majid's iqtida' example from Ra's al-Hadd and a point on the 5 isba' masafa from Aden to Mangalore. Seaweed was found from here to the Cambay banks.",
+   "spices": [],
+   "pages": [
+    "p.286",
+    "p.307",
+    "p.359"
+   ],
+   "quote": {
+    "text": "The first deals with a ship sailing from al-Hadd to Ra's al-Fal either direct or by sailing SE for 7 tirfa (i.e. 7 x 16 zam = 112 zam) and then due east for 4 zam",
+    "page": "p.306-307"
+   }
+  },
+  {
+   "key": "masira",
+   "name": "Masira",
+   "historical_names": [],
+   "modern_location": "Masirah Island, Oman",
+   "type": "island",
+   "lat": 20.45,
+   "lon": 58.75,
+   "coord_confidence": "approximate",
+   "role": "Arabian end of the 10 isba' masafa to Madwara (Diu); Canopus rising is 1 isba' at Diu and Masira.",
+   "spices": [],
+   "pages": [
+    "p.347",
+    "p.357-358"
+   ],
+   "quote": {
+    "text": "10° P.S. Masira-Madwara, 58 zam; Madwara-Daman, 8 zam",
+    "page": "p.358"
+   }
+  },
+  {
+   "key": "daman",
+   "name": "Daman",
+   "historical_names": [
+    "Damao (Portuguese)"
+   ],
+   "modern_location": "Daman, India",
+   "type": "port",
+   "lat": 20.41,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "8 zam east of Madwara on the 10 isba' masafa.",
+   "spices": [],
+   "pages": [
+    "p.358"
+   ],
+   "quote": {
+    "text": "10° P.S. Masira-Madwara, 58 zam; Madwara-Daman, 8 zam",
+    "page": "p.358"
+   }
+  },
+  {
+   "key": "ras_madraka",
+   "name": "Ra's Madraka (Cape Madraka)",
+   "historical_names": [
+    "Madraka",
+    "Cabo de Matraca (Portuguese)"
+   ],
+   "modern_location": "Ras Madrakah, Oman",
+   "type": "cape",
+   "lat": 18.98,
+   "lon": 57.85,
+   "coord_confidence": "approximate",
+   "role": "Cape at about 9 isba' of the Pole Star; the Saifak bird around it tells a ship beaten back on the Aden-Gujarat run that it is off the Arab coast. Western end of the 9 isba' masafa to Maha'im.",
+   "spices": [],
+   "pages": [
+    "p.287",
+    "p.357-359"
+   ],
+   "quote": {
+    "text": "When going from Aden to Gujerat and getting beaten back by the weather, the Saifak is a sign that one is off the Arab coast (as opposed to the Persian), particularly around 9° P.S. (Cape Madraka).",
+    "page": "p.287"
+   }
+  },
+  {
+   "key": "mahim",
+   "name": "Maha'im (Mahim)",
+   "historical_names": [
+    "Maha'im",
+    "Maha'im (Mahim)"
+   ],
+   "modern_location": "Mahim, Mumbai, India",
+   "type": "port",
+   "lat": 19.04,
+   "lon": 72.84,
+   "coord_confidence": "approximate",
+   "role": "Konkan port, end of the 9 isba' masafa from Madraka; sea-snakes are found 10 zam off it.",
+   "spices": [],
+   "pages": [
+    "p.286",
+    "p.357-359"
+   ],
+   "quote": {
+    "text": "9° P.S. Madraka-Maha'im, 78 zam",
+    "page": "p.358-359"
+   }
+  },
+  {
+   "key": "sauqira",
+   "name": "Sauqira",
+   "historical_names": [],
+   "modern_location": "Ras Sawqirah, Dhofar coast, Oman",
+   "type": "cape",
+   "lat": 18.15,
+   "lon": 56.55,
+   "coord_confidence": "approximate",
+   "role": "Point on the Arabian coast at 8 isba' used in the stock tirfa examples (a ship 16 zam off Sauqira making for land) and western end of the 8 isba' masafa to Ra's Burya.",
+   "spices": [],
+   "pages": [
+    "p.303-306",
+    "p.359"
+   ],
+   "quote": {
+    "text": "8° P.S. Sauqira-Ra's Burya, 90 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "ras_burya",
+   "name": "Ra's Burya (Boria headland)",
+   "historical_names": [
+    "Ra's Burya",
+    "Jabal Burya",
+    "Ard Biarya"
+   ],
+   "modern_location": "Boria headland south of Dabhol, Maharashtra, India",
+   "type": "cape",
+   "lat": 17.45,
+   "lon": 73.18,
+   "coord_confidence": "approximate",
+   "role": "Konkan headland south of Dabul at 8 isba'; Tibbetts (Part IV) identifies it as Boria. Eastern end of the masafa from Sauqira.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "8° P.S. Sauqira-Ra's Burya, 90 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "dabhol",
+   "name": "Dabul (Dabhol)",
+   "historical_names": [
+    "Dabul",
+    "Dabil",
+    "Dabul (Dabhol)"
+   ],
+   "modern_location": "Dabhol, Maharashtra, India",
+   "type": "port",
+   "lat": 17.59,
+   "lon": 73.16,
+   "coord_confidence": "exact",
+   "role": "Konkan port used in the stock tirfa example of a ship 21 zam west of it; sea-snakes are found 12 zam off it.",
+   "spices": [],
+   "pages": [
+    "p.286",
+    "p.303-306"
+   ],
+   "quote": {
+    "text": "The second example shows a ship 21 zam due west of Dabul (Azadiyu according to Ibn Majid) having a sudden desire to reach the nearest land.",
+    "page": "p.303"
+   }
+  },
+  {
+   "key": "fartak",
+   "name": "Ra's Fartak",
+   "historical_names": [
+    "Fartak"
+   ],
+   "modern_location": "Ras Fartak, Mahra, Yemen",
+   "type": "cape",
+   "lat": 15.62,
+   "lon": 52.23,
+   "coord_confidence": "exact",
+   "role": "Cape whose harbours were closed at the height of the SW monsoon; 8 October off Fartak was a suitable departure for India; a strong westward current made approaching it from the west dangerous in early March. Western end of the 6.5 isba' masafa to Goa.",
+   "spices": [],
+   "pages": [
+    "p.367",
+    "p.372",
+    "p.374-375",
+    "p.381",
+    "p.359"
+   ],
+   "quote": {
+    "text": "Thus the 8th October off Fartak is a suitable time, according to Ibn Majid",
+    "page": "p.372"
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "al-Shihr",
+   "historical_names": [
+    "Shihr"
+   ],
+   "modern_location": "Ash Shihr, Hadramawt, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.61,
+   "coord_confidence": "exact",
+   "role": "Borderline port for the Soqotra and Africa voyages; its harbours closed in the SW monsoon (date harvest). Its Africa sailings left three weeks after Aden's.",
+   "spices": [],
+   "pages": [
+    "p.364",
+    "p.367",
+    "p.369",
+    "p.374-375",
+    "p.378"
+   ],
+   "quote": {
+    "text": "The ports on the borderline like Shihr and Hairij were especially tricky and as these were the closest to Soqotra and the most closely connected economically",
+    "page": "p.374"
+   }
+  },
+  {
+   "key": "hairij",
+   "name": "Hairij",
+   "historical_names": [],
+   "modern_location": "West side of Wadi Masila mouth (Sharkhat ruins?), Mahra, Yemen",
+   "type": "port",
+   "lat": 15.21,
+   "lon": 51.24,
+   "coord_confidence": "approximate",
+   "role": "Port near Shihr closely tied to Soqotra; the NE monsoon reached it 19 days earlier than Shihr.",
+   "spices": [],
+   "pages": [
+    "p.374"
+   ],
+   "quote": {
+    "text": "he later makes the 17th November the critical date from Shihr stating that the monsoon reached Hairij 19 days earlier than this.",
+    "page": "p.374"
+   }
+  },
+  {
+   "key": "zafar",
+   "name": "Zafar (Dhofar)",
+   "historical_names": [
+    "Zafar"
+   ],
+   "modern_location": "al-Balid, Salalah, Oman",
+   "type": "port",
+   "lat": 17.0,
+   "lon": 54.08,
+   "coord_confidence": "approximate",
+   "role": "Called a 'source' of the Kaws (SW) wind, which blew there almost all year; the best winter port for Soqotra and a port from which the whole Africa voyage could be made in the NE monsoon (leave by 31 January).",
+   "spices": [],
+   "pages": [
+    "p.360",
+    "p.368",
+    "p.375",
+    "p.378"
+   ],
+   "quote": {
+    "text": "Thus Zafar, according to the navigators has Kaws wind all the year round except from mid-December to late January.",
+    "page": "p.368"
+   }
+  },
+  {
+   "key": "qalhat",
+   "name": "Qalhat",
+   "historical_names": [],
+   "modern_location": "Qalhat, Oman",
+   "type": "port",
+   "lat": 22.7,
+   "lon": 59.37,
+   "coord_confidence": "exact",
+   "role": "Omani port, like Maskat never closed to ships bound for India, but hard to reach against the winter shimal.",
+   "spices": [],
+   "pages": [
+    "p.380"
+   ],
+   "quote": {
+    "text": "a strong wind, the shimal, blows from the north-west from the mountains of Oman and so hinders one from reaching Qalhat and Maskat, unless one is particularly careful.",
+    "page": "p.380"
+   }
+  },
+  {
+   "key": "ahwar",
+   "name": "Ahwar",
+   "historical_names": [],
+   "modern_location": "Ahwar, Abyan, Yemen",
+   "type": "port",
+   "lat": 13.52,
+   "lon": 46.7,
+   "coord_confidence": "approximate",
+   "role": "South Arabian end of the 5.5 isba' masafa to the western cape of Soqotra.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5½° P.S. Ahwar-Ra's Sha'b (Soqotra), 30 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "ras_al_shab",
+   "name": "Ra's Sha'b (Soqotra)",
+   "historical_names": [
+    "Ra's Sha'b",
+    "Ra's Sha'b (Soqotra)"
+   ],
+   "modern_location": "Western cape of Socotra (Ras Shu'ab), Yemen",
+   "type": "cape",
+   "lat": 12.55,
+   "lon": 53.31,
+   "coord_confidence": "approximate",
+   "role": "Soqotra end of the masafa from Ahwar.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5½° P.S. Ahwar-Ra's Sha'b (Soqotra), 30 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "ras_mami",
+   "name": "Mami Soqotra (Ra's Mami)",
+   "historical_names": [
+    "Mami Soqotra",
+    "Ra's Mami",
+    "Mami Soqotra (Ra's Mami)"
+   ],
+   "modern_location": "Eastern cape of Socotra (Ras Momi), Yemen",
+   "type": "cape",
+   "lat": 12.55,
+   "lon": 54.47,
+   "coord_confidence": "approximate",
+   "role": "Waypoint on the 5 isba' masafa from Aden to Mangalore.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5° P.S. Shamsan (Aden)-Mami Soqotra, 39 zam; Mami Soqotra-Ra's al-Fal (Laccadives), 88 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "mangalore",
+   "name": "Mangalore (Manjarur)",
+   "historical_names": [
+    "Manjarur",
+    "Munaibar"
+   ],
+   "modern_location": "Mangaluru, Karnataka, India",
+   "type": "port",
+   "lat": 12.87,
+   "lon": 74.84,
+   "coord_confidence": "exact",
+   "role": "Indian end of the 147-zam masafa from Aden; the Farqadan are said to be exactly on the horizon (nafis) at Munaibar (Mangalore). Sea-snakes are seen off the coast between the latitudes of Mangrol and Mangalore.",
+   "spices": [],
+   "pages": [
+    "p.285",
+    "p.323",
+    "p.359"
+   ],
+   "quote": {
+    "text": "Ra's al-Fal-Manjarur, 20 zam; total from Shamsan-Manjarur, 147 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "bay_of_binna",
+   "name": "Bay of Binna (Batn Binna)",
+   "historical_names": [
+    "Batn Binna",
+    "Gulf of Binna"
+   ],
+   "modern_location": "Ras Binna area, north-east Somalia",
+   "type": "region",
+   "lat": 11.0,
+   "lon": 51.1,
+   "coord_confidence": "region",
+   "role": "Somali bay at 4 isba'; western end of a masafa to the Laccadives. Entering it (and Batn Halula) was dangerous from 26 February to 28 March.",
+   "spices": [],
+   "pages": [
+    "p.359",
+    "p.380"
+   ],
+   "quote": {
+    "text": "Bay of Binna (Somaliland)-Laccadives, 100 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "laccadives",
+   "name": "Laccadives",
+   "historical_names": [
+    "Ra's al-Fal (northern tip)"
+   ],
+   "modern_location": "Lakshadweep, India",
+   "type": "region",
+   "lat": 10.8,
+   "lon": 72.6,
+   "coord_confidence": "region",
+   "role": "Island chain mid-way across the Arabian Sea, used as an intermediate point in several masafat; currents (madd) around it signal nearness to land.",
+   "spices": [],
+   "pages": [
+    "p.285",
+    "p.359-360"
+   ],
+   "quote": {
+    "text": "Bay of Binna (Somaliland)-Laccadives, 100 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "maldives",
+   "name": "Maldives",
+   "historical_names": [],
+   "modern_location": "Maldives",
+   "type": "region",
+   "lat": 4.2,
+   "lon": 73.5,
+   "coord_confidence": "region",
+   "role": "Archipelago whose width is given as 8 zam on the 1 isba' masafa from Africa to Ceylon; the Bishkal rains end the Damani season there.",
+   "spices": [],
+   "pages": [
+    "p.359",
+    "p.368",
+    "p.376"
+   ],
+   "quote": {
+    "text": "the width (ghalz) of the Maldives, 8 zam; Maldives-Tutajam (Ceylon), 25 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "chetlat",
+   "name": "Shitalakam (Laccadives)",
+   "historical_names": [
+    "Shitalakum",
+    "Shitalakam (Laccadives)"
+   ],
+   "modern_location": "Northern Lakshadweep, India",
+   "type": "island",
+   "lat": 11.7,
+   "lon": 72.7,
+   "coord_confidence": "approximate",
+   "role": "One of the Laccadives nearest the Indian coast; 17 zam (or 16) from Ra's Hili.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "Shitalakum (Laccadives)-Ra's-Hili (Malabar), 17 zam (also 16 zam)",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "lakifar",
+   "name": "Lakifar",
+   "historical_names": [],
+   "modern_location": "Ganges delta, near Landfall Point (Tibbetts, Part IV)",
+   "type": "cape",
+   "lat": 21.8,
+   "lon": 89.2,
+   "coord_confidence": "region",
+   "role": "Cape in the Ganges delta at 11 isba'; western end of the masafa to Shatijam (Chittagong).",
+   "spices": [],
+   "pages": [
+    "p.357",
+    "p.359"
+   ],
+   "quote": {
+    "text": "11° P.S. Lakifar-Shatijam, 18 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "sandwip",
+   "name": "Sundib (Sandwip)",
+   "historical_names": [
+    "Sundib"
+   ],
+   "modern_location": "Sandwip Island, Bangladesh",
+   "type": "island",
+   "lat": 22.5,
+   "lon": 91.45,
+   "coord_confidence": "approximate",
+   "role": "Intermediary point for the double-tirfa calculation of the Lakifar-Shatijam masafa; Tibbetts (Part IV) identifies it with Sandwip, a landmark for Chittagong harbour.",
+   "spices": [],
+   "pages": [
+    "p.357"
+   ],
+   "quote": {
+    "text": "The bearings from Sundib are WSW and ESE and the masafa from the Minhaj is 18 zam.",
+    "page": "p.357"
+   }
+  },
+  {
+   "key": "saif_al_tawil",
+   "name": "Saif al-Tawil",
+   "historical_names": [],
+   "modern_location": "Somali coast ('long beach'), about 1 isba' of the Pole Star",
+   "type": "region",
+   "lat": 6.5,
+   "lon": 49.3,
+   "coord_confidence": "region",
+   "role": "Somali coast landfall for ships from India (per Part IV); African end of the 1 isba' masafa across to Ceylon and on to Penang (254 zam in all).",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "1° P.S. Saif al-Tawil-Tutajam (Ceylon), 151 zam; Tutajam-Raman Kuta (south coast of Ceylon), 9 zam; Raman Kuta-Penang, 94 zam; total 254 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "bentota",
+   "name": "Tutajam (Ceylon)",
+   "historical_names": [
+    "Tutajam",
+    "Titijam",
+    "Tatijam",
+    "Tutajam (Ceylon)"
+   ],
+   "modern_location": "West coast of Sri Lanka (exact point not identified)",
+   "type": "region",
+   "lat": 6.9,
+   "lon": 79.85,
+   "coord_confidence": "region",
+   "role": "Ceylon point on the 1 isba' masafa; Tibbetts only places it in Ceylon.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "Maldives-Tutajam (Ceylon), 25 zam; total; Africa-Ceylon, 151 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "raman_kuta",
+   "name": "Raman Kuta",
+   "historical_names": [
+    "Raman Kita"
+   ],
+   "modern_location": "South-east coast of Sri Lanka (Great and Little Basses / Sangamankanda area, per Part IV)",
+   "type": "cape",
+   "lat": 6.6,
+   "lon": 81.7,
+   "coord_confidence": "approximate",
+   "role": "Called the south coast of Ceylon in this chapter; Ceylon end of the 1 isba' masafa to Jamis Fila and Penang.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "1° P.S. Raman Kuta (Ceylon)-Jamis Fila, 66 zam; Jamis Fila-Siam, 28 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "penang",
+   "name": "Penang (Pulau Penang)",
+   "historical_names": [
+    "Pulau Penang"
+   ],
+   "modern_location": "Penang, Malaysia",
+   "type": "island",
+   "lat": 5.41,
+   "lon": 100.33,
+   "coord_confidence": "exact",
+   "role": "Ibn Majid places it 4 zam from Kedah and 4 zam from Pulau Perak (erroneously half-way, says Tibbetts); eastern end of the 254-zam masafa from Africa.",
+   "spices": [],
+   "pages": [
+    "p.358-359"
+   ],
+   "quote": {
+    "text": "Raman Kuta-Penang, 94 zam; total 254 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "pulau_perak",
+   "name": "Pulau Perak",
+   "historical_names": [],
+   "modern_location": "Perak Island, Strait of Malacca",
+   "type": "island",
+   "lat": 5.68,
+   "lon": 98.94,
+   "coord_confidence": "exact",
+   "role": "Islet in the Strait of Malacca; 4 zam from Penang according to Ibn Majid, 8 zam in Sulaiman's table.",
+   "spices": [],
+   "pages": [
+    "p.358-359"
+   ],
+   "quote": {
+    "text": "Penang-Pulau Perak, 8 zam.",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "jamis_fila",
+   "name": "Jamis Fila (Pulau Breueh)",
+   "historical_names": [
+    "Jamis Fila",
+    "Jamis Fula",
+    "Gomispola (Marco Polo)"
+   ],
+   "modern_location": "Pulau Breueh, off northern tip of Sumatra (Tibbetts, Part IV)",
+   "type": "island",
+   "lat": 5.68,
+   "lon": 95.06,
+   "coord_confidence": "approximate",
+   "role": "Island off the northern tip of Sumatra; the danger point when sailing from Ceylon for Malacca in mid-May, and a masafa point 66 zam from Raman Kuta and 28 zam from Kedah/'Siam'.",
+   "spices": [],
+   "pages": [
+    "p.358-359",
+    "p.381"
+   ],
+   "quote": {
+    "text": "The last danger which is mentioned in all three texts is that of approaching Jamis Fula from the direction of Ceylon and aiming for Malacca around the middle of May.",
+    "page": "p.381"
+   }
+  },
+  {
+   "key": "makipang",
+   "name": "Makipang",
+   "historical_names": [
+    "Mancopa (Tome Pires)"
+   ],
+   "modern_location": "Daya, west coast of Aceh, Sumatra",
+   "type": "region",
+   "lat": 4.6,
+   "lon": 95.6,
+   "coord_confidence": "approximate",
+   "role": "Point on the west coast of Sumatra where ships carried south by the current off Jamis Fula found themselves; Sumatran end of the 7 isba' (Little Bear) masafa from Fusht Muqbil.",
+   "spices": [],
+   "pages": [
+    "p.359",
+    "p.381"
+   ],
+   "quote": {
+    "text": "the strong current running south which if the wind is very weak will carry the ship southwards so that it reaches the coast of Sumatra opposite Makipang.",
+    "page": "p.381"
+   }
+  },
+  {
+   "key": "akrakiri",
+   "name": "Akrakiri",
+   "historical_names": [],
+   "modern_location": "Carnatic (Coromandel) coast, India, at about 5 isba'",
+   "type": "region",
+   "lat": 12.4,
+   "lon": 80.1,
+   "coord_confidence": "region",
+   "role": "Coromandel coast point where the coast changes direction; western end of the 5 isba' masafa to the Andamans and Fali.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5° P.S. Akrakiri (Carnatic coast)-Andaman, 62 zam; Andaman-Fali, 32 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "andaman_islands",
+   "name": "Andaman Islands",
+   "historical_names": [
+    "Andaman"
+   ],
+   "modern_location": "Andaman Islands, India",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 92.75,
+   "coord_confidence": "region",
+   "role": "Intermediate point in several Bay of Bengal masafat.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5° P.S. Akrakiri (Carnatic coast)-Andaman, 62 zam; Andaman-Fali, 32 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "fali",
+   "name": "Fali",
+   "historical_names": [],
+   "modern_location": "Southern Moscos Islands, off the Tavoy estuary, Myanmar (Tibbetts, Part IV)",
+   "type": "island",
+   "lat": 13.9,
+   "lon": 97.88,
+   "coord_confidence": "approximate",
+   "role": "Landmark for Martaban; eastern end of the 5 isba' masafa.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "Andaman-Fali, 32 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "utubar",
+   "name": "Utubar (Upputera river)",
+   "historical_names": [
+    "Utubar",
+    "Utubur"
+   ],
+   "modern_location": "Upputeru river mouth, Andhra Pradesh, India (Tibbetts, Part IV)",
+   "type": "port",
+   "lat": 14.3,
+   "lon": 80.15,
+   "coord_confidence": "approximate",
+   "role": "Coromandel point at 5.5 isba'; western end of a masafa to the Andamans.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5½° P.S. Utubar-Andaman, 62 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "godavari_mouth",
+   "name": "Judawari (Godavari mouth)",
+   "historical_names": [
+    "Judawari",
+    "Judawari (Godavari mouth)"
+   ],
+   "modern_location": "Godavari delta, Andhra Pradesh, India (Tibbetts, Part IV)",
+   "type": "region",
+   "lat": 16.6,
+   "lon": 82.3,
+   "coord_confidence": "approximate",
+   "role": "Point at the Godavari mouth at 7 isba'; western end of the masafa to Najirashi (Cape Negrais).",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "7° P.S. Judawari-Najirashi, 64 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "cape_negrais",
+   "name": "Najirashi (Cape Negrais)",
+   "historical_names": [
+    "Najirashi",
+    "Najirashi (Cape Negrais)"
+   ],
+   "modern_location": "Cape Negrais, Myanmar",
+   "type": "cape",
+   "lat": 16.03,
+   "lon": 94.2,
+   "coord_confidence": "exact",
+   "role": "Burmese cape, eastern end of the 7 isba' masafa from the Godavari. Sea-snakes are found off the 'Siamese' coast north of Cape Negrais.",
+   "spices": [],
+   "pages": [
+    "p.285",
+    "p.359"
+   ],
+   "quote": {
+    "text": "7° P.S. Judawari-Najirashi, 64 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "falawa",
+   "name": "Falawa (Ceylon)",
+   "historical_names": [
+    "Falawa"
+   ],
+   "modern_location": "Sri Lanka (exact point not identified)",
+   "type": "region",
+   "lat": 8.0,
+   "lon": 81.6,
+   "coord_confidence": "region",
+   "role": "Ceylon end of the 2 isba' masafa to Manjal Fila in the Nicobars.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "2° P.S. Falawa (Ceylon)-Manjal Fila (Nicobars), 62 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "nicobar_islands",
+   "name": "Nicobar Islands (Manjal Fila)",
+   "historical_names": [
+    "Manjal Fila",
+    "Nicobar Islands (Manjal Fila)"
+   ],
+   "modern_location": "Nicobar Islands, India",
+   "type": "region",
+   "lat": 8.0,
+   "lon": 93.5,
+   "coord_confidence": "region",
+   "role": "Currents ('chains of water') indicate nearness to the Nicobars; floating Nipah palm trunks are seen between the Nicobars and the 'Siamese' coast. Manjal Fila is the Nicobar end of a masafa from Ceylon.",
+   "spices": [],
+   "pages": [
+    "p.285-286",
+    "p.359"
+   ],
+   "quote": {
+    "text": "2° P.S. Falawa (Ceylon)-Manjal Fila (Nicobars), 62 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "dindings",
+   "name": "Dingding (the Dindings)",
+   "historical_names": [
+    "Dingding",
+    "Dingding (the Dindings)"
+   ],
+   "modern_location": "Dindings (Manjung), Perak, Malaysia",
+   "type": "region",
+   "lat": 4.25,
+   "lon": 100.65,
+   "coord_confidence": "approximate",
+   "role": "Malayan end of the short masafa from Samudra-Pasai.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "Bandar Sumatra (Samoedra-Pase)-Dingding (Malaya), 13 zam",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "fusht_muqbil",
+   "name": "Fusht Muqbil",
+   "historical_names": [
+    "Fustemogubel (Portuguese)"
+   ],
+   "modern_location": "Reef on the Somali coast north of Mogadishu",
+   "type": "region",
+   "lat": 5.0,
+   "lon": 48.4,
+   "coord_confidence": "region",
+   "role": "Somali coastal reef (fusht), African end of the 7 isba' (Little Bear) masafa to Makipang in Sumatra.",
+   "spices": [],
+   "pages": [
+    "p.281",
+    "p.359"
+   ],
+   "quote": {
+    "text": "7° L.B. Fusht Muqbil-Makipang, 234 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "muruti",
+   "name": "'Ali Muriti",
+   "historical_names": [
+    "Muruti",
+    "'Ali Muriti"
+   ],
+   "modern_location": "Collina Murot, south of Itala (Adale), Somalia (Tibbetts, Part IV)",
+   "type": "region",
+   "lat": 2.6,
+   "lon": 46.2,
+   "coord_confidence": "approximate",
+   "role": "End of the Banadir coast; African end of the 6 isba' (Little Bear) masafa to Fansur.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "6° L.B. 'Ali Muriti-Fansur, 248 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "brava",
+   "name": "Barawa (Brava)",
+   "historical_names": [
+    "Barawa (Brava)"
+   ],
+   "modern_location": "Baraawe, Somalia",
+   "type": "port",
+   "lat": 1.11,
+   "lon": 44.03,
+   "coord_confidence": "exact",
+   "role": "African end of the 5 isba' (Little Bear) masafa to Pariaman.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5° L.B. Barawa-Pariaman, 264 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "pariaman",
+   "name": "Pariaman",
+   "historical_names": [],
+   "modern_location": "Pariaman, West Sumatra, Indonesia",
+   "type": "port",
+   "lat": -0.63,
+   "lon": 100.12,
+   "coord_confidence": "exact",
+   "role": "Sumatran end of the masafa from Barawa.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "5° L.B. Barawa-Pariaman, 264 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "malwan",
+   "name": "Malwan",
+   "historical_names": [],
+   "modern_location": "Near the Juba river mouth, Somalia (perhaps Kismayu or Burgao; Tibbetts, Part IV)",
+   "type": "region",
+   "lat": -0.8,
+   "lon": 42.3,
+   "coord_confidence": "region",
+   "role": "African end of the 4 isba' (Little Bear) masafa to Indrapura.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "4° L.B. Malwan-Indrapura, 278 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "indrapura",
+   "name": "Indrapura",
+   "historical_names": [
+    "Indrapira"
+   ],
+   "modern_location": "Indrapura, west coast of Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.35,
+   "lon": 100.85,
+   "coord_confidence": "approximate",
+   "role": "Sumatran end of the masafa from Malwan.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "4° L.B. Malwan-Indrapura, 278 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "manda_kitau",
+   "name": "Kitawa (Kitau)",
+   "historical_names": [
+    "Kitawa",
+    "Kitawa (Kitau)"
+   ],
+   "modern_location": "Kitau, Manda Island, Kenya (Tibbetts, Part IV)",
+   "type": "port",
+   "lat": -2.27,
+   "lon": 40.95,
+   "coord_confidence": "approximate",
+   "role": "African end of the 3 isba' (Little Bear) masafa to the Sunda Strait.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "3° L.B. Kitawa-Sunda Strait, 292 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "shinda",
+   "name": "Shinda (Java)",
+   "historical_names": [
+    "Shinda"
+   ],
+   "modern_location": "Westernmost south coast of Java, Indonesia",
+   "type": "region",
+   "lat": -7.0,
+   "lon": 106.4,
+   "coord_confidence": "region",
+   "role": "Javanese end of the 2 isba' (Little Bear) masafa from Mombasa.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "2° L.B. Mombasa-Shinda (Java), 306 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "pemba",
+   "name": "al-Khudra (Pemba)",
+   "historical_names": [
+    "al-Khudra"
+   ],
+   "modern_location": "Pemba Island, Tanzania",
+   "type": "island",
+   "lat": -5.2,
+   "lon": 39.75,
+   "coord_confidence": "exact",
+   "role": "'The green island'; African end of the 1 isba' (Little Bear) masafa to Bali.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "1° L.B. al-Khudra (Pemba I)-Bali, 317 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "bali",
+   "name": "Bali",
+   "historical_names": [],
+   "modern_location": "Bali, Indonesia",
+   "type": "island",
+   "lat": -8.4,
+   "lon": 115.2,
+   "coord_confidence": "region",
+   "role": "Eastern end of the longest masafa in the table, 317 zam from Pemba.",
+   "spices": [],
+   "pages": [
+    "p.359"
+   ],
+   "quote": {
+    "text": "1° L.B. al-Khudra (Pemba I)-Bali, 317 zam",
+    "page": "p.359"
+   }
+  },
+  {
+   "key": "seychelles",
+   "name": "Zarin Islands (Seychelles)",
+   "historical_names": [
+    "Zarin",
+    "Zarin Islands (Seychelles)"
+   ],
+   "modern_location": "Seychelles",
+   "type": "island",
+   "lat": -4.6,
+   "lon": 55.45,
+   "coord_confidence": "region",
+   "role": "Islands Tibbetts identifies with the Seychelles, 60 zam from the African coast.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "Zarin (Seychelles)-Africa coast, 60 zam",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "ras_al_milh",
+   "name": "Ra's al-Milh (Cape Amber)",
+   "historical_names": [
+    "Ra's al-Milh"
+   ],
+   "modern_location": "Cape d'Ambre, northern tip of Madagascar",
+   "type": "cape",
+   "lat": -11.95,
+   "lon": 49.26,
+   "coord_confidence": "exact",
+   "role": "Northern point of Madagascar, 60 or 50 zam from the African coast.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "Ra's al-Milh (Madagascar's N. point)-African coast, 60 or 50 zam.",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "mozambique_north_coast",
+   "name": "African coast opposite northern Madagascar",
+   "historical_names": [],
+   "modern_location": "Cabo Delgado coast, northern Mozambique",
+   "type": "region",
+   "lat": -12.0,
+   "lon": 40.5,
+   "coord_confidence": "region",
+   "role": "Representative point for the African coast due west of Ra's al-Milh.",
+   "spices": [],
+   "pages": [
+    "p.360",
+    "p.378"
+   ],
+   "quote": {
+    "text": "Ra's al-Milh (Madagascar's N. point)-African coast, 60 or 50 zam.",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat (Gujerat)",
+   "historical_names": [
+    "Gujerat",
+    "Juzurat"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 21.4,
+   "lon": 71.8,
+   "coord_confidence": "region",
+   "role": "North-west Indian coast whose ships sailed to Malacca and Bengal, to the Gulf of Aden, the Persian coast and Zanzibar; Gujarati pilots had their own departure figures. Landfall in late May was best made as far south as possible on Kathiawar (Somanath, Madwara, Kulinar rather than Fairmiyani/Porbandar).",
+   "spices": [],
+   "pages": [
+    "p.287",
+    "p.301",
+    "p.324",
+    "p.368",
+    "p.375-378",
+    "p.381"
+   ],
+   "quote": {
+    "text": "Travel from Gujerat and the Indian west coast to Bengal and Indonesia begins around the 11th April although Sulaiman says from mid-March throughout April.",
+    "page": "p.377"
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "West coast of India",
+   "historical_names": [
+    "al-Hind"
+   ],
+   "modern_location": "Konkan-Kanara coast, India (representative point)",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 73.9,
+   "coord_confidence": "region",
+   "role": "Generic Indian destination of the Arabian monsoon voyages. Its ports closed from the onset of the SW monsoon until 'coconut day' in early August; the first sign of the coast when crossing from Arabia was sea-snakes between 5 and 10 isba' of the Pole Star.",
+   "spices": [],
+   "pages": [
+    "p.285",
+    "p.367",
+    "p.373",
+    "p.375",
+    "p.377"
+   ],
+   "quote": {
+    "text": "Sea-snakes were to be found in considerable quantities on the extreme outer edge of the Indian continental shelf",
+    "page": "p.285"
+   }
+  },
+  {
+   "key": "konkan",
+   "name": "Konkan",
+   "historical_names": [],
+   "modern_location": "Konkan coast, Maharashtra, India",
+   "type": "region",
+   "lat": 17.5,
+   "lon": 73.2,
+   "coord_confidence": "region",
+   "role": "Coast from which small ships could reach Cambay even in the closed season; deep-sea snakes are found 16 zam off it.",
+   "spices": [],
+   "pages": [
+    "p.285",
+    "p.377"
+   ],
+   "quote": {
+    "text": "Ibn Majid states that one could sail from Konkan to Cambay with small ships when the sea was closed.",
+    "page": "p.377"
+   }
+  },
+  {
+   "key": "sind",
+   "name": "Sind (Indus mouth)",
+   "historical_names": [
+    "Sind"
+   ],
+   "modern_location": "Indus delta, Sindh, Pakistan",
+   "type": "region",
+   "lat": 24.3,
+   "lon": 67.4,
+   "coord_confidence": "region",
+   "role": "Hard to land in during the SW monsoon because of the swell; its closed season began in mid-May. Reached from Malabar by a long offshore loop, from the Yemen after the monsoon, and from Hormuz during the NE monsoon.",
+   "spices": [],
+   "pages": [
+    "p.364",
+    "p.367",
+    "p.373",
+    "p.376-377"
+   ],
+   "quote": {
+    "text": "Ibn Majid next describes an astonishing voyage for reaching Sind from Malabar, sailing out into the Arabian Sea almost to Soqotra",
+    "page": "p.376"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [
+    "al-Sin"
+   ],
+   "modern_location": "South China coast (representative point at Guangzhou)",
+   "type": "region",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "region",
+   "role": "Ships left China on the NE monsoon (first 100 days of the navigators' year) for Malacca; the term Mawsim al-Zaituni, 'the Canton monsoon', is used by Sulaiman and Sidi Celebi.",
+   "spices": [],
+   "pages": [
+    "p.367n",
+    "p.371",
+    "p.376"
+   ],
+   "quote": {
+    "text": "From China the NE monsoon is used during the first 100 days of the year (end of Nov-1st March).",
+    "page": "p.376"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [],
+   "modern_location": "Java, Indonesia (north coast, representative point)",
+   "type": "region",
+   "lat": -6.9,
+   "lon": 110.4,
+   "coord_confidence": "region",
+   "role": "Ibn Majid mentions an 'out of the way' voyage from Java to Malacca; February-March was best for Malacca-Java and late summer for the return.",
+   "spices": [],
+   "pages": [
+    "p.364",
+    "p.371",
+    "p.373",
+    "p.376"
+   ],
+   "quote": {
+    "text": "Thus February-March is probably the best month to travel from Malacca to Java and the late summer months for the return journey.",
+    "page": "p.371"
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [],
+   "modern_location": "Sumatra, Indonesia (northern part, representative point)",
+   "type": "region",
+   "lat": 4.0,
+   "lon": 96.8,
+   "coord_confidence": "region",
+   "role": "Reached from Coromandel and from Arabia (late in the season, helped by westerlies south of Ceylon); ships sailed from Sumatra to Africa only in the third week of January.",
+   "spices": [],
+   "pages": [
+    "p.360",
+    "p.364",
+    "p.371",
+    "p.376",
+    "p.378"
+   ],
+   "quote": {
+    "text": "From Sumatra to Africa the third week in January is the only time for sailing",
+    "page": "p.378"
+   }
+  },
+  {
+   "key": "coromandel",
+   "name": "Coromandel coast",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu coast, India",
+   "type": "region",
+   "lat": 11.5,
+   "lon": 79.85,
+   "coord_confidence": "region",
+   "role": "Tibbetts's generic example of a monsoon crossing (Coromandel to Sumatra); the Cholas of the east coast had their own departure figures and latitude values.",
+   "spices": [],
+   "pages": [
+    "p.301",
+    "p.321",
+    "p.360"
+   ],
+   "quote": {
+    "text": "Thus one can rely on a favourable wind at the same time every year to take one from Arabia to India or from Coromandel to Sumatra",
+    "page": "p.360"
+   }
+  },
+  {
+   "key": "suakin",
+   "name": "Suakin",
+   "historical_names": [],
+   "modern_location": "Suakin, Sudan",
+   "type": "port",
+   "lat": 19.11,
+   "lon": 37.33,
+   "coord_confidence": "exact",
+   "role": "Sudanese Red Sea port; ships left it in May-June for Aden south of the Shabk reef, and from mid-August north of it.",
+   "spices": [],
+   "pages": [
+    "p.370",
+    "p.373"
+   ],
+   "quote": {
+    "text": "According to Sulaiman, one left this port in May and June when bound for Aden sailing south of the Sha'b al-Shabk near Suakin harbour.",
+    "page": "p.373"
+   }
+  },
+  {
+   "key": "al_lith",
+   "name": "al-Lith",
+   "historical_names": [],
+   "modern_location": "Al Lith, Saudi Arabia",
+   "type": "port",
+   "lat": 20.15,
+   "lon": 40.27,
+   "coord_confidence": "exact",
+   "role": "Latitude at which Ibn Majid gives a series of takkiya approaches to the Arab coast, the landfall lying further south the stronger the north wind.",
+   "spices": [],
+   "pages": [
+    "p.386"
+   ],
+   "quote": {
+    "text": "Ibn Majid gives a series of takkiya approaches to the Arab coast at the latitude of al-Lith",
+    "page": "p.386"
+   }
+  },
+  {
+   "key": "tripoli_syria",
+   "name": "Tripoli (Syria)",
+   "historical_names": [
+    "Tripoli in Syria"
+   ],
+   "modern_location": "Tripoli, Lebanon",
+   "type": "port",
+   "lat": 34.44,
+   "lon": 35.85,
+   "coord_confidence": "exact",
+   "role": "Departure port of al-Qibjaqi's voyage to Alexandria in 1242.",
+   "spices": [],
+   "pages": [
+    "p.290"
+   ],
+   "quote": {
+    "text": "when he sailed from Tripoli in Syria to Alexandria (in A.D. 1242) the ship used a magnetic needle floating on water.",
+    "page": "p.290"
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for westbound voyages from the Bay of Bengal into the Arabian Sea; not named in this chapter.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch14_ras_al_hadd_diu",
+   "name": "Ra's al-Hadd to Diu (Madwara): tirfa example",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": "direct; alternative two-bearing route via Zajd (Cape Dwarka)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "56 zam either way (1 zam = a 3-hour watch, or 1/8 isba' of latitude)",
+   "method": "Ibn Majid's worked tirfa example: from Ra's al-Hadd (11 isba' of the Pole Star) to Diu either on a single direct bearing or on two bearings via Zajd; both reckoned at 56 zam. Uses the navigators' (faulty) rule that two short sides of a triangle equal the long side.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "A stock example in Ibn Majid's fourth fa'ida of crossing the northern Arabian Sea from Oman to the Kathiawar peninsula. He reckons the direct route and the dog-leg via Zajd to be the same length, 56 zam.",
+   "evidence": "explicit",
+   "pages": [
+    "p.306"
+   ],
+   "quotes": [
+    {
+     "text": "an example in the northern part of the Indian Ocean—Ra's al-Hadd to Diu, either direct or via Zajd on two bearings—both distances being 56 zam.",
+     "page": "p.306"
+    }
+   ]
+  },
+  {
+   "key": "ch14_hili_offing_diu",
+   "name": "From the waters off Hili (Malabar) north to Madwara (Diu)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mount_delly",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "mount_delly",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": "starts at sea 36 zam off Hili at 4 isba' P.S.; N for 5 isba' then one more isba' NE (p.309) or NW (p.306), or direct on 'a third of the Farqad'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "56 zam",
+   "method": "Latitude 4 isba' (Pole Star) at the start to 10 isba' at Madwara, a rise of 6 isba'. Two-leg iqtida' route: due north 5 tirfa (40 zam) then 1 tirfa (16 zam) on a 45° rhumb = 56 zam; or 'dividing the card' to sail N by two-thirds of a rhumb W, a tirfa of 9 1/3 zam x 6 = 56 zam.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid's example of 'dividing the compass card' (sailing between two of the 32 rhumbs) instead of an iqtida' route with a change of bearing. Tibbetts gives the second leg as NW on p.306 and NE on p.309.",
+   "evidence": "explicit",
+   "pages": [
+    "p.306",
+    "p.309"
+   ],
+   "quotes": [
+    {
+     "text": "another example sailing from a point in the Indian Ocean off Hili at 4° P.S. to Madwara at 10° P.S. a rise of 6 isba'.",
+     "page": "p.306"
+    },
+    {
+     "text": "From a position 36 zam off Hili, one would normally reach Madwara (i.e. Diu) by sailing 5 tirfa (40 zam) due north and then 1 tirfa NE (16 zam) a total of 56 zam.",
+     "page": "p.309"
+    }
+   ]
+  },
+  {
+   "key": "ch14_ras_al_hadd_ras_al_fal",
+   "name": "Ra's al-Hadd to Ra's al-Fal (Laccadives): iqtida' example",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "ras_al_fal"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "ras_al_fal",
+     "mode": "sea_open",
+     "note": "either direct, or SE for 7 tirfa (112 zam) then due east 4 zam"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "116 zam",
+   "method": "Iqtida' route (change of bearing at a fixed latitude): SE for 7 tirfa (7 x 16 zam = 112 zam) then due east along the latitude line for 4 zam, total 116 zam, said to equal the direct bearing.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid's sixth-fa'ida example of an iqtida' route from the eastern cape of Oman to the northern tip of the Laccadives: sail out on one bearing to the latitude of the goal, then run down the latitude.",
+   "evidence": "explicit",
+   "pages": [
+    "p.306-307"
+   ],
+   "quotes": [
+    {
+     "text": "The first deals with a ship sailing from al-Hadd to Ra's al-Fal either direct or by sailing SE for 7 tirfa (i.e. 7 x 16 zam = 112 zam) and then due east for 4 zam",
+     "page": "p.306-307"
+    }
+   ]
+  },
+  {
+   "key": "ch14_jidda_gujarat",
+   "name": "Jidda to Gujarat across the Arabian Sea",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "leave Jidda by short legs (3 zam SW, 3 zam SW by S, 3 zam SSW) to clear the coastal shallows; keep away from the Arabian coast in the 'Awali winds"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": "through the Gulf of Aden and across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Usual sailing from Jidda in July and August with the 'Awali winds (Ibn Majid). The Red Sea north wind allows leaving through Bab al-Mandab only May-September, and most Indian ports were closed May-July, so careful timing was needed.",
+   "duration": "",
+   "method": "Departure from Jidda by successive short legs (3 zam SW, then SW by S, then SSW) before taking up the main bearing; then open-sea crossing.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "The Red Sea to Gujarat voyage had to be timed between the Red Sea's north wind (which only lets ships out May-September) and the closure of Indian ports in the SW monsoon. Ibn Majid gives July-August as the usual departure time from Jidda.",
+   "evidence": "explicit",
+   "pages": [
+    "p.276",
+    "p.368",
+    "p.370",
+    "p.373"
+   ],
+   "quotes": [
+    {
+     "text": "By sailing 3 zam SW and then 3 zam SW by S, then 3 zam SSW, when leaving a port one is able to clear coastal shallows before taking up the main bearing of the route.",
+     "page": "p.276"
+    },
+    {
+     "text": "careful timing was needed to plan a voyage from Jidda to Gujerat and even more careful from Jidda into the Bay of Bengal.",
+     "page": "p.368"
+    },
+    {
+     "text": "Actual dates for leaving Jidda are given by Ibn Majid in his twelfth fa'ida showing that the usual sailing time was during July and August during the 'Awali winds.",
+     "page": "p.373"
+    }
+   ]
+  },
+  {
+   "key": "ch14_jidda_southeast_asia",
+   "name": "Jidda to South-East Asia (Sumatra), late departure",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "galle",
+    "sumatra"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "galle",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "galle",
+     "to": "sumatra",
+     "mode": "sea_open",
+     "note": "strong westerlies south of Ceylon carry the ship on to Sumatra"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Departure from Jidda could be left late in the season, to get the best of the Red Sea winds, because strong westerlies south of Ceylon still carried ships to Sumatra very late. Timing from Jidda into the Bay of Bengal needed even more care than to Gujarat.",
+   "duration": "",
+   "method": "Monsoon voyage timed to the Red Sea winds and the late westerlies south of Ceylon.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Tibbetts explains why ships for South-East Asia could leave Jidda late: westerly winds south of Ceylon let them reach Sumatra late in the season. Galle stands in for 'south of Ceylon'.",
+   "evidence": "implied",
+   "pages": [
+    "p.368",
+    "p.371"
+   ],
+   "quotes": [
+    {
+     "text": "Strong westerly winds south of Ceylon helped one to reach Sumatra very late in the season and this meant that when aiming for South-East Asia the departure from Jidda could be left quite late",
+     "page": "p.371"
+    }
+   ]
+  },
+  {
+   "key": "ch14_red_sea_takkiya_north",
+   "name": "Northbound up the Red Sea against the north wind (takkiya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "al_lith",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "al_lith",
+     "mode": "sea_open",
+     "note": "NW up the centre of the Red Sea until the north wind is met, then turn for the coastal islands (takkiya)"
+    },
+    {
+     "from": "al_lith",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "work north among the coastal islands and banks"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Ships sailed north with the south-east/south-west wind (October to April) until they met the Red Sea's prevailing north wind, whose southern limit varied with the season.",
+   "duration": "",
+   "method": "Takkiya: sail NW up the centre of the sea, then turn for the coast from a latitude chosen by the strength of the north wind. Strong wind: E by N or due E to the Arab coast, WSW or SW by W to the Sudan coast; weak wind: NE or NE by N, or due W. Sulaiman's tables give positions at regular intervals (OCR unclear, probably half an isba') with latitudes by both the Pole Star and alpha Crucis, since the north wind made Pole Star readings hard. Ibn Majid gives five landfalls at the latitude of al-Lith graded by wind strength.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Tibbetts's account of how Arab pilots dealt with the Red Sea's north wind: tables of takkiya positions told the captain which coastal islands he would reach if he turned for shore at a given latitude, after which he worked north among the reefs. Ships coming on the NE monsoon from Malacca used this to finish their voyage to Jidda.",
+   "evidence": "explicit",
+   "pages": [
+    "p.310-312",
+    "p.339",
+    "p.369",
+    "p.386"
+   ],
+   "quotes": [
+    {
+     "text": "so that if you sail NW up the centre of the Red Sea and then aim towards the coast from a fixed latitude you will arrive at different places depending on the strength of the north wind.",
+     "page": "p.311"
+    },
+    {
+     "text": "Ibn Majid gives a series of takkiya approaches to the Arab coast at the latitude of al-Lith",
+     "page": "p.386"
+    }
+   ]
+  },
+  {
+   "key": "ch14_suakin_aden",
+   "name": "Suakin to Aden",
+   "route_kind": "navigation",
+   "waypoints": [
+    "suakin",
+    "bab_el_mandeb",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "suakin",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "south of the Sha'b al-Shabk reef (May-June) or north and east of it (from mid-August)"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": "through the strait into the Gulf of Aden"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "May and June, passing south of Sha'b al-Shabk; a second season from mid-August passing north of Shabk to avoid the strong SW ('Awali) winds of July-August.",
+   "duration": "",
+   "method": "Coastal/Red Sea sailing; route round the Shabk bank chosen by season.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Sulaiman al-Mahri gives two seasons for leaving Suakin for Aden, with different routes round the Shabk reef depending on the wind.",
+   "evidence": "explicit",
+   "pages": [
+    "p.370",
+    "p.373"
+   ],
+   "quotes": [
+    {
+     "text": "According to Sulaiman, one left this port in May and June when bound for Aden sailing south of the Sha'b al-Shabk near Suakin harbour. A second season was from the middle of August north of Shabk",
+     "page": "p.373"
+    }
+   ]
+  },
+  {
+   "key": "ch14_sumatra_west_coast",
+   "name": "Down the west coast of Sumatra (Sulaiman's Minhaj)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jamis_fila",
+    "sunda_strait"
+   ],
+   "legs": [
+    {
+     "from": "jamis_fila",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": "guided by bearings on the inland mountain range and offshore islands with coconut palms"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal pilotage by ishara (landmarks): bearings on the mountain range inland and on small offshore islands each with a few coconut palms. Tibbetts's description; Sidi Celebi has the same.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Tibbetts cites Sulaiman's description of a voyage down Sumatra's west coast steered almost entirely by landmarks. The text does not name the end points; Jamis Fila (the usual starting point for routes round Sumatra, per Part IV) and the Sunda Strait are used as representative ends.",
+   "evidence": "implied",
+   "pages": [
+    "p.278"
+   ],
+   "quotes": [
+    {
+     "text": "the voyage down the west coast of Sumatra guided almost entirely by the bearings of the mountain range inland from the coast and by certain islands out to sea each with a few coconut palms on it.",
+     "page": "p.278"
+    }
+   ]
+  },
+  {
+   "key": "ch14_malacca_strait_passage",
+   "name": "Through the Strait of Malacca by soundings",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jamis_fila",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "jamis_fila",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "constant soundings with the plumb-line (bild) and bearings on islands and coastal mountains"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Depths in ba' (fathoms) by plumb-line, plus bearings on islands and coastal mountains; all three navigators (Ibn Majid, Sulaiman, Sidi Celebi) treat it fully.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "The Malacca Straits route is one of the shallow-water routes for which the navigators give soundings at every stage. Tibbetts names the route but not its end points; Jamis Fila and Malacca are used here.",
+   "evidence": "implied",
+   "pages": [
+    "p.279"
+   ],
+   "quotes": [
+    {
+     "text": "the route through the Malacca straits, the latter received full treatment from all three navigators with constant references to the depth and bearings on islands and coastal mountains.",
+     "page": "p.279"
+    }
+   ]
+  },
+  {
+   "key": "ch14_ceylon_malacca_jamis_fila",
+   "name": "Ceylon to Malacca past Jamis Fula (northern Sumatra)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "raman_kuta",
+    "jamis_fila",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "raman_kuta",
+     "to": "jamis_fila",
+     "mode": "sea_open",
+     "note": "across the southern Bay of Bengal"
+    },
+    {
+     "from": "jamis_fila",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "round the tip of Sumatra"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Dangerous around the middle of May (date given only by Ibn Majid). The Ceylon-Sumatra route was very unreliable during the monsoon changeovers.",
+   "duration": "",
+   "method": "Open-sea crossing to the island of Jamis Fula, then round the tip of Sumatra into the strait. In light winds a strong south-running current could carry ships to the Sumatran coast opposite Makipang, making it hard to round the island.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "One of the seasonal dangers listed by all three navigators: a ship from Ceylon making for Malacca in mid-May with a weak wind could be swept south along Sumatra's west coast. Raman Kuta stands for the Ceylon departure point.",
+   "evidence": "explicit",
+   "pages": [
+    "p.370",
+    "p.381"
+   ],
+   "quotes": [
+    {
+     "text": "The last danger which is mentioned in all three texts is that of approaching Jamis Fula from the direction of Ceylon and aiming for Malacca around the middle of May.",
+     "page": "p.381"
+    },
+    {
+     "text": "the strong current running south which if the wind is very weak will carry the ship southwards so that it reaches the coast of Sumatra opposite Makipang.",
+     "page": "p.381"
+    }
+   ]
+  },
+  {
+   "key": "ch14_aden_gujarat_saifak",
+   "name": "Aden to Gujarat (signs of being beaten back)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": "open crossing; if beaten back, the Saifak bird shows the ship is off the Arab (not Persian) coast near Cape Madraka"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Ishara (natural signs): the Saifak bird (around 9 isba' P.S., Cape Madraka) shows a ship driven back is off Arabia. Sea-snakes between 5 and 10 isba' P.S. are the first sign of the Indian coast; deep-sea snakes 8 zam off Gujarat.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Sulaiman's sea signs for the Aden-Gujarat crossing: birds off the Arabian coast and sea-snakes off the Indian continental shelf told the pilot where he was.",
+   "evidence": "explicit",
+   "pages": [
+    "p.285",
+    "p.287"
+   ],
+   "quotes": [
+    {
+     "text": "When going from Aden to Gujerat and getting beaten back by the weather, the Saifak is a sign that one is off the Arab coast (as opposed to the Persian), particularly around 9° P.S. (Cape Madraka).",
+     "page": "p.287"
+    }
+   ]
+  },
+  {
+   "key": "ch14_aden_india_kaws",
+   "name": "Aden/Yemen to India in the first Kaws (SW monsoon) season",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "socotra",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "normally passing south of Soqotra; after 22 March sail north of it; avoid its south side from the last quarter of April"
+    },
+    {
+     "from": "socotra",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "End of March or beginning of April usual; ends by 7 May (Ibn Majid's maximum 21 May, since after 11 May storms bringing rain make the last part impossible from Hormuz onwards). Leaving as late as 10 June, a light vessel can only reach Hormuz by the coast. Breaks in the E/SE wind in the straits allow departures from the Yemen from late February (days 90-100, i.e. 20 Feb-2 March; Sulaiman: mid-March and end of April). The Qiran (mid-April) is Ibn Majid's time for leaving Aden and Yemen for India.",
+   "duration": "",
+   "method": "Timed to the gap between the end of the N-NW wind in Bab al-Mandab and the start of the Indian rains. In late May a Gujarat landfall is best made as far south as possible on Kathiawar (Somanath, Madwara or Kulinar rather than Fairmiyani/Porbandar). Approaching Fartak from the west is dangerous in early March because of a westward current.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "The first eastbound season of the year from Arabia to India, at the start of the SW monsoon. It was often difficult, squeezed between contrary winds in the Gulf of Aden and the closing of Indian ports by the rains and swell.",
+   "evidence": "explicit",
+   "pages": [
+    "p.367",
+    "p.371-372",
+    "p.379-381"
+   ],
+   "quotes": [
+    {
+     "text": "The end of March or the beginning of April is therefore the usual time for this but it is often difficult.",
+     "page": "p.371"
+    },
+    {
+     "text": "The Qiran which Ibn Majid says is the time for leaving Aden and Yemen for India was the culmination of Vega and Altair in the morning, i.e. mid-April.",
+     "page": "p.372"
+    },
+    {
+     "text": "The normal route was south of Soqotra and this was presumably kept up as long as it was possible.",
+     "page": "p.379-380"
+    }
+   ]
+  },
+  {
+   "key": "ch14_aden_india_damani",
+   "name": "Aden/Yemen to India in the Damani season (late SW monsoon)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "fartak",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "fartak",
+     "mode": "sea_coastal",
+     "note": "along the South Arabian coast; 8 October off Fartak still suitable"
+    },
+    {
+     "from": "fartak",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Latter part of August and September (Sulaiman and Sidi Celebi: mid-September; Sulaiman's Yemen season starts mid-August). Further east one may leave later: 8 October off Fartak. In Ibn Majid's father's day ships left Aden on 30 July and Oman on 19 August. Leaving later risks the hot land winds (zuhun) and running into the NE monsoon.",
+   "duration": "",
+   "method": "Uses the only period when Gulf of Aden winds are mainly westerly; the Indian ports reopen after 'coconut day' in early August.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "The second, preferred eastbound season from Aden, after the Indian ports reopened. Ibn Majid notes that the previous generation tried earlier dates.",
+   "evidence": "explicit",
+   "pages": [
+    "p.367-368",
+    "p.372-373",
+    "p.378"
+   ],
+   "quotes": [
+    {
+     "text": "The second season for leaving Aden and Yemen for India is during the latter part of August and during September.",
+     "page": "p.372"
+    },
+    {
+     "text": "in his father's day they attempted to leave earlier in the season from Arabia to India, i.e. the 19th August from Oman and the 30th July from Aden.",
+     "page": "p.378"
+    }
+   ]
+  },
+  {
+   "key": "ch14_aden_malacca_damani",
+   "name": "Aden to Malacca in the Damani season",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "galle",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "galle",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea and round south of Ceylon"
+    },
+    {
+     "from": "galle",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Aden-based ships preferred to leave in August (Damani season) even when sailing as far as Malacca; there was also a season from Aden in April.",
+   "duration": "",
+   "method": "Long monsoon voyage on the end of the SW monsoon.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Aden ships bound all the way to Malacca usually sailed in the August Damani season, because the Gulf of Aden's winds rarely allowed an early-season start. Intermediate points are representative.",
+   "evidence": "explicit",
+   "pages": [
+    "p.368"
+   ],
+   "quotes": [
+    {
+     "text": "The general result was that ships based on Aden preferred to sail in the Damani season leaving in August even when sailing as far as Malacca, although there was a sailing season from Aden in April.",
+     "page": "p.368"
+    }
+   ]
+  },
+  {
+   "key": "ch14_oman_india",
+   "name": "Oman (Atwah coast) to India",
+   "route_kind": "navigation",
+   "waypoints": [
+    "muscat",
+    "ras_al_hadd",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "All year except May-July, when the SW monsoon is at full strength. Closed seasons begin in the 2nd week of April for Malabar and mid-May for Sind; sailing from Oman resumes at the end of the SW monsoon in early September (Sulaiman). Ibn Majid: never closed for a light vessel, and Qalhat and Maskat are never closed to ships bound for India. Possible two or more times a year.",
+   "duration": "",
+   "method": "Monsoon crossing; prudent sailors avoided the Indian coast at the height of the SW monsoon because of the difficulty of anchoring.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Sailing from Oman to India was possible almost all year round, unlike from the Gulf of Aden; only the peak of the SW monsoon closed the Indian anchorages.",
+   "evidence": "explicit",
+   "pages": [
+    "p.373",
+    "p.378",
+    "p.380n"
+   ],
+   "quotes": [
+    {
+     "text": "Thus sailing from Oman to India takes place all through the year except during the three months May-July when the SW monsoon is at full strength.",
+     "page": "p.373"
+    }
+   ]
+  },
+  {
+   "key": "ch14_india_yemen_azyab",
+   "name": "Gujarat/India to the Gulf of Aden and the Yemen on the NE monsoon",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Leave India from mid-October when the Azyab (NE monsoon) appears (Malabar after the Bishkal rains); the season is open until April/May. Leaving Gujarat for the Gulf of Aden, 7 April at the latest (11 April in Ibn Majid's time). Leaving India at the end of October for the Yemen was all right (Sulaiman: mid-October).",
+   "duration": "",
+   "method": "Return crossing on the NE monsoon, which brings no rain and no high swell, so it could be used throughout.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "The westbound return from India to Arabia on the NE monsoon was easier than the outward voyage and possible for most of the monsoon, but ships had to reach the Gulf of Aden before the SW monsoon arrived in the north.",
+   "evidence": "explicit",
+   "pages": [
+    "p.368-369",
+    "p.375"
+   ],
+   "quotes": [
+    {
+     "text": "The date for leaving India is the middle of October that is when the NE monsoon (Azyab) appears",
+     "page": "p.375"
+    },
+    {
+     "text": "Leaving Gujerat for the Gulf of Aden the latest which you should leave is the 7th April, although the date in Ibn Majid's time was the 11th",
+     "page": "p.375"
+    }
+   ]
+  },
+  {
+   "key": "ch14_gujarat_persian_coast",
+   "name": "Gujarat to the Persian coast (Hormuz) on the NE monsoon",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Latest departure about 10 days later than for the Gulf of Aden (i.e. c. 17-21 April), since the SW monsoon reaches that corner of the sea late (late May at least) and the journey is shorter.",
+   "duration": "",
+   "method": "NE monsoon crossing.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Ships bound from Gujarat for the Persian coast could leave later in spring than those for Aden. Hormuz represents 'the Persian coast'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.375"
+   ],
+   "quotes": [
+    {
+     "text": "However for the Persian coast one may delay the journey for another 10 days presumably because the SW monsoon does not reach that corner of the sea until late May at least and in any case the journey is shorter.",
+     "page": "p.375"
+    }
+   ]
+  },
+  {
+   "key": "ch14_malabar_mecca",
+   "name": "Malabar to Arabia and Mecca (Jidda)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Ibn Majid's table of departures from Malabar at 10-day intervals: 1 March safe, a month later tricky. For Mecca 1 March is the latest, because by April the north wind blows through Bab al-Mandab and one cannot enter the Red Sea. Leaving India at the end of October was not suitable for the Hijaz except in special circumstances.",
+   "duration": "",
+   "method": "NE monsoon crossing; any delay early in the voyage risks meeting the SW monsoon before reaching Arabia.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Malabar ships for the Red Sea had to sail by early March to enter Bab al-Mandab before the north wind set in.",
+   "evidence": "explicit",
+   "pages": [
+    "p.375"
+   ],
+   "quotes": [
+    {
+     "text": "He then gives a table of results of sailing from Malabar at 10 days intervals: the 1st March is safe but a month later is definitely tricky",
+     "page": "p.375"
+    },
+    {
+     "text": "when leaving India for Mecca the 1st March is the latest for by April the north wind blows through Bab al-Mandab and one cannot enter the Red Sea.",
+     "page": "p.375"
+    }
+   ]
+  },
+  {
+   "key": "ch14_india_oman_landfall",
+   "name": "India to Oman: landfall at Ra's al-Hadd, Qalhat and Maskat",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "ras_al_hadd",
+    "qalhat",
+    "muscat"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": "approach from the SW: sight Ra's Sariq or Ra's Bish and keep land in sight until the cape is rounded"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "qalhat",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qalhat",
+     "to": "muscat",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Ra's al-Hadd is dangerous in the main NE monsoon (mid-November to end of January, the 'days of the Banat'), when the shimal blows from the Oman mountains, and in the days of the Dafana (northerly wind in the Gulf of Oman early in the SW monsoon). Landfalls at Ra's al-Hadd and Guardafui can be made 11 April-1 May.",
+   "duration": "",
+   "method": "Landfall by sighting the capes SW of Ra's al-Hadd and keeping the coast in sight; ships bound for Yemen must not land up in the Gulf of Oman and vice versa. Heavier ships (markab thaqil) need more care.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Tibbetts's account of the seasonal dangers of making a landfall at Ra's al-Hadd, the key cape for ships coming from India to Oman or to the Yemen.",
+   "evidence": "explicit",
+   "pages": [
+    "p.369-370",
+    "p.380-381"
+   ],
+   "quotes": [
+    {
+     "text": "a strong wind, the shimal, blows from the north-west from the mountains of Oman and so hinders one from reaching Qalhat and Maskat, unless one is particularly careful.",
+     "page": "p.380"
+    },
+    {
+     "text": "Ibn Majid shows that landfalls in Guardafui and Ra's al-Hadd can be made at the same time (11th April—1st May)",
+     "page": "p.381"
+    }
+   ]
+  },
+  {
+   "key": "ch14_oman_aden_azyab",
+   "name": "Oman to the Aden area on the NE monsoon",
+   "route_kind": "navigation",
+   "waypoints": [
+    "muscat",
+    "ras_al_hadd",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": "coastal route along South Arabia, or a route away from the coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Coastal route: limit the 2nd week of February; up to the 1st week of March if a route away from the Arabian coast is taken.",
+   "duration": "",
+   "method": "NE monsoon sailing, coastal or offshore.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Ibn Majid's limits for sailing west along Arabia from Oman to the Gulf of Aden on the NE monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.374"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid next describes the limits of sailing on the NE monsoon from India to Arabia and also from Oman to the Aden area. The normal limit for the coastal route for this latter journey was the 2nd week of February",
+     "page": "p.374"
+    }
+   ]
+  },
+  {
+   "key": "ch14_shihr_soqotra",
+   "name": "Shihr (and Hairij) to Soqotra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "shihr",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "shihr",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "weak winds recommended"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "The NE monsoon made the Shihr-Soqotra voyage impossible from the autumnal equinox to mid-December; Ibn Majid later makes 17 November the critical date from Shihr, the monsoon reaching Hairij 19 days earlier. A steady SW wind not expected before 10 May; in the main SW monsoon Soqotra is difficult because of currents.",
+   "duration": "",
+   "method": "Dhows preferred not to sail closer than 90° to a strong wind, so weak winds (with land and sea breezes or squalls) are recommended for the voyage from Shihr and Fartak.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid treats the Soqotra voyages in detail because Shihr and Hairij were the ports closest to the island and most closely tied to it economically, and lay on the borderline between the two monsoons.",
+   "evidence": "explicit",
+   "pages": [
+    "p.374"
+   ],
+   "quotes": [
+    {
+     "text": "The ports on the borderline like Shihr and Hairij were especially tricky and as these were the closest to Soqotra and the most closely connected economically",
+     "page": "p.374"
+    },
+    {
+     "text": "he later makes the 17th November the critical date from Shihr stating that the monsoon reached Hairij 19 days earlier than this.",
+     "page": "p.374"
+    }
+   ]
+  },
+  {
+   "key": "ch14_zafar_soqotra",
+   "name": "Zafar to Soqotra in winter",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zafar",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "zafar",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Winter (NE monsoon); the SW monsoon is liable to close the ports of the Arabian south coast.",
+   "duration": "",
+   "method": "NE monsoon sailing from ports east of Fartak.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ports east of Fartak, like Zafar, were the best departure points for Soqotra, sailing in winter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.375"
+   ],
+   "quotes": [
+    {
+     "text": "sailing from Arabia to Soqotra is best undertaken in winter from ports to the east of Fartak such as Zafar.",
+     "page": "p.375"
+    }
+   ]
+  },
+  {
+   "key": "ch14_soqotra_arabia",
+   "name": "Soqotra to the Arabian coast (Shihr, Fartak, Zafar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "socotra",
+    "fartak",
+    "shihr"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "fartak",
+     "mode": "sea_open",
+     "note": "Fartak 10 days later than Shihr; Zafar into May"
+    },
+    {
+     "from": "fartak",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "At the start of the SW monsoon before it blows steady and strong: for Shihr from the beginning of March, for Fartak 10 days later, lasting until the end of April; into May for Zafar.",
+   "duration": "",
+   "method": "Early SW monsoon sailing.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "The return from Soqotra to the Arabian mainland used the weak early SW monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.375"
+   ],
+   "quotes": [
+    {
+     "text": "Travel from Soqotra to Arabia takes place at the beginning of the SW monsoon before the monsoon begins to blow steady and strong, i.e. for Shihr the beginning of March and for Fartak 10 days later lasting until the end of April.",
+     "page": "p.375"
+    }
+   ]
+  },
+  {
+   "key": "ch14_soqotra_india",
+   "name": "Soqotra to India",
+   "route_kind": "navigation",
+   "waypoints": [
+    "socotra",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "socotra",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Into May, and also in the August-September (Damani) season.",
+   "duration": "",
+   "method": "SW monsoon crossing.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "From Soqotra, India could be reached early in the SW monsoon (into May) or in the Damani season.",
+   "evidence": "explicit",
+   "pages": [
+    "p.375"
+   ],
+   "quotes": [
+    {
+     "text": "Sailing may continue into May for Zafar and for India, the latter may be reached also in the August-September season (Damani).",
+     "page": "p.375"
+    }
+   ]
+  },
+  {
+   "key": "ch14_bengal_westward",
+   "name": "Bengal westward round Ceylon to Arabia",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bengal_satgaon",
+    "galle",
+    "cape_comorin",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "galle",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "galle",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "round Ceylon and Cape Comorin"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Start out from Bengal by 1 January to catch the favourable seasons in both seas; the end of January is still all right, but after that only Ceylon or the Maldives can be reached, because of awkward conditions off Malabar in March.",
+   "duration": "",
+   "method": "NE monsoon voyage through two seas.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid on sailing from beyond Ceylon to the west. The Arabian destination is not named; Aden stands in for 'Arabia'.",
+   "evidence": "implied",
+   "pages": [
+    "p.376"
+   ],
+   "quotes": [
+    {
+     "text": "From Bengal one must start out by the 1st January to catch the favourable seasons in both of the seas. To leave it until the end of January is quite all right, but after that only Ceylon or the Maldives can be reached successfully",
+     "page": "p.376"
+    }
+   ]
+  },
+  {
+   "key": "ch14_malacca_westward",
+   "name": "Malacca, Java and Sumatra westward to Ceylon or Bengal",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "galle"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "galle",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal (or north to Bengal)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "From the latter half of February through the whole of March; even to the end of April one can reach Ceylon or Bengal, as long as Ceylon is reached before the SW monsoon. The NE monsoon hardly reaches Sumatra until January, so the return from South-East Asia could never start before the European New Year.",
+   "duration": "",
+   "method": "NE monsoon voyage.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "The westbound season from the Malay world across the Bay of Bengal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.370-371",
+    "p.376"
+   ],
+   "quotes": [
+    {
+     "text": "From Java, Malacca and Sumatra, one sails from the latter half of February through the whole of March; even to the end of April one can get to Ceylon or Bengal as long as one reaches Ceylon before the SW monsoon.",
+     "page": "p.376"
+    }
+   ]
+  },
+  {
+   "key": "ch14_china_malacca",
+   "name": "China to Malacca on the NE monsoon",
+   "route_kind": "navigation",
+   "waypoints": [
+    "china",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": "across the South China Sea"
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "NE monsoon during the first 100 days of the navigators' year (end of November-1 March); leaving China in November one could continue past Malacca to India on one wind.",
+   "duration": "",
+   "method": "NE monsoon voyage; at Malacca the China ships met ships from Hormuz and Mecca.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ships left China on the strong, steady NE monsoon and reached Malacca in time to cross the Bay of Bengal. Ibn Majid seems to imply the whole voyage to Arabia was done in one piece, which Tibbetts doubts.",
+   "evidence": "explicit",
+   "pages": [
+    "p.371",
+    "p.376"
+   ],
+   "quotes": [
+    {
+     "text": "From China the NE monsoon is used during the first 100 days of the year (end of Nov—1st March). This brings one to Malacca in time for the trip across the Bay of Bengal",
+     "page": "p.376"
+    },
+    {
+     "text": "Leaving China in November it was possible to continue past Malacca to India on one wind",
+     "page": "p.371"
+    }
+   ]
+  },
+  {
+   "key": "ch14_malacca_jidda_one_wind",
+   "name": "Malacca almost to Jidda on one wind (NE monsoon)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "galle",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "galle",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "galle",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea and Gulf of Aden"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_open",
+     "note": "NE monsoon continues as the SE Azyab halfway up the Red Sea; takkiya against the north wind"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "NE monsoon, which continues into the Gulf of Aden and, deflected through Bab al-Mandab, blows as the Azyab (SE) halfway up the Red Sea.",
+   "duration": "",
+   "method": "One monsoon wind for nearly the whole voyage, finishing with takkiya against the Red Sea north wind.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Because the NE monsoon carried on through the Gulf of Aden and up the southern Red Sea, a ship could in principle sail from Malacca almost to Jidda on one wind. Intermediate points are representative.",
+   "evidence": "explicit",
+   "pages": [
+    "p.368-369"
+   ],
+   "quotes": [
+    {
+     "text": "Thus ships could travel from Malacca almost to Jidda on one wind, the trick of takkiya mentioned by Ibn Majid in his twelfth fa'ida being used to defeat the north wind when it was at last reached in the Red Sea.",
+     "page": "p.369"
+    }
+   ]
+  },
+  {
+   "key": "ch14_malabar_sind_offshore",
+   "name": "Malabar to Sind by a loop out into the Arabian Sea",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "socotra",
+    "ras_al_hadd",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "out into the Arabian Sea 'almost to Soqotra' on the NE winds"
+    },
+    {
+     "from": "socotra",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": "NW winds off the Arabian coast carry the ship past Ra's al-Hadd"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "sind",
+     "mode": "sea_open",
+     "note": "towards Sind, arriving before the SW monsoon swell"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Leave Malabar at the beginning of March; reach Sind at the end of April, before the SW monsoon makes the shallow sea off the Indus mouth impossible.",
+   "duration": "",
+   "method": "Avoids beating up the Indian coast against the NE monsoon. Tibbetts compares Horsburgh's directions from Bombay round the Laccadives and Maldives to Ra's al-Hadd and Maskat.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid's 'astonishing' route to Sind: instead of sailing up the Indian coast, a ship from Malabar sailed far out to sea towards Soqotra, then came back past Ra's al-Hadd on the north-west winds.",
+   "evidence": "explicit",
+   "pages": [
+    "p.376-377"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid next describes an astonishing voyage for reaching Sind from Malabar, sailing out into the Arabian Sea almost to Soqotra, for sailing up the west coast of India is difficult during the NE monsoon",
+     "page": "p.376"
+    },
+    {
+     "text": "This operation starts from Malabar in the beginning of March taking advantage of the NE winds.",
+     "page": "p.377"
+    }
+   ]
+  },
+  {
+   "key": "ch14_yemen_sind",
+   "name": "Yemen to Sind",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "sind",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Use the SW monsoon, but wait until its strength subsides in October before entering Sind.",
+   "duration": "",
+   "method": "SW monsoon crossing timed to avoid the Indus swell.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ships from the Yemen to Sind used the end of the SW monsoon and entered in October.",
+   "evidence": "explicit",
+   "pages": [
+    "p.377"
+   ],
+   "quotes": [
+    {
+     "text": "Thus to enter Sind from the Yemen it is best to wait till the end of the SW monsoon using the monsoon to take you but waiting until the strength of the wind subsides in October to enter.",
+     "page": "p.377"
+    }
+   ]
+  },
+  {
+   "key": "ch14_hormuz_sind",
+   "name": "Hormuz south-east to Sind",
+   "route_kind": "navigation",
+   "waypoints": [
+    "hormuz",
+    "strait_of_hormuz",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "sind",
+     "mode": "sea_coastal",
+     "note": "south-easterly along the Persian/Makran coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "The whole period of the NE monsoon, when NW winds are frequent and the weather fine.",
+   "duration": "",
+   "method": "Sailing south-east on the NW winds of the NE monsoon period.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "From Hormuz the entire NE monsoon could be used to sail south-east, in context towards Sind.",
+   "evidence": "implied",
+   "pages": [
+    "p.377"
+   ],
+   "quotes": [
+    {
+     "text": "From Hormuz the whole period of the NE monsoon can be used for one often gets NW winds and the weather is fine—so that sailing can be carried out during this period in a south-easterly direction.",
+     "page": "p.377"
+    }
+   ]
+  },
+  {
+   "key": "ch14_gujarat_bengal",
+   "name": "Gujarat and the Indian west coast to Bengal",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "india_west_coast",
+    "galle",
+    "bengal_satgaon"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "india_west_coast",
+     "mode": "sea_coastal",
+     "note": "down the coast on the NW winds of April"
+    },
+    {
+     "from": "india_west_coast",
+     "to": "galle",
+     "mode": "sea_coastal",
+     "note": "round Ceylon in time for the SW monsoon (May)"
+    },
+    {
+     "from": "galle",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal on the SW monsoon"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "From about 11 April (Sulaiman: mid-March throughout April); a second season from Gujarat at the end of the SW monsoon (Damani). Malabar's season is 10 days later than Gujarat's; mid-September to early October is tricky (Malabar squalls, NE monsoon, October cyclones in the Bay of Bengal).",
+   "duration": "",
+   "method": "Coast-wise down western India before the May squalls close its ports, then the SW monsoon across the Bay.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Tibbetts reconstructs the eastbound schedule from western India to Bengal: run down the coast in April, round Ceylon as the SW monsoon arrives, and cross the Bay. A second season came after the rains.",
+   "evidence": "explicit",
+   "pages": [
+    "p.377"
+   ],
+   "quotes": [
+    {
+     "text": "Travel from Gujerat and the Indian west coast to Bengal and Indonesia begins around the 11th April although Sulaiman says from mid-March throughout April.",
+     "page": "p.377"
+    },
+    {
+     "text": "Then one rounds Ceylon in time for the SW monsoon which is felt in May at this latitude and which carries one across the Bay of Bengal.",
+     "page": "p.377"
+    }
+   ]
+  },
+  {
+   "key": "ch14_gujarat_malacca",
+   "name": "Gujarat to Malacca and Indonesia (incl. Hormuz and Mecca ships)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "india_west_coast",
+    "galle",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "india_west_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "india_west_coast",
+     "to": "galle",
+     "mode": "sea_coastal",
+     "note": "round Ceylon"
+    },
+    {
+     "from": "galle",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)",
+    "ships from Hormuz and Mecca sailing via Gujarat"
+   ],
+   "vessels": [],
+   "seasonality": "Around 11 April (Sulaiman: mid-March to April) and again in the Damani season at the end of the SW monsoon; ships that met the China ships in Malacca had set out from Gujarat around mid-September.",
+   "duration": "",
+   "method": "Two-season monsoon voyage via Ceylon.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Gujarat was the staging point for Arabian ships bound for the Far East: those from Hormuz and Mecca that Ibn Majid says met China ships in Malacca would have left Gujarat in mid-September.",
+   "evidence": "explicit",
+   "pages": [
+    "p.376-377"
+   ],
+   "quotes": [
+    {
+     "text": "In Malacca one meets ships coming from Hormuz and Mecca. These must have been the ships which set out from Gujerat around the middle of September.",
+     "page": "p.376"
+    },
+    {
+     "text": "Then the navigators will again sail from Gujerat for the Far-East, during the end of the SW monsoon (the Damani season).",
+     "page": "p.377"
+    }
+   ]
+  },
+  {
+   "key": "ch14_konkan_cambay",
+   "name": "Konkan to Cambay in the closed season",
+   "route_kind": "navigation",
+   "waypoints": [
+    "konkan",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "konkan",
+     "to": "cambay",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [
+    "small ships"
+   ],
+   "seasonality": "Even when the west coast was 'closed' (from the onset of the SW monsoon until coconut day in early August).",
+   "duration": "",
+   "method": "Coastal sailing in small vessels.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid notes an exception to the closed season on the west coast of India: small ships could still work from Konkan to Cambay.",
+   "evidence": "explicit",
+   "pages": [
+    "p.377"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid states that one could sail from Konkan to Cambay with small ships when the sea was closed.",
+     "page": "p.377"
+    }
+   ]
+  },
+  {
+   "key": "ch14_gujarat_zanzibar",
+   "name": "Gujarat/India to Zanzibar",
+   "route_kind": "navigation",
+   "waypoints": [
+    "gujarat",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "zanzibar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)",
+    "Indian dhows"
+   ],
+   "vessels": [
+    "dhow"
+   ],
+   "seasonality": "Leave no later than the end of the first week of February, to reach Zanzibar before the SW monsoon (which begins there as early as March). Indians leaving too late (c. 20 February) meet the SW monsoon and must return to Arabia; Indian dhows often had to put into port, even Aden, without reaching Zanj.",
+   "duration": "",
+   "method": "NE monsoon crossing, which is very weak by the time it reaches Zanzibar.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "India-Africa voyages had to be early because the NE monsoon fades before reaching Zanzibar. Ibn Majid says Indian dhows often failed to get there at all.",
+   "evidence": "explicit",
+   "pages": [
+    "p.369",
+    "p.377-378"
+   ],
+   "quotes": [
+    {
+     "text": "Travel between India and Africa should be begun not later than the end of the first week of February so as to arrive in Zanzibar before the advent of the SW monsoon",
+     "page": "p.377"
+    }
+   ]
+  },
+  {
+   "key": "ch14_aden_africa",
+   "name": "Aden/Yemen to East Africa round Cape Guardafui",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "cape_guardafui",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "through the Gulf of Aden on the last westerlies"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": "down the African coast on the NE monsoon"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Leave in mid-October to round Cape Guardafui on the last westerlies in the Gulf, in time for the beginning of the NE monsoon in the Arabian Sea. Ibn Majid deals with sailing from Aden and Shihr to Africa in October (omitted by Sulaiman).",
+   "duration": "",
+   "method": "Monsoon changeover voyage.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ships from the Yemen to Africa timed their departure to slip out of the Gulf of Aden on the last westerly winds and catch the NE monsoon down the coast. Zanzibar stands for the African destination.",
+   "evidence": "explicit",
+   "pages": [
+    "p.364",
+    "p.378"
+   ],
+   "quotes": [
+    {
+     "text": "From Aden and the Yemen you should leave in the middle of October in order to round Cape Guardafui on the last of the westerly winds in the Gulf in time for the beginning of the NE monsoon in the Arabian Sea.",
+     "page": "p.378"
+    }
+   ]
+  },
+  {
+   "key": "ch14_shihr_africa",
+   "name": "Shihr to East Africa",
+   "route_kind": "navigation",
+   "waypoints": [
+    "shihr",
+    "cape_guardafui",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "shihr",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Three weeks later than from Aden (i.e. early November).",
+   "duration": "",
+   "method": "NE monsoon voyage.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "From Shihr the departure for Africa was three weeks after Aden's.",
+   "evidence": "explicit",
+   "pages": [
+    "p.364",
+    "p.378"
+   ],
+   "quotes": [
+    {
+     "text": "From Shihr one must wait another three weeks",
+     "page": "p.378"
+    }
+   ]
+  },
+  {
+   "key": "ch14_zafar_africa",
+   "name": "Zafar to East Africa (Zanzibar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zafar",
+    "cape_guardafui",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "zafar",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "The whole journey is done in the NE monsoon: wait until it begins, and leave by 31 January at the latest to escape the SW monsoon off Zanzibar (10 days earlier than from Gujarat).",
+   "duration": "",
+   "method": "NE monsoon voyage.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "From Zafar the Africa voyage was made entirely on the NE monsoon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.378"
+   ],
+   "quotes": [
+    {
+     "text": "in Zafar the whole journey may be done in the NE monsoon and you must wait until this begins. You must leave Zafar at least by the 31st January to escape the SW monsoon off Zanzibar",
+     "page": "p.378"
+    }
+   ]
+  },
+  {
+   "key": "ch14_sumatra_africa",
+   "name": "Sumatra to East Africa across the Indian Ocean",
+   "route_kind": "navigation",
+   "waypoints": [
+    "sumatra",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "sumatra",
+     "to": "zanzibar",
+     "mode": "sea_open",
+     "note": "direct ocean crossing"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Third week of January only, when the NE monsoon reaches its maximum extent south and stays until the change of monsoon off Zanzibar in March.",
+   "duration": "",
+   "method": "Trans-oceanic NE monsoon crossing. Ibn Majid lists it among 'out of the way' voyages.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid knows a direct crossing from Sumatra to Africa with a very narrow window in January. Zanzibar stands for 'Africa'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.364",
+    "p.378"
+   ],
+   "quotes": [
+    {
+     "text": "From Sumatra to Africa the third week in January is the only time for sailing for from this date the NE monsoon reaches its maximum extent south",
+     "page": "p.378"
+    }
+   ]
+  },
+  {
+   "key": "ch14_madagascar_africa",
+   "name": "Madagascar to the African mainland",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_milh",
+    "mozambique_north_coast"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_milh",
+     "to": "mozambique_north_coast",
+     "mode": "sea_open",
+     "note": "across the Mozambique Channel"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "At the beginning or the end of the S(W) monsoon, the end (September-October) being the best. Sulaiman also gives the crossing from Africa to Madagascar.",
+   "duration": "",
+   "method": "Channel crossing; Ibn Majid also mentions out-of-the-way voyages from Madagascar to Africa and to the north.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Crossings between Madagascar and Africa. The end points are representative: the text names only 'Madagascar' and 'Africa'.",
+   "evidence": "implied",
+   "pages": [
+    "p.364",
+    "p.378"
+   ],
+   "quotes": [
+    {
+     "text": "In Africa itself the crossing is made from Madagascar to Africa either at the beginning or the end of the S(W) monsoon, although the end must be the best season, i.e. Sept-Oct.",
+     "page": "p.378"
+    }
+   ]
+  },
+  {
+   "key": "ch14_african_coast_southward",
+   "name": "Southward down the East African coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_guardafui",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "cape_guardafui",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": "down the Somali and Swahili coasts"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Mid-November to 1 April (NE monsoon); beware of Kaws (SW) winds, since the weak NE monsoon constantly reverts to SW bringing storms. Monsoon often fails to reach Zanzibar at all.",
+   "duration": "",
+   "method": "NE monsoon coastal sailing.",
+   "period_label": "c. 1460-1500 (Ibn Majid's Fawa'id)",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Sailing down the African coast was confined to the NE monsoon, which is weak in the south.",
+   "evidence": "implied",
+   "pages": [
+    "p.369",
+    "p.378"
+   ],
+   "quotes": [
+    {
+     "text": "Travel down the African coast should be undertaken from mid-November to the 1st April, i.e. during the NE monsoon",
+     "page": "p.378"
+    }
+   ]
+  },
+  {
+   "key": "ch14_africa_north_arabia",
+   "name": "East Africa north to Arabia",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zanzibar",
+    "cape_guardafui",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "zanzibar",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "north along the African coast on the SW monsoon (continuous with the SE trades)"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Sulaiman gives seasons from Africa to Arabia in both halves of the SW monsoon; September seems the best time for leaving Africa for the north and for crossing the Equator northwards. One wind from the south carried ships the whole length of the coast.",
+   "duration": "",
+   "method": "SW monsoon / SE trade wind sailing.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "The northbound return from East Africa used the SW monsoon. Sulaiman is fuller on the African side than Ibn Majid.",
+   "evidence": "implied",
+   "pages": [
+    "p.364",
+    "p.371",
+    "p.373-374"
+   ],
+   "quotes": [
+    {
+     "text": "Sulaiman mentions the seasons from Africa to Arabia and India during both halves of the SW monsoon.",
+     "page": "p.364"
+    },
+    {
+     "text": "September also seems to be the time for leaving Africa for the north",
+     "page": "p.373"
+    }
+   ]
+  },
+  {
+   "key": "ch14_africa_india",
+   "name": "East Africa to India",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zanzibar",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "zanzibar",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Both halves of the SW monsoon (Sulaiman).",
+   "duration": "",
+   "method": "SW monsoon crossing.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Sulaiman lists seasons from Africa to India in both halves of the SW monsoon; Ibn Majid hardly touches them.",
+   "evidence": "implied",
+   "pages": [
+    "p.364"
+   ],
+   "quotes": [
+    {
+     "text": "Sulaiman mentions the seasons from Africa to Arabia and India during both halves of the SW monsoon.",
+     "page": "p.364"
+    }
+   ]
+  },
+  {
+   "key": "ch14_kilwa_sofala",
+   "name": "Kilwa to Sofala and back (Mozambique Channel)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "kilwa",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "kilwa",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": "through the Mozambique Channel"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Sulaiman gives seasons both ways. Tibbetts: in the channel a weak north monsoon blows in November-December, so sailing was south then, and north at the start of the south monsoon at the end of April.",
+   "duration": "",
+   "method": "Coastal monsoon sailing in the channel sheltered by Madagascar.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Sulaiman's seasons between Kilwa and Sofala, explained by the winds of the Mozambique Channel.",
+   "evidence": "explicit",
+   "pages": [
+    "p.364",
+    "p.371"
+   ],
+   "quotes": [
+    {
+     "text": "Similarly Sulaiman mentions the seasons from Kilwa to Sofala and back",
+     "page": "p.364"
+    },
+    {
+     "text": "Thus sailing in the channel was south during November and December and north at the beginning of the south monsoon at the end of April.",
+     "page": "p.371"
+    }
+   ]
+  },
+  {
+   "key": "ch14_malacca_java",
+   "name": "Malacca to Java",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "java"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "java",
+     "mode": "sea_coastal",
+     "note": "across the Java Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "February-March is probably best (westerlies in the Java and Flores Seas December-March).",
+   "duration": "",
+   "method": "Seasonal sailing on the Indonesian monsoons.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "Tibbetts's account of the winds between Malacca and Timor gives February-March for the voyage to Java.",
+   "evidence": "explicit",
+   "pages": [
+    "p.371"
+   ],
+   "quotes": [
+    {
+     "text": "Thus February-March is probably the best month to travel from Malacca to Java and the late summer months for the return journey.",
+     "page": "p.371"
+    }
+   ]
+  },
+  {
+   "key": "ch14_java_malacca_sumatra",
+   "name": "Java to Malacca and Sumatra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "java",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": "across the Java Sea"
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Late summer (easterlies June-August); Ibn Majid gives September for Java to Malacca and Sumatra.",
+   "duration": "",
+   "method": "Seasonal sailing; Ibn Majid lists Java to Malacca among 'out of the way' voyages.",
+   "period_label": "c. 1488-1553 (Ibn Majid, Sulaiman al-Mahri, Sidi Celebi)",
+   "period_start": 1488,
+   "period_end": 1553,
+   "summary": "The return from Java to Malacca and Sumatra in late summer or September.",
+   "evidence": "explicit",
+   "pages": [
+    "p.364",
+    "p.371",
+    "p.373"
+   ],
+   "quotes": [
+    {
+     "text": "September also seems to be the time for leaving Africa for the north and also from Java to Malacca and Sumatra according to Ibn Majid.",
+     "page": "p.373"
+    }
+   ]
+  },
+  {
+   "key": "ch14_coromandel_sumatra",
+   "name": "Coromandel to Sumatra (generic monsoon crossing)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "coromandel",
+    "sumatra"
+   ],
+   "legs": [
+    {
+     "from": "coromandel",
+     "to": "sumatra",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "Outward on one monsoon, home six months later on the other.",
+   "duration": "",
+   "method": "Use of the alternating monsoons.",
+   "period_label": "general (15th-16th c.)",
+   "period_start": 1450,
+   "period_end": 1553,
+   "summary": "Tibbetts opens his section on monsoons with this crossing as a standard example of how the alternating winds were used.",
+   "evidence": "explicit",
+   "pages": [
+    "p.360"
+   ],
+   "quotes": [
+    {
+     "text": "Thus one can rely on a favourable wind at the same time every year to take one from Arabia to India or from Coromandel to Sumatra knowing for sure that in six months time the wind will change and blow you home.",
+     "page": "p.360"
+    }
+   ]
+  },
+  {
+   "key": "ch14_qibjaqi_tripoli_alexandria",
+   "name": "al-Qibjaqi's voyage from Tripoli (Syria) to Alexandria, 1242",
+   "route_kind": "voyage",
+   "waypoints": [
+    "tripoli_syria",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "tripoli_syria",
+     "to": "alexandria",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Bailak al-Qibjaqi (passenger and author)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "The ship used a magnetic needle (a hollow iron fish) floating on water, set up only when a bearing was needed: the earliest Arabic record of the navigational compass.",
+   "period_label": "1242 (recorded c. 1282)",
+   "period_start": 1242,
+   "period_end": 1242,
+   "summary": "Recorded in al-Qibjaqi's Kanz al-Tujjar (c. 1282). Tibbetts stresses that this Mediterranean voyage tells us nothing about Indian Ocean practice, which developed independently. Not a spice voyage as such.",
+   "evidence": "explicit",
+   "pages": [
+    "p.290"
+   ],
+   "quotes": [
+    {
+     "text": "a work Kanz al-Tujjar by Bailak al-Qibjaqi in Egypt about A.D. 1282 which mentions that when he sailed from Tripoli in Syria to Alexandria (in A.D. 1242) the ship used a magnetic needle floating on water.",
+     "page": "p.290"
+    }
+   ]
+  },
+  {
+   "key": "ch14_ibn_majid_hormuz_jidda_soqotra",
+   "name": "Ibn Majid's late voyage from Hormuz to Jidda round Soqotra",
+   "route_kind": "voyage",
+   "waypoints": [
+    "hormuz",
+    "strait_of_hormuz",
+    "socotra",
+    "cape_guardafui",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "out across the Arabian Sea"
+    },
+    {
+     "from": "socotra",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "right round Soqotra, using the strong winds and currents flowing north between Soqotra and Africa"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "into the Gulf of Aden"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ahmad ibn Majid"
+   ],
+   "vessels": [],
+   "seasonality": "Departed Hormuz towards the end of March, after the normal limit for the NE monsoon.",
+   "duration": "",
+   "method": "Out-of-season voyage exploiting the northward winds and currents between Soqotra and the African coast.",
+   "period_label": "late 15th c.",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid himself sailed from Hormuz to Jidda late in the season by going right round Soqotra.",
+   "evidence": "explicit",
+   "pages": [
+    "p.374"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Majid himself had sailed from Hormuz towards the end of March and had reached Jidda but only by sailing right round Soqotra",
+     "page": "p.374"
+    }
+   ]
+  },
+  {
+   "key": "ch14_ibn_majid_out_of_season",
+   "name": "Ibn Majid's three out-of-season voyages to the Yemen and Jidda",
+   "route_kind": "voyage",
+   "waypoints": [
+    "hormuz",
+    "strait_of_hormuz",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "against the Red Sea north wind"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ahmad ibn Majid",
+    "a trading fleet (lost)"
+   ],
+   "vessels": [],
+   "seasonality": "(1) Left Hormuz on 25 March, after the monsoon was thought to end, and reached the Yemen while another trading fleet came to grief on its first night at sea. (2) Began on 9 August, in the middle of the SW monsoon when the sea was usually closed. (3) Left after the beginning of April, crossed the ocean by the 2nd week of May, then met the Red Sea north wind and reached Jidda only towards the end of July.",
+   "duration": "",
+   "method": "Defeating the monsoon by skill or late seasons; method of the August trip unexplained (perhaps rounding Soqotra).",
+   "period_label": "late 15th c.",
+   "period_start": 1460,
+   "period_end": 1500,
+   "summary": "Ibn Majid boasts of three voyages from India or Hormuz to the Yemen made against the usual season. Only the first is stated to start from Hormuz; the third ended at Jidda so late that he confounded the tax collectors.",
+   "evidence": "explicit",
+   "pages": [
+    "p.375-376"
+   ],
+   "quotes": [
+    {
+     "text": "In the first case he arrived in the Yemen after setting out from Hormuz on the 25th March when another trading fleet had come to grief on its first night at sea.",
+     "page": "p.376"
+    },
+    {
+     "text": "Jidda was not made until towards the end of July which was so late that he confounded the tax collectors.",
+     "page": "p.376"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_hadd_zajd",
+   "name": "Masafa Ra's al-Hadd to Ra's Zajd via Karachi (base line)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "karachi",
+    "ras_zajd"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "karachi",
+     "mode": "sea_open",
+     "note": "first leg of the double tirfa"
+    },
+    {
+     "from": "karachi",
+     "to": "ras_zajd",
+     "mode": "sea_open",
+     "note": "Karachi to Zajd SE"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "42 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 11 isba' of the Pole Star. Calculated masafa (masafa hisabiya) by double tirfa using Karachi as intermediary.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Sulaiman's base line for all his masafat: the Oman-India distance at the latitude of Ra's al-Hadd, calculated by a double tirfa via Karachi because 'the routes involved here are so frequented'. A single-tirfa version via Zurun on the Persian coast was rarely sailed. Ibn Majid's example of two ships from al-Hadd (SE) and Zajd (SW) meeting at 8.5 isba' is also aimed at this distance.",
+   "evidence": "explicit",
+   "pages": [
+    "p.307",
+    "p.356-358"
+   ],
+   "quotes": [
+    {
+     "text": "Therefore the usual way of measuring the masafa between Ra's al-Hadd and Ra's Zajd is to use a double tirfa calculation using Karachi as the intermediary point.",
+     "page": "p.357"
+    },
+    {
+     "text": "11° P.S. Ra's al-Hadd-Ra's Zajd, 42 zam",
+     "page": "p.358"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_masira_diu_daman",
+   "name": "Masafa Masira to Madwara (Diu) and Daman",
+   "route_kind": "navigation",
+   "waypoints": [
+    "masira",
+    "diu",
+    "daman"
+   ],
+   "legs": [
+    {
+     "from": "masira",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "diu",
+     "to": "daman",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "58 + 8 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 10 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "East-west distance from Masira to the Kathiawar peninsula and on to Daman. Sulaiman also names Masira-Madwara as a double-tirfa masafa.",
+   "evidence": "explicit",
+   "pages": [
+    "p.357-358"
+   ],
+   "quotes": [
+    {
+     "text": "10° P.S. Masira-Madwara, 58 zam; Madwara-Daman, 8 zam",
+     "page": "p.358"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_madraka_mahaim",
+   "name": "Masafa Madraka to Maha'im (Konkan)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_madraka",
+    "mahim"
+   ],
+   "legs": [
+    {
+     "from": "ras_madraka",
+     "to": "mahim",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "78 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 9 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "East-west distance from Cape Madraka in Oman to Mahim on the Konkan coast; Sulaiman gives Madraka-Maha'im as a triple-tirfa calculation.",
+   "evidence": "explicit",
+   "pages": [
+    "p.357-359"
+   ],
+   "quotes": [
+    {
+     "text": "9° P.S. Madraka-Maha'im, 78 zam",
+     "page": "p.358-359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_sauqira_burya",
+   "name": "Masafa Sauqira to Ra's Burya",
+   "route_kind": "navigation",
+   "waypoints": [
+    "sauqira",
+    "ras_burya"
+   ],
+   "legs": [
+    {
+     "from": "sauqira",
+     "to": "ras_burya",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "90 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 8 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "East-west distance from the Dhofar coast to the Konkan headland south of Dabul.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "8° P.S. Sauqira-Ra's Burya, 90 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_fartak_goa",
+   "name": "Masafa Fartak to Goa (Juwah Sindabur)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "fartak",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "fartak",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "114 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 6.5 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "East-west distance from Ra's Fartak to Goa.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "6½° P.S. Fartak-Juwah Sindabir, 114 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_ahwar_soqotra",
+   "name": "Masafa Ahwar to Ra's Sha'b (Soqotra)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ahwar",
+    "ras_al_shab"
+   ],
+   "legs": [
+    {
+     "from": "ahwar",
+     "to": "ras_al_shab",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "30 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 5.5 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "East-west distance from Ahwar on the Yemeni coast to the western cape of Soqotra.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "5½° P.S. Ahwar-Ra's Sha'b (Soqotra), 30 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_aden_mangalore",
+   "name": "Masafa Aden to Mangalore via Soqotra and the Laccadives",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "ras_mami",
+    "ras_al_fal",
+    "mangalore"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "ras_mami",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ras_mami",
+     "to": "ras_al_fal",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ras_al_fal",
+     "to": "mangalore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "39 + 88 + 20 = 147 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 5 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "The full width of the Arabian Sea at the latitude of Aden: from Shamsan (Aden) to Ra's Mami on Soqotra, to the northern tip of the Laccadives and on to Mangalore.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "5° P.S. Shamsan (Aden)-Mami Soqotra, 39 zam; Mami Soqotra-Ra's al-Fal (Laccadives), 88 zam; Ra's al-Fal-Manjarur, 20 zam; total from Shamsan-Manjarur, 147 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_binna_laccadives",
+   "name": "Masafa Bay of Binna (Somaliland) to the Laccadives",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bay_of_binna",
+    "laccadives"
+   ],
+   "legs": [
+    {
+     "from": "bay_of_binna",
+     "to": "laccadives",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "100 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 4 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "East-west distance from the Somali coast to the Laccadives; the table continues 24 zam to Kakadiyu, which is not identified.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "Bay of Binna (Somaliland)-Laccadives, 100 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_lakifar_chittagong",
+   "name": "Masafa Lakifar to Shatijam (Chittagong) via Sundib",
+   "route_kind": "navigation",
+   "waypoints": [
+    "lakifar",
+    "sandwip",
+    "chittagong"
+   ],
+   "legs": [
+    {
+     "from": "lakifar",
+     "to": "sandwip",
+     "mode": "sea_open",
+     "note": "WSW-ESE leg"
+    },
+    {
+     "from": "sandwip",
+     "to": "chittagong",
+     "mode": "sea_open",
+     "note": "ESE"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "18 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 11 isba' P.S.. Double tirfa calculation via Sundib.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Bay of Bengal masafa across the head of the Bay, from the Ganges delta to Chittagong, calculated by double tirfa with Sundib (Sandwip) as intermediary.",
+   "evidence": "explicit",
+   "pages": [
+    "p.357",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "The bearings from Sundib are WSW and ESE and the masafa from the Minhaj is 18 zam.",
+     "page": "p.357"
+    },
+    {
+     "text": "11° P.S. Lakifar-Shatijam, 18 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_africa_ceylon_penang",
+   "name": "Masafa Africa (Saif al-Tawil) to Ceylon and Penang: the whole ocean at 1 isba'",
+   "route_kind": "navigation",
+   "waypoints": [
+    "saif_al_tawil",
+    "maldives",
+    "bentota",
+    "raman_kuta",
+    "penang"
+   ],
+   "legs": [
+    {
+     "from": "saif_al_tawil",
+     "to": "maldives",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "maldives",
+     "to": "bentota",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bentota",
+     "to": "raman_kuta",
+     "mode": "sea_open",
+     "note": "along Ceylon's south coast"
+    },
+    {
+     "from": "raman_kuta",
+     "to": "penang",
+     "mode": "sea_open",
+     "note": "across the southern Bay of Bengal"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "151 + 9 + 94 = 254 zam (Maldives width 8 zam; Maldives-Tutajam 25 zam)",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 1 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Sulaiman's total width of the Indian Ocean at 1 isba' of the Pole Star, from the Somali coast through the Maldives and along Ceylon to Penang.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "1° P.S. Saif al-Tawil-Tutajam (Ceylon), 151 zam; Tutajam-Raman Kuta (south coast of Ceylon), 9 zam; Raman Kuta-Penang, 94 zam; total 254 zam",
+     "page": "p.359"
+    },
+    {
+     "text": "the width (ghalz) of the Maldives, 8 zam; Maldives-Tutajam (Ceylon), 25 zam; total; Africa-Ceylon, 151 zam.",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_akrakiri_andaman_fali",
+   "name": "Masafa Akrakiri (Carnatic coast) to the Andamans and Fali",
+   "route_kind": "navigation",
+   "waypoints": [
+    "akrakiri",
+    "andaman_islands",
+    "fali"
+   ],
+   "legs": [
+    {
+     "from": "akrakiri",
+     "to": "andaman_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "andaman_islands",
+     "to": "fali",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "62 + 32 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 5 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Bay of Bengal masafa from the Coromandel coast via the Andamans to the Moscos Islands off Tavoy.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "5° P.S. Akrakiri (Carnatic coast)-Andaman, 62 zam; Andaman-Fali, 32 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_utubar_andaman",
+   "name": "Masafa Utubar (Upputera river) to the Andamans",
+   "route_kind": "navigation",
+   "waypoints": [
+    "utubar",
+    "andaman_islands"
+   ],
+   "legs": [
+    {
+     "from": "utubar",
+     "to": "andaman_islands",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "62 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 5.5 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Bay of Bengal masafa from the Coromandel coast to the Andamans; the table continues 32 zam to Khor Banagh (Siam), which is not firmly identified.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "5½° P.S. Utubar-Andaman, 62 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_godavari_negrais",
+   "name": "Masafa Judawari (Godavari) to Najirashi (Cape Negrais)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "godavari_mouth",
+    "cape_negrais"
+   ],
+   "legs": [
+    {
+     "from": "godavari_mouth",
+     "to": "cape_negrais",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "64 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 7 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Bay of Bengal masafa from the Godavari mouth to Cape Negrais in Burma.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "7° P.S. Judawari-Najirashi, 64 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_ceylon_nicobars",
+   "name": "Masafa Falawa (Ceylon) to Manjal Fila (Nicobars)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "falawa",
+    "nicobar_islands"
+   ],
+   "legs": [
+    {
+     "from": "falawa",
+     "to": "nicobar_islands",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "62 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 2 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Bay of Bengal masafa from Ceylon to the Nicobars.",
+   "evidence": "explicit",
+   "pages": [
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "2° P.S. Falawa (Ceylon)-Manjal Fila (Nicobars), 62 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_ceylon_jamis_fila_kedah",
+   "name": "Masafa Raman Kuta (Ceylon) to Jamis Fila and Kedah ('Siam')",
+   "route_kind": "navigation",
+   "waypoints": [
+    "raman_kuta",
+    "jamis_fila",
+    "kedah"
+   ],
+   "legs": [
+    {
+     "from": "raman_kuta",
+     "to": "jamis_fila",
+     "mode": "sea_open",
+     "note": "across the southern Bay of Bengal"
+    },
+    {
+     "from": "jamis_fila",
+     "to": "kedah",
+     "mode": "sea_open",
+     "note": "across the Strait of Malacca to the 'Siam' coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "66 + 28 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 1 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Sulaiman's masafa from Ceylon to northern Sumatra and on to the Malay ('Siam') coast. Ibn Majid gives the same 28 zam for Kedah-Jamis Fila, according to the Cholas.",
+   "evidence": "explicit",
+   "pages": [
+    "p.358-359"
+   ],
+   "quotes": [
+    {
+     "text": "1° P.S. Raman Kuta (Ceylon)-Jamis Fila, 66 zam; Jamis Fila-Siam, 28 zam",
+     "page": "p.359"
+    },
+    {
+     "text": "Thus he gives the distances Kedah-Jamis fila as 28 zam (according to the Cholas) and Kedah-Pulau Penang 4 zam and Penang-Pulau Perak as 4 zam.",
+     "page": "p.358"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_kedah_penang_perak",
+   "name": "Kedah to Penang and Pulau Perak (Ibn Majid's distances)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "kedah",
+    "penang",
+    "pulau_perak"
+   ],
+   "legs": [
+    {
+     "from": "kedah",
+     "to": "penang",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "penang",
+     "to": "pulau_perak",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "4 + 4 zam (Ibn Majid); Penang-Pulau Perak 8 zam (Sulaiman)",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude about 1 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "The only distances of masafa type in Ibn Majid's Fawa'id (though he does not use the term). Sulaiman agrees on Jamis Fila and Pulau Perak but does not wrongly place Penang half-way between Kedah and Pulau Perak.",
+   "evidence": "explicit",
+   "pages": [
+    "p.358-359"
+   ],
+   "quotes": [
+    {
+     "text": "Thus he gives the distances Kedah-Jamis fila as 28 zam (according to the Cholas) and Kedah-Pulau Penang 4 zam and Penang-Pulau Perak as 4 zam.",
+     "page": "p.358"
+    },
+    {
+     "text": "Penang-Pulau Perak, 8 zam.",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_fusht_muqbil_makipang",
+   "name": "Masafa Fusht Muqbil (Somalia) to Makipang (Sumatra)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "fusht_muqbil",
+    "makipang"
+   ],
+   "legs": [
+    {
+     "from": "fusht_muqbil",
+     "to": "makipang",
+     "mode": "sea_open",
+     "note": "across the whole Indian Ocean, south of the Equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "234 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 7 isba' of the Little Bear (Farqadan).",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "One of Sulaiman's 'total Indian Ocean' masafat between the East African coast and Sumatra or Java. Tibbetts notes that over such distances (e.g. Africa to Sumatra) the calculation became very uncertain because the triangles are spherical and the departure values inaccurate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.356",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "7° L.B. Fusht Muqbil-Makipang, 234 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_ali_muriti_fansur",
+   "name": "Masafa 'Ali Muriti (Somalia) to Fansur (Barus, Sumatra)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "muruti",
+    "barus"
+   ],
+   "legs": [
+    {
+     "from": "muruti",
+     "to": "barus",
+     "mode": "sea_open",
+     "note": "across the whole Indian Ocean, south of the Equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "248 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 6 isba' L.B..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "One of Sulaiman's 'total Indian Ocean' masafat between the East African coast and Sumatra or Java. Tibbetts notes that over such distances (e.g. Africa to Sumatra) the calculation became very uncertain because the triangles are spherical and the departure values inaccurate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.356",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "6° L.B. 'Ali Muriti-Fansur, 248 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_barawa_pariaman",
+   "name": "Masafa Barawa (Somalia) to Pariaman (Sumatra)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "brava",
+    "pariaman"
+   ],
+   "legs": [
+    {
+     "from": "brava",
+     "to": "pariaman",
+     "mode": "sea_open",
+     "note": "across the whole Indian Ocean, south of the Equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "264 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 5 isba' L.B..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "One of Sulaiman's 'total Indian Ocean' masafat between the East African coast and Sumatra or Java. Tibbetts notes that over such distances (e.g. Africa to Sumatra) the calculation became very uncertain because the triangles are spherical and the departure values inaccurate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.356",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "5° L.B. Barawa-Pariaman, 264 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_malwan_indrapura",
+   "name": "Masafa Malwan (Juba mouth) to Indrapura (Sumatra)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malwan",
+    "indrapura"
+   ],
+   "legs": [
+    {
+     "from": "malwan",
+     "to": "indrapura",
+     "mode": "sea_open",
+     "note": "across the whole Indian Ocean, south of the Equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "278 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 4 isba' L.B..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "One of Sulaiman's 'total Indian Ocean' masafat between the East African coast and Sumatra or Java. Tibbetts notes that over such distances (e.g. Africa to Sumatra) the calculation became very uncertain because the triangles are spherical and the departure values inaccurate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.356",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "4° L.B. Malwan-Indrapura, 278 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_kitawa_sunda",
+   "name": "Masafa Kitawa (Manda, Kenya) to the Sunda Strait",
+   "route_kind": "navigation",
+   "waypoints": [
+    "manda_kitau",
+    "sunda_strait"
+   ],
+   "legs": [
+    {
+     "from": "manda_kitau",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": "across the whole Indian Ocean, south of the Equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "292 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 3 isba' L.B..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "One of Sulaiman's 'total Indian Ocean' masafat between the East African coast and Sumatra or Java. Tibbetts notes that over such distances (e.g. Africa to Sumatra) the calculation became very uncertain because the triangles are spherical and the departure values inaccurate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.356",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "3° L.B. Kitawa-Sunda Strait, 292 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_mombasa_shinda",
+   "name": "Masafa Mombasa to Shinda (Java)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "mombasa",
+    "shinda"
+   ],
+   "legs": [
+    {
+     "from": "mombasa",
+     "to": "shinda",
+     "mode": "sea_open",
+     "note": "across the whole Indian Ocean, south of the Equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "306 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 2 isba' L.B..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "One of Sulaiman's 'total Indian Ocean' masafat between the East African coast and Sumatra or Java. Tibbetts notes that over such distances (e.g. Africa to Sumatra) the calculation became very uncertain because the triangles are spherical and the departure values inaccurate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.356",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "2° L.B. Mombasa-Shinda (Java), 306 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_pemba_bali",
+   "name": "Masafa al-Khudra (Pemba) to Bali",
+   "route_kind": "navigation",
+   "waypoints": [
+    "pemba",
+    "bali"
+   ],
+   "legs": [
+    {
+     "from": "pemba",
+     "to": "bali",
+     "mode": "sea_open",
+     "note": "across the whole Indian Ocean, south of the Equator"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "317 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude 1 isba' L.B..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "One of Sulaiman's 'total Indian Ocean' masafat between the East African coast and Sumatra or Java. Tibbetts notes that over such distances (e.g. Africa to Sumatra) the calculation became very uncertain because the triangles are spherical and the departure values inaccurate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.356",
+    "p.359"
+   ],
+   "quotes": [
+    {
+     "text": "1° L.B. al-Khudra (Pemba I)-Bali, 317 zam",
+     "page": "p.359"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_laccadives_hili",
+   "name": "Masafa Shitalakam (Laccadives) to Ra's Hili (Malabar)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "chetlat",
+    "mount_delly"
+   ],
+   "legs": [
+    {
+     "from": "chetlat",
+     "to": "mount_delly",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "17 zam (also 16 zam)",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude about 4.5 isba' P.S..",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Distance from one of the Laccadives nearest the Indian coast to Mount Delly.",
+   "evidence": "explicit",
+   "pages": [
+    "p.360"
+   ],
+   "quotes": [
+    {
+     "text": "Shitalakum (Laccadives)-Ra's-Hili (Malabar), 17 zam (also 16 zam)",
+     "page": "p.360"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_pasai_dingding",
+   "name": "Masafa Samudra-Pasai to Dingding (Malaya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "pasai",
+    "dindings"
+   ],
+   "legs": [
+    {
+     "from": "pasai",
+     "to": "dindings",
+     "mode": "sea_open",
+     "note": "across the Strait of Malacca"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "13 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude not stated.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Short masafa across the Strait of Malacca from the port of Samudra-Pasai to the Dindings.",
+   "evidence": "explicit",
+   "pages": [
+    "p.360"
+   ],
+   "quotes": [
+    {
+     "text": "Bandar Sumatra (Samoedra-Pase)-Dingding (Malaya), 13 zam",
+     "page": "p.360"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_seychelles_africa",
+   "name": "Masafa Zarin Islands (Seychelles) to the African coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "seychelles",
+    "mombasa"
+   ],
+   "legs": [
+    {
+     "from": "seychelles",
+     "to": "mombasa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "60 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude not stated (the Zarin are due east of Mombasa, per Part IV).",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Distance from the Seychelles to the African coast; Mombasa is used for the African end because Tibbetts (Part IV) places the Zarin due east of it.",
+   "evidence": "implied",
+   "pages": [
+    "p.360"
+   ],
+   "quotes": [
+    {
+     "text": "Zarin (Seychelles)-Africa coast, 60 zam",
+     "page": "p.360"
+    }
+   ]
+  },
+  {
+   "key": "ch14_masafa_madagascar_africa",
+   "name": "Masafa Ra's al-Milh (northern Madagascar) to the African coast",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_milh",
+    "mozambique_north_coast"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_milh",
+     "to": "mozambique_north_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allim)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "60 or 50 zam",
+   "method": "Masafa (east-west distance between points on the same latitude) from Sulaiman al-Mahri's Minhaj table; latitude not stated.",
+   "period_label": "early-mid 16th c. (Sulaiman al-Mahri's Minhaj)",
+   "period_start": 1500,
+   "period_end": 1553,
+   "summary": "Distance from the northern tip of Madagascar to the African mainland.",
+   "evidence": "explicit",
+   "pages": [
+    "p.360"
+   ],
+   "quotes": [
+    {
+     "text": "Ra's al-Milh (Madagascar's N. point)-African coast, 60 or 50 zam.",
+     "page": "p.360"
+    }
+   ]
+  }
+ ]
+}

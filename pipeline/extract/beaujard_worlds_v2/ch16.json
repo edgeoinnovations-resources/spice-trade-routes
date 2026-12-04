@@ -1,0 +1,3680 @@
+{
+ "book_id": "beaujard_worlds_v2",
+ "chapter": {
+  "number": 16,
+  "label": "Chapter 16",
+  "title": "Southeast Asia: Era of the Merchant Sultanates",
+  "pdf_pages": [
+   1262,
+   1304
+  ],
+  "printed_pages": "",
+  "summary": "In the fifteenth century Mojopahit lost its grip as Ming China (Zheng He's fleets, 1405–1433) dealt directly with Sumatra and Malacca, and Muslim merchant sultanates arose in port cities across insular Southeast Asia. Pasai and northern Sumatra became great pepper exporters (mainly to China), Brunei linked the Moluccas, Java and China, Gresik merchants and preachers carried Islam and Indian cloth, rice and iron to the clove and nutmeg islands, and Bugis–Makassar traders sold slaves, rice and gold as far as Pegu. Malacca, with no real hinterland, became the hub between the Indian Ocean and the China Sea: four syahbandar represented the Gujaratis (from Cambay in March, linked to Egypt and western Asia), the Keling (from Pulicat in October), the Javanese and the Chinese; Tamil and Gresik merchants shared the Banda nutmeg and Moluccan clove trade, Ayutthaya sent thirty junks a year, and Pegu supplied rice and junks. Beaujard also covers the Pasisir ports of Java (Gujaratis via the Sunda Strait to Gresik, Banten's pepper and Maldivian slaves, Demak's junk fleet), Ayutthaya's and Cambodia's missions to China, Dai Viet's gold, silk and ceramic exports, Burma's Ava–Yunnan route, and the monetization of the region (tin coins, picis, gold exported for Indian textiles).",
+  "period_label": "Fifteenth to early sixteenth century",
+  "period_start": 1401,
+  "period_end": 1527
+ },
+ "places": [
+  {
+   "key": "south_china_coast",
+   "name": "South China coast (Guangdong–Fujian; representative point)",
+   "historical_names": [],
+   "modern_location": "Guangdong / Fujian, China",
+   "type": "region",
+   "lat": 23.5,
+   "lon": 116.5,
+   "coord_confidence": "region",
+   "role": "Generic Chinese end of routes where the text says only 'China' (Ming tribute missions, Zheng He's fleets, junk trade).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vijaya",
+   "name": "Vijaya (Zhan), Champa",
+   "historical_names": [
+    "Zhan",
+    "Cha Ban"
+   ],
+   "modern_location": "Binh Dinh, Vietnam",
+   "type": "port",
+   "lat": 13.88,
+   "lon": 109.11,
+   "coord_confidence": "approximate",
+   "role": "Cham capital and port where Zheng He's treasure ships stopped, with a foreign garrison; destroyed by Dai Viet in 1471.",
+   "spices": [],
+   "pages": [
+    "PDF 1289",
+    "PDF 1302"
+   ],
+   "quote": {
+    "text": "Ships from all places come here [for the purpose] of mooring and going ashore.",
+    "page": "PDF 1302"
+   }
+  },
+  {
+   "key": "palembang",
+   "name": "Palembang (Srivijaya)",
+   "historical_names": [],
+   "modern_location": "South Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "exact",
+   "role": "Refuge of Chinese fugitives from Guangdong, Zhangzhou and Quanzhou turned pirates under Chen Zuyi, crushed by Zheng He; later ruled by a pro-Chinese 'clerk'; used copper coins and cloth as money; target of Demak.",
+   "spices": [],
+   "pages": [
+    "PDF 1264-1265",
+    "PDF 1276",
+    "PDF 1293"
+   ],
+   "quote": {
+    "text": "Zheng He’s troops intervened against Chinese settled in the Palembang region, which had become their springboard for piracy",
+    "page": "PDF 1264"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca (Melaka)",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Entrepôt sultanate founded 1401, recognized by Yongle in 1405, Zheng He's base (warehouse and dockyards); with almost no hinterland it lived as the hub between the Indian Ocean and the China Sea, so that spices no longer had to be bought in Java; main gold center of eastern Asia.",
+   "spices": [
+    "nutmeg",
+    "cloves",
+    "mace",
+    "pepper",
+    "camphor"
+   ],
+   "pages": [
+    "PDF 1278-1284",
+    "PDF 1291"
+   ],
+   "quote": {
+    "text": "With Malacca’s growth, it was no longer necessary to go to Java to acquire spices.",
+    "page": "PDF 1278"
+   }
+  },
+  {
+   "key": "pasai",
+   "name": "Samudra-Pasai",
+   "historical_names": [
+    "Sumendala",
+    "Pase",
+    "Pasei"
+   ],
+   "modern_location": "Aceh, Sumatra",
+   "type": "port",
+   "lat": 5.15,
+   "lon": 97.25,
+   "coord_confidence": "exact",
+   "role": "Most active sultanate of the fourteenth–fifteenth centuries (with Lamuri); major pepper producer exporting mainly to China, also camphor, benzoin and lakawood; gold and tin coinage; merchants from the whole Indian Ocean, Bengalis most numerous; c.20,000 inhabitants.",
+   "spices": [
+    "pepper",
+    "camphor",
+    "benzoin",
+    "lakawood"
+   ],
+   "pages": [
+    "PDF 1266-1267",
+    "PDF 1293-1294"
+   ],
+   "quote": {
+    "text": "Besides pepper, Pasai exported camphor, benzoin, and lakawood.",
+    "page": "PDF 1266"
+   }
+  },
+  {
+   "key": "pedir",
+   "name": "Pedir",
+   "historical_names": [
+    "Pidie"
+   ],
+   "modern_location": "Sigli, Aceh, Indonesia",
+   "type": "port",
+   "lat": 5.38,
+   "lon": 95.96,
+   "coord_confidence": "approximate",
+   "role": "Northern Sumatran port visited by ships from Cambay, Coromandel, Bengal and Pegu; preeminent until 1510.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 1294"
+   ],
+   "quote": {
+    "text": "Pires also mentions the port of Pedir, visited by ships from Cambay, the Coromandel coast, Bengal, and Pegu.",
+    "page": "PDF 1294"
+   }
+  },
+  {
+   "key": "lamuri",
+   "name": "Lamuri (Aceh)",
+   "historical_names": [
+    "Lāmurī",
+    "Lambri",
+    "Lamuri (Aceh)"
+   ],
+   "modern_location": "Lamreh, Aceh, Indonesia",
+   "type": "port",
+   "lat": 5.6,
+   "lon": 95.53,
+   "coord_confidence": "approximate",
+   "role": "Active northern Sumatran sultanate with a Chinese community in the early sixteenth century; used copper currency.",
+   "spices": [],
+   "pages": [
+    "PDF 1266"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut (Kozhikode)",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Malabar port where Pasai merchants traded; its ruler gave a cannon to the sultan of Malacca; customs rates similar to Malacca's.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 1267",
+    "PDF 1280-1281"
+   ],
+   "quote": {
+    "text": "Merchants from Pasai were active in India: Ludovico di Varthema notes their presence at Calicut when he was there around 1514.",
+    "page": "PDF 1267"
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Satgaon / Bengal ports",
+   "historical_names": [],
+   "modern_location": "West Bengal, India",
+   "type": "port",
+   "lat": 22.95,
+   "lon": 88.38,
+   "coord_confidence": "exact",
+   "role": "Bengal ports (representative point): Bengalis were the most numerous merchants at Pasai, a community in Malacca, a source of textiles for Bugis traders; Konkan traders went via Bengal to Malacca; customs duties 37.5%.",
+   "spices": [],
+   "pages": [
+    "PDF 1267",
+    "PDF 1270",
+    "PDF 1280",
+    "PDF 1282",
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brunei",
+   "name": "Brunei",
+   "historical_names": [
+    "Poni"
+   ],
+   "modern_location": "Brunei",
+   "type": "port",
+   "lat": 4.89,
+   "lon": 114.94,
+   "coord_confidence": "exact",
+   "role": "Prosperous sultanate acting as intermediary between China, the Malay world and Java, and between the Moluccas and China; Chinese community; issued tin and lead pitis from c.1450; Bruneians bought Luzon gold for Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1267-1268",
+    "PDF 1294"
+   ],
+   "quote": {
+    "text": "In Borneo, a prosperous sultanate developed in Brunei, which acted as an intermediary between China (where the sultan of Brunei sent embassies), the Malay world, and Java, and also between the Moluccas and China.",
+    "page": "PDF 1267"
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku)",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Clove islands (Ternate, Tidore) whose chiefs received Indian textiles, rice and iron for spices; elites converted to Islam c.1450 through Gresik traders; reached by Malaccan, Javanese and Bugis junks.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 1267-1268",
+    "PDF 1270",
+    "PDF 1281",
+    "PDF 1296"
+   ],
+   "quote": {
+    "text": "In exchange for spices, chiefs from the Moluccas in particular received Indian textiles, rice, and iron items.",
+    "page": "PDF 1268"
+   }
+  },
+  {
+   "key": "ternate",
+   "name": "Ternate",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.79,
+   "lon": 127.37,
+   "coord_confidence": "region",
+   "role": "Leading Moluccan polity; its chief was the first to convert to Islam; exerted authority over the spice islands with korakora warships.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 1268",
+    "PDF 1281",
+    "PDF 1296"
+   ],
+   "quote": {
+    "text": "Ternate, as Pires notes, exerted its authority over the [spice] islands thanks to its warships (korakoras)",
+    "page": "PDF 1296"
+   }
+  },
+  {
+   "key": "tidore",
+   "name": "Tidore",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.68,
+   "lon": 127.4,
+   "coord_confidence": "region",
+   "role": "Moluccan clove island; about 10 percent Muslim according to Pires.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 1268"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda Islands",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "region",
+   "role": "Nutmeg islands; its people had their own trading ships and sailed to Malacca; nutmeg trade shared by a Tamil and a Gresik merchant.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 1268",
+    "PDF 1281",
+    "PDF 1296"
+   ],
+   "quote": {
+    "text": "the people from Banda had their own trading ships and sailed to Malacca.",
+    "page": "PDF 1296"
+   }
+  },
+  {
+   "key": "manila",
+   "name": "Manila",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "port",
+   "lat": 14.59,
+   "lon": 120.97,
+   "coord_confidence": "exact",
+   "role": "Port of the Luçoes (Luzon traders), mixed Chinese Muslim communities cut off from Fujian; Spaniards later met Muslim merchants there; source of gold bought by Bruneians.",
+   "spices": [],
+   "pages": [
+    "PDF 1268",
+    "PDF 1282",
+    "PDF 1294"
+   ],
+   "quote": {
+    "text": "The traders from Luzon had their origins in the mixed Chinese Muslim communities who had settled in Manila, Brunei, and other ports, and were cut off from Fujian during the second half of the fifteenth century",
+    "page": "PDF 1282"
+   }
+  },
+  {
+   "key": "cebu",
+   "name": "Cebu",
+   "historical_names": [],
+   "modern_location": "Cebu, Philippines",
+   "type": "port",
+   "lat": 10.3,
+   "lon": 123.9,
+   "coord_confidence": "exact",
+   "role": "Merchant center with a Muslim population; center of cotton textile manufacture for the local elite and for export.",
+   "spices": [],
+   "pages": [
+    "PDF 1268",
+    "PDF 1294"
+   ],
+   "quote": {
+    "text": "it was the center of cotton textile manufacture, both for the local elite and for export.",
+    "page": "PDF 1268"
+   }
+  },
+  {
+   "key": "pandanan_wreck",
+   "name": "Pandanan shipwreck site",
+   "historical_names": [],
+   "modern_location": "Pandanan Island, south of Palawan, Philippines",
+   "type": "region",
+   "lat": 7.9,
+   "lon": 117.1,
+   "coord_confidence": "approximate",
+   "role": "Wreck of c.1450 with Thai and (72 percent) Vietnamese ceramics, attesting Philippine links with Vietnam and Thailand.",
+   "spices": [],
+   "pages": [
+    "PDF 1286",
+    "PDF 1289",
+    "PDF 1294"
+   ],
+   "quote": {
+    "text": "The contents of the Pandanan shipwreck, to the south of Palawan Island (c. 1450), attest to these contacts",
+    "page": "PDF 1294"
+   }
+  },
+  {
+   "key": "red_river_delta",
+   "name": "Red River delta emporia (Dai Viet)",
+   "historical_names": [
+    "Kauchi (Tonkin)",
+    "Dai Viet"
+   ],
+   "modern_location": "Northern Vietnam",
+   "type": "region",
+   "lat": 20.6,
+   "lon": 106.4,
+   "coord_confidence": "region",
+   "role": "Emporia that the Ming occupied (1407–1427) probably to control; exported gold tribute, blue-and-white imitations and red ceramics, raw silk and taffeta; Vietnamese gold and silver important in Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1282",
+    "PDF 1288-1289",
+    "PDF 1302"
+   ],
+   "quote": {
+    "text": "the Ming incorporated this region into their empire from 1407 onward, probably in order to control the emporia of the Red River region.",
+    "page": "PDF 1288"
+   }
+  },
+  {
+   "key": "gresik",
+   "name": "Gresik",
+   "historical_names": [],
+   "modern_location": "East Java, Indonesia",
+   "type": "port",
+   "lat": -7.16,
+   "lon": 112.65,
+   "coord_confidence": "exact",
+   "role": "Pasisir port founded by Chinese in the fourteenth century and ruled by a Guangdong man; its lord controlled trade with the Moluccas and Banda; sold cloth throughout the islands; terminus of Gujarati ships via the Sunda Strait; Muslim traders and preachers to the Moluccas.",
+   "spices": [
+    "cloves",
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 1268",
+    "PDF 1275",
+    "PDF 1281",
+    "PDF 1295"
+   ],
+   "quote": {
+    "text": "Founded by Chinese in the fourteenth century, Gresik was ruled by a man from Guangdong.",
+    "page": "PDF 1275"
+   }
+  },
+  {
+   "key": "makassar",
+   "name": "South Sulawesi (Makassar / Bugis lands)",
+   "historical_names": [],
+   "modern_location": "South Sulawesi, Indonesia",
+   "type": "port",
+   "lat": -5.13,
+   "lon": 119.41,
+   "coord_confidence": "exact",
+   "role": "South Sulawesi (Bugis and Makassar) merchant kingdoms, 'champions of free enterprise', trading as far as Pegu; patorani ships.",
+   "spices": [
+    "incense",
+    "benzoin"
+   ],
+   "pages": [
+    "PDF 1270-1271"
+   ],
+   "quote": {
+    "text": "The Muslim communities of southern Sulawesi took an increasing share of the trade between eastern Indonesia and the China Sea.",
+    "page": "PDF 1270"
+   }
+  },
+  {
+   "key": "pegu",
+   "name": "Pegu",
+   "historical_names": [],
+   "modern_location": "Myanmar",
+   "type": "port",
+   "lat": 17.33,
+   "lon": 96.48,
+   "coord_confidence": "exact",
+   "role": "Trade-oriented Lower Burmese state (customs 12%) controlling Martaban, Syriam and Bassein; supplied junks and pilots to the Malay world and rice to Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1270",
+    "PDF 1282-1283",
+    "PDF 1290",
+    "PDF 1298"
+   ],
+   "quote": {
+    "text": "Pegu, which controlled the ports of Martaban, Syriam, and Bassein, has already been mentioned.",
+    "page": "PDF 1290"
+   }
+  },
+  {
+   "key": "martaban",
+   "name": "Martaban",
+   "historical_names": [
+    "Mottama"
+   ],
+   "modern_location": "Mon State, Myanmar",
+   "type": "port",
+   "lat": 16.53,
+   "lon": 97.61,
+   "coord_confidence": "exact",
+   "role": "Pegu's port, source of the rice that fed Malacca; pepper from Pasai was bartered there for rice.",
+   "spices": [],
+   "pages": [
+    "PDF 1278",
+    "PDF 1290",
+    "PDF 1297"
+   ],
+   "quote": {
+    "text": "it obtained its rice from Thailand, from Pegu via the port of Martaban",
+    "page": "PDF 1278"
+   }
+  },
+  {
+   "key": "chagos",
+   "name": "Chagos archipelago",
+   "historical_names": [],
+   "modern_location": "British Indian Ocean Territory",
+   "type": "region",
+   "lat": -6.3,
+   "lon": 71.9,
+   "coord_confidence": "region",
+   "role": "Possible destination of the Indian Ocean travels recounted in the South Sulawesi La Galigo epic.",
+   "spices": [],
+   "pages": [
+    "PDF 1271"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tuban",
+   "name": "Tuban",
+   "historical_names": [],
+   "modern_location": "East Java, Indonesia",
+   "type": "port",
+   "lat": -6.9,
+   "lon": 112.06,
+   "coord_confidence": "exact",
+   "role": "Pasisir port with over a thousand Chinese (Guangdong, Zhangzhou) families and two headmen.",
+   "spices": [],
+   "pages": [
+    "PDF 1275"
+   ],
+   "quote": {
+    "text": "Tuban was home to more than one thousand families",
+    "page": "PDF 1275"
+   }
+  },
+  {
+   "key": "demak",
+   "name": "Demak",
+   "historical_names": [],
+   "modern_location": "Central Java, Indonesia",
+   "type": "port",
+   "lat": -6.89,
+   "lon": 110.64,
+   "coord_confidence": "exact",
+   "role": "Pasisir sultanate whose rise was helped by a man of Chinese origin c.1475; over forty junks, punitive expeditions against Palembang, authority over Jambi, Palembang, Bangka and Belitung; destroyed Mojopahit in 1527.",
+   "spices": [],
+   "pages": [
+    "PDF 1265",
+    "PDF 1273-1276"
+   ],
+   "quote": {
+    "text": "When Pires arrived in this region, at the beginning of the sixteenth century, Demak had more than forty junks",
+    "page": "PDF 1276"
+   }
+  },
+  {
+   "key": "banten",
+   "name": "Banten (Bantam)",
+   "historical_names": [],
+   "modern_location": "West Java, Indonesia",
+   "type": "port",
+   "lat": -6.03,
+   "lon": 106.16,
+   "coord_confidence": "exact",
+   "role": "West Javanese port in the kingdom of Sunda (Pajajaran), active in trade with China, the Gulf of Thailand and India; its Chinese merchants bought up pepper for the China ships; Muslim dynasty from 1527.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 1275-1276",
+    "PDF 1297"
+   ],
+   "quote": {
+    "text": "To the west, Banten was part of a small state that was very active in trade with China, the Gulf of Thailand and India",
+    "page": "PDF 1275"
+   }
+  },
+  {
+   "key": "sunda_kelapa",
+   "name": "Kalapa (Sunda Kelapa)",
+   "historical_names": [],
+   "modern_location": "Jakarta, Indonesia",
+   "type": "port",
+   "lat": -6.12,
+   "lon": 106.81,
+   "coord_confidence": "exact",
+   "role": "Kalapa, a 'magnificent port' controlled by Pajajaran.",
+   "spices": [],
+   "pages": [
+    "PDF 1276",
+    "PDF 1297"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "maldives",
+   "name": "Maldives",
+   "historical_names": [],
+   "modern_location": "Maldives",
+   "type": "region",
+   "lat": 4.17,
+   "lon": 73.51,
+   "coord_confidence": "region",
+   "role": "Islands where Sundanese and other traders fetched slaves, probably of African and Malagasy origin; six or seven days' sail from Sunda.",
+   "spices": [],
+   "pages": [
+    "PDF 1276",
+    "PDF 1297"
+   ],
+   "quote": {
+    "text": "[Ships] sail from Sunda to the Maldives in six or seven days.",
+    "page": "PDF 1297"
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait",
+   "historical_names": [],
+   "modern_location": "Between Java and Sumatra",
+   "type": "strait",
+   "lat": -6.0,
+   "lon": 105.8,
+   "coord_confidence": "region",
+   "role": "Strait between Sumatra and Java, used by Gujarati ships bound for Gresik to bypass the Strait of Malacca.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.3,
+   "coord_confidence": "region",
+   "role": "Chokepoint added for geography.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore_strait",
+   "name": "Singapore Strait",
+   "historical_names": [],
+   "modern_location": "Between Singapore and the Riau Islands",
+   "type": "strait",
+   "lat": 1.2,
+   "lon": 104.0,
+   "coord_confidence": "region",
+   "role": "Chokepoint added for geography.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for geography.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen / Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for geography.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay (Khambhat)",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "Gujarati port from which ships left in March directly for Malacca with merchants from Egypt, Arabia and western Asia; source of opium, brocades and xerafin coins.",
+   "spices": [],
+   "pages": [
+    "PDF 1280",
+    "PDF 1287",
+    "PDF 1291",
+    "PDF 1294",
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "Ships from Gujarat left Cambay in March and sailed directly to Malacca, carrying merchants from Egypt, Arabia, and western Asia.",
+    "page": "PDF 1299"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Source (with Cambay) of the opium imported at Malacca; Pires says Java once navigated to Aden.",
+   "spices": [],
+   "pages": [
+    "PDF 1296",
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "Opium came from Aden and Cambay.",
+    "page": "PDF 1299"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Egypt (Cairo, representative)",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Egypt: the Gujaratis at Malacca specialized in exchanges with western Asia and Egypt (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 1280"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulicat",
+   "name": "Pulicat",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu, India",
+   "type": "port",
+   "lat": 13.42,
+   "lon": 80.32,
+   "coord_confidence": "exact",
+   "role": "Coromandel port where Malabar merchants gathered; three or four vessels sailed from there to Malacca each October; profits of 100–300 percent.",
+   "spices": [],
+   "pages": [
+    "PDF 1283",
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "Merchants from the Malabar coast gathered on the Coromandel coast, at Pulicat, whence three or four vessels sailed to Malacca in October each year.",
+    "page": "PDF 1299"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Coast whose merchants gathered at Pulicat to sail to Malacca; home of the 'black Jews'.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 1283",
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Chaul",
+   "historical_names": [],
+   "modern_location": "Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "Konkan port whose traders went first to Bengal and then to Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dabhol",
+   "name": "Dabhol",
+   "historical_names": [],
+   "modern_location": "Ratnagiri, Maharashtra, India",
+   "type": "port",
+   "lat": 17.59,
+   "lon": 73.18,
+   "coord_confidence": "exact",
+   "role": "Konkan port whose traders went first to Bengal and then to Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Konkan port whose traders went first to Bengal and then to Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1299"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ryukyu",
+   "name": "Ryūkyū Islands",
+   "historical_names": [
+    "Ryukyu"
+   ],
+   "modern_location": "Okinawa, Japan",
+   "type": "region",
+   "lat": 26.21,
+   "lon": 127.68,
+   "coord_confidence": "region",
+   "role": "Islands whose ships reached Malacca under the Chinese syahbandar; a hub for trade with Japan.",
+   "spices": [],
+   "pages": [
+    "PDF 1282"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Quanzhou (Zayton)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "Fujian port; most Chinese at Malacca came from Fujian (Portuguese 'Chancheus'); fugitives from Quanzhou and Zhangzhou settled at Palembang.",
+   "spices": [],
+   "pages": [
+    "PDF 1264",
+    "PDF 1282",
+    "PDF 1300"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "champa",
+   "name": "Champa (Hoi An area)",
+   "historical_names": [],
+   "modern_location": "Vietnam",
+   "type": "region",
+   "lat": 15.88,
+   "lon": 108.33,
+   "coord_confidence": "region",
+   "role": "Cham coast: exported aloeswood, camphor and imported gold (Conti, 1435); its Muslims contributed to Islam in Java; its ships traded at Malacca.",
+   "spices": [
+    "aloeswood",
+    "camphor"
+   ],
+   "pages": [
+    "PDF 1282",
+    "PDF 1288",
+    "PDF 1302"
+   ],
+   "quote": {
+    "text": "the Venetian Niccolò dei Conti, who visited Champa in 1435 from Java, reports that the country exported aloeswood, camphor, and gold",
+    "page": "PDF 1288"
+   }
+  },
+  {
+   "key": "ayutthaya",
+   "name": "Ayutthaya (Ayuthiā)",
+   "historical_names": [],
+   "modern_location": "Thailand",
+   "type": "inland_city",
+   "lat": 14.36,
+   "lon": 100.57,
+   "coord_confidence": "exact",
+   "role": "Centralizing Thai kingdom: rice, ceramics (Sawankhalok, celadon from 1425) and textiles; foreign trade run by Persian, Indian Muslim and Chinese officials; sixty missions to China 1369–1429; thirty junks a year to Malacca.",
+   "spices": [
+    "pepper",
+    "camphor",
+    "brazilwood"
+   ],
+   "pages": [
+    "PDF 1285-1288"
+   ],
+   "quote": {
+    "text": "The most significant trade was with China, and ships from the fleet of Zheng He visited the kingdom.",
+    "page": "PDF 1286"
+   }
+  },
+  {
+   "key": "lopburi",
+   "name": "Shanshui (Lopburi?)",
+   "historical_names": [
+    "Shanshui"
+   ],
+   "modern_location": "Lopburi, Thailand",
+   "type": "inland_city",
+   "lat": 14.8,
+   "lon": 100.62,
+   "coord_confidence": "approximate",
+   "role": "Market town with 500–600 foreign families (identification with Lopburi uncertain), starting point of a route to Yunnan.",
+   "spices": [],
+   "pages": [
+    "PDF 1287"
+   ],
+   "quote": {
+    "text": "Ma Huan mentions the presence of 500 or 600 foreign families at “Shanshui” (Lopburi?); from this market town, a route ran to Yunnan.",
+    "page": "PDF 1287"
+   }
+  },
+  {
+   "key": "yunnan_dali",
+   "name": "Yunnan",
+   "historical_names": [
+    "Nanzhao",
+    "Dali"
+   ],
+   "modern_location": "Yunnan, China",
+   "type": "region",
+   "lat": 25.69,
+   "lon": 100.16,
+   "coord_confidence": "region",
+   "role": "Inland Chinese province reached by routes from Thailand (Shanshui) and Burma (Ava); probable source of silver for the inland Thai states.",
+   "spices": [],
+   "pages": [
+    "PDF 1287",
+    "PDF 1290",
+    "PDF 1302"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kottapatnam",
+   "name": "Kottapatnam",
+   "historical_names": [],
+   "modern_location": "Prakasam district, Andhra Pradesh, India",
+   "type": "port",
+   "lat": 15.43,
+   "lon": 80.17,
+   "coord_confidence": "approximate",
+   "role": "Andhra coast site whose fifteenth-century imported ceramics came mainly from Thailand.",
+   "spices": [],
+   "pages": [
+    "PDF 1287-1288"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "phnom_penh",
+   "name": "Phnom Penh",
+   "historical_names": [],
+   "modern_location": "Phnom Penh, Cambodia",
+   "type": "inland_city",
+   "lat": 11.56,
+   "lon": 104.92,
+   "coord_confidence": "exact",
+   "role": "New Cambodian capital better placed for trade with China and insular Southeast Asia; thirty-five contacts with the Ming court 1370–1499.",
+   "spices": [],
+   "pages": [
+    "PDF 1288"
+   ],
+   "quote": {
+    "text": "Better located for trade with China and insular Southeast Asia, Phnom Penh became the capital of the country",
+    "page": "PDF 1288"
+   }
+  },
+  {
+   "key": "mekong_delta",
+   "name": "Mekong delta",
+   "historical_names": [],
+   "modern_location": "Southern Vietnam",
+   "type": "region",
+   "lat": 9.8,
+   "lon": 106.3,
+   "coord_confidence": "region",
+   "role": "Outlet of Cambodia to the South China Sea (added for geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (Canton)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "exact",
+   "role": "Canton, reached by Vietnamese gold through private trade; destination of Fernão Peres de Andrade's fleet (1517), accompanied by a Luzon trader's junk.",
+   "spices": [],
+   "pages": [
+    "PDF 1282",
+    "PDF 1288"
+   ],
+   "quote": {
+    "text": "Dai Viet, however, paid gold tributes to China (gold also reached Canton via private trade).",
+    "page": "PDF 1288"
+   }
+  },
+  {
+   "key": "ava",
+   "name": "Ava (Inwa)",
+   "historical_names": [
+    "Inwa"
+   ],
+   "modern_location": "Mandalay Region, Myanmar",
+   "type": "inland_city",
+   "lat": 21.86,
+   "lon": 95.98,
+   "coord_confidence": "exact",
+   "role": "Upper Burmese kingdom through which trade routes ran toward Yunnan, visited by Muslim merchants and Chettis.",
+   "spices": [],
+   "pages": [
+    "PDF 1290"
+   ],
+   "quote": {
+    "text": "Within Burma, trade routes ran through the Ava kingdom, which was visited by some Muslim merchants and by Chettis, and continued on toward Yunnan",
+    "page": "PDF 1290"
+   }
+  },
+  {
+   "key": "mrauk_u",
+   "name": "Mrohaung (Mrauk U), Arakan",
+   "historical_names": [
+    "Mrohaung"
+   ],
+   "modern_location": "Rakhine State, Myanmar",
+   "type": "inland_city",
+   "lat": 20.59,
+   "lon": 93.19,
+   "coord_confidence": "exact",
+   "role": "Arakanese kingdom acting as an interface between Burma and Bengal, controlling Chittagong from 1459.",
+   "spices": [],
+   "pages": [
+    "PDF 1290"
+   ],
+   "quote": {
+    "text": "acting as an interface between Burma and Bengal, the powerful Arakanese kingdom of Mrohaung controlled the port of Chittagong from 1459 onward.",
+    "page": "PDF 1290"
+   }
+  },
+  {
+   "key": "chittagong",
+   "name": "Chittagong",
+   "historical_names": [],
+   "modern_location": "Bangladesh",
+   "type": "port",
+   "lat": 22.33,
+   "lon": 91.83,
+   "coord_confidence": "exact",
+   "role": "Bengal port controlled by Arakan (Mrohaung) from 1459.",
+   "spices": [],
+   "pages": [
+    "PDF 1290"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "minangkabau",
+   "name": "Minangkabau highlands",
+   "historical_names": [],
+   "modern_location": "West Sumatra, Indonesia",
+   "type": "production_region",
+   "lat": -0.46,
+   "lon": 100.62,
+   "coord_confidence": "region",
+   "role": "Main source of the gold of Pasai and of Sumatran gold reaching Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1294",
+    "PDF 1304"
+   ],
+   "quote": {
+    "text": "The gold from Pasai, however, mainly came from Minangkabau.",
+    "page": "PDF 1294"
+   }
+  },
+  {
+   "key": "malay_peninsula_tin",
+   "name": "Thai–Malay peninsula tin districts",
+   "historical_names": [],
+   "modern_location": "Western Malay Peninsula, Malaysia/Thailand",
+   "type": "production_region",
+   "lat": 3.5,
+   "lon": 101.4,
+   "coord_confidence": "region",
+   "role": "Tin-producing areas controlled by Malacca (and in part by Thailand), whose towns paid tribute in tin.",
+   "spices": [],
+   "pages": [
+    "PDF 1278",
+    "PDF 1286",
+    "PDF 1298"
+   ],
+   "quote": {
+    "text": "The towns of the Thai–Malay peninsula paid a yearly tribute, especially in tin",
+    "page": "PDF 1298"
+   }
+  },
+  {
+   "key": "pahang",
+   "name": "Pahang",
+   "historical_names": [],
+   "modern_location": "Pahang, Malaysia",
+   "type": "port",
+   "lat": 3.8,
+   "lon": 103.33,
+   "coord_confidence": "approximate",
+   "role": "Smaller merchant sultanate; a source of gold; supplied with junks by Pegu; its king traded through factors.",
+   "spices": [],
+   "pages": [
+    "PDF 1282",
+    "PDF 1300",
+    "PDF 1304"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumbawa",
+   "name": "Sumbawa and Sangeang",
+   "historical_names": [],
+   "modern_location": "West Nusa Tenggara, Indonesia",
+   "type": "region",
+   "lat": -8.5,
+   "lon": 117.8,
+   "coord_confidence": "region",
+   "role": "Islands east of Bali from which slaves arrived in Java.",
+   "spices": [],
+   "pages": [
+    "PDF 1295"
+   ],
+   "quote": {
+    "text": "Slaves arrived in Java from islands east of Bali, such as Sangeang and Sumbawa",
+    "page": "PDF 1295"
+   }
+  },
+  {
+   "key": "jolo",
+   "name": "Jolo (Sulu)",
+   "historical_names": [],
+   "modern_location": "Sulu, Philippines",
+   "type": "port",
+   "lat": 6.05,
+   "lon": 121.0,
+   "coord_confidence": "approximate",
+   "role": "Site of the first known Arabic inscription in the Sulu archipelago (1410); first sultan c.1480.",
+   "spices": [],
+   "pages": [
+    "PDF 1268"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jambi",
+   "name": "Jambi",
+   "historical_names": [],
+   "modern_location": "Jambi, Sumatra",
+   "type": "port",
+   "lat": -1.6,
+   "lon": 103.61,
+   "coord_confidence": "exact",
+   "role": "Placed under Demak's authority by the early sixteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 1276"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch16_zheng_he_fleets",
+   "name": "Zheng He's fleets in Southeast Asia (Champa, Palembang, Malacca, Samudra)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "south_china_coast",
+    "vijaya",
+    "palembang",
+    "melaka",
+    "pasai"
+   ],
+   "legs": [
+    {
+     "from": "south_china_coast",
+     "to": "vijaya",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "vijaya",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "palembang",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese ships and warehouses",
+     "royal regalia (seals, robe) for Malacca's ruler"
+    ]
+   },
+   "carriers": [
+    "Ming fleet of Zheng He",
+    "Chinese (often Muslim) crews"
+   ],
+   "vessels": [
+    "treasure ships",
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "State naval expeditions combining tribute diplomacy and armed intervention; a warehouse and dockyards at Malacca.",
+   "period_label": "1405–1433",
+   "period_start": 1405,
+   "period_end": 1433,
+   "summary": "Zheng He's fleets stopped at Vijaya, where ships 'from all places' moored, crushed the Chinese pirate chief Chen Zuyi at Palembang (5,000 killed), built a warehouse and dockyards at Malacca (1405) and installed a favorable ruler at Samudra. The expeditions secured the straits, stimulated Southeast Asian production and 're-sinicized' the region until China's withdrawal after 1433. The Chinese departure port is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1264-1266",
+    "PDF 1278",
+    "PDF 1302"
+   ],
+   "quotes": [
+    {
+     "text": "In the same year, the first expedition of Admiral Zheng He stopped at Malacca, where he built a warehouse and dockyards for the Chinese ships.",
+     "page": "PDF 1278"
+    },
+    {
+     "text": "troops killed “5,000 of the enemy, burned or captured seventeen ships, and beheaded all the captives publicly in Palembang after again wresting control”",
+     "page": "PDF 1265"
+    },
+    {
+     "text": "The Chinese expeditions of Zheng He helped stimulate production in Southeast Asia.",
+     "page": "PDF 1265"
+    }
+   ]
+  },
+  {
+   "key": "ch16_south_china_palembang_settlers",
+   "name": "Fugitive settlers from Guangdong and Fujian at Palembang",
+   "route_kind": "migration",
+   "waypoints": [
+    "south_china_coast",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "south_china_coast",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Chinese from Guangdong, Zhangzhou and Quanzhou"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Settlement of Chinese fugitives who turned to piracy; later Chinese-appointed rulers.",
+   "period_label": "Hongwu period to 1407",
+   "period_start": 1368,
+   "period_end": 1410,
+   "summary": "Ma Huan says many people at Palembang were fugitives from Guangdong, Zhangzhou and Quanzhou; under Chen Zuyi they robbed passing ships until Zheng He intervened and installed a ruler loyal to China.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1264-1265"
+   ],
+   "quotes": [
+    {
+     "text": "are men from Guangdong, and from Zhangzhou and Quanzhou, who fled away and now live in this country",
+     "page": "PDF 1264"
+    }
+   ]
+  },
+  {
+   "key": "ch16_malacca_china_tribute",
+   "name": "Malacca's embassies to Ming China",
+   "route_kind": "tribute",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Malaccan envoys and kings"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tributary embassies every one or two years; investiture of rulers.",
+   "period_label": "1405–15th c.",
+   "period_start": 1405,
+   "period_end": 1511,
+   "summary": "Yongle recognized Malacca's ruler as a king in 1405 after an embassy; embassies then came every year or two, sometimes with the king, and the first three rulers travelled to China to be enthroned, the court giving one a ship home.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1278",
+    "PDF 1297-1298"
+   ],
+   "quotes": [
+    {
+     "text": "Embassies from this city would now arrive every year or two years in China, sometimes accompanied by their king.",
+     "page": "PDF 1278"
+    },
+    {
+     "text": "The first three Melaka rulers all travelled to China to be enthroned",
+     "page": "PDF 1298"
+    }
+   ]
+  },
+  {
+   "key": "ch16_malacca_tribute_thailand",
+   "name": "Malacca's gold tribute to Thailand",
+   "route_kind": "tribute",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "ayutthaya"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "ayutthaya",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold (40 liang a year)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Yearly tribute of a vassal; rejected in the later fifteenth century.",
+   "period_label": "1401–1488",
+   "period_start": 1401,
+   "period_end": 1488,
+   "summary": "Until Zheng He raised Malacca to the status of a country, it paid a yearly tribute of 40 gold liang to Thailand; Malacca later rejected Ayutthaya's suzerainty (only in 1488 according to Mills) and won a naval battle against a Thai fleet.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1279",
+    "PDF 1297-1298"
+   ],
+   "quotes": [
+    {
+     "text": "which until that time had paid a yearly tribute of 40 gold liang to Thailand",
+     "page": "PDF 1297"
+    }
+   ]
+  },
+  {
+   "key": "ch16_peninsula_tin_tribute_malacca",
+   "name": "Peninsular tin and Sumatran gold tribute to Malacca",
+   "route_kind": "tribute",
+   "waypoints": [
+    "malay_peninsula_tin",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "malay_peninsula_tin",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tin",
+     "gold (from Sumatran kings)"
+    ]
+   },
+   "carriers": [
+    "vassal towns and kings"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Yearly tribute in tin and gold; Malacca also controlled tin-producing areas and traded tin in blocks of standard weight.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1401,
+   "period_end": 1511,
+   "summary": "Malacca controlled areas of tin production; the towns of the Thai–Malay peninsula paid it yearly tribute, mainly in tin, and Sumatran coastal kings paid tribute usually in gold, though such tribute was worth far less than commercial taxes.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1278-1279",
+    "PDF 1298"
+   ],
+   "quotes": [
+    {
+     "text": "The towns of the Thai–Malay peninsula paid a yearly tribute, especially in tin; kings from the Sumatran coast also paid tribute (usually in gold)",
+     "page": "PDF 1298"
+    },
+    {
+     "text": "In addition, it controlled areas of tin production; Ma Huan notes the use of blocks of standard weight in trade.",
+     "page": "PDF 1278"
+    }
+   ]
+  },
+  {
+   "key": "ch16_pasai_china_pepper",
+   "name": "Northern Sumatran pepper to China",
+   "route_kind": "trade",
+   "waypoints": [
+    "pasai",
+    "strait_of_malacca",
+    "singapore_strait",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "pasai",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "camphor",
+     "benzoin",
+     "lakawood"
+    ],
+    "other": [
+     "Chinese imports: porcelain, silk and cotton textiles, gold, silver, iron objects, iron bars"
+    ]
+   },
+   "carriers": [
+    "Chinese merchants",
+    "Samudra envoys (tribute)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export trade driven by Chinese demand; continuous tribute from the ruler installed by the Chinese.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Pepper cultivation spread in northern Sumatra (Genoese map 1447; Ma Huan 1433), stimulated by Chinese demand; by the early sixteenth century northern Sumatran ports exported almost as much pepper as Malabar, mainly to China, along with camphor, benzoin and lakawood, receiving Chinese porcelain, textiles, metals and iron.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1266-1267",
+    "PDF 1293"
+   ],
+   "quotes": [
+    {
+     "text": "At the beginning of the sixteenth century, the ports of northern Sumatra exported (mainly to China) almost as much pepper as the Malabar coast.",
+     "page": "PDF 1266"
+    },
+    {
+     "text": "Chinese demand certainly stimulated the production of pepper",
+     "page": "PDF 1266"
+    },
+    {
+     "text": "silver, iron objects, and iron bars arrived from China.",
+     "page": "PDF 1267"
+    }
+   ]
+  },
+  {
+   "key": "ch16_pasai_calicut",
+   "name": "Pasai merchants trading at Calicut",
+   "route_kind": "trade",
+   "waypoints": [
+    "pasai",
+    "cape_comorin",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "pasai",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Pasai merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Southeast Asian merchants resident/trading in India.",
+   "period_label": "Early 16th c.",
+   "period_start": 1490,
+   "period_end": 1514,
+   "summary": "Varthema found merchants from Pasai at Calicut; Pasai's coinage was by then used in foreign transactions.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1267"
+   ],
+   "quotes": [
+    {
+     "text": "Merchants from Pasai were active in India: Ludovico di Varthema notes their presence at Calicut when he was there around 1514.",
+     "page": "PDF 1267"
+    }
+   ]
+  },
+  {
+   "key": "ch16_bay_of_bengal_pedir_pasai",
+   "name": "Bengal, Coromandel, Cambay and Pegu ships to Pedir and Pasai",
+   "route_kind": "trade",
+   "waypoints": [
+    "bengal_satgaon",
+    "pedir",
+    "pasai"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "pedir",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "pedir",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "South Asian and West Asian glass (Kuta Kareueng)",
+     "Indian textiles"
+    ]
+   },
+   "carriers": [
+    "Bengalis (most numerous)",
+    "Gujaratis",
+    "Coromandel merchants",
+    "Pegu merchants",
+    "Persians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Port trade in the northern Sumatran sultanates, where each community had its quarter.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Pasai welcomed merchants from the whole Indian Ocean, Bengalis being the most numerous, and Pedir was visited by ships from Cambay, Coromandel, Bengal and Pegu until its decline after 1510; finds at Kuta Kareueng include South and West Asian glass, and inscriptions attest a Persian presence.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1266-1267",
+    "PDF 1294"
+   ],
+   "quotes": [
+    {
+     "text": "it welcomed merchants from the entire Indian Ocean, with the Bengalis being the most numerous.",
+     "page": "PDF 1267"
+    },
+    {
+     "text": "Pires also mentions the port of Pedir, visited by ships from Cambay, the Coromandel coast, Bengal, and Pegu.",
+     "page": "PDF 1294"
+    }
+   ]
+  },
+  {
+   "key": "ch16_moluccas_brunei_china",
+   "name": "Brunei as intermediary between the Moluccas and China",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "brunei",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "brunei",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "brunei",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Brunei merchants",
+    "Chinese community of Brunei"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Intermediary trade; embassies from the sultan to China.",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Brunei acted as an intermediary between China, the Malay world and Java, and between the Moluccas and China, and its sultan sent embassies to China. The goods carried from the Moluccas are not listed; spices are implied.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1267-1268"
+   ],
+   "quotes": [
+    {
+     "text": "In Borneo, a prosperous sultanate developed in Brunei, which acted as an intermediary between China (where the sultan of Brunei sent embassies), the Malay world, and Java, and also between the Moluccas and China.",
+     "page": "PDF 1267"
+    }
+   ]
+  },
+  {
+   "key": "ch16_luzon_brunei_malacca",
+   "name": "Luzon gold and Luzon traders to Malacca via Brunei",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "brunei",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "brunei",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "brunei",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Bruneians",
+    "Luçoes (Muslim traders of Luzon, of mixed Chinese origin)"
+   ],
+   "vessels": [
+    "junks (two or three)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bruneians bought Luzon gold for Malacca; Luzon merchants in Malacca traded across the China Sea.",
+   "period_label": "Late 15th–early 16th c.",
+   "period_start": 1450,
+   "period_end": 1517,
+   "summary": "Pires notes that Bruneians went to Luzon to buy gold that they took to Malacca and that the Luçoes, with two or three junks, were newly present at Malacca; in 1513 the Luzon merchant Aregimuti Raja sent junks to Thailand, Kalimantan, Sunda and China and a smaller vessel to Pasai.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1282",
+    "PDF 1294"
+   ],
+   "quotes": [
+    {
+     "text": "The Borneans (Brunei) go to the lands of the Luçoes to buy gold [that they take to Malacca]",
+     "page": "PDF 1294"
+    },
+    {
+     "text": "In 1513, a great merchant belonging to this community, Aregimuti Raja, sent junks to Thailand, Kalimantan, Sunda, and China, and a smaller vessel to Pasai.",
+     "page": "PDF 1282"
+    }
+   ]
+  },
+  {
+   "key": "ch16_vietnam_thai_ceramics_philippines",
+   "name": "Vietnamese and Thai ceramics to the Philippines (Pandanan wreck)",
+   "route_kind": "trade",
+   "waypoints": [
+    "red_river_delta",
+    "pandanan_wreck",
+    "cebu"
+   ],
+   "legs": [
+    {
+     "from": "red_river_delta",
+     "to": "pandanan_wreck",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "pandanan_wreck",
+     "to": "cebu",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Vietnamese ceramics (72%)",
+     "Thai ceramics",
+     "Cebu cotton textiles (exported)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Long-distance ceramics trade attested by a wreck.",
+   "period_label": "c.1450",
+   "period_start": 1430,
+   "period_end": 1500,
+   "summary": "The Philippines had connections with China, Indonesia, Vietnam and Thailand; the Pandanan wreck south of Palawan (c.1450), mostly carrying Vietnamese with some Thai ceramics, and sites like Cebu attest them. Origin and destination of the Pandanan ship are not stated.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1268",
+    "PDF 1286",
+    "PDF 1289",
+    "PDF 1294"
+   ],
+   "quotes": [
+    {
+     "text": "The significance of Thai pottery exports can be seen from the shipwreck of Pandanan (south of Palawan, c. 1450)",
+     "page": "PDF 1286"
+    },
+    {
+     "text": "of Pandanan (in which 72 percent of the ceramics are of Vietnamese origin)",
+     "page": "PDF 1289"
+    }
+   ]
+  },
+  {
+   "key": "ch16_gresik_moluccas",
+   "name": "Gresik traders and preachers to the Moluccas and Banda",
+   "route_kind": "trade",
+   "waypoints": [
+    "gresik",
+    "banda_islands",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "gresik",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "banda_islands",
+     "to": "ternate",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": [
+     "Indian textiles",
+     "rice",
+     "iron items",
+     "Islam (traders and preachers)"
+    ]
+   },
+   "carriers": [
+    "Muslim traders and preachers of Gresik",
+    "lord of Gresik's junks"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exchange of spices for cloth, rice and iron; spread of Islam among ruling elites.",
+   "period_label": "c.1450–1511",
+   "period_start": 1450,
+   "period_end": 1511,
+   "summary": "Around 1450 Islam spread among the Moluccan ruling classes as the islands were drawn into the trade networks of Java's north coast; Muslim traders and preachers came from Gresik, whose lord controlled trade with the Moluccas and Banda, and chiefs received Indian textiles, rice and iron in exchange for spices.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1268",
+    "PDF 1295"
+   ],
+   "quotes": [
+    {
+     "text": "Around 1450, Islam spread among the ruling classes, reflecting the insertion of these islands into trade networks, especially those running along the northern coast of Java (Muslim traders and preachers came from Gresik).",
+     "page": "PDF 1268"
+    },
+    {
+     "text": "In exchange for spices, chiefs from the Moluccas in particular received Indian textiles, rice, and iron items.",
+     "page": "PDF 1268"
+    },
+    {
+     "text": "Pires indicates that the lord of “Grisee” (Gresik) controlled trade with the Moluccas and Banda when he had junks",
+     "page": "PDF 1295"
+    }
+   ]
+  },
+  {
+   "key": "ch16_banda_malacca",
+   "name": "Bandanese ships sailing to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "people of Banda"
+   ],
+   "vessels": [
+    "Bandanese trading ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Independent producer-traders (state control of trade 'improbable').",
+   "period_label": "Late 15th–early 16th c.",
+   "period_start": 1450,
+   "period_end": 1511,
+   "summary": "Although Ternate claimed authority over the spice islands with its korakoras, Pires says the Bandanese had their own trading ships and sailed to Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1296"
+   ],
+   "quotes": [
+    {
+     "text": "the people from Banda had their own trading ships and sailed to Malacca.",
+     "page": "PDF 1296"
+    }
+   ]
+  },
+  {
+   "key": "ch16_malacca_moluccas_tamil_gresik",
+   "name": "Malacca's annual junks to the Moluccas and Banda (Tamil–Gresik monopoly)",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "gresik",
+    "banda_islands",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "gresik",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "gresik",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "banda_islands",
+     "to": "ternate",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "cloves",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Naina Suryadeva (Tamil, eight junks a year)",
+    "a Gresik merchant (four junks a year)",
+    "later Naina Catu with the Portuguese factor"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Shared trade monopoly between two great merchants; annual fleets.",
+   "period_label": "c.1500–1513",
+   "period_start": 1500,
+   "period_end": 1513,
+   "summary": "Malacca's richest merchant in 1511, the Tamil Naina Suryadeva, shared a monopoly on Banda nutmeg and Moluccan cloves with a man from Gresik, sending eight junks a year to the Moluccas against the Javanese trader's four; after 1511 Naina Catu and the first Portuguese factor sent a junk to Banda and Ternate. Gresik as a stop is inferred from the partner's base.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1281"
+   ],
+   "quotes": [
+    {
+     "text": "He had shared a trade monopoly on nutmeg from Banda and cloves from the Moluccas with a man from Gresik, on the northern coast of Java.",
+     "page": "PDF 1281"
+    },
+    {
+     "text": "Naina Suryadeva used to send eight junks to the Moluccas each year, while the Javanese trader sent only four.",
+     "page": "PDF 1281"
+    }
+   ]
+  },
+  {
+   "key": "ch16_bugis_makassar_pegu",
+   "name": "Bugis and Makassar traders to Malacca and Pegu",
+   "route_kind": "trade",
+   "waypoints": [
+    "makassar",
+    "singapore_strait",
+    "melaka",
+    "strait_of_malacca",
+    "pegu"
+   ],
+   "legs": [
+    {
+     "from": "makassar",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "pegu",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "incense",
+     "benzoin"
+    ],
+    "other": [
+     "slaves",
+     "rice",
+     "gold",
+     "textiles from Bengal and Keling (return)"
+    ]
+   },
+   "carriers": [
+    "Bugis and Makassar merchants (Muslim communities of South Sulawesi)"
+   ],
+   "vessels": [
+    "prau (patorani type)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Free-enterprise merchant kingdoms; sale of slaves, rice and gold for Indian textiles and aromatics.",
+   "period_label": "14th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "South Sulawesi Muslim communities took a growing share of trade between eastern Indonesia and the China Sea, trading with Malacca, Java, Brunei and the coast from Pahang to Thailand, and sailing to the Moluccas, Banda and as far as Pegu to sell slaves, rice and gold for Bengal and Coromandel textiles, incense and benzoin; some settled in Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1270-1271",
+    "PDF 1282"
+   ],
+   "quotes": [
+    {
+     "text": "Bugis and Makassar merchants also sailed to the Moluccas, Banda, the islands around Java, and as far as Pegu “to sell slaves, rice and gold.”",
+     "page": "PDF 1270"
+    },
+    {
+     "text": "They brought back in exchange “textiles from Bengal and from Keling (the Coromandel coast), or “incense and benzoin”",
+     "page": "PDF 1270"
+    }
+   ]
+  },
+  {
+   "key": "ch16_south_sulawesi_indian_ocean",
+   "name": "South Sulawesi long-distance voyages into the Indian Ocean (La Galigo)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "makassar",
+    "sunda_strait",
+    "chagos"
+   ],
+   "legs": [
+    {
+     "from": "makassar",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "chagos",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "sailors from southern Sulawesi"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Long-distance expeditions recalled in epic; linguistic traces in Malagasy.",
+   "period_label": "Before the 15th c. (La Galigo, 14th c.)",
+   "period_start": 1300,
+   "period_end": 1400,
+   "summary": "Sailors from southern Sulawesi probably made long-distance expeditions before the fifteenth century: the La Galigo epic recounts Indian Ocean travels, perhaps toward the Chagos, and South Sulawesi languages contributed to Malagasy. The path is not described.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1271"
+   ],
+   "quotes": [
+    {
+     "text": "Sailors from southern Sulawesi probably launched long-distance expeditions well prior to the fifteenth century.",
+     "page": "PDF 1271"
+    },
+    {
+     "text": "recounts travels in the Indian Ocean, perhaps toward the Chagos.",
+     "page": "PDF 1271"
+    }
+   ]
+  },
+  {
+   "key": "ch16_java_malacca_cloth_rice",
+   "name": "Javanese cloth, rice, spices and slaves to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "gresik",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "gresik",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": [
+     "rice",
+     "Javanese cloths",
+     "gold",
+     "slaves (some from Sangeang and Sumbawa)"
+    ]
+   },
+   "carriers": [
+    "Javanese merchants (largest community at Malacca, food trade)"
+   ],
+   "vessels": [
+    "jong (Javanese junks)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export of food and cloth from the Pasisir to the Malacca entrepôt; transport cost about 20% and profits about 40% in northern Java.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "The Pasisir cities exported mainly rice, plus countless locally made cloths, spices, gold and slaves (some brought from Sangeang and Sumbawa) to Malacca, where the Javanese formed the largest community specializing in food; Gresik sold cloth to most of Java and many islands.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1273",
+    "PDF 1282-1283",
+    "PDF 1295"
+   ],
+   "quotes": [
+    {
+     "text": "the countless cloths [locally produced] that the Javanese carry to Malacca",
+     "page": "PDF 1273"
+    },
+    {
+     "text": "The Javanese also sold spices, as well as gold and slaves.",
+     "page": "PDF 1273"
+    },
+    {
+     "text": "The Javanese, who specialized in the trade in food, formed the larger community.",
+     "page": "PDF 1282"
+    }
+   ]
+  },
+  {
+   "key": "ch16_gujarat_sunda_strait_gresik",
+   "name": "Gujarati ships to Gresik via the Sunda Strait",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "cape_comorin",
+    "sunda_strait",
+    "gresik"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "gresik",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": [
+     "Indian textiles"
+    ]
+   },
+   "carriers": [
+    "Gujaratis",
+    "Parsees, Arabs, Bengalis and Malays (Muslim settlers of the Pasisir)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct voyages bypassing the Strait of Malacca; Muslim merchant settlement and seizure of power in the coastal towns.",
+   "period_label": "Part of the 15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "For part of the fifteenth century Gujaratis sailed to Java through the Sunda Strait, avoiding the Strait of Malacca, and made for Gresik. Pires describes Parsees, Arabs, Gujaratis, Bengalis and Malays who traded, grew rich, built mosques and took over the seacoast and its trade.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1273-1275"
+   ],
+   "quotes": [
+    {
+     "text": "During part of the fifteenth century, the Gujaratis sailed to Java via the Strait of Sunda (thus bypassing the Strait of Malacca) and steered their vessels to Gresik",
+     "page": "PDF 1275"
+    },
+    {
+     "text": "many merchants used to come: Parsees, Arabs, Gujaratees, Bengalees, Malays and other nationalities, there being many Moors among them.",
+     "page": "PDF 1273"
+    }
+   ]
+  },
+  {
+   "key": "ch16_java_aden_pires",
+   "name": "Former Javanese navigation to Aden, Coromandel, Bengal and Pasai (Pires)",
+   "route_kind": "trade",
+   "waypoints": [
+    "tuban",
+    "strait_of_malacca",
+    "pasai",
+    "cape_comorin",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "tuban",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pasai",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Javanese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Javanese long-distance shipping in the age of Mojopahit's power, as remembered by Pires.",
+   "period_label": "Before c.1410 (about a hundred years before Pires)",
+   "period_start": 1300,
+   "period_end": 1410,
+   "summary": "Pires recalls that Java once ruled as far as the Moluccas and most of Sumatra, navigated to Aden and had its chief trade with Coromandel, Bengal and Pasai, before its power declined about a century earlier. Waypoints between Java and Aden are representative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1296"
+   ],
+   "quotes": [
+    {
+     "text": "[Java] navigated to Aden, and its chief trade was in Bonuaquelim [Coromandel], Bengal and Pase.",
+     "page": "PDF 1296"
+    }
+   ]
+  },
+  {
+   "key": "ch16_banten_china_pepper",
+   "name": "Banten/Sunda pepper and rice trade with China",
+   "route_kind": "trade",
+   "waypoints": [
+    "banten",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "banten",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "rice",
+     "gold",
+     "slaves",
+     "Chinese money"
+    ]
+   },
+   "carriers": [
+    "Sundanese junks (six)",
+    "Chinese merchants of Banten"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Chinese resident merchants buying up pepper in the interior to fill the China ships.",
+   "period_label": "15th–16th c.",
+   "period_start": 1400,
+   "period_end": 1595,
+   "summary": "Banten, in the kingdom of Sunda (Pajajaran), traded actively with China, the Gulf of Thailand and India; Sunda had six junks exporting rice, gold, pepper and slaves and used Chinese money; in the sixteenth century Banten's Chinese merchants bought up pepper with scales in hand to fill the ships from China at a large profit.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1275-1276",
+    "PDF 1297"
+   ],
+   "quotes": [
+    {
+     "text": "To the west, Banten was part of a small state that was very active in trade with China, the Gulf of Thailand and India",
+     "page": "PDF 1275"
+    },
+    {
+     "text": "These Chinese merchants “go about the country, scales in hand, buying up all the pepper they find",
+     "page": "PDF 1276"
+    }
+   ]
+  },
+  {
+   "key": "ch16_maldives_sunda_slaves",
+   "name": "Slaves fetched from the Maldives to Sunda",
+   "route_kind": "trade",
+   "waypoints": [
+    "maldives",
+    "sunda_strait",
+    "banten"
+   ],
+   "legs": [
+    {
+     "from": "maldives",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "banten",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves (probably of African and Malagasy origin)"
+    ]
+   },
+   "carriers": [
+    "Sundanese and other traders"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "Six or seven days' sailing from Sunda to the Maldives",
+   "method": "Slave trading via the Maldives.",
+   "period_label": "Early 16th c. (Pires)",
+   "period_start": 1480,
+   "period_end": 1515,
+   "summary": "Sundanese and other traders fetched slaves from the Maldives, probably of African and Malagasy origin; Pires says ships sailed from Sunda to the Maldives in six or seven days.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1275-1276",
+    "PDF 1297"
+   ],
+   "quotes": [
+    {
+     "text": "which the Sundanese and other traders went to fetch from the Maldives; these slaves were probably of African and Malagasy origin.",
+     "page": "PDF 1275"
+    },
+    {
+     "text": "[Ships] sail from Sunda to the Maldives in six or seven days.",
+     "page": "PDF 1297"
+    }
+   ]
+  },
+  {
+   "key": "ch16_demak_palembang",
+   "name": "Demak's expeditions against Palembang",
+   "route_kind": "military",
+   "waypoints": [
+    "demak",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "demak",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Demak fleet (over forty junks)"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Punitive naval expeditions extending Demak's authority over Jambi, Palembang, Bangka and Belitung.",
+   "period_label": "c.1475–1512",
+   "period_start": 1475,
+   "period_end": 1512,
+   "summary": "Demak, whose rise c.1475 owed something to a man of Chinese origin, mounted two punitive expeditions against Palembang and by Pires' time had over forty junks and authority over Jambi, Palembang, Bangka and Belitung.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1276"
+   ],
+   "quotes": [
+    {
+     "text": "Around 1475, one man originally from China contributed to the rise of Demak, which undertook two punitive expeditions against Palembang.",
+     "page": "PDF 1276"
+    }
+   ]
+  },
+  {
+   "key": "ch16_java_china_embassies",
+   "name": "Javanese embassies to Ming China (and to Korea and Japan)",
+   "route_kind": "tribute",
+   "waypoints": [
+    "tuban",
+    "vijaya",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "tuban",
+     "to": "vijaya",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "vijaya",
+     "to": "south_china_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "foreign products presented as tribute"
+    ]
+   },
+   "carriers": [
+    "Javanese envoys, a third with Chinese names"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tributary embassies, possibly sent by the merchant cities rather than Mojopahit's ruler.",
+   "period_label": "1400–1430 (envoy to Korea 1406, Japan 1412)",
+   "period_start": 1400,
+   "period_end": 1433,
+   "summary": "Java sent on average one embassy a year to China in the first thirty years of the fifteenth century, a third of its envoys bearing Chinese names; one, Arya Chen Yen-Xiang, also went as Java's envoy to Korea (1406) and Japan (Hakata, 1412). Ma Huan says the king loaded foreign products into ships as tribute. Route via Champa is representative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1276-1277",
+    "PDF 1295"
+   ],
+   "quotes": [
+    {
+     "text": "Of the many Javanese embassies sent to China (“an average of one per year during the first thirty years of the fifteenth century”), a third of the envoys bore Chinese names, as well as Javanese titles",
+     "page": "PDF 1276"
+    },
+    {
+     "text": "he eventually also became the first envoy of Java to Japan, arriving in Hakata in 1412",
+     "page": "PDF 1277"
+    }
+   ]
+  },
+  {
+   "key": "ch16_cambay_malacca",
+   "name": "Gujarati ships from Cambay to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "cape_comorin",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices",
+     "aromatics",
+     "precious woods",
+     "rose water",
+     "opium"
+    ],
+    "other": [
+     "raw silk",
+     "tin",
+     "dyes",
+     "tapestries",
+     "'thirty kinds' of cotton and wool textiles",
+     "xerafin coins",
+     "firearms"
+    ]
+   },
+   "carriers": [
+    "Gujaratis (over 1,000 resident merchants; 1,000–2,000 crossing each season)",
+    "merchants from Egypt, Arabia and western Asia"
+   ],
+   "vessels": [],
+   "seasonality": "Ships left Cambay in March and sailed directly to Malacca.",
+   "duration": "",
+   "method": "Direct seasonal voyages; Gujarati syahbandar over all western Indian Ocean merchants; 6% customs on goods from India and western Asia (3% for resident merchants).",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "The Gujaratis were Malacca's most powerful community, specializing in trade with western Asia and Egypt: their ships left Cambay in March and sailed directly to Malacca, exporting raw silk, tin, spices, aromatics and precious woods and importing opium, rose water, dyes, tapestries and many kinds of textiles; Indian textile imports were worth about 460,000 cruzados in 1511.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1280-1281",
+    "PDF 1298-1299"
+   ],
+   "quotes": [
+    {
+     "text": "Ships from Gujarat left Cambay in March and sailed directly to Malacca, carrying merchants from Egypt, Arabia, and western Asia.",
+     "page": "PDF 1299"
+    },
+    {
+     "text": "They exported raw silk, tin, spices, aromatics and precious woods, and imported opium",
+     "page": "PDF 1280"
+    },
+    {
+     "text": "rose water, dyes, tapestries, and “thirty kinds” of cotton and wool textiles.",
+     "page": "PDF 1280"
+    }
+   ]
+  },
+  {
+   "key": "ch16_egypt_aden_cambay",
+   "name": "Egypt and western Asia to Gujarat (feeding Malacca)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "bab_el_mandeb",
+    "aden",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "bab_el_mandeb",
+     "mode": "unknown",
+     "note": "via the Red Sea (not described)"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "cambay",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "opium"
+    ],
+    "other": [
+     "goods of western Asia and Egypt"
+    ]
+   },
+   "carriers": [
+    "Gujaratis",
+    "merchants from Egypt and Arabia"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Western leg of the Gujarati network; opium re-exported to Thailand and Bengal.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "The Gujaratis at Malacca specialized in exchanges with western Asia and Egypt, and opium sold at Malacca came from Aden and Cambay. The Red Sea path is not described.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1280",
+    "PDF 1299"
+   ],
+   "quotes": [
+    {
+     "text": "formed the most powerful community, specializing in exchanges with western Asia and Egypt.",
+     "page": "PDF 1280"
+    },
+    {
+     "text": "Opium came from Aden and Cambay.",
+     "page": "PDF 1299"
+    }
+   ]
+  },
+  {
+   "key": "ch16_pulicat_malacca",
+   "name": "Keling ships from Pulicat to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "pulicat",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "pulicat",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "pulicat",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indian cotton fabrics",
+     "rice",
+     "cannons and firearms (e.g. Calicut's gift)"
+    ]
+   },
+   "carriers": [
+    "Keling (Coromandel merchants, mainly Hindu, and Tamil Muslim chulias)",
+    "Malabar merchants"
+   ],
+   "vessels": [],
+   "seasonality": "Three or four vessels sailed from Pulicat to Malacca in October each year.",
+   "duration": "One month",
+   "method": "Annual sailing; Keling syahbandar over all Bay of Bengal ships; Keling held half the seats on the customs valuation board.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Malabar merchants gathered at Pulicat on the Coromandel coast, from which three or four ships sailed to Malacca every October in a month's voyage; the Keling, as numerous as the Gujaratis, brought Indian cotton fabrics and rice, and Indian trade also involved firearms, including a cannon given by the ruler of Calicut. Profits at Pulicat could reach 100–300 percent.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1280-1283",
+    "PDF 1299"
+   ],
+   "quotes": [
+    {
+     "text": "Merchants from the Malabar coast gathered on the Coromandel coast, at Pulicat, whence three or four vessels sailed to Malacca in October each year. The journey lasted one month.",
+     "page": "PDF 1299"
+    },
+    {
+     "text": "They brought Indian cotton fabrics and rice, in particular.",
+     "page": "PDF 1281"
+    }
+   ]
+  },
+  {
+   "key": "ch16_konkan_bengal_malacca",
+   "name": "Konkan traders to Malacca via Bengal",
+   "route_kind": "trade",
+   "waypoints": [
+    "chaul",
+    "dabhol",
+    "goa",
+    "cape_comorin",
+    "bengal_satgaon",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "chaul",
+     "to": "dabhol",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "dabhol",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengal_satgaon",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bengal_satgaon",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Bengal textiles"
+    ]
+   },
+   "carriers": [
+    "traders from Chaul, Dabhol and Goa",
+    "Bengalis"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Two-stage voyage via Bengal; Bengal customs duties 37.5%.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Traders from Chaul, Dabhol and Goa first went to Bengal and then on to Malacca, where there were also many (often poor) Bengalis.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1280",
+    "PDF 1282",
+    "PDF 1299"
+   ],
+   "quotes": [
+    {
+     "text": "Traders from Chaul, Dabhol, and Goa went first to Bengal, and then on to Malacca",
+     "page": "PDF 1299"
+    }
+   ]
+  },
+  {
+   "key": "ch16_china_sea_to_malacca",
+   "name": "China Sea shipping to Malacca (Fujian, Tonkin, Champa, Ryūkyū)",
+   "route_kind": "trade",
+   "waypoints": [
+    "ryukyu",
+    "quanzhou",
+    "vijaya",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "ryukyu",
+     "to": "quanzhou",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "quanzhou",
+     "to": "vijaya",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "vijaya",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese goods",
+     "Vietnamese gold and silver"
+    ]
+   },
+   "carriers": [
+    "Chinese (mainly Fujianese)",
+    "Ryūkyū traders",
+    "Cham and Tonkinese ships"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Ships from the east exempt from customs but obliged to sell 25% of cargo to the state at 20% below market; Chinese syahbandar.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1405,
+   "period_end": 1511,
+   "summary": "The Chinese community at Malacca, mainly from Fujian, had its own syahbandar supervising vessels from China, Tonkin, Champa and the Ryūkyū Islands, a hub for Japan; such ships paid no customs but sold a quarter of their goods to the state below market price. Profits on a China voyage could reach 200%.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1282",
+    "PDF 1298",
+    "PDF 1301"
+   ],
+   "quotes": [
+    {
+     "text": "The Chinese, who came primarily from Fujian, formed another significant community; they too had their syahbandar, who supervised the vessels coming from the ports of China, Kauchi (Tonkin), Champa, and the Ryūkyū Islands, which served as a hub with Japan.",
+     "page": "PDF 1282"
+    }
+   ]
+  },
+  {
+   "key": "ch16_malacca_pasai_martaban_circuit",
+   "name": "Malacca–Pasai–Martaban copper, pepper and rice circuit",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "pasai",
+    "martaban",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pasai",
+     "to": "martaban",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "martaban",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "copper bars",
+     "rice"
+    ]
+   },
+   "carriers": [
+    "Malaccan shippers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Triangular barter circuit generated by Malacca's rice needs.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Malacca's rice trade created secondary circuits: ships from Malacca took copper bars to Pasai to exchange for pepper, which was then bartered at Martaban for rice destined for Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1278",
+    "PDF 1297"
+   ],
+   "quotes": [
+    {
+     "text": "Thus, ships from Malacca brought copper bars in Pasei, and exchanged them for pepper, which was later bartered in Martaban for rice destined for Malacca.",
+     "page": "PDF 1297"
+    }
+   ]
+  },
+  {
+   "key": "ch16_pegu_malacca_rice_junks",
+   "name": "Pegu rice, junks and pilots to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "pegu",
+    "martaban",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "pegu",
+     "to": "martaban",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "martaban",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rice",
+     "junks (sold at Malacca and to Pedir, Pasai, Pahang, Java, Palembang)",
+     "pilots"
+    ]
+   },
+   "carriers": [
+    "people of Pegu (often pilots)"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Supply of food and ships; Pegu customs duties 12%.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Malacca obtained rice from Thailand, Java and Pegu via Martaban; Pegu supplied junks to Pedir, Pasai, Pahang, Java and Palembang, bringing them to Malacca to be sold, and its people often served as pilots.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1278",
+    "PDF 1282-1283",
+    "PDF 1298"
+   ],
+   "quotes": [
+    {
+     "text": "it obtained its rice from Thailand, from Pegu via the port of Martaban",
+     "page": "PDF 1278"
+    },
+    {
+     "text": "These junks were brought to Malacca to be sold.",
+     "page": "PDF 1283"
+    }
+   ]
+  },
+  {
+   "key": "ch16_ayutthaya_malacca",
+   "name": "Ayutthaya's thirty junks a year to Malacca",
+   "route_kind": "trade",
+   "waypoints": [
+    "ayutthaya",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "ayutthaya",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "brazilwood",
+     "lac",
+     "camphor",
+     "pepper",
+     "cloves",
+     "mace",
+     "nutmeg",
+     "opium"
+    ],
+    "other": [
+     "rice",
+     "salt",
+     "vegetables",
+     "fish",
+     "alcohol",
+     "cheap textiles",
+     "ceramics",
+     "metals",
+     "return: slaves, muslins, Kling cloths, camlets, Cambay brocades, white cowries, quicksilver"
+    ]
+   },
+   "carriers": [
+    "Thai shippers"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bulk exchange of Thai foodstuffs and goods for re-exported products of all countries at the Malacca entrepôt.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Pires reports that Ayutthaya sent thirty junks a year to Malacca with rice, salt, fish, lac, brazilwood, textiles, ceramics and metals, bringing back slaves, Indian cloths, Cambay brocades, cowries, camphor, pepper, quicksilver, opium, cloves, mace and nutmeg; trade was briefly halted after a conflict mentioned in 1431.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1287",
+    "PDF 1302"
+   ],
+   "quotes": [
+    {
+     "text": "Ayuthiā sent thirty junks a year to Malacca carrying rice, salt, vegetables, fish, alcohol, lac, brazilwood, cheap textiles, ceramics, and various metals.",
+     "page": "PDF 1287"
+    },
+    {
+     "text": "slaves, which they take in quantities, wide and narrow muslins, and Kling cloths in the fashion of Siam, camlets, brocades from Cambay, white cowries, camphor, pepper, quicksilver, opium, cloves, mace and nutmeg",
+     "page": "PDF 1287"
+    }
+   ]
+  },
+  {
+   "key": "ch16_ayutthaya_china",
+   "name": "Ayutthaya's missions and junks to Ming China",
+   "route_kind": "tribute",
+   "waypoints": [
+    "ayutthaya",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "ayutthaya",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Thai ceramics",
+     "tribute goods"
+    ]
+   },
+   "carriers": [
+    "Thai envoys",
+    "Chinese and Sino-Siamese intermediaries"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tribute and commercial embassies, exceeding the Ming limit of three ships every three years.",
+   "period_label": "1369–early 16th c.",
+   "period_start": 1369,
+   "period_end": 1520,
+   "summary": "China was Ayutthaya's most important trade partner: it sent as many as sixty missions between 1369 and 1429, more than any other Southeast Asian state, commercial embassies in 1433, 1434 and 1438, and still six or seven junks a year in the early sixteenth century, while Zheng He's ships visited the kingdom.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1286-1287",
+    "PDF 1302"
+   ],
+   "quotes": [
+    {
+     "text": "The Thai kingdom dispatched as many as sixty missions to China between 1369 and 1429",
+     "page": "PDF 1287"
+    },
+    {
+     "text": "At the beginning of the sixteenth century, the Thai still sent six or seven junks a year to China.",
+     "page": "PDF 1287"
+    }
+   ]
+  },
+  {
+   "key": "ch16_shanshui_yunnan",
+   "name": "Overland route from Shanshui (Lopburi?) to Yunnan",
+   "route_kind": "trade",
+   "waypoints": [
+    "lopburi",
+    "yunnan_dali"
+   ],
+   "legs": [
+    {
+     "from": "lopburi",
+     "to": "yunnan_dali",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver (from Yunnan, probably)"
+    ]
+   },
+   "carriers": [
+    "foreign families (500–600) at Shanshui"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland caravan route from a Thai market town.",
+   "period_label": "Early 15th c. (Ma Huan)",
+   "period_start": 1400,
+   "period_end": 1450,
+   "summary": "Ma Huan mentions 500–600 foreign families at the market town of Shanshui (perhaps Lopburi), from which a route ran to Yunnan; silver used in the inland Thai states probably came from Yunnan.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1287",
+    "PDF 1302"
+   ],
+   "quotes": [
+    {
+     "text": "Ma Huan mentions the presence of 500 or 600 foreign families at “Shanshui” (Lopburi?); from this market town, a route ran to Yunnan.",
+     "page": "PDF 1287"
+    }
+   ]
+  },
+  {
+   "key": "ch16_thailand_india",
+   "name": "Thailand's trade with Bengal, Coromandel and Gujarat",
+   "route_kind": "trade",
+   "waypoints": [
+    "ayutthaya",
+    "kottapatnam"
+   ],
+   "legs": [
+    {
+     "from": "ayutthaya",
+     "to": "kottapatnam",
+     "mode": "unknown",
+     "note": "path not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "opium"
+    ],
+    "other": [
+     "Thai ceramics"
+    ]
+   },
+   "carriers": [
+    "Gujaratis (yearly)",
+    "Bengal and Coromandel merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Yearly visits of Gujarati ships to Thai ports.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Thailand also traded with Bengal, Coromandel and Gujarat, Gujaratis visiting its ports every year; fifteenth-century imported ceramics at Kottapatnam in Andhra Pradesh came mainly from Thailand, and opium was re-exported to Thailand. The route is not described.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1287-1288",
+    "PDF 1299"
+   ],
+   "quotes": [
+    {
+     "text": "Thailand also traded with India, especially Bengal, Coromandel, and Gujarat: “the Gujaratis come to its port[s] every year”",
+     "page": "PDF 1287"
+    },
+    {
+     "text": "Imported ceramics found at the Kottapatnam site, in Andhra Pradesh, came primarily from Thailand during the fifteenth century",
+     "page": "PDF 1287"
+    }
+   ]
+  },
+  {
+   "key": "ch16_cambodia_china",
+   "name": "Cambodian missions to Ming China",
+   "route_kind": "tribute",
+   "waypoints": [
+    "phnom_penh",
+    "mekong_delta",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "phnom_penh",
+     "to": "mekong_delta",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "mekong_delta",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Cambodian envoys"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tribute missions.",
+   "period_label": "1370–1499",
+   "period_start": 1370,
+   "period_end": 1499,
+   "summary": "Cambodia, with its capital moved to Phnom Penh, better placed for maritime trade, recorded thirty-five contacts with the Ming court between 1370 and 1499, more missions between the 1370s and 1419 than in the whole Angkor period.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1288"
+   ],
+   "quotes": [
+    {
+     "text": "There are “thirty-five records of contact between the Ming court and Cambodia between 1370 and 1499”",
+     "page": "PDF 1288"
+    }
+   ]
+  },
+  {
+   "key": "ch16_dai_viet_gold_canton",
+   "name": "Dai Viet gold tribute and private gold trade to Canton",
+   "route_kind": "tribute",
+   "waypoints": [
+    "red_river_delta",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "red_river_delta",
+     "to": "guangzhou",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Le dynasty envoys",
+    "private traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Yearly gold tribute (insisted on by China in 1433) and private trade.",
+   "period_label": "1428–15th c.",
+   "period_start": 1428,
+   "period_end": 1500,
+   "summary": "After the Ming withdrawal the Le dynasty paid gold tributes to China, and gold also reached Canton through private trade.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1288",
+    "PDF 1302"
+   ],
+   "quotes": [
+    {
+     "text": "Dai Viet, however, paid gold tributes to China (gold also reached Canton via private trade).",
+     "page": "PDF 1288"
+    }
+   ]
+  },
+  {
+   "key": "ch16_dai_viet_malacca",
+   "name": "Vietnamese silk, ceramics, gold and silver to Malacca (and Japan)",
+   "route_kind": "trade",
+   "waypoints": [
+    "red_river_delta",
+    "vijaya",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "red_river_delta",
+     "to": "vijaya",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "vijaya",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "raw silk",
+     "taffeta",
+     "blue-and-white imitation and red ceramics",
+     "gold",
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Tonkinese ships"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export trade after the Chinese withdrawal of 1433.",
+   "period_label": "c.1400–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Taking advantage of China's withdrawal after 1433, Dai Viet exported blue-and-white imitations and red ceramics across Southeast Asia and as far as Japan, Persia and Turkey (Turiang wreck c.1400, Pandanan c.1450), raw silk and taffeta to Malacca and Japan, and gold and silver that remained significant in Malacca. The coastal path is representative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1289",
+    "PDF 1302"
+   ],
+   "quotes": [
+    {
+     "text": "The Dai Viet also exported raw silk and taffeta to Malacca and to Japan.",
+     "page": "PDF 1289"
+    },
+    {
+     "text": "red ceramics that were sold throughout Southeast Asia, China, and as far as Turkey, Persia and Japan",
+     "page": "PDF 1289"
+    },
+    {
+     "text": "At the beginning of the sixteenth century, Pires still notes the continued significance in Malacca of silver and gold imported from Vietnam.",
+     "page": "PDF 1302"
+    }
+   ]
+  },
+  {
+   "key": "ch16_conti_java_champa",
+   "name": "Niccolò dei Conti's voyage from Java to Champa",
+   "route_kind": "voyage",
+   "waypoints": [
+    "tuban",
+    "vijaya"
+   ],
+   "legs": [
+    {
+     "from": "tuban",
+     "to": "vijaya",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aloeswood",
+     "camphor"
+    ],
+    "other": [
+     "gold (imported from distant countries)"
+    ]
+   },
+   "carriers": [
+    "Niccolò dei Conti"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Traveller's voyage; Champa used pale gold or silver in transactions.",
+   "period_label": "1435",
+   "period_start": 1435,
+   "period_end": 1435,
+   "summary": "The Venetian Niccolò dei Conti went from Java to Champa in 1435 and reported that Champa exported aloeswood, camphor and gold, the latter from distant lands; Cham Muslims also helped spread Islam in Java (Gresik, Surabaya). The Javanese departure port is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1288",
+    "PDF 1302"
+   ],
+   "quotes": [
+    {
+     "text": "the Venetian Niccolò dei Conti, who visited Champa in 1435 from Java, reports that the country exported aloeswood, camphor, and gold",
+     "page": "PDF 1288"
+    }
+   ]
+  },
+  {
+   "key": "ch16_burma_ava_yunnan",
+   "name": "Burmese route through Ava to Yunnan",
+   "route_kind": "trade",
+   "waypoints": [
+    "pegu",
+    "ava",
+    "yunnan_dali"
+   ],
+   "legs": [
+    {
+     "from": "pegu",
+     "to": "ava",
+     "mode": "river",
+     "note": "up the Irrawaddy (inferred)"
+    },
+    {
+     "from": "ava",
+     "to": "yunnan_dali",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Muslim merchants",
+    "Chettis"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inland trade route contested by Ava, Pegu and the Shan states.",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Trade routes ran through the Ava kingdom, visited by Muslim merchants and Chettis, and on toward Yunnan; Ava tried to extend its routes at the expense of Pegu and the Shan states, and was drawn into Sino-Shan fighting (1436–1449). The southern start at Pegu is inferred.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1290"
+   ],
+   "quotes": [
+    {
+     "text": "Within Burma, trade routes ran through the Ava kingdom, which was visited by some Muslim merchants and by Chettis, and continued on toward Yunnan",
+     "page": "PDF 1290"
+    }
+   ]
+  },
+  {
+   "key": "ch16_gold_malacca_india",
+   "name": "Sumatran gold through Malacca to India for textiles",
+   "route_kind": "trade",
+   "waypoints": [
+    "minangkabau",
+    "melaka",
+    "pulicat"
+   ],
+   "legs": [
+    {
+     "from": "minangkabau",
+     "to": "melaka",
+     "mode": "land",
+     "note": "down from the highlands (route not described)"
+    },
+    {
+     "from": "melaka",
+     "to": "pulicat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "Indian textiles (return)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Gold as merchandise and currency, exported in exchange for Indian textiles.",
+   "period_label": "15th–early 16th c.",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Malacca was the main gold center of eastern Asia, drawing gold mostly from Minangkabau as well as Pahang, Coromandel, Cochinchina and Brunei; the gold was chiefly exported in exchange for Indian textiles, a practice perhaps as old as the first contacts with India. Pasai's gold also came mainly from Minangkabau. The Indian destination port is representative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1291",
+    "PDF 1294",
+    "PDF 1304"
+   ],
+   "quotes": [
+    {
+     "text": "It is not surprising to find that Malacca was the main gold center for eastern Asia.",
+     "page": "PDF 1291"
+    },
+    {
+     "text": "This metal was primarily exported in exchange for Indian textiles, a practice that probably goes back to the times of earliest contact with India.",
+     "page": "PDF 1291"
+    },
+    {
+     "text": "Gold came mostly from Sumatra (Minangkabau), Pahang, on the Thai–Malay peninsula, the Coromandel coast, “Cochinchina,” and Brunei.",
+     "page": "PDF 1304"
+    }
+   ]
+  }
+ ]
+}

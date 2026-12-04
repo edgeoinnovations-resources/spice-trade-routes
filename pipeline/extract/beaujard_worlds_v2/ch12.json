@@ -1,0 +1,5217 @@
+{
+ "book_id": "beaujard_worlds_v2",
+ "chapter": {
+  "number": 12,
+  "label": "Chapter 12",
+  "title": "East Africa: The Rise of the Swahili Culture and the Expansion of Islam",
+  "pdf_pages": [
+   861,
+   950
+  ],
+  "printed_pages": "",
+  "summary": "Beaujard treats the Swahili coast of the eleventh to fourteenth centuries as a semi-periphery of the world-system, exporting raw goods (ivory, Sofala gold, iron, slaves, ambergris, rock crystal, 'yellow sandalwood' from Madagascar, and myrrh, storax and putchuk from Berbera) in exchange for textiles (Egyptian, then Indian), glass beads (Coromandel, Gujarat, Southeast Asia), Chinese and Vietnamese ceramics and Persian Gulf and Yemeni wares. He traces the interior gold, ivory and copper networks of K2, Mapungubwe and Great Zimbabwe, linked to the coast via Chibuene, Manyikeni and Sofala, and Kilwa's control of the Sofala gold trade, which peaked under Hasan bin Sulayman (c. 1320-1333) before the late fourteenth-century recession. Maritime links run to the Persian Gulf (Shirazi, Qarmatian and Ibadi migrations, Qays, Sharma), to Yemen (Aden, al-Shihr; Mahdali and sharifian lineages) and the Red Sea (Egypt, Quseir), and to India (Gujarat, Somnath, Calicut, Coromandel, the Maldives route), with African slaves reaching Sind, Gujarat, Delhi and beyond. The Comoros and Madagascar were drawn in through the 'Swahili corridor', with Idrisi describing Omani ships trading to the Zanj coast and the Comoros and Comorians carrying Sofala iron to India. Spices proper appear only in passing (yellow sandalwood, myrrh, storax, putchuk, ambergris, a footnote on pepper and cardamom foragers in South India, ginger and pepper in Martaban jars at Champa, cinnamon at Colombo, camphor from 'Sarira').",
+  "period_label": "Eleventh–fourteenth century CE (with tenth-century background and some fifteenth-century notes)",
+  "period_start": 900,
+  "period_end": 1400
+ },
+ "places": [
+  {
+   "key": "zanj_coast",
+   "name": "Zanj coast (Swahili coast)",
+   "historical_names": [
+    "Zeng country",
+    "Zanj",
+    "Sawahil"
+   ],
+   "modern_location": "Coast of Kenya and Tanzania",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 39.6,
+   "coord_confidence": "region",
+   "role": "Semi-periphery of the world-system whose stone city-states exported ivory, gold, slaves, ambergris and other raw goods in exchange for textiles, beads and ceramics.",
+   "spices": [
+    "ambergris"
+   ],
+   "pages": [
+    "PDF 863-865",
+    "PDF 868"
+   ],
+   "quote": {
+    "text": "The Zeng country has a very large population, but does not have significant means of defense",
+    "page": "PDF 868"
+   }
+  },
+  {
+   "key": "qays",
+   "name": "Qays (Kish)",
+   "historical_names": [
+    "Qays peninsula",
+    "Kish"
+   ],
+   "modern_location": "Kish Island, Iran",
+   "type": "island",
+   "lat": 26.53,
+   "lon": 53.98,
+   "coord_confidence": "exact",
+   "role": "Persian Gulf island whose ruler raided the Zanj coast for slaves; with Aden the main destination of East African exports, and a transit port for Indian and Chinese ceramics; Indian merchants lived there in 1170.",
+   "spices": [],
+   "pages": [
+    "PDF 868",
+    "PDF 869",
+    "PDF 897",
+    "PDF 942"
+   ],
+   "quote": {
+    "text": "Products from East Africa were exported mostly to Aden and Qays.",
+    "page": "PDF 897"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Main Yemeni destination of East African exports and a relay for East Asian silks and ceramics bound for Africa; Zanj slaves present there; Kilwa imported Yemeni wares from Aden; a dispute with Qays in 1130 may have concerned the slave trade.",
+   "spices": [],
+   "pages": [
+    "PDF 868",
+    "PDF 883",
+    "PDF 897",
+    "PDF 907",
+    "PDF 911-912"
+   ],
+   "quote": {
+    "text": "Via Aden, the Persian Gulf or directly from India, various products from eastern Asia, such as silk and ceramics, arrived on the African coast.",
+    "page": "PDF 897"
+   }
+  },
+  {
+   "key": "baghdad",
+   "name": "Baghdad",
+   "historical_names": [],
+   "modern_location": "Baghdad, Iraq",
+   "type": "inland_city",
+   "lat": 33.31,
+   "lon": 44.36,
+   "coord_confidence": "exact",
+   "role": "Destination of black (East African) slaves in the twelfth century.",
+   "spices": [],
+   "pages": [
+    "PDF 868"
+   ],
+   "quote": {
+    "text": "writes of black slaves at Baghdad",
+    "page": "PDF 868"
+   }
+  },
+  {
+   "key": "oman",
+   "name": "Oman",
+   "historical_names": [],
+   "modern_location": "Oman",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 57.0,
+   "coord_confidence": "region",
+   "role": "Omani merchants sailed to the Zanj coast and the Comoros (Idrisi) and kidnapped children for slaves; Ibadi Oman sent support and missionaries to the Ibadis of Kilwa (documents of 1116 and c. 1200).",
+   "spices": [],
+   "pages": [
+    "PDF 869",
+    "PDF 888",
+    "PDF 892",
+    "PDF 901",
+    "PDF 918"
+   ],
+   "quote": {
+    "text": "The Zanj have no ships in which they can travel, but boats land in their country from Oman as do others that are going to Zabaj",
+    "page": "PDF 901"
+   }
+  },
+  {
+   "key": "arabia_dashi",
+   "name": "Arab lands (Dashi countries)",
+   "historical_names": [
+    "Dashi"
+   ],
+   "modern_location": "Arabian Peninsula and Arab Middle East",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 50.0,
+   "coord_confidence": "region",
+   "role": "Chinese sources' 'Dashi countries', destination of East African slaves; the 'ports of the Dashi coast' sent ships yearly to Zanzibar.",
+   "spices": [],
+   "pages": [
+    "PDF 869",
+    "PDF 879"
+   ],
+   "quote": {
+    "text": "Each year, Huchala and the ports of the Dashi coast [Arabia] send ships with white cotton, porcelain, copper, [and] red cotton.",
+    "page": "PDF 879"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Socotra",
+   "historical_names": [],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "region",
+   "role": "Its people, with those of Qays, were 'great slave traders' according to Idrisi.",
+   "spices": [],
+   "pages": [
+    "PDF 869"
+   ],
+   "quote": {
+    "text": "The people of Qays and Socotra are great slave traders",
+    "page": "PDF 869"
+   }
+  },
+  {
+   "key": "sind",
+   "name": "Sind",
+   "historical_names": [],
+   "modern_location": "Sindh, Pakistan",
+   "type": "region",
+   "lat": 25.0,
+   "lon": 68.5,
+   "coord_confidence": "region",
+   "role": "Destination of East African slaves in the eleventh century (al-Biruni).",
+   "spices": [],
+   "pages": [
+    "PDF 868"
+   ],
+   "quote": {
+    "text": "Al-Bīrūnī mentions the export of slaves from East Africa toward Sind and other regions in India during the eleventh century.",
+    "page": "PDF 868"
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Berbera coast (Bipalo)",
+   "historical_names": [
+    "Bipalo",
+    "Barābara"
+   ],
+   "modern_location": "Northern Somalia",
+   "type": "region",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "region",
+   "role": "Zhao Rugua lists its exports: ambergris, rhinoceros horns, turtle shells, putchuk, storax gum and myrrh; only its northern coast had converted to Islam in Idrisi's time.",
+   "spices": [
+    "myrrh",
+    "storax",
+    "putchuk (costus)",
+    "ambergris"
+   ],
+   "pages": [
+    "PDF 877",
+    "PDF 894"
+   ],
+   "quote": {
+    "text": "For the coast of Berbera (called Bipalo), Zhao Rugua mentions ambergris, rhinoceros horns, turtle shells, putchuk [?] (a product from India; see above), storax gum, and myrrh",
+    "page": "PDF 877"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen / Djibouti",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.4,
+   "coord_confidence": "region",
+   "role": "Chokepoint of the Red Sea (added for geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Centre of ivory crafting from the tenth century; its market sold East African rock crystal vessels (Nasir-i Khusraw, 1046/1050).",
+   "spices": [],
+   "pages": [
+    "PDF 869",
+    "PDF 877"
+   ],
+   "quote": {
+    "text": "Nasr-i Khusrau who saw crystal vessels in the Cairo market in 1046 and 1050 remarked that the material came from East Africa",
+    "page": "PDF 877"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Mediterranean outlet of Egypt (added as geographic relay for ivory reaching the Mediterranean; not named in this chapter).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "constantinople",
+   "name": "Constantinople (Byzantium)",
+   "historical_names": [
+    "Byzantium"
+   ],
+   "modern_location": "Istanbul, Turkey",
+   "type": "port",
+   "lat": 41.01,
+   "lon": 28.98,
+   "coord_confidence": "exact",
+   "role": "Byzantium saw an 'explosion' of ivory crafting in the mid-thirteenth century, fed by East African ivory via the Red Sea.",
+   "spices": [],
+   "pages": [
+    "PDF 869"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sicily",
+   "name": "Sicily",
+   "historical_names": [],
+   "modern_location": "Sicily, Italy",
+   "type": "region",
+   "lat": 37.6,
+   "lon": 14.0,
+   "coord_confidence": "region",
+   "role": "One of the Mediterranean centres of ivory crafting supplied via the Red Sea; a Sicilian coin of c. 1000 was found at Manda.",
+   "spices": [],
+   "pages": [
+    "PDF 869",
+    "PDF 890"
+   ],
+   "quote": {
+    "text": "A silver coin found at Manda had been struck in Sicily around the year 1000",
+    "page": "PDF 890"
+   }
+  },
+  {
+   "key": "andalusia",
+   "name": "Andalusia",
+   "historical_names": [
+    "al-Andalus"
+   ],
+   "modern_location": "Southern Spain",
+   "type": "region",
+   "lat": 37.5,
+   "lon": -4.5,
+   "coord_confidence": "region",
+   "role": "Mediterranean centre of ivory crafting in the tenth-eleventh centuries.",
+   "spices": [],
+   "pages": [
+    "PDF 869"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sofala_coast",
+   "name": "Sofala coast",
+   "historical_names": [
+    "Sufala of the Zanj",
+    "Sofāla"
+   ],
+   "modern_location": "Central Mozambique coast",
+   "type": "region",
+   "lat": -20.0,
+   "lon": 34.9,
+   "coord_confidence": "region",
+   "role": "Outlet for Zimbabwe gold and copper and reputed source of high-quality iron bought by Comorians, Malagasy and Indians; controlled by Kilwa from the twelfth century; southern limit of navigation for al-Biruni.",
+   "spices": [],
+   "pages": [
+    "PDF 870",
+    "PDF 882",
+    "PDF 898",
+    "PDF 900",
+    "PDF 919-920"
+   ],
+   "quote": {
+    "text": "The copper and gold of the Kilwa coins came from Zambia and Zimbabwe, via the Sofala coast.",
+    "page": "PDF 882"
+   }
+  },
+  {
+   "key": "sena",
+   "name": "Ṣiyūna / Ṣayūna (Sena?)",
+   "historical_names": [
+    "Ṣiyūna",
+    "Ṣayūna",
+    "Sena",
+    "Ṣiyūna / Ṣayūna (Sena?)"
+   ],
+   "modern_location": "Lower Zambezi, Mozambique (perhaps Sena)",
+   "type": "port",
+   "lat": -17.45,
+   "lon": 35.03,
+   "coord_confidence": "approx",
+   "role": "Estuary town at the mouth of the Zambezi where Idrisi places communities from India alongside the Zanj; ships sailed up the river to it.",
+   "spices": [],
+   "pages": [
+    "PDF 897-898",
+    "PDF 941"
+   ],
+   "quote": {
+    "text": "Its population is made up of communities from India, of black Zeng, and others.",
+    "page": "PDF 897"
+   }
+  },
+  {
+   "key": "comoros",
+   "name": "Comoros (islands of Jāvaga / Zabaj)",
+   "historical_names": [
+    "Jâvaga",
+    "Jāvaga",
+    "Zabaj",
+    "Zabag"
+   ],
+   "modern_location": "Comoros archipelago",
+   "type": "region",
+   "lat": -11.7,
+   "lon": 43.3,
+   "coord_confidence": "region",
+   "role": "Islands visited by Omani ships after the Zanj coast; Comorians sailed to the Zanj coast and the Sofala coast and exported iron to India; part of the Shirazi expansion and the 'Swahili corridor' to Madagascar.",
+   "spices": [],
+   "pages": [
+    "PDF 916-922"
+   ],
+   "quote": {
+    "text": "The populations of these islands of Jâvaga sail to the Zeng country with canoes and smaller ships, bringing with them their own products",
+    "page": "PDF 918"
+   }
+  },
+  {
+   "key": "dembeni",
+   "name": "Dembeni (Mayotte)",
+   "historical_names": [
+    "Maore"
+   ],
+   "modern_location": "Mayotte",
+   "type": "port",
+   "lat": -12.84,
+   "lon": 45.18,
+   "coord_confidence": "approx",
+   "role": "Town of nearly 15 hectares in the twelfth century with iron furnaces of Malagasy type (tenth-eleventh century) whose iron was perhaps exported to India.",
+   "spices": [],
+   "pages": [
+    "PDF 916",
+    "PDF 919"
+   ],
+   "quote": {
+    "text": "Part of the iron produced must have been exported, perhaps to India, based on what we learn from Idrīsī about the Comoros.",
+    "page": "PDF 919"
+   }
+  },
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 76.0,
+   "coord_confidence": "region",
+   "role": "Destination of Sofala/Comoros iron (according to Idrisi), of African slaves, and source of textiles, beads and iron/steel goods.",
+   "spices": [],
+   "pages": [
+    "PDF 870",
+    "PDF 919-920"
+   ],
+   "quote": {
+    "text": "this metallurgy implied a triangular Africa-Madagascar-India circuit, and utilized a Bantu labor force.",
+    "page": "PDF 920"
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat (Huchala)",
+   "historical_names": [
+    "Huchala"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 22.3,
+   "lon": 71.0,
+   "coord_confidence": "region",
+   "role": "Sent ships yearly to Zanzibar with cottons, porcelain and copper (Zhao Rugua); possible source of Mapungubwe beads; Gujarati ships visited East Africa in the fourteenth century; many Habashi there, and its ruler remitted slaves to Delhi.",
+   "spices": [],
+   "pages": [
+    "PDF 872",
+    "PDF 879",
+    "PDF 898",
+    "PDF 912",
+    "PDF 914"
+   ],
+   "quote": {
+    "text": "Ships from Gujarat, Calicut, and the Maldives also visited the East African coast.",
+    "page": "PDF 912"
+   }
+  },
+  {
+   "key": "somnath",
+   "name": "Somnath (Sōmanāt)",
+   "historical_names": [
+    "Sōmanāt"
+   ],
+   "modern_location": "Somnath, Gujarat, India",
+   "type": "port",
+   "lat": 20.89,
+   "lon": 70.4,
+   "coord_confidence": "exact",
+   "role": "Port of transit between Africa and the Orient around 1030 (al-Biruni).",
+   "spices": [],
+   "pages": [
+    "PDF 897"
+   ],
+   "quote": {
+    "text": "Around 1030, al-Bīrūnī sheds light on the significance of Sōmanāt (Gujarat) as a port of transit between Africa and the Orient",
+    "page": "PDF 897"
+   }
+  },
+  {
+   "key": "k2_bambandyanalo",
+   "name": "K2 (Bambandyanalo)",
+   "historical_names": [
+    "Bambandyanalo"
+   ],
+   "modern_location": "Limpopo valley, South Africa",
+   "type": "inland_city",
+   "lat": -22.2,
+   "lon": 29.37,
+   "coord_confidence": "approx",
+   "role": "Centre of a large chiefdom (1010-1220) that controlled the interior part of the coastal trade in ivory and imported Indo-Pacific glass beads, reworked into 'garden roller' beads distributed to Botswana and Zambia.",
+   "spices": [],
+   "pages": [
+    "PDF 870-871"
+   ],
+   "quote": {
+    "text": "the Leopard’s Kopje capital controlled the interior portion of the coastal trade",
+    "page": "PDF 871"
+   }
+  },
+  {
+   "key": "mapungubwe",
+   "name": "Mapungubwe",
+   "historical_names": [],
+   "modern_location": "Limpopo valley, South Africa",
+   "type": "inland_city",
+   "lat": -22.19,
+   "lon": 29.39,
+   "coord_confidence": "exact",
+   "role": "Capital of a tributary kingdom (1220-1280/1290) with royal gold burials and new plant-ash glass beads perhaps from Gujarat; spindles show a spinning and weaving industry introduced from the coast.",
+   "spices": [],
+   "pages": [
+    "PDF 870",
+    "PDF 872-874"
+   ],
+   "quote": {
+    "text": "the presence of spindles at Mapungubwe reveals the introduction of a cotton spinning and weaving industry, from the coast.",
+    "page": "PDF 874"
+   }
+  },
+  {
+   "key": "mapela",
+   "name": "Mapela",
+   "historical_names": [],
+   "modern_location": "Southwestern Zimbabwe (Shashe area)",
+   "type": "inland_city",
+   "lat": -21.6,
+   "lon": 28.9,
+   "coord_confidence": "approx",
+   "role": "Thirteenth-century site, rich in glass beads, probably intermediary between Mapungubwe and the Woolandale gold region.",
+   "spices": [],
+   "pages": [
+    "PDF 873"
+   ],
+   "quote": {
+    "text": "The development of Mapela (thirteenth century), which probably acted as intermediary between Mapungubwe and Woolandale, appears to be significant.",
+    "page": "PDF 873"
+   }
+  },
+  {
+   "key": "woolandale",
+   "name": "Woolandale region",
+   "historical_names": [],
+   "modern_location": "Southwestern Zimbabwe",
+   "type": "production_region",
+   "lat": -20.5,
+   "lon": 28.5,
+   "coord_confidence": "region",
+   "role": "Probable source of most of the gold reaching Mapungubwe.",
+   "spices": [],
+   "pages": [
+    "PDF 873"
+   ],
+   "quote": {
+    "text": "Most gold, however, probably came from the Woolandale region, in the northwest.",
+    "page": "PDF 873"
+   }
+  },
+  {
+   "key": "botswana_toutswe",
+   "name": "Eastern Botswana (Toutswe sites, Bobonong Road)",
+   "historical_names": [],
+   "modern_location": "Eastern Botswana",
+   "type": "region",
+   "lat": -22.0,
+   "lon": 27.5,
+   "coord_confidence": "region",
+   "role": "Interior zone reached by K2 'garden roller' beads and Mapungubwe trade networks.",
+   "spices": [],
+   "pages": [
+    "PDF 871",
+    "PDF 873"
+   ],
+   "quote": {
+    "text": "The trade networks of this kingdom extended as far as Botswana",
+    "page": "PDF 873"
+   }
+  },
+  {
+   "key": "south_india",
+   "name": "South India (Chola country / Coromandel)",
+   "historical_names": [
+    "Coromandel coast"
+   ],
+   "modern_location": "Tamil Nadu, India",
+   "type": "region",
+   "lat": 11.5,
+   "lon": 79.8,
+   "coord_confidence": "region",
+   "role": "Source of Indo-Pacific glass beads exported to East Africa; Chola Indians may have been active on the bead networks; South Indians spread Maldive cowries and Chinese ceramics to Africa.",
+   "spices": [],
+   "pages": [
+    "PDF 871",
+    "PDF 880",
+    "PDF 900"
+   ],
+   "quote": {
+    "text": "Beads of the “Indo-Pacific” type came from the Coromandel coast, and perhaps (prior to the thirteenth century) from Southeast Asia.",
+    "page": "PDF 880"
+   }
+  },
+  {
+   "key": "insulindia",
+   "name": "Southeast Asia / Indonesia",
+   "historical_names": [],
+   "modern_location": "Indonesian archipelago",
+   "type": "region",
+   "lat": -2.0,
+   "lon": 105.0,
+   "coord_confidence": "region",
+   "role": "Possible source of Indo-Pacific beads before the thirteenth century; Indonesians may have been active in bead networks to southern Africa.",
+   "spices": [],
+   "pages": [
+    "PDF 871-872",
+    "PDF 880"
+   ],
+   "quote": {
+    "text": "Indians of the Chola Empire and perhaps Indonesians may have been active on these networks.",
+    "page": "PDF 871"
+   }
+  },
+  {
+   "key": "east_madagascar_coast",
+   "name": "East Malagasy coast",
+   "historical_names": [],
+   "modern_location": "Eastern Madagascar",
+   "type": "region",
+   "lat": -18.0,
+   "lon": 49.3,
+   "coord_confidence": "region",
+   "role": "Possible landfall on a hypothetical Indonesian route to Mozambique.",
+   "spices": [],
+   "pages": [
+    "PDF 872"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_sainte_marie",
+   "name": "Southern end of Madagascar",
+   "historical_names": [],
+   "modern_location": "Cape Sainte-Marie, Madagascar",
+   "type": "cape",
+   "lat": -25.6,
+   "lon": 45.15,
+   "coord_confidence": "approx",
+   "role": "Rounding point on the hypothetical Indonesian route to Mozambique via southern Madagascar.",
+   "spices": [],
+   "pages": [
+    "PDF 872-873"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_delgado",
+   "name": "Cape Delgado",
+   "historical_names": [],
+   "modern_location": "Northern tip of Mozambique",
+   "type": "cape",
+   "lat": -10.68,
+   "lon": 40.64,
+   "coord_confidence": "exact",
+   "role": "Suggested landfall of Indonesian voyages via the southern Equatorial Current (hypothetical).",
+   "spices": [],
+   "pages": [
+    "PDF 872"
+   ],
+   "quote": {
+    "text": "While some researchers have suggested Indonesian voyages to the region of Cape Delgado (the northernmost point of Mozambique) by way of the southern Equatorial Current",
+    "page": "PDF 872"
+   }
+  },
+  {
+   "key": "zambian_copperbelt",
+   "name": "Zambian Copper Belt",
+   "historical_names": [],
+   "modern_location": "Copperbelt, Zambia / Katanga",
+   "type": "production_region",
+   "lat": -12.8,
+   "lon": 28.2,
+   "coord_confidence": "region",
+   "role": "Source of HIH copper croisettes, perhaps the first widely recognized currency, traded from the ninth-twelfth centuries and later from Congo to Mozambique.",
+   "spices": [],
+   "pages": [
+    "PDF 874-875"
+   ],
+   "quote": {
+    "text": "Trade in HIH copper croisettes, symbols of prestige, extended between the twelfth and fourteenth centuries, from the Zambian “copper belt” to the north (Upemba basin), the east, and south, under no obvious influence from the ocean trade.",
+    "page": "PDF 874-875"
+   }
+  },
+  {
+   "key": "upemba",
+   "name": "Upemba basin",
+   "historical_names": [],
+   "modern_location": "Katanga, DR Congo",
+   "type": "region",
+   "lat": -8.6,
+   "lon": 26.4,
+   "coord_confidence": "region",
+   "role": "Northern destination of copper croisettes; tombs of the tenth-thirteenth centuries contain cowries.",
+   "spices": [],
+   "pages": [
+    "PDF 874-875",
+    "PDF 880"
+   ],
+   "quote": {
+    "text": "In the Upemba basin, west of Lake Moero, cowries have been recovered in tombs dated to the tenth through thirteenth centuries.",
+    "page": "PDF 880"
+   }
+  },
+  {
+   "key": "great_zimbabwe",
+   "name": "Great Zimbabwe",
+   "historical_names": [
+    "Zimbabwe ('house of stone')"
+   ],
+   "modern_location": "Masvingo, Zimbabwe",
+   "type": "inland_city",
+   "lat": -20.27,
+   "lon": 30.93,
+   "coord_confidence": "exact",
+   "role": "State that rose after Mapungubwe, better placed for gold production and Indian Ocean trade; peak c. 1250-1350, with Indian glass beads, Syrian glass, Gulf ceramics, Chinese celadon and a Kilwa coin.",
+   "spices": [],
+   "pages": [
+    "PDF 875-877",
+    "PDF 908"
+   ],
+   "quote": {
+    "text": "Better situated for gold production and for interconnections with Indian Ocean trade routes, the state of Great Zimbabwe then rose to preeminence.",
+    "page": "PDF 875"
+   }
+  },
+  {
+   "key": "manyikeni",
+   "name": "Manyikeni",
+   "historical_names": [],
+   "modern_location": "Inhambane province, Mozambique",
+   "type": "inland_city",
+   "lat": -21.9,
+   "lon": 34.75,
+   "coord_confidence": "approx",
+   "role": "Possible 'trading post' between Chibuene and Great Zimbabwe, with celadon, Chinese blue-and-white, Indo-Pacific beads and shells.",
+   "spices": [],
+   "pages": [
+    "PDF 876"
+   ],
+   "quote": {
+    "text": "Between Chibuene and the region of Great Zimbabwe, a site has been found at Manyikeni that may have served as a “trading post”",
+    "page": "PDF 876"
+   }
+  },
+  {
+   "key": "chibuene",
+   "name": "Chibuene",
+   "historical_names": [],
+   "modern_location": "Vilankulo, Mozambique",
+   "type": "port",
+   "lat": -22.03,
+   "lon": 35.33,
+   "coord_confidence": "approx",
+   "role": "Coastal end of the route to Great Zimbabwe via Manyikeni; abandoned or depopulated by c. 1000 according to Fleisher et al.",
+   "spices": [],
+   "pages": [
+    "PDF 876",
+    "PDF 881"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa (Kilwa Kisiwani)",
+   "historical_names": [
+    "Couloua",
+    "Cula?"
+   ],
+   "modern_location": "Kilwa Kisiwani, Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "Controlled the Sofala gold trade from the twelfth century, struck coins, and reached its zenith under Hasan bin Sulayman (c. 1320-1333); imported textiles, beads and ceramics; declined in the later fourteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 882",
+    "PDF 896",
+    "PDF 906-915"
+   ],
+   "quote": {
+    "text": "South of Mafia, Kilwa controlled the Sofala gold trade, and came to prominence from the twelfth century onward.",
+    "page": "PDF 882"
+   }
+  },
+  {
+   "key": "sanje_ya_kati",
+   "name": "Sanje ya Kati",
+   "historical_names": [
+    "Shagh",
+    "Xanga"
+   ],
+   "modern_location": "Island near Kilwa, Tanzania",
+   "type": "port",
+   "lat": -9.0,
+   "lon": 39.55,
+   "coord_confidence": "approx",
+   "role": "Rival city of Kilwa (founded c. late tenth century) with Persian-inscribed coins; its final phase yielded Persian Gulf sgraffiato, Martaban jars, celadon and qingbai.",
+   "spices": [],
+   "pages": [
+    "PDF 882",
+    "PDF 888",
+    "PDF 896"
+   ],
+   "quote": {
+    "text": "The final phase of this city yielded abundant amounts of hatched sgraffiato ware from the Persian Gulf as well as Chinese ceramics such as “Martaban” jars, celadons, and qingbai porcelain",
+    "page": "PDF 896"
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar (Unguja)",
+   "historical_names": [
+    "Ungūja",
+    "Lanjūya?"
+   ],
+   "modern_location": "Zanzibar, Tanzania",
+   "type": "island",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "region",
+   "role": "Muslim island visited yearly by ships from Gujarat and Arabia, exporting ivory, gold, ambergris and 'yellow sandalwood'; sites Kizimkazi, Mkokotoni (bead finishing) and Tumbatu.",
+   "spices": [
+    "yellow sandalwood",
+    "ambergris"
+   ],
+   "pages": [
+    "PDF 879",
+    "PDF 882",
+    "PDF 899"
+   ],
+   "quote": {
+    "text": "The products of the country consist of elephants’ tusks, native gold, ambergris and yellow sandalwood.",
+    "page": "PDF 879"
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [
+    "Kunlun cengki",
+    "Kùmere?"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Probable source of 'yellow sandalwood', chlorite-schist vessels and perhaps rock crystal; end of the 'Swahili corridor'; Malagasy may have joined Comorians acquiring Sofala iron.",
+   "spices": [
+    "yellow sandalwood"
+   ],
+   "pages": [
+    "PDF 869",
+    "PDF 877",
+    "PDF 879",
+    "PDF 919",
+    "PDF 922"
+   ],
+   "quote": {
+    "text": "Gold probably came from Zimbabwe, “yellow sandalwood” from Madagascar, and ivory from various places along the coast.",
+    "page": "PDF 879"
+   }
+  },
+  {
+   "key": "egypt",
+   "name": "Egypt",
+   "historical_names": [
+    "Misri"
+   ],
+   "modern_location": "Egypt",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 31.5,
+   "coord_confidence": "region",
+   "role": "Possibly the main exporter of textiles to East Africa before India; imported Mogadishu cloth in the fourteenth century; Egyptian glass vessels and beads reached Kilwa.",
+   "spices": [],
+   "pages": [
+    "PDF 879",
+    "PDF 905",
+    "PDF 912-913"
+   ],
+   "quote": {
+    "text": "Egypt, prior to India, may have been the main exporter of textiles to East Africa",
+    "page": "PDF 879"
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay (Khambhat)",
+   "historical_names": [],
+   "modern_location": "Khambhat, Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "With Chaul, exported soda-alumina glass beads to East Africa from the ninth century.",
+   "spices": [],
+   "pages": [
+    "PDF 927"
+   ],
+   "quote": {
+    "text": "from the ninth century onward, India (especially from Chaul and Cambay) exported beads to East Africa",
+    "page": "PDF 927"
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Chaul",
+   "historical_names": [],
+   "modern_location": "Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "With Cambay, exported glass beads to East Africa from the ninth century.",
+   "spices": [],
+   "pages": [
+    "PDF 927"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Rounding point between the Coromandel coast and the Arabian Sea (added for geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "maldives",
+   "name": "Maldives",
+   "historical_names": [],
+   "modern_location": "Maldives",
+   "type": "region",
+   "lat": 4.17,
+   "lon": 73.51,
+   "coord_confidence": "region",
+   "role": "Source of cowries spread by South Indians; Maldivian ships visited East Africa in the fourteenth century; staging point on the direct southerly route from India to East Africa.",
+   "spices": [],
+   "pages": [
+    "PDF 900",
+    "PDF 912",
+    "PDF 941-942"
+   ],
+   "quote": {
+    "text": "South Indians probably helped disseminate Indian beads and cowries from the Maldives",
+    "page": "PDF 900"
+   }
+  },
+  {
+   "key": "shanga",
+   "name": "Shanga",
+   "historical_names": [
+    "Shawghu"
+   ],
+   "modern_location": "Pate Island, Kenya",
+   "type": "port",
+   "lat": -2.17,
+   "lon": 41.03,
+   "coord_confidence": "exact",
+   "role": "Lamu-archipelago town with eleventh-century textile production, an eleventh-century Friday mosque burned 1050-1075, and long sequences of imported Gulf sgraffiato, Yemeni and Chinese wares; one of the Shirazi myth's landing points.",
+   "spices": [],
+   "pages": [
+    "PDF 864",
+    "PDF 886",
+    "PDF 891",
+    "PDF 897",
+    "PDF 898"
+   ],
+   "quote": {
+    "text": "The introduction of a weaving industry at Shanga around the eleventh century may have resulted from contacts with Indian technology.",
+    "page": "PDF 898"
+   }
+  },
+  {
+   "key": "manda",
+   "name": "Manda",
+   "historical_names": [
+    "Mandakha"
+   ],
+   "modern_location": "Manda Island, Kenya",
+   "type": "port",
+   "lat": -2.27,
+   "lon": 40.95,
+   "coord_confidence": "exact",
+   "role": "Ten-hectare port town; first landing of the Shirazi ships; yielded Indian ceramics, Madagascar chlorite-schist and a Sicilian coin.",
+   "spices": [],
+   "pages": [
+    "PDF 877",
+    "PDF 881",
+    "PDF 885",
+    "PDF 898"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lamu",
+   "name": "Lamu",
+   "historical_names": [],
+   "modern_location": "Lamu, Kenya",
+   "type": "port",
+   "lat": -2.27,
+   "lon": 40.9,
+   "coord_confidence": "exact",
+   "role": "Lamu archipelago, origin of the Shirazi movement south; Mahdali settled at Lamu in the late thirteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 882",
+    "PDF 887",
+    "PDF 896"
+   ],
+   "quote": {
+    "text": "Coins thus provide evidence for a Shirazi movement from the Lamu archipelago southward during the late tenth to early eleventh century.",
+    "page": "PDF 887"
+   }
+  },
+  {
+   "key": "pate",
+   "name": "Pate",
+   "historical_names": [],
+   "modern_location": "Pate Island, Kenya",
+   "type": "port",
+   "lat": -2.1,
+   "lon": 41.0,
+   "coord_confidence": "approx",
+   "role": "Settled by Mahdali from Yemen in the later thirteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 896"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Mombasa",
+   "historical_names": [],
+   "modern_location": "Mombasa, Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "Significant city from the twelfth-thirteenth centuries; Idrisi's seat of the king of the northern Zanj; visited by Indian ships carrying Southeast Asian and Chinese goods; Vietnamese stoneware found there.",
+   "spices": [],
+   "pages": [
+    "PDF 883",
+    "PDF 912",
+    "PDF 931"
+   ],
+   "quote": {
+    "text": "Further north on the African coast, Malindi, Mombasa, and, more importantly, Mogadishu were also significant cities from the twelfth and thirteenth centuries onward.",
+    "page": "PDF 883"
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [],
+   "modern_location": "Malindi, Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "exact",
+   "role": "According to Idrisi, its people conducted an iron trade from nearby deposits (doubted by Killick).",
+   "spices": [],
+   "pages": [
+    "PDF 870"
+   ],
+   "quote": {
+    "text": "In addition, Idrīsī signals that, further north on the African coast, the iron trade was conducted by people from Malindi.",
+    "page": "PDF 870"
+   }
+  },
+  {
+   "key": "pemba",
+   "name": "Pemba (Mtambwe Mkuu, Ras Mkumbuu, Chwaka)",
+   "historical_names": [
+    "green island"
+   ],
+   "modern_location": "Pemba, Tanzania",
+   "type": "island",
+   "lat": -5.1,
+   "lon": 39.75,
+   "coord_confidence": "region",
+   "role": "Shirazi-ruled island; Mtambwe hoard with Fatimid dinars; Indian blue cotton fragment; Ibadi mosque at Ras Mkumbuu; ruled by Shiites from Kufa in 1224 (Yaqut).",
+   "spices": [],
+   "pages": [
+    "PDF 864",
+    "PDF 886",
+    "PDF 888",
+    "PDF 890",
+    "PDF 898"
+   ],
+   "quote": {
+    "text": "On Pemba, the site of Mtambwe Mkuu has yielded a fragment of Indian blue cotton cloth",
+    "page": "PDF 898"
+   }
+  },
+  {
+   "key": "mafia",
+   "name": "Mafia (Kisimani Mafia)",
+   "historical_names": [],
+   "modern_location": "Mafia Island, Tanzania",
+   "type": "island",
+   "lat": -7.92,
+   "lon": 39.65,
+   "coord_confidence": "approx",
+   "role": "Island town in the Shirazi network; part of Kilwa's commercial empire in the fourteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 882",
+    "PDF 887",
+    "PDF 907"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tumbatu",
+   "name": "Tumbatu (Jongwe)",
+   "historical_names": [
+    "Jongwe"
+   ],
+   "modern_location": "Tumbatu Island, Zanzibar",
+   "type": "island",
+   "lat": -5.82,
+   "lon": 39.23,
+   "coord_confidence": "approx",
+   "role": "Island town with a c. 1100 Shirazi mosque; Mahdali settlement; much Indian pottery in the fourteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 882",
+    "PDF 887",
+    "PDF 896",
+    "PDF 898"
+   ],
+   "quote": {
+    "text": "During the fourteenth century, however, “there is much more Indian pottery on Tumbatu than on other sites”",
+    "page": "PDF 898"
+   }
+  },
+  {
+   "key": "anjouan",
+   "name": "Anjouan (Ndzuani / Hazan)",
+   "historical_names": [
+    "Hazan",
+    "Anzwani",
+    "Ndzuani"
+   ],
+   "modern_location": "Anjouan, Comoros",
+   "type": "island",
+   "lat": -12.21,
+   "lon": 44.44,
+   "coord_confidence": "region",
+   "role": "Landing of the Shirazi father's ship in the Kilwa Chronicle; Sima and Domoni mosques; Mahdali and Hadrami arrivals in the fourteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 886",
+    "PDF 916-917",
+    "PDF 921"
+   ],
+   "quote": {
+    "text": "One version of the Kilwa Chronicle states that a ship belonging to the father of the six Shirazi brothers sailed to Ndzuani (Anjouan).",
+    "page": "PDF 917"
+   }
+  },
+  {
+   "key": "shiraz",
+   "name": "Shiraz",
+   "historical_names": [],
+   "modern_location": "Shiraz, Iran",
+   "type": "inland_city",
+   "lat": 29.61,
+   "lon": 52.53,
+   "coord_confidence": "exact",
+   "role": "Buyid capital (945-1055) claimed as the origin of the Shirazi rulers of the Swahili coast.",
+   "spices": [],
+   "pages": [
+    "PDF 885",
+    "PDF 888"
+   ],
+   "quote": {
+    "text": "Exchanges continued, however, between Persia – where the Buyids turned Shiraz into a flourishing city from 945 to 1055 – and the East African coast",
+    "page": "PDF 888"
+   }
+  },
+  {
+   "key": "siraf",
+   "name": "Siraf",
+   "historical_names": [
+    "Sīrâf"
+   ],
+   "modern_location": "Taheri, Bushehr, Iran",
+   "type": "port",
+   "lat": 27.66,
+   "lon": 52.34,
+   "coord_confidence": "exact",
+   "role": "Persian Gulf port whose gravestone Kufic script resembles East African mosque inscriptions; representative Gulf port for the Persian networks.",
+   "spices": [],
+   "pages": [
+    "PDF 887"
+   ],
+   "quote": {
+    "text": "The Kufic style employed is similar to the script found on gravestones at Sīrâf.",
+    "page": "PDF 887"
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran / Oman",
+   "type": "strait",
+   "lat": 26.6,
+   "lon": 56.4,
+   "coord_confidence": "region",
+   "role": "Chokepoint of the Persian Gulf (added for geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Hormuz, Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "With Qays, a Gulf port through which Indian and Chinese ceramics reached East Africa (Horton and Middleton).",
+   "spices": [],
+   "pages": [
+    "PDF 942"
+   ],
+   "quote": {
+    "text": "Indian and Chinese ceramics arrived mainly via ports of the Persian Gulf, such as Qays and Hormuz.",
+    "page": "PDF 942"
+   }
+  },
+  {
+   "key": "sharma",
+   "name": "Sharma",
+   "historical_names": [],
+   "modern_location": "Hadramawt coast, Yemen",
+   "type": "port",
+   "lat": 14.83,
+   "lon": 50.02,
+   "coord_confidence": "approx",
+   "role": "Fortified entrepôt built by the Persians in the late tenth century, rich in East African Tana-tradition ceramics: a base for Gulf networks and migrations toward East Africa.",
+   "spices": [],
+   "pages": [
+    "PDF 890"
+   ],
+   "quote": {
+    "text": "Sharma probably served as a base for Persian Gulf networks and for migrations toward East Africa.",
+    "page": "PDF 890"
+   }
+  },
+  {
+   "key": "benadir_coast",
+   "name": "Benadir coast (Zengdan)",
+   "historical_names": [
+    "Zengdan",
+    "Zangistān"
+   ],
+   "modern_location": "Southern Somalia coast",
+   "type": "region",
+   "lat": 2.0,
+   "lon": 45.3,
+   "coord_confidence": "region",
+   "role": "Probable home of the Zengdan chief who sent embassies to Song China in 1071 and 1083; colonized by Qarmatians according to the Kilwa Chronicle.",
+   "spices": [],
+   "pages": [
+    "PDF 889",
+    "PDF 891"
+   ],
+   "quote": {
+    "text": "The description of the Zengdan and its resources suggests the northeastern part of the East African coast.",
+    "page": "PDF 889"
+   }
+  },
+  {
+   "key": "sohar",
+   "name": "Suhar (Sohar)",
+   "historical_names": [
+    "Suḥār"
+   ],
+   "modern_location": "Sohar, Oman",
+   "type": "port",
+   "lat": 24.36,
+   "lon": 56.75,
+   "coord_confidence": "exact",
+   "role": "First stage of the Zengdan embassy's 160-day route to China.",
+   "spices": [],
+   "pages": [
+    "PDF 889"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quilon",
+   "name": "Kulam-Malay (Quilon)",
+   "historical_names": [
+    "Kulam-Malay"
+   ],
+   "modern_location": "Kollam, Kerala, India",
+   "type": "port",
+   "lat": 8.89,
+   "lon": 76.59,
+   "coord_confidence": "exact",
+   "role": "Malabar coast stage of the Zengdan embassy to China.",
+   "spices": [],
+   "pages": [
+    "PDF 889"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Malaysia / Indonesia",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.3,
+   "coord_confidence": "region",
+   "role": "Chokepoint between the Bay of Bengal and the South China Sea (added for geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palembang",
+   "name": "Palembang",
+   "historical_names": [],
+   "modern_location": "Palembang, Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "exact",
+   "role": "Sumatran stage of the Zengdan embassy to China.",
+   "spices": [],
+   "pages": [
+    "PDF 889"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "song_china",
+   "name": "China (Song empire)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 24.0,
+   "lon": 115.0,
+   "coord_confidence": "region",
+   "role": "Destination of the Zengdan embassies (1071, 1083) and of African products and men; the Southern Song promoted maritime trade; Chinese coins and ceramics reached East Africa.",
+   "spices": [],
+   "pages": [
+    "PDF 889",
+    "PDF 900-901"
+   ],
+   "quote": {
+    "text": "China’s involvement in Indian Ocean trade increased during the twelfth and thirteenth centuries",
+    "page": "PDF 900"
+   }
+  },
+  {
+   "key": "al_hasa_bahrain",
+   "name": "Laçah (al-Ḥasā and Bahrain)",
+   "historical_names": [
+    "Laçah"
+   ],
+   "modern_location": "Eastern Arabia / Bahrain",
+   "type": "region",
+   "lat": 25.9,
+   "lon": 49.9,
+   "coord_confidence": "region",
+   "role": "Origin of the Qarmatians who, according to the Kilwa Chronicle, colonized the Benadir coast in the eleventh century.",
+   "spices": [],
+   "pages": [
+    "PDF 891"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mogadishu",
+   "name": "Mogadishu",
+   "historical_names": [
+    "Mogadoxo"
+   ],
+   "modern_location": "Mogadishu, Somalia",
+   "type": "port",
+   "lat": 2.04,
+   "lon": 45.34,
+   "coord_confidence": "exact",
+   "role": "Dominant northern Swahili city in the thirteenth-fourteenth centuries, governed by elders, sending annual ships to Aden and al-Shihr and exporting its own cloth to Egypt; struck coins (one issue 1322).",
+   "spices": [
+    "ambergris",
+    "sandalwood"
+   ],
+   "pages": [
+    "PDF 883",
+    "PDF 892",
+    "PDF 905",
+    "PDF 911-912"
+   ],
+   "quote": {
+    "text": "According to Yemeni sources, during the thirteenth century, ships from Mogadishu made annual trips to Aden",
+    "page": "PDF 883"
+   }
+  },
+  {
+   "key": "barawa",
+   "name": "Barawa",
+   "historical_names": [
+    "Barāwa"
+   ],
+   "modern_location": "Barawa, Somalia",
+   "type": "port",
+   "lat": 1.11,
+   "lon": 44.03,
+   "coord_confidence": "exact",
+   "role": "Benadir town founded by Qarmatians (Kilwa Chronicle); Mahdali settlement; governed by a corporation of twelve in 1504.",
+   "spices": [],
+   "pages": [
+    "PDF 887",
+    "PDF 891-892",
+    "PDF 896"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "marka",
+   "name": "Marka",
+   "historical_names": [],
+   "modern_location": "Merca, Somalia",
+   "type": "port",
+   "lat": 1.71,
+   "lon": 44.77,
+   "coord_confidence": "exact",
+   "role": "Benadir town attributed to the Qarmatians by the Kilwa Chronicle.",
+   "spices": [],
+   "pages": [
+    "PDF 891"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "yemen",
+   "name": "Yemen",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 44.5,
+   "coord_confidence": "region",
+   "role": "Origin of sharifian lineages (Qahtani al-Wa'il, Banu Majid, Banu Hatim, Mahdali) who settled on the Swahili coast and spread Shafi'i Sunni Islam; Rasulid state from 1235.",
+   "spices": [],
+   "pages": [
+    "PDF 895-896",
+    "PDF 940"
+   ],
+   "quote": {
+    "text": "The Sharifi movement developed in Yemen during the eleventh century and reached East Africa at the time when trade expanded.",
+    "page": "PDF 896"
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "al-Shihr",
+   "historical_names": [
+    "al-Shiḥr"
+   ],
+   "modern_location": "Ash Shihr, Hadramawt, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.61,
+   "coord_confidence": "exact",
+   "role": "Hadramawt port receiving ships from Mogadishu in the thirteenth and fourteenth centuries.",
+   "spices": [],
+   "pages": [
+    "PDF 883",
+    "PDF 911-912"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "myos_hormos",
+   "name": "Qusayr al-Qadim (Quseir)",
+   "historical_names": [
+    "Qusayr al-Qadim",
+    "Myos Hormos"
+   ],
+   "modern_location": "Quseir, Egypt",
+   "type": "port",
+   "lat": 26.15,
+   "lon": 34.25,
+   "coord_confidence": "exact",
+   "role": "Red Sea port where East African shards attest relations with the Swahili coast.",
+   "spices": [],
+   "pages": [
+    "PDF 912"
+   ],
+   "quote": {
+    "text": "Finds of East African shards at Qusayr al-Qadim, and of Egyptian pottery in East Africa, attest to relations with the Red Sea.",
+    "page": "PDF 912"
+   }
+  },
+  {
+   "key": "persian_gulf",
+   "name": "Persian Gulf",
+   "historical_names": [],
+   "modern_location": "Persian Gulf",
+   "type": "region",
+   "lat": 27.5,
+   "lon": 51.0,
+   "coord_confidence": "region",
+   "role": "Source of sgraffiato ware, dates and date syrup, and of migrants; most of Shanga's trade still came from the Gulf.",
+   "spices": [],
+   "pages": [
+    "PDF 888",
+    "PDF 914",
+    "PDF 918",
+    "PDF 942"
+   ],
+   "quote": {
+    "text": "Most of the trade to Shanga still came from the Persian Gulf.",
+    "page": "PDF 942"
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Its ships visited East Africa in the fourteenth century; Chinese junks leaving Calicut carried Habashi men-at-arms.",
+   "spices": [],
+   "pages": [
+    "PDF 912",
+    "PDF 914"
+   ],
+   "quote": {
+    "text": "Ibn Battūta also mentions Habashī employed as men-at-arms on Chinese junks leaving the port of Calicut.",
+    "page": "PDF 914"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Active ports in the exchanges with East Africa; Kulam-Malay on the Zengdan embassy route.",
+   "spices": [],
+   "pages": [
+    "PDF 889",
+    "PDF 899"
+   ],
+   "quote": {
+    "text": "The ports along the Malabar coast were also active.",
+    "page": "PDF 899"
+   }
+  },
+  {
+   "key": "north_vietnam",
+   "name": "Northern Vietnam kilns (Dai Viet)",
+   "historical_names": [],
+   "modern_location": "Red River delta, Vietnam",
+   "type": "production_region",
+   "lat": 20.9,
+   "lon": 106.3,
+   "coord_confidence": "region",
+   "role": "Source of underglazed iron-brown stoneware (13th-early 14th c.) and, from the 1370s, blue-and-white ware found in East Africa.",
+   "spices": [],
+   "pages": [
+    "PDF 912"
+   ],
+   "quote": {
+    "text": "From the 1370s onward, Vietnamese blue-and-white ware was also imported into East Africa.",
+    "page": "PDF 912"
+   }
+  },
+  {
+   "key": "longquan",
+   "name": "Longquan kilns",
+   "historical_names": [],
+   "modern_location": "Southern Zhejiang, China",
+   "type": "production_region",
+   "lat": 28.07,
+   "lon": 119.12,
+   "coord_confidence": "approx",
+   "role": "Source of the celadons that are the most common eastern ceramics on the fourteenth-century Swahili coast.",
+   "spices": [],
+   "pages": [
+    "PDF 897",
+    "PDF 912"
+   ],
+   "quote": {
+    "text": "celadons (Longquan), with small bowls decorated with engraved lotus petals, are the most common",
+    "page": "PDF 912"
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangdong (Guangzhou)",
+   "historical_names": [],
+   "modern_location": "Guangzhou, China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "region",
+   "role": "Province where 'Martaban' jars found in East Africa were in fact manufactured.",
+   "spices": [],
+   "pages": [
+    "PDF 897"
+   ],
+   "quote": {
+    "text": "this type of pottery was in fact manufactured in Guangdong, and replaced Dusun pottery from the eleventh century onward",
+    "page": "PDF 897"
+   }
+  },
+  {
+   "key": "martaban",
+   "name": "Martaban",
+   "historical_names": [],
+   "modern_location": "Mottama, Myanmar",
+   "type": "port",
+   "lat": 16.53,
+   "lon": 97.61,
+   "coord_confidence": "exact",
+   "role": "Burmese port of transshipment that gave its name to the 'Martaban' storage jars.",
+   "spices": [],
+   "pages": [
+    "PDF 940"
+   ],
+   "quote": {
+    "text": "Their name, Martaban, comes from the port of Burma where goods were transshipped.",
+    "page": "PDF 940"
+   }
+  },
+  {
+   "key": "champa",
+   "name": "Champa",
+   "historical_names": [],
+   "modern_location": "Central Vietnam",
+   "type": "region",
+   "lat": 15.88,
+   "lon": 108.33,
+   "coord_confidence": "region",
+   "role": "Where Ibn Battuta received Martaban jars of salted ginger, pepper, citrus and mangoes as ship's provisions.",
+   "spices": [
+    "ginger",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 940-941"
+   ],
+   "quote": {
+    "text": "filled with ginger, pepper, citrus fruit and mangoes; all were salted, the kind of things that are prepared for sea travels",
+    "page": "PDF 941"
+   }
+  },
+  {
+   "key": "colombo",
+   "name": "Colombo (Calenbou)",
+   "historical_names": [
+    "Calenbou"
+   ],
+   "modern_location": "Colombo, Sri Lanka",
+   "type": "port",
+   "lat": 6.94,
+   "lon": 79.84,
+   "coord_confidence": "exact",
+   "role": "Cinnamon export centre where the 'vizier-prince of the sea' kept some five hundred Abyssinian soldiers.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 914"
+   ],
+   "quote": {
+    "text": "At “Calenbou” (Colombo) (Sri Lanka), an export center for cinnamon, “the vizier-prince of the sea, Djālesty, keeps with him some five hundred Abyssinians”",
+    "page": "PDF 914"
+   }
+  },
+  {
+   "key": "delhi",
+   "name": "Delhi",
+   "historical_names": [],
+   "modern_location": "Delhi, India",
+   "type": "inland_city",
+   "lat": 28.65,
+   "lon": 77.23,
+   "coord_confidence": "exact",
+   "role": "Delhi sultanate, where Habashi slaves rose in the thirteenth century and which received annual remittances of Hindu and Habashi slaves from Gujarat c. 1375.",
+   "spices": [],
+   "pages": [
+    "PDF 901",
+    "PDF 914"
+   ],
+   "quote": {
+    "text": "around 1375, the ruler of this province promised to remit “400 Hindu and Habashī slaves” annually to the Delhi sultan Fīrūz Shāh Tughlūq.",
+    "page": "PDF 914"
+   }
+  },
+  {
+   "key": "lahore",
+   "name": "Lahore",
+   "historical_names": [],
+   "modern_location": "Lahore, Pakistan",
+   "type": "inland_city",
+   "lat": 31.55,
+   "lon": 74.34,
+   "coord_confidence": "exact",
+   "role": "Ghaznavid Indian capital where a Habashi founded a mosque in the twelfth century.",
+   "spices": [],
+   "pages": [
+    "PDF 901"
+   ],
+   "quote": {
+    "text": "A Habashī (“Abyssinian”) is mentioned as the founder of a mosque at Lahore, the Indian capital of the Ghaznavids, in the twelfth century",
+    "page": "PDF 901"
+   }
+  },
+  {
+   "key": "mandu",
+   "name": "Mandu",
+   "historical_names": [],
+   "modern_location": "Madhya Pradesh, India",
+   "type": "inland_city",
+   "lat": 22.35,
+   "lon": 75.39,
+   "coord_confidence": "exact",
+   "role": "Where imported African baobab trees are seen (fifteenth-sixteenth centuries).",
+   "spices": [],
+   "pages": [
+    "PDF 948"
+   ],
+   "quote": {
+    "text": "The importation of baobab trees, seen at Mandu and Bījāpur during the fifteenth and sixteenth centuries, may date from this period.",
+    "page": "PDF 948"
+   }
+  },
+  {
+   "key": "bijapur",
+   "name": "Bijapur",
+   "historical_names": [
+    "Bījāpur"
+   ],
+   "modern_location": "Karnataka, India",
+   "type": "inland_city",
+   "lat": 16.83,
+   "lon": 75.71,
+   "coord_confidence": "exact",
+   "role": "Where imported African baobab trees are seen (fifteenth-sixteenth centuries).",
+   "spices": [],
+   "pages": [
+    "PDF 948"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "western_ghats_forests",
+   "name": "South Indian hill forests (Western Ghats)",
+   "historical_names": [],
+   "modern_location": "Western Ghats, South India",
+   "type": "production_region",
+   "lat": 10.5,
+   "lon": 77.0,
+   "coord_confidence": "region",
+   "role": "Foragers kept in debt by intermediaries collected pepper, cardamom, dyes and resins (Morrison, cited in a note).",
+   "spices": [
+    "pepper",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 924-925"
+   ],
+   "quote": {
+    "text": "Relations of debt were developed which kept foragers perpetually in hock to intermediaries who supplied them with advances of lowland goods and collected from them pepper, cardamom, dyes, resins … and other forest products.",
+    "page": "PDF 924"
+   }
+  },
+  {
+   "key": "tsavo",
+   "name": "Tsavo region",
+   "historical_names": [],
+   "modern_location": "Southeastern Kenya",
+   "type": "region",
+   "lat": -3.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Possible interior source of the rock crystal exported from East Africa (Horton).",
+   "spices": [],
+   "pages": [
+    "PDF 877"
+   ],
+   "quote": {
+    "text": "While M. Horton locates the origin of rock crystal in the African interior, perhaps in the Tsavo region, C. Allibert has suggested a Malagasy origin, via the Comoros",
+    "page": "PDF 877"
+   }
+  },
+  {
+   "key": "tana_river",
+   "name": "Tana River",
+   "historical_names": [],
+   "modern_location": "Lower Tana, Kenya",
+   "type": "region",
+   "lat": -1.9,
+   "lon": 40.1,
+   "coord_confidence": "region",
+   "role": "Hinterland where glass and aragonite beads, copper chains and ceramics from the coast have been found.",
+   "spices": [],
+   "pages": [
+    "PDF 880"
+   ],
+   "quote": {
+    "text": "Discoveries have been made along the Tana River, including glass beads, beads made of aragonite, copper chains, and ceramics",
+    "page": "PDF 880"
+   }
+  },
+  {
+   "key": "pare_mountains",
+   "name": "Pare mountains (North and South Pare)",
+   "historical_names": [],
+   "modern_location": "Kilimanjaro region, Tanzania",
+   "type": "region",
+   "lat": -4.0,
+   "lon": 37.8,
+   "coord_confidence": "region",
+   "role": "Hinterland sites with glass and shell beads, cowries and coastal pottery (eighth-thirteenth centuries and first half of the second millennium).",
+   "spices": [],
+   "pages": [
+    "PDF 880"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "munsa",
+   "name": "Munsa",
+   "historical_names": [],
+   "modern_location": "Bunyoro, Uganda",
+   "type": "inland_city",
+   "lat": 0.8,
+   "lon": 31.6,
+   "coord_confidence": "approx",
+   "role": "Site with blue-green glass beads dated 900-1200.",
+   "spices": [],
+   "pages": [
+    "PDF 880"
+   ],
+   "quote": {
+    "text": "The Munsa site (Uganda) has yielded blue-green glass beads dated to between 900 and 1200",
+    "page": "PDF 880"
+   }
+  },
+  {
+   "key": "ntusi",
+   "name": "Ntusi",
+   "historical_names": [],
+   "modern_location": "Western Uganda",
+   "type": "inland_city",
+   "lat": -0.05,
+   "lon": 31.22,
+   "coord_confidence": "approx",
+   "role": "Site west of Lake Victoria with glass beads, cowries and ivory work (thirteenth-fourteenth centuries).",
+   "spices": [],
+   "pages": [
+    "PDF 915"
+   ],
+   "quote": {
+    "text": "To the west of Lake Victoria, Ntusi contains glass beads and cowries (thirteenth–fourteenth century) and shows traces of ivory work",
+    "page": "PDF 915"
+   }
+  },
+  {
+   "key": "kibiro",
+   "name": "Kibiro",
+   "historical_names": [],
+   "modern_location": "East shore of Lake Albert, Uganda",
+   "type": "inland_city",
+   "lat": 1.68,
+   "lon": 31.23,
+   "coord_confidence": "approx",
+   "role": "Salt-producing site whose c. 1400 tomb held shell and glass beads.",
+   "spices": [],
+   "pages": [
+    "PDF 915"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mahilaka",
+   "name": "Mahilaka",
+   "historical_names": [],
+   "modern_location": "Northwestern Madagascar",
+   "type": "port",
+   "lat": -13.93,
+   "lon": 48.17,
+   "coord_confidence": "approx",
+   "role": "Northwest Malagasy port with Zimbabwe-series and Mapungubwe beads, Yemeni black-on-yellow ware and increasing Chinese ceramics in the thirteenth-fourteenth centuries.",
+   "spices": [],
+   "pages": [
+    "PDF 872",
+    "PDF 876",
+    "PDF 900",
+    "PDF 917"
+   ],
+   "quote": {
+    "text": "C. Radimilahy has pointed out that at Mahilaka Chinese ceramic ware was imported in greater quantities during the thirteenth and fourteenth centuries.",
+    "page": "PDF 900"
+   }
+  },
+  {
+   "key": "zimbabwe_plateau",
+   "name": "Gold-bearing interior (Zimbabwe plateau)",
+   "historical_names": [],
+   "modern_location": "Zimbabwe plateau",
+   "type": "region",
+   "lat": -17.5,
+   "lon": 31.0,
+   "coord_confidence": "region",
+   "role": "The 'deserts' and 'mountains' inland from the Mozambique coast where, according to al-Biruni, chiefs went to obtain gold in exchange for advanced goods.",
+   "spices": [],
+   "pages": [
+    "PDF 879"
+   ],
+   "quote": {
+    "text": "After that they go out to the deserts to seek the price and each one of them finds in those mountains only as much gold as is proportionate to the goods which have fallen to his share",
+    "page": "PDF 879"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch12_qays_zanj_slave_raids",
+   "name": "Qays fleet raids on the Zanj coast for slaves",
+   "route_kind": "military",
+   "waypoints": [
+    "qays",
+    "strait_of_hormuz",
+    "zanj_coast"
+   ],
+   "legs": [
+    {
+     "from": "qays",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": "out of the Persian Gulf"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "zanj_coast",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing; return with captives"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "ruler of Qays and his fleet"
+   ],
+   "vessels": [
+    "fleet"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slave raiding; a dispute between Aden and Qays in 1130 may have concerned control of the East African slave trade.",
+   "period_label": "12th century (Idrisi)",
+   "period_start": 1100,
+   "period_end": 1200,
+   "summary": "Idrisi reports that the ruler of Qays, an island at the entry of the Persian Gulf, frequently raided the poorly defended Zanj country with his fleet to bring back slaves. Beaujard links the 1130 Aden-Qays dispute to control of this slave trade.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 868"
+   ],
+   "quotes": [
+    {
+     "text": "the ruler of the Qays peninsula in the Arabian Sea carries out frequent raids in the Zeng country, with his fleet, in order to capture and bring back a large number of these natives, as slaves.",
+     "page": "PDF 868"
+    },
+    {
+     "text": "The dispute that arose between Aden and Qays in 1130 “may have been about control” over the East African slave trade",
+     "page": "PDF 868"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zanj_sind_slaves_11c",
+   "name": "East African slaves to Sind and India (al-Biruni)",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanj_coast",
+    "sind"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "sind",
+     "mode": "sea_open",
+     "note": "route not detailed"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slave trade; household, harem and military slaves rather than agricultural labour from the tenth century.",
+   "period_label": "11th century",
+   "period_start": 1000,
+   "period_end": 1100,
+   "summary": "Al-Biruni mentions the export of slaves from East Africa to Sind and other regions of India in the eleventh century; a note adds that there was great demand for slaves from the Zanj country and al-Waqwaq.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 868",
+    "PDF 925"
+   ],
+   "quotes": [
+    {
+     "text": "Al-Bīrūnī mentions the export of slaves from East Africa toward Sind and other regions in India during the eleventh century.",
+     "page": "PDF 868"
+    },
+    {
+     "text": "According to al-Bīrūnī, there was a great demand for these slaves from the Zanj country and al-Waqwaq.",
+     "page": "PDF 925"
+    }
+   ]
+  },
+  {
+   "key": "ch12_east_africa_slaves_arabia_iraq",
+   "name": "East African slaves to Arabia, Yemen and Iraq (Dashi countries)",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanj_coast",
+    "aden",
+    "oman",
+    "qays",
+    "baghdad"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "Zanj slaves at Aden (Ibn al-Mujawir)"
+    },
+    {
+     "from": "aden",
+     "to": "oman",
+     "mode": "sea_coastal",
+     "note": "along South Arabia; Omani kidnappers"
+    },
+    {
+     "from": "oman",
+     "to": "qays",
+     "mode": "sea_coastal",
+     "note": "into the Gulf"
+    },
+    {
+     "from": "qays",
+     "to": "baghdad",
+     "mode": "unknown",
+     "note": "black slaves in Baghdad"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves",
+     "children kidnapped with dates/sweets"
+    ]
+   },
+   "carriers": [
+    "Omani Arabs",
+    "people of Qays and Socotra",
+    "Yemeni merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Kidnapping with offers of food or sweets, purchase and resale; slaves used as gate-keepers, guards of merchandise, servants and soldiers.",
+   "period_label": "11th-13th century",
+   "period_start": 1050,
+   "period_end": 1300,
+   "summary": "Chinese (Zhou Qufei, Zhao Rugua) and Arabic sources describe East Africans lured with food and carried off to the 'Dashi' (Arab) countries, where they fetched high prices as gate-keepers; Omanis kidnapped children with dates, Qays and Socotra were 'great slave traders', Zanj slaves guarded Yemeni goods and were present in Aden and Baghdad. Beaujard judges Lovejoy's estimate of 1,000 slaves a year (800-1600) too low.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 868-869"
+   ],
+   "quotes": [
+    {
+     "text": "They are enticed by offers of food and then caught and carried off for slaves to the Dashi countries … where they fetch a high price. They are used as gate-keepers.",
+     "page": "PDF 869"
+    },
+    {
+     "text": "According to Idrīsī (I , 58) also, Arabs from Oman kidnapped children by offering them sweets [dates]",
+     "page": "PDF 869"
+    },
+    {
+     "text": "Ibn al-Mujāwir (thirteenth century) also mentions the presence of Zanj slaves at Aden.",
+     "page": "PDF 868"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ivory_red_sea_mediterranean",
+   "name": "East African ivory via the Red Sea to Egypt and the Mediterranean",
+   "route_kind": "trade",
+   "waypoints": [
+    "sofala_coast",
+    "zanj_coast",
+    "bab_el_mandeb",
+    "cairo",
+    "alexandria",
+    "constantinople"
+   ],
+   "legs": [
+    {
+     "from": "sofala_coast",
+     "to": "zanj_coast",
+     "mode": "sea_coastal",
+     "note": "southern regions may have exported most of the ivory"
+    },
+    {
+     "from": "zanj_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "via the Red Sea; landing port not named"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile"
+    },
+    {
+     "from": "alexandria",
+     "to": "constantinople",
+     "mode": "sea_open",
+     "note": "also to North Africa, Sicily and Andalusia"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tusks brought to the coast by hunters or slaves, by water or land, then shipped north via the Red Sea.",
+   "period_label": "10th-13th century",
+   "period_start": 950,
+   "period_end": 1300,
+   "summary": "Ivory was the first export of the Swahili ports. Expanding Red Sea trade from the tenth century explains the growth of ivory crafting in Cairo, North Africa, Sicily, Andalusia and Byzantium, where it 'exploded' in the mid-thirteenth century; Pearson suggests the southern regions supplied most of the ivory.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 869-870"
+   ],
+   "quotes": [
+    {
+     "text": "Ivory was the first export from Swahili ports, however.",
+     "page": "PDF 869"
+    },
+    {
+     "text": "Expanding trade via the Red Sea from the tenth century onward explains the development of ivory crafting in the Mediterranean during the tenth and eleventh centuries, in Egypt (Cairo), northern Africa, Sicily, Andalusia, and at Byzantium",
+     "page": "PDF 869"
+    }
+   ]
+  },
+  {
+   "key": "ch12_sofala_comoros_india_iron",
+   "name": "Sofala and Comorian iron carried to India (Idrisi)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sofala_coast",
+    "dembeni",
+    "comoros",
+    "india"
+   ],
+   "legs": [
+    {
+     "from": "sofala_coast",
+     "to": "dembeni",
+     "mode": "sea_open",
+     "note": "Comorians and other islanders fetch iron"
+    },
+    {
+     "from": "dembeni",
+     "to": "comoros",
+     "mode": "sea_coastal",
+     "note": "Malagasy-type furnaces at Dembeni"
+    },
+    {
+     "from": "comoros",
+     "to": "india",
+     "mode": "sea_open",
+     "note": "exported 'throughout India and the surrounding islands'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "iron",
+     "slave labour (hypothesized)"
+    ]
+   },
+   "carriers": [
+    "people of the islands of Jāvaga (Comorians)",
+    "other islanders (possibly Malagasy)",
+    "Muslim merchants of various origins"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Islanders acquired Sofala iron and re-exported it; Allibert suggests a triangular Africa-Madagascar-India circuit using Bantu (possibly slave) labour in Comorian furnaces. Killick and Robertshaw doubt these iron exports.",
+   "period_label": "10th-12th century",
+   "period_start": 950,
+   "period_end": 1200,
+   "summary": "Idrisi writes that Comorians and other islanders came to the Sofala coast for its superior iron and exported it throughout India; iron furnaces of Malagasy type at Dembeni (Mayotte) may also have produced iron for export. Beaujard notes Killick's and Robertshaw's scepticism: India may instead have exported metal goods to Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 870",
+    "PDF 919-920"
+   ],
+   "quotes": [
+    {
+     "text": "The country of Sofāla contains many iron mines and the people of the islands of Jāvaga [Comorians] and other islanders around them [possibly the Malagasy] come here to acquire iron, and then export it",
+     "page": "PDF 919"
+    },
+    {
+     "text": "this metallurgy implied a triangular Africa-Madagascar-India circuit, and utilized a Bantu labor force.",
+     "page": "PDF 920"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_sofala_zambezi_iron",
+   "name": "Indian merchants on the Sofala coast and the Zambezi (iron for silver)",
+   "route_kind": "trade",
+   "waypoints": [
+    "gujarat",
+    "zanj_coast",
+    "sena",
+    "sofala_coast"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "zanj_coast",
+     "mode": "sea_open",
+     "note": "Indian origin port not named; Gujarat taken as representative"
+    },
+    {
+     "from": "zanj_coast",
+     "to": "sena",
+     "mode": "sea_coastal",
+     "note": "ships sail up the Zambezi estuary"
+    },
+    {
+     "from": "sena",
+     "to": "sofala_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "iron (bought)",
+     "silver (paid)",
+     "steel made in India"
+    ]
+   },
+   "carriers": [
+    "Indians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Indians bought Sofala iron for silver and refined it into steel; Indian communities resided at Siyuna.",
+   "period_label": "12th-13th century (Idrisi; Ibn al-Wardi 1240)",
+   "period_start": 1150,
+   "period_end": 1250,
+   "summary": "Idrisi places communities from India at Siyuna (perhaps Sena) at the mouth of the Zambezi, where ships sailed upriver; Ibn al-Wardi (1240) says Indians visited the Sofala coast to buy its purer iron for large sums of silver and made steel from it. Beaujard again notes doubts about this tradition.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 897-898",
+    "PDF 941"
+   ],
+   "quotes": [
+    {
+     "text": "The Indians visit this region and buy iron for large sums of silver, although they have iron mines in India, but the mines in the Sofala country are of better quality",
+     "page": "PDF 898"
+    },
+    {
+     "text": "The settlement is built in an estuary; the ships which go there sail up [the river].",
+     "page": "PDF 897-898"
+    }
+   ]
+  },
+  {
+   "key": "ch12_k2_indo_pacific_beads",
+   "name": "Indo-Pacific glass beads to K2 across the southern Indian Ocean",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_india",
+    "sofala_coast",
+    "k2_bambandyanalo",
+    "botswana_toutswe"
+   ],
+   "legs": [
+    {
+     "from": "south_india",
+     "to": "sofala_coast",
+     "mode": "sea_open",
+     "note": "crossing 'the southern Indian Ocean more or less directly'"
+    },
+    {
+     "from": "sofala_coast",
+     "to": "k2_bambandyanalo",
+     "mode": "land",
+     "note": "Limpopo valley"
+    },
+    {
+     "from": "k2_bambandyanalo",
+     "to": "botswana_toutswe",
+     "mode": "land",
+     "note": "garden roller beads to Botswana and southern Zambia"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indo-Pacific glass beads",
+     "ivory (export)",
+     "gold",
+     "copper",
+     "tin"
+    ]
+   },
+   "carriers": [
+    "Indians of the Chola Empire",
+    "perhaps Indonesians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Imported small beads reworked at K2 into large 'garden roller' beads and redistributed inland; the elite controlled metallurgy and external trade.",
+   "period_label": "1010-1220",
+   "period_start": 1010,
+   "period_end": 1220,
+   "summary": "K2 beads are m-Na-Al glass of Indo-Pacific type from South (or Southeast) Asia, different from the East Coast series, implying a separate route crossing the southern Indian Ocean directly. K2 controlled the interior portion of coastal trade, exporting ivory and redistributing reworked beads to Botswana and Zambia.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 870-872",
+    "PDF 926-927"
+   ],
+   "quotes": [
+    {
+     "text": "“The differences in bead assemblages between the two regions suggest the two bead series arrived on Africa’s coast via different routes”",
+     "page": "PDF 871"
+    },
+    {
+     "text": "Indians of the Chola Empire and perhaps Indonesians may have been active on these networks.",
+     "page": "PDF 871"
+    }
+   ]
+  },
+  {
+   "key": "ch12_mapungubwe_gold_beads",
+   "name": "Mapungubwe gold and the new plant-ash bead network",
+   "route_kind": "trade",
+   "waypoints": [
+    "gujarat",
+    "sofala_coast",
+    "mapungubwe",
+    "mapela",
+    "woolandale"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "sofala_coast",
+     "mode": "sea_open",
+     "note": "beads perhaps from Gujarat (uncertain)"
+    },
+    {
+     "from": "sofala_coast",
+     "to": "mapungubwe",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "mapungubwe",
+     "to": "mapela",
+     "mode": "land",
+     "note": "Mapela as intermediary"
+    },
+    {
+     "from": "mapela",
+     "to": "woolandale",
+     "mode": "land",
+     "note": "main gold source"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "ivory",
+     "plant-ash-lime glass beads",
+     "cowries",
+     "celadon",
+     "brass beads",
+     "cotton textiles"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal control of gold and of imported luxury goods; Mapela intermediary for Woolandale gold; spinning and weaving introduced from the coast.",
+   "period_label": "1220-1290",
+   "period_start": 1220,
+   "period_end": 1290,
+   "summary": "At Mapungubwe (c. 1220-1280/1290) gold became a royal symbol, and a new bead series of plant-ash glass, perhaps from Gujarat, signals a change in the trade network; brass beads imply Indian connections. Most gold probably came from Woolandale via Mapela; spindles show cotton spinning and weaving introduced from the coast, textiles probably serving exchanges with the interior.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 872-874"
+   ],
+   "quotes": [
+    {
+     "text": "They may come from southern Asia [Gujarat?], but from an area distinct from the area where the earlier Indo-Pacific glasses were made",
+     "page": "PDF 872"
+    },
+    {
+     "text": "Most gold, however, probably came from the Woolandale region, in the northwest.",
+     "page": "PDF 873"
+    },
+    {
+     "text": "the presence of spindles at Mapungubwe reveals the introduction of a cotton spinning and weaving industry, from the coast.",
+     "page": "PDF 874"
+    }
+   ]
+  },
+  {
+   "key": "ch12_indonesian_southern_route_hypothesis",
+   "name": "Hypothetical Indonesian route to Mozambique via southern Madagascar",
+   "route_kind": "navigation",
+   "waypoints": [
+    "insulindia",
+    "east_madagascar_coast",
+    "cape_sainte_marie",
+    "sofala_coast"
+   ],
+   "legs": [
+    {
+     "from": "insulindia",
+     "to": "east_madagascar_coast",
+     "mode": "sea_open",
+     "note": "with the southern Equatorial Current; alternative landfall at Cape Delgado"
+    },
+    {
+     "from": "east_madagascar_coast",
+     "to": "cape_sainte_marie",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_sainte_marie",
+     "to": "sofala_coast",
+     "mode": "sea_open",
+     "note": "on to Mozambique"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "glass beads"
+    ]
+   },
+   "carriers": [
+    "Indonesians (hypothetical)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct trans-oceanic sailing with the southern Equatorial Current (proposed).",
+   "period_label": "c. 11th-13th century (hypothesis)",
+   "period_start": 1000,
+   "period_end": 1300,
+   "summary": "Some researchers suggested Indonesian voyages to Cape Delgado via the southern Equatorial Current, or to the east Malagasy coast and on to Mozambique around southern Madagascar, to explain the Mapungubwe bead series; Wood considers this route hypothetical.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 872-873"
+   ],
+   "quotes": [
+    {
+     "text": "While some researchers have suggested Indonesian voyages to the region of Cape Delgado (the northernmost point of Mozambique) by way of the southern Equatorial Current, or even to the East Malagasy coast, and then",
+     "page": "PDF 872"
+    },
+    {
+     "text": "on to Mozambique via the southern end of Madagascar, this route remains hypothetical",
+     "page": "PDF 873"
+    }
+   ]
+  },
+  {
+   "key": "ch12_copper_croisettes",
+   "name": "HIH copper croisettes from the Zambian Copper Belt",
+   "route_kind": "trade",
+   "waypoints": [
+    "upemba",
+    "zambian_copperbelt",
+    "great_zimbabwe",
+    "sofala_coast"
+   ],
+   "legs": [
+    {
+     "from": "upemba",
+     "to": "zambian_copperbelt",
+     "mode": "land",
+     "note": "northward diffusion to Upemba"
+    },
+    {
+     "from": "zambian_copperbelt",
+     "to": "great_zimbabwe",
+     "mode": "land",
+     "note": "HIH ingots reach Zimbabwe in the 13th-14th c."
+    },
+    {
+     "from": "great_zimbabwe",
+     "to": "sofala_coast",
+     "mode": "land",
+     "note": "'from Congo to Mozambique'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "copper croisettes (ingot currency)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Copper ingots as prestige goods and currency, circulating independently of the ocean trade.",
+   "period_label": "9th-14th century",
+   "period_start": 850,
+   "period_end": 1400,
+   "summary": "HIH copper croisettes, perhaps the first widely recognized currency, circulated in the Copper Belt from the ninth to twelfth centuries and then from Congo to Mozambique until the late fourteenth, reaching Zimbabwe in the thirteenth-fourteenth centuries and revealing trade with the north 'under no obvious influence from the ocean trade'.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 874-875",
+    "PDF 907-908"
+   ],
+   "quotes": [
+    {
+     "text": "may have been the first widely recognized currency …, initially in the Copper Belt region from the ninth to the twelfth centuries in the Zambian copper belt, then on a broader scale from Congo to Mozambique until the late fourteenth century",
+     "page": "PDF 875"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zimbabwe_manyikeni_chibuene",
+   "name": "Great Zimbabwe to the coast via Manyikeni and Chibuene",
+   "route_kind": "trade",
+   "waypoints": [
+    "great_zimbabwe",
+    "manyikeni",
+    "chibuene"
+   ],
+   "legs": [
+    {
+     "from": "great_zimbabwe",
+     "to": "manyikeni",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "manyikeni",
+     "to": "chibuene",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "ivory",
+     "copper",
+     "glass beads (Zimbabwe series)",
+     "celadon",
+     "Chinese blue-and-white",
+     "Syrian glass",
+     "Persian Gulf ceramics",
+     "shells"
+    ]
+   },
+   "carriers": [
+    "Swahili (probably)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Elite-regulated exchange of gold for imported beads, ceramics and cloth through a possible trading post.",
+   "period_label": "13th-14th century (peak 1250-1350)",
+   "period_start": 1250,
+   "period_end": 1400,
+   "summary": "Great Zimbabwe rose as Mapungubwe declined, better placed for gold and for Indian Ocean routes. Manyikeni, between Chibuene and Great Zimbabwe, may have been a trading post with celadon, blue-and-white, Indo-Pacific beads and shells; Swahili probably travelled to Zimbabwe, where tens of thousands of Indian beads and a Kilwa coin have been found.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 875-877",
+    "PDF 908",
+    "PDF 945"
+   ],
+   "quotes": [
+    {
+     "text": "Between Chibuene and the region of Great Zimbabwe, a site has been found at Manyikeni that may have served as a “trading post” (dated to c. 890 C E for its oldest layers).",
+     "page": "PDF 876"
+    },
+    {
+     "text": "Swahili probably traveled from the coastal cities to Zimbabwe",
+     "page": "PDF 908"
+    }
+   ]
+  },
+  {
+   "key": "ch12_sofala_kilwa_gold_12_13c",
+   "name": "Sofala gold to Kilwa (rise of Kilwa)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sofala_coast",
+    "kilwa"
+   ],
+   "legs": [
+    {
+     "from": "sofala_coast",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "copper (for coinage)",
+     "ivory"
+    ]
+   },
+   "carriers": [
+    "people of Kilwa",
+    "earlier people of 'Mogadoxo'"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Kilwa took control of the Sofala trade; the Mahdali dynasty probably settled at Kilwa to control the gold trade.",
+   "period_label": "12th-13th century",
+   "period_start": 1100,
+   "period_end": 1300,
+   "summary": "Kilwa controlled the Sofala gold trade and rose to prominence from the twelfth century, wresting the trade from people of 'Mogadoxo' (Mogadishu or Madagascar) according to Barros; the gold and copper of its coins came from Zambia and Zimbabwe via the Sofala coast. The Mahdali dynasty (c. 1277 onward) probably aimed at controlling this gold trade.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 882",
+    "PDF 896"
+   ],
+   "quotes": [
+    {
+     "text": "South of Mafia, Kilwa controlled the Sofala gold trade, and came to prominence from the twelfth century onward.",
+     "page": "PDF 882"
+    },
+    {
+     "text": "Barros indicates that people from Kilwa took control of the Sofala trade at the expense of people from “Mogadoxo,”",
+     "page": "PDF 882"
+    },
+    {
+     "text": "The settlement of this dynasty at Kilwa probably aimed at controlling the gold trade from the Sofala coast",
+     "page": "PDF 896"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zimbabwe_sofala_kilwa_14c",
+   "name": "Kilwa's commercial empire: Zimbabwe gold via Sofala (zenith)",
+   "route_kind": "trade",
+   "waypoints": [
+    "great_zimbabwe",
+    "sofala_coast",
+    "kilwa",
+    "mafia",
+    "zanzibar",
+    "pemba"
+   ],
+   "legs": [
+    {
+     "from": "great_zimbabwe",
+     "to": "sofala_coast",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "sofala_coast",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "mafia",
+     "mode": "sea_coastal",
+     "note": "armed expedition against Mafia; taxation"
+    },
+    {
+     "from": "mafia",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "zanzibar",
+     "to": "pemba",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "ivory",
+     "copper",
+     "slaves",
+     "textiles (Kilwa-made, for the hinterland)",
+     "beads"
+    ]
+   },
+   "carriers": [
+    "Kilwa merchants",
+    "Swahili"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Primarily commercial empire with taxation; Kilwa struck gold, silver and copper coins on a trimetallic system; textiles bartered or given as gifts to hinterland clients.",
+   "period_label": "c. 1300-1374 (zenith under Hasan bin Sulayman c. 1320-1333; decline from mid-century)",
+   "period_start": 1300,
+   "period_end": 1375,
+   "summary": "The Kilwa Chronicle calls Hasan bin Sulayman 'lord of the commerce of Sofala' and of Pemba, Mafia and Zanzibar; Kilwa controlled the gold and ivory trade with Sofala, linked to the flourishing of Great Zimbabwe, and built the Great Mosque and Husuni Kubwa. A recession in Indian Ocean trade from the second half of the fourteenth century brought decline; coinage ended c. 1374.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 906-911",
+    "PDF 913",
+    "PDF 915"
+   ],
+   "quotes": [
+    {
+     "text": "lord of the commerce of Sofala and of the islands of Pemba, Mafia, Zanzibar and of a great part of the shore of the mainland",
+     "page": "PDF 907"
+    },
+    {
+     "text": "The city controlled the gold and ivory trade with Sofala and maintained relations with the interior (Ziwa country) ensuring the collection of products for",
+     "page": "PDF 907"
+    },
+    {
+     "text": "During the second half of the fourteenth century, a recession affecting the Indian Ocean trade had a significant impact on Kilwa",
+     "page": "PDF 915"
+    }
+   ]
+  },
+  {
+   "key": "ch12_biruni_hostage_gold_trade",
+   "name": "Hostage-guaranteed gold trade on the Mozambique coast (al-Biruni)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sofala_coast",
+    "zimbabwe_plateau"
+   ],
+   "legs": [
+    {
+     "from": "sofala_coast",
+     "to": "zimbabwe_plateau",
+     "mode": "land",
+     "note": "chiefs carry goods inland and return with gold"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "imported goods"
+    ]
+   },
+   "carriers": [
+    "seagoing merchants",
+    "Zanj and 'Zabaj' chiefs and elders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Chiefs and elders give themselves as hostages; goods are advanced and paid for in gold brought from the interior, after which the hostages are freed.",
+   "period_label": "early 11th century",
+   "period_start": 1000,
+   "period_end": 1050,
+   "summary": "Al-Biruni describes how seagoing merchants, distrusting the Zabaj and Zanj of the Mozambique coast, took local chiefs as hostages while goods were taken inland and exchanged for gold proportional to each share, which was then delivered to the ships.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 878-879"
+   ],
+   "quotes": [
+    {
+     "text": "the seagoing merchants do not trust the Zabaj [Malagasy? Comorians?] and the Zanj, the chiefs and elders come and offer themselves as hostages",
+     "page": "PDF 878"
+    },
+    {
+     "text": "They deliver it to their ships [and] the hostages [are freed].",
+     "page": "PDF 879"
+    }
+   ]
+  },
+  {
+   "key": "ch12_rock_crystal_cairo",
+   "name": "East African (or Malagasy) rock crystal to Cairo",
+   "route_kind": "trade",
+   "waypoints": [
+    "tsavo",
+    "zanj_coast",
+    "bab_el_mandeb",
+    "cairo"
+   ],
+   "legs": [
+    {
+     "from": "tsavo",
+     "to": "zanj_coast",
+     "mode": "land",
+     "note": "or from Madagascar via the Comoros (Allibert)"
+    },
+    {
+     "from": "zanj_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "via the Red Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rock crystal"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Raw crystal (worked beads at Shanga) exported for crystal vessels sold in Cairo.",
+   "period_label": "10th-11th century",
+   "period_start": 950,
+   "period_end": 1100,
+   "summary": "Nasir-i Khusraw saw crystal vessels in Cairo in 1046 and 1050 made from East African material; rock crystal objects in Cairo date to the tenth-eleventh centuries, after which supply dried up. Horton places the source in the interior (perhaps Tsavo), Allibert in Madagascar via the Comoros; al-Biruni speaks of crystal from the 'islands of the Zanj'.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 877"
+   ],
+   "quotes": [
+    {
+     "text": "Nasr-i Khusrau who saw crystal vessels in the Cairo market in 1046 and 1050 remarked that the material came from East Africa",
+     "page": "PDF 877"
+    },
+    {
+     "text": "Al-Birūnī writes of rock crystal coming from the islands of the Zanj.",
+     "page": "PDF 877"
+    }
+   ]
+  },
+  {
+   "key": "ch12_madagascar_chlorite_schist",
+   "name": "Malagasy chlorite-schist vessels to the Swahili coast",
+   "route_kind": "trade",
+   "waypoints": [
+    "madagascar",
+    "comoros",
+    "kilwa",
+    "pemba",
+    "manda",
+    "shanga"
+   ],
+   "legs": [
+    {
+     "from": "madagascar",
+     "to": "comoros",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "comoros",
+     "to": "kilwa",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "pemba",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pemba",
+     "to": "manda",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "manda",
+     "to": "shanga",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "chlorite-schist vessels"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 11th-15th century",
+   "period_start": 1000,
+   "period_end": 1500,
+   "summary": "Chlorite-schist vessels from Madagascar have been found at Manda (fourteenth-fifteenth century), Kilwa, Pemba (Mtambwe Mkuu, Mkia wa Ngombe) and, in smaller quantities, Shanga.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 877"
+   ],
+   "quotes": [
+    {
+     "text": "Chlorite-schist vessels from Madagascar have been found at some East African sites: at Manda (fourteenth/fifteenth century), Kilwa, Pemba (Mtambwe Mkuu, Mkia wa Ngombe), and – in smaller quantities – at Shanga.",
+     "page": "PDF 877"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gujarat_zanzibar_annual_ships",
+   "name": "Annual ships from Gujarat (Huchala) to Zanzibar",
+   "route_kind": "trade",
+   "waypoints": [
+    "gujarat",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "zanzibar",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "yellow sandalwood (return cargo, probably from Madagascar)",
+     "ambergris"
+    ],
+    "other": [
+     "white cotton",
+     "red cotton",
+     "porcelain",
+     "copper",
+     "ivory (return)",
+     "gold (return)"
+    ]
+   },
+   "carriers": [
+    "Gujaratis"
+   ],
+   "vessels": [],
+   "seasonality": "Each year",
+   "duration": "",
+   "method": "Annual trading voyages exchanging Indian cloth, porcelain and copper for African produce.",
+   "period_label": "early 13th century (Zhao Rugua)",
+   "period_start": 1200,
+   "period_end": 1250,
+   "summary": "Zhao Rugua reports that each year Huchala (Gujarat) sent ships to Zanzibar with white and red cotton, porcelain and copper; Zanzibar's products were ivory, gold, ambergris and yellow sandalwood. Beaujard thinks the gold came from Zimbabwe and the 'yellow sandalwood' from Madagascar. India grew prominent in the textile trade from the thirteenth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 879",
+    "PDF 898"
+   ],
+   "quotes": [
+    {
+     "text": "Each year, Huchala and the ports of the Dashi coast [Arabia] send ships with white cotton, porcelain, copper, [and] red cotton. The products of the country consist of elephants’ tusks, native gold, ambergris and yellow sandalwood.",
+     "page": "PDF 879"
+    },
+    {
+     "text": "Gold probably came from Zimbabwe, “yellow sandalwood” from Madagascar, and ivory from various places along the coast.",
+     "page": "PDF 879"
+    }
+   ]
+  },
+  {
+   "key": "ch12_arabia_zanzibar_annual_ships",
+   "name": "Annual ships from the Arab (Dashi) coast to Zanzibar",
+   "route_kind": "trade",
+   "waypoints": [
+    "arabia_dashi",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "arabia_dashi",
+     "to": "zanzibar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "yellow sandalwood (return cargo)",
+     "ambergris"
+    ],
+    "other": [
+     "white cotton",
+     "red cotton",
+     "porcelain",
+     "copper",
+     "ivory (return)",
+     "gold (return)"
+    ]
+   },
+   "carriers": [
+    "Arabs (Dashi)"
+   ],
+   "vessels": [],
+   "seasonality": "Each year",
+   "duration": "",
+   "method": "Annual trading voyages; Zanzibar's inhabitants of 'Dashi origin' followed Islam and wore imported blue cotton cloth.",
+   "period_label": "early 13th century (Zhao Rugua)",
+   "period_start": 1200,
+   "period_end": 1250,
+   "summary": "Alongside Gujarat, 'the ports of the Dashi coast' (Arabia) sent ships each year to Zanzibar with cottons, porcelain and copper, returning with ivory, gold, ambergris and yellow sandalwood.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 879"
+   ],
+   "quotes": [
+    {
+     "text": "They wear imported blue cotton cloths and red leather sandals",
+     "page": "PDF 879"
+    }
+   ]
+  },
+  {
+   "key": "ch12_egypt_textiles_east_africa",
+   "name": "Egyptian textiles to East Africa (WaMisri traders)",
+   "route_kind": "trade",
+   "waypoints": [
+    "egypt",
+    "bab_el_mandeb",
+    "zanj_coast"
+   ],
+   "legs": [
+    {
+     "from": "egypt",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "zanj_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Egyptian textiles",
+     "Fatimid dinars"
+    ]
+   },
+   "carriers": [
+    "traders in Egyptian fabrics ('WaMisri')"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Textiles exchanged for raw goods; Fatimid coins in the Mtambwe hoard attest the link.",
+   "period_label": "10th-12th century (before Indian dominance from the 13th c.)",
+   "period_start": 950,
+   "period_end": 1250,
+   "summary": "Egypt may have been the main exporter of textiles to East Africa before India; Allen links the coastal name 'WaMisri' to traders in Egyptian fabrics. Fatimid gold dinars in the Mtambwe hoard on Pemba attest connections with the Fatimid world.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 879",
+    "PDF 890",
+    "PDF 897"
+   ],
+   "quotes": [
+    {
+     "text": "Egypt, prior to India, may have been the main exporter of textiles to East Africa",
+     "page": "PDF 879"
+    },
+    {
+     "text": "eight Fatimid gold dinars (or copies) have been found in the Mtambwe treasure, along with 2,052 silver coins.",
+     "page": "PDF 890"
+    }
+   ]
+  },
+  {
+   "key": "ch12_south_india_beads_cowries_ceramics",
+   "name": "South Indian beads, Maldive cowries and Chinese ceramics to East Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_india",
+    "cape_comorin",
+    "maldives",
+    "kilwa",
+    "zanzibar",
+    "shanga"
+   ],
+   "legs": [
+    {
+     "from": "south_india",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "maldives",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "maldives",
+     "to": "kilwa",
+     "mode": "sea_open",
+     "note": "direct crossing"
+    },
+    {
+     "from": "kilwa",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "zanzibar",
+     "to": "shanga",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indo-Pacific glass beads",
+     "cowries",
+     "Chinese ceramics"
+    ]
+   },
+   "carriers": [
+    "South Indians",
+    "Chola Indians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Re-export of Maldive cowries and Chinese ceramics with Indian beads.",
+   "period_label": "1050-14th century",
+   "period_start": 1050,
+   "period_end": 1400,
+   "summary": "Glass beads were imported in quantity from 1050, the Indo-Pacific type coming from the Coromandel coast (and perhaps Southeast Asia before the thirteenth century). South Indians probably spread these beads and Maldive cowries and, from the thirteenth century, brought some of the Chinese ceramics found in Africa and Madagascar.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 879-880",
+    "PDF 900"
+   ],
+   "quotes": [
+    {
+     "text": "Glass beads were imported in sizeable amounts from 1050 onward",
+     "page": "PDF 879"
+    },
+    {
+     "text": "Besides Gujaratis, South Indians probably helped disseminate Indian beads and cowries from the Maldives, and, especially from the thirteenth century onward, brought some of the Chinese ceramics that have been unearthed in Africa and Madagascar.",
+     "page": "PDF 900"
+    }
+   ]
+  },
+  {
+   "key": "ch12_chaul_cambay_beads",
+   "name": "Western Indian (Chaul, Cambay) glass beads to East Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "chaul",
+    "zanj_coast"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "chaul",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "chaul",
+     "to": "zanj_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "soda-alumina glass beads"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "from the 9th century",
+   "period_start": 800,
+   "period_end": 1400,
+   "summary": "Dussubieux et al. show that from the ninth century India, especially Chaul and Cambay, exported to East Africa beads of soda-alumina glass with high uranium and low barium.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 927"
+   ],
+   "quotes": [
+    {
+     "text": "from the ninth century onward, India (especially from Chaul and Cambay) exported beads to East Africa that were made of soda-alumina glass characterized by high uranium and low barium concentrations.",
+     "page": "PDF 927"
+    }
+   ]
+  },
+  {
+   "key": "ch12_coast_tana_pare_hinterland",
+   "name": "Coast to near hinterland (Tana River, Pare)",
+   "route_kind": "trade",
+   "waypoints": [
+    "shanga",
+    "tana_river",
+    "pare_mountains"
+   ],
+   "legs": [
+    {
+     "from": "shanga",
+     "to": "tana_river",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "tana_river",
+     "to": "pare_mountains",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "glass beads",
+     "aragonite and shell beads",
+     "copper chains",
+     "coastal ceramics",
+     "cowries",
+     "textiles (presumed)"
+    ]
+   },
+   "carriers": [
+    "allied pastoralist groups (Proto-Segeju?)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trade and military alliances with hinterland groups acting as intermediaries.",
+   "period_label": "8th-13th century",
+   "period_start": 750,
+   "period_end": 1300,
+   "summary": "Alliances between Swahili towns and nearby hinterland groups (perhaps Proto-Segeju pastoralists) supplied export goods. Imports reaching inland are found along the Tana River and in North and South Pare (beads, copper chains, cowries, coastal pottery); textiles, the main import, have not survived.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 880"
+   ],
+   "quotes": [
+    {
+     "text": "Trade and military alliances between the Swahili towns and groups settled in the hinterland nearby acted as intermediaries with the interior of the continent",
+     "page": "PDF 880"
+    }
+   ]
+  },
+  {
+   "key": "ch12_coast_great_lakes",
+   "name": "Coastal goods to the Great Lakes (Munsa, Ntusi, Kibiro)",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanj_coast",
+    "ntusi",
+    "munsa",
+    "kibiro"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "ntusi",
+     "mode": "land",
+     "note": "route not specified"
+    },
+    {
+     "from": "ntusi",
+     "to": "munsa",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "munsa",
+     "to": "kibiro",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "glass beads",
+     "cowries",
+     "shell beads",
+     "ivory (worked at Ntusi)",
+     "salt (Kibiro)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "900-c. 1400",
+   "period_start": 900,
+   "period_end": 1400,
+   "summary": "Interior sites reveal the networks' reach: blue-green glass beads at Munsa (900-1200), glass beads, cowries and ivory work at Ntusi (thirteenth-fourteenth century) and beads in a c. 1400 tomb at the salt site of Kibiro; Indian Ocean trade may have contributed to the Lacustrine states.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 880",
+    "PDF 915"
+   ],
+   "quotes": [
+    {
+     "text": "Researchers estimate today that “the Indian Ocean trade may have been a factor in the development of the Lacustrine states”",
+     "page": "PDF 915"
+    }
+   ]
+  },
+  {
+   "key": "ch12_shirazi_myth_seven_ships",
+   "name": "Shirazi migration myth: seven ships from Shiraz",
+   "route_kind": "migration",
+   "waypoints": [
+    "shiraz",
+    "siraf",
+    "strait_of_hormuz",
+    "manda",
+    "shanga",
+    "mombasa",
+    "pemba",
+    "kilwa",
+    "anjouan"
+   ],
+   "legs": [
+    {
+     "from": "shiraz",
+     "to": "siraf",
+     "mode": "land",
+     "note": "Gulf port not named"
+    },
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "manda",
+     "mode": "sea_open",
+     "note": "first ship at Mandakha"
+    },
+    {
+     "from": "manda",
+     "to": "shanga",
+     "mode": "sea_coastal",
+     "note": "second ship"
+    },
+    {
+     "from": "shanga",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": "third ship at 'Yanbu' (unidentified); fourth at Mombasa"
+    },
+    {
+     "from": "mombasa",
+     "to": "pemba",
+     "mode": "sea_coastal",
+     "note": "fifth ship, 'green island'"
+    },
+    {
+     "from": "pemba",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": "sixth ship; Kilwa bought for cloth"
+    },
+    {
+     "from": "kilwa",
+     "to": "anjouan",
+     "mode": "sea_open",
+     "note": "seventh (father's) ship at Hazan"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cloth (purchase of Kilwa island)"
+    ]
+   },
+   "carriers": [
+    "Ḥasan ibn ‘Alī, 'sultan from Shiraz', and six sons"
+   ],
+   "vessels": [
+    "seven ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Migration and founding of dynasties; Kilwa island bought by encircling it with cloth.",
+   "period_label": "dated 1009 by Barros; coins point to late 10th-early 11th century; myth rewritten 15th-16th c.",
+   "period_start": 975,
+   "period_end": 1100,
+   "summary": "The Kilwa Chronicle, which 'obviously took ancient trade routes into account', has a sultan from Shiraz sail with six sons in seven ships to Manda, Shanga, Yanbu, Mombasa, Pemba, Kilwa and Anjouan; at Kilwa, 'Ali bought the island for cloth. Beaujard notes Persian influences were real in the eleventh century but the myth was largely rewritten in the fifteenth or early sixteenth century to legitimize rulers.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 885-887",
+    "PDF 889-890"
+   ],
+   "quotes": [
+    {
+     "text": "Ḥasan ibn ‘Alī, a “sultan from Shiraz,” left Persia with his six sons, aboard seven ships.",
+     "page": "PDF 885"
+    },
+    {
+     "text": "who agreed to sell the island in exchange for cloth.",
+     "page": "PDF 886"
+    }
+   ]
+  },
+  {
+   "key": "ch12_shirazi_southward_movement",
+   "name": "Shirazi movement south from the Lamu archipelago",
+   "route_kind": "migration",
+   "waypoints": [
+    "lamu",
+    "pemba",
+    "zanzibar",
+    "mafia",
+    "kilwa",
+    "comoros"
+   ],
+   "legs": [
+    {
+     "from": "lamu",
+     "to": "pemba",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pemba",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "zanzibar",
+     "to": "mafia",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mafia",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "comoros",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "coinage (silver and copper)",
+     "Islamic architecture"
+    ]
+   },
+   "carriers": [
+    "Shirazi aristocratic lineages",
+    "Swahili speakers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Population movement of related ruling families who minted coins and built distinctive mosques.",
+   "period_label": "late 10th-12th century",
+   "period_start": 975,
+   "period_end": 1150,
+   "summary": "Coins with the name 'Ali ibn al-Hasan (Mtambwe hoard, Kisimani Mafia) show a Shirazi movement from the Lamu archipelago southward in the late tenth-early eleventh century; a closely related dynasty may have ruled Pemba, Zanzibar, Mafia and Kilwa c. 1000-1150, spreading Islamic culture as far as the Comoros.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 886-887",
+    "PDF 890-891"
+   ],
+   "quotes": [
+    {
+     "text": "Coins thus provide evidence for a Shirazi movement from the Lamu archipelago southward during the late tenth to early eleventh century.",
+     "page": "PDF 887"
+    },
+    {
+     "text": "During the eleventh century, the Shirazi moved from the Kenyan coast further south (see above), spreading their Islamic culture to",
+     "page": "PDF 890"
+    }
+   ]
+  },
+  {
+   "key": "ch12_oman_zanj_comoros",
+   "name": "Omani ships to the Zanj coast and the Comoros (Idrisi)",
+   "route_kind": "trade",
+   "waypoints": [
+    "oman",
+    "zanj_coast",
+    "comoros"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "zanj_coast",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "zanj_coast",
+     "to": "comoros",
+     "mode": "sea_open",
+     "note": "Comorians also sailed to the Zanj coast in canoes and small ships"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "merchandise acquired on the Zanj coast",
+     "Comorian products"
+    ]
+   },
+   "carriers": [
+    "merchants from Oman and other countries",
+    "Comorians (Jâvaga islanders)"
+   ],
+   "vessels": [
+    "canoes and smaller ships (Comorian)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Omani ships bought on the Zanj coast and resold in the Comoros; Comorians sailed to the Zanj coast with their own products.",
+   "period_label": "11th-12th century",
+   "period_start": 1050,
+   "period_end": 1200,
+   "summary": "Idrisi writes that ships from Oman and elsewhere visited the Zanj coasts, then sailed to the islands of Jâvaga (the Comoros, in Beaujard's reading) to sell goods acquired from the Zanj, while Comorians sailed to the Zanj country in canoes and smaller ships. Beaujard sees this as a restructuring, not a decline, of Persian Gulf networks.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 888",
+    "PDF 901",
+    "PDF 918"
+   ],
+   "quotes": [
+    {
+     "text": "[The coasts of the Zanj] are visited by ships from Oman and other countries which, from there, sail to the islands of Jâvaga to sell the merchandise acquired from the Zeng.",
+     "page": "PDF 918"
+    },
+    {
+     "text": "The populations of these islands of Jâvaga sail to the Zeng country with canoes and smaller ships, bringing with them their own products",
+     "page": "PDF 918"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gulf_sharma_east_africa",
+   "name": "Persian Gulf networks via Sharma to East Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "siraf",
+    "strait_of_hormuz",
+    "sharma",
+    "shanga"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "sharma",
+     "mode": "sea_coastal",
+     "note": "along Oman and Hadramawt"
+    },
+    {
+     "from": "sharma",
+     "to": "shanga",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "East African Tana-tradition ceramics",
+     "sgraffiato ware"
+    ]
+   },
+   "carriers": [
+    "Persians (Buyid-era networks)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Fortified entrepôt serving as base for Gulf networks and migrations.",
+   "period_label": "late 10th-12th century",
+   "period_start": 975,
+   "period_end": 1200,
+   "summary": "Sharma, a fortified entrepôt on the Hadramawt coast built by Persians in the late tenth century, has yielded much East African late Tana pottery (tenth-twelfth centuries) and sgraffiato of the type found at Shanga, supporting Buyid influence and contacts with East Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 890",
+    "PDF 935"
+   ],
+   "quotes": [
+    {
+     "text": "Sharma probably served as a base for Persian Gulf networks and for migrations toward East Africa.",
+     "page": "PDF 890"
+    }
+   ]
+  },
+  {
+   "key": "ch12_zengdan_embassy_china",
+   "name": "Zengdan embassy to Song China (1071, 1083)",
+   "route_kind": "tribute",
+   "waypoints": [
+    "benadir_coast",
+    "sohar",
+    "quilon",
+    "strait_of_malacca",
+    "palembang",
+    "song_china"
+   ],
+   "legs": [
+    {
+     "from": "benadir_coast",
+     "to": "sohar",
+     "mode": "sea_open",
+     "note": "via Suhar (Oman)"
+    },
+    {
+     "from": "sohar",
+     "to": "quilon",
+     "mode": "sea_open",
+     "note": "Kulam-Malay, Malabar coast"
+    },
+    {
+     "from": "quilon",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "palembang",
+     "to": "song_china",
+     "mode": "sea_open",
+     "note": "Chinese port of arrival not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "2,000 silver lieng (offering)"
+    ]
+   },
+   "carriers": [
+    "Zanj envoy of the Zengdan chief (title A-mei lo A-mei lan = Amir-i-amiran)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "160 days",
+   "method": "Diplomatic embassy with offerings to the Song court; the same envoy returned in 1083.",
+   "period_label": "1071-1083",
+   "period_start": 1071,
+   "period_end": 1083,
+   "summary": "The Songshi records an embassy in 1071 from the chief of the Zengdan (Zangistan), bearing the Buyid title Amir-i-amiran, whose envoy took 160 days to reach China via Suhar, Kulam-Malay and Palembang; a Zanj envoy is mentioned again in 1083. The silver offering suggests trade wealth, since East Africa had no silver mines.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 889",
+    "PDF 934-935"
+   ],
+   "quotes": [
+    {
+     "text": "The African ambassador would have traveled for 160 days to reach China, going through Suḥār (in Oman), Kulam-Malay (Malabar coast), and Palembang.",
+     "page": "PDF 889"
+    },
+    {
+     "text": "The offering of 2,000 silver lieng by the representatives of Zeng-dan indicates enrichment through trade, since East Africa had no silver mines.",
+     "page": "PDF 935"
+    }
+   ]
+  },
+  {
+   "key": "ch12_qarmatian_migration",
+   "name": "Qarmatian migration from al-Hasa/Bahrain to the Benadir coast",
+   "route_kind": "migration",
+   "waypoints": [
+    "al_hasa_bahrain",
+    "strait_of_hormuz",
+    "mogadishu",
+    "marka",
+    "barawa",
+    "lamu",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "al_hasa_bahrain",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "mogadishu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mogadishu",
+     "to": "marka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "marka",
+     "to": "barawa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "barawa",
+     "to": "lamu",
+     "mode": "sea_coastal",
+     "note": "Lamu archipelago city-states"
+    },
+    {
+     "from": "lamu",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Qarmatians"
+   ],
+   "vessels": [
+    "three ships (Kilwa Chronicle, note)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Colonization and town foundation; may have introduced elder-ruled 'collective patriciate' government.",
+   "period_label": "mid- or late 11th century",
+   "period_start": 1050,
+   "period_end": 1100,
+   "summary": "According to the Kilwa Chronicle, Qarmatians from Laçah (al-Hasa and Bahrain) colonized the Benadir coast, founding Mogadishu, Barawa and Marka and city-states in the Lamu archipelago and on Zanzibar; their arrival may explain the burning of Shanga's mosque (1050-1075) and their egalitarian ideals may have shaped the waungwana system.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 891-892",
+    "PDF 936"
+   ],
+   "quotes": [
+    {
+     "text": "According to this chronicle, the Qarmatians may have colonized the Benadir coast, founding Mogadishu, Barawa, Marka, and city-states located in the Lamu archipelago and on Zanzibar, during the mid- or late eleventh century.",
+     "page": "PDF 891"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ibadi_oman_kilwa",
+   "name": "Ibadi network from Oman to Pemba and Kilwa",
+   "route_kind": "migration",
+   "waypoints": [
+    "oman",
+    "pemba",
+    "kilwa"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "pemba",
+     "mode": "sea_open",
+     "note": "Ibadi mosque at Ras Mkumbuu"
+    },
+    {
+     "from": "pemba",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": "Ibadis 'probably sailed southward'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibadi Muslims",
+    "Omani missionaries"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Religious and political networks backing rival aristocratic factions at Kilwa.",
+   "period_label": "12th-13th century",
+   "period_start": 1100,
+   "period_end": 1250,
+   "summary": "Ousted from Pemba by the Shirazi in the eleventh century, Ibadis probably sailed south; Omani documents of 1116 and c. 1200 address Ibadi leaders at Kilwa and describe a missionary sent by Oman to help them against Twelver Shiites, reflecting power struggles between aristocratic groups relying on different networks.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 888",
+    "PDF 892-893"
+   ],
+   "quotes": [
+    {
+     "text": "These Ibadis probably sailed southward: one notes a strong Ibadi influence at Kilwa from the twelfth through the thirteenth century",
+     "page": "PDF 888"
+    },
+    {
+     "text": "describes what appears to be an imaginary conversation between an Ibadi missionary – sent by Oman to help the Ibadis of Kilwa – and the leader of a rival faction",
+     "page": "PDF 892"
+    }
+   ]
+  },
+  {
+   "key": "ch12_yemen_mogadishu_12c",
+   "name": "Yemeni clans settle at Mogadishu",
+   "route_kind": "migration",
+   "waypoints": [
+    "yemen",
+    "aden",
+    "bab_el_mandeb",
+    "mogadishu"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "aden",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "mogadishu",
+     "mode": "sea_coastal",
+     "note": "around the Horn"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Qaḥtānī al-Wā’īl clan",
+    "Banū Majid",
+    "Banū Hatim (Khatimi)",
+    "Fakhr ad-Dīn group"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Settlement of sharifian/Yemeni lineages that spread Sunni Islam.",
+   "period_label": "mid-12th-13th century",
+   "period_start": 1140,
+   "period_end": 1250,
+   "summary": "Around the mid-twelfth century a Qahtani al-Wa'il family from Yemen settled at Mogadishu (Banu Majid arrived in 1159), later superseded by the Fakhr ad-Din group c. 1250; Banu Hatim from northern Yemen also arrived on the northern Swahili coast. The Sharifi movement from Yemen reached East Africa as trade expanded.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 896",
+    "PDF 940"
+   ],
+   "quotes": [
+    {
+     "text": "Around the middle of the twelfth century, a family of the Qaḥtānī al-Wā’īl clan from Yemen settled at Mogadishu, and was later superseded by the Fakhr ad-Dīn group around 1250.",
+     "page": "PDF 896"
+    }
+   ]
+  },
+  {
+   "key": "ch12_mahdali_yemen_swahili_coast",
+   "name": "Mahdali migration from Yemen down the Swahili coast",
+   "route_kind": "migration",
+   "waypoints": [
+    "yemen",
+    "aden",
+    "bab_el_mandeb",
+    "barawa",
+    "lamu",
+    "pate",
+    "mombasa",
+    "tumbatu",
+    "kilwa",
+    "anjouan"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "aden",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "barawa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "barawa",
+     "to": "lamu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "lamu",
+     "to": "pate",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "pate",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "tumbatu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "tumbatu",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": "Hasan ibn Talut founds a dynasty c. 1277"
+    },
+    {
+     "from": "kilwa",
+     "to": "anjouan",
+     "mode": "sea_open",
+     "note": "Mahdali on Anjouan in the 14th c."
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Yemeni black-on-yellow ceramics (from 1250)"
+    ]
+   },
+   "carriers": [
+    "Mahdalī (claimed sharifs)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Settlement of a sharifian lineage that seized power at Kilwa to control the Sofala gold trade.",
+   "period_label": "second half of the 13th-14th century",
+   "period_start": 1250,
+   "period_end": 1400,
+   "summary": "In the later thirteenth century Mahdali from Yemen settled at Barawa, Lamu, Pate, Mombasa, Tumbatu and Kilwa, where Hasan ibn Talut (c. 1277-1294) founded a new dynasty, probably to control Sofala gold; Yemeni black-on-yellow ware appears from 1250. Anjouan traditions record Mahdali there in the fourteenth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 896-897",
+    "PDF 917",
+    "PDF 921"
+   ],
+   "quotes": [
+    {
+     "text": "During the second half of the thirteenth century, Mahdalī from Yemen, who claimed to have sharif ancestors, settled at Barawa, Lamu, Pate, Mombasa, Tumbatu (Zanzibar), and Kilwa.",
+     "page": "PDF 896"
+    }
+   ]
+  },
+  {
+   "key": "ch12_mogadishu_aden_shihr_13c",
+   "name": "Mogadishu's annual ships to Aden and the Hadramawt (13th c.)",
+   "route_kind": "trade",
+   "waypoints": [
+    "mogadishu",
+    "bab_el_mandeb",
+    "aden",
+    "shihr"
+   ],
+   "legs": [
+    {
+     "from": "mogadishu",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "around Cape Guardafui toward the Gulf of Aden"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": "al-Shihr and other Hadramawt ports"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "East African products",
+     "silk and ceramics from eastern Asia (return via Aden)",
+     "Yemeni black-on-yellow ware"
+    ]
+   },
+   "carriers": [
+    "Mogadishu shipowners"
+   ],
+   "vessels": [],
+   "seasonality": "Annual",
+   "duration": "",
+   "method": "Annual voyages; Aden as relay for East Asian goods to Africa.",
+   "period_label": "13th century",
+   "period_start": 1200,
+   "period_end": 1300,
+   "summary": "Yemeni sources show ships from Mogadishu making annual trips to Aden, al-Shihr and other Hadramawt ports in the thirteenth century. East African products went mostly to Aden and Qays, and East Asian silks and ceramics reached Africa via Aden, the Gulf or India.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 883",
+    "PDF 897"
+   ],
+   "quotes": [
+    {
+     "text": "According to Yemeni sources, during the thirteenth century, ships from Mogadishu made annual trips to Aden",
+     "page": "PDF 883"
+    },
+    {
+     "text": "Via Aden, the Persian Gulf or directly from India, various products from eastern Asia, such as silk and ceramics, arrived on the African coast.",
+     "page": "PDF 897"
+    }
+   ]
+  },
+  {
+   "key": "ch12_mogadishu_aden_shihr_14c",
+   "name": "Mogadishu exports to Aden and al-Shihr (Rasulid archives, 14th c.)",
+   "route_kind": "trade",
+   "waypoints": [
+    "mogadishu",
+    "bab_el_mandeb",
+    "aden",
+    "shihr"
+   ],
+   "legs": [
+    {
+     "from": "mogadishu",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ambergris"
+    ],
+    "other": [
+     "ebony",
+     "ivory",
+     "copal",
+     "sesame oil",
+     "textiles",
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Mogadishu merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Recorded in Rasulid customs/administrative sources (Nūr al-ma‘ārif, Mulakhkhaṣ al-fiṭan).",
+   "period_label": "14th century",
+   "period_start": 1300,
+   "period_end": 1400,
+   "summary": "In the fourteenth century Swahili ports were linked mostly with Yemen: Rasulid archives record ships from Mogadishu at Aden and al-Shihr exporting ebony, ambergris, ivory, copal, sesame oil, textiles and slaves.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 911-912"
+   ],
+   "quotes": [
+    {
+     "text": "At this time, Swahili ports had connections mostly with Yemen.",
+     "page": "PDF 911"
+    },
+    {
+     "text": "al-Shiḥr, where the African city exported ebony, ambergris, ivory, copal, sesame oil, textiles, and slaves",
+     "page": "PDF 912"
+    }
+   ]
+  },
+  {
+   "key": "ch12_kilwa_aden_14c",
+   "name": "Kilwa-Aden link (rice, Yemeni ceramics)",
+   "route_kind": "trade",
+   "waypoints": [
+    "kilwa",
+    "mogadishu",
+    "bab_el_mandeb",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "kilwa",
+     "to": "mogadishu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mogadishu",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rice (to Aden, 1336)",
+     "Yemeni black-on-yellow ware (to Kilwa)",
+     "green-glazed monochrome ware (late 14th c.)"
+    ]
+   },
+   "carriers": [
+    "ship captained by Husayn 'from Kilwa'"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "14th century",
+   "period_start": 1300,
+   "period_end": 1400,
+   "summary": "The Mulakhkhas al-fitan records rice arriving at Aden in 1336 aboard the ship of Husayn 'from Kilwa'; Kilwa imported Yemeni black-on-yellow ware from Aden and, late in the century, green-glazed monochrome; its sultan Hasan bin Sulayman had studied at Aden.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 906-907",
+    "PDF 912"
+   ],
+   "quotes": [
+    {
+     "text": "the Mulakhkhaṣ al-fiṭan (1412) mentions the arrival of rice aboard the ship captained by Husayn “from Kilwa” in 1336",
+     "page": "PDF 912"
+    },
+    {
+     "text": "Kilwa imported black-on-yellow Yemeni ceramic ware from Aden",
+     "page": "PDF 912"
+    }
+   ]
+  },
+  {
+   "key": "ch12_red_sea_egypt_east_africa_14c",
+   "name": "Egypt and the Red Sea to Mogadishu and Kilwa (14th c.)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "myos_hormos",
+    "bab_el_mandeb",
+    "mogadishu",
+    "kilwa"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "myos_hormos",
+     "mode": "land",
+     "note": "Nile valley and desert road (not detailed)"
+    },
+    {
+     "from": "myos_hormos",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "mogadishu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mogadishu",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Mogadishu cloth (to Egypt)",
+     "Egyptian silk, linen and cotton fabrics",
+     "Egyptian glass vessels and beads",
+     "Egyptian pottery"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "14th century",
+   "period_start": 1300,
+   "period_end": 1400,
+   "summary": "Ibn Battuta reports Mogadishu's cloth exported to Egypt (a semi-periphery exporting manufactures to a core) and that Kilwa's sultan imported silk, linen and cotton fabrics from Egypt, Jerusalem and India; Egyptian glass vessels and beads reached Kilwa, and East African shards at Qusayr al-Qadim attest Red Sea relations.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 905",
+    "PDF 912-913"
+   ],
+   "quotes": [
+    {
+     "text": "was renowned for the cloth manufactured by its craftsmen, which was “exported to Egypt and elsewhere”",
+     "page": "PDF 905"
+    },
+    {
+     "text": "the sultan imports silk, linen and cotton fabrics from Egypt, Jerusalem and India",
+     "page": "PDF 913"
+    },
+    {
+     "text": "Finds of East African shards at Qusayr al-Qadim, and of Egyptian pottery in East Africa, attest to relations with the Red Sea.",
+     "page": "PDF 912"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gulf_east_africa_11_13c",
+   "name": "Persian Gulf (Qays, Hormuz) to the Swahili coast and Comoros",
+   "route_kind": "trade",
+   "waypoints": [
+    "persian_gulf",
+    "qays",
+    "hormuz",
+    "strait_of_hormuz",
+    "shanga",
+    "kilwa",
+    "comoros"
+   ],
+   "legs": [
+    {
+     "from": "persian_gulf",
+     "to": "qays",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "qays",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "shanga",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "shanga",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "comoros",
+     "mode": "sea_open",
+     "note": "sgraffiato at Mwali Mdjini and other Comorian sites"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "sgraffiato ware",
+     "Indian and Chinese ceramics (re-exported)",
+     "dates and date syrup",
+     "East African products (to Qays)"
+    ]
+   },
+   "carriers": [
+    "Persians",
+    "Indian merchants resident at Qays (1170)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Re-export of Indian and Chinese ceramics through Gulf entrepôts.",
+   "period_label": "11th-13th century (sgraffiato until the 14th c.)",
+   "period_start": 1000,
+   "period_end": 1300,
+   "summary": "Exchanges between Persia and the East African coast continued after the tenth century, a restructuring rather than a decline. Horton and Middleton argue that Indian and Chinese ceramics arrived mainly via Qays and Hormuz and that most of Shanga's trade still came from the Gulf; Gulf sgraffiato (until the fourteenth century) is found in East Africa and the Comoros, and Gulf dates and date syrup were valued imports.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 888",
+    "PDF 897",
+    "PDF 914",
+    "PDF 918",
+    "PDF 942"
+   ],
+   "quotes": [
+    {
+     "text": "one observes a restructuring rather than a decline of the Persian networks.",
+     "page": "PDF 888"
+    },
+    {
+     "text": "Indian and Chinese ceramics arrived mainly via ports of the Persian Gulf, such as Qays and Hormuz. Most of the trade to Shanga still came from the Persian Gulf.",
+     "page": "PDF 942"
+    },
+    {
+     "text": "Among agricultural products, Abū Zayd (tenth century) noticed the valorization of dates and date syrup, both imported from the Persian Gulf.",
+     "page": "PDF 914"
+    }
+   ]
+  },
+  {
+   "key": "ch12_india_maldives_southerly_route",
+   "name": "Direct southerly route from India to East Africa via the Maldives",
+   "route_kind": "navigation",
+   "waypoints": [
+    "malabar",
+    "maldives",
+    "zanzibar",
+    "kilwa",
+    "sofala_coast"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "maldives",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "maldives",
+     "to": "zanzibar",
+     "mode": "sea_open",
+     "note": "direct crossing"
+    },
+    {
+     "from": "zanzibar",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "sofala_coast",
+     "mode": "sea_coastal",
+     "note": "southern network incl. Comoros and Madagascar"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct open-sea route bypassing the northern coasts.",
+   "period_label": "13th-14th century (known earlier to al-Biruni)",
+   "period_start": 1200,
+   "period_end": 1400,
+   "summary": "Pouwels attributes the rising importance of the southern coastal network under Kilwa (Pemba, Zanzibar, Mafia, Sofala, the Comoros, Madagascar) in the thirteenth-fourteenth centuries to a direct southerly route from India through the Maldives; Beaujard notes al-Biruni had already highlighted it.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 941-942"
+   ],
+   "quotes": [
+    {
+     "text": "the growing significance of a southerly, direct route from India to the East African coast through the Maldives Islands largely accounts for the increased importance of the southern coastal network under Kilwan hegemony",
+     "page": "PDF 941"
+    }
+   ]
+  },
+  {
+   "key": "ch12_indian_ships_asian_goods_14c",
+   "name": "Indian ships carrying Chinese and Southeast Asian goods to East Africa (14th c.)",
+   "route_kind": "trade",
+   "waypoints": [
+    "longquan",
+    "north_vietnam",
+    "strait_of_malacca",
+    "calicut",
+    "gujarat",
+    "mogadishu",
+    "mombasa",
+    "kilwa"
+   ],
+   "legs": [
+    {
+     "from": "longquan",
+     "to": "north_vietnam",
+     "mode": "sea_coastal",
+     "note": "Chinese celadon and stoneware"
+    },
+    {
+     "from": "north_vietnam",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "Vietnamese stoneware and blue-and-white"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "calicut",
+     "to": "gujarat",
+     "mode": "sea_coastal",
+     "note": "Gujarat, Calicut and Maldives ships all visited East Africa"
+    },
+    {
+     "from": "gujarat",
+     "to": "mogadishu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mogadishu",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Longquan celadon",
+     "Chinese stoneware",
+     "blue-and-white porcelain (rare)",
+     "Vietnamese iron-brown stoneware",
+     "Vietnamese blue-and-white (from 1370s)",
+     "Chinese bronze mirrors",
+     "kohl sticks",
+     "glass beads"
+    ]
+   },
+   "carriers": [
+    "Indian ships (Gujarat, Calicut)",
+    "Maldivians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay trade: Indian shipping carried East and Southeast Asian goods onward to Africa.",
+   "period_label": "13th-14th century",
+   "period_start": 1250,
+   "period_end": 1400,
+   "summary": "Ships from Gujarat, Calicut and the Maldives visited East Africa, and part of the merchandise from Southeast Asia and China was probably carried by Indian ships to Mogadishu, Mombasa and Kilwa. Eastern ceramics outnumber Islamic ones; Longquan celadon dominates, northern Vietnamese stoneware (excavated at Mombasa and Songo Mnara) appears from the thirteenth-early fourteenth century and Vietnamese blue-and-white from the 1370s.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 912-913"
+   ],
+   "quotes": [
+    {
+     "text": "As already observed, part of the merchandise from Southeast Asia and China was probably carried by Indian ships sailing to Mogadishu, Mombasa, and Kilwa.",
+     "page": "PDF 912"
+    },
+    {
+     "text": "Eastern ceramics are more numerous than are Islamic ceramics",
+     "page": "PDF 912"
+    }
+   ]
+  },
+  {
+   "key": "ch12_africa_india_malay_china",
+   "name": "African products and people to India, the Malay world, Java and China (via Somnath)",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanj_coast",
+    "somnath",
+    "cape_comorin",
+    "strait_of_malacca",
+    "song_china"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "somnath",
+     "mode": "sea_open",
+     "note": "Somnath as transit port c. 1030"
+    },
+    {
+     "from": "somnath",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "toward the Malay world and Java"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "song_china",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves",
+     "African products"
+    ]
+   },
+   "carriers": [
+    "African merchants and slaves"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transit trade via Indian ports.",
+   "period_label": "11th-13th century",
+   "period_start": 1000,
+   "period_end": 1300,
+   "summary": "Al-Biruni shows Somnath in Gujarat as a transit port between Africa and the Orient around 1030; products from Africa, and people as slaves or merchants, travelled to India and further east to the Malay world, Java and China.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 897",
+    "PDF 901"
+   ],
+   "quotes": [
+    {
+     "text": "Around 1030, al-Bīrūnī sheds light on the significance of Sōmanāt (Gujarat) as a port of transit between Africa and the Orient",
+     "page": "PDF 897"
+    },
+    {
+     "text": "Products from Africa, including men, traveled to India, and further east, toward the Malay world, Java, and China: in the case of men, as slaves or merchants.",
+     "page": "PDF 901"
+    }
+   ]
+  },
+  {
+   "key": "ch12_african_slaves_india_13_15c",
+   "name": "Habashi and Zangi slaves to Gujarat, Delhi and the sultanates",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanj_coast",
+    "gujarat",
+    "delhi"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "gujarat",
+     "to": "delhi",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves (Habashī, Zangī)",
+     "men-at-arms"
+    ]
+   },
+   "carriers": [
+    "Indian vessels",
+    "Bohra merchants"
+   ],
+   "vessels": [
+    "Indian vessels",
+    "Chinese junks (Habashi guards)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slave trade supplying soldiers, guards and administrators; Habashi served as men-at-arms aboard Indian ships and Chinese junks.",
+   "period_label": "12th-15th century",
+   "period_start": 1150,
+   "period_end": 1500,
+   "summary": "Africans appear in India from the twelfth century (a Habashi founder of a mosque at Lahore; a Habashi promoted under Sultan Razziya in Delhi). Amir Khusraw distinguished Habashi from Zangi slaves from Zanzibar; Habashi were numerous in Gujarat and served as guards on Indian ships and Chinese junks, and in the fifteenth century African slaves became prominent in the Deccan, Bengal and Gujarat sultanates.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 901",
+    "PDF 914-915"
+   ],
+   "quotes": [
+    {
+     "text": "Amīr Khusraw (1253–1325), who lived in Delhi, was able to distinguish between Habashī and Zangī slaves, the latter hailing from Zanzibar and the adjacent East African littoral.",
+     "page": "PDF 914"
+    },
+    {
+     "text": "“These [Abyssinian soldiers] are the lords of this sea, and when there is just one on board a ship the pirates and the Hindu idolaters refrain from attacking.”",
+     "page": "PDF 914"
+    }
+   ]
+  },
+  {
+   "key": "ch12_gujarat_delhi_slave_tribute",
+   "name": "Gujarat's annual remittance of slaves to the Delhi sultan",
+   "route_kind": "tribute",
+   "waypoints": [
+    "gujarat",
+    "delhi"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "delhi",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "400 Hindu and Habashī slaves annually"
+    ]
+   },
+   "carriers": [
+    "ruler of Gujarat"
+   ],
+   "vessels": [],
+   "seasonality": "Annual",
+   "duration": "",
+   "method": "Annual tribute remittance of slaves.",
+   "period_label": "c. 1375",
+   "period_start": 1375,
+   "period_end": 1388,
+   "summary": "Around 1375 the ruler of Gujarat promised to remit 400 Hindu and Habashi slaves each year to the Delhi sultan Firuz Shah Tughluq.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 914"
+   ],
+   "quotes": [
+    {
+     "text": "around 1375, the ruler of this province promised to remit “400 Hindu and Habashī slaves” annually to the Delhi sultan Fīrūz Shāh Tughlūq.",
+     "page": "PDF 914"
+    }
+   ]
+  },
+  {
+   "key": "ch12_ibn_battuta_aden_mogadishu_kilwa",
+   "name": "Ibn Battuta's voyage to Mogadishu (and claimed Mombasa and Kilwa), 1331",
+   "route_kind": "voyage",
+   "waypoints": [
+    "aden",
+    "bab_el_mandeb",
+    "mogadishu",
+    "mombasa",
+    "kilwa"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "departure point inferred from 'accounts heard in Aden'"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "mogadishu",
+     "mode": "sea_coastal",
+     "note": "visit certain"
+    },
+    {
+     "from": "mogadishu",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": "probably invented"
+    },
+    {
+     "from": "mombasa",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": "probably invented"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Mogadishu cloth",
+     "Sofala gold (reported)",
+     "ivory and slaves (sultan's gifts)"
+    ]
+   },
+   "carriers": [
+    "Ibn Battūta"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Travel account; foreign traders in Mogadishu were hosted by a local household that bought and sold for them.",
+   "period_label": "1331",
+   "period_start": 1331,
+   "period_end": 1331,
+   "summary": "Ibn Battuta certainly visited Mogadishu in 1331, describing a large city of jurists whose cloth was exported to Egypt and where foreign traders depended on host households; his onward journey to Mombasa and Kilwa appears invented from accounts heard in Aden or Mogadishu (Hirsch and Fauvelle-Aymar).",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 878",
+    "PDF 905-906"
+   ],
+   "quotes": [
+    {
+     "text": "While he certainly visited Mogadishu, the rest of his journey, toward Mombasa and Kilwa, appears to have been an invention, founded upon accounts heard in Aden or Mogadishu",
+     "page": "PDF 905"
+    },
+    {
+     "text": "“The host then sells his goods for him and buys for him, and if anyone buys anything from him at too low a price, or sells to him in the absence of his host, that sale is held invalid by them.",
+     "page": "PDF 878"
+    }
+   ]
+  },
+  {
+   "key": "ch12_swahili_corridor_madagascar",
+   "name": "The 'Swahili corridor': Kilwa, the Comoros and northwest Madagascar",
+   "route_kind": "trade",
+   "waypoints": [
+    "kilwa",
+    "anjouan",
+    "dembeni",
+    "mahilaka"
+   ],
+   "legs": [
+    {
+     "from": "kilwa",
+     "to": "anjouan",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "anjouan",
+     "to": "dembeni",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "dembeni",
+     "to": "mahilaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "yellow sandalwood (from Madagascar, implied)"
+    ],
+    "other": [
+     "glass beads (Zimbabwe and Mapungubwe series)",
+     "Yemeni black-on-yellow ware",
+     "Chinese ceramics",
+     "bronze mirrors",
+     "ostrich eggshell",
+     "rice (later)",
+     "chlorite-schist"
+    ]
+   },
+   "carriers": [
+    "Swahili merchants",
+    "Comorians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "10th-14th century",
+   "period_start": 950,
+   "period_end": 1400,
+   "summary": "Arabo-Swahili expansion accelerated toward the Comoros and Madagascar from the eleventh century; Swahili merchants traded there, and Horton's 'Swahili corridor' continued from the Comoros to Madagascar, whose integration into Indian Ocean networks grew from the tenth to fourteenth centuries. Mahilaka received Zimbabwe-series beads, Yemeni wares and more Chinese ceramics in the thirteenth-fourteenth centuries.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 901",
+    "PDF 913",
+    "PDF 916-922"
+   ],
+   "quotes": [
+    {
+     "text": "Beyond the Comoros, what Horton has termed “the Swahili corridor” continued toward Madagascar.",
+     "page": "PDF 922"
+    },
+    {
+     "text": "And yet, for centuries, Swahili merchants had sailed to the Comoros, Madagascar, and, to a lesser extent, to the northern Indian Ocean.",
+     "page": "PDF 901"
+    }
+   ]
+  },
+  {
+   "key": "ch12_south_india_pepper_cardamom_forager_debt",
+   "name": "South Indian forest pepper and cardamom collected through debt relations (note)",
+   "route_kind": "trade",
+   "waypoints": [
+    "western_ghats_forests",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "western_ghats_forests",
+     "to": "malabar",
+     "mode": "land",
+     "note": "from forest foragers to lowland intermediaries"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cardamom"
+    ],
+    "other": [
+     "dyes",
+     "resins",
+     "forest products",
+     "lowland goods (advances)"
+    ]
+   },
+   "carriers": [
+    "forager groups",
+    "licensed intermediaries"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Debt bondage: intermediaries advanced lowland goods and collected forest produce; later licensed by indigenous and colonial governments in a tax-farming system.",
+   "period_label": "pre-colonial and colonial South India (undated in text)",
+   "period_start": 1000,
+   "period_end": 1800,
+   "summary": "In a note comparing East African ivory foragers, Beaujard quotes Morrison on South India, where intermediaries kept foragers perpetually in debt and collected pepper, cardamom, dyes and resins from them. The period is not specified; the years given are a broad placeholder.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 867",
+    "PDF 924-925"
+   ],
+   "quotes": [
+    {
+     "text": "Relations of debt were developed which kept foragers perpetually in hock to intermediaries who supplied them with advances of lowland goods and collected from them pepper, cardamom, dyes, resins … and other forest products.",
+     "page": "PDF 924"
+    }
+   ]
+  },
+  {
+   "key": "ch12_baobab_east_africa_india",
+   "name": "African baobab trees transplanted to India",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "zanj_coast",
+    "gujarat",
+    "mandu",
+    "bijapur"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "gujarat",
+     "to": "mandu",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "mandu",
+     "to": "bijapur",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "baobab trees"
+    ]
+   },
+   "carriers": [
+    "East Africans (Habashi) in India"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Introduction of a tree perhaps linked to a non-Muslim cult among Africans brought to India.",
+   "period_label": "14th-16th century",
+   "period_start": 1300,
+   "period_end": 1600,
+   "summary": "Baobabs seen at Mandu and Bijapur in the fifteenth-sixteenth centuries may have been imported with the Habashi presence; it has been argued this reflects survival of a non-Muslim cult among East Africans brought to India.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 948"
+   ],
+   "quotes": [
+    {
+     "text": "The importation of baobab trees, seen at Mandu and Bījāpur during the fifteenth and sixteenth centuries, may date from this period.",
+     "page": "PDF 948"
+    }
+   ]
+  },
+  {
+   "key": "ch12_indian_weaving_to_shanga",
+   "name": "Indian weaving and craft technology to Shanga",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "gujarat",
+    "shanga"
+   ],
+   "legs": [
+    {
+     "from": "gujarat",
+     "to": "shanga",
+     "mode": "sea_open",
+     "note": "Indian source region not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "weaving technology",
+     "bead drilling",
+     "metallurgy"
+    ]
+   },
+   "carriers": [
+    "Indians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Technology transfer through contact with Indian traders and settlers.",
+   "period_label": "10th-11th century",
+   "period_start": 950,
+   "period_end": 1100,
+   "summary": "The weaving industry introduced at Shanga around the eleventh century may have derived from Indian technology; Horton also sees Indian influence there in bead drilling and metallurgy. Indians had long been present on the African coast.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 897-898"
+   ],
+   "quotes": [
+    {
+     "text": "The introduction of a weaving industry at Shanga around the eleventh century may have resulted from contacts with Indian technology.",
+     "page": "PDF 898"
+    }
+   ]
+  },
+  {
+   "key": "ch12_biruni_sea_of_berbers_limit",
+   "name": "Al-Biruni's 'sea of the Berbers' from Aden to Sofala (southern navigation limit)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "zanj_coast",
+    "sofala_coast"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "zanj_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "zanj_coast",
+     "to": "sofala_coast",
+     "mode": "sea_coastal",
+     "note": "no ship ventured beyond Sofala"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Geographical knowledge of the navigable limit; al-Biruni knew the Indian Ocean joined the Atlantic beyond.",
+   "period_label": "early 11th century",
+   "period_start": 1000,
+   "period_end": 1050,
+   "summary": "Al-Biruni defined the sea of the Berbers as stretching from Aden to Sofala, beyond which no ship ventured because of the risks, and knew the Indian Ocean joined the Atlantic off southern Africa, unlike Idrisi who followed Ptolemy's closed ocean.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 900"
+   ],
+   "quotes": [
+    {
+     "text": "The sea of the Berbers stretches from Aden to Sufala of the Zanj, beyond which no ship ventures because of the great risks involved.",
+     "page": "PDF 900"
+    }
+   ]
+  }
+ ]
+}

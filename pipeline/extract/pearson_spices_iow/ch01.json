@@ -1,0 +1,2785 @@
+{
+ "book_id": "pearson_spices_iow",
+ "chapter": {
+  "number": 1,
+  "label": "Article 1",
+  "title": "Colloquies on the Simples and Drugs of India: Cinnamon, Cloves, Mace and Nutmeg, Pepper — Garcia da Orta",
+  "pdf_pages": [
+   41,
+   90
+  ],
+  "printed_pages": "1-50 (Markham translation pp. 119-136, 213-221, 272-276, 367-376)",
+  "summary": "Extracts from Garcia da Orta's 1563 Colloquies (Goa), in Clements Markham's translation, framed as dialogues between Orta and the Spanish doctor Ruano. Orta says true cinnamon grows only in Ceylon (sold through a royal agent, 10 cruzados a quintal), and that poorer 'canela' from Malabar and Java goes to Cambay, Chaul and Dabul and then to the Balaghat. Cloves grow only on five Maluku islands and go to Malacca and 'all parts of the world'; nutmeg and mace come only from Banda. Pepper comes chiefly from Malabar, between Cape Comorin and Cannanore, and also from Sumatra, Malacca, Sunda, Java and Kedah; long pepper comes from Bengal and Java. He describes the old Chinese junk trade from China via Malacca, Ceylon and Malabar to Hormuz and Arabia, where merchants carried goods on to Aleppo, Damascus and Alexandria. He also covers the Portuguese shipments to Lisbon (the India House), pepper consumed mainly in Germany and Flanders, pepper smuggled to the Red Sea 'against the orders of the king', and Magellan's voyage to the Moluccas. Prices, harvest seasons and processing are given throughout.",
+  "period_label": "c. 1534-1563 (Orta in India), with recollections of earlier Chinese trade",
+  "period_start": 1400,
+  "period_end": 1563
+ },
+ "places": [
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Ceylon",
+    "Chingualas",
+    "Genalabitas",
+    "Taprobane"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Only source of the best (true) cinnamon. The trees are so plentiful that the price is very low, but for over thirty years it could be bought only from the king's agent. The quintal is worth ten cruzados. Only Ceylon cinnamon is sent to Portugal.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.6",
+    "p.7",
+    "p.13",
+    "p.14",
+    "p.15",
+    "p.18"
+   ],
+   "quote": {
+    "text": "they are numerous, so that the price is very low in Ceylon. For more than thirty years it has not been possible to buy any, except from the agent of the king.",
+    "page": "p.13"
+   }
+  },
+  {
+   "key": "colombo",
+   "name": "Colombo",
+   "historical_names": [],
+   "modern_location": "Colombo, Sri Lanka",
+   "type": "port",
+   "lat": 6.94,
+   "lon": 79.85,
+   "coord_confidence": "exact",
+   "role": "Translator's note: Martin Affonso de Sousa landed at Colombo early in 1537, probably accompanied by Orta.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.19"
+   ],
+   "quote": {
+    "text": "when that captain landed at Colombo soon afterwards, Orta probably accompanied him",
+    "page": "p.19"
+   }
+  },
+  {
+   "key": "chilam_rocks",
+   "name": "Rocks of Chilam (Adam's Bridge)",
+   "historical_names": [
+    "Chilam"
+   ],
+   "modern_location": "Adam's Bridge / Gulf of Mannar shoals, between India and Sri Lanka",
+   "type": "strait",
+   "lat": 9.12,
+   "lon": 79.52,
+   "coord_confidence": "approximate",
+   "role": "Rocks between Ceylon and India where, by Chinese records, 200 junks were lost.",
+   "spices": [],
+   "pages": [
+    "p.5",
+    "p.16"
+   ],
+   "quote": {
+    "text": "They also say that 200 junks have been lost on the rocks of Chilam.",
+    "page": "p.5"
+   }
+  },
+  {
+   "key": "beadala",
+   "name": "Beadala (Vedalai)",
+   "historical_names": [
+    "Beadalla"
+   ],
+   "modern_location": "Vedalai, Gulf of Mannar, Tamil Nadu, India",
+   "type": "port",
+   "lat": 9.27,
+   "lon": 79.12,
+   "coord_confidence": "approximate",
+   "role": "Site of de Sousa's 1538 victory over the Zamorin's paraus (57 taken); Orta seems to have been present.",
+   "spices": [],
+   "pages": [
+    "p.6",
+    "p.19"
+   ],
+   "quote": {
+    "text": "On the 15th of February 1538 the battle of Beadala was fought, and Orta seems to have been present. Beadala was in the Gulf of Manaar.",
+    "page": "p.19"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.0,
+   "coord_confidence": "region",
+   "role": "Main pepper country, from Cape Comorin to Cannanore, where much more pepper is eaten than anywhere else. Also grows bad wild 'thick' cinnamon worth about a quarter-cruzado a quintal. Chinese junks traded here.",
+   "spices": [
+    "pepper",
+    "white pepper",
+    "cinnamon (inferior)"
+   ],
+   "pages": [
+    "p.6",
+    "p.9",
+    "p.13",
+    "p.15",
+    "p.39",
+    "p.40"
+   ],
+   "quote": {
+    "text": "The greatest quantity of this pepper is in Malabar, or along the coast from Cape Comorin to Cananore.",
+    "page": "p.39"
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin (Mount Cory)",
+   "historical_names": [
+    "Mount Cory",
+    "promontory of Cory"
+   ],
+   "modern_location": "Kanyakumari, Tamil Nadu, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Southern end of the Malabar pepper coast, opposite Ceylon.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.16",
+    "p.18",
+    "p.39"
+   ],
+   "quote": {
+    "text": "The island of Ceylon, a mountainous country, which is opposite Mount Cory, which is the Cape of Comorin",
+    "page": "p.16"
+   }
+  },
+  {
+   "key": "cannanore",
+   "name": "Cannanore",
+   "historical_names": [
+    "Cananore",
+    "Cananor"
+   ],
+   "modern_location": "Kannur, Kerala, India",
+   "type": "port",
+   "lat": 11.87,
+   "lon": 75.37,
+   "coord_confidence": "exact",
+   "role": "Northern limit of the main pepper zone; the few trees north of it are consumed locally.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.39",
+    "p.40"
+   ],
+   "quote": {
+    "text": "though there are some trees to the north of Cananor, they are so few that we do not take account of them, as the people of the country consume all that is gathered.",
+    "page": "p.40"
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "The Chinese had a fortified factory here, the 'China Cota'. Its ruler, the Zamorin, fought the Portuguese at Cochin.",
+   "spices": [],
+   "pages": [
+    "p.5",
+    "p.6"
+   ],
+   "quote": {
+    "text": "In Calicut they had a fortified factory, which still exists, and is called China Cota, or the fort of the Chinese.",
+    "page": "p.5"
+   }
+  },
+  {
+   "key": "cochin",
+   "name": "Cochin",
+   "historical_names": [],
+   "modern_location": "Kochi, Kerala, India",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "Portuguese-held port with 'the greatest quantity of black pepper'. Black pepper usually sold at 2½ cruzados a quintal and long pepper at 5 (15-20 in a year of high demand). The King of Cochin had white pepper trees.",
+   "spices": [
+    "pepper",
+    "long pepper",
+    "white pepper"
+   ],
+   "pages": [
+    "p.5",
+    "p.28",
+    "p.44",
+    "p.46"
+   ],
+   "quote": {
+    "text": "This long pepper is worth at Cochin, where there is the greatest quantity of black pepper, 5 cruzados the quintal",
+    "page": "p.44"
+   }
+  },
+  {
+   "key": "repelim",
+   "name": "Repelim",
+   "historical_names": [
+    "Repelin"
+   ],
+   "modern_location": "near Kochi, Kerala, India (Edappally area)",
+   "type": "inland_city",
+   "lat": 10.02,
+   "lon": 76.31,
+   "coord_confidence": "approximate",
+   "role": "Seat of a king four leagues from Cochin, sacked by Martin Affonso de Sousa in 1536; Orta was an eyewitness.",
+   "spices": [],
+   "pages": [
+    "p.6"
+   ],
+   "quote": {
+    "text": "Repelin is four leagues from Cochin, and there the stone remained until 1536.",
+    "page": "p.6"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Orta's home and the setting of the dialogues. Bad wild cinnamon also grows here, and conserves come here from Banda and Ormuz.",
+   "spices": [
+    "cinnamon (wild)"
+   ],
+   "pages": [
+    "p.3",
+    "p.13",
+    "p.28",
+    "p.47"
+   ],
+   "quote": {
+    "text": "The trees that yield bad canela in Malabar and Goa are much smaller than those of Ceylon, and are all wild, growing of themselves.",
+    "page": "p.13"
+   }
+  },
+  {
+   "key": "dabhol",
+   "name": "Dabul (Dabhol)",
+   "historical_names": [
+    "Dabul"
+   ],
+   "modern_location": "Dabhol, Maharashtra, India",
+   "type": "port",
+   "lat": 17.59,
+   "lon": 73.17,
+   "coord_confidence": "exact",
+   "role": "One of the ports where Malabar people sold their cinnamon, for onward carriage to the Balaghat.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.15"
+   ],
+   "quote": {
+    "text": "The Malabar people take their canela to Cambaya, Chaul, and Dabul for sale, and thence it is taken to Balaguate.",
+    "page": "p.15"
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Chaul",
+   "historical_names": [],
+   "modern_location": "Chaul, Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "Market for Malabar cinnamon bound for the Balaghat.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.15"
+   ],
+   "quote": {
+    "text": "The Malabar people take their canela to Cambaya, Chaul, and Dabul for sale",
+    "page": "p.15"
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay",
+   "historical_names": [
+    "Cambaya"
+   ],
+   "modern_location": "Khambhat, Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "Market for Malabar cinnamon.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.15"
+   ],
+   "quote": {
+    "text": "The Malabar people take their canela to Cambaya, Chaul, and Dabul for sale",
+    "page": "p.15"
+   }
+  },
+  {
+   "key": "balaghat",
+   "name": "Balaghat (Deccan plateau)",
+   "historical_names": [
+    "Balaguate",
+    "Balagate"
+   ],
+   "modern_location": "Deccan plateau above the Western Ghats, India",
+   "type": "region",
+   "lat": 17.0,
+   "lon": 75.0,
+   "coord_confidence": "region",
+   "role": "Inland upland that received Malabar cinnamon from the coastal ports and Malabar pepper carried on oxen.",
+   "spices": [
+    "pepper",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.15",
+    "p.40",
+    "p.47"
+   ],
+   "quote": {
+    "text": "some taken to Balaguate on oxen",
+    "page": "p.39-40"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Ormuz (Hormuz)",
+   "historical_names": [
+    "Ormuz",
+    "Jeru"
+   ],
+   "modern_location": "Hormuz island, Iran",
+   "type": "emporium",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Where Chinese junks (400, according to their books) brought cinnamon, cassia and other goods. Merchants bought there for Alexandria, Aleppo and Damascus. Cinnamon was called 'Darcuini' (Chinese bark) there. Peaches and conserves came from Persia via Ormuz.",
+   "spices": [
+    "cinnamon",
+    "cassia"
+   ],
+   "pages": [
+    "p.2",
+    "p.5",
+    "p.7",
+    "p.11",
+    "p.17",
+    "p.47"
+   ],
+   "quote": {
+    "text": "there were 400 junks which entered the port of the island Jeru, now called Ormuz.",
+    "page": "p.5"
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Gida (Jeddah)",
+   "historical_names": [
+    "Gida"
+   ],
+   "modern_location": "Jeddah, Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "One of two gateways (with Ormuz) through which cinnamon reached Aleppo.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.17"
+   ],
+   "quote": {
+    "text": "It is Aleppo, a principal city of Syria, whither the canela comes by Ormuz and Gida, where they sell it.",
+    "page": "p.17"
+   }
+  },
+  {
+   "key": "aleppo",
+   "name": "Aleppo",
+   "historical_names": [],
+   "modern_location": "Aleppo, Syria",
+   "type": "inland_city",
+   "lat": 36.2,
+   "lon": 37.16,
+   "coord_confidence": "exact",
+   "role": "'Principal city of Syria' and market for cinnamon and cassia arriving via Ormuz and Jeddah; source of the drug name 'cinamomo allipitinio'.",
+   "spices": [
+    "cinnamon",
+    "cassia"
+   ],
+   "pages": [
+    "p.2",
+    "p.7",
+    "p.17"
+   ],
+   "quote": {
+    "text": "From Ormuz it was taken to Aleppo, a principal city of Syria.",
+    "page": "p.2"
+   }
+  },
+  {
+   "key": "damascus",
+   "name": "Damascus",
+   "historical_names": [],
+   "modern_location": "Damascus, Syria",
+   "type": "inland_city",
+   "lat": 33.51,
+   "lon": 36.29,
+   "coord_confidence": "exact",
+   "role": "Destination of goods bought at Ormuz and the Arabian coast.",
+   "spices": [],
+   "pages": [
+    "p.7"
+   ],
+   "quote": {
+    "text": "convey the merchandize to Alexandria, Aleppo, and Damascus",
+    "page": "p.7"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Destination of cinnamon renamed 'cinamomo' to get a better price from the Greeks.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.7"
+   ],
+   "quote": {
+    "text": "They send the same to Alexandria and the other places mentioned above, changing the name so as to get a better price from the Greeks",
+    "page": "p.7"
+   }
+  },
+  {
+   "key": "arabia_coast",
+   "name": "Coast of Arabia",
+   "historical_names": [],
+   "modern_location": "southern Arabian coast (Yemen/Oman)",
+   "type": "region",
+   "lat": 14.5,
+   "lon": 49.0,
+   "coord_confidence": "region",
+   "role": "Where Chinese traders unloaded goods for merchants to carry on to the Levant.",
+   "spices": [],
+   "pages": [
+    "p.7"
+   ],
+   "quote": {
+    "text": "They carry all to Ormuz or to the coast of Arabia, where merchants come to buy",
+    "page": "p.7"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "region",
+   "role": "Home of the Chinese who long navigated to India, bringing gold, silk, porcelain, musk, copper, seed-pearls and alum. China grows no cinnamon (it comes from Malacca) but consumes Southeast Asian pepper. Chinese carried cloves to China, India, Persia and Arabia.",
+   "spices": [
+    "pepper",
+    "cassia"
+   ],
+   "pages": [
+    "p.5",
+    "p.6",
+    "p.15",
+    "p.26",
+    "p.39"
+   ],
+   "quote": {
+    "text": "The Chinese have navigated to this land from a very remote period",
+    "page": "p.5"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Where the Chinese sold goods and bought sandalwood, nutmeg, mace, cloves and aloes. Destination of Maluku cloves and source of China's cinnamon. Some inferior pepper and white pepper grow 'in the parts of Malacca'.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace",
+    "pepper"
+   ],
+   "pages": [
+    "p.6",
+    "p.15",
+    "p.25",
+    "p.27",
+    "p.39",
+    "p.44"
+   ],
+   "quote": {
+    "text": "They sell some in Malacca and bring thence sandal, nutmegs and mace, cloves, and aloes.",
+    "page": "p.6"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [],
+   "modern_location": "Java, Indonesia",
+   "type": "production_region",
+   "lat": -7.5,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Source of pepper, cardamoms, inferior cinnamon ('caismanis', sweet bark) and long pepper. The Javanese prefer the larger 'mother of clove'.",
+   "spices": [
+    "pepper",
+    "long pepper",
+    "cinnamon (inferior)",
+    "cardamom"
+   ],
+   "pages": [
+    "p.6",
+    "p.7",
+    "p.10",
+    "p.25",
+    "p.39",
+    "p.44"
+   ],
+   "quote": {
+    "text": "They also go to Java, and obtain pepper, cardamoms, and other drugs",
+    "page": "p.6"
+   }
+  },
+  {
+   "key": "sunda_islands",
+   "name": "Sunda",
+   "historical_names": [
+    "Sunda"
+   ],
+   "modern_location": "West Java, Indonesia",
+   "type": "production_region",
+   "lat": -6.5,
+   "lon": 106.5,
+   "coord_confidence": "region",
+   "role": "Secondary pepper source.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.39"
+   ],
+   "quote": {
+    "text": "There is some in Sunda and Java, and in Queda and other places",
+    "page": "p.39"
+   }
+  },
+  {
+   "key": "kedah",
+   "name": "Queda (Kedah)",
+   "historical_names": [
+    "Queda"
+   ],
+   "modern_location": "Kedah, Malaysia",
+   "type": "port",
+   "lat": 5.85,
+   "lon": 100.4,
+   "coord_confidence": "exact",
+   "role": "Secondary pepper source.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.39"
+   ],
+   "quote": {
+    "text": "There is some in Sunda and Java, and in Queda and other places",
+    "page": "p.39"
+   }
+  },
+  {
+   "key": "martaban",
+   "name": "Martaban",
+   "historical_names": [],
+   "modern_location": "Mottama, Myanmar",
+   "type": "port",
+   "lat": 16.53,
+   "lon": 97.6,
+   "coord_confidence": "exact",
+   "role": "Market for Southeast Asian pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.39"
+   ],
+   "quote": {
+    "text": "and is also taken to Martaban and Pegu",
+    "page": "p.39"
+   }
+  },
+  {
+   "key": "pegu",
+   "name": "Pegu",
+   "historical_names": [],
+   "modern_location": "Bago, Myanmar",
+   "type": "port",
+   "lat": 17.33,
+   "lon": 96.48,
+   "coord_confidence": "exact",
+   "role": "Market for Southeast Asian pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.39"
+   ],
+   "quote": {
+    "text": "and is also taken to Martaban and Pegu",
+    "page": "p.39"
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal",
+   "historical_names": [],
+   "modern_location": "Bengal (India/Bangladesh)",
+   "type": "region",
+   "lat": 22.95,
+   "lon": 88.4,
+   "coord_confidence": "region",
+   "role": "Home of long pepper ('Pimpilim'), 500 leagues from Malabar. Black pepper sold there at 12 cruzados a quintal and long pepper at 14.",
+   "spices": [
+    "long pepper",
+    "pepper"
+   ],
+   "pages": [
+    "p.40",
+    "p.41",
+    "p.44"
+   ],
+   "quote": {
+    "text": "The usual price of black pepper at Cochin is 2½ cruzados, but in Bengal 12 cruzados; while the long pepper sells in Bengal at 14 cruzados.",
+    "page": "p.44"
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Maluco (Moluccas)",
+   "historical_names": [
+    "Maluco"
+   ],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.8,
+   "lon": 127.4,
+   "coord_confidence": "region",
+   "role": "The only place cloves bear fruit: five islands (Ternate, Tidore, Motil, Makian, Bachan) subject to the King of Portugal, from which cloves are 'distributed over all parts of the world'. Harvest runs from mid-September to January-February; cloves are dried 3-4 days before sale.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.23",
+    "p.24",
+    "p.25",
+    "p.26"
+   ],
+   "quote": {
+    "text": "Returning to the cloves, I say that they are only found in these islands of Maluco, which are five in number, and from there they are distributed over all parts of the world.",
+    "page": "p.24"
+   }
+  },
+  {
+   "key": "ternate",
+   "name": "Ternate",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.79,
+   "lon": 127.38,
+   "coord_confidence": "exact",
+   "role": "Clove island whose king refused to help the Spaniards, later became a Christian, and was known to Orta at Goa.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.24",
+    "p.26"
+   ],
+   "quote": {
+    "text": "The king of one of the islands, called Ternate, when it was proposed to him that he should help the Spaniards, said that the clove was given by God to the Portuguese",
+    "page": "p.24"
+   }
+  },
+  {
+   "key": "tidore",
+   "name": "Tidore",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.68,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "One of the five clove islands (listed in the translator's footnote).",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.26"
+   ],
+   "quote": {
+    "text": "Ternate, Tidore, Motil, Makian, Bachem.",
+    "page": "p.26"
+   }
+  },
+  {
+   "key": "motir",
+   "name": "Motil (Moti)",
+   "historical_names": [
+    "Motil"
+   ],
+   "modern_location": "Moti, North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.46,
+   "lon": 127.42,
+   "coord_confidence": "exact",
+   "role": "One of the five clove islands.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.26"
+   ],
+   "quote": {
+    "text": "Ternate, Tidore, Motil, Makian, Bachem.",
+    "page": "p.26"
+   }
+  },
+  {
+   "key": "makian",
+   "name": "Makian",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.33,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "One of the five clove islands.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.26"
+   ],
+   "quote": {
+    "text": "Ternate, Tidore, Motil, Makian, Bachem.",
+    "page": "p.26"
+   }
+  },
+  {
+   "key": "bacan",
+   "name": "Bachem (Bacan)",
+   "historical_names": [
+    "Bachem"
+   ],
+   "modern_location": "Bacan, North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -0.62,
+   "lon": 127.55,
+   "coord_confidence": "exact",
+   "role": "One of the five clove islands.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.26"
+   ],
+   "quote": {
+    "text": "Ternate, Tidore, Motil, Makian, Bachem.",
+    "page": "p.26"
+   }
+  },
+  {
+   "key": "halmahera",
+   "name": "Geloulo (Gilolo / Halmahera)",
+   "historical_names": [
+    "Geloulo",
+    "Gilolo",
+    "Batechina"
+   ],
+   "modern_location": "Halmahera, North Maluku, Indonesia",
+   "type": "island",
+   "lat": 0.9,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Called by Orta the principal clove island, which he says gave the Spanish name 'cravo girofe'; the translator rejects the etymology.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.26"
+   ],
+   "quote": {
+    "text": "the principal island is called Geloulo, and for this reason they call the clove in Spain Cravo GIROFE",
+    "page": "p.26"
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda",
+   "historical_names": [],
+   "modern_location": "Banda Islands, Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "Native place of the nutmeg, belonging to the King of Portugal. Nutmeg trees in Maluco and Ceylon bear no fruit. Nutmeg rind conserve in vinegar or sugar, and mace oil (much used in Banda), come from here.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.27",
+    "p.31",
+    "p.32",
+    "p.34",
+    "p.36"
+   ],
+   "quote": {
+    "text": "Banda, the native place of the nutmeg, belongs to the King our Lord. Some writers on Peru say that it is in Maluco, but this is not so; for the tree there does not bear fruit, and it is the same in Ceylon.",
+    "page": "p.31"
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique",
+   "historical_names": [],
+   "modern_location": "Ilha de Moçambique, Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "Wintering stop for Portuguese ships carrying pepper home; a governor unloaded his leaking pepper ship here.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.3",
+    "p.46"
+   ],
+   "quote": {
+    "text": "when he was wintering in Mozambique, he found that his ship was making much water and was unfit to go to sea. So he unloaded the ship and, to pass the time, he examined the pepper",
+    "page": "p.46"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Many Portuguese had sailed the coast from here to Mozambique and Melinde.",
+   "spices": [],
+   "pages": [
+    "p.3"
+   ],
+   "quote": {
+    "text": "From the Cape of Good Hope to Mozambique and Melinde many persons have been along the coast",
+    "page": "p.3-4"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon (India House)",
+   "historical_names": [
+    "India House"
+   ],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Destination of Ceylon cinnamon and of pepper stored in the India House.",
+   "spices": [
+    "pepper",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.10",
+    "p.14",
+    "p.46"
+   ],
+   "quote": {
+    "text": "it would be found much better in the India House in Portugal, where the pepper is older and more rubbed.",
+    "page": "p.46"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Flanders (Antwerp)",
+   "historical_names": [
+    "Flanders"
+   ],
+   "modern_location": "Belgium",
+   "type": "region",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "region",
+   "role": "Germany and Flanders consume most of the pepper the Portuguese bring.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.1",
+    "p.39"
+   ],
+   "quote": {
+    "text": "they should consume the smallest part while Germany and Flanders use the rest",
+    "page": "p.39"
+   }
+  },
+  {
+   "key": "germany",
+   "name": "Germany",
+   "historical_names": [],
+   "modern_location": "Germany",
+   "type": "region",
+   "lat": 50.1,
+   "lon": 8.7,
+   "coord_confidence": "region",
+   "role": "Major consumer of Portuguese pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.1",
+    "p.39"
+   ],
+   "quote": {
+    "text": "It is true that the Germans and Flemings eat pepper",
+    "page": "p.1"
+   }
+  },
+  {
+   "key": "red_sea",
+   "name": "Red Sea",
+   "historical_names": [],
+   "modern_location": "Red Sea",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Destination of much Malabar pepper smuggled by 'Moors' against the Portuguese king's orders. The Portuguese sail it every year.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.14",
+    "p.40"
+   ],
+   "quote": {
+    "text": "and a large quantity goes to the Red Sea, against the orders of the king, but nothing can be so well guarded but that much will be taken to the westward by the Moors.",
+    "page": "p.40"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Strait of the Red Sea",
+   "historical_names": [],
+   "modern_location": "Bab el-Mandeb",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Red Sea, where fables claimed cinnamon floated on the water.",
+   "spices": [],
+   "pages": [
+    "p.14"
+   ],
+   "quote": {
+    "text": "in the strait of the Red Sea cinnamons and laurels cover the water when the sea rises",
+    "page": "p.14"
+   }
+  },
+  {
+   "key": "persia",
+   "name": "Persia",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "region",
+   "lat": 32.0,
+   "lon": 53.0,
+   "coord_confidence": "region",
+   "role": "Source of the peaches and conserves that reached India via Ormuz; Chinese carried cloves there.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.26",
+    "p.47"
+   ],
+   "quote": {
+    "text": "Those you are eating are from Persia, for all the fruit of Ormuz comes from there",
+    "page": "p.47"
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "San Lourenço (Madagascar)",
+   "historical_names": [
+    "San Lourenco"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Grows a clove-scented fruit (Ravensara), mistaken by visiting traders for cinnamon or clove.",
+   "spices": [],
+   "pages": [
+    "p.4",
+    "p.29"
+   ],
+   "quote": {
+    "text": "the natives of the island of San Lourenco, who are very barbarous, showed some men who came to trade with a fruit of the size of a filbert without a head, and as it smelt like a clove",
+    "page": "p.4"
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Castile (Spain)",
+   "historical_names": [
+    "Castille"
+   ],
+   "modern_location": "Spain (Seville as departure port)",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "approximate",
+   "role": "Magellan fitted out his ships under Castile; later Castilian expeditions also reached Maluco.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.24"
+   ],
+   "quote": {
+    "text": "went over to Castille, fitted out armed ships, and discovered a strait, before unknown, which led by another route to Maluco.",
+    "page": "p.24"
+   }
+  },
+  {
+   "key": "strait_of_magellan",
+   "name": "Strait of Magellan",
+   "historical_names": [],
+   "modern_location": "Southern Chile",
+   "type": "strait",
+   "lat": -53.5,
+   "lon": -70.9,
+   "coord_confidence": "exact",
+   "role": "'A strait, before unknown, which led by another route to Maluco.'",
+   "spices": [],
+   "pages": [
+    "p.24"
+   ],
+   "quote": {
+    "text": "discovered a strait, before unknown, which led by another route to Maluco",
+    "page": "p.24"
+   }
+  },
+  {
+   "key": "greece",
+   "name": "The Greeks (Greek lands)",
+   "historical_names": [],
+   "modern_location": "Greece / eastern Mediterranean",
+   "type": "region",
+   "lat": 38.0,
+   "lon": 23.7,
+   "coord_confidence": "region",
+   "role": "Ancient consumers of cassia and cinnamon who never learned their true origin because of relay trade and middlemen's fables.",
+   "spices": [
+    "cassia",
+    "cinnamon"
+   ],
+   "pages": [
+    "p.2",
+    "p.7"
+   ],
+   "quote": {
+    "text": "Neither the Greeks nor the Arabs knew the cassia, and this was on account of the great distance and the little communication with the region where it grew.",
+    "page": "p.2"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.0,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.5"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and Java, Indonesia",
+   "type": "strait",
+   "lat": -5.9,
+   "lon": 105.8,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.6"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Between Iran and Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.11"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [],
+   "modern_location": "Northeastern tip of Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.40"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palk_strait",
+   "name": "Palk Strait",
+   "historical_names": [],
+   "modern_location": "Between India and Sri Lanka",
+   "type": "strait",
+   "lat": 9.9,
+   "lon": 79.6,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.44"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore_strait",
+   "name": "Singapore Strait",
+   "historical_names": [],
+   "modern_location": "South of Singapore",
+   "type": "strait",
+   "lat": 1.2,
+   "lon": 104.0,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.15"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch01_chinese_junks_to_ormuz",
+   "name": "Chinese junk voyages: China - Malacca - Ceylon - Malabar - Ormuz/Arabia",
+   "route_kind": "trade",
+   "waypoints": [
+    "china",
+    "melaka",
+    "strait_of_malacca",
+    "sri_lanka",
+    "chilam_rocks",
+    "cape_comorin",
+    "malabar",
+    "calicut",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": "selling gold, silk, porcelain, musk, copper, seed-pearls, alum"
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "buying sandal, nutmeg, mace, cloves, aloes"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "loading cheap good cinnamon; sailors gather wild cinnamon"
+    },
+    {
+     "from": "sri_lanka",
+     "to": "chilam_rocks",
+     "mode": "sea_coastal",
+     "note": "200 junks said lost on the rocks of Chilam"
+    },
+    {
+     "from": "chilam_rocks",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "malabar",
+     "mode": "sea_coastal",
+     "note": "pepper, cardamom, other drugs"
+    },
+    {
+     "from": "malabar",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": "Chinese fortified factory 'China Cota'"
+    },
+    {
+     "from": "calicut",
+     "to": "hormuz",
+     "mode": "sea_open",
+     "note": "or to the coast of Arabia; 400 junks recorded at Ormuz"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon",
+     "cassia",
+     "nutmeg",
+     "mace",
+     "cloves",
+     "pepper",
+     "cardamom"
+    ],
+    "other": [
+     "gold",
+     "silk",
+     "porcelain",
+     "musk",
+     "copper",
+     "seed-pearls",
+     "alum",
+     "sandalwood",
+     "aloes"
+    ]
+   },
+   "carriers": [
+    "Chinese merchants"
+   ],
+   "vessels": [
+    "junks ('long vessels, which have their bows and sterns alike')"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Long-distance peddling voyage, trading at each stop; cinnamon bought very cheap in Ceylon. The Chinese told fables about cinnamon's origin to raise its price.",
+   "period_label": "'from a very remote period', before the Portuguese",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Orta relates that the Chinese long sailed in large junks to India. They sold Chinese goods at Malacca and bought Maluku spices there, then traded in Ceylon (cheap cinnamon), Java and Malabar (pepper, cardamom) before carrying everything to Ormuz or the Arabian coast. Their books recorded 400 junks entering Ormuz, and they kept a fortified factory at Calicut.",
+   "evidence": "explicit",
+   "pages": [
+    "p.5",
+    "p.6",
+    "p.7"
+   ],
+   "quotes": [
+    {
+     "text": "These merchants bring from their country gold and silk, porcelain, musk, copper, seed-pearls, alum, and many other things. They sell some in Malacca and bring thence sandal, nutmegs and mace, cloves, and aloes.",
+     "page": "p.6"
+    },
+    {
+     "text": "Proceeding on their voyage they trade in Ceylon and Malabar. From Ceylon they bring a great deal of good cinnamon, which costs them very little money, while the sailors without any money collect wild and bad cinnamon in the woods.",
+     "page": "p.6"
+    },
+    {
+     "text": "They carry all to Ormuz or to the coast of Arabia, where merchants come to buy, and convey the merchandize to Alexandria, Aleppo, and Damascus.",
+     "page": "p.7"
+    }
+   ]
+  },
+  {
+   "key": "ch01_chinese_java_leg",
+   "name": "Chinese junks calling at Java for pepper and cardamom",
+   "route_kind": "trade",
+   "waypoints": [
+    "china",
+    "java",
+    "sunda_strait",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "java",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "java",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": "geometry only; the text gives no route between Java and India"
+    },
+    {
+     "from": "sunda_strait",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cardamom",
+     "cinnamon (Java 'caismanis')"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Chinese merchants"
+   ],
+   "vessels": [
+    "junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Part of the same Chinese peddling voyage; Java and Malabar cinnamon sold under the name 'caismanis' (sweet bark).",
+   "period_label": "before the Portuguese",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Orta adds that the Chinese also went to Java for pepper, cardamom and other drugs. The inferior Java and Malabar cinnamon was sold under the Malay name 'caismanis', and the Ceylon kind as 'darcini' (Chinese bark).",
+   "evidence": "explicit",
+   "pages": [
+    "p.6",
+    "p.7"
+   ],
+   "quotes": [
+    {
+     "text": "They also go to Java, and obtain pepper, cardamoms, and other drugs on this Malabar coast.",
+     "page": "p.6-7"
+    },
+    {
+     "text": "To the bad kind from Malabar and Java they put another name, which is what it is known by in Java, CAISMANIS, which means sweet skin in Malay.",
+     "page": "p.7"
+    }
+   ]
+  },
+  {
+   "key": "ch01_ormuz_arabia_to_levant",
+   "name": "Ormuz and Arabian coast onward to Aleppo, Damascus and Alexandria",
+   "route_kind": "trade",
+   "waypoints": [
+    "hormuz",
+    "aleppo",
+    "damascus",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "aleppo",
+     "mode": "land",
+     "note": "overland from the Gulf (mode inferred from geography)"
+    },
+    {
+     "from": "aleppo",
+     "to": "damascus",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "damascus",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "the text lists the three destinations without saying how goods travelled between them"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon ('darcini', 'cinamomo')",
+     "cassia"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "merchants buying at Ormuz and Arabia"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Re-export by merchants who came to Ormuz to buy; names changed ('cinamomo') to get better prices from the Greeks.",
+   "period_label": "before and during the 16th c.",
+   "period_start": 1400,
+   "period_end": 1563,
+   "summary": "Merchants bought the Chinese-delivered goods at Ormuz and on the Arabian coast and conveyed them to Alexandria, Aleppo and Damascus. Cinnamon was relabelled along the way to fetch higher prices.",
+   "evidence": "explicit",
+   "pages": [
+    "p.2",
+    "p.7"
+   ],
+   "quotes": [
+    {
+     "text": "In Ormuz, because it is the bark brought for sale from China, they call it Darcuini, which in Persian means Chinese skin.",
+     "page": "p.7"
+    }
+   ]
+  },
+  {
+   "key": "ch01_cassia_ormuz_aleppo_greeks",
+   "name": "Ancient cassia trade: Chinese to Ormuz and Arabia, then Aleppo and the Greeks",
+   "route_kind": "trade",
+   "waypoints": [
+    "china",
+    "hormuz",
+    "aleppo",
+    "greece"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "hormuz",
+     "mode": "sea_open",
+     "note": "brought by the Chinese to Ormuz and Arabia"
+    },
+    {
+     "from": "hormuz",
+     "to": "aleppo",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "aleppo",
+     "to": "greece",
+     "mode": "unknown",
+     "note": "middlemen claimed it came from their own country and Ethiopia"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cassia lignea",
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Chinese",
+    "Syrian/Arab middlemen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay trade with concealment of origins; middlemen spread fables (e.g. that it came from Ethiopia) to keep prices high.",
+   "period_label": "antiquity (Greek and Arab writers)",
+   "period_start": -500,
+   "period_end": 1000,
+   "summary": "Orta explains why the Greeks and Arabs never knew where cassia grew. The Chinese brought it to Ormuz and Arabia, it went from Ormuz to Aleppo, and those who sold it on to the Greeks claimed it grew in their own country and in Ethiopia.",
+   "evidence": "explicit",
+   "pages": [
+    "p.2",
+    "p.3"
+   ],
+   "quotes": [
+    {
+     "text": "Those who brought it for sale to Ormuz and Arabia were Chinese, as I will explain to you presently. From Ormuz it was taken to Aleppo, a principal city of Syria.",
+     "page": "p.2"
+    },
+    {
+     "text": "Those who brought it thence to the Greeks said that they had it in their country and in Ethiopia.",
+     "page": "p.2"
+    }
+   ]
+  },
+  {
+   "key": "ch01_cinnamon_jeddah_aleppo",
+   "name": "Cinnamon to Aleppo via Gida (Jeddah)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sri_lanka",
+    "bab_el_mandeb",
+    "jeddah",
+    "aleppo"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea"
+    },
+    {
+     "from": "jeddah",
+     "to": "aleppo",
+     "mode": "land",
+     "note": "mode inferred"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": [
+     "horses, silks and brocades (taken to Ormuz)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sale at the entry ports, then carriage inland to Aleppo, which gave its name to good fresh cinnamon ('cinamomo allipitinio').",
+   "period_label": "16th c. and earlier",
+   "period_start": 1400,
+   "period_end": 1563,
+   "summary": "Orta explains the drug name 'cinamomo allipitinio': cinnamon reached Aleppo by two gateways, Ormuz and Gida (Jeddah), and was sold there. This route records the Jeddah branch.",
+   "evidence": "explicit",
+   "pages": [
+    "p.17"
+   ],
+   "quotes": [
+    {
+     "text": "It is Aleppo, a principal city of Syria, whither the canela comes by Ormuz and Gida, where they sell it. They take horses and many kinds of silks and brocades to Ormuz.",
+     "page": "p.17"
+    }
+   ]
+  },
+  {
+   "key": "ch01_cinnamon_ormuz_aleppo",
+   "name": "Cinnamon to Aleppo via Ormuz",
+   "route_kind": "trade",
+   "waypoints": [
+    "sri_lanka",
+    "cape_comorin",
+    "strait_of_hormuz",
+    "hormuz",
+    "aleppo"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hormuz",
+     "to": "aleppo",
+     "mode": "land",
+     "note": "mode inferred"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": [
+     "horses, silks and brocades to Ormuz"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot sale at Ormuz, then overland to Syria.",
+   "period_label": "16th c. and earlier",
+   "period_start": 1400,
+   "period_end": 1563,
+   "summary": "The Ormuz branch of the cinnamon trade to Aleppo. Orta also notes that origanum is found in India only when brought from Ormuz.",
+   "evidence": "explicit",
+   "pages": [
+    "p.11",
+    "p.17"
+   ],
+   "quotes": [
+    {
+     "text": "It is Aleppo, a principal city of Syria, whither the canela comes by Ormuz and Gida, where they sell it.",
+     "page": "p.17"
+    }
+   ]
+  },
+  {
+   "key": "ch01_ceylon_cinnamon_portugal",
+   "name": "Ceylon cinnamon to Portugal (royal monopoly)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sri_lanka",
+    "cochin",
+    "mozambique_island",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": "transshipment port assumed; not named in the text"
+    },
+    {
+     "from": "cochin",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mozambique_island",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon (Ceylon only)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown",
+    "king's agent in Ceylon"
+   ],
+   "vessels": [],
+   "seasonality": "Bark is cut and the tree left three years to renew it",
+   "duration": "",
+   "method": "Royal monopoly purchase: for more than thirty years cinnamon could be bought only from the king's agent. Only Ceylon cinnamon was shipped to Portugal. Ceylon quintal worth ten cruzados (Malabar's a quarter-cruzado).",
+   "period_label": "c. 1530-1563",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "The Portuguese sent only Ceylon cinnamon to Portugal, where it was 'a very good article of commerce' for medicine and cooking. Orta notes that for more than thirty years it had been obtainable only through the king's agent, and that cinnamon deteriorates on the long voyage.",
+   "evidence": "explicit",
+   "pages": [
+    "p.7",
+    "p.9",
+    "p.10",
+    "p.13",
+    "p.14",
+    "p.15"
+   ],
+   "quotes": [
+    {
+     "text": "They do not send any other cinnamon than that of Ceylon to Portugal.",
+     "page": "p.7"
+    },
+    {
+     "text": "for Portugal it is certainly a very good article of commerce. It is sent there in sufficient quantity",
+     "page": "p.14"
+    },
+    {
+     "text": "The quintal of Ceylon canela is worth ten cruzados",
+     "page": "p.15"
+    }
+   ]
+  },
+  {
+   "key": "ch01_malabar_cinnamon_deccan",
+   "name": "Malabar cinnamon to Cambay, Chaul and Dabul",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "dabhol",
+    "chaul",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "dabhol",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "dabhol",
+     "to": "chaul",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "chaul",
+     "to": "cambay",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon (inferior 'thick' Malabar canela)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Malabar people"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal sale by Malabar traders at the western Indian ports.",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "The cheap wild cinnamon of Malabar was taken by Malabar people up the coast to Cambay, Chaul and Dabul for sale. From those ports it went inland to the Balaghat.",
+   "evidence": "explicit",
+   "pages": [
+    "p.15"
+   ],
+   "quotes": [
+    {
+     "text": "The Malabar people take their canela to Cambaya, Chaul, and Dabul for sale, and thence it is taken to Balaguate.",
+     "page": "p.15"
+    }
+   ]
+  },
+  {
+   "key": "ch01_ports_to_balaghat",
+   "name": "Cinnamon from the Konkan ports up to the Balaghat",
+   "route_kind": "trade",
+   "waypoints": [
+    "dabhol",
+    "balaghat"
+   ],
+   "legs": [
+    {
+     "from": "dabhol",
+     "to": "balaghat",
+     "mode": "land",
+     "note": "over the Ghats; also from Chaul and Cambay"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inland carriage from the coast to the Deccan plateau.",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "From Cambay, Chaul and Dabul, Malabar cinnamon was carried inland to the Balaghat.",
+   "evidence": "explicit",
+   "pages": [
+    "p.15"
+   ],
+   "quotes": [
+    {
+     "text": "and thence it is taken to Balaguate",
+     "page": "p.15"
+    }
+   ]
+  },
+  {
+   "key": "ch01_malabar_pepper_oxen_balaghat",
+   "name": "Malabar pepper carried inland to the Balaghat on oxen",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "balaghat"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "balaghat",
+     "mode": "land",
+     "note": "on oxen"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "ox caravans"
+   ],
+   "seasonality": "Crop 'in its perfection in the middle of January'",
+   "duration": "",
+   "method": "Overland pack-ox transport. Pepper grows only on the coast, not inland, so 'the trade is good'.",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "Much Malabar pepper was eaten on the coast itself, but some was carried inland to the Balaghat on oxen. Pepper does not grow in the interior, which made the inland trade good, and Orta saw much of it going inland.",
+   "evidence": "explicit",
+   "pages": [
+    "p.39",
+    "p.40",
+    "p.41"
+   ],
+   "quotes": [
+    {
+     "text": "Some is used by the people along the sea-coast, some taken to Balaguate on oxen",
+     "page": "p.39-40"
+    },
+    {
+     "text": "For these trees do not grow in the interior nor in other parts, so that the trade is good, and I have seen much taken inland by oxen.",
+     "page": "p.40"
+    }
+   ]
+  },
+  {
+   "key": "ch01_malabar_pepper_red_sea_smuggling",
+   "name": "Malabar pepper to the Red Sea, against the king's orders",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "malabar",
+    "cape_guardafui",
+    "bab_el_mandeb",
+    "red_sea"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "red_sea",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "'Moors' (Muslim traders)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Contraband trade evading the Portuguese royal pepper monopoly.",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "Despite Portuguese efforts, a large quantity of Malabar pepper still went to the Red Sea against the king's orders, carried westward by Muslim traders.",
+   "evidence": "explicit",
+   "pages": [
+    "p.40"
+   ],
+   "quotes": [
+    {
+     "text": "a large quantity goes to the Red Sea, against the orders of the king, but nothing can be so well guarded but that much will be taken to the westward by the Moors.",
+     "page": "p.40"
+    }
+   ]
+  },
+  {
+   "key": "ch01_portuguese_pepper_lisbon_flanders",
+   "name": "Portuguese pepper from Cochin via Mozambique to the India House, Lisbon, and on to Germany and Flanders",
+   "route_kind": "trade",
+   "waypoints": [
+    "cochin",
+    "mozambique_island",
+    "cape_of_good_hope",
+    "lisbon",
+    "antwerp",
+    "germany"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": "ships might winter at Mozambique"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "stored in the India House"
+    },
+    {
+     "from": "lisbon",
+     "to": "antwerp",
+     "mode": "sea_coastal",
+     "note": "Flanders"
+    },
+    {
+     "from": "antwerp",
+     "to": "germany",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "Portuguese India ships"
+   ],
+   "seasonality": "Ships 'wintering in Mozambique'",
+   "duration": "",
+   "method": "Portuguese crown monopoly ('all the pepper in their own hands'); Portugal itself consumed the smallest part.",
+   "period_label": "mid-16th c.",
+   "period_start": 1500,
+   "period_end": 1563,
+   "summary": "Ruano complains that after all their labour to control the pepper trade, the Portuguese eat the least of it, while Germany and Flanders use the rest. Orta's story of a governor who wintered in Mozambique and unloaded his leaking pepper ship there shows the stages of the voyage. The pepper ended up stored in the India House in Lisbon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.1",
+    "p.39",
+    "p.46"
+   ],
+   "quotes": [
+    {
+     "text": "after such labour as the Portuguese have gone through to have all the pepper in their own hands, they should consume the smallest part while Germany and Flanders use the rest",
+     "page": "p.39"
+    },
+    {
+     "text": "when he was wintering in Mozambique, he found that his ship was making much water and was unfit to go to sea. So he unloaded the ship",
+     "page": "p.46"
+    }
+   ]
+  },
+  {
+   "key": "ch01_sea_pepper_to_china",
+   "name": "Southeast Asian pepper (Malacca, Sunda, Java, Kedah) to China",
+   "route_kind": "trade",
+   "waypoints": [
+    "kedah",
+    "melaka",
+    "sunda_islands",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "kedah",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "source areas grouped for mapping"
+    },
+    {
+     "from": "melaka",
+     "to": "sunda_islands",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sunda_islands",
+     "to": "china",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "Orta names secondary pepper areas: the 'parts of Malacca' (less good), Sunda, Java and Queda (Kedah). He says their pepper is consumed in China.",
+   "evidence": "explicit",
+   "pages": [
+    "p.39"
+   ],
+   "quotes": [
+    {
+     "text": "There is also a certain amount in the parts of Malacca, which, however, is not so good, being less fruitful. There is some in Sunda and Java, and in Queda and other places, and it is consumed in China",
+     "page": "p.39"
+    }
+   ]
+  },
+  {
+   "key": "ch01_pepper_martaban_pegu",
+   "name": "Southeast Asian pepper to Martaban and Pegu",
+   "route_kind": "trade",
+   "waypoints": [
+    "kedah",
+    "martaban",
+    "pegu"
+   ],
+   "legs": [
+    {
+     "from": "kedah",
+     "to": "martaban",
+     "mode": "sea_coastal",
+     "note": "up the Andaman Sea coast; origin generalised from 'Malacca, Sunda, Java, Queda'"
+    },
+    {
+     "from": "martaban",
+     "to": "pegu",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "Pepper from the Malacca region, Sunda, Java and Kedah was also taken to Martaban and Pegu in Burma.",
+   "evidence": "explicit",
+   "pages": [
+    "p.39"
+   ],
+   "quotes": [
+    {
+     "text": "and it is consumed in China, in its own country, and is also taken to Martaban and Pegu.",
+     "page": "p.39"
+    }
+   ]
+  },
+  {
+   "key": "ch01_long_pepper_bengal_cochin",
+   "name": "Long pepper from Bengal (and Java) to Cochin",
+   "route_kind": "trade",
+   "waypoints": [
+    "bengal_satgaon",
+    "palk_strait",
+    "cape_comorin",
+    "cochin"
+   ],
+   "legs": [
+    {
+     "from": "bengal_satgaon",
+     "to": "palk_strait",
+     "mode": "sea_coastal",
+     "note": "down the Coromandel coast (route not stated)"
+    },
+    {
+     "from": "palk_strait",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "long pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Market trade responding to demand: long pepper worth 5 cruzados a quintal at Cochin, rising to 15-20 when demand elsewhere was high. Black pepper is 2½ cruzados at Cochin but 12 in Bengal, and long pepper 14 in Bengal.",
+   "period_label": "c. 1559-1563",
+   "period_start": 1555,
+   "period_end": 1563,
+   "summary": "Long pepper grows only in Bengal and Java, at least 500 leagues from Malabar, yet was sold at Cochin, which implies a trade between them. Orta gives comparative prices at Cochin and in Bengal to prove that long and black pepper are different plants.",
+   "evidence": "implied",
+   "pages": [
+    "p.44"
+   ],
+   "quotes": [
+    {
+     "text": "the tree of long pepper grows in a land very distant from Malabar, the nearest point being 500 leagues off, for it is in Bengal and in Java.",
+     "page": "p.44"
+    },
+    {
+     "text": "This long pepper is worth at Cochin, where there is the greatest quantity of black pepper, 5 cruzados the quintal",
+     "page": "p.44"
+    }
+   ]
+  },
+  {
+   "key": "ch01_malacca_cinnamon_china",
+   "name": "Cinnamon from Malacca to China",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "china",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "Orta rejects reports of cinnamon growing in China: the drug is brought there from Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.15"
+   ],
+   "quotes": [
+    {
+     "text": "What is said about China is well known to be false, for this drug is brought there from Malacca, and it is known that they have it not in China.",
+     "page": "p.15"
+    }
+   ]
+  },
+  {
+   "key": "ch01_maluco_cloves_malacca",
+   "name": "Maluku cloves dried and sent to Malacca and other parts",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "java",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "java",
+     "mode": "sea_coastal",
+     "note": "Java prefers the larger 'mother of clove'"
+    },
+    {
+     "from": "java",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "'mother of cloves' (larger, older cloves)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Harvest from the middle of September to January and February; cloves dried three or four days",
+   "duration": "",
+   "method": "Trees beaten to bring down the cloves; cloves dried 3-4 days, then sold and kept for shipment.",
+   "period_label": "mid-16th c.",
+   "period_start": 1500,
+   "period_end": 1563,
+   "summary": "Cloves grow only on the five Maluku islands. They are harvested from mid-September to January-February, dried three or four days, and then sold and kept to send to Malacca and other parts. Java prefers the larger cloves left on the tree.",
+   "evidence": "explicit",
+   "pages": [
+    "p.24",
+    "p.25",
+    "p.26"
+   ],
+   "quotes": [
+    {
+     "text": "The cloves are dried for three or four days, and thus they sell them, and keep them to send to Malacca and other parts. The clove which is left on the tree becomes larger, and they like it, in this way, in Java.",
+     "page": "p.25"
+    },
+    {
+     "text": "The harvest is from the middle of September to January and February.",
+     "page": "p.26"
+    }
+   ]
+  },
+  {
+   "key": "ch01_chinese_cloves_dispersal",
+   "name": "Chinese carrying Maluku cloves to China",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "china",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Chinese"
+   ],
+   "vessels": [
+    "Chinese ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Direct purchase at the source; the Malukans themselves did not use cloves.",
+   "period_label": "before the Portuguese (Maluku oral memory)",
+   "period_start": 1300,
+   "period_end": 1500,
+   "summary": "According to memories kept in Maluku, the islanders did not use cloves themselves. The Chinese came in their ships and carried cloves to China, and also to India, Persia and Arabia.",
+   "evidence": "explicit",
+   "pages": [
+    "p.26"
+   ],
+   "quotes": [
+    {
+     "text": "According to my information the people of Maluco do not use these trees themselves. The Chinese came in their ships to this land, and took the cloves to their country and to India, Persia, and Arabia.",
+     "page": "p.26"
+    }
+   ]
+  },
+  {
+   "key": "ch01_chinese_cloves_west",
+   "name": "Chinese carrying Maluku cloves to India, Persia and Arabia",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "strait_of_malacca",
+    "malabar",
+    "hormuz",
+    "persia"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "'India'"
+    },
+    {
+     "from": "malabar",
+     "to": "hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hormuz",
+     "to": "persia",
+     "mode": "land",
+     "note": "also Arabia"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Chinese"
+   ],
+   "vessels": [
+    "Chinese ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before the Portuguese",
+   "period_start": 1300,
+   "period_end": 1500,
+   "summary": "The western branch of the Chinese clove trade remembered in Maluku, to India, Persia and Arabia. The intermediate stops are drawn from the same Chinese itinerary Orta gives for cinnamon.",
+   "evidence": "implied",
+   "pages": [
+    "p.26"
+   ],
+   "quotes": [
+    {
+     "text": "took the cloves to their country and to India, Persia, and Arabia",
+     "page": "p.26"
+    }
+   ]
+  },
+  {
+   "key": "ch01_maluco_clove_ship_cochin_goa",
+   "name": "Portuguese clove ships from Maluco to the west coast of India",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "melaka",
+    "strait_of_malacca",
+    "cape_comorin",
+    "cochin",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cochin",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": "Orta smelt a clove ship off this coast at night"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Portuguese shipping of cloves from islands 'subject to the king of Portugal'.",
+   "period_label": "mid-16th c.",
+   "period_start": 1522,
+   "period_end": 1563,
+   "summary": "Sailing from Cochin to Goa, Orta smelt cloves at night a league offshore and found the scent came from a ship 'coming from Maluco with cloves'. Clove ships evidently ran from the Moluccas to the west coast of India, with Malacca as the usual intermediate port.",
+   "evidence": "implied",
+   "pages": [
+    "p.23",
+    "p.28"
+   ],
+   "quotes": [
+    {
+     "text": "I experienced this coming from Cochin to Goa, with the wind from the shore, and at night it was calm when we were a league from the land.",
+     "page": "p.28"
+    },
+    {
+     "text": "On enquiry I found that we were near a ship coming from Maluco with cloves, and then I understood the truth.",
+     "page": "p.28"
+    }
+   ]
+  },
+  {
+   "key": "ch01_magellan_voyage",
+   "name": "Magellan's voyage from Castile through the strait to Maluco",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "strait_of_magellan",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "strait_of_magellan",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "Pacific; 'another route to Maluco'"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Castilians (Spanish)",
+    "Magellan"
+   ],
+   "vessels": [
+    "armed ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Spanish attempt to reach the clove islands by a western route and dispute Portuguese possession.",
+   "period_label": "1519-1522 and later Castilian expeditions",
+   "period_start": 1519,
+   "period_end": 1529,
+   "summary": "Orta tells, from the Portuguese side, how a Portuguese (Magellan) went over to Castile and found a strait leading 'by another route to Maluco'. Most of his men died. Later Castilian expeditions to Maluco were beaten by the Portuguese, and survivors were sent home.",
+   "evidence": "explicit",
+   "pages": [
+    "p.23",
+    "p.24"
+   ],
+   "quotes": [
+    {
+     "text": "went over to Castille, fitted out armed ships, and discovered a strait, before unknown, which led by another route to Maluco. He died with the greater part of the people who went with him",
+     "page": "p.24"
+    },
+    {
+     "text": "Then Castillians came to Maluco on other occasions, but were obliged to go back, and most of those who attacked the Portuguese were killed.",
+     "page": "p.24"
+    }
+   ]
+  },
+  {
+   "key": "ch01_banda_nutmeg_conserve_india",
+   "name": "Banda nutmeg-rind conserve and mace to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "melaka",
+    "strait_of_malacca",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "route not stated"
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": "'this land'"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace",
+     "nutmeg-rind conserve in sugar or vinegar"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Preserved in jars of vinegar or as sugar conserve for the long voyage.",
+   "period_label": "mid-16th c.",
+   "period_start": 1520,
+   "period_end": 1563,
+   "summary": "Nutmeg grows only in Banda. Orta says the thick outer rind is made into a sugar conserve that comes from Banda (also in vinegar), but only the sugar conserve reaches 'this land'. Mace oil is much used in Banda for the nerves.",
+   "evidence": "explicit",
+   "pages": [
+    "p.31",
+    "p.32",
+    "p.36"
+   ],
+   "quotes": [
+    {
+     "text": "It comes from Banda in jars of vinegar and some people eat it as a salad; but all that comes to this land is in the form of conserve with sugar",
+     "page": "p.32"
+    }
+   ]
+  },
+  {
+   "key": "ch01_spice_trees_transplanted",
+   "name": "Clove and nutmeg trees transplanted outside Maluku and Banda",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "moluccas",
+    "sri_lanka"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "trees present in Ceylon but barren"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg"
+    ],
+    "other": [
+     "live trees"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transplantation (who did it is not stated); trees grew but bore no fruit. On arrival the Portuguese also cut down and sterilised nutmeg, clove and pepper trees in Ceylon.",
+   "period_label": "before 1563",
+   "period_start": 1500,
+   "period_end": 1563,
+   "summary": "Orta confirms that clove trees had been 'taken to some islands of India' and grew in Ceylon but bore no fruit outside Maluku. Nutmeg trees in Maluku and Ceylon were likewise barren. He also reports that the Portuguese in Ceylon chose to cut down and sterilise nutmeg, clove and pepper trees.",
+   "evidence": "explicit",
+   "pages": [
+    "p.18",
+    "p.24",
+    "p.28",
+    "p.31"
+   ],
+   "quotes": [
+    {
+     "text": "If you ask whether there are trees of this spice in Ceylon, I reply that there are, but they do not give fruit there, nor in any other part except Maluco.",
+     "page": "p.24"
+    },
+    {
+     "text": "The statement that it has been taken to some islands of India is true",
+     "page": "p.28"
+    },
+    {
+     "text": "When the Portuguese came to this land they took counsel to cut and sterilize many trees, such as nutmegs, cloves, and pepper.",
+     "page": "p.18"
+    }
+   ]
+  },
+  {
+   "key": "ch01_ormuz_persian_goods_goa",
+   "name": "Persian conserves and goods via Ormuz to Goa",
+   "route_kind": "trade",
+   "waypoints": [
+    "persia",
+    "hormuz",
+    "strait_of_hormuz",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "persia",
+     "to": "hormuz",
+     "mode": "land",
+     "note": "'all the fruit of Ormuz comes from' Persia"
+    },
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "origanum"
+    ],
+    "other": [
+     "peach conserves",
+     "Persian fruit",
+     "horses, silks and brocades (Ormuz trade)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "mid-16th c.",
+   "period_start": 1530,
+   "period_end": 1563,
+   "summary": "The return side of the Ormuz trade. Peach conserves from Persia reached Goa via Ormuz (Orta serves Ruano some), and origanum was available in India only when brought from Ormuz.",
+   "evidence": "explicit",
+   "pages": [
+    "p.11",
+    "p.47"
+   ],
+   "quotes": [
+    {
+     "text": "there is no origanum in the whole island of Ceylon, nor in Malabar, nor in any other part of India unless it is brought from Ormuz.",
+     "page": "p.11"
+    },
+    {
+     "text": "We drink it over some conserve, for it will not kill you, and it will be over conserve of peaches. They come, very good, from Ormuz.",
+     "page": "p.47"
+    }
+   ]
+  }
+ ]
+}

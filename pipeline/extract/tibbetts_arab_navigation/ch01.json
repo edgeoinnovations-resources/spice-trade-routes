@@ -1,0 +1,2349 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": null,
+  "label": "Part I",
+  "title": "The navigators and their works: Indian Ocean navigation before and after Ibn Majid, the Arab ship, and the mu'allim and crew",
+  "pdf_pages": [
+   31,
+   94
+  ],
+  "printed_pages": "1-64",
+  "summary": "Tibbetts's introduction traces Indian Ocean navigation from Arabia-India crossings of c. 2000 BC, Solomon's Ophir, Hippalus and the Periplus, through the Abbasid revival of eastern trade (Ibn Khurdadhbih's sea routes to India, China and Korea; the Sirafi pilots of the 'Aja'ib al-Hind) to Ibn Majid of Julfar (fl. 1460-1500), his predecessors the 'three lions' who once sailed Siraf-Mekran, and his successors Sulaiman al-Mahri of Shihr and Sidi Ali Celebi, whose Ottoman fleet was driven from Basra to Gujarat in 1553-4. It surveys Ibn Majid's forty-odd works, many of them sailing directions (al-Sofaliya on the India-Sofala route, al-Ma'laqiya on the route to the Far East, the Makkiya on sailing to Jidda, al-Mu'arraba on the Gulf of Aden, al-Hadiya on west-Indian landfalls), and summarises the Fawa'id's route material: the Burma-Malacca directions, the Dwarka-Comorin coastal route, the monsoon calendar for Arabia-India-Far East sailings, and the Jidda-Bab al-Mandab Red Sea routes. Tibbetts doubts that Ibn Majid was Vasco da Gama's pilot from Malindi, preferring a Gujarati. The chapter closes with the ship (stitched dhows, khashab, 'aikar, tararid, the Portuguese nailed mismariyat), its rigging and anchors, and the duties of the mu'allim, nakhoda and crew. No spices are named; the chapter supplies the navigational frame and the shipping lanes of the Arab spice trade.",
+  "period_label": "c. 2000 BC to 20th c.; focus on the 10th-16th c. Arab pilot tradition",
+  "period_start": -2000,
+  "period_end": 1964
+ },
+ "places": [
+  {
+   "key": "oman",
+   "name": "Oman",
+   "historical_names": [],
+   "modern_location": "Sultanate of Oman",
+   "type": "region",
+   "lat": 23.0,
+   "lon": 58.0,
+   "coord_confidence": "region",
+   "role": "Sumerian inscriptions refer to ship-building in Oman for the early Arabia-India trade; Ibn Majid's navigation is centred on Ras al-Hadd and the 'aikar sailed from Oman to Gujarat. Modern Omani dhows are beached between the two Kaws monsoons.",
+   "spices": [],
+   "pages": [
+    "p.1",
+    "p.8",
+    "p.48",
+    "p.50"
+   ],
+   "quote": {
+    "text": "early Sumerian inscriptions refer to ship-building in Oman catering for this early trade",
+    "page": "p.1"
+   }
+  },
+  {
+   "key": "sumer",
+   "name": "Sumer (southern Mesopotamia)",
+   "historical_names": [],
+   "modern_location": "Southern Iraq (Ur area)",
+   "type": "region",
+   "lat": 30.96,
+   "lon": 46.1,
+   "coord_confidence": "region",
+   "role": "Indian wood found at Sumerian sites is cited as evidence of Arabia-India crossings from at least 2000 BC.",
+   "spices": [],
+   "pages": [
+    "p.1"
+   ],
+   "quote": {
+    "text": "Certainly Indian wood has been found in Sumerian sites.",
+    "page": "p.1"
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "West coast of India",
+   "historical_names": [
+    "Sea of Western India"
+   ],
+   "modern_location": "Western India (Gujarat to Kerala)",
+   "type": "region",
+   "lat": 16.0,
+   "lon": 73.4,
+   "coord_confidence": "region",
+   "role": "Generic Indian end of the Arabian Sea crossings: the destination of da Gama's pilot, of the spring and autumn sailings from Arabia, and the start of the Sofala route. Ibn Majid's Hadiya and eighth fa'ida describe its landfalls.",
+   "spices": [],
+   "pages": [
+    "p.1",
+    "p.9",
+    "p.20",
+    "p.22",
+    "p.34"
+   ],
+   "quote": {
+    "text": "When they followed these directions, a large number of Portuguese ships avoided shipwreck and many ships reached the sea of Western India",
+    "page": "p.9"
+   }
+  },
+  {
+   "key": "red_sea",
+   "name": "Red Sea",
+   "historical_names": [
+    "al-Bahr al-Ahmar"
+   ],
+   "modern_location": "Red Sea",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Indian products reached its mouth from Solomon's time; Greek and Roman ships sailed from it to India on the monsoon. Red Sea rubbans sailed only by day; Ibn Majid, his father and grandfather were primarily Red Sea pilots, and he took special pride in exploring it.",
+   "spices": [],
+   "pages": [
+    "p.1",
+    "p.3",
+    "p.8",
+    "p.15",
+    "p.35"
+   ],
+   "quote": {
+    "text": "the rubban of the Red Sea sails only by day preferring to lay to at night, whereas the monsoon shipping of the Indian Ocean sailed day and night",
+    "page": "p.3"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab",
+   "historical_names": [
+    "the Bab"
+   ],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Mouth of the Red Sea and southern end of the Jidda-Bab routes described in the twelfth fa'ida.",
+   "spices": [],
+   "pages": [
+    "p.1",
+    "p.35"
+   ],
+   "quote": {
+    "text": "the various reefs and islands found in the Red Sea between the latitudes of Jidda and Bab al-Mandab",
+    "page": "p.35"
+   }
+  },
+  {
+   "key": "siraf",
+   "name": "Siraf",
+   "historical_names": [],
+   "modern_location": "Bushehr province, Iran",
+   "type": "port",
+   "lat": 27.66,
+   "lon": 52.34,
+   "coord_confidence": "exact",
+   "role": "Great Abbasid-era Gulf port; the 'three lions' are said to have sailed from it (once, to Mekran), and the 'Aja'ib al-Hind names a genealogy of Sirafi pilots.",
+   "spices": [],
+   "pages": [
+    "p.4",
+    "p.5",
+    "p.6"
+   ],
+   "quote": {
+    "text": "the time of the Abbasids and to the great days of Siraf from which port they are said to have sailed",
+    "page": "p.4"
+   }
+  },
+  {
+   "key": "mekran",
+   "name": "Mekran coast",
+   "historical_names": [
+    "Mekran",
+    "Makran"
+   ],
+   "modern_location": "Makran coast, Iran-Pakistan",
+   "type": "region",
+   "lat": 25.3,
+   "lon": 61.5,
+   "coord_confidence": "region",
+   "role": "The only coast the 'three lions' ever sailed to, from Siraf.",
+   "spices": [],
+   "pages": [
+    "p.6"
+   ],
+   "quote": {
+    "text": "they had only once sailed from Siraf to Mekran",
+    "page": "p.6"
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [
+    "mouth of the Persian Gulf"
+   ],
+   "modern_location": "Iran-Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on Gulf routes; here the Portuguese attacked Sidi Ali Celebi's Ottoman fleet.",
+   "spices": [],
+   "pages": [
+    "p.44"
+   ],
+   "quote": {
+    "text": "the fleet was attacked at the mouth of the Persian Gulf by the Portuguese fleet",
+    "page": "p.44"
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, Tamil Nadu, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Southern end of Ibn Majid's coastal description of western India; the waters east of it are 'beyond the wind'.",
+   "spices": [],
+   "pages": [
+    "p.6",
+    "p.34"
+   ],
+   "quote": {
+    "text": "an extremely clear account of the Indian Ocean coastline from north to south (Dwarka—C. Comorin)",
+    "page": "p.34"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Malaya and Sumatra",
+   "type": "strait",
+   "lat": 3.2,
+   "lon": 100.6,
+   "coord_confidence": "region",
+   "role": "Ibn Majid's seventh fa'ida gives Farqadan latitude measurements down the straits as far as the south of Sumatra.",
+   "spices": [],
+   "pages": [
+    "p.33"
+   ],
+   "quote": {
+    "text": "continues once again through the Farqadan measurements down the straits of Malacca as far as the south of Sumatra",
+    "page": "p.33"
+   }
+  },
+  {
+   "key": "china_coast",
+   "name": "China (Chinese mainland)",
+   "historical_names": [
+    "al-Sin"
+   ],
+   "modern_location": "South China coast",
+   "type": "region",
+   "lat": 23.0,
+   "lon": 113.5,
+   "coord_confidence": "region",
+   "role": "Far end of the Abbasid sea routes; the works of the early navigational writers covered coasts as far as China.",
+   "spices": [],
+   "pages": [
+    "p.2",
+    "p.6"
+   ],
+   "quote": {
+    "text": "they covered the coasts as far afield as “Beyond the wind” and China",
+    "page": "p.6"
+   }
+  },
+  {
+   "key": "korea",
+   "name": "Korea",
+   "historical_names": [],
+   "modern_location": "Korean peninsula",
+   "type": "region",
+   "lat": 35.8,
+   "lon": 129.2,
+   "coord_confidence": "region",
+   "role": "Furthest point of the sea routes known to Ibn Khurdadhbih (c. 850).",
+   "spices": [],
+   "pages": [
+    "p.2"
+   ],
+   "quote": {
+    "text": "the main trade routes by sea to India and the Far East even as far as Korea",
+    "page": "p.2"
+   }
+  },
+  {
+   "key": "gulf_of_aden",
+   "name": "Gulf of Aden",
+   "historical_names": [
+    "Berbera Gulf"
+   ],
+   "modern_location": "Gulf of Aden",
+   "type": "region",
+   "lat": 12.5,
+   "lon": 47.5,
+   "coord_confidence": "region",
+   "role": "Its strong current is noted in the 'Aja'ib al-Hind; Ibn Majid's al-Mu'arraba and an appendix of the Hawiya give routes across it, and the khashab were mainly Gulf of Aden boats.",
+   "spices": [],
+   "pages": [
+    "p.3",
+    "p.18",
+    "p.25",
+    "p.34",
+    "p.47"
+   ],
+   "quote": {
+    "text": "al-Mu‘arraba a rajaz poem on the Gulf of Aden consisting of 178 verses",
+    "page": "p.18"
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [
+    "Guardafui"
+   ],
+   "modern_location": "Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Landfall whose approach in different seasons is discussed in the eleventh fa'ida.",
+   "spices": [],
+   "pages": [
+    "p.35"
+   ],
+   "quote": {
+    "text": "a section on the effects of approaching al-Hadd and Guardafui at different seasons",
+    "page": "p.35"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Currents and winds off Sofala are mentioned in the 'Aja'ib al-Hind; Ibn Majid's late poem al-Sofaliya covers the route from India to Sofala.",
+   "spices": [],
+   "pages": [
+    "p.3",
+    "p.22"
+   ],
+   "quote": {
+    "text": "al-Sofaliya, a long rajaz poem of 805 verses (ff. 83r-96r) on the route from India to Sofala etc.",
+    "page": "p.22"
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jidda",
+   "historical_names": [
+    "Jidda"
+   ],
+   "modern_location": "Jeddah, Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Port of Mecca; northern end of the Red Sea routes of the twelfth fa'ida and goal of the Qasida Makkiya's sailing directions. Sulaiman's Minhaj refines the latitude of Jidda.",
+   "spices": [],
+   "pages": [
+    "p.19",
+    "p.35",
+    "p.43"
+   ],
+   "quote": {
+    "text": "The fa’ida begins with a description of sailing from Jidda to the Bab giving the usual routes down the middle of the sea.",
+    "page": "p.35"
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [
+    "Mekka"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "Destination of the Qasida Makkiya's routes; home of Qutb al-Din, who blamed Ibn Majid for guiding the Portuguese.",
+   "spices": [],
+   "pages": [
+    "p.10",
+    "p.19"
+   ],
+   "quote": {
+    "text": "The Mekkan qasida dealing with sailing to Mecca and Jidda from various places was written to please the people of Mecca.",
+    "page": "p.19"
+   }
+  },
+  {
+   "key": "red_sea_sudanese_coast",
+   "name": "Sudanese (African) coast of the Red Sea",
+   "historical_names": [],
+   "modern_location": "Red Sea coast of Sudan",
+   "type": "region",
+   "lat": 19.5,
+   "lon": 37.3,
+   "coord_confidence": "region",
+   "role": "One of the 'two coasts' of the Red Sea for which Ibn Majid's father was the famed pilot (Mu'allim al-Barrain).",
+   "spices": [],
+   "pages": [
+    "p.8"
+   ],
+   "quote": {
+    "text": "Mu‘allim al-Barrain i.e. the pilot of the two coasts, the Arabian and Sudanese sides of the Red Sea",
+    "page": "p.8"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar",
+   "historical_names": [
+    "Malibar"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Its rains threatened cargo, which was covered with bamboo and reed shelters (cadjans); in Villiers' day the Malabar dhow route alone required a sextant-using navigator.",
+   "spices": [],
+   "pages": [
+    "p.51",
+    "p.52",
+    "p.60"
+   ],
+   "quote": {
+    "text": "It is the custom on the Malabari coast to cover the cargo with bamboo and reed shelters to protect it from the weather",
+    "page": "p.51"
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [
+    "Gujerat"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 22.3,
+   "lon": 70.8,
+   "coord_confidence": "region",
+   "role": "Home of Gujarati pilots whose practice Ibn Majid cites; destination of khashab and 'aikar voyages; where Sidi Ali Celebi was wrecked and wrote the Muhit (1554). The Portuguese called da Gama's pilot a 'Moor of Gujerat'.",
+   "spices": [],
+   "pages": [
+    "p.9",
+    "p.33",
+    "p.38",
+    "p.44",
+    "p.47",
+    "p.48",
+    "p.60"
+   ],
+   "quote": {
+    "text": "the Portuguese always refer to their guide as the Moor of Gujerat",
+    "page": "p.9"
+   }
+  },
+  {
+   "key": "konkan",
+   "name": "Konkan coast",
+   "historical_names": [
+    "Konkan"
+   ],
+   "modern_location": "Maharashtra-Goa coast, India",
+   "type": "region",
+   "lat": 17.5,
+   "lon": 73.2,
+   "coord_confidence": "region",
+   "role": "Its navigators' practice is cited by Ibn Majid; some khashab from the Gulf of Aden travelled to it.",
+   "spices": [],
+   "pages": [
+    "p.38",
+    "p.47"
+   ],
+   "quote": {
+    "text": "mentions the practical results followed by navigators of Gujerat, Konkan, Coromandel and sometimes other places",
+    "page": "p.38"
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "exact",
+   "role": "Where Vasco da Gama obtained a mu'allim (with the help of its king, per the Portuguese) to cross to India in 1498.",
+   "spices": [],
+   "pages": [
+    "p.9",
+    "p.10",
+    "p.60"
+   ],
+   "quote": {
+    "text": "Vasco da Gama was able to obtain the services of a mu‘allim for crossing from Malindi to Gujerat",
+    "page": "p.60"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Departure port of the 'aikar for Hormuz; Burton sailed from here in a native boat in 1854; in Tibbetts's own Aden experience the rubban owned a sextant while Somali-trade nakhodas used only a compass.",
+   "spices": [],
+   "pages": [
+    "p.12",
+    "p.48",
+    "p.60"
+   ],
+   "quote": {
+    "text": "the ‘aikar was a ship definitely used by the Indian Ocean sailors, for it sailed from Aden or Shihr to Hormuz, and from Oman to Gujerat",
+    "page": "p.48"
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "Shihr",
+   "historical_names": [
+    "al-Shihr"
+   ],
+   "modern_location": "Hadramawt coast, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.61,
+   "coord_confidence": "exact",
+   "role": "Prominent in Ibn Majid's work and possibly his base; home of Sulaiman al-Mahri; departure port of the 'aikar for Hormuz.",
+   "spices": [],
+   "pages": [
+    "p.8",
+    "p.41",
+    "p.48"
+   ],
+   "quote": {
+    "text": "Shihr received a lot of prominence in his work and he may have based himself in that area",
+    "page": "p.8"
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ras al-Hadd",
+   "historical_names": [
+    "Ra's al-Hadd",
+    "al-Hadd"
+   ],
+   "modern_location": "Eastern tip of Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "Centre of Ibn Majid's navigation and the start and end of his circuit of the world's coasts (ninth fa'ida); a key landfall for ships returning from India.",
+   "spices": [],
+   "pages": [
+    "p.8",
+    "p.34",
+    "p.35",
+    "p.43"
+   ],
+   "quote": {
+    "text": "Most of his navigation is centred on Ra’s al-Hadd, so one might presume that his usual base was Oman.",
+    "page": "p.8"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Hormuz island, Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Destination of the 'aikar and of some khashab from Aden and Shihr; one of the Arab islands of the tenth fa'ida, with historical notes.",
+   "spices": [],
+   "pages": [
+    "p.34",
+    "p.47",
+    "p.48"
+   ],
+   "quote": {
+    "text": "the khashab are mainly Gulf of Aden and Red Sea boats but some may travel to Hormuz and India (but presumably only Gujerat and Konkan)",
+    "page": "p.47"
+   }
+  },
+  {
+   "key": "basra",
+   "name": "Basra",
+   "historical_names": [],
+   "modern_location": "Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "exact",
+   "role": "Where Piri Reis abandoned the Ottoman Indian Ocean fleet, later commanded by Sidi Ali Celebi.",
+   "spices": [],
+   "pages": [
+    "p.44"
+   ],
+   "quote": {
+    "text": "was given command of the Turkish Indian Ocean fleet after it had been abandoned in Basra by Piri Reis",
+    "page": "p.44"
+   }
+  },
+  {
+   "key": "constantinople",
+   "name": "Constantinople",
+   "historical_names": [],
+   "modern_location": "Istanbul, Turkey",
+   "type": "port",
+   "lat": 41.01,
+   "lon": 28.98,
+   "coord_confidence": "exact",
+   "role": "Ottoman capital to which Sidi Ali Celebi returned overland from Gujarat (the text says only 'home').",
+   "spices": [],
+   "pages": [
+    "p.44"
+   ],
+   "quote": {
+    "text": "He then spent a year in Gujerat, in 1554 returning home over land.",
+    "page": "p.44"
+   }
+  },
+  {
+   "key": "burmese_coast",
+   "name": "Burmese coast",
+   "historical_names": [],
+   "modern_location": "Coast of Myanmar (Martaban-Tenasserim)",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 97.6,
+   "coord_confidence": "region",
+   "role": "Starting point of the seventh fa'ida's route directions into Malacca harbour.",
+   "spices": [],
+   "pages": [
+    "p.33"
+   ],
+   "quote": {
+    "text": "takes the reader back to the Burmese coast in order to give the route directions from here into Malacca harbour",
+    "page": "p.33"
+   }
+  },
+  {
+   "key": "qafasi",
+   "name": "Shallows off Selangor",
+   "historical_names": [
+    "Shallows off Selangor"
+   ],
+   "modern_location": "Selangor coast, Strait of Malacca, Malaysia",
+   "type": "region",
+   "lat": 3.0,
+   "lon": 101.0,
+   "coord_confidence": "approximate",
+   "role": "Dangerous shoals on the approach to Malacca, for whose crossing Ibn Majid gives explicit directions.",
+   "spices": [],
+   "pages": [
+    "p.33"
+   ],
+   "quote": {
+    "text": "with explicit directions for crossing the shallows off Selangor",
+    "page": "p.33"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Harbour reached by the seventh fa'ida's directions; its sultan Mahmud Shah (1488-1530) issued maritime laws defining the malim's (mu'allim's) duties, showing the Arabic term was standard for 'pilot' in Malay.",
+   "spices": [],
+   "pages": [
+    "p.10",
+    "p.33",
+    "p.62"
+   ],
+   "quote": {
+    "text": "the maritime laws of Mahmud Shah of Malacca (1488-1530) say about the task of the mu‘allim (malim in Malay), contemporary with Ibn Majid",
+    "page": "p.62"
+   }
+  },
+  {
+   "key": "ras_zajd",
+   "name": "Dwarka",
+   "historical_names": [
+    "Dwarka"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 22.24,
+   "lon": 68.97,
+   "coord_confidence": "exact",
+   "role": "Northern start of the eighth fa'ida's coastal description of western India.",
+   "spices": [],
+   "pages": [
+    "p.34"
+   ],
+   "quote": {
+    "text": "the Indian Ocean coastline from north to south (Dwarka—C. Comorin)",
+    "page": "p.34"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Soqotra",
+   "historical_names": [
+    "Soqotra",
+    "Sogotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "region",
+   "role": "Arrival and departure point discussed with the return season from India; Ibn Majid's father appears off Soqotra; the tenth fa'ida gives its history.",
+   "spices": [],
+   "pages": [
+    "p.8",
+    "p.34",
+    "p.35"
+   ],
+   "quote": {
+    "text": "The return season is then given, interrupted by details of arriving at and departing from Soqotra.",
+    "page": "p.34"
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Berbera (Somali coast)",
+   "historical_names": [
+    "Berbera"
+   ],
+   "modern_location": "Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "approximate",
+   "role": "Gives its name to Ibn Majid's 'Berbera Gulf' (Gulf of Aden); used here as the African end of the routes across the Gulf of Aden.",
+   "spices": [],
+   "pages": [
+    "p.34"
+   ],
+   "quote": {
+    "text": "The beginning and end of this section are interesting for they deal with the Gulf of Oman and the Berbera Gulf.",
+    "page": "p.34"
+   }
+  },
+  {
+   "key": "kuwait",
+   "name": "Kuwait",
+   "historical_names": [],
+   "modern_location": "Kuwait",
+   "type": "port",
+   "lat": 29.37,
+   "lon": 47.98,
+   "coord_confidence": "exact",
+   "role": "Modern dhow port where Tibbetts checked nautical terms; 'Isa al-Qutami's pilot guides were printed here (1915, 1964).",
+   "spices": [],
+   "pages": [
+    "p.46",
+    "p.49",
+    "p.51"
+   ],
+   "quote": {
+    "text": "the works of ‘Isa al-Qutami who wrote pilot guides for pearling ships and for ocean-going dhows which were printed in Kuwait",
+    "page": "p.46"
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Terminus of the 20th-century Gulf dhow route sailed by Alan Villiers (1939).",
+   "spices": [],
+   "pages": [
+    "p.12",
+    "p.60"
+   ],
+   "quote": {
+    "text": "Alan Villiers’ dhow captain on the Zanzibar route in 1939 seems to have heard of him",
+    "page": "p.12"
+   }
+  },
+  {
+   "key": "julfar",
+   "name": "Julfar",
+   "historical_names": [],
+   "modern_location": "Near Ras al-Khaimah, UAE",
+   "type": "port",
+   "lat": 25.83,
+   "lon": 55.98,
+   "coord_confidence": "approximate",
+   "role": "Home (and probable birthplace) of Ibn Majid according to Sidi Celebi.",
+   "spices": [],
+   "pages": [
+    "p.7",
+    "p.8"
+   ],
+   "quote": {
+    "text": "Julfar in this area was the home of Ibn Majid",
+    "page": "p.7"
+   }
+  },
+  {
+   "key": "maldives",
+   "name": "Maldives",
+   "historical_names": [],
+   "modern_location": "Maldives",
+   "type": "island",
+   "lat": 4.17,
+   "lon": 73.51,
+   "coord_confidence": "region",
+   "role": "Their special position in the monsoon calendar is treated in the eleventh fa'ida; a Maldivian navigator spoke to James Prinsep of a 'Majid-kitab' in 1836.",
+   "spices": [],
+   "pages": [
+    "p.11",
+    "p.35"
+   ],
+   "quote": {
+    "text": "The special position of the Maldives is then mentioned with miscellaneous African routes.",
+    "page": "p.35"
+   }
+  },
+  {
+   "key": "orissa_coast",
+   "name": "Orissa coast",
+   "historical_names": [],
+   "modern_location": "Odisha, India",
+   "type": "region",
+   "lat": 19.8,
+   "lon": 85.8,
+   "coord_confidence": "region",
+   "role": "Where the tararid, possibly smaller ocean-going ships, were found.",
+   "spices": [],
+   "pages": [
+    "p.47"
+   ],
+   "quote": {
+    "text": "The tararid (sing. tarrad) are found off the Orissa coast",
+    "page": "p.47"
+   }
+  },
+  {
+   "key": "mahim",
+   "name": "Maha'im (Bombay)",
+   "historical_names": [
+    "Maha'im",
+    "Maha'im (Bombay)"
+   ],
+   "modern_location": "Mahim, Mumbai, India",
+   "type": "port",
+   "lat": 19.04,
+   "lon": 72.84,
+   "coord_confidence": "approximate",
+   "role": "Probable home of Hasan al-Maha'imi, an Indian mu'allim working in the Red Sea.",
+   "spices": [],
+   "pages": [
+    "p.7"
+   ],
+   "quote": {
+    "text": "he was probably a native of Maha’im (Bombay) in India",
+    "page": "p.7"
+   }
+  },
+  {
+   "key": "zafar",
+   "name": "Zafar (Dhofar)",
+   "historical_names": [
+    "Zafar"
+   ],
+   "modern_location": "Salalah area, Dhofar, Oman",
+   "type": "port",
+   "lat": 17.01,
+   "lon": 54.07,
+   "coord_confidence": "approximate",
+   "role": "Ibn Battuta mentions a harbour boat (sanbuq) in its port.",
+   "spices": [],
+   "pages": [
+    "p.56"
+   ],
+   "quote": {
+    "text": "Ibn Battuta mentions a small boat as sambuq in the port of Zafar",
+    "page": "p.56"
+   }
+  },
+  {
+   "key": "bahrain",
+   "name": "Bahrain",
+   "historical_names": [],
+   "modern_location": "Bahrain",
+   "type": "island",
+   "lat": 26.07,
+   "lon": 50.55,
+   "coord_confidence": "region",
+   "role": "One of the Arab islands described with historical notes in the tenth fa'ida.",
+   "spices": [],
+   "pages": [
+    "p.34"
+   ],
+   "quote": {
+    "text": "the sections on the Arab islands Hormuz, Bahrain and Soqotra contain some interesting historical references",
+    "page": "p.34"
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Sirandib"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Its coasts open the seventh fa'ida's Pole Star latitude tables; the tenth fa'ida confuses Sumatra with Ceylon (Sirandib).",
+   "spices": [],
+   "pages": [
+    "p.33",
+    "p.34"
+   ],
+   "quote": {
+    "text": "beginning by describing the coasts of Ceylon and then proceeding to the Bay of Bengal tackling it from north to south and including the Andaman islands",
+    "page": "p.33"
+   }
+  },
+  {
+   "key": "andaman_islands",
+   "name": "Andaman Islands",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "island",
+   "lat": 12.0,
+   "lon": 92.8,
+   "coord_confidence": "region",
+   "role": "Included in the seventh fa'ida's latitude tables for the Bay of Bengal.",
+   "spices": [],
+   "pages": [
+    "p.33"
+   ],
+   "quote": {
+    "text": "proceeding to the Bay of Bengal tackling it from north to south and including the Andaman islands",
+    "page": "p.33"
+   }
+  },
+  {
+   "key": "chittagong",
+   "name": "Chittagong",
+   "historical_names": [
+    "Shatijam"
+   ],
+   "modern_location": "Bangladesh",
+   "type": "port",
+   "lat": 22.33,
+   "lon": 91.83,
+   "coord_confidence": "exact",
+   "role": "One of the high-latitude places (with Jidda and Ras al-Hadd) whose latitude Sulaiman's Minhaj gives more accurately.",
+   "spices": [],
+   "pages": [
+    "p.43"
+   ],
+   "quote": {
+    "text": "gives a more accurate picture of the higher ranges in the latitude of Jidda, Ras al-Hadd and Shatijam (Chittagong)",
+    "page": "p.43"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch01_oman_india_sumer_ancient",
+   "name": "Ancient Arabia-India crossings linked to Sumer (from c. 2000 BC)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india_west_coast",
+    "oman",
+    "strait_of_hormuz",
+    "sumer"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "oman",
+     "mode": "sea_open",
+     "note": "ships crossed between Arabia and India"
+    },
+    {
+     "from": "oman",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": "inferred passage into the Gulf"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "sumer",
+     "mode": "unknown",
+     "note": "Indian wood reached Sumerian sites; the route is not described"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indian wood"
+    ]
+   },
+   "carriers": [],
+   "vessels": [
+    "Omani-built ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "from at least 2000 BC",
+   "period_start": -2000,
+   "period_end": -1500,
+   "summary": "Tibbetts opens with the earliest evidence for Indian Ocean trade: Sumerian inscriptions mention ship-building in Oman for this trade, and Indian wood has been found at Sumerian sites, so ships were crossing from Arabia to India by at least 2000 BC.",
+   "evidence": "implied",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "early Sumerian inscriptions refer to ship-building in Oman catering for this early trade. Certainly Indian wood has been found in Sumerian sites. Thus from at least 2000 B.C. ships have crossed from Arabia to India",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch01_ophir_india_red_sea",
+   "name": "Indian products to the mouth of the Red Sea (Solomon's Ophir)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india_west_coast",
+    "bab_el_mandeb"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "bab_el_mandeb",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indian products"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "from the time of Solomon (c. 10th c. BC)",
+   "period_start": -950,
+   "period_end": -300,
+   "summary": "From at least the time of Solomon's Ophir expedition, Tibbetts says, Indian products were available at the mouth of the Red Sea.",
+   "evidence": "implied",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "at least from the time of Solomon’s Ophir expedition Indian products have been available at the mouth of the Red Sea",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch01_hippalus_monsoon_crossing",
+   "name": "Greek and Roman direct monsoon sailing from the Red Sea to India (Hippalus, Periplus)",
+   "route_kind": "trade",
+   "waypoints": [
+    "red_sea",
+    "bab_el_mandeb",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "red_sea",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": "direct sailing on the monsoon winds"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Greeks",
+    "Romans"
+   ],
+   "vessels": [],
+   "seasonality": "Direct sailing on the monsoon winds.",
+   "duration": "",
+   "method": "Star bearings; in Roman times the rise of a culminating star was read as equivalent to a fall in latitude; no compass. The Periplus may draw on written pilot-guides.",
+   "period_label": "1st c. BC - 1st c. AD",
+   "period_start": -100,
+   "period_end": 200,
+   "summary": "The Greeks recorded Hippalus and direct monsoon sailing; the Periplus of the Erythraean Sea is so detailed that Tibbetts thinks its author drew on written pilot-guides, so navigation was already nearly as perfect as in the 15th century, lacking only the compass.",
+   "evidence": "implied",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "It was the Greeks who first gave us the story of Hippalus and show that direct sailing was made on the monsoon winds.",
+     "page": "p.1"
+    },
+    {
+     "text": "in Roman times the rise of a culminating star was noticed as equivalent to a fall in latitude: only the compass as yet remained unknown",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch01_abbasid_siraf_china_korea",
+   "name": "Abbasid sea route from the Gulf to India, China and Korea (Ibn Khurdadhbih, Akhbar al-Sin wa'l-Hind)",
+   "route_kind": "trade",
+   "waypoints": [
+    "siraf",
+    "strait_of_hormuz",
+    "cape_comorin",
+    "strait_of_malacca",
+    "china_coast",
+    "korea"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "cape_comorin",
+     "mode": "unknown",
+     "note": "to India"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "unknown",
+     "note": "intermediate points inferred from geography"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "china_coast",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "china_coast",
+     "to": "korea",
+     "mode": "unknown",
+     "note": "as far as Korea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arabs",
+    "Persians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "The sources give distances between ports and watering places, suggesting navigational compilations (perhaps in Arabic or Persian) were available by AD 850.",
+   "period_label": "c. AD 850 (Abbasid revival of eastern trade)",
+   "period_start": 750,
+   "period_end": 1000,
+   "summary": "Under the Abbasids trade with the East was 'again in full swing'. Ibn Khurdadhbih's Kitab al-Masalik wa'l-mamalik and the Akhbar al-Sin wa'l-Hind (quoting Sulaiman the Merchant) know the main sea routes to India and the Far East as far as Korea. Tibbetts links this period with 'the great days of Siraf'. The text does not name intermediate ports.",
+   "evidence": "explicit",
+   "pages": [
+    "p.2",
+    "p.4"
+   ],
+   "quotes": [
+    {
+     "text": "the Kitab al-Masalik wa’l-mamalik of Ibn Khurdadhbih shows a knowledge of the main trade routes by sea to India and the Far East even as far as Korea",
+     "page": "p.2"
+    },
+    {
+     "text": "Both of these works (c. A.D. 850) give distances between ports, where to find water, and similar snippets of information",
+     "page": "p.2"
+    }
+   ]
+  },
+  {
+   "key": "ch01_siraf_mekran_three_lions",
+   "name": "Siraf to Mekran: the single voyage of the 'three lions'",
+   "route_kind": "voyage",
+   "waypoints": [
+    "siraf",
+    "strait_of_hormuz",
+    "mekran"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "mekran",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Muhammad ibn Shadhan",
+    "Sahl b. Abban",
+    "Laith b. Kahlan"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "The writers compiled information from local people on every coast rather than from experience.",
+   "period_label": "late 11th - 12th c. (Ferrand; Sauvaget argues for the 10th c.)",
+   "period_start": 1080,
+   "period_end": 1185,
+   "summary": "Ibn Majid says the three early navigational writers, whom he calls the 'three lions', were compilers with no practical experience who had sailed only once, from Siraf to Mekran. Their pilot-guides (rahmanj) still covered coasts as far as 'beyond the wind' and China.",
+   "evidence": "explicit",
+   "pages": [
+    "p.4",
+    "p.5",
+    "p.6"
+   ],
+   "quotes": [
+    {
+     "text": "only compiled works and had no practical experience at all for they had only once sailed from Siraf to Mekran",
+     "page": "p.6"
+    }
+   ]
+  },
+  {
+   "key": "ch01_aja_ib_siraf_sofala",
+   "name": "Sirafi voyages of the 'Aja'ib al-Hind to the Gulf of Aden and Sofala",
+   "route_kind": "trade",
+   "waypoints": [
+    "siraf",
+    "strait_of_hormuz",
+    "ras_al_hadd",
+    "gulf_of_aden",
+    "cape_guardafui",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "gulf_of_aden",
+     "mode": "unknown",
+     "note": "strong current in the Gulf of Aden"
+    },
+    {
+     "from": "gulf_of_aden",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": "currents and winds off Sofala"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Sirafi pilots"
+   ],
+   "vessels": [],
+   "seasonality": "Knowledge of the monsoon is shown but only on land; the Nairuz festival, from which navigators reckoned dates, is mentioned.",
+   "duration": "",
+   "method": "Sailors divided journeys into days and parasangs and first used the zam as a distance; depth measured with anchors; a ship sails towards Suhail (Canopus); cargo thrown overboard first in a storm.",
+   "period_label": "c. AD 1000",
+   "period_start": 900,
+   "period_end": 1000,
+   "summary": "The 'Aja'ib al-Hind (c. 1000), with its genealogy of Sirafi pilots, tells many tales of Arab voyages and mentions the currents and winds off Sofala and the strong Gulf of Aden current. Tibbetts treats these as general rather than specialised nautical information. The ports along the way are inferred.",
+   "evidence": "implied",
+   "pages": [
+    "p.2",
+    "p.3",
+    "p.5"
+   ],
+   "quotes": [
+    {
+     "text": "references to currents and winds off Sofala and the strong current in the Gulf of Aden must also be regarded as general information rather than specialised nautical information",
+     "page": "p.3"
+    },
+    {
+     "text": "In one story a ship sails towards Suhail (Canopus), perhaps an indication that directional rhumbs had already received their names.",
+     "page": "p.3"
+    }
+   ]
+  },
+  {
+   "key": "ch01_red_sea_two_coasts",
+   "name": "Red Sea pilotage between the Arabian and Sudanese coasts (rubban; Mu'allim al-Barrain)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jeddah",
+    "red_sea_sudanese_coast"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "red_sea_sudanese_coast",
+     "mode": "sea_open",
+     "note": "crossing between the two coasts; exact ports not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Red Sea rubbans",
+    "Majid b. Muhammad (Ibn Majid's father)",
+    "'Uthman al-Jazani",
+    "Ka'in b. Mahmud al-Tha'alibi"
+   ],
+   "vessels": [
+    "jilab (possibly local Red Sea boats)",
+    "khashab"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Red Sea rubbans sailed only by day and lay to at night, unlike monsoon shipping, though a crossing must have entailed some night sailing. Ibn Majid's father's thousand-verse poem al-Hijaziya presumably gave Red Sea sailing directions.",
+   "period_label": "14th-15th c.",
+   "period_start": 1330,
+   "period_end": 1500,
+   "summary": "Ibn Battuta notes that the Red Sea rubban sailed only by day, yet crossed the sea. Ibn Majid's father was nicknamed 'pilot of the two coasts' (Arabian and Sudanese) and wrote al-Hijaziya; an island in the Red Sea was named after him.",
+   "evidence": "explicit",
+   "pages": [
+    "p.3",
+    "p.7",
+    "p.8"
+   ],
+   "quotes": [
+    {
+     "text": "even so, Ibn Battuta’s rubban crossed the Red Sea and this must have entailed some night sailing",
+     "page": "p.3"
+    },
+    {
+     "text": "Mu‘allim al-Barrain i.e. the pilot of the two coasts, the Arabian and Sudanese sides of the Red Sea",
+     "page": "p.8"
+    }
+   ]
+  },
+  {
+   "key": "ch01_marco_polo_west_india",
+   "name": "Marco Polo's passage up the west coast of India with Pole Star altitudes",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_comorin",
+    "malabar",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "cape_comorin",
+     "to": "malabar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malabar",
+     "to": "gujarat",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Polo gives the height of the Pole Star above the horizon at each well-known port, showing that qiyas (Pole Star altitude) measurement was in use; the Arabs had good charts.",
+   "period_label": "late 13th c.",
+   "period_start": 1290,
+   "period_end": 1295,
+   "summary": "Marco Polo, sailing up the west coast of India, recorded the Pole Star altitude at all the well-known ports. Tibbetts takes this as proof that qiyas measurement was practised in the Arabian Sea at that time. The intermediate ports are not named here.",
+   "evidence": "explicit",
+   "pages": [
+    "p.4"
+   ],
+   "quotes": [
+    {
+     "text": "Marco Polo tells us that the Arabs had good charts and in sailing up the west coast of India he gives the height of the Pole Star above the horizon at all the well-known ports",
+     "page": "p.4"
+    }
+   ]
+  },
+  {
+   "key": "ch01_da_gama_malindi_india",
+   "name": "Vasco da Gama's crossing from Malindi to India with a local mu'allim",
+   "route_kind": "voyage",
+   "waypoints": [
+    "malindi",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "malindi",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": "'steer straight for the open sea'; Tibbetts writes 'from Malindi to Gujerat' (p.60) and 'the sea of Western India' (p.9)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "Gujarati (or Arab) mu'allim"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "The pilot advised avoiding the African coast north of Malindi and crossing the open sea. Portuguese sources say he was hired for money from the Portuguese or the King of Malindi.",
+   "period_label": "1498",
+   "period_start": 1498,
+   "period_end": 1498,
+   "summary": "Qutb al-Din al-Nahrawali (16th c.) names Ahmad ibn Majid as the drunken pilot who showed the Portuguese admiral the route across the Arabian Sea. Tibbetts rejects this: the Portuguese sources call the pilot a 'Moor of Gujerat' (Malemo Cana), and he thinks the pilot was probably an Indian stranded in Africa rather than an Arab, who had everything to lose from Portuguese competition.",
+   "evidence": "explicit",
+   "pages": [
+    "p.9",
+    "p.10",
+    "p.11",
+    "p.60"
+   ],
+   "quotes": [
+    {
+     "text": "‘Do not approach the coast on this part [of the east coast of Africa, north of Malindi] steer straight for the open sea; you will then reach the coast [of India] and be sheltered from the waves.’",
+     "page": "p.9"
+    },
+    {
+     "text": "It is much more likely that the pilot of Vasco da Gama was an Indian stranded in Africa, hoping to earn his passage back to his native land",
+     "page": "p.11"
+    }
+   ]
+  },
+  {
+   "key": "ch01_aden_shihr_hormuz",
+   "name": "Aden and Shihr to Hormuz ('aikar and khashab)",
+   "route_kind": "trade",
+   "waypoints": [
+    "aden",
+    "shihr",
+    "ras_al_hadd",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "shihr",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "shihr",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": "intermediate cape inferred from geography"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Indian Ocean (Arab) sailors"
+   ],
+   "vessels": [
+    "'aikar",
+    "khashab"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "The 'aikar was presumably a lighter ship, safer with tricky winds.",
+   "period_label": "15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Among ship types in the Fawa'id, the 'aikar sailed from Aden or Shihr to Hormuz, and some of the mainly Gulf of Aden and Red Sea khashab also went to Hormuz.",
+   "evidence": "explicit",
+   "pages": [
+    "p.47",
+    "p.48"
+   ],
+   "quotes": [
+    {
+     "text": "the ‘aikar was a ship definitely used by the Indian Ocean sailors, for it sailed from Aden or Shihr to Hormuz, and from Oman to Gujerat",
+     "page": "p.48"
+    },
+    {
+     "text": "the khashab are mainly Gulf of Aden and Red Sea boats but some may travel to Hormuz and India (but presumably only Gujerat and Konkan)",
+     "page": "p.47"
+    }
+   ]
+  },
+  {
+   "key": "ch01_oman_gujarat_aikar",
+   "name": "Oman to Gujarat ('aikar)",
+   "route_kind": "trade",
+   "waypoints": [
+    "oman",
+    "ras_al_hadd",
+    "gujarat"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Indian Ocean (Arab) sailors"
+   ],
+   "vessels": [
+    "'aikar"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "Ibn Majid mentions the 'aikar, a lighter ship, sailing from Oman to Gujarat.",
+   "evidence": "explicit",
+   "pages": [
+    "p.48"
+   ],
+   "quotes": [
+    {
+     "text": "for it sailed from Aden or Shihr to Hormuz, and from Oman to Gujerat. It was presumably a lighter ship, safer for travelling with tricky winds.",
+     "page": "p.48"
+    }
+   ]
+  },
+  {
+   "key": "ch01_gulf_of_aden_gujarat_konkan_khashab",
+   "name": "Gulf of Aden and Red Sea to Gujarat and Konkan (khashab)",
+   "route_kind": "trade",
+   "waypoints": [
+    "aden",
+    "gujarat",
+    "konkan"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "gujarat",
+     "to": "konkan",
+     "mode": "sea_coastal",
+     "note": "Tibbetts: 'presumably only Gujerat and Konkan'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "khashab"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "15th c.",
+   "period_start": 1450,
+   "period_end": 1500,
+   "summary": "The khashab were mainly Gulf of Aden and Red Sea boats, but some reached India, presumably only Gujarat and Konkan.",
+   "evidence": "explicit",
+   "pages": [
+    "p.47"
+   ],
+   "quotes": [
+    {
+     "text": "some may travel to Hormuz and India (but presumably only Gujerat and Konkan)",
+     "page": "p.47"
+    }
+   ]
+  },
+  {
+   "key": "ch01_sidi_celebi_basra_gujarat",
+   "name": "Sidi Ali Celebi's Ottoman fleet: Basra to Gujarat and overland home",
+   "route_kind": "military",
+   "waypoints": [
+    "basra",
+    "strait_of_hormuz",
+    "gujarat",
+    "constantinople"
+   ],
+   "legs": [
+    {
+     "from": "basra",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": "ordered to take the fleet back to Egypt; attacked by the Portuguese at the mouth of the Gulf"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "gujarat",
+     "mode": "sea_open",
+     "note": "scattered by a storm and driven onto the Gujarati shore"
+    },
+    {
+     "from": "gujarat",
+     "to": "constantinople",
+     "mode": "land",
+     "note": "returned home overland in 1554; the route is not given"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ottoman Turks"
+   ],
+   "vessels": [
+    "Turkish Indian Ocean fleet"
+   ],
+   "seasonality": "",
+   "duration": "about a year in Gujarat",
+   "method": "",
+   "period_label": "1553-1554",
+   "period_start": 1553,
+   "period_end": 1556,
+   "summary": "Sidi Ali Celebi took command of the Ottoman Indian Ocean fleet that Piri Reis had abandoned at Basra, with orders to bring it back to Egypt. The Portuguese attacked it at the mouth of the Gulf and a storm drove his ship onto the Gujarati shore. He spent a year in Gujarat, where he compiled the Muhit from Ibn Majid and Sulaiman al-Mahri, before returning home overland.",
+   "evidence": "explicit",
+   "pages": [
+    "p.44",
+    "p.45"
+   ],
+   "quotes": [
+    {
+     "text": "His orders were to conduct the fleet back to Egypt, but the fleet was attacked at the mouth of the Persian Gulf by the Portuguese fleet",
+     "page": "p.44"
+    },
+    {
+     "text": "scattered by a storm, which drove Sidi Celebi’s ship onto the Gujerati shore. He then spent a year in Gujerat, in 1554 returning home over land.",
+     "page": "p.44"
+    }
+   ]
+  },
+  {
+   "key": "ch01_burma_malacca_selangor",
+   "name": "Burmese coast to Malacca harbour across the Selangor shallows (seventh fa'ida)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "burmese_coast",
+    "strait_of_malacca",
+    "qafasi",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "burmese_coast",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "qafasi",
+     "mode": "sea_coastal",
+     "note": "explicit directions for crossing the shallows"
+    },
+    {
+     "from": "qafasi",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots",
+    "Chola pilots (source of the directions)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Latitudes measured on the Farqadan (Little Bear guards) for the eastern coasts and on the Pole Star for Ceylon and the Bay of Bengal. Values often differ by Cholas, Gujaratis and other sailors; the directions may come almost literally from a Chola pilot's sailing directions.",
+   "period_label": "late 15th c.",
+   "period_start": 1480,
+   "period_end": 1490,
+   "summary": "The seventh fa'ida mixes latitude tables for South-East Asia, Ceylon, the Bay of Bengal, the Andamans and the Strait of Malacca with set sailing directions, including a route from the Burmese coast into Malacca harbour across the Selangor shallows.",
+   "evidence": "explicit",
+   "pages": [
+    "p.32",
+    "p.33",
+    "p.38"
+   ],
+   "quotes": [
+    {
+     "text": "Another mental leap takes the reader back to the Burmese coast in order to give the route directions from here into Malacca harbour with explicit directions for crossing the shallows off Selangor.",
+     "page": "p.33"
+    },
+    {
+     "text": "The second half of the seventh fa’ida may be taken almost literally from a Chola pilot’s sailing directions.",
+     "page": "p.38"
+    }
+   ]
+  },
+  {
+   "key": "ch01_dwarka_comorin_coastal",
+   "name": "West coast of India from Dwarka to Cape Comorin (dirat al-mul; al-Hadiya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_zajd",
+    "konkan",
+    "malabar",
+    "cape_comorin"
+   ],
+   "legs": [
+    {
+     "from": "ras_zajd",
+     "to": "konkan",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "konkan",
+     "to": "malabar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malabar",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots",
+    "Gujarati and Konkani pilots"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-mul (coastwise sailing direction) using landmarks and mountains. No bearings are given; latitude measurements are only an added check. Ibn Majid's poem al-Hadiya also covers landfalls on the west coast of India.",
+   "period_label": "late 15th c.",
+   "period_start": 1480,
+   "period_end": 1490,
+   "summary": "Nearly half of the eighth fa'ida is a detailed north-to-south description of the west Indian coast from Dwarka to Cape Comorin, which Tibbetts calls one of the most important parts of the work. Ibn Majid's al-Hadiya covers the same landfalls in verse.",
+   "evidence": "explicit",
+   "pages": [
+    "p.20",
+    "p.34"
+   ],
+   "quotes": [
+    {
+     "text": "giving an extremely clear account of the Indian Ocean coastline from north to south (Dwarka—C. Comorin). This is a dirat al-mul, i.e. a sailing direction for coastwise sailing",
+     "page": "p.34"
+    },
+    {
+     "text": "al-Hadiya a rajaz poem dealing with landfalls on the west coast of India",
+     "page": "p.20"
+    }
+   ]
+  },
+  {
+   "key": "ch01_arabia_india_monsoon_seasons",
+   "name": "Arabian coast to India: spring and autumn sailing seasons (eleventh fa'ida)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_hadd",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_hadd",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": "Arabian departure point generalised"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots"
+   ],
+   "vessels": [],
+   "seasonality": "Departures from the Arabian coast for India in spring and again in autumn, with difficulties at the end of each season; seasons now differ slightly from former times. Dates reckoned from the Persian Nairuz.",
+   "duration": "",
+   "method": "Sailing calendar probably first drawn up as a table of sailing dates.",
+   "period_label": "late 15th c.",
+   "period_start": 1480,
+   "period_end": 1490,
+   "summary": "The eleventh fa'ida lists monsoon seasons, starting with departures from the Arabian coast for India in spring and autumn. Ibn Majid notes that the seasons have shifted slightly since earlier times, and 'Ali al-Hubbi is quoted on the previous generation's dates.",
+   "evidence": "explicit",
+   "pages": [
+    "p.7",
+    "p.34",
+    "p.35"
+   ],
+   "quotes": [
+    {
+     "text": "The plan seems to start with seasons for leaving the Arabian coast, first in the spring and then in the autumn, bound for India, giving difficulties encountered especially at the ends of the season.",
+     "page": "p.34"
+    },
+    {
+     "text": "Finally it is noticed how the seasons now differ slightly from what they were in former times.",
+     "page": "p.35"
+    }
+   ]
+  },
+  {
+   "key": "ch01_india_far_east_seasons",
+   "name": "Routes beyond India to the Far East (eleventh fa'ida; al-Ma'laqiya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "cape_comorin",
+    "strait_of_malacca",
+    "china_coast"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "Bay of Bengal seasons also treated"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "china_coast",
+     "mode": "unknown",
+     "note": "'Far East' generalised"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots"
+   ],
+   "vessels": [],
+   "seasonality": "Seasons for routes beyond India to the Far East are given, followed by seasons in the Bay of Bengal.",
+   "duration": "",
+   "method": "",
+   "period_label": "late 15th c.",
+   "period_start": 1480,
+   "period_end": 1500,
+   "summary": "The eleventh fa'ida gives seasons for the routes beyond India to the Far East and in the Bay of Bengal, with miscellaneous routes around India and the Far East. Ibn Majid's undated poem al-Ma'laqiya, preserved in Leningrad, deals with the route to the Far East. Neither is detailed in this chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.22",
+    "p.34",
+    "p.35"
+   ],
+   "quotes": [
+    {
+     "text": "Seasons for the routes beyond India to the Far East are next mentioned.",
+     "page": "p.34"
+    },
+    {
+     "text": "al-Ma‘laqiya another rajaz poem dealing with the route to the Far East",
+     "page": "p.22"
+    }
+   ]
+  },
+  {
+   "key": "ch01_india_return_socotra_guardafui",
+   "name": "Return season from India via Soqotra and the Guardafui / al-Hadd landfalls",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "socotra",
+    "cape_guardafui",
+    "gulf_of_aden"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "arriving at and departing from Soqotra"
+    },
+    {
+     "from": "socotra",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "approach to Guardafui varies by season; al-Hadd is the alternative landfall"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "gulf_of_aden",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots"
+   ],
+   "vessels": [],
+   "seasonality": "Return season from India; effects of approaching al-Hadd and Guardafui at different seasons; seven examples of difficult seasonal approaches to land.",
+   "duration": "",
+   "method": "",
+   "period_label": "late 15th c.",
+   "period_start": 1480,
+   "period_end": 1490,
+   "summary": "The eleventh fa'ida's return season from India includes arrival at and departure from Soqotra and a section on approaching al-Hadd and Guardafui in different seasons. The onward course into the Gulf of Aden is inferred.",
+   "evidence": "explicit",
+   "pages": [
+    "p.34",
+    "p.35"
+   ],
+   "quotes": [
+    {
+     "text": "The return season is then given, interrupted by details of arriving at and departing from Soqotra.",
+     "page": "p.34"
+    },
+    {
+     "text": "a section on the effects of approaching al-Hadd and Guardafui at different seasons",
+     "page": "p.35"
+    }
+   ]
+  },
+  {
+   "key": "ch01_jidda_bab_red_sea",
+   "name": "Jidda to Bab al-Mandab down the middle of the Red Sea (twelfth fa'ida; al-Ta'iya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "usual routes down the middle of the sea, with routes through the reefs and channels of the Arabian coastal shelf"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots",
+    "Red Sea rubbans"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Lists of reefs, islands and shoals, a comparison of the two coasts, channels through the Arabian coastal shelf, and takkiya values (as in Sulaiman al-Mahri). The Leningrad poem al-Ta'iya also deals with Red Sea routes.",
+   "period_label": "late 15th c.",
+   "period_start": 1480,
+   "period_end": 1500,
+   "summary": "The twelfth fa'ida, possibly a separate work appended to the Fawa'id, describes the Red Sea between Jidda and Bab al-Mandab, starting with the usual mid-sea routes from Jidda to the Bab. Ibn Majid was proud of his unique first-hand exploration of these waters.",
+   "evidence": "explicit",
+   "pages": [
+    "p.15",
+    "p.22",
+    "p.35"
+   ],
+   "quotes": [
+    {
+     "text": "The fa’ida begins with a description of sailing from Jidda to the Bab giving the usual routes down the middle of the sea.",
+     "page": "p.35"
+    },
+    {
+     "text": "No one knew what sailing was like in such a place so Ibn Majid went and found out, so that others might profit by his experience.",
+     "page": "p.15"
+    }
+   ]
+  },
+  {
+   "key": "ch01_sofaliya_india_sofala",
+   "name": "India to Sofala (al-Sofaliya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "sofala",
+     "mode": "sea_open",
+     "note": "route detail not given in this chapter"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rajaz sailing-direction poem of 805 verses.",
+   "period_label": "c. 1500 (copy dated 1514)",
+   "period_start": 1500,
+   "period_end": 1514,
+   "summary": "Ibn Majid's late poem al-Sofaliya covers the route from India to Sofala. It also rails against the Portuguese and describes their dealings with Indian rulers and their effects on Arab trade.",
+   "evidence": "explicit",
+   "pages": [
+    "p.22",
+    "p.24"
+   ],
+   "quotes": [
+    {
+     "text": "al-Sofaliya, a long rajaz poem of 805 verses (ff. 83r-96r) on the route from India to Sofala etc.",
+     "page": "p.22"
+    },
+    {
+     "text": "it deals with the coming of the Portuguese to India and their relations with the rulers of India and their effects on the Arab trade",
+     "page": "p.22"
+    }
+   ]
+  },
+  {
+   "key": "ch01_makkiya_routes_to_jidda",
+   "name": "Sailing to Jidda and Mecca from various places (Qasida Makkiya)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "bab_el_mandeb",
+    "jeddah",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_open",
+     "note": "origins unspecified ('various places'); only the Red Sea approach is drawn"
+    },
+    {
+     "from": "jeddah",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots",
+    "pilgrims"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rajaz-style qasida of 172 verses, closely linked to the abdal latitude poem Nadirat al-abdal.",
+   "period_label": "before c. 1488",
+   "period_start": 1470,
+   "period_end": 1490,
+   "summary": "Ibn Majid's Qasida Makkiya gives directions for sailing to Mecca and Jidda from various places. Tibbetts suggests it was written to heal a breach with the Meccans, which may lie behind Qutb al-Din's later attack on Ibn Majid.",
+   "evidence": "explicit",
+   "pages": [
+    "p.19"
+   ],
+   "quotes": [
+    {
+     "text": "The Mekkan qasida dealing with sailing to Mecca and Jidda from various places was written to please the people of Mecca.",
+     "page": "p.19"
+    }
+   ]
+  },
+  {
+   "key": "ch01_gulf_of_aden_crossing",
+   "name": "Routes across the Gulf of Aden (al-Mu'arraba; Hawiya appendix)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "berbera"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "berbera",
+     "mode": "sea_open",
+     "note": "ports inferred; text speaks of routes 'across the Gulf of Aden'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab pilots"
+   ],
+   "vessels": [
+    "khashab"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rajaz poem of 178 verses dated 890/1485; the Hawiya's route sections end with an appendix on Gulf of Aden crossings.",
+   "period_label": "1462-1485",
+   "period_start": 1462,
+   "period_end": 1485,
+   "summary": "Ibn Majid's al-Mu'arraba (1485) and an appendix to the route sections of the Hawiya (1462) deal with routes across the Gulf of Aden. The specific ports are not named in this chapter.",
+   "evidence": "implied",
+   "pages": [
+    "p.18",
+    "p.25"
+   ],
+   "quotes": [
+    {
+     "text": "5, 6 and 7. Routes (the roteiros) across and round the coasts of the whole Ocean, ending with an appendix on routes across the Gulf of Aden.",
+     "page": "p.25"
+    }
+   ]
+  },
+  {
+   "key": "ch01_modern_gulf_zanzibar_dhow",
+   "name": "20th-century Gulf dhow route to Zanzibar (Villiers)",
+   "route_kind": "trade",
+   "waypoints": [
+    "kuwait",
+    "strait_of_hormuz",
+    "ras_al_hadd",
+    "gulf_of_aden",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "kuwait",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": "Gulf origin inferred"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "gulf_of_aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "gulf_of_aden",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": "down the African coast; hull cleaned while beached"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "dates"
+    ]
+   },
+   "carriers": [
+    "Kuwaiti / Gulf nakhodas"
+   ],
+   "vessels": [
+    "bum (boom)"
+   ],
+   "seasonality": "Gulf and Omani dhows are beached for refitting between the two Kaws monsoons (height of summer), when crews go pearling.",
+   "duration": "",
+   "method": "No sextant was needed on the Zanzibar route, unlike the Malabar route.",
+   "period_label": "1939",
+   "period_start": 1939,
+   "period_end": 1939,
+   "summary": "Tibbetts often compares the medieval pilot's world with Alan Villiers' 1939 voyage to Zanzibar in a Kuwaiti boom. The boom's masthead was 90 ft above the sea and it carried 2,500 packages of dates; on long voyages down the African coast the hull had to be cleaned while beached. The Gulf origin and intermediate points are inferred.",
+   "evidence": "implied",
+   "pages": [
+    "p.12",
+    "p.49",
+    "p.50",
+    "p.60"
+   ],
+   "quotes": [
+    {
+     "text": "The bum in which Cmdr. Alan Villiers sailed had its mast head 90 ft. above the sea and carried 2,500 packages of dates (est. 150 tons).",
+     "page": "p.49"
+    },
+    {
+     "text": "the large dhow which took him to Zanzibar never needed a sextant it was only the Malabar route which required this",
+     "page": "p.60"
+    }
+   ]
+  },
+  {
+   "key": "ch01_modern_gulf_malabar_dhow",
+   "name": "20th-century Gulf dhow route to Malabar",
+   "route_kind": "trade",
+   "waypoints": [
+    "kuwait",
+    "strait_of_hormuz",
+    "ras_al_hadd",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "kuwait",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": "Gulf origin inferred"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Gulf nakhodas",
+    "hired Indian navigators"
+   ],
+   "vessels": [
+    "dhow"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Required a sextant; Villiers' nakhoda would have had to hire an Indian navigator for it.",
+   "period_label": "1930s",
+   "period_start": 1930,
+   "period_end": 1940,
+   "summary": "In a note Tibbetts records that in Villiers' time only the Malabar route needed a sextant, so a Gulf nakhoda would hire an Indian navigator for it. By then, he notes, the old Arab methods had given way to European ones.",
+   "evidence": "implied",
+   "pages": [
+    "p.46",
+    "p.60"
+   ],
+   "quotes": [
+    {
+     "text": "it was only the Malabar route which required this and Villiers’ nakhoda would have had to hire an Indian to take him on this route",
+     "page": "p.60"
+    }
+   ]
+  }
+ ]
+}

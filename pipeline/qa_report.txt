@@ -1,0 +1,74 @@
+KEY CLASH punt: keay_spice_route:ch03 place at 15.5,39.3 kept separate as punt__keay_spice_route_ch03
+NO SENSIBLE SEA PATH keay_spice_route:ch06_gulf_china_direct leg basra->al_ubullah (sea_coastal): drawn as overland transfer
+KEY CLASH tana: keay_spice_route:ch08 place at 47.1,39.42 kept separate as tana__keay_spice_route_ch08
+COORD CONFLICT strait_of_magellan: keay_spice_route:ch11 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+COORD CONFLICT strait_of_magellan: keay_spice_route:ch12 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+BOOK PLACEMENT avalites: casson_periplus:ch01 places it at 13.0,42.73, 161 km from keay_spice_route:ch04; kept as avalites__casson_periplus
+BOOK PLACEMENT omana: casson_periplus:ch01 places it at 25.29,60.62, 368 km from keay_spice_route:ch04; kept as omana__casson_periplus
+BOOK PLACEMENT minnagara: casson_periplus:ch04 places it at 22.84,74.26, 159 km from keay_spice_route:ch04; kept as minnagara__casson_periplus
+NO SENSIBLE SEA PATH freedman_out_of_east:ch00_saffron_spread leg middle_east->tuscany (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH freedman_out_of_east:ch01_pepper_imports_15c leg europe->england (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH freedman_out_of_east:ch02_arabic_pharmacy_to_europe leg middle_east->europe (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH freedman_out_of_east:ch03_islamic_aromatics_europe leg middle_east->europe (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH freedman_out_of_east:ch04_herbalist_claimed_sources leg salerno->france (unknown): drawn as overland transfer
+COORD CONFLICT strait_of_magellan: freedman_out_of_east:ch05 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+KEY CLASH tana: freedman_out_of_east:ch07 place at 47.11,39.42 kept separate as tana__freedman_out_of_east_ch07
+COORD CONFLICT strait_of_magellan: freedman_out_of_east:ch08 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+NO SENSIBLE SEA PATH freedman_out_of_east:ch08_english_northeast_passage leg arctic_northeast->bering_strait (sea_open): drawn as overland transfer
+COORD CONFLICT strait_of_magellan: anderson_history_spices:ch00 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+NO SENSIBLE SEA PATH anderson_history_spices:ch03_asafoetida_rome_substitute leg mesopotamia->rome (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch03_roman_herbs_to_britain leg rome->britain (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch03_sweet_fennel_italy_east leg india->china (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch04_kava_hawaii_usa leg hawaii->usa (sea_open): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch05_luoyang_silk_road_ginger leg central_asia->rome (unknown): drawn as overland transfer
+BOOK PLACEMENT philippines: anderson_history_spices:ch06 places it at 10.3,123.97, 247 km from keay_spice_route:ch12; kept as philippines__anderson_history_spices
+KEY CLASH cape_verde: anderson_history_spices:ch06 place at 14.95,-23.6 kept separate as cape_verde__anderson_history_spices_ch06
+COORD CONFLICT strait_of_magellan: anderson_history_spices:ch06 gives -53.5,-70.9; using -52.45,-69.0 (chokepoint), 173 km
+NO SENSIBLE SEA PATH anderson_history_spices:ch06_luoyang_caravans_europe leg central_asia->rome (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch06_radhanite_outbound leg india->china (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch06_radhanite_return leg china->india (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch09_horseradish_to_england leg germany->england (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH anderson_history_spices:ch09_opium_knowledge_arabs leg india->china (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH pearson_indian_ocean:ch00_vikings_black_sea_baghdad leg sweden->black_sea (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH pearson_indian_ocean:ch00_vikings_caspian_isfahan leg sweden->caspian_sea (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH pearson_indian_ocean:ch03_gulf_northern_syria_shell leg persian_gulf->northern_syria (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH pearson_spices_iow:ch00_hungary_copper_antwerp leg hungary->antwerp (unknown): drawn as overland transfer
+COORD CONFLICT strait_of_magellan: pearson_spices_iow:ch01 gives -53.5,-70.9; using -52.45,-69.0 (chokepoint), 173 km
+NO SENSIBLE SEA PATH pearson_spices_iow:ch01_portuguese_pepper_lisbon_flanders leg antwerp->germany (unknown): drawn as overland transfer
+COORD CONFLICT strait_of_magellan: pearson_spices_iow:ch12 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+NO SENSIBLE SEA PATH pearson_spices_iow:ch13_jidda_cairo_venice leg venice->antwerp (unknown): drawn as overland transfer
+KEY CLASH natal: pearson_spices_iow:ch14 place at 0.55,99.12 kept separate as natal__pearson_spices_iow_ch14
+NO SENSIBLE SEA PATH chaudhuri_trade_civilisation:ch02_persia_attar_tribute leg persia_interior->china (unknown): drawn as overland transfer
+COORD CONFLICT strait_of_magellan: chaudhuri_trade_civilisation:ch03 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+NO SENSIBLE SEA PATH chaudhuri_trade_civilisation:ch04_english_overland_russia_caspian leg caspian->persia_interior (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:i0_cross_staff_to_china leg western_indian_ocean_muslim->china (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:p1i_carpathian_gold_west_asia leg anatolia->mesopotamia (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:p1i_erzgebirge_tin leg erzgebirge->middle_danube (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:p1i_seima_turbino_to_southeast_asia leg gansu->yunnan (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:ch01_date_palm_gulf_egypt leg persian_gulf->nahal_mishmar (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:ch03_tin_caspian_black_sea leg caspian_sea->transcaucasia (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:ch06_pakistan_wheat_east_china leg indus_valley->hexi_corridor (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:ch06_pakistan_wheat_east_china leg hexi_corridor->shandong (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:ch06_indian_ocean_cowries_yunnan_sichuan leg bay_of_bengal->yunnan (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v1:ch10_samatata_links leg pegu->dvaravati (unknown): drawn as overland transfer
+BOOK PLACEMENT lop_nor: beaujard_worlds_v1:ch12 places it at 40.5,90.2, 176 km from chaudhuri_trade_civilisation:ch08; kept as lop_nor__beaujard_worlds_v1
+NO SENSIBLE SEA PATH beaujard_worlds_v1:ch15_plantain_to_cameroon leg tanzanian_coast->cameroon (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:p1i_rus_volga_caspian_baghdad leg itil->jurjan (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:p1i_abbasid_silver_scandinavia leg jurjan->itil (sea_coastal): drawn as overland transfer
+BOOK PLACEMENT chitu: beaujard_worlds_v2:ch01 places it at 7.62,100.08, 278 km from beaujard_worlds_v1:ch11; kept as chitu__beaujard_worlds_v2
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch02_radhanites_overland_south leg hind->china (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch02_radhanites_khazar_north leg itil->jurjan (sea_open): drawn as overland transfer
+KEY CLASH tana: beaujard_worlds_v2:p2i place at 47.11,39.42 kept separate as tana__beaujard_worlds_v2_p2i
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch10_hariri_trade_circuit leg china->constantinople (unknown): drawn as overland transfer
+KEY CLASH tana: beaujard_worlds_v2:ch11 place at 47.11,39.42 kept separate as tana__beaujard_worlds_v2_ch11
+NO SENSIBLE SEA PATH beaujard_worlds_v2:p3i_moluccas_kalimantan_china leg south_china->north_china (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch17_hormuz_basra_levant_spices leg basra->beirut (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch19_vietnam_thai_ceramics leg north_vietnam->thailand_kilns (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch19_pate_attack_shanga leg pate->shanga (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch99_cassia_cinnamon_gulf_greece leg lower_mesopotamia->greece (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch99_chinese_innovations_via_islam leg china->muslim_west_asia (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH beaujard_worlds_v2:ch99_chinese_innovations_via_islam leg muslim_west_asia->constantinople (unknown): drawn as overland transfer
+COORD CONFLICT strait_of_malacca: pires_suma_oriental_v2:ch06 gives 5.3,98.8; using 3.2,100.6 (chokepoint), 306 km
+NO SENSIBLE SEA PATH tibbetts_arab_navigation:ch17_banadir_to_mombasa leg manda_kitau->lamu (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH tibbetts_arab_navigation:ch19_diu_cambay_gulf leg diu->dilwara (sea_coastal): drawn as overland transfer
+BOOK PLACEMENT aru: tibbetts_arab_navigation:ch20 places it at 2.5,100.2, 220 km from beaujard_worlds_v2:ch14; kept as aru__tibbetts_arab_navigation

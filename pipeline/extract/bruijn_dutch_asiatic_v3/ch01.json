@@ -1,0 +1,771 @@
+{
+ "book_id": "bruijn_dutch_asiatic_v3",
+ "chapter": {
+  "number": null,
+  "label": "1597–1619",
+  "title": "Homeward voyages departing 1597–1619",
+  "pdf_pages": [
+   11,
+   31
+  ],
+  "printed_pages": "2–22",
+  "summary": "The voyage tables list 131 homeward voyages departing between 1597 and 1619; 99 have a recorded arrival in the Netherlands. Departures by establishment: Bantam 114, unknown 4, Bali 3, Jacatra / Batavia 3, Atjeh (Aceh) 2, Mauritius 2. Each route on the map aggregates the voyages from one Asian establishment (or the Cape) to one group of Dutch roadsteads, by way of the Cape of Good Hope and the South Atlantic (St Helena), as the homeward route ran. Figures are compiled automatically from the tables, so treat small counts with care.",
+  "period_label": "1597–1619",
+  "period_start": 1597,
+  "period_end": 1619
+ },
+ "places": [
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "",
+   "type": "cape",
+   "lat": -35.2,
+   "lon": 19.5,
+   "coord_confidence": "approximate",
+   "role": "Rounding point of the homeward route.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "st_helena",
+   "name": "St Helena",
+   "historical_names": [],
+   "modern_location": "South Atlantic",
+   "type": "island",
+   "lat": -15.95,
+   "lon": -5.7,
+   "coord_confidence": "approximate",
+   "role": "Homeward ships ran up the south-east trades past St Helena and Ascension.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banten",
+   "name": "Bantam",
+   "historical_names": [],
+   "modern_location": "Banten, West Java",
+   "type": "port",
+   "lat": -6.03,
+   "lon": 106.16,
+   "coord_confidence": "approximate",
+   "role": "Pepper port where the early Dutch fleets loaded before Batavia was founded.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "texel",
+   "name": "Texel roads (Amsterdam, Hoorn, Enkhuizen chambers)",
+   "historical_names": [],
+   "modern_location": "Netherlands",
+   "type": "port",
+   "lat": 53.05,
+   "lon": 4.8,
+   "coord_confidence": "approximate",
+   "role": "Ships for the Amsterdam, Hoorn and Enkhuizen chambers came in through Texel roads (sometimes the Vlie).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rammekens",
+   "name": "Rammekens / Wielingen (Zeeland chamber)",
+   "historical_names": [],
+   "modern_location": "Zeeland, Netherlands",
+   "type": "port",
+   "lat": 51.45,
+   "lon": 3.65,
+   "coord_confidence": "approximate",
+   "role": "Ships for the Zeeland chamber arrived at the roads of Rammekens or the Wielingen.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "goeree",
+   "name": "Goeree (Delft and Rotterdam chambers)",
+   "historical_names": [],
+   "modern_location": "South Holland, Netherlands",
+   "type": "port",
+   "lat": 51.82,
+   "lon": 3.92,
+   "coord_confidence": "approximate",
+   "role": "Ships for the Delft and Rotterdam chambers arrived at Goeree or in the Maas.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bali",
+   "name": "Bali",
+   "historical_names": [],
+   "modern_location": "Bali, Indonesia",
+   "type": "island",
+   "lat": -8.65,
+   "lon": 115.2,
+   "coord_confidence": "approximate",
+   "role": "",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "batavia",
+   "name": "Jacatra / Batavia",
+   "historical_names": [],
+   "modern_location": "Jakarta, Indonesia",
+   "type": "port",
+   "lat": -6.13,
+   "lon": 106.81,
+   "coord_confidence": "approximate",
+   "role": "Jacatra, renamed Batavia in 1619.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aceh",
+   "name": "Atjeh (Aceh)",
+   "historical_names": [],
+   "modern_location": "Sumatra",
+   "type": "port",
+   "lat": 5.55,
+   "lon": 95.32,
+   "coord_confidence": "approximate",
+   "role": "Pepper port.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mauritius",
+   "name": "Mauritius",
+   "historical_names": [],
+   "modern_location": "Mauritius",
+   "type": "island",
+   "lat": -20.2,
+   "lon": 57.5,
+   "coord_confidence": "approximate",
+   "role": "",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch01_bantam_north_holland",
+   "name": "Bantam → Texel roads: 40 homeward voyages",
+   "route_kind": "trade",
+   "waypoints": [
+    "banten",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "st_helena",
+    "texel"
+   ],
+   "legs": [
+    {
+     "from": "banten",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "texel",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 500 t"
+   ],
+   "seasonality": "Most departures in January, May, November (n=40 dated departures)",
+   "duration": "median passage 8.1 months (n=30)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 5 of 40 voyages.",
+   "period_label": "1599–1618",
+   "period_start": 1599,
+   "period_end": 1618,
+   "summary": "40 homeward voyages from Bantam reached Texel roads (Amsterdam, Hoorn, Enkhuizen chambers) between 1599 and 1618. 31 further ship(s) that left Bantam in this period have no recorded arrival in the Netherlands (lost, captured, wrecked or diverted). Ships include Amsterdam, Banda, Bantam, Ceylon, Eenhoorn, Enkhuizen, Friesland, Gelder Land. Counts are compiled from the voyage tables (voyage nos. 5004–5125).",
+   "evidence": "explicit",
+   "pages": [
+    "p.2–20"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_bantam_zeeland",
+   "name": "Bantam → Rammekens / Wielingen: 32 homeward voyages",
+   "route_kind": "trade",
+   "waypoints": [
+    "banten",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "st_helena",
+    "rammekens"
+   ],
+   "legs": [
+    {
+     "from": "banten",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "rammekens",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 700 t"
+   ],
+   "seasonality": "Most departures in August, December, November (n=27 dated departures)",
+   "duration": "median passage 6.8 months (n=24)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 3 of 32 voyages.",
+   "period_label": "1599–1618",
+   "period_start": 1599,
+   "period_end": 1618,
+   "summary": "32 homeward voyages from Bantam reached Rammekens / Wielingen (Zeeland chamber) between 1599 and 1618. Ships include Amsterdam, Bantam, Dolfijn, Duifje, Eendracht, Gouda, Lam, Maagd Van Enkhuizen. Counts are compiled from the voyage tables (voyage nos. 5011–5131).",
+   "evidence": "explicit",
+   "pages": [
+    "p.2–20"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_bantam_maas",
+   "name": "Bantam → Goeree: 11 homeward voyages",
+   "route_kind": "trade",
+   "waypoints": [
+    "banten",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "st_helena",
+    "goeree"
+   ],
+   "legs": [
+    {
+     "from": "banten",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "goeree",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 800 t"
+   ],
+   "seasonality": "Most departures in February, January, September (n=10 dated departures)",
+   "duration": "median passage 8.2 months (n=7)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 3 of 11 voyages.",
+   "period_label": "1606–1619",
+   "period_start": 1606,
+   "period_end": 1619,
+   "summary": "11 homeward voyages from Bantam reached Goeree (Delft and Rotterdam chambers) between 1606 and 1619. Ships include Amsterdam, Delft, Dordrecht, Herr, Hert, Rotterdam, Vlissingen, Zeelandia. Counts are compiled from the voyage tables (voyage nos. 5067–5132).",
+   "evidence": "explicit",
+   "pages": [
+    "p.12–20"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_bali_north_holland",
+   "name": "Bali → Texel roads: 3 homeward voyages",
+   "route_kind": "trade",
+   "waypoints": [
+    "bali",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "st_helena",
+    "texel"
+   ],
+   "legs": [
+    {
+     "from": "bali",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "texel",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 460 t"
+   ],
+   "seasonality": "Most departures in February (n=3 dated departures)",
+   "duration": "median passage 5.5 months (n=3)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 0 of 3 voyages.",
+   "period_label": "1597–1597",
+   "period_start": 1597,
+   "period_end": 1597,
+   "summary": "3 homeward voyages from Bali reached Texel roads (Amsterdam, Hoorn, Enkhuizen chambers) between 1597 and 1597. Ships include Duifje, Hollandia, Mauritius. Counts are compiled from the voyage tables (voyage nos. 5001–5003).",
+   "evidence": "explicit",
+   "pages": [
+    "p.2–2"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_jacatra_zeeland",
+   "name": "Jacatra / Batavia → Rammekens / Wielingen: 1 homeward voyage",
+   "route_kind": "trade",
+   "waypoints": [
+    "batavia",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "st_helena",
+    "rammekens"
+   ],
+   "legs": [
+    {
+     "from": "batavia",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "rammekens",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 700 t"
+   ],
+   "seasonality": "Most departures in March (n=1 dated departures)",
+   "duration": "median passage 8.2 months (n=1)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 0 of 1 voyages.",
+   "period_label": "1618–1618",
+   "period_start": 1618,
+   "period_end": 1618,
+   "summary": "1 homeward voyages from Jacatra / Batavia reached Rammekens / Wielingen (Zeeland chamber) between 1618 and 1618. Ships include Goede Fortuin. Counts are compiled from the voyage tables (voyage nos. 5127–5127).",
+   "evidence": "explicit",
+   "pages": [
+    "p.20–20"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_jacatra_north_holland",
+   "name": "Jacatra / Batavia → Texel roads: 1 homeward voyage",
+   "route_kind": "trade",
+   "waypoints": [
+    "batavia",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "st_helena",
+    "texel"
+   ],
+   "legs": [
+    {
+     "from": "batavia",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "texel",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 300 t"
+   ],
+   "seasonality": "Most departures in August (n=1 dated departures)",
+   "duration": "median passage 5.5 months (n=1)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 1 of 1 voyages.",
+   "period_label": "1619–1619",
+   "period_start": 1619,
+   "period_end": 1619,
+   "summary": "1 homeward voyages from Jacatra / Batavia reached Texel roads (Amsterdam, Hoorn, Enkhuizen chambers) between 1619 and 1619. Ships include Eenhoorn. Counts are compiled from the voyage tables (voyage nos. 5133–5133).",
+   "evidence": "explicit",
+   "pages": [
+    "p.22–22"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_jacatra_maas",
+   "name": "Jacatra / Batavia → Goeree: 1 homeward voyage",
+   "route_kind": "trade",
+   "waypoints": [
+    "batavia",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "st_helena",
+    "goeree"
+   ],
+   "legs": [
+    {
+     "from": "batavia",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "goeree",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 550 t"
+   ],
+   "seasonality": "Most departures in October (n=1 dated departures)",
+   "duration": "median passage 7.5 months (n=1)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 1 of 1 voyages.",
+   "period_label": "1619–1619",
+   "period_start": 1619,
+   "period_end": 1619,
+   "summary": "1 homeward voyages from Jacatra / Batavia reached Goeree (Delft and Rotterdam chambers) between 1619 and 1619. Ships include Gouden Leeuw. Counts are compiled from the voyage tables (voyage nos. 5134–5134).",
+   "evidence": "explicit",
+   "pages": [
+    "p.22–22"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_aceh_zeeland",
+   "name": "Atjeh (Aceh) → Rammekens / Wielingen: 2 homeward voyages",
+   "route_kind": "trade",
+   "waypoints": [
+    "aceh",
+    "cape_of_good_hope",
+    "st_helena",
+    "rammekens"
+   ],
+   "legs": [
+    {
+     "from": "aceh",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "rammekens",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 450 t"
+   ],
+   "seasonality": "Most departures in November (n=2 dated departures)",
+   "duration": "median passage 7.2 months (n=2)",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 0 of 2 voyages.",
+   "period_label": "1601–1601",
+   "period_start": 1601,
+   "period_end": 1601,
+   "summary": "2 homeward voyages from Atjeh (Aceh) reached Rammekens / Wielingen (Zeeland chamber) between 1601 and 1601. Ships include Langebark, Zeelandia. Counts are compiled from the voyage tables (voyage nos. 5029–5030).",
+   "evidence": "explicit",
+   "pages": [
+    "p.6–6"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  },
+  {
+   "key": "ch01_mauritius_north_holland",
+   "name": "Mauritius → Texel roads: 2 homeward voyages",
+   "route_kind": "trade",
+   "waypoints": [
+    "mauritius",
+    "cape_of_good_hope",
+    "st_helena",
+    "texel"
+   ],
+   "legs": [
+    {
+     "from": "mauritius",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "texel",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Voorcompagnieën (pre-VOC Dutch companies)"
+   ],
+   "vessels": [
+    "retourschip (East Indiaman)",
+    "median recorded tonnage 350 t"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Company return ships sailing in fleets. Cape call recorded for 0 of 2 voyages.",
+   "period_label": "1610–1615",
+   "period_start": 1610,
+   "period_end": 1615,
+   "summary": "2 homeward voyages from Mauritius reached Texel roads (Amsterdam, Hoorn, Enkhuizen chambers) between 1610 and 1615. Ships include Ceylon, Oranjeboom. Counts are compiled from the voyage tables (voyage nos. 5093–5109).",
+   "evidence": "explicit",
+   "pages": [
+    "p.16–18"
+   ],
+   "quotes": [
+    {
+     "text": "Amsterdam, Hoorn and Enkhuizen ships generally left from Texel roads, Zeeland ships from the Wielingen or the roads of Rammekens, and Rotterdam and Delft ships from Goeree.",
+     "page": "p.IX"
+    }
+   ]
+  }
+ ]
+}

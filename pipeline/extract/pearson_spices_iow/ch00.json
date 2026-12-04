@@ -1,0 +1,2656 @@
+{
+ "book_id": "pearson_spices_iow",
+ "chapter": {
+  "number": null,
+  "label": "Introduction",
+  "title": "Introduction — M.N. Pearson",
+  "pdf_pages": [
+   17,
+   40
+  ],
+  "printed_pages": "xv-xxxvii",
+  "summary": "Pearson's overview of the spice trade c. 1400-1800. He locates production (pepper in Malabar, Kanara, Sumatra, Siam and the Sunda islands; cinnamon only in Sri Lanka; cloves on Ternate, Tidore, Makian, Motir and Bacan; nutmeg and mace only in the Banda Islands) and describes the pre-1500 Asian system: Maluku spices carried by local traders to Melaka, thence to China and, via Calicut and Gujarat, to the Persian Gulf and the Red Sea, Egypt, Alexandria and Venice, a trade 'free from political control'. He then covers Portuguese malaguetta pepper from West Africa, the Portuguese attempt to monopolise Asian spices and divert them via the Cape to Lisbon (and Antwerp), the leaks in that system (Red Sea, Persian Gulf, Aceh, Bantam, China trade), the mid-sixteenth-century Levant revival, and finally the Dutch VOC near-monopoly of the fine spices (Banda, Ambon, Sri Lanka, conquest of Makassar 1669) and its eighteenth-century failure.",
+  "period_label": "c. 1400-1800 (with notes on antiquity and the Suez Canal)",
+  "period_start": 1400,
+  "period_end": 1800
+ },
+ "places": [
+  {
+   "key": "moluccas",
+   "name": "Maluku (Moluccas)",
+   "historical_names": [
+    "Malukus",
+    "Spice Islands"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 127.5,
+   "coord_confidence": "region",
+   "role": "Home of cloves (and, with Banda, of nutmeg and mace). Before 1500 its production was taken by local traders to Melaka; the islands lived on imported food. The Dutch achieved near-total monopoly here in the seventeenth century, with great ruthlessness.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.xxi",
+    "p.xxii",
+    "p.xxiii",
+    "p.xxix",
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "The production of the Maluku islands was taken by local traders to the great entrepot of Melaka.",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "ternate",
+   "name": "Ternate",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.79,
+   "lon": 127.38,
+   "coord_confidence": "exact",
+   "role": "One of the small islands off Halmahera where cloves grew in the sixteenth century.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "In the sixteenth century cloves grew on several small islands along the west coast of the larger Maluku island of Halmahera, namely on Ternate, Tidore, Makian, Motir and Bacan.",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "tidore",
+   "name": "Tidore",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.68,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "Clove island; the Spanish left Tidore only in 1663.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi",
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "The Spanish left Tidore only in 1663, while the end of the Portuguese was symbolised by their loss of Melaka in 1641.",
+    "page": "p.xxxii"
+   }
+  },
+  {
+   "key": "makian",
+   "name": "Makian",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.33,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "Sixteenth-century clove island west of Halmahera.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "namely on Ternate, Tidore, Makian, Motir and Bacan",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "motir",
+   "name": "Motir (Moti)",
+   "historical_names": [
+    "Motir"
+   ],
+   "modern_location": "Moti island, North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.46,
+   "lon": 127.42,
+   "coord_confidence": "exact",
+   "role": "Sixteenth-century clove island west of Halmahera.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "namely on Ternate, Tidore, Makian, Motir and Bacan",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "bacan",
+   "name": "Bacan",
+   "historical_names": [
+    "Batjan"
+   ],
+   "modern_location": "Bacan island, North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -0.62,
+   "lon": 127.55,
+   "coord_confidence": "exact",
+   "role": "Sixteenth-century clove island.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "namely on Ternate, Tidore, Makian, Motir and Bacan",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "halmahera",
+   "name": "Halmahera",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "island",
+   "lat": 0.9,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Large Maluku island; clove production later extended to it in response to European monopoly attempts.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "clove production extended to other islands, notably Ceram, Ambon (Amboina), and Halmahera.",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "ceram",
+   "name": "Ceram (Seram)",
+   "historical_names": [
+    "Ceram"
+   ],
+   "modern_location": "Seram, Maluku, Indonesia",
+   "type": "island",
+   "lat": -3.1,
+   "lon": 129.5,
+   "coord_confidence": "region",
+   "role": "New clove-growing area as production spread in the sixteenth century.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "clove production extended to other islands, notably Ceram, Ambon (Amboina), and Halmahera.",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "ambon",
+   "name": "Ambon",
+   "historical_names": [
+    "Amboina",
+    "Amboyna"
+   ],
+   "modern_location": "Ambon, Maluku, Indonesia",
+   "type": "port",
+   "lat": -3.7,
+   "lon": 128.18,
+   "coord_confidence": "exact",
+   "role": "Clove production spread here; under the VOC the Amboyna harvest was deliberately cut by extirpations (1710 harvest of 1.85 million lb vs target of 500,000 lb).",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.xxi",
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "In 1710 the directors of the VOC noted ‘with grief’ that the most recent harvest of cloves on Amboyna was likely to be 1.85 million pounds.",
+    "page": "p.xxxii"
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda Islands",
+   "historical_names": [
+    "Bandas"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "The only source of nutmeg and mace. In Calicut mace cost 12-15 times and nutmeg 30 times their Banda production cost. Under Coen the Dutch deported much of the population and brought in Dutch settlers (perkeniers) with slaves; smuggling persisted.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.xxi",
+    "p.xxiii",
+    "p.xxxii",
+    "p.xxxiii"
+   ],
+   "quote": {
+    "text": "Nutmeg and its derivative mace came only from the six small Banda islands.",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Melaka, Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Great entrepot of the pre-1500 spice trade, where merchants from all over the Indian Ocean and China bought Maluku spices; tied to Cambay by Gujarati merchants. Lost by the Portuguese in 1641.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace",
+    "pepper"
+   ],
+   "pages": [
+    "p.xxii",
+    "p.xxiii",
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "if there were another world, and another navigable route, yet all would resort to the city [of Melaka], for in her they would find every different sort of drugs and spices which can be mentioned in the world",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay (Gujarat)",
+   "historical_names": [
+    "Cambay"
+   ],
+   "modern_location": "Khambhat, Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "Gujarat's port; Gujarati merchants were probably the dominant group trading at Melaka, and Cambay reached out to both Aden and Melaka.",
+   "spices": [],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "Cambay [sc. Gujarat] chiefly stretches out two arms, with her right arm she reaches out towards Aden and with the other toward Malacca",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "emporium",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Usual transit point for spices from Melaka, from which they went north to Gujarat or west to the Persian Gulf and Red Sea. Its ruler refused in 1502 to expel 4,000 Muslim trading households. Portuguese arrived here in 1498.",
+   "spices": [
+    "pepper",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.xxii",
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "The usual route was for the spices and other products to travel to Calicut, from where they were taken either north to Gujarat and the great markets of northern India, or across the Arabian Sea to the Persian Gulf and the Red Sea",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.0,
+   "coord_confidence": "region",
+   "role": "Main pepper production area c.1500 (perhaps two-thirds of Asian output). The Portuguese paid about 6 cruzados a quintal here; they took 30% of Malabar production in 1515 but only 3-4% by 1600. Dutch took it over in the 1660s.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxi",
+    "p.xxv",
+    "p.xxviii",
+    "p.xxxi"
+   ],
+   "quote": {
+    "text": "Around 1500 the main production area for pepper was Malabar, which produced perhaps some two-thirds of the Asian total",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "kanara",
+   "name": "Kanara",
+   "historical_names": [],
+   "modern_location": "Karnataka coast, India",
+   "type": "production_region",
+   "lat": 14.0,
+   "lon": 74.6,
+   "coord_confidence": "region",
+   "role": "Pepper area north of Malabar, immediately south of Goa, whose production rose under Portuguese control of Malabar; the Portuguese were slow to realise its size.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxi",
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "It took them a long time to realise how large production was in the Kanara area, despite this being located immediately south of their capital of Goa.",
+    "page": "p.xxix"
+   }
+  },
+  {
+   "key": "onor",
+   "name": "Onor (Honavar)",
+   "historical_names": [
+    "Onor"
+   ],
+   "modern_location": "Honnavar, Karnataka, India",
+   "type": "port",
+   "lat": 14.28,
+   "lon": 74.44,
+   "coord_confidence": "exact",
+   "role": "Northern limit of the west-coast pepper zone (Onor to Travancore) estimated at 258,000 quintals early in the seventeenth century.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxviii"
+   ],
+   "quote": {
+    "text": "In the very important west coast production area of India, from Onor to Travancore, it is estimated that total pepper production early in the seventeenth century was some 258 000 quintals.",
+    "page": "p.xxviii"
+   }
+  },
+  {
+   "key": "travancore",
+   "name": "Travancore",
+   "historical_names": [],
+   "modern_location": "southern Kerala, India",
+   "type": "region",
+   "lat": 8.8,
+   "lon": 76.9,
+   "coord_confidence": "region",
+   "role": "Southern limit of the west-coast pepper zone.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxviii"
+   ],
+   "quote": {
+    "text": "from Onor to Travancore",
+    "page": "p.xxviii"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Portuguese capital in Asia; in 1678 the viceroy was told to send spice plants to Brazil.",
+   "spices": [],
+   "pages": [
+    "p.xxii",
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "in 1678 the king told the viceroy in Goa to send plants such as pepper, clove, cinnamon, nutmeg and ginger from India to other Portuguese areas, especially Brazil.",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka",
+   "historical_names": [
+    "Ceylon"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Only source of true cinnamon, grown in a strip from Chilaw to Walawe. Portuguese bought it for as little as 15 cruzados a quintal and sold for 75-100; the Dutch took their first cargo in 1638 and held a monopoly after 1658.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.xx",
+    "p.xxi",
+    "p.xxv",
+    "p.xxxi"
+   ],
+   "quote": {
+    "text": "Cinnamon came only from Sri Lanka, growing in a strip 20-50 miles wide and 200 miles long from Chilaw to Walawe on the west coast of the island.",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "chilaw",
+   "name": "Chilaw",
+   "historical_names": [],
+   "modern_location": "Chilaw, Sri Lanka",
+   "type": "port",
+   "lat": 7.58,
+   "lon": 79.8,
+   "coord_confidence": "exact",
+   "role": "Northern end of the cinnamon-growing strip.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "from Chilaw to Walawe on the west coast of the island",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "walawe",
+   "name": "Walawe",
+   "historical_names": [],
+   "modern_location": "Walawe river mouth, southern Sri Lanka",
+   "type": "region",
+   "lat": 6.1,
+   "lon": 81.0,
+   "coord_confidence": "approximate",
+   "role": "Southern end of the cinnamon-growing strip.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "from Chilaw to Walawe on the west coast of the island",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "production_region",
+   "lat": 0.0,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "Pepper-producing island; western Sumatra production rose in response to Portuguese control of Malabar; the Dutch at first drew their pepper from Sumatra.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxi",
+    "p.xxxi"
+   ],
+   "quote": {
+    "text": "pepper was by far the main import, from Sumatra at first and then once they had driven the Portuguese out in the 1660s, from Malabar also.",
+    "page": "p.xxxi"
+   }
+  },
+  {
+   "key": "siam",
+   "name": "Siam",
+   "historical_names": [],
+   "modern_location": "Thailand",
+   "type": "production_region",
+   "lat": 13.0,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "Secondary pepper-producing area c.1500.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "while other areas were in Siam (now Thailand), the great island of Sumatra and the Sunda Islands",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "sunda_islands",
+   "name": "Sunda Islands",
+   "historical_names": [],
+   "modern_location": "western Java and neighbouring islands, Indonesia",
+   "type": "production_region",
+   "lat": -6.5,
+   "lon": 106.5,
+   "coord_confidence": "region",
+   "role": "Secondary pepper-producing area c.1500.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "the great island of Sumatra and the Sunda Islands",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "aceh",
+   "name": "Aceh",
+   "historical_names": [
+    "Atjeh"
+   ],
+   "modern_location": "Banda Aceh, Indonesia",
+   "type": "port",
+   "lat": 5.55,
+   "lon": 95.32,
+   "coord_confidence": "exact",
+   "role": "Great entrepot outside Portuguese control; in 1585 it sent 40,000-50,000 quintals of spices a year, mostly pepper, to the Red Sea, and supplied the Chinese market.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxviii",
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "while Aceh in 1585 was sending 40 000 to 50000 quintals of spices a year, mostly pepper, to the Red Sea, and so to markets in the Middle East and the Mediterranean.",
+    "page": "p.xxviii"
+   }
+  },
+  {
+   "key": "banten",
+   "name": "Bantam (Banten)",
+   "historical_names": [
+    "Bantam"
+   ],
+   "modern_location": "Banten, Java, Indonesia",
+   "type": "port",
+   "lat": -6.03,
+   "lon": 106.15,
+   "coord_confidence": "exact",
+   "role": "Entrepot supplying China with spices outside Portuguese control; the English held on here until 1682.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxix",
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "the vast Chinese market was supplied by spices from great entrepots in Aceh and Bantam over which the Portuguese had almost no control.",
+    "page": "p.xxix"
+   }
+  },
+  {
+   "key": "benkulen",
+   "name": "Benkulen (Bengkulu)",
+   "historical_names": [
+    "Benkulen",
+    "Bencoolen"
+   ],
+   "modern_location": "Bengkulu, Sumatra, Indonesia",
+   "type": "port",
+   "lat": -3.8,
+   "lon": 102.27,
+   "coord_confidence": "exact",
+   "role": "English pepper base in southwest Sumatra after the loss of Bantam (1682).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxxii",
+    "p.xxxiii"
+   ],
+   "quote": {
+    "text": "the English held on in Bantam until 1682, and after this in Benkulen in southwest Sumatra, thus retaining some access to pepper.",
+    "page": "p.xxxii"
+   }
+  },
+  {
+   "key": "makassar",
+   "name": "Makassar",
+   "historical_names": [
+    "Macassar"
+   ],
+   "modern_location": "Makassar, Sulawesi, Indonesia",
+   "type": "port",
+   "lat": -5.13,
+   "lon": 119.41,
+   "coord_confidence": "exact",
+   "role": "Free port that grew in the seventeenth century by treating foreign merchants well; an outlet for cloves, nutmeg and mace outside Dutch control until conquered by the Dutch in 1669.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.xxiii",
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "The end of any competition for cloves, nutmeg and mace was achieved in 1669 when Macassar was conquered",
+    "page": "p.xxxii"
+   }
+  },
+  {
+   "key": "surabaya",
+   "name": "Surabaya",
+   "historical_names": [],
+   "modern_location": "Surabaya, East Java, Indonesia",
+   "type": "port",
+   "lat": -7.25,
+   "lon": 112.75,
+   "coord_confidence": "exact",
+   "role": "Its ruler refused a Dutch demand to stop trading with the Portuguese, illustrating the open pre-European trade order.",
+   "spices": [],
+   "pages": [
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "he could not forbid his people to trade, as they had to support themselves by it",
+    "page": "p.xxiii"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "China (southern ports)",
+   "type": "region",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "region",
+   "role": "Huge consumer of pepper, taking around 75% of southeast Asian production; traders made 400% profit carrying pepper there from Melaka.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxii",
+    "p.xxiii",
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "China was a huge consumer of pepper, taking around 75% of total southeast Asian production.",
+    "page": "p.xxiii"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Aden, Yemen",
+   "type": "emporium",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "One of the great entrepots whose controllers encouraged and taxed the trade without controlling it; Gujarat's 'right arm' reached to it.",
+   "spices": [],
+   "pages": [
+    "p.xxii",
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "The controllers of the great entrepots, Melaka, Calicut, Hormuz, Aden, encouraged the trade.",
+    "page": "p.xxiii"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Hormuz island, Iran",
+   "type": "emporium",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Persian Gulf entrepot; the Portuguese allowed its ruler and the Shah of Iran some spice trade, so a considerable trade went into the Gulf.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxiii",
+    "p.xxix",
+    "p.xxx"
+   ],
+   "quote": {
+    "text": "This applied to the ruler of Hormuz and the Shah of Iran",
+    "page": "p.xxix"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb (mouth of the Red Sea)",
+   "historical_names": [],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "The Portuguese never controlled the mouth of the Red Sea, so traders could always slip past their patrols.",
+   "spices": [],
+   "pages": [
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "they never controlled the mouth of the Red Sea and it was always possible then to elude Portuguese sea patrols and enter this gateway to the Middle East",
+    "page": "p.xxix"
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran/Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Persian Gulf route.",
+   "spices": [],
+   "pages": [
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "Third was the trade through the Persian Gulf.",
+    "page": "p.xxix"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo (Egypt)",
+   "historical_names": [],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Spices passed through Egypt to Alexandria; the Red Sea trade to Egypt was 'illegal' to the Portuguese.",
+   "spices": [],
+   "pages": [
+    "p.xxii",
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "Some of these spices in turn went through Egypt to Alexandria, where Italian merchants, especially Venetians, bought them for sale in Europe.",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Where Venetians bought spices; pepper cost 10-14 g silver per kilo here in the fifteenth century. Venetian takings fell from 1,060-1,200 tonnes (1496-8) to 335 tonnes (1501-6), but by 1560 some 40,000 cwt a year reached it again; the Fuggers moved here from Lisbon in 1558.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxii",
+    "p.xxiii",
+    "p.xxvi",
+    "p.xxvii"
+   ],
+   "quote": {
+    "text": "In 1560 the Portuguese were told that 40 000 cwt of spices, mostly pepper, was coming to Alexandria each year, thus roughly equalling Lisbon’s imports.",
+    "page": "p.xxvii"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Venice, Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Dominant European spice entrepot before 1500 (Venetians made about 40% profit); in crisis after Portuguese Cape shipments, forced in 1515 to buy spices in Lisbon, but revived in the mid-sixteenth century.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxiii",
+    "p.xxiv",
+    "p.xxvi",
+    "p.xxvii"
+   ],
+   "quote": {
+    "text": "As a contemporary said in 1501, the loss of spice trade for Venice ‘would be like the loss of milk to a new-born baby’.",
+    "page": "p.xxvi"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "The Cape route, first in Portuguese and then Dutch ships, definitively replaced the overland route after 1600 and dominated until the Suez Canal (1869).",
+   "spices": [],
+   "pages": [
+    "p.xxv",
+    "p.xxvii",
+    "p.xxix"
+   ],
+   "quote": {
+    "text": "Thus it was after 1600 that the overland trade was definitively replaced by the Cape route, whose dominance was then unchallenged until the opening of the Suez Canal in 1869.",
+    "page": "p.xxvii"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Replaced Venice, at least temporarily, as Europe's spice market; minimum pepper price 22 cruzados a quintal. Portugal consumed only about one-fifteenth of what it imported, acting as a conveyor belt to northern and central Europe.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "cloves",
+    "mace",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.xxv",
+    "p.xxvi",
+    "p.xxvii",
+    "p.xxx"
+   ],
+   "quote": {
+    "text": "Portuguese success marked, for a while, a reorientation of European access to spices. In short, Lisbon replaced Venice, at least temporarily.",
+    "page": "p.xxvi"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [],
+   "modern_location": "Antwerp, Belgium",
+   "type": "port",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "Base of the mostly non-Portuguese merchants who distributed Lisbon's spices in Europe; Fugger Hungarian copper sent here paid Lisbon for spices.",
+   "spices": [],
+   "pages": [
+    "p.xxvi",
+    "p.xxx"
+   ],
+   "quote": {
+    "text": "this profitable task was contracted out to mostly non-Portuguese European merchants, for much of the time based in Antwerp, and later Amsterdam.",
+    "page": "p.xxx"
+   }
+  },
+  {
+   "key": "amsterdam",
+   "name": "Amsterdam",
+   "historical_names": [],
+   "modern_location": "Amsterdam, Netherlands",
+   "type": "port",
+   "lat": 52.37,
+   "lon": 4.9,
+   "coord_confidence": "exact",
+   "role": "Later distribution centre for spices and VOC market; Sri Lankan cinnamon sold here in 1638 at nearly double the purchase price.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.xxx",
+    "p.xxxi"
+   ],
+   "quote": {
+    "text": "In Sri Lanka the Dutch obtained their first cargo of cinnamon in 1638, and the sale price in Amsterdam was nearly double the purchase price.",
+    "page": "p.xxxi"
+   }
+  },
+  {
+   "key": "hungary",
+   "name": "Hungary (copper mines)",
+   "historical_names": [],
+   "modern_location": "Slovak Ore Mountains (then Hungary)",
+   "type": "region",
+   "lat": 48.73,
+   "lon": 19.15,
+   "coord_confidence": "region",
+   "role": "Source of the Fuggers' copper exported to Antwerp and used to pay Lisbon for spices.",
+   "spices": [],
+   "pages": [
+    "p.xxvi"
+   ],
+   "quote": {
+    "text": "In 1502-3, 24% of Hungarian copper exported by the great Central European bankers the Fuggers went to Antwerp, but in 1508-9 this had increased to 49%, and this was used to pay Lisbon for spices.",
+    "page": "p.xxvi"
+   }
+  },
+  {
+   "key": "grain_coast",
+   "name": "Malaguetta (Grain) Coast",
+   "historical_names": [
+    "costa da Malagueta",
+    "grain coast"
+   ],
+   "modern_location": "Liberia",
+   "type": "production_region",
+   "lat": 5.5,
+   "lon": -9.0,
+   "coord_confidence": "region",
+   "role": "Source of malaguetta pepper (grains of paradise), also found in upper Gambia, upper Niger and Sierra Leone; Portuguese took over the trade by sea in the late fifteenth century.",
+   "spices": [
+    "malaguetta pepper"
+   ],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "It came from the area the Portuguese called ‘the costa da Malagueta’, the ‘grain coast’ of modern Liberia, so called from grains of paradise.",
+    "page": "p.xxiv"
+   }
+  },
+  {
+   "key": "western_sudan",
+   "name": "The Sudan (West African Sahel)",
+   "historical_names": [
+    "Sudan"
+   ],
+   "modern_location": "Sahel, Mali region",
+   "type": "region",
+   "lat": 15.0,
+   "lon": -4.0,
+   "coord_confidence": "region",
+   "role": "Overland transit zone for malaguetta pepper to Europe in the fourteenth and fifteenth centuries.",
+   "spices": [
+    "malaguetta pepper"
+   ],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "In the fourteenth and fifteenth centuries this spice had reached Europe by way of the Sudan and the Maghreb",
+    "page": "p.xxiv"
+   }
+  },
+  {
+   "key": "maghreb",
+   "name": "Maghreb",
+   "historical_names": [],
+   "modern_location": "Morocco/Algeria/Tunisia",
+   "type": "region",
+   "lat": 33.0,
+   "lon": -2.0,
+   "coord_confidence": "region",
+   "role": "North African transit zone for overland malaguetta pepper.",
+   "spices": [
+    "malaguetta pepper"
+   ],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "this spice had reached Europe by way of the Sudan and the Maghreb",
+    "page": "p.xxiv"
+   }
+  },
+  {
+   "key": "brazil",
+   "name": "Brazil",
+   "historical_names": [],
+   "modern_location": "Brazil (Bahia as representative point)",
+   "type": "region",
+   "lat": -12.97,
+   "lon": -38.5,
+   "coord_confidence": "region",
+   "role": "Target of late-seventeenth and eighteenth-century Portuguese attempts to transplant Asian spices; little success.",
+   "spices": [
+    "pepper",
+    "cloves",
+    "cinnamon",
+    "nutmeg",
+    "ginger"
+   ],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "These efforts continued through the eighteenth century but met with little success.",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "arakan",
+   "name": "Arakan",
+   "historical_names": [],
+   "modern_location": "Rakhine State, Myanmar",
+   "type": "region",
+   "lat": 20.15,
+   "lon": 92.9,
+   "coord_confidence": "region",
+   "role": "Source, with Bengal, of 2,000 slaves imported to the Banda Islands after the Dutch depopulation.",
+   "spices": [],
+   "pages": [
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "To overcome the labour shortage they had to import 2 000 slaves from Arakan and Bengal.",
+    "page": "p.xxxii"
+   }
+  },
+  {
+   "key": "bengal_satgaon",
+   "name": "Bengal",
+   "historical_names": [],
+   "modern_location": "Bengal (India/Bangladesh)",
+   "type": "region",
+   "lat": 22.95,
+   "lon": 88.4,
+   "coord_confidence": "region",
+   "role": "Source of slaves for the Banda plantations; Gujaratis traded spices across the Bay of Bengal.",
+   "spices": [],
+   "pages": [
+    "p.xxix",
+    "p.xxxii"
+   ],
+   "quote": {
+    "text": "To overcome the labour shortage they had to import 2 000 slaves from Arakan and Bengal.",
+    "page": "p.xxxii"
+   }
+  },
+  {
+   "key": "london",
+   "name": "London (England)",
+   "historical_names": [],
+   "modern_location": "London, UK",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.13,
+   "coord_confidence": "exact",
+   "role": "English pepper imports were held to about 500,000 lb a year by 1650.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.xxxi"
+   ],
+   "quote": {
+    "text": "they were bringing in 4-4.5 million lbs a year, and the English only about 500 000 lbs.",
+    "page": "p.xxxi"
+   }
+  },
+  {
+   "key": "singapore_strait",
+   "name": "Singapore Strait",
+   "historical_names": [],
+   "modern_location": "South of Singapore",
+   "type": "strait",
+   "lat": 1.2,
+   "lon": 104.0,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and the Malay Peninsula",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.0,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, Tamil Nadu, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Between Spain and Morocco",
+   "type": "strait",
+   "lat": 35.97,
+   "lon": -5.6,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.xxvi"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait",
+   "historical_names": [],
+   "modern_location": "Between Sumatra and Java, Indonesia",
+   "type": "strait",
+   "lat": -5.9,
+   "lon": 105.8,
+   "coord_confidence": "exact",
+   "role": "Chokepoint on routes in this chapter (added for route geometry).",
+   "spices": [],
+   "pages": [
+    "p.xxxi"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch00_maluku_melaka",
+   "name": "Maluku spices to Melaka by local traders",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": "through the archipelago; the text does not give intermediate ports"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": [
+     "food (both Melaka and the Malukus lived on imported food)",
+     "Indian cloth"
+    ]
+   },
+   "carriers": [
+    "local (Indonesian) traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Free trade by local traders to a great entrepot; prices multiplied along the way (in Calicut mace cost 12-15 times and nutmeg 30 times their Banda cost).",
+   "period_label": "15th c. to c. 1511",
+   "period_start": 1400,
+   "period_end": 1511,
+   "summary": "Before the Portuguese, the fine spices of the Maluku and Banda islands were carried by local traders to Melaka, the region's great entrepot, where merchants from across Asia bought them. The producing islands depended on imported food and Indian cloth woven into this trade.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxii",
+    "p.xxiii"
+   ],
+   "quotes": [
+    {
+     "text": "The production of the Maluku islands was taken by local traders to the great entrepot of Melaka.",
+     "page": "p.xxii"
+    },
+    {
+     "text": "In Calicut mace cost twelve or fifteen times the cost of production in the Banda Islands, and nutmeg thirty times.",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_melaka_china",
+   "name": "Melaka to China pepper and spice trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "china",
+     "mode": "sea_open",
+     "note": "across the South China Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Chinese merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Private merchant trade; very high margins (400% profit on pepper from Melaka to China early in the sixteenth century).",
+   "period_label": "15th-early 16th c.",
+   "period_start": 1400,
+   "period_end": 1530,
+   "summary": "The extensive trade from Melaka to China was handled by Chinese merchants. China consumed about three-quarters of Southeast Asian pepper, and early-sixteenth-century traders made 400% profit taking pepper there.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxii",
+    "p.xxiii"
+   ],
+   "quotes": [
+    {
+     "text": "The extensive trade to China was handled by Chinese merchants, and that to the west by a host of traders, many of them Muslims from a wide range of homelands.",
+     "page": "p.xxii"
+    },
+    {
+     "text": "early in the sixteenth century, traders made 400% profit taking pepper from Melaka to China.",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_melaka_calicut_gujarat",
+   "name": "Melaka to Calicut and north to Gujarat (Cambay)",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "cape_comorin",
+    "calicut",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": "across the Bay of Bengal"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "calicut",
+     "to": "cambay",
+     "mode": "sea_coastal",
+     "note": "north to Gujarat and the great markets of northern India"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace",
+     "pepper"
+    ],
+    "other": [
+     "Indian cloth (to Melaka)"
+    ]
+   },
+   "carriers": [
+    "Gujarati Muslim merchants",
+    "Muslim traders of many homelands"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot trade; Gujarati merchants, probably dominant at Melaka, linked Cambay and Melaka in mutual dependence.",
+   "period_label": "15th-early 16th c.",
+   "period_start": 1400,
+   "period_end": 1510,
+   "summary": "Spices from Melaka usually travelled to Calicut and then north to Gujarat and the markets of northern India. Gujarati merchants were probably the dominant group: Melaka and Cambay depended on each other.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxii"
+   ],
+   "quotes": [
+    {
+     "text": "Melaka could not have existed without Cambay, because of the wealth of its traders and the demand for the goods they brought with them, nor could Cambay without Melaka",
+     "page": "p.xxii"
+    },
+    {
+     "text": "The usual route was for the spices and other products to travel to Calicut, from where they were taken either north to Gujarat and the great markets of northern India",
+     "page": "p.xxii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_calicut_red_sea_venice",
+   "name": "Calicut via the Red Sea and Egypt to Alexandria and Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "aden",
+    "bab_el_mandeb",
+    "cairo",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "up the Red Sea and through Egypt; mode not specified"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Mediterranean, in Italian (mainly Venetian) hands"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves",
+     "nutmeg",
+     "mace",
+     "cinnamon",
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Muslim merchants",
+    "Venetians",
+    "Italian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Multi-stage relay through taxing but non-controlling entrepots; Venetians bought at Alexandria for resale in Europe. A kilo of pepper cost 1-2 g silver at source, 10-14 at Alexandria, 14-18 at Venice and 20-30 to the European consumer; Venetian profit only about 40%.",
+   "period_label": "15th c. to c. 1500",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "From Calicut spices crossed the Arabian Sea to the Red Sea, passed through Egypt to Alexandria, and were bought there by Venetians and other Italians for Europe. Pearson gives the price ladder along the route and notes that high costs left the Venetians only about 40% profit.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxii",
+    "p.xxiii",
+    "p.xxiv"
+   ],
+   "quotes": [
+    {
+     "text": "Some of these spices in turn went through Egypt to Alexandria, where Italian merchants, especially Venetians, bought them for sale in Europe.",
+     "page": "p.xxii"
+    },
+    {
+     "text": "In the fifteenth century a kilo of pepper cost 1-2 grammes of silver at the production point, 10-14 in Alexandria, 14-18 in Venice, and 20-30 for the European consumer.",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_calicut_persian_gulf",
+   "name": "Calicut across the Arabian Sea to the Persian Gulf",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": "then distributed all over the Middle East"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Muslim merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot trade; Hormuz's rulers taxed but did not control trade.",
+   "period_label": "15th c. to c. 1500",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "The other main westward branch from Calicut crossed the Arabian Sea to the Persian Gulf, from where spices were distributed across the Middle East.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxii",
+    "p.xxiii"
+   ],
+   "quotes": [
+    {
+     "text": "or across the Arabian Sea to the Persian Gulf and the Red Sea, from where they were distributed all over the Middle East.",
+     "page": "p.xxii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_malaguetta_overland",
+   "name": "Malaguetta pepper overland via the Sudan and Maghreb",
+   "route_kind": "trade",
+   "waypoints": [
+    "grain_coast",
+    "western_sudan",
+    "maghreb",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "grain_coast",
+     "to": "western_sudan",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "western_sudan",
+     "to": "maghreb",
+     "mode": "land",
+     "note": "trans-Saharan"
+    },
+    {
+     "from": "maghreb",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "to Europe generally; Venice used as a representative European endpoint"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "malaguetta pepper (grains of paradise)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland caravan trade before the Portuguese takeover.",
+   "period_label": "14th-15th c.",
+   "period_start": 1300,
+   "period_end": 1480,
+   "summary": "Before the Portuguese took the trade to sea, West African malaguetta pepper reached Europe overland by way of the Sudan and the Maghreb. The European endpoint is not named in the text.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxiv"
+   ],
+   "quotes": [
+    {
+     "text": "In the fourteenth and fifteenth centuries this spice had reached Europe by way of the Sudan and the Maghreb",
+     "page": "p.xxiv"
+    }
+   ]
+  },
+  {
+   "key": "ch00_malaguetta_sea",
+   "name": "Portuguese malaguetta pepper by sea to Lisbon",
+   "route_kind": "trade",
+   "waypoints": [
+    "grain_coast",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "grain_coast",
+     "to": "lisbon",
+     "mode": "sea_coastal",
+     "note": "along the West African coast"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "malaguetta pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "later other Europeans"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Portuguese takeover of an existing trade, rerouted by sea; low-cost, fairly high-volume trade (1506: 8 cruzados a quintal vs 22 for Asian pepper). A possible model for the later Asian monopoly attempt.",
+   "period_label": "late 15th-16th c.",
+   "period_start": 1470,
+   "period_end": 1600,
+   "summary": "Late in the fifteenth century the Portuguese, sailing down the West African coast, took over the malaguetta trade and shipped the pepper to Europe by sea. Early in the sixteenth century they sold more malaguetta than ginger or cinnamon, but it was cheap 'fool's pepper'. They later lost the trade to other Europeans.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxiv"
+   ],
+   "quotes": [
+    {
+     "text": "late in the fifteenth century the Portuguese, who had been voyaging down the West African coast since early in the century, succeeded in taking over this trade and taking the pepper to Europe by sea.",
+     "page": "p.xxiv"
+    },
+    {
+     "text": "In 1506 a quintal of malaguetta cost 8 cruzados, but Asian pepper cost 22, cinnamon 32, and ginger 18.",
+     "page": "p.xxiv"
+    }
+   ]
+  },
+  {
+   "key": "ch00_portuguese_arrival_calicut",
+   "name": "Portuguese voyages to Calicut (1498) and Cabral's return (1501)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyages opening the Cape route; Cabral returned in 1501 with a good spice cargo.",
+   "period_label": "1498-1501",
+   "period_start": 1498,
+   "period_end": 1501,
+   "summary": "The Portuguese reached Calicut in 1498. When Cabral came back to Lisbon in 1501 with a good spice cargo, King Manuel told a Venetian envoy that Venice should now send its ships to Lisbon for spices.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxii",
+    "p.xxvi"
+   ],
+   "quotes": [
+    {
+     "text": "Before the arrival of the Portuguese at Calicut in 1498 the trade in spices in the Indian Ocean area was extensive, profitable, well integrated and free from political control.",
+     "page": "p.xxii"
+    },
+    {
+     "text": "In 1501 the Portuguese captain Cabral came back to Lisbon with a good cargo of spices",
+     "page": "p.xxvi"
+    }
+   ]
+  },
+  {
+   "key": "ch00_cape_route_portuguese",
+   "name": "Portuguese Cape route: Malabar and Sri Lanka to Lisbon",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "via the Atlantic"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "cloves",
+     "mace",
+     "nutmeg",
+     "ginger"
+    ],
+    "other": [
+     "indigo",
+     "cotton cloths (62% of cargo value over the century)"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown",
+    "contractors (late 16th c.)"
+   ],
+   "vessels": [
+    "carracks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal monopoly enforced by forts at strategic ports and sea patrols against 'illicit' traders; fixed prices in India and Lisbon (1505: pepper 3 ducats/cwt in India, 22 in Lisbon; cinnamon 0.75 to 19; cloves 7.50 to 60-65; nutmeg 4 to 300). Late in the century the crown experimented with contracting out the trade.",
+   "period_label": "16th c.",
+   "period_start": 1500,
+   "period_end": 1600,
+   "summary": "The Portuguese tried to monopolise Asian spices and send them to Europe in their own ships round the Cape. A 1518 cargo was almost all pepper. Annual shipments averaged 2,000-4,000 quintals of fine spices and 20,000-30,000 of pepper, falling to about 10,000 quintals of pepper by 1600. Profits were very large, but Portugal steadily lost market share.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxv",
+    "p.xxvi",
+    "p.xxviii",
+    "p.xxix",
+    "p.xxx"
+   ],
+   "quotes": [
+    {
+     "text": "On average over the sixteenth century Godinho finds that each year they sent back via the Cape to Europe between 2 000 and 4 000 quintals of fine spices, and 20 000-30 000 quintals of peppers",
+     "page": "p.xxv"
+    },
+    {
+     "text": "One finds that the Portuguese paid six cruzados for a quintal of pepper in Malabar, including the cost of freight. The minimum price in Lisbon was 22 cruzados, producing them a profit of 260%.",
+     "page": "p.xxv"
+    },
+    {
+     "text": "One was via the Cape of Good Hope, in Portuguese ships via the Atlantic.",
+     "page": "p.xxix"
+    }
+   ]
+  },
+  {
+   "key": "ch00_lisbon_antwerp_distribution",
+   "name": "Lisbon to Antwerp and northern Europe distribution (paid with Hungarian copper)",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "antwerp",
+     "mode": "sea_coastal",
+     "note": "onward to the Low Countries, Germany and central Europe incl. Poland"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "Hungarian copper (paid to Lisbon)"
+    ]
+   },
+   "carriers": [
+    "mostly non-Portuguese European merchants",
+    "Fuggers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Portugal acted as a 'conveyor belt'; distribution contracted out to foreign merchants based in Antwerp (later Amsterdam). Estimate for 1579-80: Portugal 1,500 cwt, Spain and Britain 300 each, Italy 6,000, France 2,500, c.12,000 left for the Low Countries, Germany and central Europe.",
+   "period_label": "16th c.",
+   "period_start": 1501,
+   "period_end": 1600,
+   "summary": "Portugal consumed only a fifteenth of its imports. The rest was distributed through Antwerp, later Amsterdam, by non-Portuguese merchants. The Fuggers' share of Hungarian copper sent to Antwerp rose from 24% to 49% between 1502-3 and 1508-9, and it was used to pay Lisbon for spices.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxvi",
+    "p.xxx"
+   ],
+   "quotes": [
+    {
+     "text": "Portugal consumed small amounts of spices internally: its role was a conveyor belt to the major markets in northern and central Europe.",
+     "page": "p.xxx"
+    },
+    {
+     "text": "In 1502-3, 24% of Hungarian copper exported by the great Central European bankers the Fuggers went to Antwerp, but in 1508-9 this had increased to 49%, and this was used to pay Lisbon for spices.",
+     "page": "p.xxvi"
+    }
+   ]
+  },
+  {
+   "key": "ch00_hungary_copper_antwerp",
+   "name": "Fugger Hungarian copper to Antwerp",
+   "route_kind": "trade",
+   "waypoints": [
+    "hungary",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "hungary",
+     "to": "antwerp",
+     "mode": "unknown",
+     "note": "route not specified"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "copper (to pay for Lisbon spices)"
+    ]
+   },
+   "carriers": [
+    "Fuggers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Metal exports channelled to pay for Portuguese spices.",
+   "period_label": "1502-1509",
+   "period_start": 1502,
+   "period_end": 1509,
+   "summary": "Central European copper shipped to Antwerp by the Fuggers was used to buy Portuguese spices, a sign of how fast Lisbon replaced Venice.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxvi"
+   ],
+   "quotes": [
+    {
+     "text": "this was used to pay Lisbon for spices",
+     "page": "p.xxvi"
+    }
+   ]
+  },
+  {
+   "key": "ch00_lisbon_venice_1515",
+   "name": "Venice buying spices in Lisbon (1515)",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "lisbon",
+    "strait_of_gibraltar",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Reversal of the traditional flow after the Cape route diverted supply.",
+   "period_label": "1501-1515",
+   "period_start": 1501,
+   "period_end": 1515,
+   "summary": "Between 1505 and 1515 over four times as much spice entered Lisbon as Venice, and in 1515 Venice had to buy spices in Lisbon. Venetian imports from Alexandria fell from 1,060-1,200 tonnes a year (1496-8) to 335 tonnes (1501-6).",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxvi",
+    "p.xxvii"
+   ],
+   "quotes": [
+    {
+     "text": "As the final humiliation, in 1515 Venice had to buy spices in Lisbon.",
+     "page": "p.xxvii"
+    },
+    {
+     "text": "in 1496-8 the Venetians got an annual average of between 1 060 and 1 200 tonnes of pepper and spices from Alexandria, but in 1501-6 only 335 tonnes.",
+     "page": "p.xxvi"
+    }
+   ]
+  },
+  {
+   "key": "ch00_levant_revival_red_sea",
+   "name": "Revived Red Sea - Levant route to Alexandria (mid-16th c.)",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "cairo",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "eluding Portuguese patrols"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "up the Red Sea to Egypt"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "New World silver (to buy spices)"
+    ]
+   },
+   "carriers": [
+    "west-coast Indian rulers' ships",
+    "Portuguese officials trading privately",
+    "Venetians",
+    "Fuggers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "'Illegal' (to the Portuguese) trade that evaded patrols at the uncontrolled Red Sea mouth, or that Portugal licensed to conciliate rulers; stimulated by American silver and Ottoman policy under Suleiman.",
+   "period_label": "mid-16th c. to c. 1600",
+   "period_start": 1540,
+   "period_end": 1600,
+   "summary": "The Levant trade revived in the mid-sixteenth century, fed by New World silver and Ottoman rule over Egypt. By 1560 about 40,000 cwt of spices a year, roughly equal to Lisbon's imports, reached Alexandria, and the Fuggers moved there from Lisbon in 1558. Only Dutch competition after 1600 ended this overland trade.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxvii",
+    "p.xxix",
+    "p.xxx"
+   ],
+   "quotes": [
+    {
+     "text": "Second was the (to the Portuguese) illegal trade up the Red Sea to Egypt.",
+     "page": "p.xxix"
+    },
+    {
+     "text": "in 1558 the Fuggers closed up shop in Lisbon and moved to Alexandria.",
+     "page": "p.xxvii"
+    },
+    {
+     "text": "West coast Indian rulers also perforce were allowed to send spices to the Red Sea.",
+     "page": "p.xxx"
+    }
+   ]
+  },
+  {
+   "key": "ch00_aceh_red_sea",
+   "name": "Aceh pepper to the Red Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "aceh",
+    "bab_el_mandeb",
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "aceh",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean, outside Portuguese control"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "to markets of the Middle East"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "and on to the Mediterranean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Acehnese",
+    "Gujarati traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Asian trade outside the Portuguese system.",
+   "period_label": "later 16th c. (1585 figure)",
+   "period_start": 1550,
+   "period_end": 1600,
+   "summary": "By 1585 Aceh sent 40,000-50,000 quintals of spices a year, mostly pepper, to the Red Sea and on to the Middle East and Mediterranean. That was far more than the c.10,000 quintals the Portuguese then took round the Cape.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxviii",
+    "p.xxix"
+   ],
+   "quotes": [
+    {
+     "text": "while Aceh in 1585 was sending 40 000 to 50000 quintals of spices a year, mostly pepper, to the Red Sea, and so to markets in the Middle East and the Mediterranean.",
+     "page": "p.xxviii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_aceh_bantam_china",
+   "name": "Aceh and Bantam supplying the Chinese market",
+   "route_kind": "trade",
+   "waypoints": [
+    "aceh",
+    "strait_of_malacca",
+    "banten",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "aceh",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "banten",
+     "mode": "sea_coastal",
+     "note": "the two entrepots are linked here only for mapping; the text names them together as China's suppliers"
+    },
+    {
+     "from": "banten",
+     "to": "china",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Asian traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Free Asian trade beyond Portuguese reach.",
+   "period_label": "16th c.",
+   "period_start": 1511,
+   "period_end": 1600,
+   "summary": "Asia consumed about three-quarters of all spices, and the huge Chinese market was supplied from Aceh and Bantam, over which the Portuguese had almost no control.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxix"
+   ],
+   "quotes": [
+    {
+     "text": "Thus the vast Chinese market was supplied by spices from great entrepots in Aceh and Bantam over which the Portuguese had almost no control.",
+     "page": "p.xxix"
+    }
+   ]
+  },
+  {
+   "key": "ch00_persian_gulf_licensed",
+   "name": "Portuguese-tolerated spice trade into the Persian Gulf",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": "on to Iran"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "ruler of Hormuz",
+    "Shah of Iran's merchants",
+    "Portuguese officials"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Political concession: Portugal allowed some spice trade into the Gulf to keep the Shah, an ally against the Ottomans, friendly.",
+   "period_label": "16th c.",
+   "period_start": 1515,
+   "period_end": 1600,
+   "summary": "The Persian Gulf was the third route to Europe and one of the political gaps in the Portuguese system: to conciliate Hormuz and the Shah, a considerable spice trade was allowed into the Gulf.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxix",
+    "p.xxx"
+   ],
+   "quotes": [
+    {
+     "text": "to avoid alienating the Shah, whom the Portuguese saw as a bulwark against their most feared enemy, the Ottoman Turks, a considerable trade in spices was allowed into the Persian Gulf.",
+     "page": "p.xxix-xxx"
+    }
+   ]
+  },
+  {
+   "key": "ch00_dutch_sumatra_malabar_pepper",
+   "name": "Dutch pepper from Sumatra (and later Malabar) to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "sumatra",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "sumatra",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "white pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Dutch East India Company (VOC)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Company trade with ample capital; the VOC could hold back stocks when markets were low. It also sold about 3 million lb a year within Asia.",
+   "period_label": "17th c.",
+   "period_start": 1600,
+   "period_end": 1700,
+   "summary": "Pepper was the VOC's main import, first from Sumatra and, after the Portuguese were driven out in the 1660s, also from Malabar. By 1650 the Dutch brought 4-4.5 million lb a year to Europe, and in 1670 a record 9.2 million lb of black pepper. They never controlled pepper fully because it grew in many areas.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxxi",
+    "p.xxxiii"
+   ],
+   "quotes": [
+    {
+     "text": "pepper was by far the main import, from Sumatra at first and then once they had driven the Portuguese out in the 1660s, from Malabar also.",
+     "page": "p.xxxi"
+    },
+    {
+     "text": "In the excellent year of 1670 they brought to Europe 9.2 million lbs [4.2 million kgs] of black pepper, and 134 000 lbs of white",
+     "page": "p.xxxi"
+    }
+   ]
+  },
+  {
+   "key": "ch00_dutch_malabar_pepper",
+   "name": "Dutch pepper from Malabar after the 1660s",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "VOC"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal control only: Dutch power was restricted to the seashore and much pepper escaped inland.",
+   "period_label": "1660s-18th c.",
+   "period_start": 1663,
+   "period_end": 1750,
+   "summary": "After ousting the Portuguese from Malabar in the 1660s the Dutch drew pepper from India's southwest coast as well. Their power was limited to the shore, so much of the pepper escaped them.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxxi",
+    "p.xxxiii"
+   ],
+   "quotes": [
+    {
+     "text": "in the very large producing area on India’s southwest coast Dutch power was restricted to the seashore; much pepper escaped inland.",
+     "page": "p.xxxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_dutch_cinnamon_srilanka",
+   "name": "Dutch cinnamon from Sri Lanka to Amsterdam",
+   "route_kind": "trade",
+   "waypoints": [
+    "sri_lanka",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "VOC"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Monopoly after the Portuguese were expelled (1658); price raised from 15 to 36 stuivers, later 50.",
+   "period_label": "1638-18th c.",
+   "period_start": 1638,
+   "period_end": 1796,
+   "summary": "The Dutch got their first Sri Lankan cinnamon cargo in 1638 and sold it in Amsterdam at nearly double the purchase price. After driving out the Portuguese by 1658 they held a complete monopoly and raised prices sharply.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxxi"
+   ],
+   "quotes": [
+    {
+     "text": "In Sri Lanka the Dutch obtained their first cargo of cinnamon in 1638, and the sale price in Amsterdam was nearly double the purchase price.",
+     "page": "p.xxxi"
+    }
+   ]
+  },
+  {
+   "key": "ch00_dutch_fine_spice_monopoly",
+   "name": "VOC monopoly of Banda nutmeg/mace and Amboyna cloves to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "ambon",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "ambon",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": "through the archipelago (intermediate ports not named in text)"
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace",
+     "cloves"
+    ],
+    "other": [
+     "slaves imported to Banda from East Africa, Persia, Bengal, Japan, Arakan"
+    ]
+   },
+   "carriers": [
+    "VOC",
+    "perkeniers (Banda planters)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Monopoly by force: depopulation of Banda under Coen, plantations of Dutch settlers worked by slaves, extirpation of clove trees to hold Amboyna output to about 500,000 lb, one fixed clove price in Europe 1677-1744. About a third of fine spices were sold in Asia. Smuggling by slaves, perkeniers and VOC servants persisted.",
+   "period_label": "1620s-18th c.",
+   "period_start": 1619,
+   "period_end": 1795,
+   "summary": "The Dutch came close to a total monopoly of the 'famous four' fine spices. They depopulated the Bandas, cut down nutmeg trees on outlying islands, and limited clove output so far that cloves ran short in 1665. Profits reached several hundred and even 4,000 per cent, but enforcement costs and falling European demand undermined the system in the eighteenth century.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxxii",
+    "p.xxxiii"
+   ],
+   "quotes": [
+    {
+     "text": "On other Banda islands all nutmeg trees were cut down so as to avoid the possibility of smuggling.",
+     "page": "p.xxxii"
+    },
+    {
+     "text": "Their control of the clove trade is shown by the way they were able to charge one fixed price for this product in Europe from 1677 to 1744.",
+     "page": "p.xxxii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_slaves_to_banda",
+   "name": "Slave labour imported to the Banda plantations",
+   "route_kind": "migration",
+   "waypoints": [
+    "arakan",
+    "bengal_satgaon",
+    "banda_islands"
+   ],
+   "legs": [
+    {
+     "from": "arakan",
+     "to": "bengal_satgaon",
+     "mode": "sea_coastal",
+     "note": "two source areas grouped for mapping"
+    },
+    {
+     "from": "bengal_satgaon",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": "via the Strait of Malacca (not stated)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves (labour for nutmeg plantations)"
+    ]
+   },
+   "carriers": [
+    "VOC"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Forced migration to replace the deported Bandanese population.",
+   "period_label": "1620s-1630s",
+   "period_start": 1621,
+   "period_end": 1640,
+   "summary": "After Coen deported much of Banda's population, the VOC worked the nutmeg groves with slaves drawn from East Africa, Persia, Bengal and Japan. Around 1636 a further 2,000 were imported from Arakan and Bengal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxxii"
+   ],
+   "quotes": [
+    {
+     "text": "they deported much of the population of the Bandas, and then moved in Dutch settlers supported by a vast slave population drawn from scattered areas such as East Africa, Persia, Bengal and Japan.",
+     "page": "p.xxxii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_maluku_makassar",
+   "name": "Fine spices through free-port Makassar (until 1669)",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "makassar"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "makassar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "local and foreign merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Open port with low tolls and good treatment of foreigners; the outlet competing with the Dutch until conquered in 1669.",
+   "period_label": "17th c. to 1669",
+   "period_start": 1600,
+   "period_end": 1669,
+   "summary": "Makassar's trade grew greatly because its ruler let all merchants trade freely with small tolls. Its conquest by the Dutch in 1669 ended any competition in cloves, nutmeg and mace.",
+   "evidence": "implied",
+   "pages": [
+    "p.xxiii",
+    "p.xxxii"
+   ],
+   "quotes": [
+    {
+     "text": "allowed all to trade ‘freely and openly, with good treatment, and small demands of tolls’. Unimpressed, the Dutch conquered the port city in 1669.",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_english_bantam_benkulen",
+   "name": "English pepper from Bantam and Benkulen",
+   "route_kind": "trade",
+   "waypoints": [
+    "banten",
+    "benkulen",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "banten",
+     "to": "benkulen",
+     "mode": "sea_coastal",
+     "note": "Benkulen replaced Bantam after 1682"
+    },
+    {
+     "from": "benkulen",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Company trade, held to small volumes by Dutch competition (about 500,000 lb a year by 1650).",
+   "period_label": "17th-18th c.",
+   "period_start": 1600,
+   "period_end": 1750,
+   "summary": "The English kept some access to Indonesian pepper through the seventeenth century, holding Bantam until 1682 and afterwards Benkulen in southwest Sumatra, though the Dutch kept their imports low.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxx",
+    "p.xxxi",
+    "p.xxxii",
+    "p.xxxiii"
+   ],
+   "quotes": [
+    {
+     "text": "the English held on in Bantam until 1682, and after this in Benkulen in southwest Sumatra, thus retaining some access to pepper.",
+     "page": "p.xxxii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_spices_to_brazil",
+   "name": "Portuguese transplanting of spice plants from India to Brazil",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "goa",
+    "cape_of_good_hope",
+    "brazil"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "brazil",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves",
+     "cinnamon",
+     "nutmeg",
+     "ginger"
+    ],
+    "other": [
+     "live plants"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crown-ordered transplantation of spice plants.",
+   "period_label": "1678-18th c.",
+   "period_start": 1678,
+   "period_end": 1800,
+   "summary": "Having lost most of the spice trade to the Dutch, the Portuguese tried to grow spices in Brazil. In 1678 the king ordered the viceroy in Goa to send pepper, clove, cinnamon, nutmeg and ginger plants there, with little success.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxii"
+   ],
+   "quotes": [
+    {
+     "text": "in 1678 the king told the viceroy in Goa to send plants such as pepper, clove, cinnamon, nutmeg and ginger from India to other Portuguese areas, especially Brazil.",
+     "page": "p.xxii"
+    }
+   ]
+  }
+ ]
+}

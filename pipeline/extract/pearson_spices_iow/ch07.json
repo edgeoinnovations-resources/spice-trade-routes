@@ -1,0 +1,933 @@
+{
+ "book_id": "pearson_spices_iow",
+ "chapter": {
+  "number": 7,
+  "label": "Article 7",
+  "title": "The Return Cargoes of the Carreira in the 16th and Early 17th Century — Niels Steensgaard",
+  "author": "Niels Steensgaard",
+  "pdf_pages": [
+   161,
+   180
+  ],
+  "printed_pages": "121-139",
+  "summary": "Steensgaard reassesses the volume of goods carried home by the Portuguese carracks of the carreira da India (Goa/Cochin to Lisbon). He argues that cargo registers drawn up at Goa or Cochin, checked by the veador da fazenda and the escrivão, and controlled again at the Casa da India in Lisbon were reliable for bulky goods, so Magalhães-Godinho's and Wake's upward corrections for unregistered trade are unjustified. Using the 1587 fleet (cross-checked from five sources) and register summaries of 23 ships from 1587-1610, compared with 51 ships from 1513-1548, he finds average cargoes of c. 4,300-7,900 quintals per ship, with pepper falling from 80-89 percent of cargo to 65-69 percent as textiles and indigo rose. Annual fleets rarely exceeded five ships, so the long-term average was 25,000-30,000 quintals a year, less losses at sea of 15 percent or more. English East India ships from Bantam carried comparable cargoes on smaller tonnage; the 'missing monsters' paradox (carracks of 1,500-2,000 tons) is explained by the space taken by hundreds of passengers, soldiers, slaves and their provisions.",
+  "period_label": "1501-1635, focus on 1513-1548 and 1587-1610",
+  "period_start": 1501,
+  "period_end": 1635
+ },
+ "places": [
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Main loading port of the carreira, where cargo was registered with the veador da fazenda before stowing; Fugger representatives there reported cargoes; destination of outward fleets carrying hundreds of passengers.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "cinnamon",
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.122",
+    "p.124-125",
+    "p.129",
+    "p.134-135"
+   ],
+   "quote": {
+    "text": "Linschoten gives a very detailed description of the procedure in stowing the ships in Goa or Cochin, and states that nothing could be brought on board the ships, before it was registered with the veador de fazenda",
+    "page": "p.122"
+   }
+  },
+  {
+   "key": "cochin",
+   "name": "Cochin",
+   "historical_names": [],
+   "modern_location": "Kochi, Kerala, India",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "Pepper loading port of the carreira; the great carrack Reliquias capsized on leaving Cochin in 1587.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.122",
+    "p.125"
+   ],
+   "quote": {
+    "text": "the Great Gonzo of the carreira, the Reliquias, capsized on leaving Cochin.",
+    "page": "p.125"
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique",
+   "historical_names": [],
+   "modern_location": "Ilha de Moçambique, Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "Call on the carreira where return ships presumably took on ebony, aloes socotrina and hard wax, and outward ships embarked slaves (400 in one 1579 report).",
+   "spices": [],
+   "pages": [
+    "p.125",
+    "p.134",
+    "p.139"
+   ],
+   "quote": {
+    "text": "his list includes ebony, aloes socotrina and hard wax, presumably taken on board in Mozambique.",
+    "page": "p.125"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Stormy passage where deck cargo was jettisoned (Pyrard de Laval).",
+   "spices": [],
+   "pages": [
+    "p.127"
+   ],
+   "quote": {
+    "text": "when part of the deck cargo had to be jettisoned during a storm off the Cape.",
+    "page": "p.127"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [
+    "Lisbourne",
+    "Lisbona"
+   ],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Terminus of the carreira; all cargo was brought to the Casa da India for control and dues before release; from 1601 unloading was supervised by Castilian guards.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "cinnamon",
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.123",
+    "p.129",
+    "p.131"
+   ],
+   "quote": {
+    "text": "Everything was brought to the Casa da India, he says, and nobody could get his chest, before it had been controlled and all dues were settled. Mocquet had to wait a month.",
+    "page": "p.123"
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Port where the damaged São Salvador of the 1587 fleet unloaded the remnant of its cargo, watched by the traveller Balbi.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "ginger",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.125-126"
+   ],
+   "quote": {
+    "text": "The Sao Salvador was damaged off the East African coast, part of the cargo had to be jettisoned, but she finally reached safely in Hormuz, where the remnant of the cargo was unloaded.",
+    "page": "p.125"
+   }
+  },
+  {
+   "key": "east_african_coast",
+   "name": "East African coast",
+   "historical_names": [],
+   "modern_location": "Coast of Kenya/Tanzania/Mozambique",
+   "type": "region",
+   "lat": -6.0,
+   "lon": 40.0,
+   "coord_confidence": "region",
+   "role": "Where the São Salvador was damaged in 1587 before turning back to Hormuz.",
+   "spices": [],
+   "pages": [
+    "p.125"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bahia",
+   "name": "Bahia (Brazil)",
+   "historical_names": [
+    "Brazil"
+   ],
+   "modern_location": "Salvador, Bahia, Brazil",
+   "type": "port",
+   "lat": -12.97,
+   "lon": -38.51,
+   "coord_confidence": "approximate",
+   "role": "Brazilian landfall of some homeward carracks: the São Martinho arrived in Brazil in 1600 and the Nossa Senhora de Jesus reached Bahia after a long voyage.",
+   "spices": [],
+   "pages": [
+    "p.129",
+    "p.139"
+   ],
+   "quote": {
+    "text": "Only 550 were alive when the ship arrived in Bahia after a long and arduous voyage.",
+    "page": "p.139"
+   }
+  },
+  {
+   "key": "vigo",
+   "name": "Vigo",
+   "historical_names": [],
+   "modern_location": "Galicia, Spain",
+   "type": "port",
+   "lat": 42.24,
+   "lon": -8.72,
+   "coord_confidence": "exact",
+   "role": "Port made by the carracks São Rocque and Conceição, probably in 1603, instead of Lisbon.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.129"
+   ],
+   "quote": {
+    "text": "the Sao Rocque and the Conceicao, which made their port in Vigo, probably the same year.",
+    "page": "p.129"
+   }
+  },
+  {
+   "key": "banten",
+   "name": "Bantam",
+   "historical_names": [
+    "Bantam"
+   ],
+   "modern_location": "Banten, West Java, Indonesia",
+   "type": "port",
+   "lat": -6.03,
+   "lon": 106.16,
+   "coord_confidence": "exact",
+   "role": "English East India Company loading port; the Palsgrave and Reformation left it in January 1635 with pepper and cloves.",
+   "spices": [
+    "pepper",
+    "cloves",
+    "ginger"
+   ],
+   "pages": [
+    "p.131-132"
+   ],
+   "quote": {
+    "text": "The Palsgrave and the Reformation departed from Bantam in January 1635 with the following cargo",
+    "page": "p.131"
+   }
+  },
+  {
+   "key": "london",
+   "name": "London (England)",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "approximate",
+   "role": "Home port of the English East Indiamen (destination implied); the captured carrack Madre de Deus was brought into an English harbour in 1592 and surveyed at 1,600 tons.",
+   "spices": [
+    "pepper",
+    "cloves"
+   ],
+   "pages": [
+    "p.132-133"
+   ],
+   "quote": {
+    "text": "if we did not have the evidence of the survey made of the Madre de Deus after it was brought into English harbour in 1592 and rated at 1600 tons.",
+    "page": "p.133"
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait",
+   "historical_names": [],
+   "modern_location": "Between Java and Sumatra",
+   "type": "strait",
+   "lat": -6.0,
+   "lon": 105.8,
+   "coord_confidence": "exact",
+   "role": "Exit from Bantam to the Indian Ocean (geography).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Source of the pepper imported by the Venetian Dandolo family, whose papers preserve the 1600 carreira cargo summary; Lane's revived Levant trade is the point of comparison.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.121",
+    "p.129"
+   ],
+   "quote": {
+    "text": "a bundle of miscellaneous business papers of the Dandolo family, which was involved in the pepper import from Alexandria.",
+    "page": "p.129"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Home of the Dandolo family and of the Sanudo diaries, whose summaries of carreira cargoes (1518, 1519, 1530, 1531) underlie Lane's and Godinho's estimates.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.121",
+    "p.124",
+    "p.129"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch07_carreira_return_1513_1548",
+   "name": "Carreira da India return voyage, early period (1501-1548)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cochin",
+    "goa",
+    "mozambique_island",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": "ships stowed at Goa or Cochin"
+    },
+    {
+     "from": "goa",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": "call at Mozambique not always made"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "cinnamon",
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": [
+     "textiles",
+     "sundries"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown",
+    "officials, sailors and merchants (liberty chests)"
+   ],
+   "vessels": [
+    "carrack (nao)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal fleets with cargo registered before departure; average cargo per ship 6,223 quintals (1513-19, 24 ships, 80% pepper), 4,345 (1523-31, 17 ships, 84% pepper), 6,789 (1547-48, 10 ships, 89% pepper); Moluccan spices 9.0%, 6.2% and 4.5% of cargo.",
+   "period_label": "1501-1548",
+   "period_start": 1501,
+   "period_end": 1548,
+   "summary": "Steensgaard reviews the evidence for early return cargoes: Sanudo's reports of 18,164-48,097 cantaras a year (1518-1531), six fleets of 1501-1506 and eleven fleets (51 ships) of 1513-1548 used by Magalhães-Godinho, who estimated at least 40,000 and possibly over 50,000 quintals a year. Only two or three documented cargoes exceed 40,000 quintals, and Steensgaard rejects Godinho's inflation of 25 percent for unregistered goods. Pepper made up 80-89 percent of cargoes in this period.",
+   "evidence": "explicit",
+   "pages": [
+    "p.121-122",
+    "p.130"
+   ],
+   "quotes": [
+    {
+     "text": "He concluded that the return cargoes in the first third of the 16th century were not less than 40.000 quintals a year and possibly more than 50.000.",
+     "page": "p.122"
+    },
+    {
+     "text": "especially four entries in the famous Sanudo diaries from 1518, 1519, 1530 and 1531, reporting annual imports from 18.164 to 48.097 cantaras of pepper and spice.",
+     "page": "p.121"
+    }
+   ]
+  },
+  {
+   "key": "ch07_carreira_return_1587_1610",
+   "name": "Carreira da India return voyage, later period (1587-1610)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cochin",
+    "goa",
+    "mozambique_island",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "goa",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": "some ships (e.g. Mocquet's) came directly from India with no call at Mozambique"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "deck cargo jettisoned in storms off the Cape"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "cinnamon",
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": [
+     "indigo",
+     "textiles",
+     "Chinese silk",
+     "drugs",
+     "ebony",
+     "aloes socotrina",
+     "hard wax",
+     "pearls and precious stones (smuggled)",
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown",
+    "Fugger consortium (pepper contract)",
+    "officials, sailors and passengers (liberty chests)"
+   ],
+   "vessels": [
+    "carrack (nao) of 1,500-2,000 tons"
+   ],
+   "seasonality": "Arrivals in Lisbon typically June-September (e.g. August 1587, 23 August 1600, 16 August 1602, June-July 1603, 12 September 1608, 14 August 1610).",
+   "duration": "Provisions reckoned for an eight-month voyage.",
+   "method": "Registration with the veador da fazenda and the escrivão da nao before departure; pepper poured loose into sealed compartments on the two lower decks; officials' cabins on the third deck hired to merchants; private chests on the fourth deck and as deck cargo; control and dues at the Casa da India in Lisbon. Average cargo per ship 6,638 quintals (1587-88, 68% pepper), 7,891 (1600-03, 65%), 6,110 (1608-10, 69%).",
+   "period_label": "1587-1610",
+   "period_start": 1587,
+   "period_end": 1610,
+   "summary": "Register summaries for 23 ships (1587-1610) show average cargoes of 6,100-7,900 quintals, with pepper falling to about two-thirds of cargo as textiles and indigo became important. Annual fleets rarely exceeded five ships (3-5 a year), so Steensgaard estimates a long-term average of 25,000-30,000 quintals a year, 40,000 being a rarely attained maximum, less losses at sea of 15 percent or more. The largest single recorded cargo was the São Thomé's 8,675 quintals (1587).",
+   "evidence": "explicit",
+   "pages": [
+    "p.122-124",
+    "p.127-131"
+   ],
+   "quotes": [
+    {
+     "text": "Excepting the first 10-15 years the annual fleets send from India to Lisbon very rarely exceeded 5 ships. A shipment of 40.000 quintals must be a maximum rarely attained, the long term average must be between 25.000 and 30.000 quintals.",
+     "page": "p.131"
+    },
+    {
+     "text": "The pepper was stowed on the two lower decks, it was poured in loosely from above in compartments which were sealed, when the stowing was completed.",
+     "page": "p.127"
+    },
+    {
+     "text": "The decline in the relative importance of the pepper which Glamann documented in the Dutch East India trade in the 17th century, apparently started already in the 16th century. The most important new commodities were textiles and indigo.",
+     "page": "p.131"
+    }
+   ]
+  },
+  {
+   "key": "ch07_fleet_1587",
+   "name": "The homeward fleet of 1587: Cochin to Lisbon",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cochin",
+    "mozambique_island",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": "Reliquias capsized leaving Cochin; ebony, aloes and wax presumably loaded at Mozambique"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "São Thomé and Conceição arrived August 1587"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "nutmeg",
+     "cloves",
+     "mace",
+     "ginger"
+    ],
+    "other": [
+     "indigo",
+     "ebony",
+     "aloes socotrina",
+     "hard wax"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown",
+    "Fugger representatives (reporting)"
+   ],
+   "vessels": [
+    "carrack: Reliquias, São Salvador, São Thomé, Conceição"
+   ],
+   "seasonality": "Arrived Lisbon August 1587.",
+   "duration": "",
+   "method": "Cargo known from the official register summary (Simancas), the English agent Hector Nunez, the Fuggers' Goa reports and Figueiredo Falcão.",
+   "period_label": "1587",
+   "period_start": 1587,
+   "period_end": 1587,
+   "summary": "The 1587 fleet left with four ships: the Reliquias (1,637 quintals of pepper) capsized leaving Cochin; the São Salvador (2,586 quintals) was damaged and went to Hormuz; the São Thomé and Conceição arrived at Lisbon in August with 10,368 quintals of pepper. Independent sources agree closely, supporting the reliability of the registers.",
+   "evidence": "explicit",
+   "pages": [
+    "p.124-125"
+   ],
+   "quotes": [
+    {
+     "text": "The Fuggers' representatives in Goa reported in 1587 that the pepper cargo of the Reliquias was 1,637 quintals; the Sao Salvador carried 2,586 quintals and the Sao Thomé and the Conceicao together 10,368 quintals.",
+     "page": "p.125"
+    }
+   ]
+  },
+  {
+   "key": "ch07_sao_salvador_hormuz_1587",
+   "name": "São Salvador diverted to Hormuz, 1587",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cochin",
+    "east_african_coast",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "east_african_coast",
+     "mode": "sea_open",
+     "note": "damaged off the East African coast; part of cargo jettisoned"
+    },
+    {
+     "from": "east_african_coast",
+     "to": "hormuz",
+     "mode": "sea_open",
+     "note": "remnant of the cargo unloaded at Hormuz"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "ginger",
+     "nutmeg",
+     "cloves",
+     "mace"
+    ],
+    "other": [
+     "indigo",
+     "Chinese silk",
+     "textiles",
+     "drugs"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown",
+    "private owners (liberty chests)"
+   ],
+   "vessels": [
+    "carrack São Salvador"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Jettisoning of accessible deck cargo and liberty chests; pepper in the sealed lower holds was the last to go. Owners claimed insurance on 2,586 quintals of pepper.",
+   "period_label": "1587",
+   "period_start": 1587,
+   "period_end": 1587,
+   "summary": "The damaged São Salvador put into Hormuz, where Balbi watched its unloading and estimated 4-5,000 cantaras of pepper and jettisoned goods worth 300,000 ducats. Steensgaard shows the official register (2,586 quintals of pepper, 1,223 of indigo, 658 of cinnamon, 401 of ginger, 141 chests of Chinese silk, etc.) is more reliable, and that the missing 600-1,000 quintals were liberty chests and deck cargo thrown overboard.",
+   "evidence": "explicit",
+   "pages": [
+    "p.125-128"
+   ],
+   "quotes": [
+    {
+     "text": "Balbi's estimate of the pepper cargo must be totally discarded, the 2,586 quintals of the official summary is confirmed by the fact that the same figure was quoted by the owners of the pepper when they claimed the insurance.",
+     "page": "p.126"
+    }
+   ]
+  },
+  {
+   "key": "ch07_carreira_outward",
+   "name": "Carreira outward voyage: Lisbon to Goa with passengers",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "mozambique_island",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "slaves taken aboard at Mozambique"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "soldiers, sailors and passengers",
+     "slaves (from Mozambique)",
+     "provisions"
+    ]
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [
+    "carrack (nao)"
+   ],
+   "seasonality": "",
+   "duration": "Provisions for an eight-month voyage estimated at nearly 15 quintals per person.",
+   "method": "Outward ships carried practically no cargo but 500-1,000 or more persons each, with heavy mortality.",
+   "period_label": "1568-1609",
+   "period_start": 1568,
+   "period_end": 1609,
+   "summary": "Outward carracks carried huge numbers of people: 830 on the Chagas (1568), 500 plus 400 slaves from Mozambique (1579), 900 on Mocquet's ship (1608), and in 1609 four 2,000-ton ships with 1,000 men each, of whom only 300 per ship reached Goa alive. This explains why the giant carracks' registered cargoes were modest: people and provisions took much of their capacity.",
+   "evidence": "explicit",
+   "pages": [
+    "p.133-134"
+   ],
+   "quotes": [
+    {
+     "text": "A jesuit report of 1579 gives the figure of 500 plus 400 slaves taken aboard in Mozambique",
+     "page": "p.134"
+    },
+    {
+     "text": "500 passengers would claim the hold capacity of a very large ship. Only a giant could carry 1000 passengers. The monsters were real.",
+     "page": "p.134"
+    }
+   ]
+  },
+  {
+   "key": "ch07_carreira_to_brazil",
+   "name": "Homeward carracks putting into Brazil",
+   "route_kind": "voyage",
+   "waypoints": [
+    "goa",
+    "cape_of_good_hope",
+    "bahia"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "bahia",
+     "mode": "sea_open",
+     "note": "São Martinho (1600); Nossa Senhora de Jesus (1608/9) arrived at Bahia"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [
+    "carrack: São Martinho, Nossa Senhora de Jesus"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Diversion of homeward ships, presumably after a difficult passage.",
+   "period_label": "1600-1609",
+   "period_start": 1600,
+   "period_end": 1609,
+   "summary": "Of the 1600 fleet, five ships reached Lisbon on 23 August while the São Martinho arrived in Brazil. The Nossa Senhora de Jesus left India with 800 people aboard; only 550 were alive when it reached Bahia after a long and arduous voyage.",
+   "evidence": "explicit",
+   "pages": [
+    "p.129",
+    "p.135",
+    "p.139"
+   ],
+   "quotes": [
+    {
+     "text": "which according to Falcao arrived in Lisbon on the 23rd of August 1600, and the Sao Martinho, which arrived in Brazil the same year.",
+     "page": "p.129"
+    }
+   ]
+  },
+  {
+   "key": "ch07_carreira_to_vigo",
+   "name": "Homeward carracks putting into Vigo (c. 1603)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "goa",
+    "cape_of_good_hope",
+    "vigo"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "vigo",
+     "mode": "sea_open",
+     "note": "São Rocque and Conceição made port in Vigo"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [
+    "carrack: São Rocque, Conceição"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1603",
+   "period_start": 1603,
+   "period_end": 1603,
+   "summary": "Of the six ships in the English summaries of 1602-1603, two (São Rocque and Conceição) made their port in Vigo, probably in 1603, rather than Lisbon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.129"
+   ],
+   "quotes": [
+    {
+     "text": "the Sao Rocque and the Conceicao, which made their port in Vigo, probably the same year.",
+     "page": "p.129"
+    }
+   ]
+  },
+  {
+   "key": "ch07_english_bantam_return",
+   "name": "English East India Company return voyages from Bantam",
+   "route_kind": "trade",
+   "waypoints": [
+    "banten",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "banten",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "destination implied"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves",
+     "ginger"
+    ],
+    "other": [
+     "sugar",
+     "shells",
+     "textiles and silk"
+    ]
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "East Indiaman (Palsgrave c. 1,000-1,083 tons; Reformation 400-500 tons)"
+   ],
+   "seasonality": "Palsgrave and Reformation left Bantam 31 January 1635.",
+   "duration": "",
+   "method": "",
+   "period_label": "1618-1635",
+   "period_start": 1618,
+   "period_end": 1635,
+   "summary": "The Palsgrave left Bantam in January 1635 with 613,541 lb of pepper and 225,388 lb of cloves (896,006 lb in all, c. 7,000 quintals), the Reformation with 430,346 lb (c. 3,400 quintals). The Charles brought over 8,100 quintals of pepper in 1618, and other Indiamen carried 6,000-8,000 quintals in the 1620s: ships of 700-1,000 tons carrying more than the average Portuguese carrack.",
+   "evidence": "explicit",
+   "pages": [
+    "p.131-132"
+   ],
+   "quotes": [
+    {
+     "text": "The Charles brought back in 1618 more than 8100 quintals of pepper, in 1621 more than 6400 quintals and in 1625 nearly 8000 quintals.",
+     "page": "p.132"
+    }
+   ]
+  },
+  {
+   "key": "ch07_alexandria_venice_dandolo",
+   "name": "Levant pepper: Alexandria to Venice (Dandolo family)",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetians (Dandolo family)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1600",
+   "period_start": 1600,
+   "period_end": 1600,
+   "summary": "Mentioned in passing: the 1600 carreira cargo summary survives among the papers of the Venetian Dandolo family, who imported pepper from Alexandria, showing Levant merchants' interest in Portuguese cargo news.",
+   "evidence": "implied",
+   "pages": [
+    "p.124",
+    "p.129"
+   ],
+   "quotes": [
+    {
+     "text": "a bundle of miscellaneous business papers of the Dandolo family, which was involved in the pepper import from Alexandria.",
+     "page": "p.129"
+    }
+   ]
+  }
+ ]
+}

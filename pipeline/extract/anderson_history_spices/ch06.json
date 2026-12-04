@@ -1,0 +1,6328 @@
+{
+ "book_id": "anderson_history_spices",
+ "chapter": {
+  "number": 6,
+  "label": "Chapter 6",
+  "title": "The Age of Discovery, Part 1: Nutmeg, Mace, Cloves and Cinnamon",
+  "pdf_pages": [
+   135,
+   167
+  ],
+  "printed_pages": "PDF 135-167",
+  "summary": "Botany and early history of nutmeg and mace (native only to the Banda Islands), cloves (native to the Moluccas) and cinnamon/cassia (India, Sri Lanka, China), with ancient trade evidence (Phoenician flasks, Herodotus' Arab disinformation, Luoyang caravans, the Radhanite route via Farama, Suez and Jeddah to India and China). The bulk of the chapter narrates the Portuguese opening of the Cape route - Henry the Navigator's West African voyages, Dias, da Gama's 1497-99 and 1502 voyages, Cabral, da Nova and the annual armadas - and the Portuguese Estado da India, Ceylon cinnamon monopoly, capture of Malacca (1511) and annual voyages to the Moluccas and Banda. It then covers Magellan, Drake and Lancaster, the English East India Company's early voyages to Aceh, Banten, Ambon, the Moluccas and Banda, the VOC's displacement of the Portuguese and English (Run, Amboyna, Makassar), and finally the French transplanting of nutmeg and cloves to Mauritius and Cayenne that ended the Dutch monopoly.",
+  "period_label": "Antiquity - 1799 (focus 1415-1700)",
+  "period_start": -1100,
+  "period_end": 1800
+ },
+ "places": [
+  {
+   "key": "banda_islands",
+   "name": "Banda Islands",
+   "historical_names": [
+    "Bandas"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "Only source of nutmeg (and mace) until the late eighteenth century; visited annually by Portuguese traders, then contested by English and Dutch.",
+   "spices": [
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 136",
+    "PDF 137",
+    "PDF 155",
+    "PDF 156",
+    "PDF 158",
+    "PDF 162",
+    "PDF 163",
+    "PDF 164"
+   ],
+   "quote": {
+    "text": "The Banda Islands were the only source of nutmeg until the late eighteenth century",
+    "page": "PDF 137"
+   }
+  },
+  {
+   "key": "pulau_ai",
+   "name": "Pulau Ai",
+   "historical_names": [],
+   "modern_location": "Banda Islands, Maluku, Indonesia",
+   "type": "island",
+   "lat": -4.52,
+   "lon": 129.78,
+   "coord_confidence": "exact",
+   "role": "Site of the earliest recorded use of nutmeg as food, c. 3,500 years ago.",
+   "spices": [
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 137"
+   ],
+   "quote": {
+    "text": "The first recorded use of nutmeg as a food is from an archaeological site on Pulau Ai (one of the Banda Islands)",
+    "page": "PDF 137"
+   }
+  },
+  {
+   "key": "run",
+   "name": "Run (Pulau Run)",
+   "historical_names": [],
+   "modern_location": "Banda Islands, Maluku, Indonesia",
+   "type": "island",
+   "lat": -4.55,
+   "lon": 129.68,
+   "coord_confidence": "exact",
+   "role": "Fortified by Nathaniel Courthope for the English in 1616; after its fall the Dutch cut down every nutmeg tree.",
+   "spices": [
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 164"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku, the Spice Islands)",
+   "historical_names": [
+    "Spice Islands",
+    "Molucca Islands"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Native home of cloves; the 'Spice Islands' sought by Portuguese, Spanish, English and Dutch.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 136",
+    "PDF 138",
+    "PDF 155",
+    "PDF 156"
+   ],
+   "quote": {
+    "text": "Cloves, the flower buds of the evergreen tree Syzygium aromaticum, are also native to the Molucca Islands.",
+    "page": "PDF 138"
+   }
+  },
+  {
+   "key": "ternate",
+   "name": "Ternate",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.79,
+   "lon": 127.37,
+   "coord_confidence": "exact",
+   "role": "Clove island where Serrão settled (1512) and the Portuguese built a fort (1522), expelled 1575; site of the ancient clove tree Afo; Drake and Middleton traded for cloves there.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 156",
+    "PDF 157",
+    "PDF 159",
+    "PDF 162"
+   ],
+   "quote": {
+    "text": "The world’s oldest living clove tree is called Afo and is situated on the Moluccan island of Ternate",
+    "page": "PDF 138"
+   }
+  },
+  {
+   "key": "tidore",
+   "name": "Tidore",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.68,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "Clove island where Magellan's surviving ships traded cloves (1521); Portuguese fort 1578-1605, taken by the Dutch.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 156",
+    "PDF 158",
+    "PDF 162"
+   ],
+   "quote": {
+    "text": "The remaining fleet finally made it to the Moluccas in late 1521, and traded large volumes of cloves in Tidore",
+    "page": "PDF 156"
+   }
+  },
+  {
+   "key": "makian",
+   "name": "Makian",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "island",
+   "lat": 0.33,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "Middleton collected a small shipment of cloves here in 1605.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 162"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ambon",
+   "name": "Ambon",
+   "historical_names": [
+    "Amboyna"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "port",
+   "lat": -3.7,
+   "lon": 128.18,
+   "coord_confidence": "exact",
+   "role": "Portuguese centre of Moluccan trade after 1575, centrally placed between Banda (nutmeg) and the northern Moluccas (cloves); taken by the Dutch in 1605; Amboyna Massacre 1623.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 156",
+    "PDF 158",
+    "PDF 162",
+    "PDF 164"
+   ],
+   "quote": {
+    "text": "It had the benefit of a central position relative to the Banda Islands, which supplied nutmeg and mace, and the northern Moluccas, which supplied cloves.",
+    "page": "PDF 158"
+   }
+  },
+  {
+   "key": "seram",
+   "name": "Seram",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "island",
+   "lat": -3.1,
+   "lon": 129.5,
+   "coord_confidence": "region",
+   "role": "Abreu waited here for favourable winds before reaching Banda (1512).",
+   "spices": [],
+   "pages": [
+    "PDF 137",
+    "PDF 156"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barateve",
+   "name": "'Barateve'",
+   "historical_names": [
+    "Barateve"
+   ],
+   "modern_location": "Probably southern Banda Sea (identification uncertain)",
+   "type": "island",
+   "lat": -7.0,
+   "lon": 128.0,
+   "coord_confidence": "approximate",
+   "role": "Island visited by Drake in 1580 where nutmegs, ginger and long pepper were obtained.",
+   "spices": [
+    "nutmeg",
+    "ginger",
+    "long pepper"
+   ],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "Their fruits are divers likewise and plentiful; as nutmegs, ginger, long pepper, limons, cucumbers, cocoes, figoes, sagu",
+    "page": "PDF 159"
+   }
+  },
+  {
+   "key": "makassar",
+   "name": "Makassar",
+   "historical_names": [],
+   "modern_location": "South Sulawesi, Indonesia",
+   "type": "emporium",
+   "lat": -5.13,
+   "lon": 119.41,
+   "coord_confidence": "exact",
+   "role": "Key entrepot where the EIC established a factory in 1613 and bought smuggled nutmeg, mace and cloves until expelled by the Dutch in 1667.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 165"
+   ],
+   "quote": {
+    "text": "The EIC did establish a factory at Makassar on the south-west coast of Sulawesi in 1613, which was a key entrepot in the region and received a wide range of goods.",
+    "page": "PDF 165"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -7.5,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Abreu's expedition called here en route to the Spice Islands (1511).",
+   "spices": [],
+   "pages": [
+    "PDF 155"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banten",
+   "name": "Banten (Bantam)",
+   "historical_names": [
+    "Bantam"
+   ],
+   "modern_location": "West Java, Indonesia",
+   "type": "port",
+   "lat": -6.03,
+   "lon": 106.16,
+   "coord_confidence": "exact",
+   "role": "Major pepper port; EIC factory from 1602-03; VOC trading post 1603.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 160",
+    "PDF 161",
+    "PDF 163",
+    "PDF 164",
+    "PDF 165"
+   ],
+   "quote": {
+    "text": "The Hector and the Red Dragon headed for Banten, a major port in west Java",
+    "page": "PDF 160"
+   }
+  },
+  {
+   "key": "batavia",
+   "name": "Batavia",
+   "historical_names": [],
+   "modern_location": "Jakarta, Indonesia",
+   "type": "port",
+   "lat": -6.13,
+   "lon": 106.81,
+   "coord_confidence": "exact",
+   "role": "VOC base on Java (dated 1611 in the text).",
+   "spices": [],
+   "pages": [
+    "PDF 164"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aceh",
+   "name": "Aceh",
+   "historical_names": [],
+   "modern_location": "Banda Aceh, Sumatra",
+   "type": "port",
+   "lat": 5.55,
+   "lon": 95.32,
+   "coord_confidence": "exact",
+   "role": "First EIC voyage reached Aceh in June 1602 and loaded pepper, cinnamon and cloves.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "priaman",
+   "name": "Priaman (Pariaman)",
+   "historical_names": [
+    "Priaman"
+   ],
+   "modern_location": "West Sumatra, Indonesia",
+   "type": "port",
+   "lat": -0.63,
+   "lon": 100.12,
+   "coord_confidence": "exact",
+   "role": "Sumatran port where the Susan loaded 600 bahars of pepper and 66 of cloves, pepper cheaper than at Aceh.",
+   "spices": [
+    "pepper",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": 0.0,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Source of pepper and gold for the EIC.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 161",
+    "PDF 163",
+    "PDF 165"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [
+    "Malacca Straits"
+   ],
+   "modern_location": "Malaysia / Indonesia",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.5,
+   "coord_confidence": "exact",
+   "role": "Lancaster cruised here in 1602 and captured a Portuguese ship.",
+   "spices": [],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore",
+   "name": "Singapore",
+   "historical_names": [],
+   "modern_location": "Singapore",
+   "type": "port",
+   "lat": 1.29,
+   "lon": 103.85,
+   "coord_confidence": "exact",
+   "role": "VOC seized the Portuguese carrack Santa Catarina off Singapore in 1603.",
+   "spices": [],
+   "pages": [
+    "PDF 164"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Great entrepot of the spice trade, captured by Albuquerque in 1511; base for annual Portuguese voyages to the Spice Islands from 1513.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 155",
+    "PDF 156",
+    "PDF 157"
+   ],
+   "quote": {
+    "text": "because it is the headquarters of all the spiceries and drugs which the Moors carry every year hence to the Straits [of the Red Sea]",
+    "page": "PDF 155"
+   }
+  },
+  {
+   "key": "penang",
+   "name": "Penang",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "island",
+   "lat": 5.41,
+   "lon": 100.33,
+   "coord_confidence": "exact",
+   "role": "Reached by Lancaster in 1592.",
+   "spices": [],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nicobar_islands",
+   "name": "Nicobar Islands",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "island",
+   "lat": 8.0,
+   "lon": 93.5,
+   "coord_confidence": "region",
+   "role": "Calling point for Lancaster (1592 and 1601-02).",
+   "spices": [],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "philippines",
+   "name": "Philippines (Mactan)",
+   "historical_names": [
+    "Mactan"
+   ],
+   "modern_location": "Philippines",
+   "type": "island",
+   "lat": 10.3,
+   "lon": 123.97,
+   "coord_confidence": "approximate",
+   "role": "Discovered by Magellan's expedition in 1521; Magellan killed on Mactan.",
+   "spices": [],
+   "pages": [
+    "PDF 156"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_china",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 25.0,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Source of cassia (Chinese cinnamon), possibly the cassia used in Egyptian embalming.",
+   "spices": [
+    "cassia"
+   ],
+   "pages": [
+    "PDF 139",
+    "PDF 140"
+   ],
+   "quote": {
+    "text": "The cassia used in Egyptian embalming may have been derived from China",
+    "page": "PDF 140"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China (Radhanite destination)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 23.1,
+   "lon": 113.3,
+   "coord_confidence": "region",
+   "role": "Furthest destination of the ninth-century Radhanite merchants, who brought back musk, aloes, camphor and cinnamon.",
+   "spices": [
+    "cinnamon",
+    "musk",
+    "camphor"
+   ],
+   "pages": [
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "luoyang",
+   "name": "Luoyang",
+   "historical_names": [],
+   "modern_location": "Henan, China",
+   "type": "inland_city",
+   "lat": 34.62,
+   "lon": 112.45,
+   "coord_confidence": "exact",
+   "role": "Caravans left Luoyang with ginger, cassia and cinnamon by the second century CE.",
+   "spices": [
+    "ginger",
+    "cassia",
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 140"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "central_asia",
+   "name": "Central Asian Silk Road",
+   "historical_names": [],
+   "modern_location": "Central Asia",
+   "type": "region",
+   "lat": 39.6,
+   "lon": 66.9,
+   "coord_confidence": "region",
+   "role": "Overland corridor (representative point).",
+   "spices": [],
+   "pages": [
+    "PDF 140"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [],
+   "modern_location": "Indian subcontinent",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "Native home of true cinnamon (with Sri Lanka, Bangladesh, Myanmar) and of malabathrum; cloves were traded from India to Rome in the first century CE.",
+   "spices": [
+    "cinnamon",
+    "malabathrum",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 139",
+    "PDF 141",
+    "PDF 142"
+   ],
+   "quote": {
+    "text": "C. verum is native to India, Sri Lanka, Bangladesh and Myanmar.",
+    "page": "PDF 139"
+   }
+  },
+  {
+   "key": "eastern_himalaya",
+   "name": "Eastern Himalayas",
+   "historical_names": [],
+   "modern_location": "North-east India",
+   "type": "production_region",
+   "lat": 27.5,
+   "lon": 90.0,
+   "coord_confidence": "region",
+   "role": "One of two native areas of malabathrum (Cinnamomum tamala).",
+   "spices": [
+    "malabathrum"
+   ],
+   "pages": [
+    "PDF 142"
+   ],
+   "quote": {
+    "text": "which grow in the eastern Himalayas and Western Ghats of India",
+    "page": "PDF 142"
+   }
+  },
+  {
+   "key": "sind",
+   "name": "Sind",
+   "historical_names": [],
+   "modern_location": "Sindh, Pakistan",
+   "type": "region",
+   "lat": 25.0,
+   "lon": 68.5,
+   "coord_confidence": "region",
+   "role": "Stage on the Radhanite route to India and China.",
+   "spices": [],
+   "pages": [
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka (Ceylon)",
+   "historical_names": [
+    "Ceylon",
+    "Ceilao",
+    "Seylon"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Source of the best cinnamon; oldest definite archaeological clove (900-1100 CE); Portuguese cinnamon monopoly 1505-1658, then Dutch.",
+   "spices": [
+    "cinnamon",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 141",
+    "PDF 153",
+    "PDF 154",
+    "PDF 155",
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "The Cinamon of the Iland of Seylon is the best and finest and is [at the least] three times dearer in the price.",
+    "page": "PDF 141"
+   }
+  },
+  {
+   "key": "galle",
+   "name": "Galle",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "port",
+   "lat": 6.03,
+   "lon": 80.22,
+   "coord_confidence": "exact",
+   "role": "Dom Lourenço's fleet arrived near Galle by chance in 1505.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 153"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "colombo",
+   "name": "Colombo (Kotte)",
+   "historical_names": [
+    "Kotte"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "port",
+   "lat": 6.94,
+   "lon": 79.84,
+   "coord_confidence": "exact",
+   "role": "Seat of the Kotte kingdom; Portuguese fort 1518; the Captain of Colombo had sole right to collect and export cinnamon (1595); fell to the Dutch 1656.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 153",
+    "PDF 154"
+   ],
+   "quote": {
+    "text": "A fort was erected in Colombo in 1518 and Muslim traders were deterred",
+    "page": "PDF 154"
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Cape rounded between Ceylon and the Malabar coast (routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Pepper coast; also grew lesser cinnamon, bought by the Portuguese at above-market prices in the early 1500s.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 141",
+    "PDF 153"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "emporium",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Da Gama's landfall in 1498; dominated by Arab merchants hostile to the Portuguese; bombarded by Cabral and da Gama.",
+   "spices": [
+    "pepper",
+    "cloves",
+    "cinnamon",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 146",
+    "PDF 148",
+    "PDF 149",
+    "PDF 150",
+    "PDF 151"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cochin",
+   "name": "Cochin",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "Allied with Portugal from 1500; first seat of the Estado da India (1505); entrepot for Ceylon cinnamon.",
+   "spices": [
+    "pepper",
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 149",
+    "PDF 151",
+    "PDF 152",
+    "PDF 154"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cannanore",
+   "name": "Cannanore",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 11.87,
+   "lon": 75.37,
+   "coord_confidence": "exact",
+   "role": "Portuguese ally and factory; Cabral loaded ginger here; da Nova received credit from its Raja.",
+   "spices": [
+    "ginger",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 149",
+    "PDF 150",
+    "PDF 151",
+    "PDF 152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quilon",
+   "name": "Quilon",
+   "historical_names": [
+    "Quillon"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 8.89,
+   "lon": 76.59,
+   "coord_confidence": "exact",
+   "role": "Invited the Portuguese to take spices (1500, 1503).",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 149",
+    "PDF 151"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cranganore",
+   "name": "Cranganore",
+   "historical_names": [],
+   "modern_location": "Kerala, India (near ancient Muziris)",
+   "type": "port",
+   "lat": 10.22,
+   "lon": 76.2,
+   "coord_confidence": "exact",
+   "role": "Invited Cabral to trade (1500).",
+   "spices": [],
+   "pages": [
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "anjediva",
+   "name": "Anjediva Islands",
+   "historical_names": [
+    "Anjediva"
+   ],
+   "modern_location": "Karnataka/Goa coast, India",
+   "type": "island",
+   "lat": 14.76,
+   "lon": 74.11,
+   "coord_confidence": "exact",
+   "role": "Da Gama gathered cassia here in 1498; later a Portuguese fortress.",
+   "spices": [
+    "cassia"
+   ],
+   "pages": [
+    "PDF 147",
+    "PDF 148",
+    "PDF 152"
+   ],
+   "quote": {
+    "text": "They gathered cassia from the islands and took on water",
+    "page": "PDF 147"
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Conquered by Albuquerque 1510; headquarters of the Estado da India after 1510; entrepot for Ceylon cinnamon.",
+   "spices": [
+    "cinnamon",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 152",
+    "PDF 154",
+    "PDF 155",
+    "PDF 157"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Chaul",
+   "historical_names": [],
+   "modern_location": "Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "Portuguese squadron attacked here by the Mamluk-Gujarati alliance, 1508.",
+   "spices": [],
+   "pages": [
+    "PDF 152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "Naval battle of 1509 won by Portugal against Mamluks, Gujaratis, Ottomans and Calicut, aided by Venetian specialists.",
+   "spices": [],
+   "pages": [
+    "PDF 152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "surat",
+   "name": "Surat",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 21.17,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "EIC factory rights granted 1612; visited by the sixth voyage.",
+   "spices": [],
+   "pages": [
+    "PDF 163",
+    "PDF 165"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gujarat",
+   "name": "Gujarat",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "region",
+   "lat": 22.3,
+   "lon": 71.0,
+   "coord_confidence": "region",
+   "role": "Home of the pilot who guided da Gama from Malindi to Calicut.",
+   "spices": [],
+   "pages": [
+    "PDF 146"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pondicherry",
+   "name": "Pondicherry",
+   "historical_names": [],
+   "modern_location": "Puducherry, India",
+   "type": "port",
+   "lat": 11.93,
+   "lon": 79.83,
+   "coord_confidence": "exact",
+   "role": "French-controlled port to which nutmeg plants were sought in 1750.",
+   "spices": [
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 137"
+   ],
+   "quote": {
+    "text": "in 1750 a price of 20,000 pieces of silver was offered to bring twenty-five nutmeg plants to the southern Indian port town of Pondicherry",
+    "page": "PDF 137"
+   }
+  },
+  {
+   "key": "mauritius",
+   "name": "Mauritius",
+   "historical_names": [
+    "Isle de France"
+   ],
+   "modern_location": "Mauritius",
+   "type": "island",
+   "lat": -20.2,
+   "lon": 57.5,
+   "coord_confidence": "exact",
+   "role": "Pierre Poivre brought nutmeg plants (and reputedly clove seedlings) here in 1770 and 1772.",
+   "spices": [
+    "nutmeg",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 137",
+    "PDF 138"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cayenne",
+   "name": "Isle de Cayenne (French Guiana)",
+   "historical_names": [],
+   "modern_location": "French Guiana",
+   "type": "island",
+   "lat": 4.93,
+   "lon": -52.33,
+   "coord_confidence": "exact",
+   "role": "Nutmeg specimens arrived in 1773 - the tree's first arrival in the New World.",
+   "spices": [
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 137"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guadeloupe",
+   "name": "Guadeloupe",
+   "historical_names": [],
+   "modern_location": "Guadeloupe (France)",
+   "type": "island",
+   "lat": 16.25,
+   "lon": -61.58,
+   "coord_confidence": "region",
+   "role": "Cinnamon reached it by 1762.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "us_atlantic_coast",
+   "name": "US Atlantic coast ports",
+   "historical_names": [],
+   "modern_location": "Eastern United States",
+   "type": "region",
+   "lat": 42.36,
+   "lon": -71.05,
+   "coord_confidence": "region",
+   "role": "Ships sailed from here around the end of the eighteenth century, trading American produce for spices (especially pepper), tea and coffee.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 137",
+    "PDF 138"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "east_indies",
+   "name": "East Indies (destination unspecified)",
+   "historical_names": [],
+   "modern_location": "South-east Asia",
+   "type": "region",
+   "lat": 0.0,
+   "lon": 105.0,
+   "coord_confidence": "region",
+   "role": "Generic East Indies destination.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "levant",
+   "name": "Levant (Phoenician sites, Israel)",
+   "historical_names": [],
+   "modern_location": "Israel",
+   "type": "region",
+   "lat": 32.8,
+   "lon": 35.0,
+   "coord_confidence": "region",
+   "role": "Phoenician flasks of the eleventh-ninth centuries BCE containing cinnamaldehyde suggest trade with Asia c. 3,000 years ago.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 139"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arabia",
+   "name": "Arabia",
+   "historical_names": [],
+   "modern_location": "Arabian Peninsula",
+   "type": "region",
+   "lat": 17.0,
+   "lon": 48.0,
+   "coord_confidence": "region",
+   "role": "Claimed by Herodotus as the only source of cinnamon and cassia - Arab middlemen guarded the true eastern sources.",
+   "spices": [
+    "cinnamon",
+    "cassia"
+   ],
+   "pages": [
+    "PDF 139",
+    "PDF 140"
+   ],
+   "quote": {
+    "text": "Herodotus also describes Arabia as being the only country that produced cinnamon and cassia.",
+    "page": "PDF 139"
+   }
+  },
+  {
+   "key": "egypt",
+   "name": "Egypt",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 31.0,
+   "coord_confidence": "region",
+   "role": "Used cassia in embalming (Herodotus).",
+   "spices": [
+    "cassia"
+   ],
+   "pages": [
+    "PDF 139",
+    "PDF 140"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "greece",
+   "name": "Greece",
+   "historical_names": [],
+   "modern_location": "Greece",
+   "type": "region",
+   "lat": 38.0,
+   "lon": 23.7,
+   "coord_confidence": "region",
+   "role": "Ancient Greeks imported cinnamon (Hippocrates, Theophrastus).",
+   "spices": [
+    "cinnamon",
+    "cassia"
+   ],
+   "pages": [
+    "PDF 139",
+    "PDF 140"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rome",
+   "name": "Rome",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "inland_city",
+   "lat": 41.9,
+   "lon": 12.5,
+   "coord_confidence": "exact",
+   "role": "Imported cloves, cinnamon, cassia and malabathrum.",
+   "spices": [
+    "cloves",
+    "cinnamon",
+    "malabathrum"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 140",
+    "PDF 142"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "france",
+   "name": "France (Land of the Franks)",
+   "historical_names": [],
+   "modern_location": "France",
+   "type": "region",
+   "lat": 46.5,
+   "lon": 2.5,
+   "coord_confidence": "region",
+   "role": "Western starting point and return destination of the Radhanite merchants.",
+   "spices": [],
+   "pages": [
+    "PDF 140",
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "farama",
+   "name": "Farama (Pelusium)",
+   "historical_names": [
+    "Pelusium"
+   ],
+   "modern_location": "North Sinai, Egypt",
+   "type": "port",
+   "lat": 31.04,
+   "lon": 32.55,
+   "coord_confidence": "exact",
+   "role": "Mediterranean landing point of the Radhanites, who went overland by camel to al-Kolzum.",
+   "spices": [],
+   "pages": [
+    "PDF 140",
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "They take ship (from France), on the Western Sea, and steer for Farama (Pelusium in Egypt’s nile delta).",
+    "page": "PDF 140"
+   }
+  },
+  {
+   "key": "suez",
+   "name": "al-Kolzum (Suez / Clysma)",
+   "historical_names": [
+    "al-Kolzum"
+   ],
+   "modern_location": "Suez, Egypt",
+   "type": "port",
+   "lat": 29.97,
+   "lon": 32.53,
+   "coord_confidence": "exact",
+   "role": "Red Sea embarkation point of the Radhanites.",
+   "spices": [],
+   "pages": [
+    "PDF 140",
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "al_jar",
+   "name": "al-Jar",
+   "historical_names": [],
+   "modern_location": "Near Yanbu, Saudi Arabia",
+   "type": "port",
+   "lat": 23.62,
+   "lon": 38.55,
+   "coord_confidence": "approximate",
+   "role": "Red Sea port on the Radhanite route (port of Medina).",
+   "spices": [],
+   "pages": [
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jeddah",
+   "historical_names": [
+    "al-Jeddah"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Red Sea port on the Radhanite route.",
+   "spices": [],
+   "pages": [
+    "PDF 141"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "constantinople",
+   "name": "Constantinople",
+   "historical_names": [],
+   "modern_location": "Istanbul, Turkey",
+   "type": "port",
+   "lat": 41.01,
+   "lon": 28.98,
+   "coord_confidence": "exact",
+   "role": "Market where returning Radhanites sold eastern goods to the 'Romans'; its fall to the Ottomans reduced Asia-Europe trade.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 140",
+    "PDF 141",
+    "PDF 142"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen / Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Red Sea; 'the Straits' of Albuquerque's speech.",
+   "spices": [],
+   "pages": [
+    "PDF 155"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [
+    "Meca"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "Pilgrim and trade destination linked to Calicut; Albuquerque expected its ruin if Malacca's trade were taken.",
+   "spices": [],
+   "pages": [
+    "PDF 150",
+    "PDF 155"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Key node of the Moorish spice route that Albuquerque aimed to ruin.",
+   "spices": [],
+   "pages": [
+    "PDF 155"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Venice still imported as much pepper from Alexandria in the 1560s as in the 1490s.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 158"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Mediterranean spice distributor dependent on Arab-sourced spices; aided the Mamluk fleet against Portugal.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 152",
+    "PDF 155",
+    "PDF 158"
+   ],
+   "quote": {
+    "text": "Venice was importing as much pepper from Alexandria in the 1560s as it was in the 1490s.",
+    "page": "PDF 158"
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran / Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Routing chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Captured by the Portuguese (1515 per PDF 166; '1615' per PDF 158), contributing to higher spice prices.",
+   "spices": [],
+   "pages": [
+    "PDF 158",
+    "PDF 166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gulf_of_aden",
+   "name": "Gulf of Aden",
+   "historical_names": [],
+   "modern_location": "Yemen / Somalia",
+   "type": "region",
+   "lat": 12.5,
+   "lon": 47.5,
+   "coord_confidence": "region",
+   "role": "Diogo Dias spent a long spell here in 1500.",
+   "spices": [],
+   "pages": [
+    "PDF 148"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mogadishu",
+   "name": "Mogadishu",
+   "historical_names": [],
+   "modern_location": "Somalia",
+   "type": "port",
+   "lat": 2.04,
+   "lon": 45.34,
+   "coord_confidence": "exact",
+   "role": "Sighted by Diogo Dias in 1500.",
+   "spices": [],
+   "pages": [
+    "PDF 148"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "exact",
+   "role": "Friendly port where the king gave da Gama cloves, cumin, ginger, nutmeg and pepper and a Gujarati pilot; regular staging point of the India armadas.",
+   "spices": [
+    "cloves",
+    "ginger",
+    "nutmeg",
+    "pepper"
+   ],
+   "pages": [
+    "PDF 145",
+    "PDF 146",
+    "PDF 147",
+    "PDF 148",
+    "PDF 149",
+    "PDF 150"
+   ],
+   "quote": {
+    "text": "the king sent gifts of cloves, cumin, ginger, nutmeg and pepper",
+    "page": "PDF 145"
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Mombasa",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "Da Gama anchored off it in 1498 but suspected a plot.",
+   "spices": [],
+   "pages": [
+    "PDF 145",
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "island",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Lancaster stayed here until February 1592; today a clove producer.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "comoros",
+   "name": "Comoro Islands",
+   "historical_names": [],
+   "modern_location": "Comoros",
+   "type": "island",
+   "lat": -11.7,
+   "lon": 43.3,
+   "coord_confidence": "region",
+   "role": "Thirty of Lancaster's men killed here (1591).",
+   "spices": [],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "Staging point of the armadas; early Portuguese fortress.",
+   "spices": [],
+   "pages": [
+    "PDF 148",
+    "PDF 149",
+    "PDF 152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique Island",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "Muslim trading town where da Gama found four Arab vessels laden with cloves, pepper, ginger, gold, silver and gems; regular armada stop.",
+   "spices": [
+    "cloves",
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 145",
+    "PDF 148",
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "four of whose vessels were in the port, laden with cloves, pepper, ginger, gold, silver and gemstones",
+    "page": "PDF 145"
+   }
+  },
+  {
+   "key": "rio_dos_bons_sinais",
+   "name": "Rio dos Bons Sinais",
+   "historical_names": [
+    "Rio dos bons Signaes"
+   ],
+   "modern_location": "Quelimane, Mozambique",
+   "type": "port",
+   "lat": -17.88,
+   "lon": 36.89,
+   "coord_confidence": "approximate",
+   "role": "Da Gama stayed 32 days in 1498.",
+   "spices": [],
+   "pages": [
+    "PDF 144",
+    "PDF 145"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rio_do_cobre",
+   "name": "Rio do Cobre (Terra da Boa Gente)",
+   "historical_names": [
+    "Terra da Boa Gente"
+   ],
+   "modern_location": "Southern Mozambique",
+   "type": "region",
+   "lat": -24.5,
+   "lon": 35.0,
+   "coord_confidence": "approximate",
+   "role": "Da Gama's watering stop of January 1498.",
+   "spices": [],
+   "pages": [
+    "PDF 144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Target of Cabral's gold detachment; early Portuguese fortress.",
+   "spices": [],
+   "pages": [
+    "PDF 148",
+    "PDF 152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Passed by Diogo Dias (1500) and Lancaster (1601); clove producer today.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 148",
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "algoa_bay",
+   "name": "Algoa Bay",
+   "historical_names": [],
+   "modern_location": "Eastern Cape, South Africa",
+   "type": "port",
+   "lat": -33.85,
+   "lon": 25.7,
+   "coord_confidence": "exact",
+   "role": "Furthest point of Dias' 1488 voyage.",
+   "spices": [],
+   "pages": [
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mossel_bay",
+   "name": "Mossel Bay (Angra de São Bráz)",
+   "historical_names": [
+    "Angra de São Bráz"
+   ],
+   "modern_location": "Western Cape, South Africa",
+   "type": "port",
+   "lat": -34.18,
+   "lon": 22.14,
+   "coord_confidence": "exact",
+   "role": "Dias' landfall (1488) and repeated stopping point of da Gama and da Nova.",
+   "spices": [],
+   "pages": [
+    "PDF 143",
+    "PDF 144",
+    "PDF 147",
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [
+    "Cape of Storms"
+   ],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Seen by Dias on his return in 1488 and named the Cape of Storms; proved the sea route to the East.",
+   "spices": [],
+   "pages": [
+    "PDF 143",
+    "PDF 144",
+    "PDF 147",
+    "PDF 148",
+    "PDF 158"
+   ],
+   "quote": {
+    "text": "Dias named it the Cape of Storms, but it was later changed to the more upbeat term used today.",
+    "page": "PDF 143"
+   }
+  },
+  {
+   "key": "cape_town",
+   "name": "Table Bay",
+   "historical_names": [],
+   "modern_location": "Cape Town, South Africa",
+   "type": "port",
+   "lat": -33.92,
+   "lon": 18.42,
+   "coord_confidence": "exact",
+   "role": "Forced stop of the second EIC voyage (1604) because of scurvy.",
+   "spices": [],
+   "pages": [
+    "PDF 161"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "st_helena_bay",
+   "name": "St Helena Bay",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "port",
+   "lat": -32.75,
+   "lon": 18.0,
+   "coord_confidence": "exact",
+   "role": "Da Gama's landfall after 93 days in the South Atlantic (Nov 1497).",
+   "spices": [
+    "cinnamon",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 143",
+    "PDF 144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "walvis_bay",
+   "name": "Walvis Bay",
+   "historical_names": [],
+   "modern_location": "Namibia",
+   "type": "port",
+   "lat": -22.95,
+   "lon": 14.5,
+   "coord_confidence": "exact",
+   "role": "Reached by Dias on 8 December 1487.",
+   "spices": [],
+   "pages": [
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "st_helena",
+   "name": "St Helena",
+   "historical_names": [],
+   "modern_location": "St Helena (UK)",
+   "type": "island",
+   "lat": -15.96,
+   "lon": -5.71,
+   "coord_confidence": "exact",
+   "role": "Discovered by da Nova's fleet in 1502; Lancaster called here in 1593.",
+   "spices": [],
+   "pages": [
+    "PDF 150",
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brazil",
+   "name": "Brazil (Terra de Santa Cruz)",
+   "historical_names": [
+    "Terra de Santa Cruz"
+   ],
+   "modern_location": "Bahia, Brazil",
+   "type": "region",
+   "lat": -16.45,
+   "lon": -39.06,
+   "coord_confidence": "approximate",
+   "role": "Discovered by Cabral on 22 April 1500; clove producer today.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 148"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_verde",
+   "name": "Cape Verde Islands (São Thiago)",
+   "historical_names": [
+    "São Thiago"
+   ],
+   "modern_location": "Cape Verde",
+   "type": "island",
+   "lat": 14.95,
+   "lon": -23.6,
+   "coord_confidence": "exact",
+   "role": "Resupply point for da Gama, Cabral and Drake.",
+   "spices": [],
+   "pages": [
+    "PDF 143",
+    "PDF 144",
+    "PDF 147",
+    "PDF 148",
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "senegal_river",
+   "name": "Mouth of the Senegal River",
+   "historical_names": [],
+   "modern_location": "Senegal",
+   "type": "region",
+   "lat": 15.8,
+   "lon": -16.5,
+   "coord_confidence": "exact",
+   "role": "Reached by Dinis Dias in 1445.",
+   "spices": [],
+   "pages": [
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cap_blanc",
+   "name": "Cap Blanc",
+   "historical_names": [],
+   "modern_location": "Mauritania",
+   "type": "cape",
+   "lat": 20.77,
+   "lon": -17.05,
+   "coord_confidence": "exact",
+   "role": "Reached by Portuguese explorers in 1441.",
+   "spices": [],
+   "pages": [
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madeira",
+   "name": "Madeira",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "island",
+   "lat": 32.75,
+   "lon": -16.95,
+   "coord_confidence": "exact",
+   "role": "Settled 1420; sugarcane industry by the mid-fifteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ceuta",
+   "name": "Ceuta",
+   "historical_names": [],
+   "modern_location": "Spain (North Africa)",
+   "type": "port",
+   "lat": 35.89,
+   "lon": -5.32,
+   "coord_confidence": "exact",
+   "role": "Seized by Portugal in 1415.",
+   "spices": [],
+   "pages": [
+    "PDF 142",
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lagos_portugal",
+   "name": "Lagos (Algarve)",
+   "historical_names": [],
+   "modern_location": "Algarve, Portugal",
+   "type": "port",
+   "lat": 37.1,
+   "lon": -8.67,
+   "coord_confidence": "exact",
+   "role": "Departure point of all Henry the Navigator's exploration voyages.",
+   "spices": [],
+   "pages": [
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Home port of the India armadas and seat of the Casa da Índia; received pepper, Ceylon cinnamon and other spices.",
+   "spices": [
+    "pepper",
+    "cinnamon",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 143",
+    "PDF 147",
+    "PDF 153",
+    "PDF 154"
+   ],
+   "quote": {
+    "text": "in 1525, a bahar could be sold for 195 cruzados in Lisbon!",
+    "page": "PDF 154"
+   }
+  },
+  {
+   "key": "terceira",
+   "name": "Terceira (Azores)",
+   "historical_names": [],
+   "modern_location": "Azores, Portugal",
+   "type": "island",
+   "lat": 38.72,
+   "lon": -27.22,
+   "coord_confidence": "exact",
+   "role": "Paulo da Gama died here in 1499.",
+   "spices": [],
+   "pages": [
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "flores_azores",
+   "name": "Flores (Azores)",
+   "historical_names": [],
+   "modern_location": "Azores, Portugal",
+   "type": "island",
+   "lat": 39.45,
+   "lon": -31.2,
+   "coord_confidence": "exact",
+   "role": "Raleigh's fleet captured the Madre de Dios nearby in 1592.",
+   "spices": [
+    "pepper",
+    "cloves",
+    "cinnamon",
+    "nutmeg",
+    "mace",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Represents Spain, from which Magellan's fleet sailed in 1519 (port not named).",
+   "spices": [],
+   "pages": [
+    "PDF 156"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_magellan",
+   "name": "Strait of Magellan",
+   "historical_names": [],
+   "modern_location": "Chile",
+   "type": "strait",
+   "lat": -53.5,
+   "lon": -70.9,
+   "coord_confidence": "exact",
+   "role": "Passed by Drake in 1578 (and by Magellan's fleet).",
+   "spices": [],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "patagonia",
+   "name": "Southern Argentine coast",
+   "historical_names": [],
+   "modern_location": "Patagonia, Argentina",
+   "type": "region",
+   "lat": -49.3,
+   "lon": -67.7,
+   "coord_confidence": "approximate",
+   "role": "Drake's winter layover.",
+   "spices": [],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pacific_south_america",
+   "name": "Pacific coast of South America",
+   "historical_names": [],
+   "modern_location": "Chile / Peru",
+   "type": "region",
+   "lat": -15.0,
+   "lon": -76.0,
+   "coord_confidence": "region",
+   "role": "Drake attacked Spanish settlements here.",
+   "spices": [],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "oregon_coast",
+   "name": "Oregon coast",
+   "historical_names": [],
+   "modern_location": "Oregon, USA",
+   "type": "region",
+   "lat": 43.0,
+   "lon": -124.4,
+   "coord_confidence": "approximate",
+   "role": "Northernmost point of Drake's Pacific coasting.",
+   "spices": [],
+   "pages": [
+    "PDF 159"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "plymouth",
+   "name": "Plymouth",
+   "historical_names": [],
+   "modern_location": "Devon, England",
+   "type": "port",
+   "lat": 50.37,
+   "lon": -4.14,
+   "coord_confidence": "exact",
+   "role": "Departure/return port of Drake and Lancaster (1591) and the second EIC voyage's return.",
+   "spices": [],
+   "pages": [
+    "PDF 159",
+    "PDF 163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "woolwich",
+   "name": "Woolwich",
+   "historical_names": [],
+   "modern_location": "London, England",
+   "type": "port",
+   "lat": 51.49,
+   "lon": 0.07,
+   "coord_confidence": "exact",
+   "role": "Departure of the first EIC voyage, February 1601.",
+   "spices": [],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gravesend",
+   "name": "Gravesend",
+   "historical_names": [],
+   "modern_location": "Kent, England",
+   "type": "port",
+   "lat": 51.44,
+   "lon": 0.37,
+   "coord_confidence": "exact",
+   "role": "Departure of the second EIC voyage, March 1604.",
+   "spices": [],
+   "pages": [
+    "PDF 161"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "EIC home market; cloves bought for £3,000 sold there for £36,000.",
+   "spices": [
+    "cloves",
+    "pepper",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "PDF 138",
+    "PDF 160",
+    "PDF 165"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "west_indies",
+   "name": "West Indies",
+   "historical_names": [],
+   "modern_location": "Caribbean",
+   "type": "region",
+   "lat": 15.0,
+   "lon": -61.0,
+   "coord_confidence": "region",
+   "role": "Lancaster's storm-driven return route in 1593-94.",
+   "spices": [],
+   "pages": [
+    "PDF 160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "amsterdam",
+   "name": "Amsterdam",
+   "historical_names": [],
+   "modern_location": "Netherlands",
+   "type": "port",
+   "lat": 52.37,
+   "lon": 4.9,
+   "coord_confidence": "exact",
+   "role": "Home of the VOC (founded 1602).",
+   "spices": [
+    "nutmeg",
+    "cloves",
+    "mace",
+    "pepper",
+    "cinnamon"
+   ],
+   "pages": [
+    "PDF 164"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch06_banda_nutmeg_arab_to_europe",
+   "name": "Banda nutmeg to the Middle East and Europe via Arab traders",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "strait_of_malacca",
+    "arabia",
+    "constantinople"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "strait_of_malacca",
+     "mode": "unknown",
+     "note": "route not described"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "arabia",
+     "mode": "unknown",
+     "note": "Arab traders"
+    },
+    {
+     "from": "arabia",
+     "to": "constantinople",
+     "mode": "unknown",
+     "note": "to the Middle East and Europe (destination generalised)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Middleman trade with the source jealously guarded",
+   "period_label": "by 6th c. CE - 15th c.",
+   "period_start": 500,
+   "period_end": 1500,
+   "summary": "Although the Banda Islands were the sole source of nutmeg, it reached the Middle East and Europe long before the Age of Discovery through Arab traders who guarded its origin; it was well known in Europe by the sixth century and remained very expensive (a pound worth seven fat oxen in 1393).",
+   "evidence": "implied",
+   "pages": [
+    "PDF 137"
+   ],
+   "quotes": [
+    {
+     "text": "it appeared in Europe and the Middle East much earlier than that as a result of Arab traders, who jealously guarded its source. Nutmeg was well known in Europe by the sixth century CE.",
+     "page": "PDF 137"
+    }
+   ]
+  },
+  {
+   "key": "ch06_india_rome_cloves",
+   "name": "Moluccan cloves traded from India to Rome",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "india",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "india",
+     "mode": "unknown",
+     "note": "how cloves reached India not described"
+    },
+    {
+     "from": "india",
+     "to": "rome",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Cloves, native to the Moluccas, were certainly traded from India to Rome in the first century CE (Pliny's 'caryophyllon'); the oldest definite archaeological clove is from Sri Lanka, 900-1100 CE.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "they were certainly traded from India to Rome in the first century CE – they were referred to by Pliny as ‘caryophyllon’",
+     "page": "PDF 138"
+    }
+   ]
+  },
+  {
+   "key": "ch06_asia_levant_phoenician_cinnamon",
+   "name": "Cinnamon from South Asia to the Phoenician Levant",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "levant"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "levant",
+     "mode": "unknown",
+     "note": "route not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Phoenicians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "11th-9th c. BCE",
+   "period_start": -1100,
+   "period_end": -800,
+   "summary": "Cinnamaldehyde in Phoenician flasks from Israel (eleventh-ninth centuries BCE) suggests that trade between the Levant and Asia was established about 3,000 years ago, since cinnamon then grew only in South and Southeast Asia.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 139"
+   ],
+   "quotes": [
+    {
+     "text": "As the plant only grew in South and Southeast Asia at that time, this suggests that trading was established between the Levant and Asia around 3,000 years ago.",
+     "page": "PDF 139"
+    }
+   ]
+  },
+  {
+   "key": "ch06_arab_cinnamon_cassia_monopoly",
+   "name": "Cinnamon and cassia via Arabian middlemen to Egypt and Greece",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "arabia",
+    "egypt",
+    "greece"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "arabia",
+     "mode": "unknown",
+     "note": "true eastern source disguised"
+    },
+    {
+     "from": "arabia",
+     "to": "egypt",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "egypt",
+     "to": "greece",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon",
+     "cassia"
+    ],
+    "other": [
+     "myrrh"
+    ]
+   },
+   "carriers": [
+    "Arab merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Monopoly maintained by disinformation about the sources (e.g. Herodotus' cinnamon birds)",
+   "period_label": "5th c. BCE - 1st c. CE",
+   "period_start": -500,
+   "period_end": 100,
+   "summary": "Herodotus believed Arabia was the only producer of cinnamon and cassia, which were then 'carried from Arabia into other countries'; Anderson explains that Arab merchants kept a monopoly by pretending these spices came from Arabia or Africa rather than the Far East. Greeks imported cinnamon and Egyptians used cassia in embalming.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 139",
+    "PDF 140"
+   ],
+   "quotes": [
+    {
+     "text": "For many centuries, Arab merchants maintained a monopoly on oriental spices by feeding disinformation and pretending that cassia and cinnamon came from Africa rather than the Far East",
+     "page": "PDF 140"
+    },
+    {
+     "text": "Hereupon the Arabians return and collect the cinnamon, which is afterwards carried from Arabia into other countries.",
+     "page": "PDF 140"
+    }
+   ]
+  },
+  {
+   "key": "ch06_china_egypt_cassia",
+   "name": "Chinese cassia possibly reaching Egypt for embalming",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_china",
+    "egypt"
+   ],
+   "legs": [
+    {
+     "from": "south_china",
+     "to": "egypt",
+     "mode": "unknown",
+     "note": "route not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cassia"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 4th c. BCE or earlier",
+   "period_start": -500,
+   "period_end": -300,
+   "summary": "Anderson suggests the cassia used in Egyptian embalming may have come from China, where it is recorded in the fourth-century BCE Ch'u Ssu.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 140"
+   ],
+   "quotes": [
+    {
+     "text": "The cassia used in Egyptian embalming may have been derived from China, where there is record of use in the Ch’u Ssu (Elegies of Ch’u), written in the fourth century BCE.",
+     "page": "PDF 140"
+    }
+   ]
+  },
+  {
+   "key": "ch06_luoyang_caravans_europe",
+   "name": "Far East to Europe spice route: Luoyang caravans",
+   "route_kind": "trade",
+   "waypoints": [
+    "luoyang",
+    "central_asia",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "luoyang",
+     "to": "central_asia",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "central_asia",
+     "to": "rome",
+     "mode": "unknown",
+     "note": "to Europe"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "cassia",
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "caravan"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland caravans",
+   "period_label": "2nd c. CE",
+   "period_start": 100,
+   "period_end": 476,
+   "summary": "By the second century CE the spice route from the Far East to Europe was established, with caravans regularly leaving Luoyang carrying ginger, cassia and cinnamon; after the fall of Rome spices became scarcer and dearer.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 140"
+   ],
+   "quotes": [
+    {
+     "text": "By the second century CE, the spice route from the Far East to Europe was already established, with caravans regularly leaving the Chinese city of Luoyang laden with ginger, cassia and cinnamon.",
+     "page": "PDF 140"
+    }
+   ]
+  },
+  {
+   "key": "ch06_radhanite_outbound",
+   "name": "Radhanite merchants from France to India and China (outbound)",
+   "route_kind": "trade",
+   "waypoints": [
+    "france",
+    "farama",
+    "suez",
+    "al_jar",
+    "jeddah",
+    "bab_el_mandeb",
+    "sind",
+    "india",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "france",
+     "to": "farama",
+     "mode": "sea_open",
+     "note": "'Western Sea' (Mediterranean)"
+    },
+    {
+     "from": "farama",
+     "to": "suez",
+     "mode": "land",
+     "note": "camel-back, five days, 25 parasangs"
+    },
+    {
+     "from": "suez",
+     "to": "al_jar",
+     "mode": "sea_coastal",
+     "note": "Red Sea ('East Sea')"
+    },
+    {
+     "from": "al_jar",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "sind",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sind",
+     "to": "india",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "india",
+     "to": "china",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "eunuchs",
+     "female slaves",
+     "boys",
+     "silk",
+     "castor",
+     "marten and other furs",
+     "swords"
+    ]
+   },
+   "carriers": [
+    "Radhanite Jewish merchants"
+   ],
+   "vessels": [
+    "ship",
+    "camel"
+   ],
+   "seasonality": "",
+   "duration": "five days overland from Farama to al-Kolzum",
+   "method": "Long-distance merchant journeys combining sea and camel transport",
+   "period_label": "9th c.",
+   "period_start": 800,
+   "period_end": 900,
+   "summary": "Ibn Khordadbeh describes Radhanite Jewish merchants sailing from France to Farama (Pelusium), going five days by camel to al-Kolzum (Suez), then sailing down the Red Sea via al-Jar and Jeddah to Sind, India and China with slaves, furs, swords and other western goods.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 140",
+    "PDF 141"
+   ],
+   "quotes": [
+    {
+     "text": "They take ship (from France), on the Western Sea, and steer for Farama (Pelusium in Egypt’s nile delta). There they load their goods on camel-back and go by land to al-Kolzum (Suez), in five days journey over a distance of twenty-five parasangs.",
+     "page": "PDF 140"
+    },
+    {
+     "text": "in the East Sea (Red Sea) and sail from al-Kolzum to al-Jar and al-Jeddah, then they go to Sind, India, and China.",
+     "page": "PDF 141"
+    }
+   ]
+  },
+  {
+   "key": "ch06_radhanite_return",
+   "name": "Radhanite return from China to Constantinople with cinnamon",
+   "route_kind": "trade",
+   "waypoints": [
+    "china",
+    "india",
+    "bab_el_mandeb",
+    "suez",
+    "farama",
+    "constantinople"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "india",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "india",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "suez",
+     "mode": "sea_coastal",
+     "note": "back to al-Kolzum"
+    },
+    {
+     "from": "suez",
+     "to": "farama",
+     "mode": "land",
+     "note": "camel"
+    },
+    {
+     "from": "farama",
+     "to": "constantinople",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon",
+     "musk",
+     "aloes",
+     "camphor"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Radhanite Jewish merchants"
+   ],
+   "vessels": [
+    "ship",
+    "camel"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sold to the 'Romans' (Byzantines)",
+   "period_label": "9th c.",
+   "period_start": 800,
+   "period_end": 900,
+   "summary": "On their return the Radhanites carried musk, aloes, camphor, cinnamon and other eastern products to al-Kolzum and Farama, where some sailed for Constantinople to sell to the Byzantines.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 141"
+   ],
+   "quotes": [
+    {
+     "text": "On their return from China they carry back musk, aloes, camphor, cinnamon, and other products of the Eastern countries to al-Kolzum and bring them back to Farama, where they again embark on the Western Sea.",
+     "page": "PDF 141"
+    }
+   ]
+  },
+  {
+   "key": "ch06_radhanite_return_franks",
+   "name": "Radhanite return from Farama to the King of the Franks",
+   "route_kind": "trade",
+   "waypoints": [
+    "farama",
+    "france"
+   ],
+   "legs": [
+    {
+     "from": "farama",
+     "to": "france",
+     "mode": "sea_open",
+     "note": "'Western Sea'"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon",
+     "musk",
+     "aloes",
+     "camphor"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Radhanite Jewish merchants"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "9th c.",
+   "period_start": 800,
+   "period_end": 900,
+   "summary": "Other Radhanites sailed from Farama back to the palace of the King of the Franks with their eastern goods.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 141"
+   ],
+   "quotes": [
+    {
+     "text": "Some make sail for Constantinople to sell their goods to the Romans; others go to the palace of the King of the Franks …",
+     "page": "PDF 141"
+    }
+   ]
+  },
+  {
+   "key": "ch06_india_rome_malabathrum",
+   "name": "Malabathrum leaves from India to Rome",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "rome",
+     "mode": "unknown",
+     "note": "route not described"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "malabathrum"
+    ],
+    "other": [
+     "malabathrum oil"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Malabathrum leaves (from the eastern Himalayas and Western Ghats) were immensely popular in Rome for a fragrant oil; Pliny says the most esteemed came from India and lists its prices.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 142"
+   ],
+   "quotes": [
+    {
+     "text": "Malabathrum was immensely popular with the ancient Romans in order to make a fragrant oil, used in unguent medicines and as a flavouring.",
+     "page": "PDF 142"
+    },
+    {
+     "text": "but that which is the most esteemed of all comes from India",
+     "page": "PDF 142"
+    }
+   ]
+  },
+  {
+   "key": "ch06_portuguese_west_africa_voyages",
+   "name": "Henry the Navigator's voyages down the West African coast",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lagos_portugal",
+    "madeira",
+    "cap_blanc",
+    "senegal_river"
+   ],
+   "legs": [
+    {
+     "from": "lagos_portugal",
+     "to": "madeira",
+     "mode": "sea_open",
+     "note": "settled 1420"
+    },
+    {
+     "from": "madeira",
+     "to": "cap_blanc",
+     "mode": "sea_coastal",
+     "note": "reached 1441"
+    },
+    {
+     "from": "cap_blanc",
+     "to": "senegal_river",
+     "mode": "sea_coastal",
+     "note": "Dinis Dias, 1445"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "caravel"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crown-sponsored exploration (Henry took 20 per cent of profits)",
+   "period_label": "1415-1445",
+   "period_start": 1415,
+   "period_end": 1445,
+   "summary": "After seizing Ceuta (1415) and settling Madeira (1420) and the Azores (1427), Portugal sent caravels from Lagos ever further down the African coast, reaching Cap Blanc in 1441 and the Senegal River in 1445; the prizes were gold and slaves. These voyages began the search for a sea route to the East.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 142",
+    "PDF 143"
+   ],
+   "quotes": [
+    {
+     "text": "The exploration voyages, which all set out from Lagos, pushed further south along the African coast; Cap Blanc was reached in 1441, and then in 1445 the navigator Dinis Dias reached the mouth of the Senegal River.",
+     "page": "PDF 143"
+    }
+   ]
+  },
+  {
+   "key": "ch06_dias_1487",
+   "name": "Bartolomeu Dias rounds the Cape (1487-88)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "walvis_bay",
+    "mossel_bay",
+    "algoa_bay",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "walvis_bay",
+     "mode": "sea_coastal",
+     "note": "reached 8 December 1487"
+    },
+    {
+     "from": "walvis_bay",
+     "to": "mossel_bay",
+     "mode": "sea_open",
+     "note": "storm-driven out of sight of land, then north to Mossel Bay 3 Feb 1488"
+    },
+    {
+     "from": "mossel_bay",
+     "to": "algoa_bay",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "algoa_bay",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": "return; Cape first seen"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "arrived December 1488"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "caravel",
+    "supply ship"
+   ],
+   "seasonality": "",
+   "duration": "July 1487 - December 1488",
+   "method": "Exploration to prove a sea route to the East",
+   "period_label": "1487-1488",
+   "period_start": 1487,
+   "period_end": 1488,
+   "summary": "Dias sailed from Lisbon with two caravels and a supply ship, was driven south past the tip of Africa by storms, landed at Mossel Bay and reached Algoa Bay before a reluctant crew forced him home, sighting the Cape (the 'Cape of Storms') on the way back - proving the potential route to the East.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 143"
+   ],
+   "quotes": [
+    {
+     "text": "Despite not being able to reach India, as Dias had hoped, this was no mean achievement – the southern tip of Africa had been identified and passed, and the potential route to the East proven.",
+     "page": "PDF 143"
+    }
+   ]
+  },
+  {
+   "key": "ch06_da_gama_1497_outbound",
+   "name": "Vasco da Gama's first voyage: Lisbon to Calicut (1497-98)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_verde",
+    "st_helena_bay",
+    "cape_of_good_hope",
+    "mossel_bay",
+    "rio_do_cobre",
+    "rio_dos_bons_sinais",
+    "mozambique_island",
+    "mombasa",
+    "malindi",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_verde",
+     "mode": "sea_open",
+     "note": "resupply at São Thiago"
+    },
+    {
+     "from": "cape_verde",
+     "to": "st_helena_bay",
+     "mode": "sea_open",
+     "note": "mid-South Atlantic, ninety-three days"
+    },
+    {
+     "from": "st_helena_bay",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "mossel_bay",
+     "mode": "sea_coastal",
+     "note": "store ship broken up"
+    },
+    {
+     "from": "mossel_bay",
+     "to": "rio_do_cobre",
+     "mode": "sea_coastal",
+     "note": "Terra da Boa Gente"
+    },
+    {
+     "from": "rio_do_cobre",
+     "to": "rio_dos_bons_sinais",
+     "mode": "sea_coastal",
+     "note": "32 days"
+    },
+    {
+     "from": "rio_dos_bons_sinais",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "Arab ships laden with spices"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": "Gujarati pilot obtained"
+    },
+    {
+     "from": "malindi",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "23 days at sea, before the wind"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "cinnamon",
+     "pepper",
+     "ginger",
+     "nutmeg"
+    ],
+    "other": [
+     "gemstones"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "S. Gabriel",
+    "S. Raphael",
+    "Berrio",
+    "store ship"
+   ],
+   "seasonality": "Indian Ocean crossing sailing before the wind (late April-May)",
+   "duration": "July 1497 - 20 May 1498",
+   "method": "Exploration in search of 'Christians and spices'; minor trade with locals at Calicut",
+   "period_label": "1497-1498",
+   "period_start": 1497,
+   "period_end": 1498,
+   "summary": "Da Gama's four ships left Lisbon in July 1497, swung through the mid-South Atlantic from Cape Verde to St Helena Bay, rounded the Cape and worked up the East African coast via Mozambique, Mombasa and Malindi, where a Gujarati pilot guided them across the Indian Ocean to Calicut in 23 days. There, Arab merchant hostility allowed only minor trade in cloves, cinnamon and gems.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 143",
+    "PDF 144",
+    "PDF 145",
+    "PDF 146"
+   ],
+   "quotes": [
+    {
+     "text": "Eventually, a Gujurati pilot was sent to them, and after nine days at Malindi they set sail to cross the Indian Ocean for Calicut.",
+     "page": "PDF 146"
+    },
+    {
+     "text": "On 18 May, after twenty-three days at sea and sailing before the wind, they sighted land and arrived at Calicut on the 20th.",
+     "page": "PDF 146"
+    }
+   ]
+  },
+  {
+   "key": "ch06_da_gama_1498_return",
+   "name": "Vasco da Gama's return: Calicut to Lisbon (1498-99)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "calicut",
+    "anjediva",
+    "malindi",
+    "mombasa",
+    "mossel_bay",
+    "cape_of_good_hope",
+    "cape_verde",
+    "terceira",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "anjediva",
+     "mode": "sea_coastal",
+     "note": "northwards along the coast; cassia gathered"
+    },
+    {
+     "from": "anjediva",
+     "to": "malindi",
+     "mode": "sea_open",
+     "note": "almost three months, poor winds, scurvy"
+    },
+    {
+     "from": "malindi",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": "passed close; S. Raphael burned soon after"
+    },
+    {
+     "from": "mombasa",
+     "to": "mossel_bay",
+     "mode": "sea_coastal",
+     "note": "Angra de São Bráz, 3 Feb 1499"
+    },
+    {
+     "from": "mossel_bay",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": "passed 20 Feb"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "cape_verde",
+     "mode": "sea_open",
+     "note": "27 days of following winds"
+    },
+    {
+     "from": "cape_verde",
+     "to": "terceira",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "terceira",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cassia",
+     "cloves",
+     "cinnamon",
+     "pepper"
+    ],
+    "other": [
+     "gemstones"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "S. Gabriel",
+    "Berrio",
+    "caravel"
+   ],
+   "seasonality": "Poor winds on the westward Indian Ocean crossing (Oct-Jan)",
+   "duration": "5 Oct 1498 - 2 Jan 1499 for the ocean crossing; Lisbon c. July-August 1499",
+   "method": "Exploration; proof of spices",
+   "period_label": "1498-1499",
+   "period_start": 1498,
+   "period_end": 1499,
+   "summary": "Having 'proven the existence of spices and precious stones', da Gama coasted north to the Anjediva Islands (gathering cassia), then took almost three months to recross the Indian Ocean to Malindi, burned the S. Raphael, rounded the Cape and reached Portugal via Cape Verde and Terceira in 1499.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 146",
+    "PDF 147"
+   ],
+   "quotes": [
+    {
+     "text": "The return crossing of the Indian Ocean took almost three months (5 October to 2 January) because of poor winds, and many of the crew got sick again with scurvy, with thirty men dying.",
+     "page": "PDF 147"
+    }
+   ]
+  },
+  {
+   "key": "ch06_arab_indian_east_africa_trade",
+   "name": "Arab and Indian shipping between India and East Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "malindi",
+    "mombasa",
+    "mozambique_island"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "malindi",
+     "mode": "sea_open",
+     "note": "four Indian vessels at Malindi"
+    },
+    {
+     "from": "malindi",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "four Arab vessels laden with spices"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "pepper",
+     "ginger",
+     "nutmeg"
+    ],
+    "other": [
+     "gold",
+     "silver",
+     "gemstones",
+     "fine linen and cotton clothing"
+    ]
+   },
+   "carriers": [
+    "Arab merchants",
+    "Indian (Gujarati) traders",
+    "Swahili Muslim merchants"
+   ],
+   "vessels": [
+    "dhow"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Established Indian Ocean trade network encountered by da Gama",
+   "period_label": "c. 1498",
+   "period_start": 1490,
+   "period_end": 1500,
+   "summary": "Da Gama found the East African Muslim towns tied into Indian Ocean trade: at Mozambique four Arab vessels carried cloves, pepper, ginger, gold, silver and gems, said to be plentiful in India; at Malindi there were Indian vessels and a Gujarati pilot.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 145",
+    "PDF 146"
+   ],
+   "quotes": [
+    {
+     "text": "They were merchants and had dealings with Arabs, four of whose vessels were in the port, laden with cloves, pepper, ginger, gold, silver and gemstones. The Arabs confirmed that these goods were plentiful in India",
+     "page": "PDF 145"
+    }
+   ]
+  },
+  {
+   "key": "ch06_cabral_1500_outbound",
+   "name": "Cabral's second India armada: Lisbon via Brazil to Calicut (1500)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_verde",
+    "brazil",
+    "cape_of_good_hope",
+    "mozambique_island",
+    "kilwa",
+    "malindi",
+    "anjediva",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_verde",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_verde",
+     "to": "brazil",
+     "mode": "sea_open",
+     "note": "south-westerly course; Brazil sighted 22 April"
+    },
+    {
+     "from": "brazil",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "four ships lost in storms"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "22 June"
+    },
+    {
+     "from": "mozambique_island",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malindi",
+     "to": "anjediva",
+     "mode": "sea_open",
+     "note": "crossing began 7 August"
+    },
+    {
+     "from": "anjediva",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": "13 September; factory established"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold (Sofala detachment)"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "thirteen ships"
+   ],
+   "seasonality": "South Atlantic circulation exploited from Cape Verde",
+   "duration": "March-September 1500",
+   "method": "Armed trading expedition; commercial treaty and factory at Calicut",
+   "period_label": "1500",
+   "period_start": 1500,
+   "period_end": 1500,
+   "summary": "Cabral's thirteen ships and 1,500 men aimed to establish trade relations and bring back spices; taking a south-westerly course from Cape Verde they discovered Brazil, lost four ships at the Cape, then followed the East African coast to Malindi and crossed to Calicut, where a factory was set up. Two ships were assigned to Sofala for gold.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 147",
+    "PDF 148",
+    "PDF 149"
+   ],
+   "quotes": [
+    {
+     "text": "The main goals were to establish trade relations with India and to bring back spices.",
+     "page": "PDF 148"
+    },
+    {
+     "text": "The main group, now reduced to only six ships, proceeded to Kilwa and then Malindi before beginning the Indian Ocean crossing on 7 August. They reached Anjediva Island on the 22nd and finally Calicut on 13 September.",
+     "page": "PDF 148"
+    }
+   ]
+  },
+  {
+   "key": "ch06_cabral_1500_return",
+   "name": "Cabral's return: Calicut, Cochin and Cannanore to Lisbon (1501)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "calicut",
+    "cochin",
+    "cannanore",
+    "malindi",
+    "mozambique_island",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": "after conflict with Calicut; treaty with Cochin"
+    },
+    {
+     "from": "cochin",
+     "to": "cannanore",
+     "mode": "sea_coastal",
+     "note": "ginger loaded"
+    },
+    {
+     "from": "cannanore",
+     "to": "malindi",
+     "mode": "sea_open",
+     "note": "one ship lost on approach"
+    },
+    {
+     "from": "malindi",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mozambique_island",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "June-July 1501"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "December 1500 - July 1501",
+   "method": "Purchase at Cochin; seizure of Arab cargoes at Calicut",
+   "period_label": "1500-1501",
+   "period_start": 1500,
+   "period_end": 1501,
+   "summary": "After Arab merchants blocked his purchases and massacred the Calicut factory, Cabral seized Arab cargoes, bombarded Calicut and loaded spices at Cochin (with invitations from Quilon, Cranganore and Cannanore), took ginger at Cannanore, and returned via Malindi and Mozambique, arriving June-July 1501.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 149"
+   ],
+   "quotes": [
+    {
+     "text": "Aware that Calicut was mobilising a large armada against him, Cabral made a brief visit to Cannanore and loaded some ginger, before heading back across the Indian Ocean.",
+     "page": "PDF 149"
+    }
+   ]
+  },
+  {
+   "key": "ch06_diogo_dias_1500",
+   "name": "Diogo Dias' separated voyage past Madagascar to the Gulf of Aden (1500)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cape_of_good_hope",
+    "madagascar",
+    "mogadishu",
+    "gulf_of_aden",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "cape_of_good_hope",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": "travelled too far east"
+    },
+    {
+     "from": "madagascar",
+     "to": "mogadishu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mogadishu",
+     "to": "gulf_of_aden",
+     "mode": "sea_coastal",
+     "note": "long spell there"
+    },
+    {
+     "from": "gulf_of_aden",
+     "to": "lisbon",
+     "mode": "unknown",
+     "note": "returned to Portugal on his own"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploration (accidental)",
+   "period_label": "1500-1501",
+   "period_start": 1500,
+   "period_end": 1501,
+   "summary": "Separated from Cabral's fleet, Diogo Dias went far east past Madagascar, struck the African coast near Mogadishu, spent a long spell in the Gulf of Aden and returned to Portugal alone.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 148"
+   ],
+   "quotes": [
+    {
+     "text": "Dias had travelled too far east and then continued north past Madagascar, and next saw the African mainland around Mogadishu, far to the north.",
+     "page": "PDF 148"
+    }
+   ]
+  },
+  {
+   "key": "ch06_da_nova_1501",
+   "name": "João da Nova's third armada (1501-02)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "mossel_bay",
+    "mozambique_island",
+    "kilwa",
+    "malindi",
+    "cannanore",
+    "cochin",
+    "st_helena",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "passed the Cape in July"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "mossel_bay",
+     "mode": "sea_coastal",
+     "note": "note warning of Calicut found"
+    },
+    {
+     "from": "mossel_bay",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mozambique_island",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malindi",
+     "to": "cannanore",
+     "mode": "sea_open",
+     "note": "arrived November; credit from the Raja"
+    },
+    {
+     "from": "cannanore",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": "per Correia, after attacking Calicut ships"
+    },
+    {
+     "from": "cochin",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": "St Helena discovered on the way home"
+    },
+    {
+     "from": "st_helena",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "September 1502"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "ginger"
+    ],
+    "other": [
+     "captured goods"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "four or five ships"
+   ],
+   "seasonality": "",
+   "duration": "April 1501 - September 1502",
+   "method": "Purchase on credit; armed escort",
+   "period_label": "1501-1502",
+   "period_start": 1501,
+   "period_end": 1502,
+   "summary": "Da Nova's fleet was sent simply to load spices; it followed the usual East African staging route, bought spices at Cannanore on credit, fought off a Calicut fleet and returned in September 1502 with 900 quintals of pepper, 550 of cinnamon and 35 of ginger, discovering St Helena en route.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 149",
+    "PDF 150"
+   ],
+   "quotes": [
+    {
+     "text": "They carried 900 quintals of black pepper, 550 quintals of cinnamon and 35 of ginger, in addition to other captured goods.",
+     "page": "PDF 150"
+    }
+   ]
+  },
+  {
+   "key": "ch06_da_gama_1502",
+   "name": "Vasco da Gama's second (fourth) armada against Calicut (1502-03)",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "malindi",
+    "calicut",
+    "cannanore",
+    "calicut",
+    "cochin",
+    "cannanore",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malindi",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": "departed 29 July; Miri burned off the coast"
+    },
+    {
+     "from": "calicut",
+     "to": "cannanore",
+     "mode": "sea_coastal",
+     "note": "factory and fixed-price schedule"
+    },
+    {
+     "from": "cannanore",
+     "to": "calicut",
+     "mode": "sea_coastal",
+     "note": "bombardment 1 November"
+    },
+    {
+     "from": "calicut",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": "fixed-price treaty; spices loaded"
+    },
+    {
+     "from": "cochin",
+     "to": "cannanore",
+     "mode": "sea_coastal",
+     "note": "garrison left"
+    },
+    {
+     "from": "cannanore",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "late February 1503"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "twenty ships",
+    "Flor de la Mar"
+   ],
+   "seasonality": "",
+   "duration": "February 1502 - 1503",
+   "method": "Part commercial, largely military; fixed-price treaties and blockade",
+   "period_label": "1502-1503",
+   "period_start": 1502,
+   "period_end": 1503,
+   "summary": "Da Gama's twenty-ship fleet set out to bring Calicut under control: it burned the pilgrim ship Miri returning from Mecca, bombarded Calicut, blockaded it, concluded fixed-price treaties at Cannanore and Cochin (Quilon also offered spices), defeated a combined Calicut and Red Sea fleet and returned to Lisbon.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 150",
+    "PDF 151",
+    "PDF 152"
+   ],
+   "quotes": [
+    {
+     "text": "This was part commercial, but largely military: to bring Calicut under control, after the disaster of Cabral’s second expedition.",
+     "page": "PDF 150"
+    },
+    {
+     "text": "Leaving a blockade in place in Calicut, da Gama headed for Cochin, where a new fixed-price commercial treaty was established, and spices were loaded up.",
+     "page": "PDF 151"
+    }
+   ]
+  },
+  {
+   "key": "ch06_mecca_calicut_shipping",
+   "name": "Calicut-Mecca merchant and pilgrim shipping",
+   "route_kind": "trade",
+   "waypoints": [
+    "mecca",
+    "jeddah",
+    "bab_el_mandeb",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "mecca",
+     "to": "jeddah",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "pilgrims",
+     "merchandise"
+    ]
+   },
+   "carriers": [
+    "Calicut merchants",
+    "Red Sea privateers"
+   ],
+   "vessels": [
+    "large merchant ship (the Miri)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1500",
+   "period_start": 1490,
+   "period_end": 1510,
+   "summary": "Calicut's trade was tied to the Red Sea and Mecca: the Calicut-based Miri was returning from Mecca with pilgrims when da Gama burned it in 1502, Calicut courtiers compared gifts with those of merchants from Mecca, and Red Sea privateers joined the Zamorin's armada.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 146",
+    "PDF 150",
+    "PDF 152"
+   ],
+   "quotes": [
+    {
+     "text": "The Miri, a large merchant ship returning from Mecca with pilgrims aboard, was spotted by one of da Gama’s fleet and chased down.",
+     "page": "PDF 150"
+    }
+   ]
+  },
+  {
+   "key": "ch06_portuguese_india_armadas",
+   "name": "Annual Portuguese India armadas (Carreira da Índia)",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "sofala",
+    "kilwa",
+    "anjediva",
+    "goa",
+    "cannanore",
+    "cochin"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": "fortress"
+    },
+    {
+     "from": "sofala",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": "fortress"
+    },
+    {
+     "from": "kilwa",
+     "to": "anjediva",
+     "mode": "sea_open",
+     "note": "fortress"
+    },
+    {
+     "from": "anjediva",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": "HQ after 1510"
+    },
+    {
+     "from": "goa",
+     "to": "cannanore",
+     "mode": "sea_coastal",
+     "note": "fortress"
+    },
+    {
+     "from": "cannanore",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": "HQ 1505-10"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "ginger",
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": [
+     "precious metals"
+    ]
+   },
+   "carriers": [
+    "Portuguese Crown (Casa da Índia)",
+    "private traders (officials)"
+   ],
+   "vessels": [
+    "armada"
+   ],
+   "seasonality": "Annual",
+   "duration": "",
+   "method": "Crown monopoly administered by the Casa da Índia through forts, factories and customs houses",
+   "period_label": "1500-c. 1620s",
+   "period_start": 1500,
+   "period_end": 1625,
+   "summary": "After the first voyages, annual armadas sailed from Lisbon throughout the sixteenth century into the early seventeenth, supported by fortresses at Sofala, Kilwa, Anjediva, Cannanore and Cochin and later Goa. Pepper imports were 10,000-26,000 quintals a year in 1503-06, rising to 44,000 in 1518, with large private non-pepper imports.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 152",
+    "PDF 153"
+   ],
+   "quotes": [
+    {
+     "text": "A series of coastal fortresses were constructed – initially at Sofala and Kilwa on the East African coast and at Anjediva, Cannanore and Cochin on the Indian coast, later to be followed by many more.",
+     "page": "PDF 152"
+    },
+    {
+     "text": "Annual armadas continued throughout the sixteenth century and into the first decades of the seventeenth century.",
+     "page": "PDF 152"
+    }
+   ]
+  },
+  {
+   "key": "ch06_lourenco_galle_1505",
+   "name": "Dom Lourenço's fleet blown to Ceylon (1505)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cochin",
+    "cape_comorin",
+    "galle"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "departure point not stated; fleet was headed for the Red Sea"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "galle",
+     "mode": "sea_open",
+     "note": "adverse winds"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "nine ships"
+   ],
+   "seasonality": "Adverse winds",
+   "duration": "",
+   "method": "Treaty: 400 bahars of cinnamon a year in return for coastal defence",
+   "period_label": "1505",
+   "period_start": 1505,
+   "period_end": 1505,
+   "summary": "Dom Lourenço's nine ships, bound for the Red Sea, were driven by adverse winds to Galle; a treaty with the king of Kotte allowed the Portuguese 400 bahars of cinnamon a year in return for defending the coasts.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 153"
+   ],
+   "quotes": [
+    {
+     "text": "The viceroy’s son, Dom Lourenço, arrived in the vicinity of Galle with a fleet of nine ships – by chance, because they were actually headed for the Red Sea but had encountered adverse winds.",
+     "page": "PDF 153"
+    }
+   ]
+  },
+  {
+   "key": "ch06_ceylon_cinnamon_lisbon",
+   "name": "Ceylon cinnamon via Cochin or Goa to Lisbon",
+   "route_kind": "trade",
+   "waypoints": [
+    "colombo",
+    "cape_comorin",
+    "cochin",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "colombo",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": "or Goa"
+    },
+    {
+     "from": "cochin",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese Crown",
+    "Captain of Colombo"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal monopoly (from 1520), tribute of 900 bahars a year (1533), contract system (1595), strict monopoly (1614)",
+   "period_label": "1505-1658",
+   "period_start": 1505,
+   "period_end": 1658,
+   "summary": "From 1505 the Portuguese shipped large quantities of Ceylon cinnamon (720 quintals in 1513; 4,508 in 1600) via Cochin or Goa to Lisbon under a royal monopoly with tribute payments; a bahar costing 3 cruzados in 1521 sold for 15 at Cochin and 195 in Lisbon in 1525. The Dutch and Kandy drove the Portuguese out by 1658.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 153",
+    "PDF 154",
+    "PDF 155"
+   ],
+   "quotes": [
+    {
+     "text": "The cinnamon was transported to Cochin or Goa and thence to Lisbon.",
+     "page": "PDF 154"
+    },
+    {
+     "text": "In 1521, a bahar of cinnamon cost 3 cruzados, but would be sold at Cochin for 15; in 1525, a bahar could be sold for 195 cruzados in Lisbon!",
+     "page": "PDF 154"
+    }
+   ]
+  },
+  {
+   "key": "ch06_malabar_cinnamon_portuguese",
+   "name": "Malabar cinnamon bought by the Portuguese",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase above market price (unsustainable)",
+   "period_label": "early 1500s",
+   "period_start": 1500,
+   "period_end": 1510,
+   "summary": "In the first years of the sixteenth century the Portuguese acquired several hundred quintals of cinnamon a year from the Malabar coast, but only by paying well above market price; Linschoten judged Malabar cinnamon inferior to Ceylon's.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 141",
+    "PDF 153",
+    "PDF 154"
+   ],
+   "quotes": [
+    {
+     "text": "in the first few years of the sixteenth century the Portuguese had been able to acquire several hundred quintals of cinnamon per year from the Malabar coast – but",
+     "page": "PDF 153"
+    }
+   ]
+  },
+  {
+   "key": "ch06_calicut_ceylon_attack_1538",
+   "name": "Calicut fleet against Portuguese Ceylon (1538)",
+   "route_kind": "military",
+   "waypoints": [
+    "calicut",
+    "cape_comorin",
+    "sri_lanka"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Zamorin of Calicut",
+    "Portuguese"
+   ],
+   "vessels": [
+    "fleet"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Naval conflict over the cinnamon coast",
+   "period_label": "1538",
+   "period_start": 1538,
+   "period_end": 1538,
+   "summary": "Attacks on Ceylon from Calicut brought appeals for help, and the Portuguese decisively defeated the Zamorin's fleet off Ceylon in 1538.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 154"
+   ],
+   "quotes": [
+    {
+     "text": "Later attacks on Ceylon from Calicut brought urgent requests for help, and the Portuguese won a decisive victory over the Zamorin’s fleet off Ceylon in 1538.",
+     "page": "PDF 154"
+    }
+   ]
+  },
+  {
+   "key": "ch06_moorish_spice_route_malacca_venice",
+   "name": "Moorish spice route: Malacca to the Red Sea, Cairo, Mecca and Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "bab_el_mandeb",
+    "mecca",
+    "cairo",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "'the Straits'"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "mecca",
+     "mode": "sea_coastal",
+     "note": "Red Sea to the Hejaz"
+    },
+    {
+     "from": "mecca",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile"
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace",
+     "pepper"
+    ],
+    "other": [
+     "drugs"
+    ]
+   },
+   "carriers": [
+    "'Moors' (Muslim merchants)",
+    "Venetian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "Annual ('every year')",
+   "duration": "",
+   "method": "Long-established Muslim-Venetian relay",
+   "period_label": "15th - mid-16th c.",
+   "period_start": 1400,
+   "period_end": 1570,
+   "summary": "Albuquerque justified attacking Malacca (1511) as the headquarters of the spices carried every year by Muslim merchants to the Red Sea, sustaining Cairo, Mecca and Venice. The Portuguese monopoly was imperfect: the Red Sea could not be controlled and Venice imported as much pepper from Alexandria in the 1560s as in the 1490s.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 155",
+    "PDF 158"
+   ],
+   "quotes": [
+    {
+     "text": "if we take this trade of Malaca away out of their hands, Cairo and Meca are entirely ruined, and to Venice will no spiceries be conveyed except that which her merchants go and buy in Portugal.",
+     "page": "PDF 155"
+    },
+    {
+     "text": "Venice was importing as much pepper from Alexandria in the 1560s as it was in the 1490s.",
+     "page": "PDF 158"
+    }
+   ]
+  },
+  {
+   "key": "ch06_sequeira_malacca_1509",
+   "name": "Diogo Lopes de Sequeira's exploratory mission to Malacca (1509)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "route not detailed"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploration",
+   "period_label": "1509",
+   "period_start": 1509,
+   "period_end": 1509,
+   "summary": "King Manuel sent Sequeira to investigate the rumoured entrepot of Malacca; he confirmed its wealth but contacts turned hostile and some of his men were captured.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 155"
+   ],
+   "quotes": [
+    {
+     "text": "King Manuel sent an exploratory mission in 1509 led by Admiral Diogo Lopes de Sequeira, which confirmed the wealth of Malacca",
+     "page": "PDF 155"
+    }
+   ]
+  },
+  {
+   "key": "ch06_albuquerque_malacca_1511",
+   "name": "Albuquerque's conquest of Malacca (1511)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "departure point assumed (Goa taken 1510)"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace",
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "eighteen ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Conquest to seize the entrepot and deny the spice trade to Muslim merchants",
+   "period_label": "1511",
+   "period_start": 1511,
+   "period_end": 1511,
+   "summary": "Albuquerque, governor of Portuguese India, took Malacca by force with eighteen ships in 1511, aiming both to cast out the 'Moors' and to seize the headquarters of the spice trade.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 155"
+   ],
+   "quotes": [
+    {
+     "text": "In 1511, Afonso de Albuquerque, the governor of Portuguese India, led a large fleet of eighteen ships and took the city by force.",
+     "page": "PDF 155"
+    }
+   ]
+  },
+  {
+   "key": "ch06_abreu_banda_1511",
+   "name": "António de Abreu's expedition from Malacca to Banda (1511-12)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "melaka",
+    "java",
+    "seram",
+    "banda_islands",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "java",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "java",
+     "to": "seram",
+     "mode": "sea_coastal",
+     "note": "waited for favourable winds"
+    },
+    {
+     "from": "seram",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": "spices loaded"
+    },
+    {
+     "from": "banda_islands",
+     "to": "melaka",
+     "mode": "unknown",
+     "note": "return"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "three ships",
+    "junk"
+   ],
+   "seasonality": "Waited at Seram for favourable winds",
+   "duration": "Nov 1511 - 1512",
+   "method": "Exploration and purchase",
+   "period_label": "1511-1512",
+   "period_start": 1511,
+   "period_end": 1512,
+   "summary": "After the fall of Malacca, Albuquerque sent three ships under Abreu to the Spice Islands; calling at Java and waiting at Seram for favourable winds, Abreu reached Banda, loaded spices and returned without pressing north to the Moluccas.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 155",
+    "PDF 156"
+   ],
+   "quotes": [
+    {
+     "text": "they were forced to wait for favourable winds at Seram before making it to the Banda Islands; after loading up with spices he decided to head back",
+     "page": "PDF 155"
+    }
+   ]
+  },
+  {
+   "key": "ch06_serrao_ternate",
+   "name": "Francisco Serrão's shipwreck route to Ternate (1512)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "banda_islands",
+    "ambon",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": "shipwrecked near Ambon on the way back to Malacca"
+    },
+    {
+     "from": "ambon",
+     "to": "ternate",
+     "mode": "unknown",
+     "note": "settled c. May 1512"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1512",
+   "period_start": 1512,
+   "period_end": 1512,
+   "summary": "Serrão, shipwrecked twice, ended up near Ambon and then settled on Ternate around May 1512 as adviser to the Raja; his letters prompted annual Portuguese voyages from Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 156"
+   ],
+   "quotes": [
+    {
+     "text": "Serrão eventually came to settle in Ternate around May 1512 and became close friend and advisor to the Raja",
+     "page": "PDF 156"
+    }
+   ]
+  },
+  {
+   "key": "ch06_malacca_moluccas_annual",
+   "name": "Annual Portuguese ships from Malacca to the Spice Islands",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "ambon",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": "route not detailed"
+    },
+    {
+     "from": "ambon",
+     "to": "ternate",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "Annual from 1513",
+   "duration": "",
+   "method": "Trade facilitated by Serrão; forts at Ternate (1522) and Tidore (1578)",
+   "period_label": "1513-1605",
+   "period_start": 1513,
+   "period_end": 1605,
+   "summary": "From 1513 the Portuguese sent ships from Malacca to the Spice Islands every year; a fort was built on Ternate in 1522 (expelled 1575) and another on Tidore (1578-1605). An armada from Malacca relieved the besieged Ternate fort in 1536.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 156",
+    "PDF 157",
+    "PDF 158"
+   ],
+   "quotes": [
+    {
+     "text": "As a result, the Portuguese sent ships from Malacca to the Spice Islands every year from 1513, with Serrão helping to facilitate the trade.",
+     "page": "PDF 156"
+    }
+   ]
+  },
+  {
+   "key": "ch06_portuguese_banda_annual",
+   "name": "Portuguese annual visits to Banda for nutmeg and mace",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "banda_islands"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "banda_islands",
+     "mode": "sea_coastal",
+     "note": "origin not stated (Malacca assumed)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese traders"
+   ],
+   "vessels": [],
+   "seasonality": "Annual",
+   "duration": "",
+   "method": "Trade without permanent settlement",
+   "period_label": "1512-c. 1600",
+   "period_start": 1512,
+   "period_end": 1600,
+   "summary": "Without permanent settlements in Banda, the Portuguese sent traders on annual visits to load nutmeg and mace; the annual crop was 6,000-7,000 bahars of nutmeg and 500-600 bahars of mace.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 158"
+   ],
+   "quotes": [
+    {
+     "text": "Instead, the Portuguese sent traders on annual visits to the islands to load up with nutmeg and mace. The annual crop was substantial: 6,000 or 7,000 bahars of nutmeg and 500 or 600 bahars of mace.",
+     "page": "PDF 158"
+    }
+   ]
+  },
+  {
+   "key": "ch06_ambon_hub_banda",
+   "name": "Banda nutmeg and mace to the Portuguese hub at Ambon",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "ambon"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Collection at a central entrepot",
+   "period_label": "1575-1605",
+   "period_start": 1575,
+   "period_end": 1605,
+   "summary": "After expulsion from Ternate, Ambon became the Portuguese centre of Moluccan trade, centrally placed for nutmeg and mace from Banda and cloves from the northern Moluccas, until the Dutch took it in 1605.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 158"
+   ],
+   "quotes": [
+    {
+     "text": "the long-established Portuguese presence on Ambon became the centre for Moluccan trading activities following the expulsion from Ternate.",
+     "page": "PDF 158"
+    }
+   ]
+  },
+  {
+   "key": "ch06_ambon_hub_north_moluccas",
+   "name": "Northern Moluccan cloves to the Portuguese hub at Ambon",
+   "route_kind": "trade",
+   "waypoints": [
+    "tidore",
+    "ambon"
+   ],
+   "legs": [
+    {
+     "from": "tidore",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Collection at a central entrepot",
+   "period_label": "1575-1605",
+   "period_start": 1575,
+   "period_end": 1605,
+   "summary": "Cloves from the northern Moluccas (the Portuguese allied with Tidore after 1576) were gathered at Ambon, which continued to supply cloves to the empire until 1605.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 158"
+   ],
+   "quotes": [
+    {
+     "text": "It had the benefit of a central position relative to the Banda Islands, which supplied nutmeg and mace, and the northern Moluccas, which supplied cloves.",
+     "page": "PDF 158"
+    }
+   ]
+  },
+  {
+   "key": "ch06_magellan_1519",
+   "name": "Magellan-Elcano circumnavigation to the Moluccas (1519-22)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "strait_of_magellan",
+    "philippines",
+    "tidore",
+    "cape_of_good_hope",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "strait_of_magellan",
+     "mode": "sea_open",
+     "note": "western route (strait implied by geography)"
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "philippines",
+     "mode": "sea_open",
+     "note": "Pacific crossing; Magellan killed on Mactan"
+    },
+    {
+     "from": "philippines",
+     "to": "tidore",
+     "mode": "sea_open",
+     "note": "late 1521; cloves traded"
+    },
+    {
+     "from": "tidore",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Victoria only (route implied)"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "seville",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace",
+     "cinnamon"
+    ],
+    "other": [
+     "sandalwood"
+    ]
+   },
+   "carriers": [
+    "Spanish crown (Charles I)"
+   ],
+   "vessels": [
+    "five ships",
+    "Victoria"
+   ],
+   "seasonality": "",
+   "duration": "1519-1522",
+   "method": "Exploration to reach the Spice Islands by a western route",
+   "period_label": "1519-1522",
+   "period_start": 1519,
+   "period_end": 1522,
+   "summary": "Magellan, serving Spain, sought the Spice Islands by a western route; after huge losses and his death on Mactan, the remnant reached the Moluccas, traded large volumes of cloves at Tidore, and only the Victoria returned with 26 tons of cloves plus nutmeg, mace, cinnamon and sandalwood (18 of 230 men surviving).",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 156"
+   ],
+   "quotes": [
+    {
+     "text": "Despite the huge losses in men (only eighteen survived – which included Pigafetta – from the crews of 230) and materials, they brought back 26 tons of cloves, scores of sacks of nutmegs, mace and cinnamon, and loads of sandalwood",
+     "page": "PDF 156"
+    }
+   ]
+  },
+  {
+   "key": "ch06_mocquet_goa_1608",
+   "name": "Jean Mocquet aboard a Portuguese fleet to Goa (1608-09)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "flagship of a Portuguese fleet"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1608-1609",
+   "period_start": 1608,
+   "period_end": 1609,
+   "summary": "The French explorer Jean Mocquet sailed to Goa on the flagship of a Portuguese fleet in 1608-09 and described appalling shipboard conditions and scurvy.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 156",
+    "PDF 157"
+   ],
+   "quotes": [
+    {
+     "text": "The French explorer Jean Mocquet related his journey",
+     "page": "PDF 156"
+    }
+   ]
+  },
+  {
+   "key": "ch06_drake_1577",
+   "name": "Drake's circumnavigation via the Moluccas (1577-80)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "plymouth",
+    "cape_verde",
+    "patagonia",
+    "strait_of_magellan",
+    "pacific_south_america",
+    "oregon_coast",
+    "ternate",
+    "barateve",
+    "cape_of_good_hope",
+    "plymouth"
+   ],
+   "legs": [
+    {
+     "from": "plymouth",
+     "to": "cape_verde",
+     "mode": "sea_open",
+     "note": "Portuguese merchant ship captured"
+    },
+    {
+     "from": "cape_verde",
+     "to": "patagonia",
+     "mode": "sea_open",
+     "note": "winter layover"
+    },
+    {
+     "from": "patagonia",
+     "to": "strait_of_magellan",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "pacific_south_america",
+     "mode": "sea_coastal",
+     "note": "raiding Spanish settlements"
+    },
+    {
+     "from": "pacific_south_america",
+     "to": "oregon_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "oregon_coast",
+     "to": "ternate",
+     "mode": "sea_open",
+     "note": "long westward Pacific crossing"
+    },
+    {
+     "from": "ternate",
+     "to": "barateve",
+     "mode": "sea_open",
+     "note": "3 tons of cloves jettisoned after grounding"
+    },
+    {
+     "from": "barateve",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "return route implied"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "plymouth",
+     "mode": "sea_open",
+     "note": "26 September 1580"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "ginger",
+     "long pepper"
+    ],
+    "other": [
+     "captured Spanish treasure"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [
+    "Pelican / Golden Hind"
+   ],
+   "seasonality": "",
+   "duration": "November 1577 - September 1580",
+   "method": "Privateering and trade with the Sultan of Ternate",
+   "period_label": "1577-1580",
+   "period_start": 1577,
+   "period_end": 1580,
+   "summary": "Drake's Golden Hind passed the Strait of Magellan, raided the Pacific coast as far as Oregon, crossed the Pacific to the Moluccas where he befriended the Sultan of Ternate and loaded cloves, visited 'Barateve' (nutmegs, ginger, long pepper) and returned to Plymouth in 1580 with spices and treasure - the first English appearance in the region.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 158",
+    "PDF 159"
+   ],
+   "quotes": [
+    {
+     "text": "They met with and befriended the Sultan of Ternate. Cloves were certainly loaded up, but part of the cargo (including 3 tons of cloves) had to be jettisoned days later in order to refloat the ship after running aground.",
+     "page": "PDF 159"
+    }
+   ]
+  },
+  {
+   "key": "ch06_lancaster_1591",
+   "name": "James Lancaster's first English voyage to the East Indies (1591-94)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "plymouth",
+    "cape_town",
+    "comoros",
+    "zanzibar",
+    "penang",
+    "nicobar_islands",
+    "sri_lanka",
+    "st_helena",
+    "west_indies",
+    "plymouth"
+   ],
+   "legs": [
+    {
+     "from": "plymouth",
+     "to": "cape_town",
+     "mode": "sea_open",
+     "note": "harbour on the western Cape; Merchant Royal sent home"
+    },
+    {
+     "from": "cape_town",
+     "to": "comoros",
+     "mode": "sea_coastal",
+     "note": "Penelope lost after the Cape"
+    },
+    {
+     "from": "comoros",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "zanzibar",
+     "to": "penang",
+     "mode": "sea_open",
+     "note": "slow crossing"
+    },
+    {
+     "from": "penang",
+     "to": "nicobar_islands",
+     "mode": "sea_open",
+     "note": "Portuguese ships captured"
+    },
+    {
+     "from": "nicobar_islands",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "November"
+    },
+    {
+     "from": "sri_lanka",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "west_indies",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "west_indies",
+     "to": "plymouth",
+     "mode": "sea_open",
+     "note": "1594, 25 survivors"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": [
+     "captured Portuguese cargoes"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [
+    "Edward Bonaventure",
+    "Merchant Royal",
+    "Penelope"
+   ],
+   "seasonality": "",
+   "duration": "April 1591 - 1594",
+   "method": "Privateering and trade-seeking",
+   "period_label": "1591-1594",
+   "period_start": 1591,
+   "period_end": 1594,
+   "summary": "Lancaster's three ships left Plymouth in 1591 to seek trade in the East Indies; after losses at the Cape and the Comoros he reached Zanzibar, crossed to Penang, captured Portuguese merchantmen, reached Ceylon ('great store of excellent cinamonn') and limped home via St Helena and the West Indies - a disaster.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 159",
+    "PDF 160"
+   ],
+   "quotes": [
+    {
+     "text": "Partly inspired by Drake’s achievements, but also by those of the Portuguese, a fleet of three ships set sail from Plymouth in April 1591 to seek trade and riches in the East Indies.",
+     "page": "PDF 159"
+    }
+   ]
+  },
+  {
+   "key": "ch06_madre_de_dios_1592",
+   "name": "Capture of the Portuguese carrack Madre de Dios off Flores (1592)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "cape_of_good_hope",
+    "flores_azores",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "homeward carrack route implied"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "flores_azores",
+     "mode": "sea_open",
+     "note": "captured near Flores"
+    },
+    {
+     "from": "flores_azores",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "brought to England (port not named)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves",
+     "cinnamon",
+     "nutmeg",
+     "mace",
+     "ginger"
+    ],
+    "other": [
+     "jewels",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "English privateers (Raleigh's fleet)",
+    "Portuguese"
+   ],
+   "vessels": [
+    "Madre de Dios (1,600-ton carrack)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seizure at sea",
+   "period_label": "1592",
+   "period_start": 1592,
+   "period_end": 1592,
+   "summary": "Raleigh's six ships, waiting in the Azores for returning New World ships, captured the 1,600-ton Portuguese carrack Madre de Dios near Flores with a fabulous cargo of jewels, gold and spices - showing how lucrative attacks on the Iberian spice fleets were.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 160"
+   ],
+   "quotes": [
+    {
+     "text": "He captured the 1,600-ton Madre de Dios, which carried a fabulous cargo of jewels, gold and spices – pepper, cloves, cinnamon, nutmeg, mace and ginger – and other valuables.",
+     "page": "PDF 160"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_first_voyage_1601",
+   "name": "First East India Company voyage under Lancaster (1601-03)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "woolwich",
+    "cape_of_good_hope",
+    "madagascar",
+    "nicobar_islands",
+    "aceh",
+    "strait_of_malacca",
+    "aceh",
+    "priaman",
+    "banten",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "woolwich",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "madagascar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "madagascar",
+     "to": "nicobar_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "nicobar_islands",
+     "to": "aceh",
+     "mode": "sea_open",
+     "note": "June 1602; agreement with the Sultan"
+    },
+    {
+     "from": "aceh",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "Portuguese ship captured"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "aceh",
+     "mode": "sea_coastal",
+     "note": "Ascension sent home"
+    },
+    {
+     "from": "aceh",
+     "to": "priaman",
+     "mode": "sea_coastal",
+     "note": "Susan loaded pepper and cloves"
+    },
+    {
+     "from": "priaman",
+     "to": "banten",
+     "mode": "sea_coastal",
+     "note": "16 December; factory left"
+    },
+    {
+     "from": "banten",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "11 September 1603"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Red Dragon",
+    "Hector",
+    "Ascension",
+    "Susan"
+   ],
+   "seasonality": "",
+   "duration": "February 1601 - September 1603",
+   "method": "Trade under agreements with the Sultans of Aceh and Banten; capture of a Portuguese ship; factory left at Banten",
+   "period_label": "1601-1603",
+   "period_start": 1601,
+   "period_end": 1603,
+   "summary": "The Company's first fleet sailed via the Cape, Madagascar and the Nicobars to Aceh, loading pepper, cinnamon and cloves, raided in the Malacca Straits, loaded cheaper pepper at Priaman and then traded at Banten, where factors were left and a small vessel sent to the Moluccas. It brought home 1.03 million lb of pepper.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 160",
+    "PDF 161"
+   ],
+   "quotes": [
+    {
+     "text": "They routed via the Cape, Madagascar and the Nicobar Islands to Aceh in North Sumatra, which they reached in June 1602.",
+     "page": "PDF 160"
+    },
+    {
+     "text": "The voyage brought back a total of 1.03 million lb of pepper.",
+     "page": "PDF 161"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_second_voyage_dragon",
+   "name": "Second EIC voyage under Henry Middleton: the Red Dragon to the Moluccas (1604-06)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "gravesend",
+    "cape_town",
+    "sumatra",
+    "banten",
+    "ambon",
+    "tidore",
+    "ternate",
+    "makian",
+    "banten",
+    "cape_of_good_hope",
+    "plymouth"
+   ],
+   "legs": [
+    {
+     "from": "gravesend",
+     "to": "cape_town",
+     "mode": "sea_open",
+     "note": "forced stop, scurvy"
+    },
+    {
+     "from": "cape_town",
+     "to": "sumatra",
+     "mode": "sea_open",
+     "note": "December"
+    },
+    {
+     "from": "sumatra",
+     "to": "banten",
+     "mode": "sea_coastal",
+     "note": "22 December; Dutch fleet present"
+    },
+    {
+     "from": "banten",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": "Dutch seized the Portuguese fort"
+    },
+    {
+     "from": "ambon",
+     "to": "tidore",
+     "mode": "sea_coastal",
+     "note": "22 March 1605"
+    },
+    {
+     "from": "tidore",
+     "to": "ternate",
+     "mode": "sea_coastal",
+     "note": "trade for cloves permitted"
+    },
+    {
+     "from": "ternate",
+     "to": "makian",
+     "mode": "sea_coastal",
+     "note": "small shipment of cloves"
+    },
+    {
+     "from": "makian",
+     "to": "banten",
+     "mode": "sea_coastal",
+     "note": "24 July"
+    },
+    {
+     "from": "banten",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "plymouth",
+     "mode": "sea_open",
+     "note": "May 1606"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Red Dragon",
+    "Hector",
+    "Susan",
+    "Ascension"
+   ],
+   "seasonality": "",
+   "duration": "March 1604 - May 1606",
+   "method": "Trade frustrated by Dutch aggression",
+   "period_label": "1604-1606",
+   "period_start": 1604,
+   "period_end": 1606,
+   "summary": "Middleton's fleet reached Banten, sent the Hector and Susan home with pepper, and took the Dragon to Ambon (just as the Dutch seized it from the Portuguese), Tidore and Ternate, where Dutch attacks again cut short clove trading; he collected a little cloves at Makian and returned via Banten.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 161",
+    "PDF 162",
+    "PDF 163"
+   ],
+   "quotes": [
+    {
+     "text": "Middleton had no choice but to leave, more or less empty-handed, and he did so on 18 May, collecting a small shipment of cloves from Makian on his return.",
+     "page": "PDF 162"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_second_voyage_ascension",
+   "name": "Second EIC voyage: the Ascension to Banda (1605)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "ambon",
+    "banda_islands",
+    "banten"
+   ],
+   "legs": [
+    {
+     "from": "ambon",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": "arrived 20 February 1605; stayed 22 weeks"
+    },
+    {
+     "from": "banda_islands",
+     "to": "banten",
+     "mode": "sea_open",
+     "note": "21 July - 16 August"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Ascension"
+   ],
+   "seasonality": "",
+   "duration": "about 22 weeks at Banda",
+   "method": "Trade; friendly relations with the Sabandar of Nera",
+   "period_label": "1605",
+   "period_start": 1605,
+   "period_end": 1605,
+   "summary": "Splitting from the Dragon at Ambon, the Ascension under Captain Coulthurst loaded nutmeg and mace at Banda over almost 22 weeks before rejoining at Banten for the voyage home.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 162"
+   ],
+   "quotes": [
+    {
+     "text": "The Ascension, under Captain Coulthurst, had better luck, arriving at Banda on 20 February 1605. They stayed almost twenty-two weeks, loading up with nutmeg and mace during this period",
+     "page": "PDF 162"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_third_voyage_hector",
+   "name": "Third EIC voyage: the Hector to India, Banda and Banten (1607-10)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "london",
+    "cape_of_good_hope",
+    "surat",
+    "banda_islands",
+    "banten",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "surat",
+     "mode": "sea_open",
+     "note": "first English ship to reach India"
+    },
+    {
+     "from": "surat",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": "nutmeg and mace"
+    },
+    {
+     "from": "banda_islands",
+     "to": "banten",
+     "mode": "sea_open",
+     "note": "4,900 bags of pepper"
+    },
+    {
+     "from": "banten",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace",
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Hector",
+    "Dragon",
+    "Consent"
+   ],
+   "seasonality": "",
+   "duration": "1607-1610",
+   "method": "Trade; 234 per cent profit",
+   "period_label": "1607-1610",
+   "period_start": 1607,
+   "period_end": 1610,
+   "summary": "On the third voyage the Hector became the first English ship to reach India, then bought nutmeg and mace at Banda and 4,900 bags of pepper at Banten; the Dragon loaded pepper from Sumatra and Banten. Profits were 234 per cent of capital. (The Indian landfall is not named; Surat is assumed.)",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 163"
+   ],
+   "quotes": [
+    {
+     "text": "The Hector made history by becoming the first English ship to reach India. It subsequently sailed to the Banda Islands, where nutmeg and mace were purchased, and later picked up 4,900 bags of pepper at Banten on its return journey.",
+     "page": "PDF 163"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_consent_cloves_1607",
+   "name": "David Middleton's Consent: Moluccan cloves to London (1607)",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Consent",
+    "junk (seller)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase of a passing junk's entire cargo",
+   "period_label": "1607-1608",
+   "period_start": 1607,
+   "period_end": 1608,
+   "summary": "On the EIC's third expedition David Middleton's small ship Consent bought a passing junk's entire clove cargo for £3,000; it sold in London for £36,000.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "He purchased the whole cargo for £3,000, which was ultimately sold on in London for £36,000.",
+     "page": "PDF 138"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_fifth_voyage_1609",
+   "name": "Fifth EIC voyage: the Expedition to Banda (1609-11)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "london",
+    "cape_of_good_hope",
+    "banda_islands",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "banda_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "banda_islands",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Expedition"
+   ],
+   "seasonality": "",
+   "duration": "1609-1611",
+   "method": "Trade despite Dutch threats",
+   "period_label": "1609-1611",
+   "period_start": 1609,
+   "period_end": 1611,
+   "summary": "The single ship Expedition under David Middleton loaded some 139 tons of nutmeg and 36 tons of mace at Banda despite Dutch threats.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 163"
+   ],
+   "quotes": [
+    {
+     "text": "The fifth voyage (1609–11) used only a single ship, the Expedition, which was ultimately successful in taking nutmeg and mace from the Banda Islands despite demands and threats from the Dutch.",
+     "page": "PDF 163"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_sixth_voyage_1610",
+   "name": "Sixth EIC voyage via Surat (1610-13)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "london",
+    "cape_of_good_hope",
+    "surat",
+    "sumatra",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "surat",
+     "mode": "sea_open",
+     "note": "opposed by the Portuguese"
+    },
+    {
+     "from": "surat",
+     "to": "sumatra",
+     "mode": "sea_open",
+     "note": "Far East leg (planned; details not given)"
+    },
+    {
+     "from": "sumatra",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Peppercorn returned laden with pepper"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "Ceylon cinnamon",
+     "green ginger",
+     "nutmeg",
+     "mace"
+    ],
+    "other": [
+     "indigo",
+     "calicos",
+     "cotton yarn",
+     "red sandalwood",
+     "turbith",
+     "opium",
+     "benjamin",
+     "sal ammoniac",
+     "olibanum",
+     "lignum aloes",
+     "gumlac",
+     "Persian silk",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Trade's Increase",
+    "Peppercorn",
+    "Darling"
+   ],
+   "seasonality": "",
+   "duration": "1610-1613",
+   "method": "Planned multi-stop trade in India and the Far East",
+   "period_label": "1610-1613",
+   "period_start": 1610,
+   "period_end": 1613,
+   "summary": "Sir Henry Middleton's three ships planned to stop in India en route to the Far East, with a wide shopping list (Indian goods, Sumatran pepper and gold, Banda nutmeg and mace). Portuguese opposition limited trade at Surat; two ships were lost and only the Peppercorn returned with pepper, still at a profit.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 163"
+   ],
+   "quotes": [
+    {
+     "text": "They visited Surat but were opposed by the Portuguese and were able to do little trade. Both the Trade’s Increase and Darling were lost on this voyage, and only the Peppercorn returned to England laden with pepper",
+     "page": "PDF 163"
+    }
+   ]
+  },
+  {
+   "key": "ch06_van_neck_1598",
+   "name": "Jacob van Neck's Dutch expedition (1598)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "amsterdam",
+    "cape_of_good_hope",
+    "moluccas",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "amsterdam",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "East Indies (ports not named)"
+    },
+    {
+     "from": "moluccas",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves",
+     "nutmeg",
+     "mace",
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Dutch (pre-VOC company)"
+   ],
+   "vessels": [
+    "eight ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1598-1599",
+   "period_start": 1598,
+   "period_end": 1599,
+   "summary": "The second Dutch expedition (1598) under Jacob van Neck took eight ships and returned with a huge volume of pepper, cloves, nutmeg, mace and cinnamon, showing 'how it could be done'.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 164"
+   ],
+   "quotes": [
+    {
+     "text": "The second expedition of 1598 led by Jacob Van Neck showed how it could be done: they took eight ships and returned with a huge volume of pepper, cloves, nutmeg, mace and cinnamon.",
+     "page": "PDF 164"
+    }
+   ]
+  },
+  {
+   "key": "ch06_voc_monopoly_nutmeg_cloves",
+   "name": "VOC monopoly trade in nutmeg and cloves",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "ambon",
+    "batavia",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": "cultivation concentrated on Banda and Ambon"
+    },
+    {
+     "from": "ambon",
+     "to": "batavia",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "batavia",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "mace",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "VOC"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Military-commercial monopoly; extirpation of trees outside Banda and Ambon (1651), destruction of ~75% of trees by 1681",
+   "period_label": "1605-1799",
+   "period_start": 1605,
+   "period_end": 1799,
+   "summary": "The VOC displaced the Portuguese (Ambon 1605; all by 1621), gaining a monopoly in nutmeg and cloves; cultivation was concentrated on Banda and Ambon and trees elsewhere uprooted from 1651 to raise prices. The monopoly lasted until the late eighteenth century. (Batavia and Amsterdam stand for the VOC's Asian and home bases.)",
+   "evidence": "implied",
+   "pages": [
+    "PDF 164",
+    "PDF 166",
+    "PDF 167"
+   ],
+   "quotes": [
+    {
+     "text": "But between 1605 and 1621 the Dutch forced the Portuguese out, giving the Netherlands a monopoly on the trade in nutmeg and cloves.",
+     "page": "PDF 164"
+    },
+    {
+     "text": "Nutmeg cultivation was concentrated on Banda Island and Ambon, and in 1651 the Dutch uprooted nutmeg and clove trees on the other islands, as with Run, better to control the monopoly.",
+     "page": "PDF 164"
+    }
+   ]
+  },
+  {
+   "key": "ch06_voc_ceylon_cinnamon",
+   "name": "VOC cinnamon from Ceylon",
+   "route_kind": "trade",
+   "waypoints": [
+    "colombo",
+    "cape_of_good_hope",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "colombo",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "VOC"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Monopoly after conquest from the Portuguese (Colombo 1656)",
+   "period_label": "1658-1799",
+   "period_start": 1658,
+   "period_end": 1799,
+   "summary": "Allied with Kandy, the VOC drove the Portuguese from Ceylon (Colombo 1656, departure 1658); by the end of the seventeenth century the Dutch dominated cinnamon from Ceylon as well as Indian pepper, ginger and turmeric.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 154",
+    "PDF 155",
+    "PDF 166"
+   ],
+   "quotes": [
+    {
+     "text": "By the end of the seventeenth century the Dutch had succeeded in dominating the Asian spice trade, not only nutmeg and mace but Indian pepper, ginger and turmeric and cinnamon from Ceylon.",
+     "page": "PDF 166"
+    }
+   ]
+  },
+  {
+   "key": "ch06_eic_makassar_smuggled_cloves",
+   "name": "EIC smuggled spices via Makassar to England",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "makassar",
+    "cape_of_good_hope",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "makassar",
+     "mode": "sea_open",
+     "note": "smuggled past the Dutch"
+    },
+    {
+     "from": "makassar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company",
+    "smugglers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase of smuggled spices at a free entrepot",
+   "period_label": "1613-1667",
+   "period_start": 1613,
+   "period_end": 1667,
+   "summary": "The EIC factory at Makassar (1613) bought smuggled nutmeg, mace and cloves close to the Spice Islands, avoiding Dutch aggression; over 81,000lb of cloves were shipped to England in December 1632. Dutch hostility dried up supply and expelled the English in 1667.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 165"
+   ],
+   "quotes": [
+    {
+     "text": "it was conveniently close to the Spice Islands, and the EIC could acquire smuggled nutmeg, mace and cloves and avoid Dutch aggression. In December 1632, more than 81,000lb of cloves were shipped to England.",
+     "page": "PDF 165"
+    }
+   ]
+  },
+  {
+   "key": "ch06_french_nutmeg_pondicherry_attempt",
+   "name": "French attempt to bring nutmeg plants to Pondicherry (1750s)",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "moluccas",
+    "strait_of_malacca",
+    "pondicherry"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "strait_of_malacca",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "pondicherry",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "French"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Reward offered for transplanting (unsuccessful)",
+   "period_label": "1750s",
+   "period_start": 1750,
+   "period_end": 1759,
+   "summary": "Wanting spice plants for their own territories, the French offered 20,000 pieces of silver in 1750 for twenty-five nutmeg plants delivered to Pondicherry; the attempt in the 1750s failed.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 137"
+   ],
+   "quotes": [
+    {
+     "text": "in 1750 a price of 20,000 pieces of silver was offered to bring twenty-five nutmeg plants to the southern Indian port town of Pondicherry (which was under French control). After an unsuccessful attempt in the 1750s",
+     "page": "PDF 137"
+    }
+   ]
+  },
+  {
+   "key": "ch06_poivre_nutmeg_mauritius_cayenne",
+   "name": "Pierre Poivre's nutmeg transplants to Mauritius and Cayenne",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "moluccas",
+    "mauritius",
+    "cape_of_good_hope",
+    "cayenne"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "mauritius",
+     "mode": "sea_open",
+     "note": "1770 and 1772"
+    },
+    {
+     "from": "mauritius",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "cayenne",
+     "mode": "sea_open",
+     "note": "specimens arrived 1773"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "French (Pierre Poivre)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Smuggling of seedlings to break the Dutch monopoly",
+   "period_label": "1770-1773",
+   "period_start": 1770,
+   "period_end": 1773,
+   "summary": "Pierre Poivre succeeded in bringing many nutmeg plants to Mauritius in 1770 and 1772; specimens were sent on to Isle de Cayenne in French Guiana in 1773, the nutmeg tree's first arrival in the New World. Such smuggling ended the Dutch monopoly in the late eighteenth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 137",
+    "PDF 166"
+   ],
+   "quotes": [
+    {
+     "text": "the naturalist Pierre Poivre succeeded in bringing many nutmeg plants to Mauritius in 1770 and 1772. Specimens were sent on to Isle de Cayenne in French Guiana, arriving in 1773.",
+     "page": "PDF 137"
+    },
+    {
+     "text": "nutmeg, cloves and other spices were smuggled out of the Spice Islands by the French and planted in some of their colonies",
+     "page": "PDF 166"
+    }
+   ]
+  },
+  {
+   "key": "ch06_poivre_cloves_ternate_mauritius",
+   "name": "Clove seedlings from Ternate to Mauritius (reputed)",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "ternate",
+    "mauritius"
+   ],
+   "legs": [
+    {
+     "from": "ternate",
+     "to": "mauritius",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "French (Pierre Poivre)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Reputed theft of seedlings",
+   "period_label": "c. 1770",
+   "period_start": 1770,
+   "period_end": 1772,
+   "summary": "Poivre is reputed to have stolen clove seedlings from the ancient tree Afo on Ternate to accompany the nutmeg sent to Mauritius; cloves are now grown in Madagascar, Zanzibar, Sri Lanka and Brazil as well as Indonesia.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "Our friend M. Poivre, the naturalist who exported nutmeg to Mauritius in 1770, is also reputed to have stolen clove seedlings from Afo to go along with the nutmeg.",
+     "page": "PDF 138"
+    }
+   ]
+  },
+  {
+   "key": "ch06_cinnamon_to_guadeloupe",
+   "name": "Cinnamon transplanted to Guadeloupe and the Caribbean",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "sri_lanka",
+    "guadeloupe"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "guadeloupe",
+     "mode": "unknown",
+     "note": "origin and agents not stated"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transplanting",
+   "period_label": "by 1762",
+   "period_start": 1700,
+   "period_end": 1800,
+   "summary": "Cinnamon reached Guadeloupe by 1762 and other Caribbean islands thereafter; by 1800 it was cultivated in other parts of the world and no longer so rare.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 141"
+   ],
+   "quotes": [
+    {
+     "text": "Cinnamon reached the Island of Guadeloupe by 1762 and other Caribbean islands thereafter.",
+     "page": "PDF 141"
+    }
+   ]
+  },
+  {
+   "key": "ch06_us_spice_trade",
+   "name": "American ships trading produce for spices",
+   "route_kind": "trade",
+   "waypoints": [
+    "us_atlantic_coast",
+    "cape_of_good_hope",
+    "east_indies"
+   ],
+   "legs": [
+    {
+     "from": "us_atlantic_coast",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "route not described"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "east_indies",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "American produce",
+     "tea",
+     "coffee"
+    ]
+   },
+   "carriers": [
+    "United States merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exchange of American produce for spices",
+   "period_label": "late 18th c.",
+   "period_start": 1785,
+   "period_end": 1800,
+   "summary": "Around the end of the eighteenth century the United States joined the spice trade, its ships sailing from Atlantic coast ports to trade American produce for spices, especially pepper, as well as tea and coffee.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 137",
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "ships sailed from Atlantic coast ports, trading American produce for spices (especially pepper), tea and coffee.",
+     "page": "PDF 138"
+    }
+   ]
+  }
+ ]
+}

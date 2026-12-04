@@ -1,0 +1,1078 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 2,
+    "label": "Chapter 2",
+    "title": "On the Origin of Species",
+    "pdf_pages": [
+      42,
+      55
+    ],
+    "printed_pages": "18-31",
+    "summary": "A largely definitional chapter: what counted as a 'spice' (from Latin species, the dutiable 'kinds' of goods), illustrated by the 5th/6th-century Alexandria Manifest of dutiable imports and Pegolotti's c. 1320 list of 289 spices. It notes that spice production shifted over time (ginger carried growing on Chinese ships visiting Malabar; pepper spreading from south India to Sumatra and Java by the 17th century) and lists the far-flung origins of many aromatics: aloes and dragon's blood from Socotra and Somalia, aloes-wood from the Mekong basin, spikenard and costus from the Himalayas, bdellium from Afghanistan/Pakistan, galangal from Vietnam, balsam from Arabia and Palestine. Keay rejects the idea that spices were needed to preserve meat, arguing demand was driven by prestige; he notes Alexandria as the customs point where Arabian frankincense was processed under tight security, and the recurring complaint that the West drained bullion to pay for spices. Few routes are described in detail; most below are implied by the movement of goods mentioned.",
+    "period_label": "Antiquity to the 17th c. (thematic)",
+    "period_start": -100,
+    "period_end": 1700
+  },
+  "places": [
+    {
+      "key": "malabar",
+      "name": "Malabar Coast",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "production_region",
+      "lat": 10.8,
+      "lon": 76.1,
+      "coord_confidence": "region",
+      "role": "Visited by 14th-century Chinese ships carrying ginger growing in troughs; south India supplied almost all black pepper until the 13th century.",
+      "spices": [
+        "pepper",
+        "ginger"
+      ],
+      "pages": [
+        "p.19"
+      ],
+      "quote": {
+        "text": "Thus black pepper, which until the thirteenth century was supplied almost entirely from south India, would have emerged as a major cash crop on the islands of Sumatra and Java by the early seventeenth century when Dutch and English ships came calling.",
+        "page": "p.19"
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "Guangzhou (Canton) - representative Chinese port",
+      "historical_names": [
+        "Canton"
+      ],
+      "modern_location": "Guangdong, China",
+      "type": "port",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "approximate",
+      "role": "Representative point for China, which is not given a named port in this chapter: home of the ships that visited Malabar and the main market for aloes-wood incense.",
+      "spices": [
+        "aloes-wood",
+        "ginger"
+      ],
+      "pages": [
+        "p.19",
+        "p.25"
+      ],
+      "quote": {
+        "text": "In China aloes-wood was used almost exclusively for incense, though some was pulped to produce a strongly scented paper.",
+        "page": "p.25"
+      }
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Strait of Malacca",
+      "historical_names": [],
+      "modern_location": "Between the Malay peninsula and Sumatra",
+      "type": "strait",
+      "lat": 2.8,
+      "lon": 100.8,
+      "coord_confidence": "region",
+      "role": "Chokepoint on the China-India sea route (added for geography).",
+      "spices": [],
+      "pages": [
+        "p.19"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cape_comorin",
+      "name": "Cape Comorin",
+      "historical_names": [],
+      "modern_location": "Kanyakumari, Tamil Nadu, India",
+      "type": "cape",
+      "lat": 8.08,
+      "lon": 77.55,
+      "coord_confidence": "exact",
+      "role": "Chokepoint rounding south India (added for geography).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kra_isthmus",
+      "name": "Kra isthmus (Malay peninsula portage)",
+      "historical_names": [],
+      "modern_location": "Southern Thailand",
+      "type": "region",
+      "lat": 10.2,
+      "lon": 99.0,
+      "coord_confidence": "region",
+      "role": "The 'isthmian portage over the Malay peninsula', a possible place where a 5th-century interruption halted the westward supply of Indonesian and Moluccan spices.",
+      "spices": [],
+      "pages": [
+        "p.22"
+      ],
+      "quote": {
+        "text": "Conceivably some interruption of the spice route in the Far East, perhaps at that isthmian portage over the Malay peninsula, had temporarily halted supply in the fifth century.",
+        "page": "p.22"
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [
+        "Spice Islands"
+      ],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "Source of the 'Moluccan contingent of nutmeg, mace and cloves' conspicuously absent from the Alexandria Manifest.",
+      "spices": [
+        "nutmeg",
+        "mace",
+        "cloves"
+      ],
+      "pages": [
+        "p.21-22"
+      ],
+      "quote": {
+        "text": "This would account for the absence of Indonesia's camphor and sandalwood, along with the Moluccan contingent of nutmeg, mace and cloves.",
+        "page": "p.22"
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Customs port whose tariff (the Alexandria Manifest, 'species pertinentes ad vectigal') listed 54 dutiable 'species'; frankincense was processed for sale here in closely guarded factories; Indian eunuchs, Indian hair and African slaves passed through it.",
+      "spices": [
+        "cinnamon",
+        "cassia",
+        "ginger",
+        "white pepper",
+        "long pepper",
+        "cardamom",
+        "asafoetida",
+        "spikenard",
+        "aloes-wood",
+        "myrrh",
+        "frankincense"
+      ],
+      "pages": [
+        "p.21-23"
+      ],
+      "quote": {
+        "text": "At Alexandria, where the frankincense is prepared for sale, no amount of vigilance is sufficient to guard the factories.",
+        "page": "p.22"
+      }
+    },
+    {
+      "key": "red_sea",
+      "name": "Red Sea",
+      "historical_names": [],
+      "modern_location": "Red Sea",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 38.5,
+      "coord_confidence": "region",
+      "role": "Waypoint for imports reaching Alexandria (implied; not discussed in this chapter).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb Strait",
+      "historical_names": [],
+      "modern_location": "Between Yemen and Djibouti/Eritrea",
+      "type": "strait",
+      "lat": 12.6,
+      "lon": 43.4,
+      "coord_confidence": "exact",
+      "role": "Chokepoint into the Red Sea (added for geography).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "south_arabia",
+      "name": "Arabia (frankincense lands)",
+      "historical_names": [
+        "Arabia"
+      ],
+      "modern_location": "Southern Arabia (Yemen / Dhofar, Oman)",
+      "type": "production_region",
+      "lat": 16.5,
+      "lon": 50.0,
+      "coord_confidence": "region",
+      "role": "Source of frankincense, 'the quintessential species', and of other resins (ladanum) and balsam; frankincense was absent from the surviving Alexandria Manifest though surely dutiable.",
+      "spices": [
+        "frankincense",
+        "myrrh",
+        "ladanum",
+        "balsam"
+      ],
+      "pages": [
+        "p.22-23",
+        "p.25-26"
+      ],
+      "quote": {
+        "text": "But the omission of frankincense, a product of Arabia, cannot be so easily explained.",
+        "page": "p.22"
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Sixteenth-century Portuguese terminus where returning sailors were body-searched for smuggled peppercorns.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.22"
+      ],
+      "quote": {
+        "text": "Sailors arriving back in Lisbon in the sixteenth century would be subjected to similar scrutiny, including the body search; seemingly nothing was more tempting than to stuff a handful of peppercorns down one's hose.",
+        "page": "p.22"
+      }
+    },
+    {
+      "key": "cape_of_good_hope",
+      "name": "Cape of Good Hope",
+      "historical_names": [],
+      "modern_location": "South Africa",
+      "type": "cape",
+      "lat": -34.36,
+      "lon": 18.47,
+      "coord_confidence": "exact",
+      "role": "Chokepoint on the Portuguese and later Dutch/English sea route (added for geography).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sunda_strait",
+      "name": "Sunda Strait",
+      "historical_names": [],
+      "modern_location": "Between Sumatra and Java, Indonesia",
+      "type": "strait",
+      "lat": -5.9,
+      "lon": 105.8,
+      "coord_confidence": "exact",
+      "role": "Chokepoint for Dutch and English ships calling at Sumatra and Java (added for geography).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sumatra_java_pepper",
+      "name": "Sumatra and Java (pepper lands)",
+      "historical_names": [],
+      "modern_location": "Sumatra and Java, Indonesia",
+      "type": "production_region",
+      "lat": -4.0,
+      "lon": 104.5,
+      "coord_confidence": "region",
+      "role": "Pepper, formerly almost entirely south Indian, became a major cash crop here by the early 17th century when Dutch and English ships arrived.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.19"
+      ],
+      "quote": {
+        "text": "would have emerged as a major cash crop on the islands of Sumatra and Java by the early seventeenth century when Dutch and English ships came calling.",
+        "page": "p.19"
+      }
+    },
+    {
+      "key": "socotra",
+      "name": "Socotra",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "island",
+      "lat": 12.5,
+      "lon": 53.9,
+      "coord_confidence": "region",
+      "role": "'A botanical treasure-chest' producing aloes (a purgative) and dragon's blood (a red pigment).",
+      "spices": [
+        "aloes",
+        "dragon's blood"
+      ],
+      "pages": [
+        "p.24"
+      ],
+      "quote": {
+        "text": "From Socotra, a botanical treasure-chest of outlandish shrubbery, also came 'aloes'",
+        "page": "p.24"
+      }
+    },
+    {
+      "key": "somalia",
+      "name": "Somalia",
+      "historical_names": [],
+      "modern_location": "Somalia",
+      "type": "region",
+      "lat": 9.5,
+      "lon": 48.0,
+      "coord_confidence": "region",
+      "role": "Source, with Socotra, of dragon's blood (cinnabar).",
+      "spices": [
+        "dragon's blood"
+      ],
+      "pages": [
+        "p.24"
+      ],
+      "quote": {
+        "text": "'Dragon's Blood', naturally, was a fiery-red pigment; sometimes called cinnabar, it was found in Somalia and on the neighbouring island of Socotra.",
+        "page": "p.24"
+      }
+    },
+    {
+      "key": "mekong_basin",
+      "name": "Mekong basin",
+      "historical_names": [],
+      "modern_location": "Cambodia / Laos / southern Vietnam",
+      "type": "production_region",
+      "lat": 13.0,
+      "lon": 105.5,
+      "coord_confidence": "region",
+      "role": "Native home of the tree yielding aloes-wood (lign-aloes, eagle-wood, gharu-wood), used for incense in China and very expensive in the West.",
+      "spices": [
+        "aloes-wood"
+      ],
+      "pages": [
+        "p.24-25"
+      ],
+      "quote": {
+        "text": "aloes-wood came from a lofty tree native to the Mekong basin whose timber famously sank in water",
+        "page": "p.24"
+      }
+    },
+    {
+      "key": "himalayas",
+      "name": "Himalayas",
+      "historical_names": [],
+      "modern_location": "Himalayas (India / Nepal)",
+      "type": "production_region",
+      "lat": 31.0,
+      "lon": 78.5,
+      "coord_confidence": "region",
+      "role": "Source of spikenard (Nardostachys jatamansi), costus and musk; costus is still dug in Himachal Pradesh and Kashmir, now going exclusively to China.",
+      "spices": [
+        "spikenard",
+        "costus",
+        "musk"
+      ],
+      "pages": [
+        "p.21",
+        "p.26"
+      ],
+      "quote": {
+        "text": "costus is still dug (under licence) in parts of Himachal Pradesh and Kashmir but today goes exclusively to the Chinese market for medicinal use.",
+        "page": "p.26"
+      }
+    },
+    {
+      "key": "kashmir",
+      "name": "Kashmir",
+      "historical_names": [],
+      "modern_location": "Kashmir",
+      "type": "production_region",
+      "lat": 34.0,
+      "lon": 74.8,
+      "coord_confidence": "region",
+      "role": "Later centre of labour-intensive saffron cultivation, which made saffron seem exotic; also a costus-growing area.",
+      "spices": [
+        "saffron",
+        "costus"
+      ],
+      "pages": [
+        "p.20",
+        "p.26"
+      ],
+      "quote": {
+        "text": "Only subsequently, when its labour-intensive cultivation became largely centred in Kashmir, did it seem sufficiently exotic to qualify as one of the most precious of spices.",
+        "page": "p.20"
+      }
+    },
+    {
+      "key": "afghanistan_pakistan",
+      "name": "Afghanistan and Pakistan (bdellium lands)",
+      "historical_names": [],
+      "modern_location": "Afghanistan / Pakistan",
+      "type": "production_region",
+      "lat": 31.0,
+      "lon": 67.0,
+      "coord_confidence": "region",
+      "role": "Source of bdellium (gum guggul), a desert resin.",
+      "spices": [
+        "bdellium"
+      ],
+      "pages": [
+        "p.24"
+      ],
+      "quote": {
+        "text": "the gelatinous-sounding 'bdellium' was Pegolotti's preferred term for gum guggul, another desert resin like frankincense, though in this case from Afghanistan and Pakistan.",
+        "page": "p.24"
+      }
+    },
+    {
+      "key": "vietnam",
+      "name": "Vietnam",
+      "historical_names": [],
+      "modern_location": "Vietnam",
+      "type": "region",
+      "lat": 16.0,
+      "lon": 107.5,
+      "coord_confidence": "region",
+      "role": "Original home of galangal, a ginger-like root.",
+      "spices": [
+        "galangal"
+      ],
+      "pages": [
+        "p.26"
+      ],
+      "quote": {
+        "text": "'galangal', or galingale, was a ginger-like root originally from Vietnam",
+        "page": "p.26"
+      }
+    },
+    {
+      "key": "judaea",
+      "name": "Judaea / Palestine",
+      "historical_names": [
+        "Gilead"
+      ],
+      "modern_location": "Israel / Palestine",
+      "type": "production_region",
+      "lat": 31.8,
+      "lon": 35.4,
+      "coord_confidence": "region",
+      "role": "Where the Arabian balsam shrub ('balsam of Mecca', 'balm of Gilead') was naturalised before the 1st century AD; after Rome conquered Judaea, balsam saplings were paraded in triumph in Rome.",
+      "spices": [
+        "balsam"
+      ],
+      "pages": [
+        "p.25"
+      ],
+      "quote": {
+        "text": "the product of another Arabian shrub but one which had been successfully naturalised in Palestine before the first century AD.",
+        "page": "p.25"
+      }
+    },
+    {
+      "key": "rome",
+      "name": "Rome",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "inland_city",
+      "lat": 41.75,
+      "lon": 12.29,
+      "coord_confidence": "approximate",
+      "role": "Imperial consumer of costly aromatics, which Pliny said drained Rome's hard currency; scene of the balsam triumph.",
+      "spices": [
+        "balsam",
+        "spikenard",
+        "cinnamon",
+        "myrrh"
+      ],
+      "pages": [
+        "p.25",
+        "p.29-30"
+      ],
+      "quote": {
+        "text": "Pliny complained that Rome was beggaring itself by having to export hard currency in order to import worthless exotica.",
+        "page": "p.30"
+      }
+    },
+    {
+      "key": "florence",
+      "name": "Florence",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "inland_city",
+      "lat": 43.77,
+      "lon": 11.26,
+      "coord_confidence": "exact",
+      "role": "Home of the merchant Pegolotti, who c. 1320 compiled a list of 289 spices in The Principles of Commerce.",
+      "spices": [],
+      "pages": [
+        "p.23"
+      ],
+      "quote": {
+        "text": "It was compiled about 1320 by a merchant of Florence called Francesco di Balducci Pegolotti, who included it in his exhaustive book The Principles of Commerce.",
+        "page": "p.23"
+      }
+    },
+    {
+      "key": "bengal",
+      "name": "Bengal",
+      "historical_names": [],
+      "modern_location": "Bengal (Bangladesh / West Bengal)",
+      "type": "region",
+      "lat": 23.5,
+      "lon": 89.0,
+      "coord_confidence": "region",
+      "role": "Its 16th-century sultan chewed camphor so valuable that his chamberlain sold the spittoon leavings.",
+      "spices": [
+        "camphor"
+      ],
+      "pages": [
+        "p.22-23"
+      ],
+      "quote": {
+        "text": "the sultan of Bengal's chamberlain reportedly derived an income of 2,000 cruzados a year from selling the particles of masticated camphor retrieved from the contents of his master's golden spittoon.",
+        "page": "p.22-23"
+      }
+    },
+    {
+      "key": "asia_minor",
+      "name": "Asia Minor",
+      "historical_names": [],
+      "modern_location": "Anatolia, Turkey",
+      "type": "region",
+      "lat": 38.5,
+      "lon": 32.0,
+      "coord_confidence": "region",
+      "role": "Original home of the saffron crocus.",
+      "spices": [
+        "saffron"
+      ],
+      "pages": [
+        "p.20"
+      ],
+      "quote": {
+        "text": "It flourished in European locations extending from Asia Minor, whence it originated, to Saffron Walden in England, where it was naturalised.",
+        "page": "p.20"
+      }
+    },
+    {
+      "key": "saffron_walden",
+      "name": "Saffron Walden",
+      "historical_names": [],
+      "modern_location": "Essex, England",
+      "type": "inland_city",
+      "lat": 52.02,
+      "lon": 0.24,
+      "coord_confidence": "exact",
+      "role": "English town where saffron was naturalised.",
+      "spices": [
+        "saffron"
+      ],
+      "pages": [
+        "p.20"
+      ],
+      "quote": {
+        "text": "It flourished in European locations extending from Asia Minor, whence it originated, to Saffron Walden in England, where it was naturalised.",
+        "page": "p.20"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch02_chinese_ships_to_malabar",
+      "name": "Chinese ships to the Malabar ports (with ginger growing aboard)",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "strait_of_malacca",
+        "cape_comorin",
+        "malabar"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "Chinese home port not named"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "cape_comorin",
+          "mode": "sea_open",
+          "note": "Bay of Bengal"
+        },
+        {
+          "from": "cape_comorin",
+          "to": "malabar",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "ginger"
+        ],
+        "other": [
+          "herbs and vegetables grown on board"
+        ]
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "Chinese ships (junks)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Shipboard cultivation of ginger in wooden troughs as anti-scorbutic greenery, illustrating how spices were transplanted in transit",
+      "period_label": "14th c. (Ibn Battuta)",
+      "period_start": 1300,
+      "period_end": 1400,
+      "summary": "Ibn Battuta saw 14th-century Chinese ships at the Malabar ports carrying herbs, vegetables and ginger planted in wooden troughs. Keay uses this to show how ginger, an 'incorrigible colonist', spread with shipping. The route to Malabar is implied; Chinese ports and intermediate stops are not named.",
+      "evidence": "implied",
+      "pages": [
+        "p.19"
+      ],
+      "quotes": [
+        {
+          "text": "Ibn Batuta, the Arab Marco Polo, noticed that in the fourteenth century Chinese ships visiting India's Malabar ports were festooned with anti-scorbutic greenery including 'herbs, vegetables and ginger planted in wooden troughs'.",
+          "page": "p.19"
+        }
+      ]
+    },
+    {
+      "key": "ch02_fifth_century_far_east_interruption",
+      "name": "Possible 5th-century interruption of Indonesian supply at the Malay portage",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "moluccas",
+        "kra_isthmus",
+        "cape_comorin",
+        "bab_el_mandeb",
+        "red_sea",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "kra_isthmus",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "kra_isthmus",
+          "to": "cape_comorin",
+          "mode": "land",
+          "note": "the isthmian portage where supply may have been halted, then on by sea (route not detailed)"
+        },
+        {
+          "from": "cape_comorin",
+          "to": "bab_el_mandeb",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "red_sea",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "red_sea",
+          "to": "alexandria",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "camphor",
+          "sandalwood",
+          "nutmeg",
+          "mace",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Supply interruption (conjectural), explaining absences from the Alexandria customs tariff",
+      "period_label": "5th c. AD",
+      "period_start": 400,
+      "period_end": 500,
+      "summary": "The Alexandria Manifest omits camphor, sandalwood, nutmeg, mace and cloves. Keay speculates that an interruption in the Far East, perhaps at the isthmian portage over the Malay peninsula, temporarily halted their supply in the 5th century. The line from the Moluccas to Alexandria is schematic.",
+      "evidence": "implied",
+      "pages": [
+        "p.21-22"
+      ],
+      "quotes": [
+        {
+          "text": "Conceivably some interruption of the spice route in the Far East, perhaps at that isthmian portage over the Malay peninsula, had temporarily halted supply in the fifth century.",
+          "page": "p.22"
+        },
+        {
+          "text": "This would account for the absence of Indonesia's camphor and sandalwood, along with the Moluccan contingent of nutmeg, mace and cloves.",
+          "page": "p.22"
+        }
+      ]
+    },
+    {
+      "key": "ch02_india_to_alexandria_dutiable",
+      "name": "Indian dutiable imports to Alexandria (Alexandria Manifest)",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar",
+        "bab_el_mandeb",
+        "red_sea",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "bab_el_mandeb",
+          "mode": "unknown",
+          "note": "route not described in this chapter"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "red_sea",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "red_sea",
+          "to": "alexandria",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "cassia",
+          "ginger",
+          "white pepper",
+          "long pepper",
+          "cardamom",
+          "asafoetida",
+          "spikenard",
+          "aloes-wood",
+          "myrrh"
+        ],
+        "other": [
+          "lions",
+          "leopards",
+          "panthers",
+          "ivory",
+          "tortoiseshell",
+          "gems",
+          "Indian eunuchs",
+          "Indian hair",
+          "African slaves (not listed but passing through)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Customs duty levied at Alexandria on listed 'species'; black pepper perhaps exempt as too commonplace",
+      "period_label": "Late Roman / Byzantine (tariff described as 5th-century, of Justinian's reign)",
+      "period_start": 400,
+      "period_end": 565,
+      "summary": "The Alexandria Manifest listed 54 'kinds' of goods dutiable at Alexandria, about half recognisable as spices, plus luxuries such as big cats, ivory, gems, Indian eunuchs and Indian hair. The goods' arrival at Alexandria from India and Africa is implied rather than routed in this chapter.",
+      "evidence": "implied",
+      "pages": [
+        "p.21-23"
+      ],
+      "quotes": [
+        {
+          "text": "Reference has already been made to the 'Alexandria Manifest', a fifth-century tariff of Justinian's reign listing those goods that were liable to duty at the great port of Alexandria.",
+          "page": "p.21"
+        },
+        {
+          "text": "These include several forms of cinnamon and cassia, ginger, white pepper, long pepper, two sorts of cardamom, and asafoetida.",
+          "page": "p.21"
+        },
+        {
+          "text": "Likewise presumably 'Indian eunuchs' and, the last in the list, 'Indian hair', which then as now was prized by wig-makers.",
+          "page": "p.23"
+        }
+      ]
+    },
+    {
+      "key": "ch02_arabian_frankincense_to_alexandria",
+      "name": "Arabian frankincense to Alexandria for processing",
+      "route_kind": "trade",
+      "waypoints": [
+        "south_arabia",
+        "bab_el_mandeb",
+        "red_sea",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "south_arabia",
+          "to": "bab_el_mandeb",
+          "mode": "unknown",
+          "note": "route not described in this chapter"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "red_sea",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "red_sea",
+          "to": "alexandria",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "frankincense",
+          "myrrh"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Processed for sale in guarded factories at Alexandria; workers sealed, masked and strip-searched (Pliny)",
+      "period_label": "Roman period (Pliny, 1st c. AD)",
+      "period_start": 1,
+      "period_end": 100,
+      "summary": "Pliny describes frankincense, 'a product of Arabia', being prepared for sale at Alexandria under extraordinary security. Keay infers it must have been dutiable even though missing from the surviving Manifest. The route from Arabia is not given here (see Chapter 3).",
+      "evidence": "implied",
+      "pages": [
+        "p.22-23"
+      ],
+      "quotes": [
+        {
+          "text": "At Alexandria, where the frankincense is prepared for sale, no amount of vigilance is sufficient to guard the factories.",
+          "page": "p.22"
+        },
+        {
+          "text": "But the omission of frankincense, a product of Arabia, cannot be so easily explained.",
+          "page": "p.22"
+        }
+      ]
+    },
+    {
+      "key": "ch02_portuguese_pepper_to_lisbon",
+      "name": "Portuguese pepper ships returning to Lisbon",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar",
+        "cape_of_good_hope",
+        "lisbon"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "implied"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "lisbon",
+          "mode": "sea_open",
+          "note": "implied"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Crown-controlled imports; sailors body-searched on arrival to stop pilfering of peppercorns",
+      "period_label": "16th c.",
+      "period_start": 1500,
+      "period_end": 1600,
+      "summary": "Sailors arriving back in Lisbon in the 16th century were body-searched because pocketing peppercorns was so tempting. The ocean route from India is implied, not described, in this chapter.",
+      "evidence": "implied",
+      "pages": [
+        "p.22"
+      ],
+      "quotes": [
+        {
+          "text": "Sailors arriving back in Lisbon in the sixteenth century would be subjected to similar scrutiny, including the body search; seemingly nothing was more tempting than to stuff a handful of peppercorns down one's hose.",
+          "page": "p.22"
+        }
+      ]
+    },
+    {
+      "key": "ch02_sumatra_java_pepper_dutch_english",
+      "name": "Sumatran and Javanese pepper for Dutch and English ships",
+      "route_kind": "trade",
+      "waypoints": [
+        "sumatra_java_pepper",
+        "sunda_strait",
+        "cape_of_good_hope"
+      ],
+      "legs": [
+        {
+          "from": "sumatra_java_pepper",
+          "to": "sunda_strait",
+          "mode": "sea_coastal",
+          "note": "implied"
+        },
+        {
+          "from": "sunda_strait",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "implied"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Dutch",
+        "English"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchase of a newly developed cash crop at source",
+      "period_label": "Early 17th c.",
+      "period_start": 1595,
+      "period_end": 1650,
+      "summary": "Black pepper, almost entirely south Indian until the 13th century, had become a major cash crop in Sumatra and Java by the time Dutch and English ships arrived in the early 17th century, illustrating how sources of supply shifted. The ships' route home is implied; ports are not named.",
+      "evidence": "implied",
+      "pages": [
+        "p.19"
+      ],
+      "quotes": [
+        {
+          "text": "Thus black pepper, which until the thirteenth century was supplied almost entirely from south India, would have emerged as a major cash crop on the islands of Sumatra and Java by the early seventeenth century when Dutch and English ships came calling.",
+          "page": "p.19"
+        }
+      ]
+    },
+    {
+      "key": "ch02_mekong_aloeswood_to_china",
+      "name": "Aloes-wood from the Mekong basin to China",
+      "route_kind": "trade",
+      "waypoints": [
+        "mekong_basin",
+        "guangzhou"
+      ],
+      "legs": [
+        {
+          "from": "mekong_basin",
+          "to": "guangzhou",
+          "mode": "unknown",
+          "note": "route not described"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "aloes-wood"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Graded by quality (Chau Ju-Kua distinguished five); used for incense and scented paper",
+      "period_label": "Medieval (13th c. Chinese source)",
+      "period_start": 1100,
+      "period_end": 1300,
+      "summary": "Aloes-wood came from a tree native to the Mekong basin. In China it was used almost entirely for incense, and the customs official Chau Ju-Kua distinguished five qualities; in the West it was very expensive. The movement to China is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.24-25"
+      ],
+      "quotes": [
+        {
+          "text": "aloes-wood came from a lofty tree native to the Mekong basin whose timber famously sank in water",
+          "page": "p.24"
+        },
+        {
+          "text": "In China aloes-wood was used almost exclusively for incense, though some was pulped to produce a strongly scented paper. Chau Ju-Kua distinguished no less than five different qualities of the wood.",
+          "page": "p.25"
+        }
+      ]
+    },
+    {
+      "key": "ch02_judaea_balsam_triumph",
+      "name": "Balsam saplings from Judaea carried in triumph to Rome",
+      "route_kind": "military",
+      "waypoints": [
+        "judaea",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "judaea",
+          "to": "rome",
+          "mode": "unknown",
+          "note": "route not described"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "balsam"
+        ],
+        "other": [
+          "living balsam saplings"
+        ]
+      },
+      "carriers": [
+        "Romans"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "War booty displayed in a Roman triumph",
+      "period_label": "1st c. AD (after the Roman conquest of Judaea)",
+      "period_start": 70,
+      "period_end": 71,
+      "summary": "Balsam, an Arabian shrub naturalised in Palestine, was so famous that after Rome conquered Judaea its saplings were paraded as captives through Rome, to Pliny's disapproval.",
+      "evidence": "explicit",
+      "pages": [
+        "p.25"
+      ],
+      "quotes": [
+        {
+          "text": "following the Roman conquest of Judaea leafy saplings of balsam were carried in triumph through the streets of Rome. 'Even trees figure among the captives in our triumphal processions,' noted the disapproving Pliny.",
+          "page": "p.25"
+        }
+      ]
+    }
+  ]
+}

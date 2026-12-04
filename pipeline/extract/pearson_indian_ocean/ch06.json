@@ -1,0 +1,1779 @@
+{
+  "book_id": "pearson_indian_ocean",
+  "chapter": {
+    "number": 6,
+    "label": "Chapter 6",
+    "title": "The early modern Indian Ocean world",
+    "pdf_pages": [172, 202],
+    "printed_pages": "159-189",
+    "summary": "Pearson looks from within the ocean at continuing structures of trade, c.1500-1800. Most trade stayed in humble goods carried by local merchants, often in private European ships: Bengal rice, sugar, ginger and opium to Surat, Mocha, Basra and Melaka; rice, rope and wood supplying Hurmuz; caravans fanning inland from Bandar Abbas. Spices appear in Mumbai's 1770s country trade (spices from Java, Malacca and Sumatra; pepper, cassia and cinnamon from India), in Jiddah's 40-50 spice ships a year c.1580, in the Coromandel cloth-for-spices trade killed by the VOC monopoly, and in Bengal ginger to Mocha. Large networks run through it: Gujarati, Chulia, Armenian and Chinese merchants; bullion mostly via the Levant and Manila; and crop diffusion (bananas, Brazilian chillies, tobacco, Yemeni coffee to Java). The chapter also covers the hajj, rites against peril at sea, ship sizes, crews and voyage times from the 1510s Goa-Hurmuz run to the carreira's 500-day round trip.",
+    "period_label": "c.1500-1800",
+    "period_start": 1500,
+    "period_end": 1800
+  },
+  "places": [
+    {"key": "surat", "name": "Surat", "historical_names": ["Suratt"], "modern_location": "Gujarat, India", "type": "emporium", "lat": 21.17, "lon": 72.83, "coord_confidence": "exact", "role": "One of the greatest ports in the world, replacing Cambay. Around 1700 it had a fleet of over 100 vessels and trade worth at least Rs 16 million, only Rs 1.5 million of it European-owned. In 1663 ships left it for every port from China to England. Home of Virji Vorah, the pepper and indigo magnate.", "spices": ["pepper"], "pages": ["p.159-161", "p.164", "p.166", "p.182", "p.185"], "quote": {"text": "Around 1700 the port was home to a fleet of over 100 vessels, mostly medium size ones of 200 or 300 tons, so that the total tonnage available was at least 20,000 dead weight tons.", "page": "p.164"}},
+    {"key": "cambay", "name": "Cambay (Khambhat)", "historical_names": [], "modern_location": "Gujarat, India", "type": "port", "lat": 22.31, "lon": 72.62, "coord_confidence": "exact", "role": "Gujarat's great port in the early 16th century, stretching its 'two arms' to the Red Sea and Melaka. It was replaced by Surat in the 17th century.", "spices": ["spices (general)"], "pages": ["p.164"], "quote": {"text": "Early in the sixteenth century Tomé Pires wrote that Cambay stretched out two arms, one to the Red Sea and one to Melaka.", "page": "p.164"}},
+    {"key": "bombay", "name": "Mumbai (Bombay)", "historical_names": ["Bombay"], "modern_location": "Maharashtra, India", "type": "port", "lat": 18.95, "lon": 72.83, "coord_confidence": "exact", "role": "In the 1770s a hub of private country trade by European and native merchants, independent of the EIC, drawing goods from the Gulf, China, the eastern islands and East Africa.", "spices": ["spices (general)", "pepper", "cassia", "cinnamon"], "pages": ["p.159-160", "p.178"], "quote": {"text": "This valuable commerce was carried on by vessels belonging to the European or native merchants settled in Bombay; totally independent and unconnected with the trade of the East India Company.", "page": "p.160"}},
+    {"key": "gandevi", "name": "Gandevi", "historical_names": [], "modern_location": "Navsari district, Gujarat, India", "type": "port", "lat": 20.81, "lon": 72.99, "coord_confidence": "approximate", "role": "Landing near Surat reached by a thirst-stricken banyan merchant on the Bombay-Surat passage.", "spices": [], "pages": ["p.178"], "quote": {"text": "had not a favourable breeze springing up, brought him to Gandevi, near Surat", "page": "p.178"}},
+    {"key": "chaul", "name": "Chaul", "historical_names": [], "modern_location": "Maharashtra, India", "type": "port", "lat": 18.55, "lon": 72.93, "coord_confidence": "exact", "role": "West-coast port that supplied rice to Hurmuz.", "spices": [], "pages": ["p.162"], "quote": {"text": "It got rice from Chaul and other ports on the Indian west coast", "page": "p.162"}},
+    {"key": "goa", "name": "Goa", "historical_names": [], "modern_location": "Goa, India", "type": "port", "lat": 15.50, "lon": 73.83, "coord_confidence": "exact", "role": "Portuguese capital, carreira terminus and seat of the Inquisition (1560). It received Bahia tobacco and was the departure point of the 1510s Goa-Hurmuz voyage.", "spices": ["spices (general)"], "pages": ["p.168", "p.175", "p.184", "p.185-188"], "quote": {"text": "Within the Portuguese empire the main production area was Bahia, from whence it was exported either direct to Goa, or via Lisbon and so to the Indian Ocean.", "page": "p.168"}},
+    {"key": "malabar", "name": "Malabar coast", "historical_names": [], "modern_location": "Kerala, India", "type": "production_region", "lat": 10.8, "lon": 76.1, "coord_confidence": "region", "role": "Pepper coast whose local trade was disrupted first by the Portuguese and from the 1660s by the Dutch. It supplied rope, iron and coconuts to Hurmuz and received Bengal rice.", "spices": ["pepper"], "pages": ["p.162", "p.164", "p.187"], "quote": {"text": "Much local trade in Malabar, especially that in pepper, was disrupted by the Europeans, first the Portuguese and from the 1660s the Dutch.", "page": "p.164"}},
+    {"key": "calicut", "name": "Calicut", "historical_names": [], "modern_location": "Kozhikode, Kerala, India", "type": "port", "lat": 11.25, "lon": 75.78, "coord_confidence": "exact", "role": "Location of an agent of Virji Vorah. Its ruler had syphilis by 1505, according to Varthema.", "spices": ["pepper"], "pages": ["p.166", "p.169"], "quote": {"text": "Virji Vorah had agents or connections in Calicut, Agra, Burhanpur, all over the interior of Gujarat, and at all the great emporia around the Indian Ocean littoral.", "page": "p.166"}},
+    {"key": "cochin", "name": "Cochin", "historical_names": [], "modern_location": "Kochi, Kerala, India", "type": "port", "lat": 9.96, "lon": 76.24, "coord_confidence": "exact", "role": "Destination of Surat shipping. Its synagogue holds Chinese willow-pattern tiles of c.1760.", "spices": ["pepper"], "pages": ["p.161", "p.169"], "quote": {"text": "The 250 or more blue and white willow-pattern tiles in the Cochin synagogue came from China around 1760.", "page": "p.169"}},
+    {"key": "cape_comorin", "name": "Cape Comorin", "historical_names": [], "modern_location": "Kanyakumari, India", "type": "cape", "lat": 8.08, "lon": 77.55, "coord_confidence": "exact", "role": "Southern tip of India, rounded by west-coast shipping bound east. Added for geography and not named in this chapter.", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "sri_lanka", "name": "Sri Lanka (Ceylon)", "historical_names": ["Ceylon", "Cehlone"], "modern_location": "Sri Lanka", "type": "production_region", "lat": 7.8, "lon": 80.7, "coord_confidence": "region", "role": "Source of elephants shipped to Golconda and Bengal and of Gulf of Mannar pearls. It was Shaykh Yusuf's first place of exile.", "spices": ["cinnamon"], "pages": ["p.161", "p.163", "p.177"], "quote": {"text": "The sultan of Golconda had several large ships to bring elephants from Arakan, Tenasserim and Ceylon.", "page": "p.163"}},
+    {"key": "gulf_of_mannar", "name": "Gulf of Mannar", "historical_names": ["Mannar"], "modern_location": "Between India and Sri Lanka", "type": "production_region", "lat": 8.8, "lon": 79.0, "coord_confidence": "region", "role": "Pearl fishery, rated below Bahrain by the Persian envoy Sulaiman.", "spices": [], "pages": ["p.162-163"], "quote": {"text": "One example is pearls, which came from both the Gulf around Bahrain, and from the Gulf of Mannar between Sri Lanka and India.", "page": "p.162"}},
+    {"key": "maldives", "name": "Maldives", "historical_names": [], "modern_location": "Maldives", "type": "island", "lat": 4.18, "lon": 73.51, "coord_confidence": "region", "role": "Source of the best cowries, which were used as currency from the Bay of Bengal to Timbuktu and Benin and bought most African slaves. Returned hajjis there wore distinctive dress.", "spices": [], "pages": ["p.168", "p.175"], "quote": {"text": "The best examples of this gastropod come from the Maldives.", "page": "p.168"}},
+    {"key": "coromandel", "name": "Coromandel coast", "historical_names": ["Choromandell"], "modern_location": "Tamil Nadu / Andhra Pradesh, India", "type": "region", "lat": 13.0, "lon": 80.2, "coord_confidence": "region", "role": "Ports of Golconda traded around the Bay of Bengal. Its cloth was exchanged for spices until the Dutch monopoly. Home of the Chulias and of skilled shipbuilders.", "spices": ["spices (general)"], "pages": ["p.164", "p.166", "p.185"], "quote": {"text": "one of their best routes had been to exchange local cloths for spices. As the Dutch monopoly became relatively effective this trade declined", "page": "p.164"}},
+    {"key": "masulipatnam", "name": "Masulipatnam", "historical_names": [], "modern_location": "Andhra Pradesh, India", "type": "emporium", "lat": 16.17, "lon": 81.13, "coord_confidence": "exact", "role": "Chief port of Golconda in the mid 17th century, trading around the Bay of Bengal. Mir Jumla's base (implied).", "spices": [], "pages": ["p.164", "p.165"], "quote": {"text": "In the mid seventeenth century the ports of the sultanate of Golconda, especially Masulipatnam, traded extensively around the Bay of Bengal.", "page": "p.164"}},
+    {"key": "pulicat", "name": "Pulicat", "historical_names": [], "modern_location": "Tamil Nadu, India", "type": "port", "lat": 13.42, "lon": 80.32, "coord_confidence": "exact", "role": "One of Kasi Veeranna's ports for ships to Southeast Asia.", "spices": [], "pages": ["p.166"], "quote": {"text": "sent out ships to both mainland and island southeast Asia from Pulicat, Chennai, San Thome, Tranquebar and other places.", "page": "p.166"}},
+    {"key": "chennai", "name": "Chennai (Madras)", "historical_names": ["Madras"], "modern_location": "Tamil Nadu, India", "type": "port", "lat": 13.08, "lon": 80.29, "coord_confidence": "exact", "role": "Kasi Veeranna based himself there from the 1670s as supplier of cotton cloth to the companies and tax farmer.", "spices": [], "pages": ["p.166"], "quote": {"text": "from the 1670s he left a rather unsettled local environment and based himself in Chennai", "page": "p.166"}},
+    {"key": "tranquebar", "name": "Tranquebar", "historical_names": [], "modern_location": "Tharangambadi, Tamil Nadu, India", "type": "port", "lat": 11.03, "lon": 79.85, "coord_confidence": "exact", "role": "Coromandel port used by Kasi Veeranna's ships.", "spices": [], "pages": ["p.166"], "quote": {"text": "sent out ships to both mainland and island southeast Asia from Pulicat, Chennai, San Thome, Tranquebar and other places.", "page": "p.166"}},
+    {"key": "bengal", "name": "Bengal", "historical_names": ["Bengala"], "modern_location": "West Bengal / Bangladesh", "type": "region", "lat": 23.0, "lon": 89.0, "coord_confidence": "region", "role": "Exporter of rice, sugar, ginger, coarse cloth and opium to Coromandel, Malabar, Surat, Mocha, Basra and Melaka. European textile demand added 100,000 jobs there in the early 18th century.", "spices": ["ginger"], "pages": ["p.162", "p.167", "p.184"], "quote": {"text": "rice, ginger, coarse piece goods and sugar went direct from Bengal to Mocha in the Red Sea, and sugar and coarse cloth to Basra.", "page": "p.162"}},
+    {"key": "patna", "name": "Patna", "historical_names": [], "modern_location": "Bihar, India", "type": "inland_city", "lat": 25.59, "lon": 85.14, "coord_confidence": "exact", "role": "Stop on the Armenian Hovhannes's travels.", "spices": [], "pages": ["p.165"], "quote": {"text": "From there he went to Tibet, then back to India, to Patna, and then Bengal.", "page": "p.165"}},
+    {"key": "agra", "name": "Agra", "historical_names": [], "modern_location": "Uttar Pradesh, India", "type": "inland_city", "lat": 27.18, "lon": 78.01, "coord_confidence": "exact", "role": "Mughal capital and inland market where Hovhannes spent most of a year. Virji Vorah had agents there.", "spices": [], "pages": ["p.165", "p.166"], "quote": {"text": "During this time he visited and traded in Bandar Abbas and Surat, and then in Agra, where he spent most of a year.", "page": "p.165"}},
+    {"key": "burhanpur", "name": "Burhanpur", "historical_names": [], "modern_location": "Madhya Pradesh, India", "type": "inland_city", "lat": 21.31, "lon": 76.23, "coord_confidence": "exact", "role": "Inland market with Virji Vorah's agents.", "spices": [], "pages": ["p.166"], "quote": {"text": "Virji Vorah had agents or connections in Calicut, Agra, Burhanpur", "page": "p.166"}},
+    {"key": "tibet", "name": "Tibet", "historical_names": [], "modern_location": "Tibet, China", "type": "region", "lat": 29.65, "lon": 91.1, "coord_confidence": "region", "role": "Reached overland by Hovhannes from Agra.", "spices": [], "pages": ["p.165"], "quote": {"text": "From there he went to Tibet, then back to India", "page": "p.165"}},
+    {"key": "punjab", "name": "Punjab", "historical_names": [], "modern_location": "Pakistan/India", "type": "production_region", "lat": 31.5, "lon": 74.3, "coord_confidence": "region", "role": "Grain source for Hurmuz, shipped via Sind.", "spices": [], "pages": ["p.162"], "quote": {"text": "grain from the Punjab via Sind and also from the Persian mainland.", "page": "p.162"}},
+    {"key": "lahari_bandar", "name": "Sind (Lahari Bandar)", "historical_names": ["Sind"], "modern_location": "Indus delta, Sindh, Pakistan", "type": "port", "lat": 24.53, "lon": 67.43, "coord_confidence": "approximate", "role": "Sind outlet for Punjab grain to Hurmuz. Lahari Bandar stands for 'Sind'.", "spices": [], "pages": ["p.161", "p.162"], "quote": {"text": "grain from the Punjab via Sind and also from the Persian mainland.", "page": "p.162"}},
+    {"key": "hormuz", "name": "Hurmuz", "historical_names": ["Ormus"], "modern_location": "Iran", "type": "emporium", "lat": 27.10, "lon": 56.45, "coord_confidence": "exact", "role": "Extreme example of a port importing nearly all its necessities: rice, grain, rope, iron, coconuts and wood. Goal of the 1510s Goa voyage that brought back horses.", "spices": [], "pages": ["p.159", "p.162", "p.184"], "quote": {"text": "Hurmuz was an example, albeit an extreme one. It got rice from Chaul and other ports on the Indian west coast", "page": "p.162"}},
+    {"key": "bandar_abbas", "name": "Bandar Abbas", "historical_names": [], "modern_location": "Hormozgan, Iran", "type": "port", "lat": 27.18, "lon": 56.27, "coord_confidence": "exact", "role": "The 'scale' or centre of many maritime and caravan routes into Persia and Central Asia. Visited by Hovhannes and served by Mir Jumla's ships.", "spices": [], "pages": ["p.162", "p.164", "p.165"], "quote": {"text": "Bandar Abbas in the Gulf was the centre or ‘scale’ of a vast and variegated number of routes, some maritime linking distant forelands, others by land linking very diverse and often distant hinterlands.", "page": "p.162"}},
+    {"key": "kirman", "name": "Kirman", "historical_names": ["Kerman", "Carmenia"], "modern_location": "Kerman, Iran", "type": "inland_city", "lat": 30.28, "lon": 57.08, "coord_confidence": "exact", "role": "First caravan stage from Bandar Abbas. Its 'Carmenia wool' reached Mumbai.", "spices": [], "pages": ["p.159", "p.162"], "quote": {"text": "From Bandar Abbas caravan routes went off to Kirman and Isfahan, to Mashad, Bukhara and Khiva", "page": "p.162"}},
+    {"key": "isfahan", "name": "Isfahan (New Julfa)", "historical_names": ["New Julfa"], "modern_location": "Isfahan, Iran", "type": "inland_city", "lat": 32.65, "lon": 51.67, "coord_confidence": "exact", "role": "Safavid capital. Its Armenian suburb of New Julfa was the hub of a far-flung merchant network.", "spices": [], "pages": ["p.162", "p.165"], "quote": {"text": "They were moved by Shah Abbas from Armenia late in the sixteenth century, and made to settle in New Julfa, near Isfahan.", "page": "p.165"}},
+    {"key": "yazd", "name": "Yazd", "historical_names": [], "modern_location": "Yazd, Iran", "type": "inland_city", "lat": 31.90, "lon": 54.37, "coord_confidence": "exact", "role": "Caravan junction for routes to Balkh, Qandahar, Tabriz and the Caucasus.", "spices": [], "pages": ["p.162"], "quote": {"text": "and from Yazd to Balkh and to Qandahar, Tabriz, and even on to the Caucuses.", "page": "p.162"}},
+    {"key": "tabriz", "name": "Tabriz", "historical_names": [], "modern_location": "East Azerbaijan, Iran", "type": "inland_city", "lat": 38.08, "lon": 46.29, "coord_confidence": "exact", "role": "Caravan destination on the way to the Caucasus.", "spices": [], "pages": ["p.162"], "quote": {"text": "and from Yazd to Balkh and to Qandahar, Tabriz, and even on to the Caucuses.", "page": "p.162"}},
+    {"key": "caucasus", "name": "Caucasus", "historical_names": ["Caucuses"], "modern_location": "Georgia/Armenia/Azerbaijan", "type": "region", "lat": 41.7, "lon": 44.8, "coord_confidence": "region", "role": "Farthest reach of the Bandar Abbas caravan routes.", "spices": [], "pages": ["p.162"], "quote": {"text": "and even on to the Caucuses.", "page": "p.162"}},
+    {"key": "mashhad", "name": "Mashhad", "historical_names": ["Mashad"], "modern_location": "Khorasan, Iran", "type": "inland_city", "lat": 36.30, "lon": 59.60, "coord_confidence": "exact", "role": "Caravan destination towards Central Asia.", "spices": [], "pages": ["p.162"], "quote": {"text": "to Mashad, Bukhara and Khiva", "page": "p.162"}},
+    {"key": "bukhara", "name": "Bukhara", "historical_names": [], "modern_location": "Uzbekistan", "type": "inland_city", "lat": 39.77, "lon": 64.42, "coord_confidence": "exact", "role": "Central Asian end of caravan routes from Bandar Abbas.", "spices": [], "pages": ["p.162"], "quote": {"text": "to Mashad, Bukhara and Khiva", "page": "p.162"}},
+    {"key": "khiva", "name": "Khiva", "historical_names": [], "modern_location": "Uzbekistan", "type": "inland_city", "lat": 41.38, "lon": 60.36, "coord_confidence": "exact", "role": "Central Asian end of caravan routes from Bandar Abbas.", "spices": [], "pages": ["p.162"], "quote": {"text": "to Mashad, Bukhara and Khiva", "page": "p.162"}},
+    {"key": "balkh", "name": "Balkh", "historical_names": [], "modern_location": "Afghanistan", "type": "inland_city", "lat": 36.76, "lon": 66.90, "coord_confidence": "exact", "role": "Caravan destination from Yazd.", "spices": [], "pages": ["p.162"], "quote": {"text": "and from Yazd to Balkh and to Qandahar", "page": "p.162"}},
+    {"key": "qandahar", "name": "Qandahar", "historical_names": [], "modern_location": "Kandahar, Afghanistan", "type": "inland_city", "lat": 31.61, "lon": 65.71, "coord_confidence": "exact", "role": "Caravan destination from Yazd.", "spices": [], "pages": ["p.162"], "quote": {"text": "and from Yazd to Balkh and to Qandahar", "page": "p.162"}},
+    {"key": "bahrain", "name": "Bahrain", "historical_names": [], "modern_location": "Bahrain", "type": "production_region", "lat": 26.07, "lon": 50.55, "coord_confidence": "region", "role": "Source of the finest pearls, traded and valued far and wide.", "spices": [], "pages": ["p.162-163"], "quote": {"text": "Unfortunately all other pearls when confronted with the pearl of Bahrain lose their bright countenance out of shame and grief.", "page": "p.163"}},
+    {"key": "basra", "name": "Basra", "historical_names": ["Bussorah"], "modern_location": "Iraq", "type": "port", "lat": 30.51, "lon": 47.81, "coord_confidence": "exact", "role": "Gulf port that supplied Mumbai with pearls, silk, dates and coffee and received Bengal sugar and coarse cloth.", "spices": [], "pages": ["p.159", "p.162"], "quote": {"text": "Bussorah, Muscat, Ormus, and other ports in the Persian Gulph, furnished [Mumbai’s] merchants with pearls, raw silk, Carmenia wool, dates, dried fruits, rose water, attar of roses, coffee, gold, drugs and honey.", "page": "p.159"}},
+    {"key": "muscat", "name": "Muscat", "historical_names": [], "modern_location": "Oman", "type": "port", "lat": 23.61, "lon": 58.59, "coord_confidence": "exact", "role": "Gulf supplier of goods to Mumbai. Godinho's 1663 ship was becalmed near it and bribed past it.", "spices": [], "pages": ["p.159", "p.179", "p.180"], "quote": {"text": "When they got near Muscat the ship was becalmed.", "page": "p.179"}},
+    {"key": "musandam", "name": "Cape Musandam", "historical_names": ["Masandam cape"], "modern_location": "Musandam, Oman", "type": "cape", "lat": 26.38, "lon": 56.40, "coord_confidence": "exact", "role": "Dangerous cape at the entrance to the Gulf. All ships paid it 'tribute' by launching a model ship laden with cargo samples.", "spices": [], "pages": ["p.178", "p.180-181"], "quote": {"text": "it was a tribute all ships paid to the Masandam cape, which was otherwise so wicked that those who defaulted it on the way up from India could surely consider themselves lost on their return journey", "page": "p.181"}},
+    {"key": "strait_of_hormuz", "name": "Strait of Hormuz", "historical_names": ["entrance to the Gulf"], "modern_location": "Iran/Oman", "type": "strait", "lat": 26.57, "lon": 56.25, "coord_confidence": "exact", "role": "Entrance to the Gulf, where Muslim crews propitiated the genius loci with model ships.", "spices": [], "pages": ["p.178", "p.180"], "quote": {"text": "At the end of our period a Muslim crew were at the entrance to the Gulf", "page": "p.178"}},
+    {"key": "hadhramaut", "name": "Hadhramaut", "historical_names": ["Arabia Felix (coast)"], "modern_location": "Yemen", "type": "region", "lat": 14.8, "lon": 49.0, "coord_confidence": "region", "role": "Relay for Somali-coast wood to Hurmuz, a destination of East African trade and a route of crop diffusion into Africa.", "spices": [], "pages": ["p.162", "p.163", "p.168"], "quote": {"text": "wood from East Africa, especially from the Somali coast via the Hadhramaut, and also from Socotra.", "page": "p.162"}},
+    {"key": "somali_coast", "name": "Somali coast", "historical_names": [], "modern_location": "Somalia", "type": "region", "lat": 8.0, "lon": 48.5, "coord_confidence": "region", "role": "Source of wood (via the Hadhramaut) for Hurmuz.", "spices": [], "pages": ["p.162"], "quote": {"text": "wood from East Africa, especially from the Somali coast via the Hadhramaut", "page": "p.162"}},
+    {"key": "socotra", "name": "Socotra", "historical_names": [], "modern_location": "Yemen", "type": "island", "lat": 12.5, "lon": 53.9, "coord_confidence": "region", "role": "Source of wood for Hurmuz.", "spices": [], "pages": ["p.162"], "quote": {"text": "and also from Socotra.", "page": "p.162"}},
+    {"key": "aden", "name": "Aden", "historical_names": [], "modern_location": "Yemen", "type": "port", "lat": 12.79, "lon": 45.03, "coord_confidence": "exact", "role": "Destination of Surat shipping in 1663.", "spices": [], "pages": ["p.161"], "quote": {"text": "Cannanore, Calicut, Mecca, Aden, Suez, Mogadishu, Kishm, Muscat", "page": "p.161"}},
+    {"key": "bab_el_mandeb", "name": "Bab el-Mandeb", "historical_names": [], "modern_location": "Yemen/Djibouti", "type": "strait", "lat": 12.58, "lon": 43.33, "coord_confidence": "exact", "role": "Entrance to the Red Sea for spice, hajj and Bengal shipping. Added for geography.", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "mocha", "name": "Mocha", "historical_names": [], "modern_location": "Yemen", "type": "port", "lat": 13.32, "lon": 43.25, "coord_confidence": "exact", "role": "Red Sea port that received Bengal rice, ginger, piece goods and sugar direct and was served by Mir Jumla's ships. Yemen was the origin of coffee.", "spices": ["ginger"], "pages": ["p.162", "p.164", "p.168"], "quote": {"text": "rice, ginger, coarse piece goods and sugar went direct from Bengal to Mocha in the Red Sea", "page": "p.162"}},
+    {"key": "jeddah", "name": "Jiddah", "historical_names": ["Juda"], "modern_location": "Saudi Arabia", "type": "port", "lat": 21.49, "lon": 39.19, "coord_confidence": "exact", "role": "Mecca's port and a great market. Around 1580 some 40-50 great ships a year called with spices and merchandise, a trade separate from the pilgrimage.", "spices": ["spices (general)"], "pages": ["p.163-164"], "quote": {"text": "Around 1580 some forty or fifty great ships called each year with spices and merchandise.", "page": "p.163"}},
+    {"key": "mecca", "name": "Mecca", "historical_names": ["Meca"], "modern_location": "Saudi Arabia", "type": "inland_city", "lat": 21.42, "lon": 39.83, "coord_confidence": "exact", "role": "Holy City and goal of the hajj (about 15,000 Indians a year out of up to 200,000). During the hajj it held a great market. It was a centre of Islamic learning for rectifiers.", "spices": [], "pages": ["p.163", "p.173-176"], "quote": {"text": "In the early modern period some 15,000 from India undertook this pious obligation each year, out of a total of up to 200,000.", "page": "p.173"}},
+    {"key": "suakin", "name": "Suakin", "historical_names": [], "modern_location": "Red Sea State, Sudan", "type": "port", "lat": 19.10, "lon": 37.33, "coord_confidence": "exact", "role": "Western Red Sea port from which Lobo sailed to Diu with returning pilgrims in the 1630s.", "spices": [], "pages": ["p.174"], "quote": {"text": "In the 1630s Lobo travelled by sea from Suakin, on the west coast of the Red Sea, to Diu", "page": "p.174"}},
+    {"key": "diu", "name": "Diu", "historical_names": [], "modern_location": "Diu, India", "type": "port", "lat": 20.71, "lon": 70.98, "coord_confidence": "exact", "role": "Destination of Lobo's pilgrim ship from Suakin.", "spices": [], "pages": ["p.174"], "quote": {"text": "In the 1630s Lobo travelled by sea from Suakin, on the west coast of the Red Sea, to Diu", "page": "p.174"}},
+    {"key": "suez", "name": "Suez", "historical_names": [], "modern_location": "Egypt", "type": "port", "lat": 29.97, "lon": 32.53, "coord_confidence": "exact", "role": "Red Sea head, a destination of Surat shipping. It links the Red Sea to the eastern Mediterranean.", "spices": [], "pages": ["p.161", "p.163"], "quote": {"text": "Cannanore, Calicut, Mecca, Aden, Suez, Mogadishu, Kishm, Muscat", "page": "p.161"}},
+    {"key": "cairo", "name": "Cairo", "historical_names": [], "modern_location": "Egypt", "type": "inland_city", "lat": 30.04, "lon": 31.24, "coord_confidence": "exact", "role": "Starting point of Ottoman-financed pilgrim caravans to the Hijaz.", "spices": [], "pages": ["p.174"], "quote": {"text": "financed the vast pilgrim caravans from Cairo and Damascus to the Hijaz.", "page": "p.174"}},
+    {"key": "alexandria", "name": "Alexandria", "historical_names": [], "modern_location": "Egypt", "type": "port", "lat": 31.20, "lon": 29.92, "coord_confidence": "exact", "role": "Mediterranean end of the Red Sea route to the eastern Mediterranean. The route is described but Alexandria is not named in this chapter.", "spices": [], "pages": ["p.163"], "quote": {"text": "The Red Sea continued to be the major route connecting the southern part of Eurasia with the northern, that is the eastern Mediterranean.", "page": "p.163"}},
+    {"key": "damascus", "name": "Damascus", "historical_names": [], "modern_location": "Syria", "type": "inland_city", "lat": 33.51, "lon": 36.29, "coord_confidence": "exact", "role": "Starting point of Ottoman pilgrim caravans to the Hijaz.", "spices": [], "pages": ["p.174"], "quote": {"text": "financed the vast pilgrim caravans from Cairo and Damascus to the Hijaz.", "page": "p.174"}},
+    {"key": "northern_ethiopia", "name": "Northern Ethiopia", "historical_names": [], "modern_location": "Tigray/Eritrea", "type": "region", "lat": 14.0, "lon": 39.0, "coord_confidence": "region", "role": "Relay for crops and livestock reaching sub-Saharan Africa from the east.", "spices": [], "pages": ["p.168"], "quote": {"text": "Sub-Saharan Africa over many centuries received from further east, via Hurmuz, the Hadhramaut, northern Ethiopia and then the Sudan, bananas, taro, pigs, goats, sheep, cattle, chickens.", "page": "p.168"}},
+    {"key": "sudan", "name": "Sudan", "historical_names": [], "modern_location": "Sudan", "type": "region", "lat": 15.6, "lon": 32.5, "coord_confidence": "region", "role": "Relay for crops and livestock into sub-Saharan Africa.", "spices": [], "pages": ["p.168"], "quote": {"text": "via Hurmuz, the Hadhramaut, northern Ethiopia and then the Sudan", "page": "p.168"}},
+    {"key": "sub_saharan_africa", "name": "Sub-Saharan Africa", "historical_names": [], "modern_location": "Africa south of the Sahara", "type": "region", "lat": 8.0, "lon": 25.0, "coord_confidence": "region", "role": "Receiver of eastern crops and livestock over many centuries.", "spices": [], "pages": ["p.168"], "quote": {"text": "Sub-Saharan Africa over many centuries received from further east", "page": "p.168"}},
+    {"key": "mogadishu", "name": "Mogadishu", "historical_names": [], "modern_location": "Somalia", "type": "port", "lat": 2.04, "lon": 45.34, "coord_confidence": "exact", "role": "End of short-haul pedlar voyages from Mombasa and a destination of Surat shipping.", "spices": [], "pages": ["p.161", "p.165", "p.168"], "quote": {"text": "or from Bengal to Masulipatnam, or Mombasa to Mogadishu", "page": "p.165"}},
+    {"key": "mombasa", "name": "Mombasa", "historical_names": [], "modern_location": "Kenya", "type": "port", "lat": -4.06, "lon": 39.67, "coord_confidence": "exact", "role": "Swahili port. It was the start of short pedlar voyages, and a largely Muslim Portuguese fleet was sent to relieve it in 1698.", "spices": [], "pages": ["p.165", "p.186"], "quote": {"text": "The Portuguese fleet sent off to relieve Mombasa from its Muslim conquerors was largely Muslim.", "page": "p.186"}},
+    {"key": "malindi", "name": "Malindi", "historical_names": [], "modern_location": "Kenya", "type": "port", "lat": -3.22, "lon": 40.12, "coord_confidence": "exact", "role": "Starting point of Gama's 26-day monsoon crossing to Malabar. In 1542 Xavier found its Islam slack.", "spices": [], "pages": ["p.176", "p.187"], "quote": {"text": "Vasco da Gama sped from Malindi to Malabar in 1498 in 26 days, at an average speed of just under 200 km a day.", "page": "p.187"}},
+    {"key": "comoros", "name": "Great Comoro (Comoros)", "historical_names": ["Comorro isles"], "modern_location": "Comoros", "type": "island", "lat": -11.7, "lon": 43.3, "coord_confidence": "approximate", "role": "Where Lancaster's 1591-92 expedition entered a 'sophisticated' Muslim trading world. Supplied ivory, slaves and drugs to Mumbai.", "spices": [], "pages": ["p.159", "p.161"], "quote": {"text": "Then they got to Great Comoro and a more familiar and sophisticated world.", "page": "p.161"}},
+    {"key": "madagascar", "name": "Madagascar", "historical_names": [], "modern_location": "Madagascar", "type": "island", "lat": -19.0, "lon": 46.7, "coord_confidence": "region", "role": "Source of ivory, slaves and drugs for Mumbai. Bananas reached it with migrants from Indonesia.", "spices": [], "pages": ["p.159", "p.168"], "quote": {"text": "The best example is bananas, which came from Indonesia with the migrants to Madagascar", "page": "p.168"}},
+    {"key": "mozambique_island", "name": "Mozambique", "historical_names": [], "modern_location": "Mozambique", "type": "port", "lat": -15.03, "lon": 40.73, "coord_confidence": "exact", "role": "Carreira stop where up to 400 slaves could be added to a nau. Site of storms and wrecks, such as the Belem's 1633 near-loss. Supplied ivory, slaves and drugs to Mumbai.", "spices": [], "pages": ["p.159", "p.177", "p.186"], "quote": {"text": "In Mozambique up to 400 slaves could be added to the ship’s complement.", "page": "p.186"}},
+    {"key": "sofala", "name": "Sofala", "historical_names": [], "modern_location": "Mozambique", "type": "port", "lat": -20.16, "lon": 34.72, "coord_confidence": "exact", "role": "Its Muslims had once 'trafficked thither in small Barkes, from the Coast of Arabia Felix'.", "spices": [], "pages": ["p.176"], "quote": {"text": "they Trafficked thither in small Barkes, from the Coast of Arabia Felix.", "page": "p.176"}},
+    {"key": "cape_of_good_hope", "name": "Cape of Good Hope", "historical_names": [], "modern_location": "South Africa", "type": "cape", "lat": -34.36, "lon": 18.47, "coord_confidence": "exact", "role": "Rounded by the carreira and company ships. The south African coast was the worst area for VOC losses.", "spices": [], "pages": ["p.182", "p.186"], "quote": {"text": "The worst area was the south African coast.", "page": "p.186"}},
+    {"key": "cape_town", "name": "Cape Colony", "historical_names": [], "modern_location": "South Africa", "type": "port", "lat": -33.92, "lon": 18.42, "coord_confidence": "exact", "role": "Final place of exile of Shaykh Yusuf (1694).", "spices": [], "pages": ["p.177"], "quote": {"text": "first to Sri Lanka, and in 1694 to the Cape Colony along with two wives, other family, and twelve disciples", "page": "p.177"}},
+    {"key": "lisbon", "name": "Lisbon", "historical_names": [], "modern_location": "Portugal", "type": "port", "lat": 38.71, "lon": -9.14, "coord_confidence": "exact", "role": "Carreira home port and relay for Bahia tobacco to the Indian Ocean. A rhinoceros from India came there.", "spices": ["spices (general)"], "pages": ["p.163", "p.168", "p.185-186"], "quote": {"text": "the rhinoceros which the Portuguese brought from India all the way to Lisbon, and then to Italy", "page": "p.163"}},
+    {"key": "rome", "name": "Rome", "historical_names": [], "modern_location": "Italy", "type": "inland_city", "lat": 41.90, "lon": 12.50, "coord_confidence": "approximate", "role": "The rhinoceros intended for the Pope died in Italy before presentation.", "spices": [], "pages": ["p.163"], "quote": {"text": "and then to Italy, where it died before it could be presented to the Pope.", "page": "p.163"}},
+    {"key": "london", "name": "London / England", "historical_names": ["England"], "modern_location": "England", "type": "port", "lat": 51.51, "lon": -0.08, "coord_confidence": "approximate", "role": "EIC tea imports rose from over 100,000 lbs in 1701 to rarely under 3 million from 1747. Lancaster's expedition sailed from England. Armenians freighted EIC ships there.", "spices": [], "pages": ["p.161", "p.165", "p.168"], "quote": {"text": "In 1701 for the first time the EIC imported over 100,000 lbs of this mild stimulant; this soon rose to over 1 million, and from 1747 was very seldom less than 3 million.", "page": "p.168"}},
+    {"key": "bahia", "name": "Bahia (Salvador)", "historical_names": [], "modern_location": "Bahia, Brazil", "type": "production_region", "lat": -12.97, "lon": -38.51, "coord_confidence": "approximate", "role": "Main tobacco production area of the Portuguese empire and the representative origin point for Brazilian crops sent to Africa, India and China.", "spices": ["chillies (hot peppers)"], "pages": ["p.168"], "quote": {"text": "Brazil sent to all of Africa, and to India and China, Indian corn, manioc, sweet potatoes, peanuts, cashews, pineapples, hot peppers, papaya, pumpkins and squashes.", "page": "p.168"}},
+    {"key": "new_england", "name": "New England", "historical_names": [], "modern_location": "USA", "type": "region", "lat": 42.36, "lon": -71.06, "coord_confidence": "region", "role": "Home of 1770s sealers who sold skins in Guangzhou.", "spices": [], "pages": ["p.169"], "quote": {"text": "Sealers from New England hunted seals in the southern ocean, sold the skins in Guangzhou, and took home tea or silk.", "page": "p.169"}},
+    {"key": "southern_ocean", "name": "Southern Ocean sealing grounds", "historical_names": [], "modern_location": "Southern Ocean", "type": "region", "lat": -50.0, "lon": 40.0, "coord_confidence": "region", "role": "Sealing grounds of the 1770s 'seal rush'.", "spices": [], "pages": ["p.169"], "quote": {"text": "Sealers from New England hunted seals in the southern ocean", "page": "p.169"}},
+    {"key": "west_africa_cowrie_zone", "name": "West Africa (Niger valley, Timbuktu, Benin)", "historical_names": ["Timbuktu", "Benin"], "modern_location": "Mali/Nigeria", "type": "region", "lat": 12.0, "lon": 0.0, "coord_confidence": "region", "role": "Far western market for Maldives cowries.", "spices": [], "pages": ["p.168"], "quote": {"text": "but they were also used in Timbuktu, Benin, and in the valleys of the Ganga and the Niger.", "page": "p.168"}},
+    {"key": "andaman_islands", "name": "Andaman Islands", "historical_names": ["Andaman"], "modern_location": "India", "type": "island", "lat": 12.5, "lon": 92.75, "coord_confidence": "region", "role": "Passed by Sulaiman on his voyage from Siam to Persia and avoided by shipping because of reputed cannibals.", "spices": [], "pages": ["p.161"], "quote": {"text": "One of the many strange islands which we passed on our voyage [from Siam back home to Persia] was the island of Andaman.", "page": "p.161"}},
+    {"key": "tenasserim", "name": "Tenasserim", "historical_names": ["Tenassserim"], "modern_location": "Tanintharyi, Myanmar", "type": "port", "lat": 12.08, "lon": 99.0, "coord_confidence": "approximate", "role": "Source of elephants for Golconda and a destination of Surat shipping.", "spices": [], "pages": ["p.161", "p.163"], "quote": {"text": "The sultan of Golconda had several large ships to bring elephants from Arakan, Tenasserim and Ceylon.", "page": "p.163"}},
+    {"key": "arakan", "name": "Arakan", "historical_names": [], "modern_location": "Rakhine State, Myanmar", "type": "region", "lat": 20.15, "lon": 92.9, "coord_confidence": "region", "role": "Source of elephants and a Coromandel trading partner. It preserved Theravada Buddhism for Sri Lanka.", "spices": [], "pages": ["p.163", "p.164", "p.173"], "quote": {"text": "While traders from Coromandel ports traded all around the Bay of Bengal, to Burma and Arakan and Pegu for example", "page": "p.164"}},
+    {"key": "pegu", "name": "Pegu", "historical_names": [], "modern_location": "Bago, Myanmar", "type": "port", "lat": 17.33, "lon": 96.48, "coord_confidence": "exact", "role": "Coromandel trading partner. In 1581 a ship carried 150 noble Pegu women with rich presents to Mecca.", "spices": [], "pages": ["p.164", "p.174"], "quote": {"text": "In 1581 the Portuguese saw a ship, which apart from a very rich cargo had on board 150 women, these being among the most noble of the kingdom of Pegu", "page": "p.174"}},
+    {"key": "ayutthaya", "name": "Ayutthaya (Siam)", "historical_names": ["Ayuthya", "Siam", "Thailand"], "modern_location": "Thailand", "type": "inland_city", "lat": 14.36, "lon": 100.57, "coord_confidence": "exact", "role": "Siamese capital, reached by Mir Jumla's ships and Sulaiman's English ship. It had 30,000 Muslim hearths in the mid 16th century. Its king bought Gujarati gold cloth.", "spices": [], "pages": ["p.161", "p.164", "p.169", "p.171", "p.183"], "quote": {"text": "Already in the capital there were seven mosques, with foreign cacizes, and 30,000 hearths of Muslims.", "page": "p.171"}},
+    {"key": "aceh", "name": "Aceh", "historical_names": ["Achin"], "modern_location": "Sumatra, Indonesia", "type": "port", "lat": 5.55, "lon": 95.32, "coord_confidence": "exact", "role": "Major focus of Gujarati trade after they left Melaka, reached by Mir Jumla's and Surat ships. A stopover for Javanese pilgrims bound for the Red Sea, where 'Abd al-Ra'uf taught.", "spices": ["pepper"], "pages": ["p.160", "p.164", "p.176"], "quote": {"text": "taught what he had learnt from him to the many Indonesian, especially Javanese, pilgrims who stopped for a time in Aceh on the way to the Red Sea.", "page": "p.176"}},
+    {"key": "strait_of_malacca", "name": "Strait of Malacca", "historical_names": [], "modern_location": "Malaysia/Indonesia", "type": "strait", "lat": 2.5, "lon": 101.2, "coord_confidence": "exact", "role": "Chokepoint for Bay of Bengal-South China Sea traffic. Added for geography.", "spices": [], "pages": [], "quote": {"text": "", "page": ""}},
+    {"key": "melaka", "name": "Melaka", "historical_names": ["Malacca"], "modern_location": "Malaysia", "type": "emporium", "lat": 2.19, "lon": 102.25, "coord_confidence": "exact", "role": "Eastern 'arm' of Cambay and a node on the Bengal-Melaka-Surat opium route. Chinese traders still came there after 1511. Spices from it reached Mumbai.", "spices": ["spices (general)"], "pages": ["p.159", "p.162", "p.164", "p.186"], "quote": {"text": "the Chinese continued to come as far as Melaka, and indeed some still traded there even after the Portuguese conquest in 1511.", "page": "p.164"}},
+    {"key": "johor", "name": "Johor", "historical_names": ["Johore"], "modern_location": "Johor, Malaysia", "type": "port", "lat": 1.6, "lon": 103.9, "coord_confidence": "approximate", "role": "Malay port reached by Mir Jumla's ships.", "spices": [], "pages": ["p.164"], "quote": {"text": "to Bengal, Surat, Arakan, Ayuthya, Aceh, Melaka, Johore, Bantam, Makassar, Ceylon, Bandar Abbas, Mocha and the Maldives.", "page": "p.164"}},
+    {"key": "sumatra_north", "name": "North Sumatra (Singkel)", "historical_names": ["Singkel"], "modern_location": "Aceh/North Sumatra, Indonesia", "type": "region", "lat": 2.28, "lon": 97.78, "coord_confidence": "approximate", "role": "Birthplace of 'Abd al-Ra'uf of Singkel. Sumatra supplied spices to Mumbai.", "spices": ["spices (general)"], "pages": ["p.159", "p.176"], "quote": {"text": "He was born in North Sumatra around 1615, and in about 1640 moved to the Hijaz and Yemen to study.", "page": "p.176"}},
+    {"key": "banten", "name": "Banten (Bantam)", "historical_names": ["Bantam"], "modern_location": "West Java, Indonesia", "type": "port", "lat": -6.03, "lon": 106.16, "coord_confidence": "exact", "role": "Port less controlled by the VOC where south Indian merchants dominated. It had close links with Mecca (sultan's title 1638) and was conquered by the VOC in 1682.", "spices": ["pepper"], "pages": ["p.164", "p.174", "p.176"], "quote": {"text": "An example is Banten, where south Indian merchants had a very large, even dominating, role.", "page": "p.164"}},
+    {"key": "batavia", "name": "Batavia (Jakarta)", "historical_names": ["Djakarta"], "modern_location": "Jakarta, Indonesia", "type": "port", "lat": -6.13, "lon": 106.81, "coord_confidence": "exact", "role": "VOC capital with a large Chinese settler-trader population, a destination of Surat shipping, and the place Shaykh Yusuf was imprisoned.", "spices": [], "pages": ["p.161", "p.164", "p.177"], "quote": {"text": "In the seventeenth century there was a large Chinese settler, and trader, population in Jakarta (Batavia) and its umland.", "page": "p.164"}},
+    {"key": "java", "name": "Java", "historical_names": [], "modern_location": "Java, Indonesia", "type": "production_region", "lat": -7.3, "lon": 110.0, "coord_confidence": "region", "role": "VOC coffee plantations from c.1700. Spices and sugar from it reached Mumbai.", "spices": ["spices (general)"], "pages": ["p.159", "p.168"], "quote": {"text": "Around 1715 Java produced less than 2,000 pounds, but twenty years later it was producing nearly 6 million.", "page": "p.168"}},
+    {"key": "indonesian_archipelago", "name": "Indonesian archipelago", "historical_names": ["the eastern islands"], "modern_location": "Indonesia", "type": "region", "lat": -2.0, "lon": 113.0, "coord_confidence": "region", "role": "Origin of bananas and areca carried west. Its eastern islands sent spices to Mumbai. Inter-island pedlar trade.", "spices": ["spices (general)"], "pages": ["p.159", "p.165", "p.168"], "quote": {"text": "From Java, Malacca, Sumatra, and the eastern islands, they brought spices, ambergris, perfumes, arrack, and sugar", "page": "p.159"}},
+    {"key": "makassar", "name": "Makassar", "historical_names": ["Macassar"], "modern_location": "South Sulawesi, Indonesia", "type": "port", "lat": -5.13, "lon": 119.41, "coord_confidence": "exact", "role": "Destination of Surat and Mir Jumla shipping and birthplace of Shaykh Yusuf (1626).", "spices": ["cloves", "nutmeg", "mace"], "pages": ["p.160", "p.164", "p.176"], "quote": {"text": "Shaykh Yusuf was born in Makassar (on Sulawesi) in 1626, and was related to the ruling dynasty.", "page": "p.176"}},
+    {"key": "moluccas", "name": "Maluku (Moluccas)", "historical_names": ["Moluccas"], "modern_location": "Maluku, Indonesia", "type": "production_region", "lat": -1.5, "lon": 128.0, "coord_confidence": "region", "role": "Fine-spice islands. In 1663 ships left Surat for them. The Dutch monopoly ended the Coromandel cloth-for-spices trade there.", "spices": ["cloves", "nutmeg", "mace"], "pages": ["p.161", "p.164"], "quote": {"text": "Foreign vessels visiting the port are countless. At any time of the year one may find in Surat ships bound for China, Malacca, Achin, Macassar,", "page": "p.160"}},
+    {"key": "guangzhou", "name": "Guangzhou (Canton)", "historical_names": ["Canton"], "modern_location": "China", "type": "port", "lat": 23.13, "lon": 113.26, "coord_confidence": "exact", "role": "China market for Mumbai's cotton and bullion, sealers' skins and madeira. Source of tea, porcelain and silks. Syphilis was reported there in 1502.", "spices": [], "pages": ["p.159", "p.169"], "quote": {"text": "A number of ships annually freighted with cotton and bullion to China, returned laden with tea, sugar, porcelains, wrought silks, nankeens, and a variety of useful and ornamental articles.", "page": "p.159"}},
+    {"key": "fujian", "name": "Fujian (Fukien) ports", "historical_names": ["Fukien"], "modern_location": "Fujian, China", "type": "region", "lat": 24.48, "lon": 118.09, "coord_confidence": "region", "role": "Home of Chinese traders who outdid the Dutch in Japan's overseas trade and brought back Japanese silver.", "spices": [], "pages": ["p.164-165"], "quote": {"text": "Chinese traders from Fukien were not affected by this, and they did well, much better than the Dutch, in the overseas trade of Japan.", "page": "p.165"}},
+    {"key": "macau", "name": "Macau", "historical_names": ["Macao"], "modern_location": "China", "type": "port", "lat": 22.19, "lon": 113.54, "coord_confidence": "exact", "role": "Portuguese port receiving Bahia tobacco for China and the start of Carletti's voyage to Melaka.", "spices": [], "pages": ["p.168", "p.172", "p.184", "p.186"], "quote": {"text": "The Portuguese also sent it to Macau, and into Qing China.", "page": "p.168"}},
+    {"key": "nagasaki", "name": "Japan (Nagasaki)", "historical_names": ["Japan"], "modern_location": "Japan", "type": "port", "lat": 32.74, "lon": 129.87, "coord_confidence": "approximate", "role": "Great silver exporter (1560-1668 and later) to China. Only the Dutch were allowed a restricted presence after European expulsion. The mikado bought Gujarati gold cloth. Nagasaki stands for Japan.", "spices": [], "pages": ["p.164-165", "p.167", "p.169"], "quote": {"text": "However, China’s main trade at this time was with Japan, from whence were brought vast quantities of silver.", "page": "p.164"}},
+    {"key": "manila", "name": "Manila", "historical_names": [], "modern_location": "Philippines", "type": "port", "lat": 14.59, "lon": 120.97, "coord_confidence": "exact", "role": "Spanish port where American bullion was taken on by Chinese traders to China.", "spices": [], "pages": ["p.167"], "quote": {"text": "Other bullion was carried by the Spanish to Manila, and from there taken by Chinese traders to the great sink of China.", "page": "p.167"}},
+    {"key": "acapulco", "name": "Acapulco", "historical_names": [], "modern_location": "Mexico", "type": "port", "lat": 16.85, "lon": -99.89, "coord_confidence": "approximate", "role": "Representative American port for the Spanish bullion run to Manila. Not named by Pearson.", "spices": [], "pages": ["p.167"], "quote": {"text": "Other bullion was carried by the Spanish to Manila", "page": "p.167"}},
+    {"key": "venice", "name": "Venice / Levant-Europe", "historical_names": [], "modern_location": "Italy", "type": "port", "lat": 45.44, "lon": 12.33, "coord_confidence": "approximate", "role": "Representative European start of the Levant bullion route (not named in this chapter).", "spices": [], "pages": ["p.167"], "quote": {"text": "the majority of the flow of precious metals from Europe to the East for most of our period did not take place in European ships via the Cape, but rather in Asian, and some European, ships via the Levant.", "page": "p.167"}},
+    {"key": "aleppo", "name": "Aleppo (Levant)", "historical_names": [], "modern_location": "Syria", "type": "inland_city", "lat": 36.20, "lon": 37.16, "coord_confidence": "approximate", "role": "Representative Levant node for bullion moving overland to the Gulf. Not named in this chapter.", "spices": [], "pages": ["p.167"], "quote": {"text": "", "page": ""}}
+  ],
+  "routes": [
+    {
+      "key": "ch06_gulf_to_mumbai_1770s",
+      "name": "Persian Gulf ports to Mumbai (1770s country trade)",
+      "route_kind": "trade",
+      "waypoints": ["basra", "bandar_abbas", "hormuz", "strait_of_hormuz", "muscat", "bombay"],
+      "legs": [
+        {"from": "basra", "to": "bandar_abbas", "mode": "sea_coastal", "note": "down the Gulf"},
+        {"from": "bandar_abbas", "to": "hormuz", "mode": "sea_coastal", "note": ""},
+        {"from": "hormuz", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_hormuz", "to": "muscat", "mode": "sea_coastal", "note": ""},
+        {"from": "muscat", "to": "bombay", "mode": "sea_open", "note": "Arabian Sea"}
+      ],
+      "commodities": {"spices": [], "other": ["pearls", "raw silk", "Carmania wool", "dates", "dried fruits", "rose water", "attar of roses", "coffee", "gold", "drugs", "honey"]},
+      "carriers": ["European and native merchants of Bombay"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private country trade independent of the EIC.",
+      "period_label": "1770s",
+      "period_start": 1765, "period_end": 1785,
+      "summary": "James Forbes lists the Gulf goods that Basra, Muscat, Hurmuz and other Gulf ports furnished to Mumbai's merchants in the 1770s.",
+      "evidence": "explicit",
+      "pages": ["p.159"],
+      "quotes": [
+        {"text": "Bussorah, Muscat, Ormus, and other ports in the Persian Gulph, furnished [Mumbai’s] merchants with pearls, raw silk, Carmenia wool, dates, dried fruits, rose water, attar of roses, coffee, gold, drugs and honey.", "page": "p.159"}
+      ]
+    },
+    {
+      "key": "ch06_mumbai_china_1770s",
+      "name": "Mumbai-China cotton and bullion for tea (1770s)",
+      "route_kind": "trade",
+      "waypoints": ["bombay", "cape_comorin", "strait_of_malacca", "guangzhou"],
+      "legs": [
+        {"from": "bombay", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "strait_of_malacca", "mode": "sea_open", "note": ""},
+        {"from": "strait_of_malacca", "to": "guangzhou", "mode": "sea_open", "note": "South China Sea; Chinese port not named"}
+      ],
+      "commodities": {"spices": [], "other": ["cotton", "bullion", "tea (return)", "sugar (return)", "porcelain (return)", "wrought silks (return)", "nankeens (return)"]},
+      "carriers": ["European and native merchants of Bombay"],
+      "vessels": [],
+      "seasonality": "Annual sailings",
+      "duration": "",
+      "method": "Annual freighted voyages of private traders.",
+      "period_label": "1770s",
+      "period_start": 1765, "period_end": 1785,
+      "summary": "Each year a number of Mumbai ships took cotton and bullion to China and came back with tea, sugar, porcelain, silks, nankeens and other goods.",
+      "evidence": "explicit",
+      "pages": ["p.159"],
+      "quotes": [
+        {"text": "A number of ships annually freighted with cotton and bullion to China, returned laden with tea, sugar, porcelains, wrought silks, nankeens, and a variety of useful and ornamental articles.", "page": "p.159"}
+      ]
+    },
+    {
+      "key": "ch06_eastern_islands_spices_to_mumbai",
+      "name": "Spices from Java, Malacca, Sumatra and the eastern islands to Mumbai (1770s)",
+      "route_kind": "trade",
+      "waypoints": ["indonesian_archipelago", "java", "melaka", "strait_of_malacca", "cape_comorin", "bombay"],
+      "legs": [
+        {"from": "indonesian_archipelago", "to": "java", "mode": "sea_coastal", "note": "'the eastern islands'"},
+        {"from": "java", "to": "melaka", "mode": "sea_coastal", "note": ""},
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": "Sumatra also a source"},
+        {"from": "strait_of_malacca", "to": "cape_comorin", "mode": "sea_open", "note": ""},
+        {"from": "cape_comorin", "to": "bombay", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["spices (general)"], "other": ["ambergris", "perfumes", "arrack", "sugar"]},
+      "carriers": ["European and native merchants of Bombay"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private country trade, outside the EIC.",
+      "period_label": "1770s",
+      "period_start": 1765, "period_end": 1785,
+      "summary": "Spices, ambergris, perfumes, arrack and sugar from the Indonesian islands and Malacca reached Mumbai through private traders. India itself supplied pepper, cassia and cinnamon to the same market.",
+      "evidence": "explicit",
+      "pages": ["p.159-160"],
+      "quotes": [
+        {"text": "From Java, Malacca, Sumatra, and the eastern islands, they brought spices, ambergris, perfumes, arrack, and sugar", "page": "p.159"},
+        {"text": "sandal-wood, pepper, cassia, cinnamon, and other luxuries.", "page": "p.160"}
+      ]
+    },
+    {
+      "key": "ch06_east_africa_to_mumbai",
+      "name": "East Africa (Madagascar, Comoros, Mozambique) to Mumbai: ivory, slaves, drugs",
+      "route_kind": "trade",
+      "waypoints": ["madagascar", "comoros", "mozambique_island", "bombay"],
+      "legs": [
+        {"from": "madagascar", "to": "comoros", "mode": "sea_open", "note": ""},
+        {"from": "comoros", "to": "mozambique_island", "mode": "sea_open", "note": ""},
+        {"from": "mozambique_island", "to": "bombay", "mode": "sea_open", "note": "monsoon crossing"}
+      ],
+      "commodities": {"spices": [], "other": ["ivory", "slaves", "drugs"]},
+      "carriers": ["European and native merchants of Bombay"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private country trade.",
+      "period_label": "1770s",
+      "period_start": 1765, "period_end": 1785,
+      "summary": "Cargoes from Madagascar, the Comoros, Mozambique and other East African ports reaching Mumbai were chiefly ivory, slaves and drugs.",
+      "evidence": "explicit",
+      "pages": ["p.159"],
+      "quotes": [
+        {"text": "the cargoes from Madagascar, the Comorro isles, Mozambique, and other ports on the eastern coast of Africa, consisted chiefly of ivory, slaves and drugs", "page": "p.159"}
+      ]
+    },
+    {
+      "key": "ch06_surat_to_spice_ports_1663",
+      "name": "Surat shipping to the Southeast Asian spice ports (1663)",
+      "route_kind": "trade",
+      "waypoints": ["surat", "cape_comorin", "aceh", "melaka", "batavia", "makassar", "moluccas"],
+      "legs": [
+        {"from": "surat", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "aceh", "mode": "sea_open", "note": ""},
+        {"from": "aceh", "to": "melaka", "mode": "sea_coastal", "note": ""},
+        {"from": "melaka", "to": "batavia", "mode": "sea_coastal", "note": ""},
+        {"from": "batavia", "to": "makassar", "mode": "sea_coastal", "note": ""},
+        {"from": "makassar", "to": "moluccas", "mode": "sea_coastal", "note": "destinations listed separately, not as one itinerary"}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace", "pepper"], "other": []},
+      "carriers": ["Surat merchants of many nations"],
+      "vessels": [],
+      "seasonality": "At any time of the year one may find ships bound for these places.",
+      "duration": "",
+      "method": "Emporium trade from a cosmopolitan hub.",
+      "period_label": "1663",
+      "period_start": 1650, "period_end": 1700,
+      "summary": "The Jesuit Godinho found Surat ships bound everywhere, including China, Malacca, Aceh, Makassar, the Moluccas, Jakarta, the Maldives, Bengal, Ceylon, the Malabar ports, the Red Sea, the Gulf and England. The eastern spice ports are grouped here as one route. The order of stops is a mapping choice, not an itinerary in the text.",
+      "evidence": "implied",
+      "pages": ["p.160-161"],
+      "quotes": [
+        {"text": "Foreign vessels visiting the port are countless. At any time of the year one may find in Surat ships bound for China, Malacca, Achin, Macassar,", "page": "p.160"},
+        {"text": "Moluccas, Djakarta, Maldives, Bengal, Tenassserim, Ceylon, Cochin,", "page": "p.161"}
+      ]
+    },
+    {
+      "key": "ch06_lancaster_1591",
+      "name": "Lancaster's first English expedition: Cape and up the East African coast (1591-92)",
+      "route_kind": "voyage",
+      "waypoints": ["london", "cape_of_good_hope", "comoros"],
+      "legs": [
+        {"from": "london", "to": "cape_of_good_hope", "mode": "sea_open", "note": "English departure port not named; thunderstrike killed four just after rounding the Cape"},
+        {"from": "cape_of_good_hope", "to": "comoros", "mode": "sea_coastal", "note": "up the East African coast to Great Comoro"}
+      ],
+      "commodities": {"spices": [], "other": ["knives bartered for cattle"]},
+      "carriers": ["English"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Exploratory trading voyage. Barter in the far south, then conference with the king of Great Comoro 'of the state of the place and marchandises'.",
+      "period_label": "1591-1592",
+      "period_start": 1591, "period_end": 1592,
+      "summary": "Like Gama, Lancaster moved from one economic world to another going up the African coast. In the south he bartered knives for cattle, and at Great Comoro he met a sophisticated Muslim trading world. Just after rounding the Cape, lightning killed four men.",
+      "evidence": "explicit",
+      "pages": ["p.161", "p.182"],
+      "quotes": [
+        {"text": "Lancaster, on the first English expedition to the east in 1591–92, moved from one economic world to another as he proceeded up the East African coast, just as had Gama a century earlier.", "page": "p.161"}
+      ]
+    },
+    {
+      "key": "ch06_bengal_sugar_surat",
+      "name": "Bengal sugar to Surat (as ballast), re-exported to Persia and the Red Sea",
+      "route_kind": "trade",
+      "waypoints": ["bengal", "cape_comorin", "surat", "bandar_abbas"],
+      "legs": [
+        {"from": "bengal", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "surat", "mode": "sea_coastal", "note": "sugar carried as ballast; then sent up country"},
+        {"from": "surat", "to": "bandar_abbas", "mode": "sea_open", "note": "re-export to Persia (port not named); some also to the Red Sea"}
+      ],
+      "commodities": {"spices": [], "other": ["sugar"]},
+      "carriers": ["local traders, often in private European ships"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Sugar was shipped as ballast and then distributed inland or re-exported.",
+      "period_label": "1730s",
+      "period_start": 1720, "period_end": 1740,
+      "summary": "A French account of the 1730s describes Bengal sugar shipped to Surat as ballast, sent up country, and partly re-exported to Persia and the Red Sea. This is an example of the humble bulk trade outside company control.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "A French account from the 1730s mentions a trade in sugar from Bengal to Surat, taken as ballast and then sent up country, and some also re-exported to Persia and the Red Sea.", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_bengal_melaka_surat_opium",
+      "name": "Bengal-Melaka-Surat route: opium out, sugar and calin back",
+      "route_kind": "trade",
+      "waypoints": ["bengal", "melaka", "strait_of_malacca", "cape_comorin", "surat"],
+      "legs": [
+        {"from": "bengal", "to": "melaka", "mode": "sea_open", "note": "across the Bay of Bengal"},
+        {"from": "melaka", "to": "strait_of_malacca", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_malacca", "to": "cape_comorin", "mode": "sea_open", "note": ""},
+        {"from": "cape_comorin", "to": "surat", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["opium (outward)", "sugar (return)", "calin (tin) (return)"]},
+      "carriers": ["local traders, private European ships"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Triangular country trade.",
+      "period_label": "1730s",
+      "period_start": 1720, "period_end": 1740,
+      "summary": "On the Bengal-Melaka-Surat route opium went out, and sugar and calin (tin) came back.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "On the Bengal–Melaka–Surat route opium went out, and sugar and calin came back.", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_bengal_rice_coromandel_malabar",
+      "name": "Bengal rice to the Coromandel and Malabar coasts",
+      "route_kind": "trade",
+      "waypoints": ["bengal", "coromandel", "cape_comorin", "malabar"],
+      "legs": [
+        {"from": "bengal", "to": "coromandel", "mode": "sea_coastal", "note": ""},
+        {"from": "coromandel", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "malabar", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["rice"]},
+      "carriers": ["local traders"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bulk food trade along the coast.",
+      "period_label": "18th c.",
+      "period_start": 1700, "period_end": 1750,
+      "summary": "Bengal supplied rice to both the Coromandel and Malabar coasts, so pepper-growing Malabar depended on imported food.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "Bengal provided rice to both the Coromandel and Malabar coasts", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_bengal_mocha_ginger",
+      "name": "Bengal direct to Mocha: rice, ginger, piece goods, sugar",
+      "route_kind": "trade",
+      "waypoints": ["bengal", "cape_comorin", "bab_el_mandeb", "mocha"],
+      "legs": [
+        {"from": "bengal", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "bab_el_mandeb", "mode": "sea_open", "note": "'direct' crossing of the Arabian Sea"},
+        {"from": "bab_el_mandeb", "to": "mocha", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["ginger"], "other": ["rice", "coarse piece goods", "sugar"]},
+      "carriers": ["local traders"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct long-distance trade in humble goods.",
+      "period_label": "18th c.",
+      "period_start": 1700, "period_end": 1750,
+      "summary": "Rice, ginger, coarse cloth and sugar went straight from Bengal to Mocha in the Red Sea.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "rice, ginger, coarse piece goods and sugar went direct from Bengal to Mocha in the Red Sea", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_bengal_basra",
+      "name": "Bengal to Basra: sugar and coarse cloth",
+      "route_kind": "trade",
+      "waypoints": ["bengal", "cape_comorin", "strait_of_hormuz", "basra"],
+      "legs": [
+        {"from": "bengal", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "strait_of_hormuz", "mode": "sea_open", "note": ""},
+        {"from": "strait_of_hormuz", "to": "basra", "mode": "sea_coastal", "note": "up the Gulf"}
+      ],
+      "commodities": {"spices": [], "other": ["sugar", "coarse cloth"]},
+      "carriers": ["local traders"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "18th c.",
+      "period_start": 1700, "period_end": 1750,
+      "summary": "Bengal sugar and coarse cloth went to Basra at the head of the Gulf.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "and sugar and coarse cloth to Basra.", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_hurmuz_west_coast_supplies",
+      "name": "Supplying Hurmuz: rice from Chaul, rope, iron and coconuts from Malabar",
+      "route_kind": "trade",
+      "waypoints": ["malabar", "chaul", "hormuz"],
+      "legs": [
+        {"from": "malabar", "to": "chaul", "mode": "sea_coastal", "note": "rope, iron, coconuts"},
+        {"from": "chaul", "to": "hormuz", "mode": "sea_open", "note": "rice from Chaul and other west-coast ports"}
+      ],
+      "commodities": {"spices": [], "other": ["rice", "rope", "iron", "coconuts"]},
+      "carriers": ["local traders, often in private European ships"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Provisioning trade to a port with no hinterland.",
+      "period_label": "16th-17th c.",
+      "period_start": 1500, "period_end": 1622,
+      "summary": "Hurmuz imported almost all its necessities: rice from Chaul and other Indian west-coast ports, and rope, iron and coconuts from Malabar.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "It got rice from Chaul and other ports on the Indian west coast", "page": "p.162"},
+        {"text": "Rope, iron and coconuts came from Malabar", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_punjab_grain_hurmuz",
+      "name": "Punjab grain via Sind to Hurmuz",
+      "route_kind": "trade",
+      "waypoints": ["punjab", "lahari_bandar", "hormuz"],
+      "legs": [
+        {"from": "punjab", "to": "lahari_bandar", "mode": "river", "note": "down the Indus (implied)"},
+        {"from": "lahari_bandar", "to": "hormuz", "mode": "sea_coastal", "note": "along the Makran coast"}
+      ],
+      "commodities": {"spices": [], "other": ["grain"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Provisioning trade. Hurmuz also drew grain from the Persian mainland.",
+      "period_label": "16th-17th c.",
+      "period_start": 1500, "period_end": 1622,
+      "summary": "Hurmuz drew grain from the Punjab via Sind, as well as from the Persian mainland.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "grain from the Punjab via Sind and also from the Persian mainland.", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_somali_wood_hurmuz",
+      "name": "East African (Somali) and Socotran wood via the Hadhramaut to Hurmuz",
+      "route_kind": "trade",
+      "waypoints": ["somali_coast", "socotra", "hadhramaut", "hormuz"],
+      "legs": [
+        {"from": "somali_coast", "to": "socotra", "mode": "sea_coastal", "note": "Socotra a separate source"},
+        {"from": "socotra", "to": "hadhramaut", "mode": "sea_open", "note": ""},
+        {"from": "hadhramaut", "to": "hormuz", "mode": "sea_coastal", "note": "along the Arabian coast"}
+      ],
+      "commodities": {"spices": [], "other": ["wood"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Relay trade via the Hadhramaut.",
+      "period_label": "16th-17th c.",
+      "period_start": 1500, "period_end": 1622,
+      "summary": "Hurmuz got wood from East Africa, especially the Somali coast via the Hadhramaut, and from Socotra.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "wood from East Africa, especially from the Somali coast via the Hadhramaut, and also from Socotra.", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_bandar_abbas_isfahan_tabriz_caravans",
+      "name": "Caravan route from Bandar Abbas via Kirman and Yazd to Isfahan, Tabriz and the Caucasus",
+      "route_kind": "trade",
+      "waypoints": ["bandar_abbas", "kirman", "yazd", "isfahan", "tabriz", "caucasus"],
+      "legs": [
+        {"from": "bandar_abbas", "to": "kirman", "mode": "land", "note": "caravan"},
+        {"from": "kirman", "to": "yazd", "mode": "land", "note": ""},
+        {"from": "yazd", "to": "isfahan", "mode": "land", "note": ""},
+        {"from": "isfahan", "to": "tabriz", "mode": "land", "note": ""},
+        {"from": "tabriz", "to": "caucasus", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["imported sea-borne goods", "Persian goods"]},
+      "carriers": ["caravan merchants"],
+      "vessels": ["caravan"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland caravans linking the port's foreland to distant hinterlands.",
+      "period_label": "17th-18th c.",
+      "period_start": 1622, "period_end": 1750,
+      "summary": "Bandar Abbas was the 'scale' of many routes. Caravans went to Kirman and Isfahan, and from Yazd to Tabriz and even the Caucasus. The ordering here combines the routes Pearson names into one plausible line.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "From Bandar Abbas caravan routes went off to Kirman and Isfahan, to Mashad, Bukhara and Khiva, and from Yazd to Balkh and to Qandahar, Tabriz, and even on to the Caucuses.", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_bandar_abbas_central_asia_caravans",
+      "name": "Caravan route from Bandar Abbas to Mashhad, Bukhara and Khiva",
+      "route_kind": "trade",
+      "waypoints": ["bandar_abbas", "kirman", "mashhad", "bukhara", "khiva"],
+      "legs": [
+        {"from": "bandar_abbas", "to": "kirman", "mode": "land", "note": ""},
+        {"from": "kirman", "to": "mashhad", "mode": "land", "note": ""},
+        {"from": "mashhad", "to": "bukhara", "mode": "land", "note": ""},
+        {"from": "bukhara", "to": "khiva", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["caravan merchants"],
+      "vessels": ["caravan"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland caravans.",
+      "period_label": "17th-18th c.",
+      "period_start": 1622, "period_end": 1750,
+      "summary": "Caravan routes from Bandar Abbas reached Mashhad and the Central Asian cities of Bukhara and Khiva.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "From Bandar Abbas caravan routes went off to Kirman and Isfahan, to Mashad, Bukhara and Khiva", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_yazd_balkh_qandahar_caravans",
+      "name": "Caravan routes from Yazd to Qandahar and Balkh",
+      "route_kind": "trade",
+      "waypoints": ["bandar_abbas", "kirman", "yazd", "qandahar", "balkh"],
+      "legs": [
+        {"from": "bandar_abbas", "to": "kirman", "mode": "land", "note": ""},
+        {"from": "kirman", "to": "yazd", "mode": "land", "note": ""},
+        {"from": "yazd", "to": "qandahar", "mode": "land", "note": ""},
+        {"from": "qandahar", "to": "balkh", "mode": "land", "note": "Balkh and Qandahar are separate destinations from Yazd"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["caravan merchants"],
+      "vessels": ["caravan"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland caravans.",
+      "period_label": "17th-18th c.",
+      "period_start": 1622, "period_end": 1750,
+      "summary": "From Yazd, caravan routes linked to Afghanistan at Qandahar and Balkh.",
+      "evidence": "explicit",
+      "pages": ["p.162"],
+      "quotes": [
+        {"text": "and from Yazd to Balkh and to Qandahar", "page": "p.162"}
+      ]
+    },
+    {
+      "key": "ch06_golconda_elephant_ships",
+      "name": "Golconda's elephant ships from Tenasserim, Arakan and Ceylon",
+      "route_kind": "trade",
+      "waypoints": ["tenasserim", "arakan", "masulipatnam"],
+      "legs": [
+        {"from": "tenasserim", "to": "arakan", "mode": "sea_coastal", "note": "separate sources combined; Ceylon a third source"},
+        {"from": "arakan", "to": "masulipatnam", "mode": "sea_open", "note": "Golconda's port (implied)"}
+      ],
+      "commodities": {"spices": [], "other": ["elephants", "plantains (fodder)"]},
+      "carriers": ["Sultan of Golconda"],
+      "vessels": ["large, specially strong elephant ships carrying 14-26 elephants"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal shipping. Freight of Rs 500-800 per elephant was payable only if the animal survived three days after landing.",
+      "period_label": "17th c.",
+      "period_start": 1600, "period_end": 1700,
+      "summary": "The sultan of Golconda kept several large, strongly built ships to bring 14-26 elephants at a time from Arakan, Tenasserim and Ceylon, with plantains for fodder.",
+      "evidence": "explicit",
+      "pages": ["p.163"],
+      "quotes": [
+        {"text": "The sultan of Golconda had several large ships to bring elephants from Arakan, Tenasserim and Ceylon. Each could carry ‘14 to 26 of these Vast Creatures.", "page": "p.163"},
+        {"text": "If the elephant survived the voyage and lived for three days once landed the freight was payable: between Rs 500 and 800, depending on size.", "page": "p.163"}
+      ]
+    },
+    {
+      "key": "ch06_ceylon_bengal_elephants",
+      "name": "Elephant voyage from Ceylon to Bengal (Nasib Khan's ship)",
+      "route_kind": "trade",
+      "waypoints": ["sri_lanka", "bengal"],
+      "legs": [
+        {"from": "sri_lanka", "to": "bengal", "mode": "sea_open", "note": "ship holed by an elephant about 30 leagues off shore"}
+      ],
+      "commodities": {"spices": [], "other": ["elephants"]},
+      "carriers": ["Bengal merchant Nasib Khan"],
+      "vessels": ["great ship of 500-600 tons"],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "17th c.",
+      "period_start": 1650, "period_end": 1700,
+      "summary": "Bowrey tells of a 500-600 ton ship of a Bengal merchant, homeward bound from Ceylon, holed by an elephant's tusk. The crew escaped in the boat.",
+      "evidence": "explicit",
+      "pages": ["p.163"],
+      "quotes": [
+        {"text": "In her Voyadge homeward from Cehlone, One of theire Elephants not well Secured, did, with all the force he could possibly, run his tooth through the Ship Side", "page": "p.163"}
+      ]
+    },
+    {
+      "key": "ch06_rhino_india_lisbon",
+      "name": "Rhinoceros from India to Lisbon and Italy",
+      "route_kind": "trade",
+      "waypoints": ["goa", "cape_of_good_hope", "lisbon", "rome"],
+      "legs": [
+        {"from": "goa", "to": "cape_of_good_hope", "mode": "sea_open", "note": "Indian port of embarkation not named"},
+        {"from": "cape_of_good_hope", "to": "lisbon", "mode": "sea_open", "note": ""},
+        {"from": "lisbon", "to": "rome", "mode": "sea_open", "note": "died in Italy before reaching the Pope"}
+      ],
+      "commodities": {"spices": [], "other": ["rhinoceros"]},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal gift shipment.",
+      "period_label": "early 16th c.",
+      "period_start": 1514, "period_end": 1516,
+      "summary": "Pearson mentions the rhinoceros the Portuguese shipped from India to Lisbon and then towards Italy, where it died before it could be presented to the Pope.",
+      "evidence": "explicit",
+      "pages": ["p.163"],
+      "quotes": [
+        {"text": "the rhinoceros which the Portuguese brought from India all the way to Lisbon, and then to Italy, where it died before it could be presented to the Pope.", "page": "p.163"}
+      ]
+    },
+    {
+      "key": "ch06_east_africa_red_sea_mangrove",
+      "name": "East African trade to the Red Sea and Hadhramaut: ivory and mangrove poles",
+      "route_kind": "trade",
+      "waypoints": ["mombasa", "mogadishu", "hadhramaut", "bab_el_mandeb", "jeddah"],
+      "legs": [
+        {"from": "mombasa", "to": "mogadishu", "mode": "sea_coastal", "note": "Swahili coast (ports not specified)"},
+        {"from": "mogadishu", "to": "hadhramaut", "mode": "sea_open", "note": ""},
+        {"from": "hadhramaut", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": ""},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": "Red Sea destinations not named"}
+      ],
+      "commodities": {"spices": [], "other": ["mangrove poles", "ivory"]},
+      "carriers": ["Muslim traders based in the Arabian host areas (not Swahili)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Humble bulk trade. Mangrove poles for house and ship building around Arabia were the main item by volume.",
+      "period_label": "c.1500-1800",
+      "period_start": 1500, "period_end": 1800,
+      "summary": "East African trade was mostly humble, apart from ivory. By volume its main item was mangrove poles for Arabian building and shipbuilding, carried to the Red Sea and Hadhramaut by Muslim traders based there rather than by Swahili.",
+      "evidence": "explicit",
+      "pages": ["p.163"],
+      "quotes": [
+        {"text": "The East African coast at this time continued mostly humble trade, except in ivory, to the Red Sea and Hadhramaut areas.", "page": "p.163"},
+        {"text": "the main item was mangrove poles used for house construction and ship building around the Arabian coasts", "page": "p.163"}
+      ]
+    },
+    {
+      "key": "ch06_jiddah_red_sea_spice_route",
+      "name": "Red Sea spice route via Jiddah to the eastern Mediterranean",
+      "route_kind": "trade",
+      "waypoints": ["surat", "bab_el_mandeb", "jeddah", "suez", "cairo", "alexandria"],
+      "legs": [
+        {"from": "surat", "to": "bab_el_mandeb", "mode": "sea_open", "note": "Indian origin generic; Surat representative"},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": "about 40-50 great ships a year c.1580"},
+        {"from": "jeddah", "to": "suez", "mode": "sea_coastal", "note": ""},
+        {"from": "suez", "to": "cairo", "mode": "land", "note": ""},
+        {"from": "cairo", "to": "alexandria", "mode": "river", "note": "to the eastern Mediterranean"}
+      ],
+      "commodities": {"spices": ["spices (general)", "pepper"], "other": ["merchandise"]},
+      "carriers": ["Indian and Muslim merchants", "pilgrim-traders"],
+      "vessels": ["great ships"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Major emporium trade centred on Jiddah, separate from but alongside the pilgrims' petty trade.",
+      "period_label": "16th-17th c.",
+      "period_start": 1550, "period_end": 1700,
+      "summary": "The Red Sea remained the main link between southern Eurasia and the eastern Mediterranean. Around 1580, 40-50 great ships a year brought spices and merchandise to Jiddah. In India 'a ship from Mecca or Juda' became a byword for something costly.",
+      "evidence": "explicit",
+      "pages": ["p.163-164"],
+      "quotes": [
+        {"text": "The Red Sea continued to be the major route connecting the southern part of Eurasia with the northern, that is the eastern Mediterranean.", "page": "p.163"},
+        {"text": "Around 1580 some forty or fifty great ships called each year with spices and merchandise.", "page": "p.163"}
+      ]
+    },
+    {
+      "key": "ch06_cambay_two_arms",
+      "name": "Cambay's 'two arms': Red Sea to Melaka",
+      "route_kind": "trade",
+      "waypoints": ["jeddah", "bab_el_mandeb", "cambay", "cape_comorin", "melaka"],
+      "legs": [
+        {"from": "jeddah", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": "Red Sea arm"},
+        {"from": "bab_el_mandeb", "to": "cambay", "mode": "sea_open", "note": ""},
+        {"from": "cambay", "to": "cape_comorin", "mode": "sea_coastal", "note": "Melaka arm"},
+        {"from": "cape_comorin", "to": "melaka", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["spices (general)"], "other": ["Gujarati cotton cloth"]},
+      "carriers": ["Gujarati merchants"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Gujarat's cloth-based transit trade, which was also the gateway for imports sent up country into the Mughal heartland.",
+      "period_label": "early 16th c.",
+      "period_start": 1450, "period_end": 1530,
+      "summary": "Tomé Pires described Cambay stretching one arm to the Red Sea and one to Melaka. Gujarat's huge cotton cloth output funded this axis, and Gujarat was a gateway for the hajj and for imports to the Mughal heartland.",
+      "evidence": "explicit",
+      "pages": ["p.164"],
+      "quotes": [
+        {"text": "Early in the sixteenth century Tomé Pires wrote that Cambay stretched out two arms, one to the Red Sea and one to Melaka.", "page": "p.164"}
+      ]
+    },
+    {
+      "key": "ch06_gujarati_diversion_aceh_bay",
+      "name": "Gujarati diversion from Melaka to Aceh and the Bay of Bengal",
+      "route_kind": "ban_or_diversion",
+      "waypoints": ["surat", "cape_comorin", "aceh"],
+      "legs": [
+        {"from": "surat", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "aceh", "mode": "sea_open", "note": "they also traded all round the Bay of Bengal"}
+      ],
+      "commodities": {"spices": ["pepper"], "other": ["Gujarati cloth"]},
+      "carriers": ["Gujarati merchants"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Merchants relocated away from Portuguese misrule. They remained keen and often dominant competitors of the companies.",
+      "period_label": "16th-17th c.",
+      "period_start": 1511, "period_end": 1700,
+      "summary": "Portuguese misrule pushed Gujaratis out of Melaka. They traded instead around the Bay of Bengal and in the Malay world, especially Aceh, and the companies found them formidable rivals.",
+      "evidence": "explicit",
+      "pages": ["p.164"],
+      "quotes": [
+        {"text": "Portuguese misrule made the Gujaratis move out of the latter, thus assisting in the decline of this once great port city. They traded instead all around the Bay of Bengal, and in the Malay world, especially in Aceh.", "page": "p.164"}
+      ]
+    },
+    {
+      "key": "ch06_mir_jumla_east",
+      "name": "Mir Jumla's ships eastward from Masulipatnam (1640s)",
+      "route_kind": "trade",
+      "waypoints": ["masulipatnam", "arakan", "ayutthaya", "aceh", "melaka", "johor", "banten", "makassar"],
+      "legs": [
+        {"from": "masulipatnam", "to": "arakan", "mode": "sea_open", "note": "base port implied (Golconda)"},
+        {"from": "arakan", "to": "ayutthaya", "mode": "unknown", "note": "probably via Tenasserim overland or by sea; not stated"},
+        {"from": "ayutthaya", "to": "aceh", "mode": "unknown", "note": "destinations listed, not an itinerary"},
+        {"from": "aceh", "to": "melaka", "mode": "sea_coastal", "note": ""},
+        {"from": "melaka", "to": "johor", "mode": "sea_coastal", "note": ""},
+        {"from": "johor", "to": "banten", "mode": "sea_coastal", "note": ""},
+        {"from": "banten", "to": "makassar", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper", "cloves", "nutmeg"], "other": ["Coromandel cloth (implied)", "cargoes of many owners"]},
+      "carriers": ["Mir Jumla (Persian grandee-trader)"],
+      "vessels": ["Mir Jumla's own ships"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Portfolio capitalist's fleet carrying freight for many shippers.",
+      "period_label": "1640s",
+      "period_start": 1640, "period_end": 1656,
+      "summary": "The Persian grandee-trader Mir Jumla sent his own ships, carrying many owners' cargoes, all over the ocean, including eastward to Arakan, Ayutthaya, Aceh, Melaka, Johor, Bantam and Makassar. The order shown is a mapping choice.",
+      "evidence": "explicit",
+      "pages": ["p.164"],
+      "quotes": [
+        {"text": "who in the 1640s had his own ships (though carrying cargoes belonging to many people) travelling all over the ocean: to Bengal, Surat, Arakan, Ayuthya, Aceh, Melaka, Johore, Bantam, Makassar, Ceylon, Bandar Abbas, Mocha and the Maldives.", "page": "p.164"}
+      ]
+    },
+    {
+      "key": "ch06_mir_jumla_west",
+      "name": "Mir Jumla's ships westward from Masulipatnam (1640s)",
+      "route_kind": "trade",
+      "waypoints": ["masulipatnam", "sri_lanka", "maldives", "surat", "bandar_abbas", "mocha"],
+      "legs": [
+        {"from": "masulipatnam", "to": "sri_lanka", "mode": "sea_coastal", "note": ""},
+        {"from": "sri_lanka", "to": "maldives", "mode": "sea_open", "note": ""},
+        {"from": "maldives", "to": "surat", "mode": "sea_open", "note": ""},
+        {"from": "surat", "to": "bandar_abbas", "mode": "sea_open", "note": "destinations listed, not an itinerary"},
+        {"from": "bandar_abbas", "to": "mocha", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["cargoes of many owners"]},
+      "carriers": ["Mir Jumla"],
+      "vessels": ["Mir Jumla's own ships"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Portfolio capitalist's fleet carrying freight for many shippers.",
+      "period_label": "1640s",
+      "period_start": 1640, "period_end": 1656,
+      "summary": "Mir Jumla's ships also sailed west to Ceylon, the Maldives, Surat, Bandar Abbas and Mocha, as well as to Bengal.",
+      "evidence": "explicit",
+      "pages": ["p.164"],
+      "quotes": [
+        {"text": "travelling all over the ocean: to Bengal, Surat, Arakan, Ayuthya, Aceh, Melaka, Johore, Bantam, Makassar, Ceylon, Bandar Abbas, Mocha and the Maldives.", "page": "p.164"}
+      ]
+    },
+    {
+      "key": "ch06_coromandel_cloth_for_spices",
+      "name": "Coromandel cloth for spices, diverted to Banten under the Dutch monopoly",
+      "route_kind": "ban_or_diversion",
+      "waypoints": ["coromandel", "strait_of_malacca", "banten", "moluccas"],
+      "legs": [
+        {"from": "coromandel", "to": "strait_of_malacca", "mode": "sea_open", "note": "across the Bay of Bengal"},
+        {"from": "strait_of_malacca", "to": "banten", "mode": "sea_coastal", "note": "Banten, less controlled by the VOC, became a refuge"},
+        {"from": "banten", "to": "moluccas", "mode": "sea_coastal", "note": "older direct access to fine spices declined"}
+      ],
+      "commodities": {"spices": ["cloves", "nutmeg", "mace", "pepper"], "other": ["Coromandel cloth"]},
+      "carriers": ["Coromandel (south Indian) merchants"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cloth-for-spice barter. It was squeezed by the VOC monopoly, and merchants dispersed to less-controlled ports.",
+      "period_label": "16th-17th c.",
+      "period_start": 1500, "period_end": 1682,
+      "summary": "One of Coromandel's best routes had been exchanging local cloth for spices. As the Dutch monopoly took hold this declined, but merchants dispersed to places less controlled by the VOC, such as Banten, where south Indians dominated. Indian merchants continued to circumvent Dutch blocks.",
+      "evidence": "explicit",
+      "pages": ["p.164"],
+      "quotes": [
+        {"text": "one of their best routes had been to exchange local cloths for spices. As the Dutch monopoly became relatively effective this trade declined", "page": "p.164"},
+        {"text": "An example is Banten, where south Indian merchants had a very large, even dominating, role.", "page": "p.164"}
+      ]
+    },
+    {
+      "key": "ch06_coromandel_pegu_arakan",
+      "name": "Coromandel trade around the Bay of Bengal to Burma, Arakan and Pegu",
+      "route_kind": "trade",
+      "waypoints": ["masulipatnam", "arakan", "pegu"],
+      "legs": [
+        {"from": "masulipatnam", "to": "arakan", "mode": "sea_open", "note": ""},
+        {"from": "arakan", "to": "pegu", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["Coromandel cloth"]},
+      "carriers": ["Coromandel merchants"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "17th c.",
+      "period_start": 1600, "period_end": 1700,
+      "summary": "Golconda's ports, especially Masulipatnam, traded extensively around the Bay of Bengal, for example to Burma, Arakan and Pegu.",
+      "evidence": "explicit",
+      "pages": ["p.164"],
+      "quotes": [
+        {"text": "While traders from Coromandel ports traded all around the Bay of Bengal, to Burma and Arakan and Pegu for example", "page": "p.164"}
+      ]
+    },
+    {
+      "key": "ch06_kasi_veeranna_southeast_asia",
+      "name": "Kasi Veeranna's ships from Coromandel ports to Southeast Asia",
+      "route_kind": "trade",
+      "waypoints": ["pulicat", "chennai", "tranquebar", "strait_of_malacca", "melaka"],
+      "legs": [
+        {"from": "pulicat", "to": "chennai", "mode": "sea_coastal", "note": "San Thomé also a port of departure"},
+        {"from": "chennai", "to": "tranquebar", "mode": "sea_coastal", "note": ""},
+        {"from": "tranquebar", "to": "strait_of_malacca", "mode": "sea_open", "note": ""},
+        {"from": "strait_of_malacca", "to": "melaka", "mode": "sea_coastal", "note": "mainland and island SE Asia generally; Melaka representative"}
+      ],
+      "commodities": {"spices": [], "other": ["Coromandel cotton cloth"]},
+      "carriers": ["Kasi Veeranna (Coromandel magnate)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Portfolio capitalist trading and supplying cloth to the European companies.",
+      "period_label": "mid-late 17th c.",
+      "period_start": 1650, "period_end": 1680,
+      "summary": "Kasi Veeranna, the Coromandel counterpart of Virji Vorah, sent ships to mainland and island Southeast Asia from Pulicat, Chennai, San Thomé, Tranquebar and other ports. From the 1670s he based himself in Chennai.",
+      "evidence": "explicit",
+      "pages": ["p.166"],
+      "quotes": [
+        {"text": "sent out ships to both mainland and island southeast Asia from Pulicat, Chennai, San Thome, Tranquebar and other places.", "page": "p.166"}
+      ]
+    },
+    {
+      "key": "ch06_virji_vorah_network",
+      "name": "Virji Vorah's agency network: Surat to Burhanpur and Agra, and to Calicut",
+      "route_kind": "trade",
+      "waypoints": ["calicut", "surat", "burhanpur", "agra"],
+      "legs": [
+        {"from": "calicut", "to": "surat", "mode": "sea_coastal", "note": "pepper source (implied)"},
+        {"from": "surat", "to": "burhanpur", "mode": "land", "note": ""},
+        {"from": "burhanpur", "to": "agra", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": ["pepper"], "other": ["indigo", "credit/loans"]},
+      "carriers": ["Virji Vorah and his agents"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Agency network of kin and community members. He also banked, owned ships and lent to Mughal nobles and Europeans.",
+      "period_label": "mid 17th c.",
+      "period_start": 1620, "period_end": 1665,
+      "summary": "The Jain magnate Virji Vorah of Surat, reputedly the richest man in the world, traded in indigo, pepper and much else. His agents were in Calicut, Agra, Burhanpur, interior Gujarat and all the great emporia.",
+      "evidence": "explicit",
+      "pages": ["p.166"],
+      "quotes": [
+        {"text": "He was a banker, a ship owner, a trader in indigo, pepper and many other products.", "page": "p.166"},
+        {"text": "Virji Vorah had agents or connections in Calicut, Agra, Burhanpur, all over the interior of Gujarat, and at all the great emporia around the Indian Ocean littoral.", "page": "p.166"}
+      ]
+    },
+    {
+      "key": "ch06_china_melaka",
+      "name": "Chinese trade to Melaka and Batavia",
+      "route_kind": "trade",
+      "waypoints": ["fujian", "melaka", "batavia"],
+      "legs": [
+        {"from": "fujian", "to": "melaka", "mode": "sea_open", "note": "South China Sea; Chinese ports not named"},
+        {"from": "melaka", "to": "batavia", "mode": "sea_coastal", "note": "large Chinese settler and trader population in 17th c."}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Chinese traders"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "15th-17th c.",
+      "period_start": 1450, "period_end": 1700,
+      "summary": "Although Chinese trade to the western ocean ended by the mid 15th century, Chinese merchants kept coming to Melaka, even after 1511. In the 17th century they formed a large settler-trader population in Batavia.",
+      "evidence": "explicit",
+      "pages": ["p.164"],
+      "quotes": [
+        {"text": "the Chinese continued to come as far as Melaka, and indeed some still traded there even after the Portuguese conquest in 1511.", "page": "p.164"}
+      ]
+    },
+    {
+      "key": "ch06_japan_china_silver",
+      "name": "Japanese silver to China via Fukien traders",
+      "route_kind": "trade",
+      "waypoints": ["nagasaki", "fujian"],
+      "legs": [
+        {"from": "nagasaki", "to": "fujian", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["silver"]},
+      "carriers": ["Chinese traders from Fukien", "Dutch (restricted)"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bullion trade. Japan and Spain were competitors supplying China, 'the great sink'.",
+      "period_label": "1560-1668 and later",
+      "period_start": 1560, "period_end": 1700,
+      "summary": "China's main trade was with Japan, which supplied vast quantities of silver from 1560 to 1668 and later. After Japan expelled Europeans, Fukienese traders did far better than the restricted Dutch.",
+      "evidence": "explicit",
+      "pages": ["p.164-165", "p.167"],
+      "quotes": [
+        {"text": "However, China’s main trade at this time was with Japan, from whence were brought vast quantities of silver.", "page": "p.164"},
+        {"text": "Chinese traders from Fukien were not affected by this, and they did well, much better than the Dutch, in the overseas trade of Japan.", "page": "p.165"}
+      ]
+    },
+    {
+      "key": "ch06_pedlar_bengal_masulipatnam",
+      "name": "Short-haul pedlar trade: Bengal to Masulipatnam",
+      "route_kind": "trade",
+      "waypoints": ["bengal", "masulipatnam"],
+      "legs": [
+        {"from": "bengal", "to": "masulipatnam", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["small bundles of goods"]},
+      "carriers": ["humble local pedlars"],
+      "vessels": ["tiny local vessels"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Peddling up and down the coast.",
+      "period_label": "early modern",
+      "period_start": 1500, "period_end": 1800,
+      "summary": "At the bottom of the merchant hierarchy, humble local traders made short coastal runs such as Bengal to Masulipatnam, which counted as a major voyage for some.",
+      "evidence": "explicit",
+      "pages": ["p.165"],
+      "quotes": [
+        {"text": "who traded short distances up and down the coast, say from one Indonesian island to another, or from Bengal to Masulipatnam, or Mombasa to Mogadishu", "page": "p.165"}
+      ]
+    },
+    {
+      "key": "ch06_pedlar_mombasa_mogadishu",
+      "name": "Short-haul pedlar trade: Mombasa to Mogadishu",
+      "route_kind": "trade",
+      "waypoints": ["mombasa", "mogadishu"],
+      "legs": [
+        {"from": "mombasa", "to": "mogadishu", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["small bundles of goods"]},
+      "carriers": ["humble local pedlars"],
+      "vessels": ["tiny local vessels"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Peddling along the Swahili coast.",
+      "period_label": "early modern",
+      "period_start": 1500, "period_end": 1800,
+      "summary": "A Swahili-coast example of the short coastal hops that made up much of the ocean's trade.",
+      "evidence": "explicit",
+      "pages": ["p.165"],
+      "quotes": [
+        {"text": "or from Bengal to Masulipatnam, or Mombasa to Mogadishu; indeed even these would be considered major voyages for some of these men.", "page": "p.165"}
+      ]
+    },
+    {
+      "key": "ch06_hovhannes_armenian",
+      "name": "Travels of the Armenian merchant Hovhannes (1682-93)",
+      "route_kind": "trade",
+      "waypoints": ["isfahan", "bandar_abbas", "surat", "agra", "tibet", "patna", "bengal"],
+      "legs": [
+        {"from": "isfahan", "to": "bandar_abbas", "mode": "land", "note": "from New Julfa (implied start)"},
+        {"from": "bandar_abbas", "to": "surat", "mode": "sea_open", "note": ""},
+        {"from": "surat", "to": "agra", "mode": "land", "note": "spent most of a year at Agra"},
+        {"from": "agra", "to": "tibet", "mode": "land", "note": ""},
+        {"from": "tibet", "to": "patna", "mode": "land", "note": ""},
+        {"from": "patna", "to": "bengal", "mode": "river", "note": "down the Ganges (implied)"}
+      ],
+      "commodities": {"spices": [], "other": ["various goods"]},
+      "carriers": ["Armenian agent of New Julfa merchant houses"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "Eleven years (1682-1693)",
+      "method": "Agency trade within a dispersed ethnic-religious network that used merchant manuals and intelligence from New Julfa.",
+      "period_label": "1682-1693",
+      "period_start": 1682, "period_end": 1693,
+      "summary": "Hovhannes, an agent of New Julfa houses, traded at Bandar Abbas and Surat, spent a year in Agra, went to Tibet, then to Patna and Bengal. Everywhere he was helped by fellow Armenians, who by 1700 were also freighting EIC ships in London.",
+      "evidence": "explicit",
+      "pages": ["p.165"],
+      "quotes": [
+        {"text": "During this time he visited and traded in Bandar Abbas and Surat, and then in Agra, where he spent most of a year. From there he went to Tibet, then back to India, to Patna, and then Bengal.", "page": "p.165"}
+      ]
+    },
+    {
+      "key": "ch06_bullion_levant",
+      "name": "European bullion to the East via the Levant",
+      "route_kind": "trade",
+      "waypoints": ["venice", "aleppo", "basra", "strait_of_hormuz", "surat"],
+      "legs": [
+        {"from": "venice", "to": "aleppo", "mode": "sea_open", "note": "Mediterranean to the Levant (nodes not named in this chapter)"},
+        {"from": "aleppo", "to": "basra", "mode": "land", "note": "overland; the Red Sea was the other branch"},
+        {"from": "basra", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_hormuz", "to": "surat", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["silver", "gold"]},
+      "carriers": ["Asian ships", "some European ships"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bullion-for-goods trade.",
+      "period_label": "16th-18th c.",
+      "period_start": 1550, "period_end": 1750,
+      "summary": "Contrary to received opinion, most precious metal flowing from Europe to the East went via the Levant in Asian (and some European) ships, not round the Cape. The exact Levant nodes are not named here.",
+      "evidence": "explicit",
+      "pages": ["p.167"],
+      "quotes": [
+        {"text": "the majority of the flow of precious metals from Europe to the East for most of our period did not take place in European ships via the Cape, but rather in Asian, and some European, ships via the Levant.", "page": "p.167"}
+      ]
+    },
+    {
+      "key": "ch06_bullion_manila_china",
+      "name": "American bullion via Manila to China",
+      "route_kind": "trade",
+      "waypoints": ["acapulco", "manila", "fujian"],
+      "legs": [
+        {"from": "acapulco", "to": "manila", "mode": "sea_open", "note": "Spanish carriage across the Pacific"},
+        {"from": "manila", "to": "fujian", "mode": "sea_open", "note": "Chinese traders to 'the great sink of China'"}
+      ],
+      "commodities": {"spices": [], "other": ["American silver"]},
+      "carriers": ["Spanish", "Chinese traders"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Relay. Europeans acted as 'intermediaries in the trade between the New World and China'.",
+      "period_label": "16th-18th c.",
+      "period_start": 1571, "period_end": 1800,
+      "summary": "Spanish carriers took American bullion to Manila, and Chinese traders took it on to China, the world's main silver customer.",
+      "evidence": "explicit",
+      "pages": ["p.167-168"],
+      "quotes": [
+        {"text": "Other bullion was carried by the Spanish to Manila, and from there taken by Chinese traders to the great sink of China.", "page": "p.167"}
+      ]
+    },
+    {
+      "key": "ch06_banana_indonesia_madagascar",
+      "name": "Bananas from Indonesia to Madagascar with migrants",
+      "route_kind": "migration",
+      "waypoints": ["indonesian_archipelago", "madagascar"],
+      "legs": [
+        {"from": "indonesian_archipelago", "to": "madagascar", "mode": "sea_open", "note": "route of migration not specified"}
+      ],
+      "commodities": {"spices": [], "other": ["bananas"]},
+      "carriers": ["Indonesian migrants"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Crop carried by migrating people and later improved in Africa.",
+      "period_label": "distant past",
+      "period_start": 0, "period_end": 1000,
+      "summary": "Pearson's best example of ancient crop diffusion: bananas came from Indonesia with the migrants to Madagascar and were modified and improved in Africa. Areca, from Southeast Asia, also became ubiquitous.",
+      "evidence": "explicit",
+      "pages": ["p.168"],
+      "quotes": [
+        {"text": "The best example is bananas, which came from Indonesia with the migrants to Madagascar, and subsequently were much modified and improved in Africa.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch06_crops_to_subsaharan_africa",
+      "name": "Eastern crops and livestock into sub-Saharan Africa via Hurmuz, Hadhramaut, Ethiopia and Sudan",
+      "route_kind": "diffusion",
+      "waypoints": ["hormuz", "hadhramaut", "northern_ethiopia", "sudan", "sub_saharan_africa"],
+      "legs": [
+        {"from": "hormuz", "to": "hadhramaut", "mode": "sea_coastal", "note": ""},
+        {"from": "hadhramaut", "to": "northern_ethiopia", "mode": "sea_open", "note": "across the Red Sea / Gulf of Aden"},
+        {"from": "northern_ethiopia", "to": "sudan", "mode": "land", "note": ""},
+        {"from": "sudan", "to": "sub_saharan_africa", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["bananas", "taro", "pigs", "goats", "sheep", "cattle", "chickens"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "Over many centuries",
+      "method": "Gradual diffusion.",
+      "period_label": "over many centuries",
+      "period_start": -1000, "period_end": 1500,
+      "summary": "Over many centuries sub-Saharan Africa received crops and livestock from further east via Hurmuz, the Hadhramaut, northern Ethiopia and the Sudan.",
+      "evidence": "explicit",
+      "pages": ["p.168"],
+      "quotes": [
+        {"text": "Sub-Saharan Africa over many centuries received from further east, via Hurmuz, the Hadhramaut, northern Ethiopia and then the Sudan, bananas, taro, pigs, goats, sheep, cattle, chickens.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch06_brazil_crops_chillies",
+      "name": "Brazilian crops (including hot peppers) to Africa, India and China",
+      "route_kind": "diffusion",
+      "waypoints": ["bahia", "cape_of_good_hope", "goa", "macau"],
+      "legs": [
+        {"from": "bahia", "to": "cape_of_good_hope", "mode": "sea_open", "note": "Brazil also sent to all of Africa"},
+        {"from": "cape_of_good_hope", "to": "goa", "mode": "sea_open", "note": "India"},
+        {"from": "goa", "to": "macau", "mode": "sea_open", "note": "China"}
+      ],
+      "commodities": {"spices": ["chillies (hot peppers)"], "other": ["Indian corn", "manioc", "sweet potatoes", "peanuts", "cashews", "pineapples", "papaya", "pumpkins", "squashes"]},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Crop transfer within the Portuguese network. The Spanish also spread chillies, tobacco and other American species.",
+      "period_label": "16th-17th c.",
+      "period_start": 1500, "period_end": 1700,
+      "summary": "Brazil sent American crops, including hot peppers, to all of Africa and to India and China. The Spanish spread chillies, tobacco and other species. New crops were taken up wherever a market appeared.",
+      "evidence": "explicit",
+      "pages": ["p.168"],
+      "quotes": [
+        {"text": "Brazil sent to all of Africa, and to India and China, Indian corn, manioc, sweet potatoes, peanuts, cashews, pineapples, hot peppers, papaya, pumpkins and squashes.", "page": "p.168"},
+        {"text": "The Spanish made available such American species as tobacco, chillies, pineapples, sweet potatoes, corn, avocado and guavas.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch06_tobacco_bahia_goa_macau",
+      "name": "Tobacco from Bahia to Goa (direct or via Lisbon) and on to Macau and China",
+      "route_kind": "trade",
+      "waypoints": ["bahia", "lisbon", "cape_of_good_hope", "goa", "macau"],
+      "legs": [
+        {"from": "bahia", "to": "lisbon", "mode": "sea_open", "note": "alternative: direct Bahia-Goa"},
+        {"from": "lisbon", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "goa", "mode": "sea_open", "note": ""},
+        {"from": "goa", "to": "macau", "mode": "sea_open", "note": "then into Qing China"}
+      ],
+      "commodities": {"spices": [], "other": ["tobacco"]},
+      "carriers": ["Portuguese"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Imperial trade. Indian peasants also took up cultivation by the early 17th century.",
+      "period_label": "17th c.",
+      "period_start": 1600, "period_end": 1700,
+      "summary": "Bahia was the Portuguese empire's main tobacco source. It was exported direct to Goa or via Lisbon, and onward to Macau and Qing China. Indian peasants were growing it enthusiastically by the early 17th century.",
+      "evidence": "explicit",
+      "pages": ["p.168"],
+      "quotes": [
+        {"text": "Within the Portuguese empire the main production area was Bahia, from whence it was exported either direct to Goa, or via Lisbon and so to the Indian Ocean. The Portuguese also sent it to Macau, and into Qing China.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch06_coffee_yemen_java",
+      "name": "Coffee transplanted from Yemen to VOC plantations in Java",
+      "route_kind": "diffusion",
+      "waypoints": ["mocha", "bab_el_mandeb", "java"],
+      "legs": [
+        {"from": "mocha", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": "Yemen; Mocha representative"},
+        {"from": "bab_el_mandeb", "to": "java", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["coffee"]},
+      "carriers": ["VOC"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Company plantation transplant responding to new European demand.",
+      "period_label": "c.1700-1735",
+      "period_start": 1696, "period_end": 1735,
+      "summary": "Coffee originated in Yemen. When European demand appeared around 1700, the VOC set up plantations in Java, whose output rose from under 2,000 pounds around 1715 to nearly 6 million twenty years later.",
+      "evidence": "explicit",
+      "pages": ["p.168"],
+      "quotes": [
+        {"text": "Coffee originated in Yemen, but once a demand for it appeared in Europe, around 1700, the VOC picked it up and established plantations in Java.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch06_tea_china_england",
+      "name": "EIC tea from China to England",
+      "route_kind": "trade",
+      "waypoints": ["guangzhou", "strait_of_malacca", "cape_of_good_hope", "london"],
+      "legs": [
+        {"from": "guangzhou", "to": "strait_of_malacca", "mode": "sea_open", "note": "Sunda Strait also possible; route not stated"},
+        {"from": "strait_of_malacca", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "london", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["tea"]},
+      "carriers": ["EIC"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Company import trade.",
+      "period_label": "18th c.",
+      "period_start": 1701, "period_end": 1800,
+      "summary": "In 1701 the EIC first imported over 100,000 lbs of China tea, which soon rose to over 1 million and from 1747 rarely fell under 3 million. The source stayed the same, but distribution changed.",
+      "evidence": "explicit",
+      "pages": ["p.168"],
+      "quotes": [
+        {"text": "In 1701 for the first time the EIC imported over 100,000 lbs of this mild stimulant; this soon rose to over 1 million, and from 1747 was very seldom less than 3 million.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch06_maldives_cowries",
+      "name": "Maldives cowries to the Bay of Bengal (and as far as West Africa)",
+      "route_kind": "trade",
+      "waypoints": ["maldives", "bengal"],
+      "legs": [
+        {"from": "maldives", "to": "bengal", "mode": "sea_open", "note": "cowries also reached Timbuktu, Benin and the Niger valley (route not given)"}
+      ],
+      "commodities": {"spices": [], "other": ["cowry shells (currency)"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Currency commodity, used for most African slave purchases.",
+      "period_label": "early modern",
+      "period_start": 1500, "period_end": 1800,
+      "summary": "Maldives cowries were especially used in the Bay of Bengal, but also in Timbuktu, Benin and the Ganga and Niger valleys. Most African slaves were bought with them.",
+      "evidence": "explicit",
+      "pages": ["p.168"],
+      "quotes": [
+        {"text": "They were especially prevalent in the Bay of Bengal, but they were also used in Timbuktu, Benin, and in the valleys of the Ganga and the Niger. Most African slaves were purchased with cowries.", "page": "p.168"}
+      ]
+    },
+    {
+      "key": "ch06_sealers_new_england_guangzhou",
+      "name": "New England sealers: southern ocean to Guangzhou (1770s)",
+      "route_kind": "trade",
+      "waypoints": ["new_england", "southern_ocean", "guangzhou"],
+      "legs": [
+        {"from": "new_england", "to": "southern_ocean", "mode": "sea_open", "note": ""},
+        {"from": "southern_ocean", "to": "guangzhou", "mode": "sea_open", "note": "home with tea or silk"}
+      ],
+      "commodities": {"spices": [], "other": ["seal skins", "tea (return)", "silk (return)"]},
+      "carriers": ["New England sealers"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1770s",
+      "period_start": 1770, "period_end": 1790,
+      "summary": "In the 1770s 'seal rush' New England sealers hunted in the southern ocean, sold skins in Guangzhou and took home tea or silk.",
+      "evidence": "explicit",
+      "pages": ["p.168-169"],
+      "quotes": [
+        {"text": "Sealers from New England hunted seals in the southern ocean, sold the skins in Guangzhou, and took home tea or silk.", "page": "p.169"}
+      ]
+    },
+    {
+      "key": "ch06_china_tiles_cochin",
+      "name": "Chinese willow-pattern tiles to Cochin (c.1760)",
+      "route_kind": "trade",
+      "waypoints": ["guangzhou", "strait_of_malacca", "cape_comorin", "cochin"],
+      "legs": [
+        {"from": "guangzhou", "to": "strait_of_malacca", "mode": "sea_open", "note": "Chinese port not named"},
+        {"from": "strait_of_malacca", "to": "cape_comorin", "mode": "sea_open", "note": ""},
+        {"from": "cape_comorin", "to": "cochin", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["blue and white tiles"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "c.1760",
+      "period_start": 1760, "period_end": 1760,
+      "summary": "The 250-plus Chinese blue-and-white willow-pattern tiles in the Cochin synagogue came from China around 1760.",
+      "evidence": "explicit",
+      "pages": ["p.169"],
+      "quotes": [
+        {"text": "The 250 or more blue and white willow-pattern tiles in the Cochin synagogue came from China around 1760.", "page": "p.169"}
+      ]
+    },
+    {
+      "key": "ch06_gujarat_gold_cloth",
+      "name": "Gujarati 'gold cloth' to royal buyers in Yemen, Thailand and Japan",
+      "route_kind": "trade",
+      "waypoints": ["mocha", "surat", "ayutthaya", "nagasaki"],
+      "legs": [
+        {"from": "mocha", "to": "surat", "mode": "sea_open", "note": "Surat to Yemen (Zaidi imam), shown westward"},
+        {"from": "surat", "to": "ayutthaya", "mode": "sea_open", "note": "to the king of Thailand"},
+        {"from": "ayutthaya", "to": "nagasaki", "mode": "sea_open", "note": "to the mikado of Japan"}
+      ],
+      "commodities": {"spices": [], "other": ["Gujarati gold cloth"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Luxury textile trade.",
+      "period_label": "early 18th c.",
+      "period_start": 1700, "period_end": 1730,
+      "summary": "In the early 18th century Gujarat's luxurious 'gold cloth' was bought by the Japanese mikado, the king of Thailand and the Zaidi imam of Yemen. The waypoints only join these three markets, which Pearson lists separately.",
+      "evidence": "explicit",
+      "pages": ["p.169"],
+      "quotes": [
+        {"text": "In the early eighteenth century the famous and luxurious ‘gold cloth’ of Gujarat was purchased by the mikado of Japan, the king of Thailand, and the Zaidi imam of Yemen.", "page": "p.169"}
+      ]
+    },
+    {
+      "key": "ch06_indian_hajj",
+      "name": "Indian hajj by sea: Surat to Jiddah and Mecca",
+      "route_kind": "trade",
+      "waypoints": ["surat", "bab_el_mandeb", "jeddah", "mecca"],
+      "legs": [
+        {"from": "surat", "to": "bab_el_mandeb", "mode": "sea_open", "note": "long and dangerous crossing of the Arabian Sea"},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": "Saris measured Mughal ships here in 1612"},
+        {"from": "jeddah", "to": "mecca", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["pilgrims", "pilgrims' trade goods", "religious souvenirs (return)"]},
+      "carriers": ["Indian Muslim pilgrims", "Mughal elite shipowners"],
+      "vessels": ["hajj ships of 1,000-1,500 passengers", "Mughal great ships (Rahimi, 153 ft; Muhammadi, 136 ft)"],
+      "seasonality": "Timed to the hajj; the market at Mecca ran for a few days.",
+      "duration": "",
+      "method": "Pilgrims supported themselves by trading their goods, like 'travellers' cheques'. The ships held 1,000-1,500 passengers who brought their own food.",
+      "period_label": "16th-18th c.",
+      "period_start": 1500, "period_end": 1800,
+      "summary": "About 15,000 Indians a year made the hajj, mostly by sea to the Red Sea, peddling goods along the way. Mecca held a great market during the hajj. Hajj ships carried up to 1,500 passengers, and Qazvini's handbook describes life on board.",
+      "evidence": "explicit",
+      "pages": ["p.173-174", "p.185-186", "p.188-189"],
+      "quotes": [
+        {"text": "In the early modern period some 15,000 from India undertook this pious obligation each year, out of a total of up to 200,000.", "page": "p.173"},
+        {"text": "Most of them supported themselves by trading, using their goods as needed to buy passage, food and accommodation, in a way analogous to the modern travellers’ cheque.", "page": "p.174"},
+        {"text": "The largest hajj ships could carry 1,000 or 1,500 passengers.", "page": "p.186"}
+      ]
+    },
+    {
+      "key": "ch06_southeast_asian_hajj_via_aceh",
+      "name": "Southeast Asian hajj and scholarly route via Aceh to the Red Sea",
+      "route_kind": "migration",
+      "waypoints": ["banten", "aceh", "bab_el_mandeb", "jeddah", "mecca"],
+      "legs": [
+        {"from": "banten", "to": "aceh", "mode": "sea_coastal", "note": "Javanese pilgrims stopped a while in Aceh"},
+        {"from": "aceh", "to": "bab_el_mandeb", "mode": "sea_open", "note": "across the Indian Ocean"},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": ""},
+        {"from": "jeddah", "to": "mecca", "mode": "land", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["pilgrims", "religious scholars"]},
+      "carriers": ["Javanese and Indonesian pilgrims", "Sufi scholars"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Pilgrimage and religious study. Banten received its sultan's title from Mecca in 1638.",
+      "period_label": "17th c.",
+      "period_start": 1600, "period_end": 1700,
+      "summary": "Banten kept close links with Mecca, and its prince twice made the hajj. 'Abd al-Ra'uf of Singkel studied 19 years in Mecca and then taught in Aceh, where Javanese pilgrims stopped on the way to the Red Sea. Shaykh Yusuf of Makassar did the hajj at eighteen and studied in Mecca.",
+      "evidence": "explicit",
+      "pages": ["p.174", "p.176"],
+      "quotes": [
+        {"text": "taught what he had learnt from him to the many Indonesian, especially Javanese, pilgrims who stopped for a time in Aceh on the way to the Red Sea.", "page": "p.176"},
+        {"text": "In 1638 the Meccan authorities bestowed the title of sultan on the ruler of Banten, and his son twice made the hajj.", "page": "p.174"}
+      ]
+    },
+    {
+      "key": "ch06_pegu_mecca_1581",
+      "name": "Pegu noblewomen's pilgrim ship to Mecca (1581)",
+      "route_kind": "trade",
+      "waypoints": ["pegu", "cape_comorin", "bab_el_mandeb", "jeddah"],
+      "legs": [
+        {"from": "pegu", "to": "cape_comorin", "mode": "sea_open", "note": "route not specified"},
+        {"from": "cape_comorin", "to": "bab_el_mandeb", "mode": "sea_open", "note": ""},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["very rich cargo", "rich presents"]},
+      "carriers": ["Pegu nobility"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Combined pilgrimage and cargo voyage.",
+      "period_label": "1581",
+      "period_start": 1581, "period_end": 1581,
+      "summary": "In 1581 the Portuguese saw a ship with a very rich cargo and 150 noblewomen of Pegu going to Mecca with rich presents.",
+      "evidence": "explicit",
+      "pages": ["p.174"],
+      "quotes": [
+        {"text": "In 1581 the Portuguese saw a ship, which apart from a very rich cargo had on board 150 women, these being among the most noble of the kingdom of Pegu", "page": "p.174"}
+      ]
+    },
+    {
+      "key": "ch06_suakin_diu_pilgrims",
+      "name": "Lobo's pilgrim ship from Suakin to Diu (1630s)",
+      "route_kind": "voyage",
+      "waypoints": ["suakin", "bab_el_mandeb", "diu"],
+      "legs": [
+        {"from": "suakin", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": ""},
+        {"from": "bab_el_mandeb", "to": "diu", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": ["returning hajjis"]},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Passenger voyage carrying returning pilgrims.",
+      "period_label": "1630s",
+      "period_start": 1630, "period_end": 1640,
+      "summary": "In the 1630s the Jesuit Lobo sailed from Suakin on the west coast of the Red Sea to Diu on a ship full of returning pilgrims, who shunned the Christians on board.",
+      "evidence": "explicit",
+      "pages": ["p.174"],
+      "quotes": [
+        {"text": "In the 1630s Lobo travelled by sea from Suakin, on the west coast of the Red Sea, to Diu", "page": "p.174"}
+      ]
+    },
+    {
+      "key": "ch06_ottoman_cairo_hijaz_caravan",
+      "name": "Ottoman pilgrim caravan from Cairo to the Hijaz",
+      "route_kind": "trade",
+      "waypoints": ["cairo", "mecca"],
+      "legs": [
+        {"from": "cairo", "to": "mecca", "mode": "land", "note": "caravan"}
+      ],
+      "commodities": {"spices": [], "other": ["pilgrims"]},
+      "carriers": ["Ottoman-financed caravans"],
+      "vessels": ["caravan"],
+      "seasonality": "Annual hajj",
+      "duration": "",
+      "method": "State-financed caravans.",
+      "period_label": "16th-18th c.",
+      "period_start": 1517, "period_end": 1800,
+      "summary": "As Guardians of the Holy Places, the Ottoman sultans financed the vast pilgrim caravans from Cairo and Damascus to the Hijaz.",
+      "evidence": "explicit",
+      "pages": ["p.174"],
+      "quotes": [
+        {"text": "financed the vast pilgrim caravans from Cairo and Damascus to the Hijaz.", "page": "p.174"}
+      ]
+    },
+    {
+      "key": "ch06_ottoman_damascus_hijaz_caravan",
+      "name": "Ottoman pilgrim caravan from Damascus to the Hijaz",
+      "route_kind": "trade",
+      "waypoints": ["damascus", "mecca"],
+      "legs": [
+        {"from": "damascus", "to": "mecca", "mode": "land", "note": "caravan"}
+      ],
+      "commodities": {"spices": [], "other": ["pilgrims"]},
+      "carriers": ["Ottoman-financed caravans"],
+      "vessels": ["caravan"],
+      "seasonality": "Annual hajj",
+      "duration": "",
+      "method": "State-financed caravans.",
+      "period_label": "16th-18th c.",
+      "period_start": 1517, "period_end": 1800,
+      "summary": "The second great Ottoman-financed pilgrim caravan ran from Damascus to the Hijaz.",
+      "evidence": "explicit",
+      "pages": ["p.174"],
+      "quotes": [
+        {"text": "financed the vast pilgrim caravans from Cairo and Damascus to the Hijaz.", "page": "p.174"}
+      ]
+    },
+    {
+      "key": "ch06_shaykh_yusuf_exile",
+      "name": "VOC exile of Shaykh Yusuf: Banten-Batavia-Sri Lanka-Cape",
+      "route_kind": "migration",
+      "waypoints": ["banten", "batavia", "sri_lanka", "cape_town"],
+      "legs": [
+        {"from": "banten", "to": "batavia", "mode": "sea_coastal", "note": "imprisoned in Jakarta after 1682"},
+        {"from": "batavia", "to": "sri_lanka", "mode": "sea_open", "note": "first exile"},
+        {"from": "sri_lanka", "to": "cape_town", "mode": "sea_open", "note": "1694, with 49 Muslims"}
+      ],
+      "commodities": {"spices": [], "other": ["political exiles"]},
+      "carriers": ["VOC"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Forced exile through the VOC's dispersed maritime empire.",
+      "period_label": "1682-1699",
+      "period_start": 1682, "period_end": 1699,
+      "summary": "After the VOC took Banten in 1682, Shaykh Yusuf led resistance and was imprisoned in Jakarta. He was exiled to Sri Lanka and in 1694 to the Cape with 49 followers, where he made converts before dying in 1699.",
+      "evidence": "explicit",
+      "pages": ["p.176-177"],
+      "quotes": [
+        {"text": "first to Sri Lanka, and in 1694 to the Cape Colony along with two wives, other family, and twelve disciples, a total in all of forty-nine Muslims.", "page": "p.177"}
+      ]
+    },
+    {
+      "key": "ch06_godinho_surat_gulf_1663",
+      "name": "Godinho's Muslim ship from Surat to the Gulf past Muscat and Cape Musandam (1663)",
+      "route_kind": "navigation",
+      "waypoints": ["surat", "muscat", "musandam", "strait_of_hormuz"],
+      "legs": [
+        {"from": "surat", "to": "muscat", "mode": "sea_open", "note": "becalmed near Muscat in February; north wind then drove them to Arabia in a day and a half"},
+        {"from": "muscat", "to": "musandam", "mode": "sea_coastal", "note": "bribed nakhuda sailed past Muscat; storm"},
+        {"from": "musandam", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": "model-ship 'tribute' paid to Cape Musandam"}
+      ],
+      "commodities": {"spices": [], "other": ["merchants' goods (some jettisoned)"]},
+      "carriers": ["Muslim nakhuda", "Muslim, Hindu and Christian passengers"],
+      "vessels": ["Muslim merchant ship"],
+      "seasonality": "February. The calm was 'incidental to that season'.",
+      "duration": "",
+      "method": "Passenger-merchant voyage. Rites by all faiths were used to secure winds and safe passage, including a miniature ship laden with cargo samples set adrift at Musandam.",
+      "period_label": "1663",
+      "period_start": 1663, "period_end": 1663,
+      "summary": "Disguised as a Muslim, the Jesuit Godinho sailed from Surat to the Gulf. The ship was becalmed off Muscat in February and caught by storms. At Cape Musandam all ships paid 'tribute' by launching a model ship carrying samples of their cargo.",
+      "evidence": "explicit",
+      "pages": ["p.178-181"],
+      "quotes": [
+        {"text": "In 1663 he was on a Muslim ship going from Surat to the Gulf.", "page": "p.179"},
+        {"text": "The Muslims failed to perceive that the cessation of winds was incidental to that season [it was February]", "page": "p.179"},
+        {"text": "it was a tribute all ships paid to the Masandam cape", "page": "p.181"}
+      ]
+    },
+    {
+      "key": "ch06_carre_surat_persia_1673",
+      "name": "Abbé Carré's passage from Surat to Persia (1673)",
+      "route_kind": "voyage",
+      "waypoints": ["surat", "strait_of_hormuz", "hormuz"],
+      "legs": [
+        {"from": "surat", "to": "strait_of_hormuz", "mode": "sea_open", "note": "from the Surat roadstead, with twenty merchantmen preparing to sail"},
+        {"from": "strait_of_hormuz", "to": "hormuz", "mode": "sea_coastal", "note": "'Persia'; Pearson elsewhere says Hurmuz"}
+      ],
+      "commodities": {"spices": [], "other": ["over a million écus of cargo", "500 passengers"]},
+      "carriers": ["Agha Rahimi (Surat Muslim shipowner)", "Persian merchants"],
+      "vessels": ["merchantman with 500 passengers"],
+      "seasonality": "February",
+      "duration": "About a month",
+      "method": "Chartered passenger and freight voyage. Overloading was common (four ships lost leaving Surat the previous year), cabins sold dear and fares were doubled.",
+      "period_label": "1673",
+      "period_start": 1673, "period_end": 1673,
+      "summary": "In February 1673 Carré sailed from the Surat roadstead on Agha Rahimi's ship with 500 passengers and over a million écus of cargo. Merchants forced the owner to drop extra cargo, and he doubled fares. The voyage to Persia took about a month.",
+      "evidence": "explicit",
+      "pages": ["p.182-183", "p.188"],
+      "quotes": [
+        {"text": "I went in it to the large Surat roadstead, where there were twenty merchantmen preparing to sail for many oriental countries.", "page": "p.182"},
+        {"text": "four good ships were lost last year on this account, while leaving the Surat roadstead.", "page": "p.183"}
+      ]
+    },
+    {
+      "key": "ch06_bombay_surat_coastal",
+      "name": "Bombay-Surat coastal passage",
+      "route_kind": "voyage",
+      "waypoints": ["bombay", "gandevi", "surat"],
+      "legs": [
+        {"from": "bombay", "to": "gandevi", "mode": "sea_coastal", "note": "delayed by calms and contrary winds"},
+        {"from": "gandevi", "to": "surat", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["banyan merchant on an English ship"],
+      "vessels": ["English ship"],
+      "seasonality": "",
+      "duration": "Commonly two or three days",
+      "method": "Coastal passenger voyage.",
+      "period_label": "late 18th c.",
+      "period_start": 1770, "period_end": 1800,
+      "summary": "Dean Mahomet tells of a banyan merchant on the usually two-to-three-day Bombay-Surat run. When calms delayed the ship, he would not drink the ship's water for religious reasons and nearly died before reaching Gandevi.",
+      "evidence": "explicit",
+      "pages": ["p.178"],
+      "quotes": [
+        {"text": "A considerable Banyan merchant was on his passage from Bombay to Surat, in an English ship", "page": "p.178"},
+        {"text": "which was commonly completed in two or three days", "page": "p.178"}
+      ]
+    },
+    {
+      "key": "ch06_goa_hurmuz_santa_maria",
+      "name": "Goa-Hurmuz voyage of the Santa Maria do Monte (early 16th c.)",
+      "route_kind": "trade",
+      "waypoints": ["goa", "strait_of_hormuz", "hormuz"],
+      "legs": [
+        {"from": "goa", "to": "strait_of_hormuz", "mode": "sea_open", "note": "outward 77 days"},
+        {"from": "strait_of_hormuz", "to": "hormuz", "mode": "sea_coastal", "note": "waited for the right monsoon to return"}
+      ],
+      "commodities": {"spices": [], "other": ["rice (outward)", "iron (outward)", "horses (return, 71)"]},
+      "carriers": ["Portuguese (Italian captain, Muslim crew)"],
+      "vessels": ["captured Bijapuri ship, Santa Maria do Monte (174 tons cargo)"],
+      "seasonality": "Had to wait at Hurmuz for the right monsoon to return.",
+      "duration": "77 days outward; about a year for the round trip",
+      "method": "Ordinary state and private freight voyage with a mixed crew.",
+      "period_label": "1510s",
+      "period_start": 1510, "period_end": 1520,
+      "summary": "Aubin's reconstruction of a 'normal' voyage: a captured Bijapuri ship took rice and iron from Goa to Hurmuz in 77 days, waited for the monsoon and returned with 71 horses. The round trip took a year. Its 140 people included an Italian captain, Muslim pilots and crew, and Portuguese and Armenian passengers.",
+      "evidence": "explicit",
+      "pages": ["p.184"],
+      "quotes": [
+        {"text": "With a cargo of rice and iron it took seventy-seven days to get to Hurmuz, and then had to wait for the right monsoon to get back to Goa. The whole, rather minor, voyage took a year.", "page": "p.184"}
+      ]
+    },
+    {
+      "key": "ch06_carreira_navigation_times",
+      "name": "Carreira da India navigation and voyage times (Lisbon-Goa)",
+      "route_kind": "navigation",
+      "waypoints": ["lisbon", "cape_of_good_hope", "mozambique_island", "goa"],
+      "legs": [
+        {"from": "lisbon", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "mozambique_island", "mode": "sea_coastal", "note": "up to 400 slaves added at Mozambique; storms on the bar"},
+        {"from": "mozambique_island", "to": "goa", "mode": "sea_open", "note": ""}
+      ],
+      "commodities": {"spices": ["spices (general)", "pepper"], "other": ["soldiers/passengers (500-1,000)", "slaves"]},
+      "carriers": ["Portuguese"],
+      "vessels": ["nau (crew 120-200)", "foist (smallest ever, 1535-36)"],
+      "seasonality": "Monsoon-dependent",
+      "duration": "Norm: about 180 days out, 200 back, about 500 days round trip including port time. Fastest 106 out, 130 back. 17th c.: 6-8 months out, 7-9 months back.",
+      "method": "State-run fleet. Homeward ships carried spices for private sale.",
+      "period_label": "1497-17th c.",
+      "period_start": 1497, "period_end": 1700,
+      "summary": "Gama's fastest ship needed 733 days for the round trip and he lost 63% of his men. Cabral's ships sailed 179 days out and 178-191 back. The norm became 180 out, 200 back, 500 days in all. Naus carried 500-1,000 passengers. Lobo's homeward ship feared abandonment by a consort eager to sell its spices in Portugal first.",
+      "evidence": "explicit",
+      "pages": ["p.177", "p.182", "p.185-187", "p.188"],
+      "quotes": [
+        {"text": "This became more or less the norm for the Portuguese: 180 days out,", "page": "p.186"},
+        {"text": "they would abandon us in order to reach Portugal more quickly so that those aboard could make a better sale of their spices.", "page": "p.182"},
+        {"text": "The great Portuguese naus on the outward bound voyage typically had a crew of 120–200, and 500 to 1,000 passengers, mostly soldiers.", "page": "p.186"}
+      ]
+    },
+    {
+      "key": "ch06_gama_malindi_malabar",
+      "name": "Gama's monsoon crossing from Malindi to Malabar (1498)",
+      "route_kind": "voyage",
+      "waypoints": ["malindi", "malabar"],
+      "legs": [
+        {"from": "malindi", "to": "malabar", "mode": "sea_open", "note": "racing before the monsoon"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese"],
+      "vessels": ["Gama's ships (largest 100 ft)"],
+      "seasonality": "Sailing before the monsoon",
+      "duration": "26 days, just under 200 km a day",
+      "method": "",
+      "period_label": "1498",
+      "period_start": 1498, "period_end": 1498,
+      "summary": "Ships racing before the monsoon regularly reached about 200 km a day, a speed exceptional in the Mediterranean. Gama crossed from Malindi to Malabar in 26 days.",
+      "evidence": "explicit",
+      "pages": ["p.185", "p.187"],
+      "quotes": [
+        {"text": "Vasco da Gama sped from Malindi to Malabar in 1498 in 26 days, at an average speed of just under 200 km a day.", "page": "p.187"}
+      ]
+    },
+    {
+      "key": "ch06_voc_roaring_forties",
+      "name": "VOC Europe-Asia voyages via the roaring forties",
+      "route_kind": "navigation",
+      "waypoints": ["cape_of_good_hope", "batavia"],
+      "legs": [
+        {"from": "cape_of_good_hope", "to": "batavia", "mode": "sea_open", "note": "roaring 40s; the Batavia was wrecked off Western Australia in 1629"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["VOC"],
+      "vessels": ["VOC ships up to 50+ m (Batavia, 59 m)"],
+      "seasonality": "Westerlies of the roaring forties",
+      "duration": "About 150 km a day",
+      "method": "",
+      "period_label": "17th-18th c.",
+      "period_start": 1611, "period_end": 1795,
+      "summary": "Dutch ships, using the roaring forties early on, covered about 150 km a day. They lost only about 2% of tonnage outward and 4% homeward, mostly on the south African coast. VOC ships carried about 200 people out and 110 back.",
+      "evidence": "explicit",
+      "pages": ["p.185-187"],
+      "quotes": [
+        {"text": "In the next century the Dutch ships, which had begun to use the roaring 40s very early on, covered about 150 km a day.", "page": "p.187"},
+        {"text": "they lost only a little over 2 per cent of tonnage on the outward voyages, and 4 per cent on the homeward.", "page": "p.186"}
+      ]
+    },
+    {
+      "key": "ch06_carletti_macau_melaka",
+      "name": "Carletti's Portuguese ship from Macau to Melaka with a lascar crew",
+      "route_kind": "voyage",
+      "waypoints": ["macau", "melaka"],
+      "legs": [
+        {"from": "macau", "to": "melaka", "mode": "sea_open", "note": "South China Sea"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese officers", "Arab, Indian, Turkish and Bengali sailors under a sarang"],
+      "vessels": ["Portuguese ship"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Asian crews hired monthly under their own headman (sarang).",
+      "period_label": "c.1600",
+      "period_start": 1598, "period_end": 1601,
+      "summary": "Carletti's ship from Macau to Melaka had Portuguese officers but an Arab, Indian, Turkish and Bengali crew under their sarang, whom even the captain obeyed. In 1601 Carletti went on from Goa to Portugal.",
+      "evidence": "explicit",
+      "pages": ["p.186", "p.188"],
+      "quotes": [
+        {"text": "Carletti travelled in a Portuguese ship from Macau to Melaka.", "page": "p.186"}
+      ]
+    },
+    {
+      "key": "ch06_mombasa_relief_1698",
+      "name": "Portuguese relief fleet to Mombasa (1698)",
+      "route_kind": "military",
+      "waypoints": ["goa", "mombasa"],
+      "legs": [
+        {"from": "goa", "to": "mombasa", "mode": "sea_open", "note": "origin implied"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese (largely Muslim crews)"],
+      "vessels": ["four ships"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Military relief expedition.",
+      "period_label": "1698",
+      "period_start": 1698, "period_end": 1698,
+      "summary": "The four-ship Portuguese fleet sent to relieve Mombasa from its Muslim besiegers in 1698 had 126 'white' and 376 'non-white' seamen and gunners, many of them Muslims.",
+      "evidence": "explicit",
+      "pages": ["p.186"],
+      "quotes": [
+        {"text": "On the four ships in this fleet in 1698 there were 126 ‘white’ and 376 ‘non-white’ seamen and gunners.", "page": "p.186"}
+      ]
+    },
+    {
+      "key": "ch06_sulaiman_coromandel_siam",
+      "name": "Sulaiman's English ship from Coromandel to Siam",
+      "route_kind": "voyage",
+      "waypoints": ["chennai", "andaman_islands", "ayutthaya"],
+      "legs": [
+        {"from": "chennai", "to": "andaman_islands", "mode": "sea_open", "note": "Coromandel departure (port implied from ch.5)"},
+        {"from": "andaman_islands", "to": "ayutthaya", "mode": "sea_open", "note": "becalmed; provisions ran out"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["English ship"],
+      "vessels": ["English ship"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Passenger travel on a European ship, preferred as safer from pirates.",
+      "period_label": "1685",
+      "period_start": 1685, "period_end": 1686,
+      "summary": "Local travellers increasingly chose European ships as safer. The Persian envoy Sulaiman sailed from Coromandel to Thailand on an English ship that ran short of food when the wind died.",
+      "evidence": "explicit",
+      "pages": ["p.183"],
+      "quotes": [
+        {"text": "The Persian ambassador, Sulaiman, set off from Coromandel on an English ship bound for Thailand.", "page": "p.183"}
+      ]
+    },
+    {
+      "key": "ch06_sulaiman_siam_persia",
+      "name": "Sulaiman's return voyage from Siam to Persia past the Andamans",
+      "route_kind": "voyage",
+      "waypoints": ["ayutthaya", "andaman_islands", "cape_comorin", "bandar_abbas"],
+      "legs": [
+        {"from": "ayutthaya", "to": "andaman_islands", "mode": "sea_open", "note": ""},
+        {"from": "andaman_islands", "to": "cape_comorin", "mode": "sea_open", "note": "route beyond the Andamans not given"},
+        {"from": "cape_comorin", "to": "bandar_abbas", "mode": "sea_open", "note": "Persian port not named"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic voyage.",
+      "period_label": "1680s",
+      "period_start": 1686, "period_end": 1688,
+      "summary": "Returning from Siam to Persia, Sulaiman passed the Andaman Islands, which shipping avoided because of reputed cannibals.",
+      "evidence": "explicit",
+      "pages": ["p.161"],
+      "quotes": [
+        {"text": "One of the many strange islands which we passed on our voyage [from Siam back home to Persia] was the island of Andaman.", "page": "p.161"}
+      ]
+    },
+    {
+      "key": "ch06_islam_via_trade_gujarat_indonesia",
+      "name": "Spread of Islam along trade routes from Gujarat to western Indonesia",
+      "route_kind": "migration",
+      "waypoints": ["cambay", "cape_comorin", "aceh", "java"],
+      "legs": [
+        {"from": "cambay", "to": "cape_comorin", "mode": "sea_coastal", "note": ""},
+        {"from": "cape_comorin", "to": "aceh", "mode": "sea_open", "note": ""},
+        {"from": "aceh", "to": "java", "mode": "sea_coastal", "note": "western Indonesia generally"}
+      ],
+      "commodities": {"spices": [], "other": ["Islam (carried by traders and Sufis)"]},
+      "carriers": ["new Muslim converts from Gujarat and other coastal India", "Sufi traders", "lascar-preachers"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conversion by traders and travellers who used the sea as a highway. Cacizes sailed as lascars even on Portuguese ships as far as China, Siam and Java.",
+      "period_label": "pre-1500 to 17th c.",
+      "period_start": 1300, "period_end": 1700,
+      "summary": "Western Indonesia was converted before the Iberians arrived, mostly by new Muslims from India, especially Gujarat, using trade and the sea as a highway. Many were Sufi traders rather than full-time missionaries. Jesuits complained that Muslim preachers travelled as lascars, spreading Islam wherever ships called.",
+      "evidence": "explicit",
+      "pages": ["p.170-171"],
+      "quotes": [
+        {"text": "Western Indonesia was converted before the Portuguese and Spanish arrived, mostly by new Muslims from India, especially from Gujarat and other coastal areas.", "page": "p.170"},
+        {"text": "describing again how they travel as ‘lascars, which is the same as sailors’, on Portuguese boats even, and sowed their ‘evil seed’ wherever the boat called, even as far as China, Siam and Java.", "page": "p.170"}
+      ]
+    }
+  ]
+}

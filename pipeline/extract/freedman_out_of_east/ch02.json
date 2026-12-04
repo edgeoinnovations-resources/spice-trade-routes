@@ -1,0 +1,735 @@
+{
+  "book_id": "freedman_out_of_east",
+  "chapter": {
+    "number": 2,
+    "label": "Chapter 2",
+    "title": "Medicine: Spices as Drugs",
+    "pdf_pages": [
+      59,
+      83
+    ],
+    "printed_pages": "",
+    "summary": "Chapter 2 explains spices as drugs within humoral medicine. Spices were mostly hot and dry, so they balanced cold, moist foods, and they doubled as costly cures and preventives. The chapter traces few physical routes. It shows the geography of origin built into drug names and shows that pharmacological knowledge travelled from the Arabic and Byzantine worlds into Latin Europe, about 300 texts translated in the twelfth and thirteenth centuries, partly through Constantine the African at Monte Cassino. Arab physicians added ambergris and sugar-based preparations. Exotics in European medicine came from far and wide: lapis lazuli from Afghanistan, 'Makassarene' sandalwood and Damascus rosewater in a 1348 Catalan plague remedy, mastic from Chios, Indian myrobolans, Arabian aloes and Armenian bole. They were used at centers such as Montpellier (its famous theriac) and Paris (plague pomanders). Exotics were prescribed for the rich and European herbs for the poor.",
+    "period_label": "11th-15th c. (with classical antecedents)",
+    "period_start": 1050,
+    "period_end": 1500
+  },
+  "places": [
+    {
+      "key": "afghanistan",
+      "name": "Afghanistan (lapis mines)",
+      "historical_names": [],
+      "modern_location": "Badakhshan, Afghanistan",
+      "type": "production_region",
+      "lat": 36.7,
+      "lon": 70.8,
+      "coord_confidence": "region",
+      "role": "Lapis lazuli was imported from Afghanistan in the Middle Ages. It was a regular pharmaceutical item and appears as a spice in Pegolotti's handbook.",
+      "spices": [
+        "lapis lazuli"
+      ],
+      "pages": [
+        "PDF 73",
+        "PDF 76",
+        "PDF 79"
+      ],
+      "quote": {
+        "text": "Lapis lazuli, a semiprecious stone imported in the Middle Ages from Afghanistan, was a regular item in pharmaceutical guides",
+        "page": "PDF 73"
+      }
+    },
+    {
+      "key": "europe",
+      "name": "Europe (consumer markets)",
+      "historical_names": [],
+      "modern_location": "Western and southern Europe",
+      "type": "region",
+      "lat": 47.0,
+      "lon": 6.0,
+      "coord_confidence": "region",
+      "role": "The world of European apothecaries and physicians, where 'spicer' and apothecary were barely distinguishable and imported exotics competed with domestic herbs.",
+      "spices": [],
+      "pages": [
+        "PDF 69-70"
+      ],
+      "quote": {
+        "text": "Spices were considered “exotics” according to the lore of apothecaries, as opposed to domestic European herbs",
+        "page": "PDF 70"
+      }
+    },
+    {
+      "key": "makassar",
+      "name": "Makassar",
+      "historical_names": [
+        "Makassar (as 'Makassarene' sandalwood)"
+      ],
+      "modern_location": "South Sulawesi, Indonesia",
+      "type": "port",
+      "lat": -5.13,
+      "lon": 119.41,
+      "coord_confidence": "exact",
+      "role": "Jacme d'Agramunt's 1348 plague prescription calls for 'Makassarene' sandalwood. The name evokes Makassar as the wood's origin; the book does not discuss it.",
+      "spices": [
+        "sandalwood"
+      ],
+      "pages": [
+        "PDF 74"
+      ],
+      "quote": {
+        "text": "“Makassarene” sandalwood and leaves of myrtle (1 oz.)",
+        "page": "PDF 74"
+      }
+    },
+    {
+      "key": "damascus",
+      "name": "Damascus",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 33.51,
+      "lon": 36.29,
+      "coord_confidence": "exact",
+      "role": "'Rosewater of Damascus' is an ingredient in Agramunt's plague perfume.",
+      "spices": [
+        "rosewater"
+      ],
+      "pages": [
+        "PDF 74"
+      ],
+      "quote": {
+        "text": "rosewater of Damascus in which camphor has been dissolved.",
+        "page": "PDF 74"
+      }
+    },
+    {
+      "key": "catalonia",
+      "name": "Catalonia / Crown of Aragon",
+      "historical_names": [],
+      "modern_location": "Catalonia, Spain",
+      "type": "region",
+      "lat": 41.6,
+      "lon": 1.5,
+      "coord_confidence": "region",
+      "role": "Jacme d'Agramunt wrote his plague regimen in Catalan in 1348, addressed to the king of Aragon. It prescribed incense of ambergris, aloe wood, myrrh, frankincense, storax, sandalwood and camphor.",
+      "spices": [
+        "ambergris",
+        "aloe wood",
+        "myrrh",
+        "frankincense",
+        "storax",
+        "sandalwood",
+        "camphor"
+      ],
+      "pages": [
+        "PDF 72-74"
+      ],
+      "quote": {
+        "text": "written in Catalan in 1348, the year of the Black Death.",
+        "page": "PDF 74"
+      }
+    },
+    {
+      "key": "cyprus",
+      "name": "Cyprus",
+      "historical_names": [],
+      "modern_location": "Cyprus",
+      "type": "island",
+      "lat": 35.0,
+      "lon": 33.2,
+      "coord_confidence": "region",
+      "role": "In Freedman's gloss, the source (with Crete and Turkey) of the Cistus resin called 'lapadano' in Agramunt's recipe.",
+      "spices": [
+        "cistus resin (labdanum)"
+      ],
+      "pages": [
+        "PDF 74"
+      ],
+      "quote": {
+        "text": "probably a resin derived from Cistus creticus, which grows in Cyprus, Crete, and Turkey",
+        "page": "PDF 74"
+      }
+    },
+    {
+      "key": "chios",
+      "name": "Chios",
+      "historical_names": [],
+      "modern_location": "Chios, Greece",
+      "type": "production_region",
+      "lat": 38.37,
+      "lon": 26.06,
+      "coord_confidence": "exact",
+      "role": "Source of mastic, the resinous gum cooked with nutmeg and wine against gastric distress.",
+      "spices": [
+        "mastic"
+      ],
+      "pages": [
+        "PDF 72"
+      ],
+      "quote": {
+        "text": "the resinous gum from the Greek island of Chios that has a somewhat piney flavor",
+        "page": "PDF 72"
+      }
+    },
+    {
+      "key": "india",
+      "name": "India",
+      "historical_names": [],
+      "modern_location": "Indian subcontinent",
+      "type": "region",
+      "lat": 15.0,
+      "lon": 77.0,
+      "coord_confidence": "region",
+      "role": "Source of 'Indian' exotics in apothecary shops, such as myrobolans ('Indian dried plums') and 'Indian nuts' (coconuts), and of the Asian spices in drug manuals.",
+      "spices": [
+        "myrobolans",
+        "coconut",
+        "pepper",
+        "cinnamon",
+        "nutmeg"
+      ],
+      "pages": [
+        "PDF 70",
+        "PDF 73",
+        "PDF 82"
+      ],
+      "quote": {
+        "text": "Indian dried plums called “myrobolans,”",
+        "page": "PDF 73"
+      }
+    },
+    {
+      "key": "middle_east",
+      "name": "Arabic-speaking Islamic world",
+      "historical_names": [],
+      "modern_location": "Iraq / Iran / Levant",
+      "type": "region",
+      "lat": 33.0,
+      "lon": 44.0,
+      "coord_confidence": "region",
+      "role": "The Arabic-speaking world whose physicians enriched Dioscorides and introduced ambergris and other new exotics, sugar-based syrups, juleps and electuaries, and a 'new Galenic revolution'.",
+      "spices": [
+        "ambergris",
+        "sugar"
+      ],
+      "pages": [
+        "PDF 61",
+        "PDF 71"
+      ],
+      "quote": {
+        "text": "The Arabs introduced new exotics unknown to the classical world, especially ambergris and other perfume-like ingredients.",
+        "page": "PDF 71"
+      }
+    },
+    {
+      "key": "ifriqiya",
+      "name": "North Africa (Ifriqiya)",
+      "historical_names": [],
+      "modern_location": "Tunisia",
+      "type": "region",
+      "lat": 35.7,
+      "lon": 10.1,
+      "coord_confidence": "region",
+      "role": "Home of Constantine the African, a North African Christian who knew Arabic. Ibn al-Jazzar, whose compendium he translated, is identified by the book only as an Arabic author.",
+      "spices": [],
+      "pages": [
+        "PDF 81"
+      ],
+      "quote": {
+        "text": "Constantine’s unusual background as a North African Christian familiar with Arabic gave him the ability to translate",
+        "page": "PDF 81"
+      }
+    },
+    {
+      "key": "monte_cassino",
+      "name": "Monte Cassino",
+      "historical_names": [],
+      "modern_location": "Lazio, Italy",
+      "type": "inland_city",
+      "lat": 41.49,
+      "lon": 13.81,
+      "coord_confidence": "exact",
+      "role": "The monastery where Constantine the African (d. 1087) translated Greek-via-Arabic and original Arabic medical works into Latin, including spice-based remedies for sexual problems.",
+      "spices": [],
+      "pages": [
+        "PDF 81"
+      ],
+      "quote": {
+        "text": "It may seem odd that a monk at Monte Cassino, the first monastery established by St. Benedict, should occupy himself with a work on sexuality",
+        "page": "PDF 81"
+      }
+    },
+    {
+      "key": "constantinople",
+      "name": "Constantinople",
+      "historical_names": [],
+      "modern_location": "Istanbul, Turkey",
+      "type": "port",
+      "lat": 41.01,
+      "lon": 28.98,
+      "coord_confidence": "exact",
+      "role": "Byzantine intermediaries passed drug lore to Europe. In the romance Girart de Roussillon the emperor perfumes his guests' rooms with balsam and gives them spices, balsam and theriac.",
+      "spices": [
+        "balsam",
+        "theriac"
+      ],
+      "pages": [
+        "PDF 71",
+        "PDF 77-78"
+      ],
+      "quote": {
+        "text": "their rooms are strewn with silks and scented with burning balsam",
+        "page": "PDF 77"
+      }
+    },
+    {
+      "key": "montpellier",
+      "name": "Montpellier",
+      "historical_names": [],
+      "modern_location": "Hérault, France",
+      "type": "inland_city",
+      "lat": 43.61,
+      "lon": 3.88,
+      "coord_confidence": "exact",
+      "role": "Home of a famous medical school and of the most celebrated medieval theriac, made from eighty-three ingredients, mostly aromatic exotics, and mixed in a public annual ceremony.",
+      "spices": [
+        "theriac"
+      ],
+      "pages": [
+        "PDF 76-77"
+      ],
+      "quote": {
+        "text": "Montpellier theriac contained no fewer than eighty-three ingredients, mostly aromatic exotics",
+        "page": "PDF 77"
+      }
+    },
+    {
+      "key": "paris",
+      "name": "Paris",
+      "historical_names": [],
+      "modern_location": "France",
+      "type": "inland_city",
+      "lat": 48.86,
+      "lon": 2.35,
+      "coord_confidence": "exact",
+      "role": "After the Black Death, the University of Paris medical faculty prescribed pomanders of storax, myrrh, aloe wood, ambergris, mace and sandalwood, with pure ambergris for the king and queen.",
+      "spices": [
+        "ambergris",
+        "storax",
+        "myrrh",
+        "aloe wood",
+        "mace",
+        "sandalwood"
+      ],
+      "pages": [
+        "PDF 73"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "arabia",
+      "name": "Arabia",
+      "historical_names": [],
+      "modern_location": "Arabian Peninsula (South Arabia)",
+      "type": "region",
+      "lat": 17.0,
+      "lon": 48.0,
+      "coord_confidence": "region",
+      "role": "'Arabian hepatic aloes' were one of the exotic styptics available to the English surgeon John of Arderne.",
+      "spices": [
+        "aloes"
+      ],
+      "pages": [
+        "PDF 79"
+      ],
+      "quote": {
+        "text": "such as dragon’s blood, Armenian bole (a kind of yellow compacted earth), or Arabian hepatic aloes.",
+        "page": "PDF 79"
+      }
+    },
+    {
+      "key": "armenia",
+      "name": "Armenia",
+      "historical_names": [],
+      "modern_location": "Armenia / eastern Anatolia",
+      "type": "region",
+      "lat": 40.2,
+      "lon": 44.5,
+      "coord_confidence": "region",
+      "role": "Source named in 'Armenian bole', an exotic styptic earth.",
+      "spices": [
+        "Armenian bole"
+      ],
+      "pages": [
+        "PDF 79"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "england",
+      "name": "England",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "region",
+      "lat": 52.5,
+      "lon": -1.5,
+      "coord_confidence": "region",
+      "role": "John of Arderne, a fourteenth-century English surgeon, chose between exotic styptics and English countryside herbs such as walwort.",
+      "spices": [],
+      "pages": [
+        "PDF 79"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch02_lapis_afghanistan",
+      "name": "Lapis lazuli from Afghanistan to European pharmacies",
+      "route_kind": "trade",
+      "waypoints": [
+        "afghanistan",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "afghanistan",
+          "to": "europe",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "lapis lazuli"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import of a semiprecious stone used as a drug and listed as a 'spice' by merchants",
+      "period_label": "Middle Ages (Pegolotti c. 1340)",
+      "period_start": 1100,
+      "period_end": 1500,
+      "summary": "Lapis lazuli came from Afghanistan. Circa instans prescribed it against melancholia and quartan fever, it went into compounds such as yera pigra abbatis, and Pegolotti counted it as a spice because of its high unit value and exotic origin. The route is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 73",
+        "PDF 76",
+        "PDF 79"
+      ],
+      "quotes": [
+        {
+          "text": "Lapis lazuli, a semiprecious stone imported in the Middle Ages from Afghanistan, was a regular item in pharmaceutical guides and listed as a spice in Francesco Pegolotti’s merchant handbook",
+          "page": "PDF 73"
+        }
+      ]
+    },
+    {
+      "key": "ch02_makassar_sandalwood_catalonia",
+      "name": "'Makassarene' sandalwood in a Catalan plague remedy",
+      "route_kind": "trade",
+      "waypoints": [
+        "makassar",
+        "catalonia"
+      ],
+      "legs": [
+        {
+          "from": "makassar",
+          "to": "catalonia",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "sandalwood"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Long-distance import implied by the origin-name of the ingredient",
+      "period_label": "1348",
+      "period_start": 1348,
+      "period_end": 1348,
+      "summary": "Jacme d'Agramunt's 1348 Catalan plague regimen calls for 'Makassarene' sandalwood, burned with ambergris, aloe wood, myrrh, frankincense and camphor to purify the air for great lords. The origin-name implies the wood came, or was believed to come, from Makassar. The book does not comment on the route.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 72-74"
+      ],
+      "quotes": [
+        {
+          "text": "“Makassarene” sandalwood and leaves of myrtle (1 oz.)",
+          "page": "PDF 74"
+        },
+        {
+          "text": "written in Catalan in 1348, the year of the Black Death.",
+          "page": "PDF 74"
+        }
+      ]
+    },
+    {
+      "key": "ch02_damascus_rosewater_catalonia",
+      "name": "Damascus rosewater in a Catalan plague remedy",
+      "route_kind": "trade",
+      "waypoints": [
+        "damascus",
+        "catalonia"
+      ],
+      "legs": [
+        {
+          "from": "damascus",
+          "to": "catalonia",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "rosewater",
+          "camphor"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import implied by the origin-name of the ingredient",
+      "period_label": "1348",
+      "period_start": 1348,
+      "period_end": 1348,
+      "summary": "The same 1348 plague perfume uses 'rosewater of Damascus' to bind the aromatics into pills, which implies Levantine rosewater reaching the Crown of Aragon.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 74"
+      ],
+      "quotes": [
+        {
+          "text": "rosewater of Damascus in which camphor has been dissolved.",
+          "page": "PDF 74"
+        }
+      ]
+    },
+    {
+      "key": "ch02_arabic_pharmacy_to_europe",
+      "name": "Arabic and Byzantine transmission of drug knowledge to Latin Europe",
+      "route_kind": "diffusion",
+      "waypoints": [
+        "middle_east",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "middle_east",
+          "to": "europe",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "ambergris",
+          "sugar (syrups, juleps, electuaries)"
+        ],
+        "other": [
+          "Greek and Arabic medical texts"
+        ]
+      },
+      "carriers": [
+        "Arab physicians",
+        "Byzantine intermediaries",
+        "Latin translators"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transfer of pharmacological knowledge. About 300 medical texts were translated from Arabic into Latin in the twelfth and thirteenth centuries.",
+      "period_label": "12th-13th c.",
+      "period_start": 1100,
+      "period_end": 1300,
+      "summary": "Medieval Europe learned its drug lore mainly through Arabic and Byzantine intermediaries. Arab pharmacists expanded Dioscorides (Ibn al-Baytar lists 2,324 substances), introduced ambergris and other perfume-like exotics, and developed sugar-based syrups, juleps and electuaries. This knowledge moved west through a wave of translations. No specific translation centers are named.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 61",
+        "PDF 71"
+      ],
+      "quotes": [
+        {
+          "text": "Medieval Europe obtained its knowledge of drugs largely through Arabic and Byzantine intermediaries rather than directly from Greek texts.",
+          "page": "PDF 71"
+        },
+        {
+          "text": "Some 300 medical texts were translated from Arabic into Latin in the course of the twelfth and thirteenth centuries.",
+          "page": "PDF 71"
+        }
+      ]
+    },
+    {
+      "key": "ch02_constantine_africanus",
+      "name": "Constantine the African brings Arabic medicine to Monte Cassino",
+      "route_kind": "diffusion",
+      "waypoints": [
+        "ifriqiya",
+        "monte_cassino"
+      ],
+      "legs": [
+        {
+          "from": "ifriqiya",
+          "to": "monte_cassino",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "ginger",
+          "cinnamon",
+          "cloves",
+          "long pepper",
+          "black pepper",
+          "galangal",
+          "mastic"
+        ],
+        "other": [
+          "Arabic medical texts (Ibn al-Jazzar)"
+        ]
+      },
+      "carriers": [
+        "Constantine the African"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Translation and transfer of medical knowledge, including spice-based electuaries",
+      "period_label": "late 11th c. (d. 1087)",
+      "period_start": 1060,
+      "period_end": 1087,
+      "summary": "Constantine the African, a North African Christian who knew Arabic, translated Greek medical works preserved in Arabic, and original Arabic treatises such as Ibn al-Jazzar's, at Monte Cassino. His De coitu prescribed spice electuaries for potency, and Chaucer later mocked them.",
+      "evidence": "explicit",
+      "pages": [
+        "PDF 81-82"
+      ],
+      "quotes": [
+        {
+          "text": "Constantine’s unusual background as a North African Christian familiar with Arabic gave him the ability to translate what had originally been ancient Greek medical works previously unknown in the medieval West but which earlier had been rendered into Arabic.",
+          "page": "PDF 81"
+        }
+      ]
+    },
+    {
+      "key": "ch02_asian_exotics_apothecaries",
+      "name": "Asian spices and 'Indian' exotics to European apothecaries",
+      "route_kind": "trade",
+      "waypoints": [
+        "india",
+        "europe"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "europe",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "cinnamon",
+          "nutmeg",
+          "ginger",
+          "myrobolans",
+          "coconut ('Indian nuts')",
+          "aloe wood",
+          "sandalwood"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "spicers / apothecaries (retail)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import of exotics sold by spicers and apothecaries, who were barely distinguishable in medieval Europe",
+      "period_label": "Middle Ages",
+      "period_start": 1100,
+      "period_end": 1500,
+      "summary": "Drug manuals such as Circa instans (c. 1160) favored Asian spices and 'exotics' over domestic herbs, and apothecary shelves displayed Indian myrobolans. Expensive imported spices were prescribed for the rich and local herbs ('quid pro quo') for the poor. This implies a steady supply of Asian drugs, but no route is described.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 69-73",
+        "PDF 78"
+      ],
+      "quotes": [
+        {
+          "text": "Both Asian spices and domestic herbs figured in drug manuals and physicians’ recommendations.",
+          "page": "PDF 70"
+        },
+        {
+          "text": "Indian dried plums called “myrobolans,”",
+          "page": "PDF 73"
+        }
+      ]
+    },
+    {
+      "key": "ch02_exotic_styptics_england",
+      "name": "Arabian aloes and Armenian bole in English surgery",
+      "route_kind": "trade",
+      "waypoints": [
+        "arabia",
+        "england"
+      ],
+      "legs": [
+        {
+          "from": "arabia",
+          "to": "england",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "aloes",
+          "dragon's blood"
+        ],
+        "other": [
+          "Armenian bole"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Import of exotic styptics, used for noble patients",
+      "period_label": "14th c.",
+      "period_start": 1300,
+      "period_end": 1400,
+      "summary": "John of Arderne could stop bleeding with exotic styptics: dragon's blood, Armenian bole and Arabian hepatic aloes. He also judged that English herbs worked as well or better. The origin-names imply imports. Armenia is a second origin not drawn as a separate line.",
+      "evidence": "implied",
+      "pages": [
+        "PDF 79"
+      ],
+      "quotes": [
+        {
+          "text": "such as dragon’s blood, Armenian bole (a kind of yellow compacted earth), or Arabian hepatic aloes.",
+          "page": "PDF 79"
+        }
+      ]
+    }
+  ]
+}

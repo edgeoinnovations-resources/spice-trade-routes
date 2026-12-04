@@ -1,0 +1,3861 @@
+{
+ "book_id": "beaujard_worlds_v2",
+ "chapter": {
+  "number": 21,
+  "label": "Chapter 21",
+  "title": "The Portuguese in the Indian Ocean",
+  "pdf_pages": [
+   1500,
+   1533
+  ],
+  "printed_pages": "",
+  "summary": "Beaujard shows how the Portuguese, after Dias (1487–1488), Covilham and da Gama (1498), set out to divert the spice, cloth and gold trade from Egypt and Venice. They seized hub ports at the junctions of seas and monsoons (Sofala, Kilwa, Colombo, Goa, Malacca, Muscat, Hormuz), imposed the cartaz, and made pepper a royal monopoly run by the Casa da India, buying at 6 and selling at 22 cruzados. They linked Indian cloth, Sofala gold and ivory, and Asian spices, and sent Hormuz horses to Vijayanagara via Goa. He stresses the limits of their success: smuggling, diversions (Malacca to Aceh, Diu to Surat, Hormuz to Bandar Abbas), Swahili bypass routes through the Querimbas, Angoche and the Zambezi, the Ottoman rise, and falling pepper imports by 1600. He sets this against earlier Indian Ocean piracy and the peaceful Ming fleets. A long section on Madagascar uses Portuguese sources (1500–1617) on the Muslim trading ports of Langany, Sada, Boina and Vohemar. These traded Cambay cloth for slaves, rice, wax, iron and copal, and sent red sandalwood to Cambay; the Portuguese searched in vain for ginger and cloves.",
+  "period_label": "1487–early 17th century (with 13th–15th-century background on piracy)",
+  "period_start": 1487,
+  "period_end": 1617
+ },
+ "places": [
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Home of the Casa da India (1503) and the royal pepper monopoly; Malabar pepper bought at 6 cruzados a quintal sold there for at least 22.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "PDF 1502",
+    "PDF 1504",
+    "PDF 1525-1526"
+   ],
+   "quote": {
+    "text": "the minimum price in Lisbon was 22 cruzados, thus producing a profit of 260%”",
+    "page": "PDF 1504"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [],
+   "modern_location": "Antwerp, Belgium",
+   "type": "port",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "Market where Fugger copper from Hungary was sent to pay Lisbon for spices.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 1525-1526"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hungary",
+   "name": "Hungary (copper mines)",
+   "historical_names": [],
+   "modern_location": "Central Europe (Hungarian copper mines)",
+   "type": "production_region",
+   "lat": 47.5,
+   "lon": 19.04,
+   "coord_confidence": "region",
+   "role": "Source of copper exported by the Fuggers and used to pay for Lisbon spices.",
+   "spices": [],
+   "pages": [
+    "PDF 1525"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Venice, Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Lost its spice supply when the Portuguese diverted trade; Pires said the lord of Malacca had his hand on Venice's throat.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "PDF 1502-1504",
+    "PDF 1508",
+    "PDF 1529"
+   ],
+   "quote": {
+    "text": "“To Venice, the loss of the spice trade ‘would be like the loss of milk to a newborn babe’”",
+    "page": "PDF 1503"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Venetian galleys found no pepper or spices there in 1504; declined in the first half of the sixteenth century.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "PDF 1504",
+    "PDF 1508"
+   ],
+   "quote": {
+    "text": "“in 1504, on the quays of Alexandria, the Venetian ‘galleys’ could not load any pepper or other spices”",
+    "page": "PDF 1504"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Declined with the Portuguese diversion; the Egyptian sultan sent a fleet in 1507.",
+   "spices": [],
+   "pages": [
+    "PDF 1508",
+    "PDF 1529"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "suez",
+   "name": "Suez",
+   "historical_names": [],
+   "modern_location": "Suez, Egypt",
+   "type": "port",
+   "lat": 29.97,
+   "lon": 32.53,
+   "coord_confidence": "approx",
+   "role": "Red Sea port; assumed departure point of the Egyptian (1507) and Ottoman (1538) fleets, which the text does not name.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jeddah",
+   "historical_names": [],
+   "modern_location": "Jeddah, Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Red Sea port that declined in the early sixteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 1508"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Hub the Portuguese failed to take; ships bound there were looted by Portuguese captains; captured by the Turks in 1538.",
+   "spices": [],
+   "pages": [
+    "PDF 1502",
+    "PDF 1508",
+    "PDF 1527"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Hormuz, Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "Taken in 1515 and used as a customs 'choke-point'; supplied horses to Goa and Vijayanagara; revolted in 1521–1522; traders moved to Bandar Abbas.",
+   "spices": [],
+   "pages": [
+    "PDF 1503-1504",
+    "PDF 1508",
+    "PDF 1510"
+   ],
+   "quote": {
+    "text": "with Hormuz in their hands, the Portuguese were also able “to divert the entire trade in horses to Goa”",
+    "page": "PDF 1503"
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Muscat",
+   "historical_names": [],
+   "modern_location": "Muscat, Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "Conquered by the Portuguese in 1508.",
+   "spices": [],
+   "pages": [
+    "PDF 1503"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bandar_abbas",
+   "name": "Bandar Abbas",
+   "historical_names": [],
+   "modern_location": "Bandar Abbas, Iran",
+   "type": "port",
+   "lat": 27.18,
+   "lon": 56.27,
+   "coord_confidence": "exact",
+   "role": "Mainland port to which traders moved from Hormuz to escape the Portuguese.",
+   "spices": [],
+   "pages": [
+    "PDF 1510"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "basra",
+   "name": "Basra",
+   "historical_names": [],
+   "modern_location": "Basra, Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "exact",
+   "role": "Declined during the first half of the sixteenth century.",
+   "spices": [],
+   "pages": [
+    "PDF 1508"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "Goa, India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Captured in 1510; core of the Portuguese thalassocracy and largest horse market of the subcontinent; received part of the East African trade.",
+   "spices": [],
+   "pages": [
+    "PDF 1502-1504",
+    "PDF 1509",
+    "PDF 1530"
+   ],
+   "quote": {
+    "text": "Goa was home to the largest market for horses on the Indian subcontinent.",
+    "page": "PDF 1503"
+   }
+  },
+  {
+   "key": "vijayanagara",
+   "name": "Vijayanagara",
+   "historical_names": [
+    "Vijayanāgara"
+   ],
+   "modern_location": "Hampi, Karnataka, India",
+   "type": "inland_city",
+   "lat": 15.33,
+   "lon": 76.46,
+   "coord_confidence": "exact",
+   "role": "Kingdom supplied with Hormuz horses mainly via Goa under agreements with Vira Narasimha and Krishnadeva Raya.",
+   "spices": [],
+   "pages": [
+    "PDF 1504"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bhatkal",
+   "name": "Bhatkal",
+   "historical_names": [],
+   "modern_location": "Bhatkal, Karnataka, India",
+   "type": "port",
+   "lat": 13.97,
+   "lon": 74.56,
+   "coord_confidence": "exact",
+   "role": "Vijayanagara port closely linked to Hormuz, stifled by Dom Manuel to favour Goa.",
+   "spices": [],
+   "pages": [
+    "PDF 1510"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Da Gama's landfall in 1498; bombarded in 1500, 1502 and 1504; had some 4,000 households of foreign Muslim traders; declined as the Portuguese favoured Cochin.",
+   "spices": [
+    "pepper",
+    "spices"
+   ],
+   "pages": [
+    "PDF 1502",
+    "PDF 1507-1509",
+    "PDF 1525",
+    "PDF 1531"
+   ],
+   "quote": {
+    "text": "In May 1498, Vasco da Gama cast anchor in Calicut, led by a Gujarati pilot encountered at Malindi",
+    "page": "PDF 1502"
+   }
+  },
+  {
+   "key": "cochin",
+   "name": "Cochin",
+   "historical_names": [],
+   "modern_location": "Kochi, Kerala, India",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "Port favoured by the Portuguese on the Malabar coast for pepper loading.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 1503",
+    "PDF 1509",
+    "PDF 1531"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Pepper coast: Portugal took 30% of its pepper in 1515 but only 3% by the end of the century; corsairs operated along it.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 1504",
+    "PDF 1506",
+    "PDF 1526"
+   ],
+   "quote": {
+    "text": "The Portuguese took 30 percent of Malabar’s pepper production in 1515, but only 3 percent by the end of the sixteenth century",
+    "page": "PDF 1526"
+   }
+  },
+  {
+   "key": "cannanore",
+   "name": "Cannanore",
+   "historical_names": [],
+   "modern_location": "Kannur, Kerala, India",
+   "type": "port",
+   "lat": 11.87,
+   "lon": 75.37,
+   "coord_confidence": "exact",
+   "role": "Malabar port whose Maraikkayar traders built links with the Ottomans.",
+   "spices": [],
+   "pages": [
+    "PDF 1531"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cambay",
+   "name": "Cambay",
+   "historical_names": [],
+   "modern_location": "Khambhat, Gujarat, India",
+   "type": "port",
+   "lat": 22.31,
+   "lon": 72.62,
+   "coord_confidence": "exact",
+   "role": "Gujarati textile port supplying East Africa and Madagascar; source of rupees found at Langany; markets for Malagasy red sandalwood.",
+   "spices": [
+    "red sandalwood"
+   ],
+   "pages": [
+    "PDF 1509",
+    "PDF 1516-1517",
+    "PDF 1519",
+    "PDF 1531"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu",
+   "historical_names": [],
+   "modern_location": "Diu, Gujarat, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "Gujarati port captured by the Portuguese in 1535; where the Egyptian fleet sent in 1507 was destroyed and the 1538 Ottoman attack failed; traders moved to Surat.",
+   "spices": [],
+   "pages": [
+    "PDF 1504",
+    "PDF 1510",
+    "PDF 1527",
+    "PDF 1529"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "surat",
+   "name": "Surat",
+   "historical_names": [],
+   "modern_location": "Surat, Gujarat, India",
+   "type": "port",
+   "lat": 21.17,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "Port to which traders moved from Portuguese-controlled Diu.",
+   "spices": [],
+   "pages": [
+    "PDF 1510"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "daman",
+   "name": "Daman",
+   "historical_names": [],
+   "modern_location": "Daman, India",
+   "type": "port",
+   "lat": 20.42,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "Portuguese fort in Gujarat.",
+   "spices": [],
+   "pages": [
+    "PDF 1504"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bassein",
+   "name": "Bassein",
+   "historical_names": [],
+   "modern_location": "Vasai, Maharashtra, India",
+   "type": "port",
+   "lat": 19.33,
+   "lon": 72.81,
+   "coord_confidence": "exact",
+   "role": "Portuguese fort.",
+   "spices": [],
+   "pages": [
+    "PDF 1504"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gandhar",
+   "name": "Gandhar",
+   "historical_names": [],
+   "modern_location": "Gandhar, Gujarat, India",
+   "type": "port",
+   "lat": 21.96,
+   "lon": 72.7,
+   "coord_confidence": "approx",
+   "role": "Port from which Ibn Battūta sailed in an armed fleet of four ships.",
+   "spices": [],
+   "pages": [
+    "PDF 1506"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "thana",
+   "name": "Thana",
+   "historical_names": [],
+   "modern_location": "Thane, Maharashtra, India",
+   "type": "port",
+   "lat": 19.2,
+   "lon": 72.97,
+   "coord_confidence": "exact",
+   "role": "Its prince licensed corsairs in return for all the horses they captured (Marco Polo).",
+   "spices": [],
+   "pages": [
+    "PDF 1506"
+   ],
+   "quote": {
+    "text": "The prince of Thana (near Bombay) authorized the pirates to operate from his port provided that “the corsairs gave him all the horses they captured” at sea",
+    "page": "PDF 1506"
+   }
+  },
+  {
+   "key": "honavar",
+   "name": "Honavur (Hinaūr)",
+   "historical_names": [
+    "Honavur (Hinaūr)"
+   ],
+   "modern_location": "Honnavar, Karnataka, India",
+   "type": "port",
+   "lat": 14.28,
+   "lon": 74.44,
+   "coord_confidence": "exact",
+   "role": "Its Muslim sultan attacked Sandapur (Goa) with 52 vessels, witnessed by Ibn Battūta.",
+   "spices": [],
+   "pages": [
+    "PDF 1507",
+    "PDF 1528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "fakanur",
+   "name": "Fākanūr (Baccanore)",
+   "historical_names": [],
+   "modern_location": "Barkur, Karnataka, India",
+   "type": "port",
+   "lat": 13.47,
+   "lon": 74.75,
+   "coord_confidence": "approx",
+   "role": "Its Hindu ruler kept twenty warships to make passing ships put in and pay duties.",
+   "spices": [],
+   "pages": [
+    "PDF 1507",
+    "PDF 1528"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "coromandel_coast",
+   "name": "Coromandel coast",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu / Andhra coast, India",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 80.0,
+   "coord_confidence": "region",
+   "role": "Source of Indian fabrics used by the Portuguese for gold; Marakkar traders brought its products to western India.",
+   "spices": [],
+   "pages": [
+    "PDF 1503",
+    "PDF 1509"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulicat",
+   "name": "Pulicat",
+   "historical_names": [],
+   "modern_location": "Pulicat, Tamil Nadu, India",
+   "type": "port",
+   "lat": 13.42,
+   "lon": 80.32,
+   "coord_confidence": "exact",
+   "role": "Port linked to Vijayanagara and the Malacca trade, prominent only after 1433; traders moved from it to Masulipatnam.",
+   "spices": [],
+   "pages": [
+    "PDF 1510",
+    "PDF 1531"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "masulipatnam",
+   "name": "Masulipatnam",
+   "historical_names": [],
+   "modern_location": "Machilipatnam, Andhra Pradesh, India",
+   "type": "port",
+   "lat": 16.17,
+   "lon": 81.13,
+   "coord_confidence": "exact",
+   "role": "Destination of traders leaving Pulicat.",
+   "spices": [],
+   "pages": [
+    "PDF 1510"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Source of goods carried by Marakkar traders to western India; Chinese fleets used force there.",
+   "spices": [],
+   "pages": [
+    "PDF 1507",
+    "PDF 1509"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "colombo",
+   "name": "Colombo",
+   "historical_names": [],
+   "modern_location": "Colombo, Sri Lanka",
+   "type": "port",
+   "lat": 6.94,
+   "lon": 79.84,
+   "coord_confidence": "exact",
+   "role": "Captured by the Portuguese in 1505.",
+   "spices": [],
+   "pages": [
+    "PDF 1502"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Malacca",
+   "historical_names": [],
+   "modern_location": "Melaka, Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Captured in 1511; Pires said its lord had his hand on Venice's throat; its fall scattered Muslim merchants to Aceh, Johor, Brunei and Banten.",
+   "spices": [
+    "spices"
+   ],
+   "pages": [
+    "PDF 1503",
+    "PDF 1509",
+    "PDF 1525",
+    "PDF 1527"
+   ],
+   "quote": {
+    "text": "“Whoever is lord of [this port],” writes Pires, “has his hand on the throat of Venice,”",
+    "page": "PDF 1503"
+   }
+  },
+  {
+   "key": "aceh",
+   "name": "Aceh",
+   "historical_names": [],
+   "modern_location": "Banda Aceh, Sumatra",
+   "type": "port",
+   "lat": 5.55,
+   "lon": 95.32,
+   "coord_confidence": "exact",
+   "role": "Became the dominant sultanate after Muslim merchants left Portuguese Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1509-1510"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "johor",
+   "name": "Johor",
+   "historical_names": [],
+   "modern_location": "Johor, Malaysia",
+   "type": "port",
+   "lat": 1.6,
+   "lon": 103.9,
+   "coord_confidence": "approx",
+   "role": "Rose after the capture of Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1509"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brunei",
+   "name": "Brunei",
+   "historical_names": [],
+   "modern_location": "Brunei, Borneo",
+   "type": "port",
+   "lat": 4.94,
+   "lon": 114.95,
+   "coord_confidence": "exact",
+   "role": "Rose after the capture of Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1509"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "banten",
+   "name": "Banten",
+   "historical_names": [],
+   "modern_location": "Banten, West Java",
+   "type": "port",
+   "lat": -6.03,
+   "lon": 106.16,
+   "coord_confidence": "exact",
+   "role": "Rose after the capture of Malacca.",
+   "spices": [],
+   "pages": [
+    "PDF 1509"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "macau",
+   "name": "Macao",
+   "historical_names": [],
+   "modern_location": "Macau, China",
+   "type": "port",
+   "lat": 22.19,
+   "lon": 113.54,
+   "coord_confidence": "exact",
+   "role": "Portuguese allowed to settle in 1557; licences sold there let Chinese merchants evade the Ming ban.",
+   "spices": [],
+   "pages": [
+    "PDF 1503",
+    "PDF 1527"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "manila",
+   "name": "Manila (Philippines)",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "port",
+   "lat": 14.59,
+   "lon": 120.97,
+   "coord_confidence": "approx",
+   "role": "The Philippines joined Spain's empire in 1565; American silver crossed the Pacific to eastern Asia.",
+   "spices": [],
+   "pages": [
+    "PDF 1511"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "acapulco",
+   "name": "Acapulco (New Spain)",
+   "historical_names": [],
+   "modern_location": "Acapulco, Mexico",
+   "type": "port",
+   "lat": 16.85,
+   "lon": -99.89,
+   "coord_confidence": "approx",
+   "role": "Represents the American end of the Pacific silver route (port not named in the text).",
+   "spices": [],
+   "pages": [
+    "PDF 1511"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_china_coast",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "South China coast",
+   "type": "region",
+   "lat": 26.0,
+   "lon": 119.3,
+   "coord_confidence": "region",
+   "role": "Origin of the Ming fleets of 1405–1431.",
+   "spices": [],
+   "pages": [
+    "PDF 1507"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "island",
+   "lat": 0.5,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Where the Ming fleets used force.",
+   "spices": [],
+   "pages": [
+    "PDF 1507"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malindi",
+   "name": "Malindi",
+   "historical_names": [
+    "Melinde"
+   ],
+   "modern_location": "Malindi, Kenya",
+   "type": "port",
+   "lat": -3.22,
+   "lon": 40.12,
+   "coord_confidence": "exact",
+   "role": "Where da Gama found his Gujarati pilot; Portuguese ally that shared in Mombasa's booty; its Arabs traded to Madagascar and bought Hova slaves.",
+   "spices": [],
+   "pages": [
+    "PDF 1502-1503",
+    "PDF 1516-1518",
+    "PDF 1521-1522",
+    "PDF 1531"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Mombasa",
+   "historical_names": [
+    "Mombaz"
+   ],
+   "modern_location": "Mombasa, Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "Sacked by Almeida's fleet in 1505 (and again 1528, 1586) but quickly rebuilt; its dhows traded Cambay textiles in Madagascar.",
+   "spices": [],
+   "pages": [
+    "PDF 1503",
+    "PDF 1516-1518",
+    "PDF 1526"
+   ],
+   "quote": {
+    "text": "When the people of Mombasa came back to their fire-blackened city, they found no living thing there",
+    "page": "PDF 1503"
+   }
+  },
+  {
+   "key": "mogadishu",
+   "name": "Mogadishu",
+   "historical_names": [],
+   "modern_location": "Mogadishu, Somalia",
+   "type": "port",
+   "lat": 2.04,
+   "lon": 45.34,
+   "coord_confidence": "exact",
+   "role": "One of the towns whose trade with Madagascar centred on Sada.",
+   "spices": [],
+   "pages": [
+    "PDF 1518"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pate",
+   "name": "Pate",
+   "historical_names": [],
+   "modern_location": "Pate Island, Kenya",
+   "type": "port",
+   "lat": -2.1,
+   "lon": 41.0,
+   "coord_confidence": "exact",
+   "role": "Developed local textile production under Portuguese restrictions; gained from the restructured networks.",
+   "spices": [],
+   "pages": [
+    "PDF 1509",
+    "PDF 1530-1531"
+   ],
+   "quote": {
+    "text": "local textile production developed, especially at Pate, where this industry was in the hands of high-status groups.",
+    "page": "PDF 1509"
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa",
+   "historical_names": [],
+   "modern_location": "Kilwa Kisiwani, Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "Taken and looted by Almeida's fleet in 1505; stronghold abandoned in 1511; Swahili merchants left it for alternative routes.",
+   "spices": [],
+   "pages": [
+    "PDF 1503",
+    "PDF 1509",
+    "PDF 1530"
+   ],
+   "quote": {
+    "text": "On the East African coast, the men of the fleet of Francisco de Almeida took Kilwa in 1505 (Sofala had been occupied in 1503), looted the town, and left a garrison there.",
+    "page": "PDF 1503"
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Sofala, Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "Occupied 1503; gold and ivory bought with Indian cloth; Cambay cloth marked up forty times in 1530; royal ivory monopoly undermined by the captain's private trade.",
+   "spices": [],
+   "pages": [
+    "PDF 1503-1504",
+    "PDF 1508",
+    "PDF 1528",
+    "PDF 1530-1531"
+   ],
+   "quote": {
+    "text": "At Sofala, in 1548, “there was not a single tusk available for the royal export monopoly on ivory, while the captain of the port was shipping huge quantities on his own account”",
+    "page": "PDF 1530"
+   }
+  },
+  {
+   "key": "monomotapa",
+   "name": "Monomotapa / Zimbabwe goldfields",
+   "historical_names": [
+    "Manica"
+   ],
+   "modern_location": "Zimbabwe plateau",
+   "type": "production_region",
+   "lat": -18.0,
+   "lon": 31.5,
+   "coord_confidence": "region",
+   "role": "Gold-producing interior whose output and exports fell under Portuguese pressure; Swahili traders advanced cloth and beads on credit.",
+   "spices": [],
+   "pages": [
+    "PDF 1508",
+    "PDF 1526",
+    "PDF 1529"
+   ],
+   "quote": {
+    "text": "The Portuguese were clearly partly responsible for a decrease in gold production and exports in Zimbabwe and on the Sofala coast.",
+    "page": "PDF 1508"
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique Island",
+   "historical_names": [],
+   "modern_location": "Ilha de Moçambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "exact",
+   "role": "Portuguese base that had to import food from Madagascar; base for the reconnaissance of Madagascar (1506–1515).",
+   "spices": [],
+   "pages": [
+    "PDF 1509",
+    "PDF 1513",
+    "PDF 1519",
+    "PDF 1524"
+   ],
+   "quote": {
+    "text": "their failure to subdue the coast opposite Mozambique Island forced them to import food from Madagascar.",
+    "page": "PDF 1509"
+   }
+  },
+  {
+   "key": "querimba_islands",
+   "name": "Querimba Islands",
+   "historical_names": [],
+   "modern_location": "Quirimbas, Mozambique",
+   "type": "island",
+   "lat": -12.4,
+   "lon": 40.6,
+   "coord_confidence": "region",
+   "role": "Alternative Swahili trading area; textile manufacture and ivory storage (1523).",
+   "spices": [],
+   "pages": [
+    "PDF 1530"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "angoche",
+   "name": "Angoche",
+   "historical_names": [],
+   "modern_location": "Angoche, Mozambique",
+   "type": "port",
+   "lat": -16.23,
+   "lon": 39.91,
+   "coord_confidence": "exact",
+   "role": "Alternative Swahili trade outlet avoiding Portuguese Sofala.",
+   "spices": [],
+   "pages": [
+    "PDF 1530"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sena",
+   "name": "Sena (Zambezi valley)",
+   "historical_names": [],
+   "modern_location": "Sena, Mozambique",
+   "type": "inland_city",
+   "lat": -17.44,
+   "lon": 35.03,
+   "coord_confidence": "exact",
+   "role": "Zambezi valley route developed by the Swahili; outpost founded by the captain of Sofala in 1531 at an existing Muslim village.",
+   "spices": [],
+   "pages": [
+    "PDF 1530"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar (Saint Lawrence Island)",
+   "historical_names": [
+    "Saint Lawrence Island",
+    "Comorbinam",
+    "Madagasraz"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Sighted by Diogo Dias in 1500; its trading-port 'Moors' exported red sandalwood, slaves, rice, wax and copal.",
+   "spices": [
+    "red sandalwood",
+    "ginger"
+   ],
+   "pages": [
+    "PDF 1513",
+    "PDF 1516",
+    "PDF 1520"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "st_augustine_bay",
+   "name": "Bay of Saint Augustine",
+   "historical_names": [
+    "bahia fermosa"
+   ],
+   "modern_location": "Southwestern Madagascar",
+   "type": "port",
+   "lat": -23.55,
+   "lon": 43.75,
+   "coord_confidence": "approx",
+   "role": "Where Ruy Pereira met Malagasy with silver bangles in 1506 and learned of ginger and cloves.",
+   "spices": [
+    "ginger",
+    "cloves"
+   ],
+   "pages": [
+    "PDF 1513-1514"
+   ],
+   "quote": {
+    "text": "He found a kind of gall-nut there which smelled like cloves.",
+    "page": "PDF 1514"
+   }
+  },
+  {
+   "key": "boina_bay",
+   "name": "Bay of Boina (Mazalagem / Antsoheribory)",
+   "historical_names": [
+    "Mazalagem",
+    "Manzalage",
+    "Massalagem"
+   ],
+   "modern_location": "Northwestern Madagascar",
+   "type": "port",
+   "lat": -15.75,
+   "lon": 46.3,
+   "coord_confidence": "approx",
+   "role": "Muslim 'town' burned by da Cunha in 1506; later Mazalagem, where Hova slaves were sold to Malindi Arabs.",
+   "spices": [],
+   "pages": [
+    "PDF 1515",
+    "PDF 1521-1522"
+   ],
+   "quote": {
+    "text": "these [Hova] people are sold at Mazalagem [Boina] to the Arabs of Malindi.",
+    "page": "PDF 1522"
+   }
+  },
+  {
+   "key": "langany",
+   "name": "Langany (Lulangane, Nosy Manja)",
+   "historical_names": [
+    "Lulamguane",
+    "Lulangany",
+    "Langany (Lulangane, Nosy Manja)"
+   ],
+   "modern_location": "Mahajamba Bay, northwestern Madagascar",
+   "type": "port",
+   "lat": -15.3,
+   "lon": 47.05,
+   "coord_confidence": "approx",
+   "role": "Muslim 'capital' on Nosy Manja sacked by da Cunha in 1506; rich in cloth, silver, gold and rice; traded with Malindi and Mombasa.",
+   "spices": [],
+   "pages": [
+    "PDF 1515-1517",
+    "PDF 1521"
+   ],
+   "quote": {
+    "text": "they found a great deal of cloth, silver and gold, for the ships from Melinde and Mombasa come there to trade and in exchange for these things take away slaves and provisions.",
+    "page": "PDF 1516"
+   }
+  },
+  {
+   "key": "sada_bay",
+   "name": "Sada (Çada)",
+   "historical_names": [
+    "Çada"
+   ],
+   "modern_location": "Anorontsangana or Ampasindava Bay, northwestern Madagascar",
+   "type": "port",
+   "lat": -13.75,
+   "lon": 47.95,
+   "coord_confidence": "approx",
+   "role": "Main exchange point for Malindi, Mombasa and Mogadishu; ships came for slaves, food and iron; burned by the Portuguese.",
+   "spices": [],
+   "pages": [
+    "PDF 1518",
+    "PDF 1533"
+   ],
+   "quote": {
+    "text": "because the principal exchange of all places on the coast of Melinde, Mombasa and Mogadishu is established there",
+    "page": "PDF 1518"
+   }
+  },
+  {
+   "key": "cap_d_ambre",
+   "name": "Cap d'Ambre",
+   "historical_names": [],
+   "modern_location": "Northern tip of Madagascar",
+   "type": "cape",
+   "lat": -11.95,
+   "lon": 49.26,
+   "coord_confidence": "exact",
+   "role": "Rounded only by Gomes d'Abreu's ship in 1506.",
+   "spices": [],
+   "pages": [
+    "PDF 1519"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "matatana",
+   "name": "Matatàña River mouth",
+   "historical_names": [],
+   "modern_location": "Southeastern Madagascar",
+   "type": "port",
+   "lat": -22.35,
+   "lon": 47.85,
+   "coord_confidence": "approx",
+   "role": "Where Gomes d'Abreu was welcomed and died; Luis Figueira's short-lived fort (1514–1515).",
+   "spices": [],
+   "pages": [
+    "PDF 1518-1519",
+    "PDF 1532-1533"
+   ],
+   "quote": {
+    "text": "Finding almost nothing to buy, he returned to Mozambique in June 1515.",
+    "page": "PDF 1519"
+   }
+  },
+  {
+   "key": "vohemar",
+   "name": "Vohemar (Bemaro / Bimaro)",
+   "historical_names": [
+    "Bemaro",
+    "Bimaro"
+   ],
+   "modern_location": "Northeastern Madagascar",
+   "type": "port",
+   "lat": -13.36,
+   "lon": 50.0,
+   "coord_confidence": "exact",
+   "role": "Malindi-founded Muslim town where Pedro Anes bought 'amber' (copal) in 1514.",
+   "spices": [],
+   "pages": [
+    "PDF 1519",
+    "PDF 1521"
+   ],
+   "quote": {
+    "text": "Pedro Anes (Pedreanes) stopped at Bemaro (Vohemar) where he bought “much amber,” which was copal resin.",
+    "page": "PDF 1519"
+   }
+  },
+  {
+   "key": "anosy",
+   "name": "Anosy",
+   "historical_names": [],
+   "modern_location": "Southeastern Madagascar",
+   "type": "region",
+   "lat": -24.9,
+   "lon": 46.9,
+   "coord_confidence": "region",
+   "role": "Reached by Diego Lopes de Sequeira's ship in 1508.",
+   "spices": [],
+   "pages": [
+    "PDF 1519"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "imerina",
+   "name": "Hova kingdom (Imerina)",
+   "historical_names": [
+    "Hova"
+   ],
+   "modern_location": "Central highlands of Madagascar",
+   "type": "region",
+   "lat": -18.9,
+   "lon": 47.5,
+   "coord_confidence": "region",
+   "role": "Interior kingdom whose people were sold as slaves at Mazalagem.",
+   "spices": [],
+   "pages": [
+    "PDF 1522"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ethiopia",
+   "name": "Ethiopia",
+   "historical_names": [],
+   "modern_location": "Ethiopian highlands",
+   "type": "region",
+   "lat": 11.5,
+   "lon": 39.5,
+   "coord_confidence": "region",
+   "role": "Where Pero de Covilham ended his journey and died.",
+   "spices": [],
+   "pages": [
+    "PDF 1524"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Rounded by Dias (1487–1488) and da Gama (1498); the Cape route proved less favourable than expected.",
+   "spices": [],
+   "pages": [
+    "PDF 1502",
+    "PDF 1510",
+    "PDF 1524"
+   ],
+   "quote": {
+    "text": "The use of the Cape of Good Hope route ultimately proved less favorable than previously thought.",
+    "page": "PDF 1510"
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Spain/Morocco",
+   "type": "strait",
+   "lat": 35.97,
+   "lon": -5.5,
+   "coord_confidence": "exact",
+   "role": "Geographic chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen/Djibouti",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.4,
+   "coord_confidence": "exact",
+   "role": "Geographic chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran/Oman",
+   "type": "strait",
+   "lat": 26.6,
+   "lon": 56.4,
+   "coord_confidence": "exact",
+   "role": "Geographic chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Malaysia/Sumatra",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.3,
+   "coord_confidence": "region",
+   "role": "Pirate-infested zone since al-Sīrāfī's time; geographic chokepoint.",
+   "spices": [],
+   "pages": [
+    "PDF 1505"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore_strait",
+   "name": "Singapore Strait",
+   "historical_names": [],
+   "modern_location": "Singapore",
+   "type": "strait",
+   "lat": 1.2,
+   "lon": 104.0,
+   "coord_confidence": "exact",
+   "role": "Geographic chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Kanyakumari, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Geographic chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palk_strait",
+   "name": "Palk Strait",
+   "historical_names": [],
+   "modern_location": "India/Sri Lanka",
+   "type": "strait",
+   "lat": 9.9,
+   "lon": 79.6,
+   "coord_confidence": "exact",
+   "role": "Geographic chokepoint.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch21_dias_1487",
+   "name": "Bartolomeu Dias rounds the Cape of Good Hope (1487–1488)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese (Bartolomeu Dias, sent by João II)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1487–1488",
+   "period_start": 1487,
+   "period_end": 1488,
+   "summary": "Dias, sent by João II, was the first to round the Cape of Good Hope in 1487–1488. Da Gama used what he learned, and Rosselli's 1492–1493 printed map showed the rounding.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1502",
+    "PDF 1524-1525"
+   ],
+   "quotes": [
+    {
+     "text": "The first to round the Cape of Good Hope was Bartolomeu Dias; he was sent by João II of Portugal, the architect of the Portuguese advance toward the Indian Ocean, in 1487–1488.",
+     "page": "PDF 1524"
+    }
+   ]
+  },
+  {
+   "key": "ch21_covilham_1487",
+   "name": "Pero de Covilham's reconnaissance: Egypt, Aden, Malabar, Ethiopia",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "strait_of_gibraltar",
+    "alexandria",
+    "cairo",
+    "suez",
+    "bab_el_mandeb",
+    "aden",
+    "malabar",
+    "ethiopia"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "alexandria",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "cairo",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "suez",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "suez",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "malabar",
+     "to": "ethiopia",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Pero de Covilham"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Intelligence-gathering journey on the existing Muslim trade routes.",
+   "period_label": "1487–c. 1494",
+   "period_start": 1487,
+   "period_end": 1494,
+   "summary": "Covilham sailed to Egypt and Aden in 1487, reached the Malabar coast and returned via Ethiopia, where he died. He may have sent a report on the western Indian Ocean to Lisbon through a Jewish emissary, though this is uncertain. Da Gama may have used it. Waypoints between Egypt and Aden are inferred.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1502",
+    "PDF 1524"
+   ],
+   "quotes": [
+    {
+     "text": "Pero de Covilham sailed to Egypt and Aden in 1487. He reached the coast of Malabar, and returned via Ethiopia, where he died,",
+     "page": "PDF 1524"
+    }
+   ]
+  },
+  {
+   "key": "ch21_da_gama_1498",
+   "name": "Vasco da Gama's voyage to Calicut (1498)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "malindi",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malindi",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices",
+     "pepper"
+    ],
+    "other": [
+     "Portuguese trade goods (unimpressive to Calicut)"
+    ]
+   },
+   "carriers": [
+    "Portuguese fleet of Vasco da Gama",
+    "Gujarati pilot from Malindi"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploration to divert the spice, cloth and gold trade from western Asia, Egypt and Venice.",
+   "period_label": "1497–1498",
+   "period_start": 1497,
+   "period_end": 1499,
+   "summary": "To capture the spice, cloth and gold trade from Egypt and Venice, da Gama rounded the Cape in 1498. At Malindi he took on a Gujarati pilot (not Ibn Mājid) and reached Calicut in May 1498. Calicut's ruler was unimpressed by Portuguese goods, but da Gama left with some spices.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1502"
+   ],
+   "quotes": [
+    {
+     "text": "Seeking to divert the trade in spices, cloth, and gold to their advantage – to the detriment of western Asia, Egypt, and Venice – the Portuguese rounded the Cape of Good Hope in 1498",
+     "page": "PDF 1502"
+    },
+    {
+     "text": "In May 1498, Vasco da Gama cast anchor in Calicut, led by a Gujarati pilot encountered at Malindi",
+     "page": "PDF 1502"
+    },
+    {
+     "text": "The ruler of Calicut and his entourage were far from impressed by the products brought by the Portuguese, who nevertheless left with some spices.",
+     "page": "PDF 1502"
+    }
+   ]
+  },
+  {
+   "key": "ch21_calicut_bombardments",
+   "name": "Portuguese fleets against Calicut (1500–1504)",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Pedro Alvares Cabral (1500)",
+    "Vasco da Gama (1502)",
+    "Lopo Soares (1504)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1500–1504",
+   "period_start": 1500,
+   "period_end": 1504,
+   "summary": "After forty Portuguese were killed at Calicut in 1500, Cabral sank all the Arab ships in the port and bombarded the city. Da Gama bombarded it again in 1502 and Lopo Soares in 1504. Calicut refused to expel its 4,000 households of foreign Muslims, and two Milanese deserters helped it cast 300 cannon.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1502",
+    "PDF 1507-1508",
+    "PDF 1525"
+   ],
+   "quotes": [
+    {
+     "text": "they failed in Aden and Calicut (where as early as 1500 Pedro Alvares Cabral had sunk all the Arab vessels present in the port, and then bombarded the city)",
+     "page": "PDF 1502"
+    },
+    {
+     "text": "Two manufacturers from Milan deserted the Portuguese in 1503 and enabled the ruler of Calicut to forge 300 cannons for his fleet",
+     "page": "PDF 1525"
+    }
+   ]
+  },
+  {
+   "key": "ch21_almeida_east_africa_1505",
+   "name": "Almeida's fleet sacks Kilwa and Mombasa (1505)",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "sofala",
+    "kilwa",
+    "mombasa",
+    "malindi"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "sofala",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sofala",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "booty (mainly textiles)",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Portuguese fleet of Francisco de Almeida"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Loot, garrisons and forced monopoly replacing the peaceful gold trade of 1501–1502.",
+   "period_label": "1503–1505",
+   "period_start": 1503,
+   "period_end": 1505,
+   "summary": "Sofala was occupied in 1503. In 1505 Almeida's fleet took and looted Kilwa, left a garrison, and then looted and burned Mombasa. Their ally the sultan of Malindi got a share of the booty, mainly textiles. Godinho dates the switch from peaceful gold trading at Sofala to plunder from Almeida's arrival.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1503",
+    "PDF 1528-1529"
+   ],
+   "quotes": [
+    {
+     "text": "On the East African coast, the men of the fleet of Francisco de Almeida took Kilwa in 1505 (Sofala had been occupied in 1503), looted the town, and left a garrison there.",
+     "page": "PDF 1503"
+    },
+    {
+     "text": "Allied with the Portuguese, the sultan of Malindi received a share of the booty, mainly textiles.",
+     "page": "PDF 1503"
+    }
+   ]
+  },
+  {
+   "key": "ch21_goa_malacca_1511",
+   "name": "Conquest of the hubs: Goa (1510) to Malacca (1511)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese under Afonso de Albuquerque"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seizure of ports at the junctions of seas and monsoon systems, exploiting local tensions.",
+   "period_label": "1505–1511",
+   "period_start": 1505,
+   "period_end": 1511,
+   "summary": "The Portuguese grasped the Indian Ocean's three-part structure and attacked hub ports where seas or monsoon systems met. They took Colombo in 1505, Goa in 1510 and Malacca in 1511. Pires wrote that whoever ruled Malacca had his hand on the throat of Venice.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1502-1503",
+    "PDF 1525"
+   ],
+   "quotes": [
+    {
+     "text": "They attacked and often occupied key ports located at the meeting point of two seas or two monsoon systems",
+     "page": "PDF 1502"
+    },
+    {
+     "text": "“Whoever is lord of [this port],” writes Pires, “has his hand on the throat of Venice,”",
+     "page": "PDF 1503"
+    }
+   ]
+  },
+  {
+   "key": "ch21_muscat_hormuz",
+   "name": "Conquest of Muscat (1508) and Hormuz (1515)",
+   "route_kind": "military",
+   "waypoints": [
+    "goa",
+    "muscat",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "muscat",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "muscat",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "horses",
+     "customs revenue"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Hormuz used as a customs choke-point rather than to seal the Gulf.",
+   "period_label": "1508–1515",
+   "period_start": 1508,
+   "period_end": 1515,
+   "summary": "The Portuguese took Muscat in 1508 and Hormuz in 1515. They used Hormuz not to close the Persian Gulf but to collect customs, and to send the whole horse trade to Goa. The starting point at Goa is inferred.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1503"
+   ],
+   "quotes": [
+    {
+     "text": "Muscat was conquered in 1508 and Hormuz in 1515, conquests that allowed Hormuz to be used “not to seal the Persian Gulf but as a ‘choke-point’ where customs would be gathered”",
+     "page": "PDF 1503"
+    }
+   ]
+  },
+  {
+   "key": "ch21_carreira_pepper",
+   "name": "Malabar pepper by the Cape route to Lisbon (royal monopoly)",
+   "route_kind": "trade",
+   "waypoints": [
+    "cochin",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "silk",
+     "metals"
+    ]
+   },
+   "carriers": [
+    "Portuguese Crown (Casa da India, 1503)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal pepper monopoly; Casa da India buying and selling spices and arranging transport; pepper bought at 6 cruzados a quintal in Malabar, sold for at least 22 in Lisbon.",
+   "period_label": "1503–end of 16th c.",
+   "period_start": 1503,
+   "period_end": 1600,
+   "summary": "The Casa da India, set up in 1503, handled spices, silk and metals, and the king made pepper a royal monopoly. Pepper bought at 6 cruzados a quintal in Malabar sold for at least 22 in Lisbon, a 260% profit, or 90% after the cost of forts. By 1515 spices had earned Portugal a million cruzados. Imports fell from 20,000–30,000 quintals early in the century to 10,000 by its end, as the Mediterranean recovered and most spices were eaten in Asia.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1504",
+    "PDF 1510",
+    "PDF 1526-1527"
+   ],
+   "quotes": [
+    {
+     "text": "While the Portuguese “paid 6 cruzados for a quintal of pepper in Malabar (including the cost of freight), the minimum price in Lisbon was 22 cruzados, thus producing a profit of 260%”",
+     "page": "PDF 1504"
+    },
+    {
+     "text": "While they imported from 20,000 to 30,000 quintals of pepper into Europe at the beginning of the sixteenth century, by the end of the century that figure had fallen to 10,000.",
+     "page": "PDF 1526"
+    }
+   ]
+  },
+  {
+   "key": "ch21_hungary_antwerp_lisbon_copper",
+   "name": "Fugger copper via Antwerp to pay Lisbon for spices",
+   "route_kind": "trade",
+   "waypoints": [
+    "hungary",
+    "antwerp",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "hungary",
+     "to": "antwerp",
+     "mode": "land",
+     "note": "overland to Antwerp (mode inferred)"
+    },
+    {
+     "from": "antwerp",
+     "to": "lisbon",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (return flow)"
+    ],
+    "other": [
+     "Hungarian copper"
+    ]
+   },
+   "carriers": [
+    "Fugger bankers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1502–1509",
+   "period_start": 1502,
+   "period_end": 1509,
+   "summary": "The share of Fugger Hungarian copper sent to Antwerp rose from 24% in 1502–1503 to 49% in 1508–1509, and it was used to pay Lisbon for spices. By the mid-sixteenth century Mediterranean trade had revived.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1525-1526"
+   ],
+   "quotes": [
+    {
+     "text": "“in 1502–1503, 24% of Hungarian copper exported by the great Central European bankers the Fuggers went to Antwerp, but in 1508–1509, the figure was 49%, and this was used to pay Lisbon for spices”",
+     "page": "PDF 1525-1526"
+    }
+   ]
+  },
+  {
+   "key": "ch21_red_sea_venice_disruption",
+   "name": "Collapse of the Red Sea–Alexandria–Venice spice supply (1504)",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "calicut",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah",
+    "suez",
+    "cairo",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "jeddah",
+     "to": "suez",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "suez",
+     "to": "cairo",
+     "mode": "land",
+     "note": "overland Suez–Cairo (inferred)"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Muslim merchants",
+    "Venetian galleys"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Portuguese diversion via the Cape, cartaz licences forcing ships into Portuguese ports, and looting of ships bound for Aden.",
+   "period_label": "1500–mid-16th c.",
+   "period_start": 1500,
+   "period_end": 1550,
+   "summary": "Portugal's gains came at the cost of Egypt and Venice: in 1504 the Venetian galleys found no pepper or spices at Alexandria. Aden, Hormuz, Calicut, Jeddah, Basra, Aleppo, Cairo and Alexandria declined in the first half of the century. Ships needed a Portuguese cartaz and had to stop and pay duties in Portuguese ports. The revival came by the mid-sixteenth century. Waypoints of the old route are inferred.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1503-1504",
+    "PDF 1508",
+    "PDF 1526-1527",
+    "PDF 1529"
+   ],
+   "quotes": [
+    {
+     "text": "“in 1504, on the quays of Alexandria, the Venetian ‘galleys’ could not load any pepper or other spices”",
+     "page": "PDF 1504"
+    },
+    {
+     "text": "Aden, Hormuz, and Calicut went into decline, as did Jeddah, Basra, Aleppo, Cairo, and Alexandria, at least during the first half of the sixteenth century.",
+     "page": "PDF 1508"
+    },
+    {
+     "text": "the ships were forced to stop in ports controlled by the Portuguese and pay taxes on their cargoes.",
+     "page": "PDF 1527"
+    }
+   ]
+  },
+  {
+   "key": "ch21_textiles_gold_spices",
+   "name": "Portuguese triangle: Indian textiles → Sofala gold and ivory → spices",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "sofala",
+    "cochin",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "sofala",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sofala",
+     "to": "cochin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cochin",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": [
+     "Gujarati and Coromandel textiles",
+     "gold",
+     "ivory",
+     "Indian glass and stone beads"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Linking complementary trades: cloth for gold and ivory, gold for spices.",
+   "period_label": "1501–16th c.",
+   "period_start": 1501,
+   "period_end": 1600,
+   "summary": "The Portuguese saw how textiles, precious metals, ivory and spices fitted together. Cloth from Gujarat and Coromandel bought gold and ivory at Sofala, which then bought spices in India and Southeast Asia; later American gold and silver joined in. They also bought glass and stone beads in India. The ports are representative.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1503-1504",
+    "PDF 1526"
+   ],
+   "quotes": [
+    {
+     "text": "Indian fabrics from Gujarat and the Coromandel coast enabled them to acquire gold and ivory from Sofala,",
+     "page": "PDF 1503"
+    },
+    {
+     "text": "with which it was possible to buy spices in India and Southeast Asia",
+     "page": "PDF 1504"
+    }
+   ]
+  },
+  {
+   "key": "ch21_hormuz_goa_vijayanagara_horses",
+   "name": "Hormuz horses via Goa to Vijayanagara",
+   "route_kind": "trade",
+   "waypoints": [
+    "hormuz",
+    "strait_of_hormuz",
+    "goa",
+    "vijayanagara"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "goa",
+     "to": "vijayanagara",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "horses"
+    ]
+   },
+   "carriers": [
+    "Portuguese",
+    "Hormuz merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Agreements with Vijayanagara kings channelling the horse trade through Goa.",
+   "period_label": "1505–1544",
+   "period_start": 1505,
+   "period_end": 1544,
+   "summary": "Holding Hormuz let the Portuguese send the whole horse trade to Goa, the biggest horse market in India. Agreements with Vira Narasimha (1505–1509) and Krishnadeva Raya (1509–1544) kept Vijayanagara supplied with Hormuz horses, mostly through Goa.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1503-1504"
+   ],
+   "quotes": [
+    {
+     "text": "Agreements with the kings of Vijayanāgara Vira Narasimha (1505–1509) and later Krishnadeva Raya (1509–1544) ensured that the kingdom was supplied with horses from Hormuz, primarily via Goa.",
+     "page": "PDF 1504"
+    }
+   ]
+  },
+  {
+   "key": "ch21_bhatkal_hormuz_stifled",
+   "name": "Stifling of the Bhatkal–Hormuz link to favour Goa",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "bhatkal",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "bhatkal",
+     "to": "hormuz",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "horses"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1510s–1522",
+   "period_start": 1510,
+   "period_end": 1522,
+   "summary": "Dom Manuel ordered the stifling of Bhatkal, a Vijayanagara port with close ties to Hormuz, to favour Goa. Aubin counts this among the causes of Hormuz's revolt against the Portuguese in 1521–1522.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1510"
+   ],
+   "quotes": [
+    {
+     "text": "the stifling of Bhatkal, a port in Vijayanāgara which maintained close links with Hormuz, “was one of the causes of the revolt of Hormuz against the Portuguese in 1521–1522”",
+     "page": "PDF 1510"
+    }
+   ]
+  },
+  {
+   "key": "ch21_egyptian_fleet_1507",
+   "name": "Mamluk fleet sent against the Portuguese, destroyed off Diu",
+   "route_kind": "military",
+   "waypoints": [
+    "suez",
+    "bab_el_mandeb",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "suez",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Mamluk Egypt"
+   ],
+   "vessels": [
+    "twelve ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1507",
+   "period_start": 1507,
+   "period_end": 1509,
+   "summary": "As Venetian imports from Egypt and the Levant fell, the Egyptian sultan sent twelve ships into the Indian Ocean in 1507. The Portuguese destroyed the fleet off Diu. The Suez departure is inferred.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1529"
+   ],
+   "quotes": [
+    {
+     "text": "This sheds light on the sending of twelve ships to the Indian Ocean by the Egyptian sultan in 1507, a fleet finally destroyed by the Portuguese off Diu.",
+     "page": "PDF 1529"
+    }
+   ]
+  },
+  {
+   "key": "ch21_ottoman_diu_1538",
+   "name": "Ottoman expedition: Aden taken and Diu attacked (1538)",
+   "route_kind": "military",
+   "waypoints": [
+    "suez",
+    "aden",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "suez",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ottoman fleet",
+    "Gujarati allies"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1538",
+   "period_start": 1538,
+   "period_end": 1538,
+   "summary": "The Ottomans took Egypt in 1517, then the Red Sea and Iraq (1534). The Turks captured Aden in 1538 and sent a fleet toward Diu with Gujarati allies, but the attack failed. Ottoman power is one reason the Portuguese spice monopoly failed. Departure from Suez is inferred.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1526-1527"
+   ],
+   "quotes": [
+    {
+     "text": "The Turks captured Aden in 1538. The Ottomans sent a fleet toward Diu, allied with Gujarati forces in 1538, but the attack on the Portuguese was unsuccessful.",
+     "page": "PDF 1527"
+    }
+   ]
+  },
+  {
+   "key": "ch21_malacca_to_aceh",
+   "name": "Muslim merchants displaced from Malacca to Aceh (and Johor, Brunei, Banten)",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "aceh"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "aceh",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Muslim merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "after 1511",
+   "period_start": 1511,
+   "period_end": 1600,
+   "summary": "The capture of Malacca drove Muslim merchants away and helped Johor, Brunei, Banten and above all Aceh, which became the dominant sultanate. Only the Aceh branch is drawn.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1509-1510"
+   ],
+   "quotes": [
+    {
+     "text": "the capture of Malacca led to the displacement of Muslim merchants and the ascent of Johore (Malaysia), Brunei (Kalimantan), Banten (western Java), and, more importantly, Aceh (northern Sumatra), which became the",
+     "page": "PDF 1509"
+    }
+   ]
+  },
+  {
+   "key": "ch21_diu_to_surat",
+   "name": "Traders move from Diu to Surat",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "diu",
+    "surat"
+   ],
+   "legs": [
+    {
+     "from": "diu",
+     "to": "surat",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1535,
+   "period_end": 1600,
+   "summary": "To escape Portuguese control, traders moved from Diu to Surat.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1510"
+   ],
+   "quotes": [
+    {
+     "text": "traders moved away in order to evade the grip of the Portuguese, from Diu to Surat, from Pulicat to Masulipatnam, and from Hormuz to Bandar Abbas",
+     "page": "PDF 1510"
+    }
+   ]
+  },
+  {
+   "key": "ch21_pulicat_to_masulipatnam",
+   "name": "Traders move from Pulicat to Masulipatnam",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "pulicat",
+    "masulipatnam"
+   ],
+   "legs": [
+    {
+     "from": "pulicat",
+     "to": "masulipatnam",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1520,
+   "period_end": 1600,
+   "summary": "Traders moved from Pulicat to Masulipatnam to avoid the Portuguese. Pulicat, tied to Vijayanagara and the Malacca trade, had risen only after 1433.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1510",
+    "PDF 1531"
+   ],
+   "quotes": [
+    {
+     "text": "from Pulicat to Masulipatnam",
+     "page": "PDF 1510"
+    },
+    {
+     "text": "Associated with Vijayanagara and the Malacca trade, the port of Pulicat came to prominence only after 1433",
+     "page": "PDF 1531"
+    }
+   ]
+  },
+  {
+   "key": "ch21_hormuz_to_bandar_abbas",
+   "name": "Traders move from Hormuz to Bandar Abbas",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "hormuz",
+    "bandar_abbas"
+   ],
+   "legs": [
+    {
+     "from": "hormuz",
+     "to": "bandar_abbas",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1515,
+   "period_end": 1600,
+   "summary": "Traders at the mouth of the Persian Gulf moved from Hormuz to Bandar Abbas to escape Portuguese control.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1510"
+   ],
+   "quotes": [
+    {
+     "text": "and from Hormuz to Bandar Abbas",
+     "page": "PDF 1510"
+    }
+   ]
+  },
+  {
+   "key": "ch21_marakkar_coromandel_malabar",
+   "name": "Marakkar traders: Coromandel and Sri Lanka goods to western India",
+   "route_kind": "trade",
+   "waypoints": [
+    "coromandel_coast",
+    "palk_strait",
+    "cape_comorin",
+    "cochin"
+   ],
+   "legs": [
+    {
+     "from": "coromandel_coast",
+     "to": "palk_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "palk_strait",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "cochin",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Marakkar (Maraikkayar) Indian Muslims"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Cooperation with the Portuguese while keeping links with the Pardeshī who had left Calicut; later ties with the Ottomans (from 1524).",
+   "period_label": "early 16th c.",
+   "period_start": 1510,
+   "period_end": 1550,
+   "summary": "The Marakkar worked with the Portuguese while keeping in touch with the Pardeshī merchants who had left Calicut. They carried goods from the Coromandel coast and Sri Lanka to India's west coast. From 1524 the Maraikkayar of Cochin, Cannanore and later Calicut dealt with the Ottomans. The Palk Strait passage is inferred.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1509",
+    "PDF 1531"
+   ],
+   "quotes": [
+    {
+     "text": "The Marakkar brought products from the Coromandel coast and Sri Lanka to the western coast of India.",
+     "page": "PDF 1509"
+    }
+   ]
+  },
+  {
+   "key": "ch21_cambay_sofala_cloth_1530",
+   "name": "Cambay cloth to Sofala under Portuguese restrictions; 'illegal' trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "sofala",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Cambay cotton cloth",
+     "gold",
+     "ivory"
+    ]
+   },
+   "carriers": [
+    "Portuguese officials",
+    "Swahili, Arab and Indian ('Moor') traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Portuguese ban on 'Moors' trading ivory and gold; textile import block and 40-fold official markup (1530) produced smuggling at an 8–11-fold markup; officials traded privately.",
+   "period_label": "1506–1548",
+   "period_start": 1506,
+   "period_end": 1548,
+   "summary": "The Portuguese tried to stop 'Moors' trading ivory and gold on the East African coast, but their net had a wide mesh. When they blocked Cambay cloth and in 1530 priced it at forty times cost, smuggling at eight to eleven times cost thrived, and local weaving grew, especially at Pate. In 1548 the Sofala captain was shipping ivory on his own account while the royal monopoly had none.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1509",
+    "PDF 1530-1531"
+   ],
+   "quotes": [
+    {
+     "text": "When the Portuguese blocked textile imports from Cambay and, in 1530, sought to impose prices that were forty times their original value, an “illegal” trade flourished",
+     "page": "PDF 1509"
+    },
+    {
+     "text": "“In 1530, there was a markup of forty times the initial value between Cambay and Sofala [for Cambay cloth].",
+     "page": "PDF 1531"
+    }
+   ]
+  },
+  {
+   "key": "ch21_cambay_sofala_c1478",
+   "name": "Cambay–Sofala voyage wrecked on Madagascar (c. 1478)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cambay",
+    "sofala"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "sofala",
+     "mode": "sea_open",
+     "note": "intended destination; the ship was wrecked on southeastern Madagascar"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab merchants from Cambay"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1478",
+   "period_start": 1475,
+   "period_end": 1480,
+   "summary": "In 1508 men from Lopes de Sequeira's ship met two Arabs from Cambay south of the Matatàña River. A storm had wrecked them there thirty years earlier on a voyage to Sofala, and their companions had been killed. The voyage shows the pre-Portuguese Cambay–Sofala route; it ended on Madagascar's southeast coast.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1519"
+   ],
+   "quotes": [
+    {
+     "text": "“two Arabs from Cambay, who had been cast ashore on the island by a storm thirty years before, in the course of a voyage to Sofala.",
+     "page": "PDF 1519"
+    }
+   ]
+  },
+  {
+   "key": "ch21_swahili_alternative_routes",
+   "name": "Swahili bypass of Portuguese Sofala and Kilwa: Querimba, Angoche, Zambezi",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "querimba_islands",
+    "angoche",
+    "sena"
+   ],
+   "legs": [
+    {
+     "from": "querimba_islands",
+     "to": "angoche",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "angoche",
+     "to": "sena",
+     "mode": "river",
+     "note": "up the Zambezi"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "textiles",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Swahili merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1505–1531+",
+   "period_start": 1505,
+   "period_end": 1550,
+   "summary": "In the south, Swahili merchants left Kilwa and Sofala and opened the Zambezi valley, Angoche and the Querimba Islands as other trade routes. The Querimbas became a centre for weaving and ivory storage, and in 1531 the captain of Sofala set up an outpost at Sena, where a Muslim village already stood. Swahili trade went on along the coast and inland.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1509",
+    "PDF 1530"
+   ],
+   "quotes": [
+    {
+     "text": "In the south, the Swahili merchants abandoned Kilwa and Sofala, and developed the Zambezi valley, Angoche, and the Querimba Islands as alternative trade routes.",
+     "page": "PDF 1530"
+    },
+    {
+     "text": "In 1531, the captain of Sofala created an outpost at Sena, where a Muslim village was already in place.",
+     "page": "PDF 1530"
+    }
+   ]
+  },
+  {
+   "key": "ch21_sofala_interior_gold",
+   "name": "Swahili credit trade for gold: Sofala to the Zimbabwe interior",
+   "route_kind": "trade",
+   "waypoints": [
+    "sofala",
+    "monomotapa"
+   ],
+   "legs": [
+    {
+     "from": "sofala",
+     "to": "monomotapa",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "cotton cloth",
+     "glass beads (Indian beads fetching 30 times their value among the Botonga, 1572)"
+    ]
+   },
+   "carriers": [
+    "Swahili traders",
+    "later Portuguese expeditions (Barreto 1572, Homem 1574)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Cloth and beads advanced on credit to oblige Africans to mine gold; Portuguese tried to control the mines directly and failed.",
+   "period_label": "pre-1500–1570s",
+   "period_start": 1450,
+   "period_end": 1575,
+   "summary": "Unlike the Portuguese, the Swahili went inland with cotton cloth and glass beads and gave them on credit, which obliged people to dig for gold. The Portuguese tried to control the mines, failed, and helped cause a fall in gold output and exports from Zimbabwe and Sofala. Indian beads worth 100 cruzados fetched 3,000 among the Botonga in 1572.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1508",
+    "PDF 1526",
+    "PDF 1529"
+   ],
+   "quotes": [
+    {
+     "text": "Unlike the Portuguese, the Swahili used to go into the interior with cotton cloth and glass beads “and gave them all these things on credit.”",
+     "page": "PDF 1508"
+    },
+    {
+     "text": "writes of beads worth one hundred cruzados which fetched three thousand cruzados among the Botonga",
+     "page": "PDF 1526"
+    }
+   ]
+  },
+  {
+   "key": "ch21_east_africa_goa",
+   "name": "Part of the East African trade redirected to Goa",
+   "route_kind": "trade",
+   "waypoints": [
+    "mozambique_island",
+    "goa"
+   ],
+   "legs": [
+    {
+     "from": "mozambique_island",
+     "to": "goa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c.",
+   "period_start": 1510,
+   "period_end": 1600,
+   "summary": "Part of the East African trade, though not most of it, was redirected to Goa. Mozambique Island stands for the East African end.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1530"
+   ],
+   "quotes": [
+    {
+     "text": "Part of the East African trade (not the major part, as some authors have written) was redirected to Goa.",
+     "page": "PDF 1530"
+    }
+   ]
+  },
+  {
+   "key": "ch21_swahili_langany",
+   "name": "Malindi and Mombasa dhows to Langany: Cambay cloth for slaves, wax and rice",
+   "route_kind": "trade",
+   "waypoints": [
+    "cambay",
+    "malindi",
+    "mombasa",
+    "langany"
+   ],
+   "legs": [
+    {
+     "from": "cambay",
+     "to": "malindi",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "malindi",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "langany",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indian textiles from Cambay",
+     "gold and silver rupees of Cambay",
+     "slaves",
+     "wax",
+     "rice",
+     "provisions"
+    ]
+   },
+   "carriers": [
+    "Swahili 'Moors' of Malindi and Mombasa"
+   ],
+   "vessels": [
+    "dhows",
+    "zambucos",
+    "almadias"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before 1506",
+   "period_start": 1450,
+   "period_end": 1506,
+   "summary": "When da Cunha sacked Langany in 1506, the Portuguese found much cloth, silver and gold, plus rupees from Cambay, and rice enough to fill twenty ships. Correia says the trade was with Malindi and Mombasa, whose dhows exchanged Cambay cloth for slaves, wax and food. The rice suggests the town fed the East African city-states, and slaves point to links with the interior.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1515-1517",
+    "PDF 1533"
+   ],
+   "quotes": [
+    {
+     "text": "they found a great deal of cloth, silver and gold, for the ships from Melinde and Mombasa come there to trade and in exchange for these things take away slaves and provisions.",
+     "page": "PDF 1516"
+    },
+    {
+     "text": "it only involved Malindi and Mombaz, whose dhows used to come to trade Indian textiles (from Cambay) for slaves, wax and food.",
+     "page": "PDF 1517"
+    }
+   ]
+  },
+  {
+   "key": "ch21_swahili_sada",
+   "name": "Malindi, Mombasa and Mogadishu trade at Sada (northwestern Madagascar)",
+   "route_kind": "trade",
+   "waypoints": [
+    "mogadishu",
+    "malindi",
+    "mombasa",
+    "sada_bay"
+   ],
+   "legs": [
+    {
+     "from": "mogadishu",
+     "to": "malindi",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malindi",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "sada_bay",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves",
+     "food",
+     "iron"
+    ]
+   },
+   "carriers": [
+    "Muslim and non-Muslim Bantu-speaking merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before 1506",
+   "period_start": 1450,
+   "period_end": 1506,
+   "summary": "Sada, a bay ringed with villages and named in the Arabic charts, was the main exchange point for Malindi, Mombasa and Mogadishu. Albuquerque says several ships came there to trade slaves, food and iron. Beaujard follows Newitt in seeing the people as mostly Bantu-speaking traders.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1518",
+    "PDF 1533"
+   ],
+   "quotes": [
+    {
+     "text": "because the principal exchange of all places on the coast of Melinde, Mombasa and Mogadishu is established there",
+     "page": "PDF 1518"
+    },
+    {
+     "text": "“several ships come to trade [in slaves, in] food and iron,”",
+     "page": "PDF 1518"
+    }
+   ]
+  },
+  {
+   "key": "ch21_madagascar_red_sandalwood_cambay",
+   "name": "Red sandalwood from Madagascar to Cambay",
+   "route_kind": "trade",
+   "waypoints": [
+    "madagascar",
+    "cambay"
+   ],
+   "legs": [
+    {
+     "from": "madagascar",
+     "to": "cambay",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "red sandalwood (Mitisaque)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "'Moors' of the Malagasy trading ports"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1603",
+   "period_start": 1580,
+   "period_end": 1603,
+   "summary": "Diogo do Couto (1603) says the Moors took red sandalwood, which they called Mitisaque, to Cambay, where Hindus bought it for cremations.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1516"
+   ],
+   "quotes": [
+    {
+     "text": "“the Moors carry red santal, that they call Mitisaque [?], to Cambay, where they sell it to Hindus, who use it for cremation of bodies”",
+     "page": "PDF 1516"
+    }
+   ]
+  },
+  {
+   "key": "ch21_hova_slaves_malindi",
+   "name": "Hova slaves from the highlands sold at Mazalagem to Malindi Arabs",
+   "route_kind": "trade",
+   "waypoints": [
+    "imerina",
+    "boina_bay",
+    "malindi"
+   ],
+   "legs": [
+    {
+     "from": "imerina",
+     "to": "boina_bay",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "boina_bay",
+     "to": "malindi",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Arabs of Malindi",
+    "antalaotse traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early 17th c.",
+   "period_start": 1600,
+   "period_end": 1620,
+   "summary": "Father Luis Mariano (1613) says people from the central Hova kingdom were sold at Mazalagem (Boina) to the Arabs of Malindi. He describes the mixed population of the northwest coast.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1521-1522"
+   ],
+   "quotes": [
+    {
+     "text": "these [Hova] people are sold at Mazalagem [Boina] to the Arabs of Malindi.",
+     "page": "PDF 1522"
+    }
+   ]
+  },
+  {
+   "key": "ch21_malindi_to_langany",
+   "name": "Malindi 'Moors' found Langany (Manzalage)",
+   "route_kind": "migration",
+   "waypoints": [
+    "malindi",
+    "langany"
+   ],
+   "legs": [
+    {
+     "from": "malindi",
+     "to": "langany",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Moors of the Malindi coast (antalaotse)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before the 16th c.",
+   "period_start": 1300,
+   "period_end": 1557,
+   "summary": "Diogo do Couto, writing of Lobo de Sousa's 1557 voyage, says Moors from the Malindi coast had long come to Madagascar. They founded two towns ruled by shaikhs, one on an island in the bay of Manzalage (Langany) and one at Bimaro (Vohemar). They married into Malagasy society and lived on islets and peninsulas for defence and loading.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1521-1523"
+   ],
+   "quotes": [
+    {
+     "text": "The Moors of the coast of Malindi, who have come to Madagascar for a long time, have founded two cities there, where their descendents still live today under the authority of shaiks;",
+     "page": "PDF 1521"
+    }
+   ]
+  },
+  {
+   "key": "ch21_malindi_to_vohemar",
+   "name": "Malindi 'Moors' found Vohemar (Bimaro)",
+   "route_kind": "migration",
+   "waypoints": [
+    "malindi",
+    "cap_d_ambre",
+    "vohemar"
+   ],
+   "legs": [
+    {
+     "from": "malindi",
+     "to": "cap_d_ambre",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cap_d_ambre",
+     "to": "vohemar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Moors of the Malindi coast"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before the 16th c.",
+   "period_start": 1300,
+   "period_end": 1557,
+   "summary": "The second town founded by Malindi Moors was on the northeast coast at the bay called Bimaro (Vohemar). The route round Cap d'Ambre is inferred.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1521"
+   ],
+   "quotes": [
+    {
+     "text": "the other is on the northeastern coast in another bay called Bimaro.",
+     "page": "PDF 1521"
+    }
+   ]
+  },
+  {
+   "key": "ch21_pereira_1506",
+   "name": "Ruy Pereira's reconnaissance: Saint Augustine Bay to Mozambique (1506)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "st_augustine_bay",
+    "mozambique_island"
+   ],
+   "legs": [
+    {
+     "from": "st_augustine_bay",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "cloves (reported)"
+    ],
+    "other": [
+     "silver",
+     "wax"
+    ]
+   },
+   "carriers": [
+    "Ruy Pereira",
+    "two Malagasy youths",
+    "Bogima, a Moor of Kilwa (interpreter)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1506",
+   "period_start": 1506,
+   "period_end": 1506,
+   "summary": "After Soares and Pereira sailed along the east coast in February 1506, Pereira reached the Bay of Saint Augustine late that year. He took two young Malagasy to Mozambique, where they said, through Bogima, that their land had plenty of ginger, cloves, silver and wax. Bogima said ships could be loaded with ginger there.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1513-1514",
+    "PDF 1532"
+   ],
+   "quotes": [
+    {
+     "text": "The natives said that their country was called Tanana, and that there was a lot of ginger, cloves, silver, and wax. And Bogima, because he had already been in this port, claimed that it was possible to load ships with ginger.",
+     "page": "PDF 1513"
+    }
+   ]
+  },
+  {
+   "key": "ch21_da_cunha_northwest_madagascar",
+   "name": "Tristão da Cunha's raid along northwestern Madagascar (1506–1507)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "mozambique_island",
+    "boina_bay",
+    "langany",
+    "sada_bay",
+    "cap_d_ambre"
+   ],
+   "legs": [
+    {
+     "from": "mozambique_island",
+     "to": "boina_bay",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "boina_bay",
+     "to": "langany",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "langany",
+     "to": "sada_bay",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sada_bay",
+     "to": "cap_d_ambre",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "cloves (sought, not found)"
+    ],
+    "other": [
+     "cloth",
+     "silver",
+     "gold",
+     "rice",
+     "cattle (ransom)"
+    ]
+   },
+   "carriers": [
+    "Portuguese fleet of Tristão da Cunha and Afonso de Albuquerque",
+    "Bogima (interpreter)"
+   ],
+   "vessels": [
+    "naus"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploration for ginger, cloves and silver turned into raids: villages burned, Langany sacked and ransomed.",
+   "period_label": "December 1506–1507",
+   "period_start": 1506,
+   "period_end": 1507,
+   "summary": "Prompted by Pereira's news, da Cunha and Albuquerque sailed north of Madagascar in December 1506. They burned a Muslim town in the Bay of Boina, sacked and ransomed Langany on Nosy Manja, and burned villages at Sada. The Moors said cloves and silver were not found in the north.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1514-1518",
+    "PDF 1533"
+   ],
+   "quotes": [
+    {
+     "text": "While the latter favored a route rounding Madagascar to the south, Tristão da Cunha insisted that the vessels should sail to the north of the island.",
+     "page": "PDF 1514"
+    },
+    {
+     "text": "As for cloves and silver, the Moors said these could not be found in this country [northern Madagascar]",
+     "page": "PDF 1518"
+    }
+   ]
+  },
+  {
+   "key": "ch21_dabreu_matatana",
+   "name": "Gomes d'Abreu rounds Cap d'Ambre to the Matatàña (1506–1507)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cap_d_ambre",
+    "matatana"
+   ],
+   "legs": [
+    {
+     "from": "cap_d_ambre",
+     "to": "matatana",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver (gift)"
+    ]
+   },
+   "carriers": [
+    "João Gomes d'Abreu"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1506–1507",
+   "period_start": 1506,
+   "period_end": 1508,
+   "summary": "Of da Cunha's fleet only Gomes d'Abreu got round Cap d'Ambre, and he sailed southeast to the mouth of the Matatàña. The king there welcomed him and gave him a heavy silver chain. D'Abreu was stranded and died; Lopes de Sequeira found survivors in 1508.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1519"
+   ],
+   "quotes": [
+    {
+     "text": "Gomes d’Abreu, who had sailed ahead, managed to round Cap d’Ambre. He proceeded towards the southeast and arrived at the mouth of the Matatàña River.",
+     "page": "PDF 1519"
+    }
+   ]
+  },
+  {
+   "key": "ch21_east_coast_1514",
+   "name": "Portuguese trading attempts on the east coast: Vohemar and the Matatàña (1514–1515)",
+   "route_kind": "trade",
+   "waypoints": [
+    "mozambique_island",
+    "cap_d_ambre",
+    "vohemar",
+    "matatana",
+    "mozambique_island"
+   ],
+   "legs": [
+    {
+     "from": "mozambique_island",
+     "to": "cap_d_ambre",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cap_d_ambre",
+     "to": "vohemar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "vohemar",
+     "to": "matatana",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "matatana",
+     "to": "mozambique_island",
+     "mode": "sea_open",
+     "note": "return voyage"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "copal ('amber')",
+     "pepper(?), gold and silver sought (Malagasy manuscript)"
+    ]
+   },
+   "carriers": [
+    "Pedro Anes",
+    "Luis Figueira"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1514–1515",
+   "period_start": 1514,
+   "period_end": 1515,
+   "summary": "In 1514 Pedro Anes bought copal, called 'amber', at Vohemar. Luis Figueira built a small fort at the mouth of the Matatàña and stayed six months under attack, then returned to Mozambique in June 1515 having found almost nothing to buy. An Anakara manuscript recalls him coming 'to buy pepper [?], gold, and silver'. Muslims controlled the trade and meant to keep it.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1519-1520",
+    "PDF 1533"
+   ],
+   "quotes": [
+    {
+     "text": "Pedro Anes (Pedreanes) stopped at Bemaro (Vohemar) where he bought “much amber,” which was copal resin.",
+     "page": "PDF 1519"
+    },
+    {
+     "text": "Finding almost nothing to buy, he returned to Mozambique in June 1515.",
+     "page": "PDF 1519"
+    },
+    {
+     "text": "It is obvious that the Muslims controlled trade, and sought to retain that control.",
+     "page": "PDF 1519-1520"
+    }
+   ]
+  },
+  {
+   "key": "ch21_mozambique_madagascar_supply",
+   "name": "Annual Mozambique ship to northern Madagascar for cattle, slaves and raffia cloth",
+   "route_kind": "trade",
+   "waypoints": [
+    "mozambique_island",
+    "boina_bay"
+   ],
+   "legs": [
+    {
+     "from": "mozambique_island",
+     "to": "boina_bay",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cattle",
+     "goats and sheep",
+     "amber",
+     "slaves",
+     "raffia cloth",
+     "food"
+    ]
+   },
+   "carriers": [
+    "Portuguese of Mozambique"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c. (late 16th c. per João dos Santos)",
+   "period_start": 1510,
+   "period_end": 1600,
+   "summary": "Unable to subdue the mainland opposite Mozambique Island, the Portuguese imported food from Madagascar. João dos Santos says a ship went each year to the northern Malagasy towns for cattle, goats or sheep, amber, slaves and raffia cloth. The destination is given only as 'northern Malagasy towns'.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1509",
+    "PDF 1524"
+   ],
+   "quotes": [
+    {
+     "text": "each year, a ship left the island of Mozambique to go and fetch cattle, goats or sheep, amber, slaves, and woven cloth made of raffia",
+     "page": "PDF 1524"
+    }
+   ]
+  },
+  {
+   "key": "ch21_malacca_macao",
+   "name": "Malacca–Macao: Portuguese licences for Chinese merchants",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "macau"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "macau",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "Chinese merchants sailing under Portuguese licence"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Portuguese licences bought in Malacca or Macao made Chinese ships officially Portuguese, circumventing the Ming ban.",
+   "period_label": "1520s–16th c.",
+   "period_start": 1520,
+   "period_end": 1600,
+   "summary": "The Portuguese presence in Malacca changed trade in the China Sea. A Portuguese fleet was beaten by the Ming in the 1520s, but Portugal won the right to settle at Macao in 1557. Chinese merchants then sailed with Portuguese licences bought in Malacca or Macao to get round the Ming ban.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1503",
+    "PDF 1527"
+   ],
+   "quotes": [
+    {
+     "text": "in the 1520s, a Portuguese fleet was defeated by Ming naval forces, but the Portuguese obtained the right to settle in Macao in 1557.",
+     "page": "PDF 1503"
+    },
+    {
+     "text": "In the China Sea, moreover, Chinese merchants sailed with a Portuguese license bought in Malacca or Macao",
+     "page": "PDF 1527"
+    }
+   ]
+  },
+  {
+   "key": "ch21_pacific_silver",
+   "name": "American silver across the Pacific to eastern Asia",
+   "route_kind": "trade",
+   "waypoints": [
+    "acapulco",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "acapulco",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "American silver"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "second half of 16th c.",
+   "period_start": 1565,
+   "period_end": 1600,
+   "summary": "In the second half of the sixteenth century Europeans crossed the Pacific to bring American silver to eastern Asia, and the Philippines became Spanish in 1565. Beaujard sees the Americas and the Atlantic, more than da Gama, as the real turning point. The ports are not named; Acapulco and Manila are representative.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1511"
+   ],
+   "quotes": [
+    {
+     "text": "Later, during the second half of the sixteenth century, Europeans would cross the Pacific Ocean to bring American silver to eastern Asia (the Philippines became part of Spain’s colonial empire in 1565).",
+     "page": "PDF 1511"
+    }
+   ]
+  },
+  {
+   "key": "ch21_malabar_corsairs",
+   "name": "Corsair fleets off the Gujarat–Malabar coast (13th–15th c.)",
+   "route_kind": "military",
+   "waypoints": [
+    "thana",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "thana",
+     "to": "malabar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "captured horses",
+     "merchant cargoes"
+    ]
+   },
+   "carriers": [
+    "corsairs of Malabar and Gujarat licensed by local rulers"
+   ],
+   "vessels": [
+    "fleets of twenty to thirty corsair vessels in a 'sea cordon'"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Corsairs spread out five or six miles apart over about a hundred miles of sea, signalling with fire or smoke; the prince of Thana took all captured horses.",
+   "period_label": "13th–15th c.",
+   "period_start": 1270,
+   "period_end": 1500,
+   "summary": "Marco Polo says more than a hundred corsair ships left Malabar and Gujarat every year to prey on merchants. Fleets of twenty to thirty spread out in a 'sea cordon' and signalled with fire or smoke. The prince of Thana let them use his port in return for every horse they took. Merchants answered with large, well-manned and armed ships.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 1505-1506",
+    "PDF 1528"
+   ],
+   "quotes": [
+    {
+     "text": "more than a hundred corsair vessels go forth on cruise every year, in order to capture other ships and plunder the merchants who ply their sea",
+     "page": "PDF 1506"
+    },
+    {
+     "text": "The prince of Thana (near Bombay) authorized the pirates to operate from his port provided that “the corsairs gave him all the horses they captured” at sea",
+     "page": "PDF 1506"
+    }
+   ]
+  },
+  {
+   "key": "ch21_ibn_battuta_armed_convoy",
+   "name": "Ibn Battūta's armed convoy down the west Indian coast (14th c.)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "gandhar",
+    "honavar",
+    "fakanur",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "gandhar",
+     "to": "honavar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "honavar",
+     "to": "fakanur",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "fakanur",
+     "to": "malabar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ibn Battūta",
+    "Abyssinian men-at-arms"
+   ],
+   "vessels": [
+    "fleet of four vessels including a warship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trade under armed protection; local rulers (Honavur, Fākanūr) kept war fleets and forced passing ships to put in and pay duties.",
+   "period_label": "1340s",
+   "period_start": 1340,
+   "period_end": 1345,
+   "summary": "Ibn Battūta sailed from Gandhar with four ships, one a warship with archers and Abyssinian soldiers. Twelve warships attacked him between Honavur and Fākanūr. He saw the sultan of Honavur attack Sandapur (Goa) with 52 ships, and noted that Fākanūr's ruler forced ships to put in and pay duty. The end point (Malabar) is inferred.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1506-1507",
+    "PDF 1528"
+   ],
+   "quotes": [
+    {
+     "text": "Ibn Battūta traveled from Gandhar in a fleet of four vessels – one of them being a “warship” – that carried archers and other men-at-arms on board",
+     "page": "PDF 1506"
+    },
+    {
+     "text": "Ibn Battūta experienced an attack by twelve warships “between Hinaour and Fācanaour”",
+     "page": "PDF 1528"
+    }
+   ]
+  },
+  {
+   "key": "ch21_ming_fleets_1405_1431",
+   "name": "Ming fleets to India and the western Indian Ocean (1405–1431)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "south_china_coast",
+    "sumatra",
+    "sri_lanka",
+    "calicut"
+   ],
+   "legs": [
+    {
+     "from": "south_china_coast",
+     "to": "sumatra",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sumatra",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sri_lanka",
+     "to": "calicut",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ming Chinese fleets"
+   ],
+   "vessels": [
+    "large armed junks (crews of 1,000 including up to 400 men-at-arms)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Show of force, generally peaceful.",
+   "period_label": "1405–1431",
+   "period_start": 1405,
+   "period_end": 1433,
+   "summary": "The Chinese fleets that reached India and the western Indian Ocean between 1405 and 1431 were a show of force but behaved peacefully, except in Sumatra and Sri Lanka. Beaujard contrasts them with Portuguese violence and religious intolerance. Waypoints beyond Sumatra and Sri Lanka are representative.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 1507"
+   ],
+   "quotes": [
+    {
+     "text": "While the arrival of the Chinese fleets in India and the western Indian Ocean between 1405 and 1431 had been meant as a show of force, their behavior had been peaceful, except in Sumatra and Sri Lanka.",
+     "page": "PDF 1507"
+    }
+   ]
+  }
+ ]
+}

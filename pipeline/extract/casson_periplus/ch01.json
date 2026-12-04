@@ -1,0 +1,4766 @@
+{
+ "book_id": "casson_periplus",
+ "chapter": {
+  "number": null,
+  "label": "Introduction",
+  "title": "Introduction: Text and Author; Trade in the Indian Ocean; Political Geography",
+  "pdf_pages": [
+   22,
+   72
+  ],
+  "printed_pages": "",
+  "summary": "Casson dates the Periplus to AD 40-70 and presents its author as an Egyptian Greek merchant writing a handbook for traders. He reconstructs two main lines of trade out of Egypt's Red Sea ports (Myos Hormos, Berenice): one down the African coast to Rhapta, the other to Arabia (Muza, Kane) and across the Arabian Sea on the monsoon to India (Barbarikon, Barygaza, Muziris/Nelkynda). Goods reached those ports from Alexandria by Nile boat to Koptos and camel across the desert. Luxuries came back west: pepper, nard, malabathron, costus, bdellium, cassia, myrrh, frankincense, silk, ivory, pearls and tortoise shell. Alongside this he picks out an Arab- and Indian-run commodity trade (grain, rice, ghee, sugar, cotton, iron, teak) from India to the Persian coast, Arabia and Africa, local raft and small-craft traffic, coastal forwarding from India's east coast and the Ganges to Limyrike, and the overland silk routes from China via Bactria and the Ganges. He also covers barter versus cash (heavy coin outflow to the Malabar pepper ports), the 25 percent Roman import duty, the traders and their financing, the absence of any Roman imperial trade policy, and the political map of rulers along the route.",
+  "period_label": "2nd millennium BC background; chiefly mid-1st century AD (AD 40-70), with evidence to the 2nd century AD",
+  "period_start": -2000,
+  "period_end": 200
+ },
+ "places": [
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Starting and end point of the cargoes. Exports from outside Egypt arrived here and went up the Nile; imports came back down the Nile to the customs warehouse that took the one-fourth duty. Indians, some of them merchants, were seen here.",
+   "spices": [],
+   "pages": [
+    "PDF 32-33",
+    "PDF 51",
+    "PDF 53"
+   ],
+   "quote": {
+    "text": "This merchandise arrived at Alexandria and from there went up the Nile in river craft which stopped at various ports en route to take on export items that Egypt itself produced.",
+    "page": "PDF 32"
+   }
+  },
+  {
+   "key": "coptos",
+   "name": "Koptos",
+   "historical_names": [
+    "Koptos"
+   ],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 26.0,
+   "lon": 32.82,
+   "coord_confidence": "exact",
+   "role": "Nile port where the great eastward bend brings the river closest to the Red Sea. Here goods were moved between river craft and camels for the desert crossing. Public warehouses for revenue were here, and Palmyrene merchants and Red Sea shipowners had a colony here from the early 2nd century AD.",
+   "spices": [],
+   "pages": [
+    "PDF 32-33",
+    "PDF 38",
+    "PDF 51"
+   ],
+   "quote": {
+    "text": "The final destination was Koptos, a port set at the point where a great eastward bend of the river brings it closest to the shore of the Red Sea.",
+    "page": "PDF 32"
+   }
+  },
+  {
+   "key": "myos_hormos",
+   "name": "Myos Hormos",
+   "historical_names": [
+    "Myos Hormos"
+   ],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 26.15,
+   "lon": 34.25,
+   "coord_confidence": "exact",
+   "role": "One of Egypt's two Red Sea ports from which ships left for Africa and India. Its desert crossing to Koptos was shorter (6-7 days). Strabo implies it was the more important port in his day. Wealthy families such as the Norbani and Marcus Julius Alexander kept agents here.",
+   "spices": [],
+   "pages": [
+    "PDF 31-32",
+    "PDF 50"
+   ],
+   "quote": {
+    "text": "Myos Hormos had the advantage of offering a shorter desert crossing—six to seven days as against eleven to twelve from Berenicê.",
+    "page": "PDF 32"
+   }
+  },
+  {
+   "key": "berenike",
+   "name": "Berenice",
+   "historical_names": [
+    "Berenicê"
+   ],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 23.91,
+   "lon": 35.47,
+   "coord_confidence": "exact",
+   "role": "Second Red Sea port of departure, 230 nautical miles south of Myos Hormos. That saved homebound ships a long beat against foul winds, though its desert crossing took 11-12 days. By the time of the Periplus the balance had tipped in its favour.",
+   "spices": [],
+   "pages": [
+    "PDF 31-32",
+    "PDF 50"
+   ],
+   "quote": {
+    "text": "it lay 230 nautical miles south of Myos Hormos, and this saved homebound vessels that much relief from beating against consistently foul winds.",
+    "page": "PDF 32"
+   }
+  },
+  {
+   "key": "leukos_limen",
+   "name": "Leukos Limen",
+   "historical_names": [
+    "Leukos Limên"
+   ],
+   "modern_location": "Red Sea coast, Egypt (location debated)",
+   "type": "port",
+   "lat": 26.1,
+   "lon": 34.28,
+   "coord_confidence": "approx",
+   "role": "Third Egyptian Red Sea port that saw some use but never matched Myos Hormos or Berenice.",
+   "spices": [],
+   "pages": [
+    "PDF 32"
+   ],
+   "quote": {
+    "text": "A third port, Leukos Limên, saw some use in the course of time but apparently never attained the status of the other two.",
+    "page": "PDF 32"
+   }
+  },
+  {
+   "key": "egypt_red_sea_coast",
+   "name": "Egyptian Red Sea coast",
+   "historical_names": [],
+   "modern_location": "Red Sea coast of Egypt",
+   "type": "region",
+   "lat": 26.0,
+   "lon": 34.3,
+   "coord_confidence": "region",
+   "role": "Generic departure coast for pre-Roman voyages whose port the text does not name (pharaonic, Ptolemaic).",
+   "spices": [],
+   "pages": [
+    "PDF 30-31"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ptolemais_theron",
+   "name": "Ptolemais Theron",
+   "historical_names": [
+    "Ptolemais Thêrôn"
+   ],
+   "modern_location": "near Aqiq, Sudan",
+   "type": "port",
+   "lat": 18.25,
+   "lon": 38.2,
+   "coord_confidence": "approx",
+   "role": "Ethiopian-shore port named after Ptolemaic hunting parties. It supplied ivory, tortoise shell and rhinoceros horn and lay at the southern edge of 'Barbaria'.",
+   "spices": [],
+   "pages": [
+    "PDF 27",
+    "PDF 34",
+    "PDF 69"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "adulis",
+   "name": "Adulis",
+   "historical_names": [],
+   "modern_location": "Eritrea",
+   "type": "port",
+   "lat": 15.26,
+   "lon": 39.66,
+   "coord_confidence": "exact",
+   "role": "First major stop on the African route and port of the king Zoskales. An emporion nomimon, where all commerce went through the government. It imported Roman iron, tools, cloth, brass, glass, wine and oil, and Indian iron, steel, lac and cotton, and exported ivory, tortoise shell and rhinoceros horn. A small amount of Roman money was needed for the resident foreigners.",
+   "spices": [],
+   "pages": [
+    "PDF 34",
+    "PDF 36",
+    "PDF 38-39",
+    "PDF 46-47",
+    "PDF 50",
+    "PDF 69"
+   ],
+   "quote": {
+    "text": "Adulis, the chief port on the African side of the Red Sea, was an emporion nomimon, i.e., a port where all commerce was handled through the government (App. 1).",
+    "page": "PDF 50"
+   }
+  },
+  {
+   "key": "avalites",
+   "name": "Avalites",
+   "historical_names": [
+    "Avalitês"
+   ],
+   "modern_location": "African shore of the Straits of Bab el Mandeb (Casson rejects Zeila)",
+   "type": "port",
+   "lat": 13.0,
+   "lon": 42.73,
+   "coord_confidence": "approx",
+   "role": "Port on the Ethiopian shore of the straits, the first of the 'far-side' trading area. It offered a little ivory, tortoise shell, aromatics and very little myrrh. Barbaroi carried on local trade from here across the straits on rafts and small craft. Tin was among its imports.",
+   "spices": [
+    "myrrh",
+    "aromatics"
+   ],
+   "pages": [
+    "PDF 34",
+    "PDF 38",
+    "PDF 46",
+    "PDF 69"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malao",
+   "name": "Malao",
+   "historical_names": [
+    "Malaô"
+   ],
+   "modern_location": "Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "approx",
+   "role": "'Far-side' port in northern Somalia exporting myrrh, frankincense, cassia, aromatics and drugs. Took Roman iron and a small amount of Roman money. Arabs traded here.",
+   "spices": [
+    "myrrh",
+    "frankincense",
+    "cassia"
+   ],
+   "pages": [
+    "PDF 34",
+    "PDF 38",
+    "PDF 46-47"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mundu",
+   "name": "Mundu",
+   "historical_names": [],
+   "modern_location": "Heis, Somaliland",
+   "type": "port",
+   "lat": 10.88,
+   "lon": 46.9,
+   "coord_confidence": "approx",
+   "role": "'Far-side' port supplying myrrh, frankincense, cassia and aromatics; local people to be guarded against.",
+   "spices": [
+    "myrrh",
+    "frankincense",
+    "cassia"
+   ],
+   "pages": [
+    "PDF 26",
+    "PDF 34"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mosyllon",
+   "name": "Mosyllon",
+   "historical_names": [],
+   "modern_location": "near Bender Cassim (Bosaso), Somalia",
+   "type": "port",
+   "lat": 11.28,
+   "lon": 49.18,
+   "coord_confidence": "approx",
+   "role": "'Far-side' port; supplier of myrrh, frankincense, cassia and aromatics.",
+   "spices": [
+    "cassia",
+    "myrrh",
+    "frankincense"
+   ],
+   "pages": [
+    "PDF 34"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "spice_port",
+   "name": "Spice Port",
+   "historical_names": [
+    "Arômatôn Emporion"
+   ],
+   "modern_location": "near Cape Guardafui, Somalia",
+   "type": "port",
+   "lat": 11.8,
+   "lon": 51.2,
+   "coord_confidence": "approx",
+   "role": "'Far-side' port near Cape Guardafui supplying aromatics, frankincense and cassia.",
+   "spices": [
+    "cassia",
+    "frankincense"
+   ],
+   "pages": [
+    "PDF 34"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "opone",
+   "name": "Opone",
+   "historical_names": [
+    "Opônê"
+   ],
+   "modern_location": "Ras Hafun, Somalia",
+   "type": "port",
+   "lat": 10.42,
+   "lon": 51.4,
+   "coord_confidence": "approx",
+   "role": "Last of the 'far-side' ports, on Ras Hafun, south of Cape Guardafui. Exported cassia, aromatics and slaves. Azania began beyond it.",
+   "spices": [
+    "cassia"
+   ],
+   "pages": [
+    "PDF 34",
+    "PDF 69"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [],
+   "modern_location": "Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Tip of the Horn. Old Kingdom ships may have reached it, and Greek geographers knew the coast this far by the late 2nd century BC.",
+   "spices": [],
+   "pages": [
+    "PDF 30-31",
+    "PDF 69"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "azania",
+   "name": "Azania",
+   "historical_names": [],
+   "modern_location": "East African coast from Ras Hafun to the Dar es Salaam area",
+   "type": "region",
+   "lat": 0.0,
+   "lon": 42.5,
+   "coord_confidence": "region",
+   "role": "Coast south of Opone down to Rhapta. Under Arab rule as a possession of the kingdom of the Sabaeans and Homerites, administered by the governor of Mapharitis. Roman Egyptian traders gave out wine and grain free here to win the locals' favour.",
+   "spices": [],
+   "pages": [
+    "PDF 48",
+    "PDF 69-70"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rhapta",
+   "name": "Rhapta",
+   "historical_names": [],
+   "modern_location": "vicinity of Dar es Salaam, Tanzania",
+   "type": "port",
+   "lat": -6.82,
+   "lon": 39.3,
+   "coord_confidence": "approx",
+   "role": "Southernmost port of trade, Azania's largest. Exported ivory, tortoise shell, rhinoceros horn and nautilus shell. Its taxes were farmed out by the crown to the shippers of Muza. Beyond it was terra incognita.",
+   "spices": [],
+   "pages": [
+    "PDF 31",
+    "PDF 34",
+    "PDF 69-70"
+   ],
+   "quote": {
+    "text": "By the time the Periplus was written, they had extended their range of trade as far south as Rhapta, somewhere in the vicinity of Dar es Salaam",
+    "page": "PDF 31"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Straits of Bab el Mandeb",
+   "historical_names": [],
+   "modern_location": "between Yemen and Djibouti/Eritrea",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Mouth of the Red Sea. Old Kingdom pharaohs sent ships here, and all routes from Egypt passed through it.",
+   "spices": [],
+   "pages": [
+    "PDF 30-31"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "punt",
+   "name": "Punt",
+   "historical_names": [],
+   "modern_location": "Horn of Africa",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 43.0,
+   "coord_confidence": "region",
+   "role": "Land to which Egypt sent expeditions as early as c. 2400 BC for myrrh or frankincense. Usually taken as Somalia, though possibly the Ethiopian Red Sea shore.",
+   "spices": [
+    "myrrh",
+    "frankincense"
+   ],
+   "pages": [
+    "PDF 61"
+   ],
+   "quote": {
+    "text": "As early as ca. 2400 B.C., Egypt dispatched expeditions to a land called Punt to bring back myrrh or frankincense",
+    "page": "PDF 61"
+   }
+  },
+  {
+   "key": "muza",
+   "name": "Muza",
+   "historical_names": [
+    "Muza",
+    "Mouza"
+   ],
+   "modern_location": "near Mocha, Yemen",
+   "type": "port",
+   "lat": 13.3,
+   "lon": 43.3,
+   "coord_confidence": "approx",
+   "role": "Chief Arabian port on the Red Sea, an emporion nomimon, and the sole place to buy Arabian myrrh. Throngs of Arab shippers traded from here with African ports and Barygaza. It was an entrepot re-exporting goods from Adulis, produced wine, and its shippers farmed Rhapta's taxes. Merchants needed 'a considerable amount of money' here.",
+   "spices": [
+    "myrrh"
+   ],
+   "pages": [
+    "PDF 34",
+    "PDF 37",
+    "PDF 39-40",
+    "PDF 48",
+    "PDF 50-51",
+    "PDF 69-70"
+   ],
+   "quote": {
+    "text": "In describing Muza, he remarks on the throng of Arab shippers there and the trade they carried on with African ports and Barygaza (21:7.21-23).",
+    "page": "PDF 37"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Eudaimon Arabia",
+   "historical_names": [
+    "Eudaimôn Arabia"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Before the Greeks used the monsoons, it was the entrepot where Egyptian and Indian ships exchanged cargoes. Once Western ships sailed direct to India it declined to a harbour of refuge and watering station, and it was attacked by the Romans. A merchant from Aden is attested at Koptos.",
+   "spices": [],
+   "pages": [
+    "PDF 30",
+    "PDF 38",
+    "PDF 51",
+    "PDF 54",
+    "PDF 70"
+   ],
+   "quote": {
+    "text": "Here they unloaded whatever cargoes they were carrying and took on what Indian vessels had brought from their home ports (26:8.27-31); Eudaimôn Arabia was truly an entrepot.",
+    "page": "PDF 30"
+   }
+  },
+  {
+   "key": "qana",
+   "name": "Kane",
+   "historical_names": [
+    "Kanê",
+    "Qana"
+   ],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 14.0,
+   "lon": 48.33,
+   "coord_confidence": "exact",
+   "role": "Major port of the 'frankincense-bearing land' (Hadramaut), ruled by Eleazos from Sabbatha. By government policy it was the sole export port for frankincense, a monopoly of temple and state sold through royal agents. It was an entrepot trading with Africa, Omana and northwest India, a departure point for India, and received local deliveries on buoyed rafts.",
+   "spices": [
+    "frankincense",
+    "aloe"
+   ],
+   "pages": [
+    "PDF 34",
+    "PDF 37-40",
+    "PDF 48",
+    "PDF 51",
+    "PDF 62",
+    "PDF 70"
+   ],
+   "quote": {
+    "text": "Arabian frankincense was available only at Kanê and, being a monopoly of the temple and state, only through royal agents.",
+    "page": "PDF 51"
+   }
+  },
+  {
+   "key": "sumhuram",
+   "name": "Moscha Limen",
+   "historical_names": [
+    "Moscha Limên"
+   ],
+   "modern_location": "Khor Rori (Sumhuram), Dhofar, Oman",
+   "type": "port",
+   "lat": 17.04,
+   "lon": 54.43,
+   "coord_confidence": "approx",
+   "role": "Frankincense was shipped from here only in exceptional circumstances, with special dispensation from the royal agents. It imported Indian grain, sesame oil and cotton cloth.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "PDF 34",
+    "PDF 36",
+    "PDF 66"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Socotra",
+   "historical_names": [
+    "Dioscuridês"
+   ],
+   "modern_location": "Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "exact",
+   "role": "Overseas possession of the frankincense kingdom, 'leased out' at the time, possibly to Arab traders. Its staples (grain, rice, cotton cloth, female slaves) came from India and Muza.",
+   "spices": [],
+   "pages": [
+    "PDF 36-37",
+    "PDF 70"
+   ],
+   "quote": {
+    "text": "Socotra’s imports, a handful of staples, were brought by “shippers from Muza and also by those sailing out of Limyrikê and Barygaza who by chance put in” (31:10.21-22).",
+    "page": "PDF 37"
+   }
+  },
+  {
+   "key": "isle_of_sarapis",
+   "name": "Isle of Sarapis",
+   "historical_names": [
+    "Isle of Sarapis"
+   ],
+   "modern_location": "Masirah Island, Oman",
+   "type": "island",
+   "lat": 20.4,
+   "lon": 58.8,
+   "coord_confidence": "approx",
+   "role": "Arabic-speaking island that traded with Kane by small craft.",
+   "spices": [],
+   "pages": [
+    "PDF 26",
+    "PDF 38"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "omana",
+   "name": "Omana",
+   "historical_names": [
+    "Ommana"
+   ],
+   "modern_location": "Chah Bahar area, Makran coast, Iran",
+   "type": "port",
+   "lat": 25.29,
+   "lon": 60.62,
+   "coord_confidence": "approx",
+   "role": "Port of Persis six days' sail from the mouth of the Persian Gulf. Received copper and timber (teak, sissoo, ebony) from Barygaza, exported pearls, purple, garments, wine, dates, gold and slaves to Arabia and Barygaza, and traded with Kane.",
+   "spices": [],
+   "pages": [
+    "PDF 36-38",
+    "PDF 47",
+    "PDF 70"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "apologos",
+   "name": "Apologos",
+   "historical_names": [],
+   "modern_location": "Ubulla, near Basra, Iraq",
+   "type": "port",
+   "lat": 30.53,
+   "lon": 47.85,
+   "coord_confidence": "approx",
+   "role": "Port at the head of the Persian Gulf and an emporion nomimon. Received Indian copper and timber and exported low-grade pearls, purple, garments, wine, dates, gold and slaves to Arabia and Barygaza.",
+   "spices": [],
+   "pages": [
+    "PDF 36-38",
+    "PDF 47"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "head_of_persian_gulf",
+   "name": "Head of the Persian Gulf (Mesopotamian ports)",
+   "historical_names": [],
+   "modern_location": "southern Iraq / Kuwait",
+   "type": "region",
+   "lat": 30.0,
+   "lon": 48.5,
+   "coord_confidence": "region",
+   "role": "Ports from which Mesopotamian ships sailed to the Indus from the 2nd millennium BC.",
+   "spices": [],
+   "pages": [
+    "PDF 30"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "charax_spasinu",
+   "name": "Charax Spasinu",
+   "historical_names": [],
+   "modern_location": "near Basra, Iraq",
+   "type": "port",
+   "lat": 31.0,
+   "lon": 47.43,
+   "coord_confidence": "approx",
+   "role": "Its merchants and shippers ran a line of trade from the head of the Gulf to the mouth of the Indus, known from inscriptions. The Periplus does not mention it.",
+   "spices": [],
+   "pages": [
+    "PDF 63"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran/Oman",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Mouth of the Persian Gulf; the Periplus notes its landmarks and width but carries readers past it.",
+   "spices": [],
+   "pages": [
+    "PDF 37"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "indus_delta",
+   "name": "Indus Delta (mouth of the Indus)",
+   "historical_names": [],
+   "modern_location": "Sindh, Pakistan",
+   "type": "region",
+   "lat": 24.0,
+   "lon": 67.5,
+   "coord_confidence": "region",
+   "role": "Destination of Mesopotamian ships and origin of Indian ships in the 2nd millennium BC.",
+   "spices": [],
+   "pages": [
+    "PDF 30"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barbarikon",
+   "name": "Barbarikon",
+   "historical_names": [],
+   "modern_location": "Sindh, Pakistan",
+   "type": "port",
+   "lat": 24.8,
+   "lon": 67.4,
+   "coord_confidence": "exact",
+   "role": "Port of Skythia (Sind) at the Indus mouth. All goods landed here went upriver to the king at Minnagar. Exported costus, bdellium, lykion, nard, turquoise, lapis lazuli, indigo, Chinese pelts and silk; imported glassware, clothing, coral, peridots, storax and incense (picked up at Kane). Money was needed for some purchases.",
+   "spices": [
+    "costus",
+    "bdellium",
+    "lykion",
+    "nard"
+   ],
+   "pages": [
+    "PDF 34-35",
+    "PDF 39-41",
+    "PDF 44",
+    "PDF 48",
+    "PDF 51",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "Barbarikon was merely a port: all the merchandise that arrived there was forwarded to the royal capital at Minnagar upriver (39:13.5-6).",
+    "page": "PDF 40"
+   }
+  },
+  {
+   "key": "minnagar",
+   "name": "Minnagar",
+   "historical_names": [],
+   "modern_location": "Lower Sindh, Pakistan (site unidentified)",
+   "type": "inland_city",
+   "lat": 24.9,
+   "lon": 68.2,
+   "coord_confidence": "approx",
+   "role": "Indo-Parthian royal capital upriver from Barbarikon, to which all its imports were forwarded.",
+   "spices": [],
+   "pages": [
+    "PDF 40-41",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barygaza",
+   "name": "Barygaza",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 21.7,
+   "lon": 72.98,
+   "coord_confidence": "exact",
+   "role": "India's chief port, under the Sakas, and mentioned 28 times in the Periplus. Both port and industrial centre: it imported raw glass, copper, tin, lead, wine (including Arabian), clothing and luxuries for the king, and exported costus, bdellium, lykion, Kashmir nard, long pepper, ivory, onyx, agate, cotton cloth of all kinds and Chinese silk. Trade was largely by barter, in private hands, with a crown towing service.",
+   "spices": [
+    "long pepper",
+    "nard",
+    "costus",
+    "bdellium",
+    "lykion"
+   ],
+   "pages": [
+    "PDF 35-36",
+    "PDF 39-42",
+    "PDF 44-45",
+    "PDF 47-49",
+    "PDF 51",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "Barygaza, on the other hand, was not only a port but an industrial center as well.",
+    "page": "PDF 40"
+   }
+  },
+  {
+   "key": "ariake",
+   "name": "Ariake",
+   "historical_names": [
+    "Ariakê"
+   ],
+   "modern_location": "coast around the Gulf of Cambay, Gujarat/northern Konkan",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 72.6,
+   "coord_confidence": "region",
+   "role": "Indian province producing grain (shipped overseas) and cotton. Source of the cheap cotton goods sold to Africa.",
+   "spices": [],
+   "pages": [
+    "PDF 63"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ozene",
+   "name": "Ozene",
+   "historical_names": [
+    "Ozênê"
+   ],
+   "modern_location": "Ujjain, Madhya Pradesh, India",
+   "type": "inland_city",
+   "lat": 23.18,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Former Saka capital inland. Supplied cotton cloth to Barygaza and lay on the road from Mathura to Barygaza.",
+   "spices": [],
+   "pages": [
+    "PDF 41",
+    "PDF 45",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kashmir",
+   "name": "Kashmir",
+   "historical_names": [],
+   "modern_location": "Kashmir",
+   "type": "production_region",
+   "lat": 34.1,
+   "lon": 74.8,
+   "coord_confidence": "region",
+   "role": "Source of the nard exported from Barygaza; end of the short Pamir route from Kashgar.",
+   "spices": [
+    "nard"
+   ],
+   "pages": [
+    "PDF 41",
+    "PDF 45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tagara",
+   "name": "Tagara",
+   "historical_names": [],
+   "modern_location": "Ter, Maharashtra, India",
+   "type": "inland_city",
+   "lat": 18.32,
+   "lon": 76.15,
+   "coord_confidence": "approx",
+   "role": "Inland town through which goods from India's east coast went overland to Barygaza.",
+   "spices": [],
+   "pages": [
+    "PDF 43"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india_east_coast",
+   "name": "India's east coast",
+   "historical_names": [],
+   "modern_location": "Coromandel/Andhra coast, India",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 80.5,
+   "coord_confidence": "region",
+   "role": "Its goods went to Limyrike by local craft and partly overland via Tagara to Barygaza. The merchants of Roman Egypt gave it secondary importance.",
+   "spices": [],
+   "pages": [
+    "PDF 40",
+    "PDF 43"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Limyrike (Malabar coast)",
+   "historical_names": [
+    "Limyrikê"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "exact",
+   "role": "The southwest coast and pepper country. It was the prime trading area for Roman Egypt's merchants and the place where east coast and Gangetic goods were collected for them.",
+   "spices": [
+    "pepper",
+    "malabathron",
+    "nard"
+   ],
+   "pages": [
+    "PDF 41",
+    "PDF 43-44",
+    "PDF 48"
+   ],
+   "quote": {
+    "text": "for pepper was the export par excellence of the Malabar coast (cf. 56:18.16-17)",
+    "page": "PDF 41"
+   }
+  },
+  {
+   "key": "muziris",
+   "name": "Muziris",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 10.15,
+   "lon": 76.21,
+   "coord_confidence": "exact",
+   "role": "Chera port and one of the two key southwest ports, treated together with Nelkynda. Exported black pepper in great quantity, malabathron, Gangetic nard, pearls, ivory, Malay tortoise shell, gems and silk. Imported 'mainly a great amount of money' and raw materials. A resident Western colony is shown by the Templum Augusti on the Tabula Peutingeriana and by the loan agreements in the Vienna papyrus.",
+   "spices": [
+    "pepper",
+    "malabathron",
+    "nard"
+   ],
+   "pages": [
+    "PDF 35",
+    "PDF 41-44",
+    "PDF 48-50",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "These Westerners, permanently established, served as middlemen between their countrymen who arrived with the cargoes and the local merchants.",
+    "page": "PDF 43"
+   }
+  },
+  {
+   "key": "nelkynda",
+   "name": "Nelkynda",
+   "historical_names": [],
+   "modern_location": "Niranam area, Kerala, India",
+   "type": "port",
+   "lat": 9.37,
+   "lon": 76.53,
+   "coord_confidence": "approx",
+   "role": "Pandya port paired with Muziris; same exports (pepper, malabathron, nard, pearls, tortoise shell); cash purchases.",
+   "spices": [
+    "pepper",
+    "malabathron",
+    "nard"
+   ],
+   "pages": [
+    "PDF 35",
+    "PDF 41-44",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [
+    "Komar"
+   ],
+   "modern_location": "India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Southern tip of India. The author's personal sailing experience reached at least this far, and the Pandya kingdom extended around it.",
+   "spices": [],
+   "pages": [
+    "PDF 25",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Taprobane"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "exact",
+   "role": "Outside the sphere of Roman Egypt's traders. Large Western ships could not pass the shallow channels between it and India and would have had to sail around it.",
+   "spices": [],
+   "pages": [
+    "PDF 38",
+    "PDF 43"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palk_strait",
+   "name": "Palk Strait / Gulf of Mannar shallows",
+   "historical_names": [],
+   "modern_location": "between India and Sri Lanka",
+   "type": "strait",
+   "lat": 9.9,
+   "lon": 79.6,
+   "coord_confidence": "approx",
+   "role": "Shallow channels that big Western freighters could not negotiate; local craft carried the coast-to-coast traffic.",
+   "spices": [],
+   "pages": [
+    "PDF 43"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arikamedu",
+   "name": "Arikamedu",
+   "historical_names": [
+    "Poduke",
+    "Podukê"
+   ],
+   "modern_location": "Puducherry, India",
+   "type": "port",
+   "lat": 11.9,
+   "lon": 79.82,
+   "coord_confidence": "exact",
+   "role": "Site two miles south of Pondicherry with abundant Roman (Arretine) pottery, showing a colony of Westerners active from the early 1st century AD. It was perhaps engaged in forwarding goods to associates in Muziris/Nelkynda.",
+   "spices": [],
+   "pages": [
+    "PDF 43-44"
+   ],
+   "quote": {
+    "text": "at Arikamedu some two miles south of Pondicherry, archaeology has brought to light convincing signs of a colony of Westerners",
+    "page": "PDF 43"
+   }
+  },
+  {
+   "key": "kaveripattinam",
+   "name": "Port at the mouth of the Kaveri",
+   "historical_names": [
+    "Puhar"
+   ],
+   "modern_location": "Tamil Nadu, India",
+   "type": "port",
+   "lat": 11.15,
+   "lon": 79.85,
+   "coord_confidence": "exact",
+   "role": "A Tamil poem attests a colony of Westerners at a port at the mouth of the Kaveri, south of Arikamedu.",
+   "spices": [],
+   "pages": [
+    "PDF 43"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gange",
+   "name": "Gange (Tamralipti?)",
+   "historical_names": [
+    "Gangês",
+    "Tāmralipti"
+   ],
+   "modern_location": "Tamluk, West Bengal, India (possible identification)",
+   "type": "emporium",
+   "lat": 22.3,
+   "lon": 87.92,
+   "coord_confidence": "approx",
+   "role": "Port at the Ganges mouth and entrepot. It collected nard and malabathron from far inland, pearls and fine cotton garments from nearby, tortoise shell by sea from the east, and Chinese silk. These were forwarded by coastal craft to Limyrike.",
+   "spices": [
+    "nard",
+    "malabathron"
+   ],
+   "pages": [
+    "PDF 35",
+    "PDF 43-45"
+   ],
+   "quote": {
+    "text": "Gangês was an entrepôt: it received goods from inland areas near and far (63:21.5-6: nard and malabathron from far away, pearls and deluxe garments from nearby)",
+    "page": "PDF 44"
+   }
+  },
+  {
+   "key": "chryse",
+   "name": "Chryse (Malay Peninsula)",
+   "historical_names": [
+    "Chrysê"
+   ],
+   "modern_location": "Malay Peninsula",
+   "type": "region",
+   "lat": 4.0,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Source of the finest tortoise shell, carried to Muziris/Nelkynda. India had regular trade with the area across the Bay of Bengal, and it had tin deposits that India may have drawn on.",
+   "spices": [],
+   "pages": [
+    "PDF 35",
+    "PDF 38",
+    "PDF 45-46"
+   ],
+   "quote": {
+    "text": "The finest quality was brought to Muziris/Nelkynda all the way from Malay to be made available to Western merchants",
+    "page": "PDF 35"
+   }
+  },
+  {
+   "key": "luoyang",
+   "name": "Loyang",
+   "historical_names": [
+    "Loyang"
+   ],
+   "modern_location": "Luoyang, Henan, China",
+   "type": "inland_city",
+   "lat": 34.62,
+   "lon": 112.45,
+   "coord_confidence": "exact",
+   "role": "Eastern starting point of the Silk Route.",
+   "spices": [],
+   "pages": [
+    "PDF 44"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "xian",
+   "name": "Sian (Chang'an)",
+   "historical_names": [
+    "Sian"
+   ],
+   "modern_location": "Xi'an, Shaanxi, China",
+   "type": "inland_city",
+   "lat": 34.26,
+   "lon": 108.94,
+   "coord_confidence": "exact",
+   "role": "Alternative starting point of the Silk Route.",
+   "spices": [],
+   "pages": [
+    "PDF 44"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "anxi",
+   "name": "An-hsi",
+   "historical_names": [],
+   "modern_location": "Guazhou (Anxi), Gansu, China",
+   "type": "inland_city",
+   "lat": 40.52,
+   "lon": 95.77,
+   "coord_confidence": "approx",
+   "role": "Point where the Silk Route split into northern and southern loops around the Taklamakan.",
+   "spices": [],
+   "pages": [
+    "PDF 44"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kashgar",
+   "name": "Kashgar",
+   "historical_names": [],
+   "modern_location": "Kashi, Xinjiang, China",
+   "type": "inland_city",
+   "lat": 39.47,
+   "lon": 75.99,
+   "coord_confidence": "exact",
+   "role": "Where the two Taklamakan loops rejoined before the Pamirs, and start of the short route via Gilgit to Kashmir.",
+   "spices": [],
+   "pages": [
+    "PDF 44-45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pamirs",
+   "name": "Pamirs",
+   "historical_names": [],
+   "modern_location": "Tajikistan/Afghanistan/China",
+   "type": "region",
+   "lat": 38.5,
+   "lon": 73.5,
+   "coord_confidence": "region",
+   "role": "Mountain crossing of the Silk Route into Bactria.",
+   "spices": [],
+   "pages": [
+    "PDF 44"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bactria",
+   "name": "Bactria (Balkh)",
+   "historical_names": [
+    "Bactria"
+   ],
+   "modern_location": "Balkh, Afghanistan",
+   "type": "region",
+   "lat": 36.76,
+   "lon": 66.9,
+   "coord_confidence": "approx",
+   "role": "Region where a branch of the Silk Route probably turned south toward India near Balkh. The Kushans ('Bactrians') held the land north of the Sakas.",
+   "spices": [],
+   "pages": [
+    "PDF 44-45",
+    "PDF 71"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "upper_indus",
+   "name": "Upper Indus",
+   "historical_names": [],
+   "modern_location": "northern Punjab, Pakistan",
+   "type": "region",
+   "lat": 33.9,
+   "lon": 72.25,
+   "coord_confidence": "region",
+   "role": "Where the southbound Silk Route branch split: one fork down the Indus to Barbarikon, the other east via Sialkot.",
+   "spices": [],
+   "pages": [
+    "PDF 45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sialkot",
+   "name": "Sialkot",
+   "historical_names": [],
+   "modern_location": "Punjab, Pakistan",
+   "type": "inland_city",
+   "lat": 32.49,
+   "lon": 74.53,
+   "coord_confidence": "exact",
+   "role": "On the established road from the upper Indus to Mathura and Ujjain.",
+   "spices": [],
+   "pages": [
+    "PDF 45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mathura",
+   "name": "Mathura",
+   "historical_names": [],
+   "modern_location": "Uttar Pradesh, India",
+   "type": "inland_city",
+   "lat": 27.49,
+   "lon": 77.67,
+   "coord_confidence": "exact",
+   "role": "Road junction: south to Ujjain and Barygaza, east via Pataliputra to the Ganges delta.",
+   "spices": [],
+   "pages": [
+    "PDF 45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pataliputra",
+   "name": "Pataliputra",
+   "historical_names": [
+    "Palimbothra"
+   ],
+   "modern_location": "Patna, Bihar, India",
+   "type": "inland_city",
+   "lat": 25.61,
+   "lon": 85.14,
+   "coord_confidence": "exact",
+   "role": "On the main road east from Mathura to Tamralipti; Ptolemy's route 'to India by way of Palimbothra'.",
+   "spices": [],
+   "pages": [
+    "PDF 45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gilgit",
+   "name": "Gilgit",
+   "historical_names": [],
+   "modern_location": "Gilgit-Baltistan, Pakistan",
+   "type": "inland_city",
+   "lat": 35.92,
+   "lon": 74.31,
+   "coord_confidence": "exact",
+   "role": "On the short, difficult route from Kashgar to Kashmir.",
+   "spices": [],
+   "pages": [
+    "PDF 45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "szechuan",
+   "name": "Szechuan",
+   "historical_names": [],
+   "modern_location": "Sichuan, China",
+   "type": "region",
+   "lat": 30.66,
+   "lon": 104.07,
+   "coord_confidence": "region",
+   "role": "Start of a minor route through Yunnan and Burma to Assam (cited from Needham).",
+   "spices": [],
+   "pages": [
+    "PDF 64"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "yunnan",
+   "name": "Yunnan",
+   "historical_names": [],
+   "modern_location": "Yunnan, China",
+   "type": "region",
+   "lat": 25.0,
+   "lon": 102.7,
+   "coord_confidence": "region",
+   "role": "On the Szechuan-Burma-Assam route.",
+   "spices": [],
+   "pages": [
+    "PDF 64"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "upper_burma",
+   "name": "Burma",
+   "historical_names": [],
+   "modern_location": "Myanmar",
+   "type": "region",
+   "lat": 22.0,
+   "lon": 96.1,
+   "coord_confidence": "region",
+   "role": "On the Szechuan-Assam route. Burma had tin deposits possibly exploited early.",
+   "spices": [],
+   "pages": [
+    "PDF 46",
+    "PDF 64"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "assam",
+   "name": "Assam",
+   "historical_names": [],
+   "modern_location": "Assam, India",
+   "type": "region",
+   "lat": 26.2,
+   "lon": 92.9,
+   "coord_confidence": "region",
+   "role": "End of the minor Szechuan-Yunnan-Burma route into India.",
+   "spices": [],
+   "pages": [
+    "PDF 64"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jih_nan",
+   "name": "Jih-nan (Annam)",
+   "historical_names": [
+    "Jih-nan",
+    "Rinan"
+   ],
+   "modern_location": "central Vietnam",
+   "type": "region",
+   "lat": 17.5,
+   "lon": 106.6,
+   "coord_confidence": "approx",
+   "role": "Frontier at which the 'embassy' of An-tun (Marcus Aurelius) offered ivory, rhinoceros horn and tortoise shell to China in AD 166.",
+   "spices": [],
+   "pages": [
+    "PDF 45"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "leuke_kome",
+   "name": "Leuke Kome",
+   "historical_names": [
+    "Leukê Kômê"
+   ],
+   "modern_location": "probably 'Aynunah, Saudi Arabia",
+   "type": "port",
+   "lat": 28.08,
+   "lon": 35.18,
+   "coord_confidence": "approx",
+   "role": "Nabataean port on the northeast Red Sea coast, under Malichus II of Petra, with which Arabia traded.",
+   "spices": [],
+   "pages": [
+    "PDF 38",
+    "PDF 70"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "petra",
+   "name": "Petra",
+   "historical_names": [],
+   "modern_location": "Jordan",
+   "type": "inland_city",
+   "lat": 30.33,
+   "lon": 35.44,
+   "coord_confidence": "exact",
+   "role": "Nabataean capital of Malichus II (AD 40-70), whose mention dates the Periplus.",
+   "spices": [],
+   "pages": [
+    "PDF 24-25",
+    "PDF 70"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palmyra",
+   "name": "Palmyra",
+   "historical_names": [],
+   "modern_location": "Syria",
+   "type": "inland_city",
+   "lat": 34.55,
+   "lon": 38.27,
+   "coord_confidence": "exact",
+   "role": "Home of the 'Palmyrene Red Sea Shipowners' and merchants based at Koptos from the early 2nd century AD.",
+   "spices": [],
+   "pages": [
+    "PDF 38",
+    "PDF 51"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "western_india",
+   "name": "West coast of India (unspecified ports)",
+   "historical_names": [],
+   "modern_location": "western India",
+   "type": "region",
+   "lat": 18.0,
+   "lon": 73.0,
+   "coord_confidence": "region",
+   "role": "Generic Indian end of routes where the text does not name a port (pre-monsoon Indian shipping, the Eudoxus voyage, Indian ships to Egypt).",
+   "spices": [],
+   "pages": [
+    "PDF 30-31",
+    "PDF 38"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "coimbatore",
+   "name": "Coimbatore region",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu, India",
+   "type": "region",
+   "lat": 11.0,
+   "lon": 76.96,
+   "coord_confidence": "region",
+   "role": "Region with by far the most Roman coin hoards, where geography allowed transpeninsular traffic (Wheeler's explanation, reported by Casson).",
+   "spices": [],
+   "pages": [
+    "PDF 49"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Implied turning point of the Phoenician circumnavigation of Africa reported by Herodotus.",
+   "spices": [],
+   "pages": [
+    "PDF 31"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Spain/Morocco",
+   "type": "strait",
+   "lat": 35.96,
+   "lon": -5.6,
+   "coord_confidence": "exact",
+   "role": "Implied return passage of the Phoenician circumnavigation.",
+   "spices": [],
+   "pages": [
+    "PDF 31"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "okelis",
+   "name": "Okelis",
+   "historical_names": [
+    "Okêlis"
+   ],
+   "modern_location": "near Shaikh Sa'id, Yemen",
+   "type": "port",
+   "lat": 12.72,
+   "lon": 43.47,
+   "coord_confidence": "approx",
+   "role": "Port at the straits in the province of Mapharitis, across from Avalites.",
+   "spices": [],
+   "pages": [
+    "PDF 70"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch01_bronze_age_gulf_indus",
+   "name": "Mesopotamia-Indus coastal trade (2nd millennium BC)",
+   "route_kind": "trade",
+   "waypoints": [
+    "head_of_persian_gulf",
+    "strait_of_hormuz",
+    "indus_delta"
+   ],
+   "legs": [
+    {
+     "from": "head_of_persian_gulf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": "down the Gulf"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "indus_delta",
+     "mode": "sea_coastal",
+     "note": "along the southern coast of modern Iran and Pakistan"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Mesopotamian ships",
+    "Indian ships (reverse direction)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal voyaging in both directions.",
+   "period_label": "from at least the beginning of the 2nd millennium BC",
+   "period_start": -2000,
+   "period_end": -1500,
+   "summary": "Casson opens with the earliest Indian Ocean sea trade. Mesopotamian ships sailed from the head of the Persian Gulf along the Iranian and Pakistani coasts to Indian ports at the Indus mouth, and Indian ships made the reverse run.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 30"
+   ],
+   "quotes": [
+    {
+     "text": "Mesopotamian ships went from ports at the head of the Persian Gulf along the southern coast of what is today Iran and Pakistan to Indian ports at the mouth of the Indus; Indian ships did the journey in reverse.",
+     "page": "PDF 30"
+    }
+   ]
+  },
+  {
+   "key": "ch01_pharaonic_punt",
+   "name": "Pharaonic voyages toward Bab el Mandeb and Punt",
+   "route_kind": "voyage",
+   "waypoints": [
+    "egypt_red_sea_coast",
+    "bab_el_mandeb",
+    "punt",
+    "cape_guardafui"
+   ],
+   "legs": [
+    {
+     "from": "egypt_red_sea_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "punt",
+     "mode": "sea_coastal",
+     "note": "Punt's location debated"
+    },
+    {
+     "from": "punt",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": "only 'possibly' as far as Guardafui"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh",
+     "frankincense"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Egyptian (pharaonic) expeditions"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal expeditions sent to fetch aromatics.",
+   "period_label": "Old Kingdom (from c. 2400 BC) to c. 600 BC",
+   "period_start": -2400,
+   "period_end": -600,
+   "summary": "The Old Kingdom pharaohs sent vessels to the Straits of Bab el Mandeb and possibly to Cape Guardafui. From c. 2400 BC expeditions went to Punt (usually Somalia) for myrrh or frankincense, and pharaohs were still sending ships to the straits or beyond around 600 BC. Koptos served the Red Sea trade by c. 2000 BC.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 30-31",
+    "PDF 61-62"
+   ],
+   "quotes": [
+    {
+     "text": "Further west, the Old Kingdom pharaohs sent vessels to the Straits of Bab el Mandeb at the mouth of the Red Sea and possibly as far as Cape Guardafui.",
+     "page": "PDF 30"
+    },
+    {
+     "text": "As early as ca. 2400 B.C., Egypt dispatched expeditions to a land called Punt to bring back myrrh or frankincense",
+     "page": "PDF 61"
+    }
+   ]
+  },
+  {
+   "key": "ch01_phoenician_circumnavigation",
+   "name": "Phoenician circumnavigation of Africa (Herodotus)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "egypt_red_sea_coast",
+    "bab_el_mandeb",
+    "cape_guardafui",
+    "cape_of_good_hope",
+    "strait_of_gibraltar"
+   ],
+   "legs": [
+    {
+     "from": "egypt_red_sea_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "cape_of_good_hope",
+     "mode": "sea_coastal",
+     "note": "down the East African coast"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_coastal",
+     "note": "up the West African coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Phoenicians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploration voyage.",
+   "period_label": "c. 600 BC",
+   "period_start": -600,
+   "period_end": -600,
+   "summary": "Casson cites Herodotus for a Phoenician expedition that sailed around the whole of Africa around 600 BC. He uses it to show that the African route was known long before the Greeks used it. The text gives no waypoints; the line follows the circumnavigation as implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 31"
+   ],
+   "quotes": [
+    {
+     "text": "Indeed, according to Herodotus (4.42), around 600 B.C. a Phoenician expedition succeeded in circumnavigating the whole continent.",
+     "page": "PDF 31"
+    }
+   ]
+  },
+  {
+   "key": "ch01_eudaimon_arabia_exchange",
+   "name": "Pre-monsoon relay: Egypt to Eudaimon Arabia to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "egypt_red_sea_coast",
+    "bab_el_mandeb",
+    "aden",
+    "western_india"
+   ],
+   "legs": [
+    {
+     "from": "egypt_red_sea_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Greek ships from Egypt"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": "Greek ships stopped at Eudaimon Arabia"
+    },
+    {
+     "from": "aden",
+     "to": "western_india",
+     "mode": "sea_open",
+     "note": "Indian vessels from their home ports (Indian and Arab seamen knew the monsoons)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indian cargoes",
+     "Egyptian cargoes"
+    ]
+   },
+   "carriers": [
+    "Greek seamen (Egypt-Aden leg)",
+    "Indian ships (India-Aden leg)",
+    "Arab seamen"
+   ],
+   "vessels": [],
+   "seasonality": "Arabs and Indians exploited the monsoons (SW in summer, NE in winter) and kept the knowledge from Greek seamen.",
+   "duration": "",
+   "method": "Transshipment at an entrepot: Greek ships unloaded at Eudaimon Arabia and took on what Indian ships had brought.",
+   "period_label": "Hellenistic, before c. 116 BC",
+   "period_start": -300,
+   "period_end": -116,
+   "summary": "Before Greeks learned the monsoons they sailed no further east than Eudaimon Arabia (Aden), less than 100 nautical miles beyond the Red Sea mouth. There they exchanged cargoes with Indian vessels, making Aden an entrepot. Once Western ships sailed straight to India the exchange ended and Aden shrank to a harbour of refuge and watering station.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 30",
+    "PDF 38"
+   ],
+   "quotes": [
+    {
+     "text": "Here they unloaded whatever cargoes they were carrying and took on what Indian vessels had brought from their home ports (26:8.27-31); Eudaimôn Arabia was truly an entrepot.",
+     "page": "PDF 30"
+    },
+    {
+     "text": "eliminating that exchange and causing the decline of Eudaimôn Arabia to a mere harbor of refuge and watering station (26:8.23-31).",
+     "page": "PDF 38"
+    }
+   ]
+  },
+  {
+   "key": "ch01_eudoxus_monsoon_voyage",
+   "name": "Eudoxus of Cyzicus: first Greek monsoon voyage to India",
+   "route_kind": "voyage",
+   "waypoints": [
+    "egypt_red_sea_coast",
+    "bab_el_mandeb",
+    "western_india"
+   ],
+   "legs": [
+    {
+     "from": "egypt_red_sea_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "western_india",
+     "mode": "sea_open",
+     "note": "monsoon crossing"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Eudoxus of Cyzicus",
+    "Ptolemaic expedition"
+   ],
+   "vessels": [],
+   "seasonality": "Monsoons: out with the SW, back with the NE.",
+   "duration": "",
+   "method": "Royal expedition organised by the Ptolemaic king (Casson: Ptolemy VII). The Periplus credits the discovery to the captain or pilot Hippalos.",
+   "period_label": "c. 116 BC",
+   "period_start": -116,
+   "period_end": -116,
+   "summary": "Strabo reports Eudoxus' pioneering voyage around 116 BC, almost certainly the Greeks' first use of the monsoons to reach India and return. From then on Greek ships sailed regularly to India, though few until Augustus annexed Egypt. The Periplus credits the discovery to Hippalos without a date.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 30-31",
+    "PDF 52-53"
+   ],
+   "quotes": [
+    {
+     "text": "Strabo, on the other hand, mentions a pioneering voyage made by Eudoxus of Cyzicus around 116 B.C. that almost certainly marked the Greeks’ first use of the monsoons for getting to India and back.",
+     "page": "PDF 31"
+    },
+    {
+     "text": "Ptolemy VII organized and dispatched the pioneering voyage to India in which Eudoxus took part",
+     "page": "PDF 52-53"
+    }
+   ]
+  },
+  {
+   "key": "ch01_ptolemaic_myrrh_somalia",
+   "name": "Ptolemaic Greek ventures for myrrh to the 'spice-bearing land'",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "coptos",
+    "egypt_red_sea_coast",
+    "bab_el_mandeb",
+    "malao"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "coptos",
+     "mode": "river",
+     "note": "implied Nile leg"
+    },
+    {
+     "from": "coptos",
+     "to": "egypt_red_sea_coast",
+     "mode": "land",
+     "note": "implied desert crossing"
+    },
+    {
+     "from": "egypt_red_sea_coast",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "malao",
+     "mode": "sea_coastal",
+     "note": "to the southern shore of the Gulf of Aden"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh",
+     "aromatics"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Greek merchants (an international consortium: Spartan, Massiliote, Carthaginian, a Roman banker)"
+   ],
+   "vessels": [],
+   "seasonality": "Out June-August, home November-March (see App. 3); loan for one year.",
+   "duration": "One-year round trip",
+   "method": "Private ventures financed by a maritime loan drawn up probably at Alexandria. Spices and aromatics brought back became crown property, bought at prices the government fixed.",
+   "period_label": "c. 200 BC to first half of 2nd c. BC",
+   "period_start": -200,
+   "period_end": -150,
+   "summary": "By about 200 BC Greek merchants were buying myrrh at ports on the southern shore of the Gulf of Aden, the later 'far-side' ports. A papyrus loan contract from the first half of the 2nd century BC finances a venture to the 'spice-bearing land' (probably coastal Somalia) by five Greek partners with international sureties. Under the Ptolemies the aromatics became crown property at fixed rates. The Nile and desert legs are implied, not stated, for this period.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 31",
+    "PDF 49-50",
+    "PDF 52-53"
+   ],
+   "quotes": [
+    {
+     "text": "By about 200 B.C. Greek merchants were on the scene, seeking to purchase myrrh in the ports on the southern shore of the Gulf of Aden.",
+     "page": "PDF 31"
+    },
+    {
+     "text": "A papyrus document drawn up probably at Alexandria contains the text of a loan agreement to finance a trading venture to the “spice-bearing land,” most likely the coastal area of Somalia",
+     "page": "PDF 49"
+    },
+    {
+     "text": "the spices and aromatics they brought back became crown property, purchased at rates fixed by the government.",
+     "page": "PDF 53"
+    }
+   ]
+  },
+  {
+   "key": "ch01_alexandria_koptos_myos_hormos",
+   "name": "Alexandria-Nile-Koptos-Myos Hormos feeder route",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "coptos",
+    "myos_hormos"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "coptos",
+     "mode": "river",
+     "note": "up the Nile in river craft, stopping to load Egyptian export goods"
+    },
+    {
+     "from": "coptos",
+     "to": "myos_hormos",
+     "mode": "land",
+     "note": "camel caravan across the eastern desert, 6-7 days"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Italian and Laodicean wine",
+     "tin",
+     "saffron",
+     "storax",
+     "coral",
+     "orpiment",
+     "Egyptian export goods"
+    ]
+   },
+   "carriers": [
+    "river boatmen",
+    "camel drivers",
+    "transport companies (archive of Nicanor)"
+   ],
+   "vessels": [
+    "Nile river craft",
+    "camels"
+   ],
+   "seasonality": "",
+   "duration": "Desert crossing 6-7 days",
+   "method": "Exports went up the Nile and across the desert; imports came back the same way. Goods were kept under guard and paid a 25 percent import duty at the customs.",
+   "period_label": "Augustan to mid-1st c. AD",
+   "period_start": -30,
+   "period_end": 70,
+   "summary": "Ships for Africa and India sailed from Myos Hormos, but their cargoes had an extra leg at each end. Goods went by Nile boat from Alexandria up to Koptos and by camel across the desert to the port, and imports reversed the trip. Myos Hormos offered the shorter crossing.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 31-32",
+    "PDF 62"
+   ],
+   "quotes": [
+    {
+     "text": "From Koptos the goods went by camel over the desert to Myos Hormos or Berenicê.",
+     "page": "PDF 32"
+    },
+    {
+     "text": "Myos Hormos had the advantage of offering a shorter desert crossing—six to seven days as against eleven to twelve from Berenicê.",
+     "page": "PDF 32"
+    }
+   ]
+  },
+  {
+   "key": "ch01_alexandria_koptos_berenike",
+   "name": "Alexandria-Nile-Koptos-Berenice feeder route",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "coptos",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "coptos",
+     "mode": "river",
+     "note": "up the Nile"
+    },
+    {
+     "from": "coptos",
+     "to": "berenike",
+     "mode": "land",
+     "note": "camel caravan, 11-12 days"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "export goods from the Mediterranean and Egypt"
+    ]
+   },
+   "carriers": [
+    "camel drivers",
+    "transport companies"
+   ],
+   "vessels": [
+    "Nile river craft",
+    "camels"
+   ],
+   "seasonality": "",
+   "duration": "Desert crossing 11-12 days",
+   "method": "Nile-and-caravan forwarding. Berenice's southern position saved homebound ships 230 nm of beating against foul winds.",
+   "period_label": "Augustan to mid-1st c. AD",
+   "period_start": -30,
+   "period_end": 70,
+   "summary": "The same Nile and desert chain led to Berenice, a longer camel trek (11-12 days) but 230 nautical miles further south, which spared returning ships a hard beat against northerly winds. Both ports were used about equally until the Periplus' time, when the balance tipped toward Berenice.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 32"
+   ],
+   "quotes": [
+    {
+     "text": "it lay 230 nautical miles south of Myos Hormos, and this saved homebound vessels that much relief from beating against consistently foul winds.",
+     "page": "PDF 32"
+    }
+   ]
+  },
+  {
+   "key": "ch01_muziris_alexandria_vienna_papyrus",
+   "name": "Muziris to Alexandria cargo (Vienna papyrus)",
+   "route_kind": "trade",
+   "waypoints": [
+    "muziris",
+    "bab_el_mandeb",
+    "berenike",
+    "coptos",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "muziris",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "monsoon crossing"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_open",
+     "note": "up the Red Sea to 'some Red Sea port' (unnamed)"
+    },
+    {
+     "from": "berenike",
+     "to": "coptos",
+     "mode": "land",
+     "note": "camel, under guard, to the public warehouses at Koptos"
+    },
+    {
+     "from": "coptos",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "downstream on a seaworthy river boat to the one-fourth-duty warehouse at Alexandria"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nard (Gangetic)"
+    ],
+    "other": [
+     "ivory",
+     "textiles"
+    ]
+   },
+   "carriers": [
+    "private merchants: shipper and agent under a contract; a lender probably resident at Muziris"
+   ],
+   "vessels": [
+    "camels",
+    "Nile river boat"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Loan agreements drawn up at Muziris. The agent paid road dues (170 talents 50 drachmas) to the camel driver, kept the goods under guard and seal in the owner's name, and delivered them to the Alexandria customs.",
+   "period_label": "mid-2nd c. AD",
+   "period_start": 140,
+   "period_end": 170,
+   "summary": "A mid-2nd-century papyrus contract covers a cargo from Muziris landed at an unnamed Red Sea port. It went by guarded camel transport to the Koptos warehouses and by river boat to the 25 percent customs warehouse at Alexandria. The surviving part lists about 3.5 tons of nard, ivory and textiles worth nearly 131 talents, and the whole shipment was worth over 1154 talents.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 32-33",
+    "PDF 42",
+    "PDF 50",
+    "PDF 52",
+    "PDF 65"
+   ],
+   "quotes": [
+    {
+     "text": "a cargo belonging to the other that, having originated in Muziris, had apparently just arrived in some Red Sea port.",
+     "page": "PDF 32"
+    },
+    {
+     "text": "I will convey [them] downstream to the warehouse that receives the duty of one-fourth at Alexandria",
+     "page": "PDF 33"
+    },
+    {
+     "text": "Yet the cost of this modest tonnage was just short of 131 talents.",
+     "page": "PDF 52"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_adulis",
+   "name": "Egypt to Adulis (Red Sea African shore)",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "ptolemais_theron",
+    "adulis"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "ptolemais_theron",
+     "mode": "sea_coastal",
+     "note": "down the western Red Sea"
+    },
+    {
+     "from": "ptolemais_theron",
+     "to": "adulis",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "tortoise shell",
+     "rhinoceros horn (out of Adulis)",
+     "tools (axes, adzes, knives)",
+     "iron",
+     "cheap clothing",
+     "brass",
+     "bronze vessels",
+     "glass",
+     "olive oil",
+     "Italian and Laodicean wine",
+     "silverware and goldware for the court",
+     "cloaks",
+     "small amount of Roman money"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)"
+   ],
+   "vessels": [],
+   "seasonality": "Depart Egypt between January and September, September the best.",
+   "duration": "",
+   "method": "Trade through the government (emporion nomimon). Mostly barter, with a little Roman cash for resident foreign traders.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Adulis was the first major stop on the African line. It took Roman tools, iron, cheap clothing, brass, bronze, glass, oil and wine plus simple luxuries for King Zoskales' court, and gave ivory, tortoise shell and rhinoceros horn. Some ships went only this far and turned back. Roman iron was made into spear points there.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 33-34",
+    "PDF 38-39",
+    "PDF 46-47",
+    "PDF 50",
+    "PDF 69"
+   ],
+   "quotes": [
+    {
+     "text": "On the African route the first major stop was Adulis (6:2.23-3.3), which imported not only to satisfy its own needs",
+     "page": "PDF 38"
+    },
+    {
+     "text": "Adulis, the chief port on the African side of the Red Sea, was an emporion nomimon, i.e., a port where all commerce was handled through the government (App. 1).",
+     "page": "PDF 50"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_far_side_ports",
+   "name": "Egypt to the 'far-side' incense and cassia ports of Somalia",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "adulis",
+    "bab_el_mandeb",
+    "avalites",
+    "malao",
+    "mundu",
+    "mosyllon",
+    "spice_port",
+    "opone"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "adulis",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "adulis",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "avalites",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "avalites",
+     "to": "malao",
+     "mode": "sea_coastal",
+     "note": "along the Gulf of Aden"
+    },
+    {
+     "from": "malao",
+     "to": "mundu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mundu",
+     "to": "mosyllon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mosyllon",
+     "to": "spice_port",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "spice_port",
+     "to": "opone",
+     "mode": "sea_coastal",
+     "note": "around Cape Guardafui to Ras Hafun"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh",
+     "frankincense",
+     "cassia (of Southeast Asian origin)",
+     "aromatics",
+     "drugs"
+    ],
+    "other": [
+     "slaves",
+     "ivory",
+     "tortoise shell",
+     "cheap and secondhand clothing",
+     "grain",
+     "wine",
+     "iron and ironware",
+     "tin",
+     "silverware",
+     "glassware",
+     "drinking vessels",
+     "small amount of Roman money"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)"
+   ],
+   "vessels": [
+    "small craft"
+   ],
+   "seasonality": "Depart Egypt around July.",
+   "duration": "",
+   "method": "Barter of staples for aromatics with local chiefs (no overall monarch). A handful of ships tramped along the Somali coast; most went straight for cargo.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Beyond Adulis lay Avalites and the 'far-side' ports from Malao to Opone, where Roman Egypt's traders exchanged staples for myrrh, frankincense and cassia. The cassia came from Southeast Asia but was sold to Western merchants at these ports, a trade Indian and Arab middlemen kept to themselves. Ports were open roadsteads under local chiefs.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 33-35",
+    "PDF 39",
+    "PDF 46",
+    "PDF 63",
+    "PDF 69"
+   ],
+   "quotes": [
+    {
+     "text": "In sum the African trade route, from the Red Sea down to Rhapta, yielded basically ivory, tortoise shell, frankincense, myrrh, and various grades of cassia (this last was actually of Southeast Asian origin",
+     "page": "PDF 35"
+    },
+    {
+     "text": "However, only a handful actually tramped and then only along the coast of Somalia which lent itself to such trading (14:5.13-14).",
+     "page": "PDF 34"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_rhapta_african_route",
+   "name": "The African route: Egypt to Rhapta",
+   "route_kind": "trade",
+   "waypoints": [
+    "myos_hormos",
+    "berenike",
+    "bab_el_mandeb",
+    "malao",
+    "cape_guardafui",
+    "opone",
+    "azania",
+    "rhapta"
+   ],
+   "legs": [
+    {
+     "from": "myos_hormos",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "malao",
+     "mode": "sea_coastal",
+     "note": "Gulf of Aden"
+    },
+    {
+     "from": "malao",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "opone",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "opone",
+     "to": "azania",
+     "mode": "sea_coastal",
+     "note": "down the Azanian coast"
+    },
+    {
+     "from": "azania",
+     "to": "rhapta",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "myrrh",
+     "cassia"
+    ],
+    "other": [
+     "ivory",
+     "tortoise shell",
+     "rhinoceros horn",
+     "nautilus shell",
+     "tools (axes, knives, awls)",
+     "glassware",
+     "wine and grain (given free to win favour)"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)"
+   ],
+   "vessels": [
+    "small craft as well as big, even poorly maintained freighters"
+   ],
+   "seasonality": "Depart Egypt around July (see App. 3).",
+   "duration": "",
+   "method": "Barter. Small-scale merchants could charter cheap space because sailing conditions were excellent.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The first of the two main Periplus routes ran from the Egyptian Red Sea ports down the African coast as far as Rhapta near Dar es Salaam. The author knew it personally. Easy sailing let small merchants and modest vessels take part. Azania was under the Arab kingdom of the Sabaeans and Homerites.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 31",
+    "PDF 33-35",
+    "PDF 48",
+    "PDF 51-52",
+    "PDF 69-70"
+   ],
+   "quotes": [
+    {
+     "text": "By the time the Periplus was written, they had extended their range of trade as far south as Rhapta, somewhere in the vicinity of Dar es Salaam",
+     "page": "PDF 31"
+    },
+    {
+     "text": "Along the African route sailing conditions were excellent, the chances of meeting trials at sea minimal. Thus it could be traversed by small craft as well as big, even by craft indifferently maintained.",
+     "page": "PDF 51"
+    },
+    {
+     "text": "in Azania they distributed gratis no small amount of wine and grain among them just to gain their favor (17:6.16-17).",
+     "page": "PDF 48"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_muza",
+   "name": "Egypt to Muza (Arabian myrrh port)",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "muza"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "muza",
+     "mode": "sea_open",
+     "note": "down the Red Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh"
+    ],
+    "other": [
+     "white marble",
+     "Adulis goods (re-exported)",
+     "clothing",
+     "textiles",
+     "grain",
+     "wine",
+     "saffron",
+     "cyperus",
+     "ointments",
+     "horses and pack mules for the court",
+     "silver, gold and bronze ware",
+     "statuary",
+     "'a considerable amount of money'"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)"
+   ],
+   "vessels": [],
+   "seasonality": "Depart Egypt around September or even earlier.",
+   "duration": "",
+   "method": "Government-controlled port (emporion nomimon). Cash plus barter, since myrrh was expensive.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Muza, the sole place to buy Arabian myrrh, was a destination in its own right for some Egyptian ships, which turned back after reaching it. Myrrh's high price required considerable cash on top of the clothing, textiles and staples bartered there, and the court bought horses, mules and fine wares.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 33-34",
+    "PDF 39",
+    "PDF 48",
+    "PDF 50-51"
+   ],
+   "quotes": [
+    {
+     "text": "The author advises bringing “a considerable amount of money” to Muza; its chief product was myrrh and this, being expensive, must have required cash",
+     "page": "PDF 48"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_kane",
+   "name": "Egypt to Kane (frankincense port)",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "aden",
+    "qana"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "qana",
+     "mode": "sea_coastal",
+     "note": "along the south Arabian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "aloe"
+    ],
+    "other": [
+     "clothing",
+     "copper",
+     "tin",
+     "storax",
+     "coral",
+     "wine",
+     "silverware and statuary for the king",
+     "horses"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)"
+   ],
+   "vessels": [],
+   "seasonality": "Depart Egypt a little earlier than for Muza (i.e., before September).",
+   "duration": "",
+   "method": "Royal monopoly: frankincense came only through royal agents, gathered by royal slaves and convicts. Western goods alone may have covered its cost, which was about half that of myrrh.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Kane was by government policy the sole export port for Hadramaut frankincense, a monopoly of temple and state sold only through royal agents. Egyptian merchants bartered clothing, metals and drugs for it; no money is listed. Kane was also a departure point for the crossing to India.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 33-34",
+    "PDF 39",
+    "PDF 48",
+    "PDF 51",
+    "PDF 62",
+    "PDF 66"
+   ],
+   "quotes": [
+    {
+     "text": "Arabian frankincense was available only at Kanê and, being a monopoly of the temple and state, only through royal agents.",
+     "page": "PDF 51"
+    },
+    {
+     "text": "Its price was almost half that of myrrh (see under 7:3.20 and 27:9.8-9), so Western trade goods alone might have sufficed to meet its cost.",
+     "page": "PDF 48"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_barbarikon_minnagar",
+   "name": "Egypt to Barbarikon and up the Indus to Minnagar",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "qana",
+    "barbarikon",
+    "minnagar"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "down the middle of the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "qana",
+     "mode": "sea_coastal",
+     "note": "Kane: incense picked up"
+    },
+    {
+     "from": "qana",
+     "to": "barbarikon",
+     "mode": "sea_open",
+     "note": "monsoon crossing"
+    },
+    {
+     "from": "barbarikon",
+     "to": "minnagar",
+     "mode": "river",
+     "note": "all imports forwarded upriver to the king"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "costus",
+     "bdellium",
+     "lykion",
+     "nard",
+     "indigo",
+     "frankincense (incense, outbound from Kane)"
+    ],
+    "other": [
+     "turquoise",
+     "lapis lazuli",
+     "Chinese pelts",
+     "silk cloth and yarn",
+     "glassware",
+     "plain clothing and prints",
+     "coral",
+     "peridots",
+     "storax",
+     "silverware",
+     "money"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)"
+   ],
+   "vessels": [
+    "large freighters"
+   ],
+   "seasonality": "Depart Egypt around July.",
+   "duration": "",
+   "method": "Royal control: imports went to the king's agents at Minnagar. Money needed, probably for Chinese furs and silks.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Ships bound for the Indus mouth carried Egyptian goods plus incense probably loaded at Kane. Everything landed at Barbarikon went upriver to the royal capital Minnagar. In return came costus, bdellium, lykion, nard, indigo and gems, plus Chinese silk and furs that had come down the Silk Route.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 33-35",
+    "PDF 39-41",
+    "PDF 48",
+    "PDF 51",
+    "PDF 62",
+    "PDF 71"
+   ],
+   "quotes": [
+    {
+     "text": "Barbarikon was merely a port: all the merchandise that arrived there was forwarded to the royal capital at Minnagar upriver (39:13.5-6).",
+     "page": "PDF 40"
+    },
+    {
+     "text": "All the exports to India were loaded aboard at Egypt with two exceptions: the incense imported by Barbarikon (39:13.8) and the Arabian wine by Barygaza (49:16.20-21).",
+     "page": "PDF 39"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_barygaza",
+   "name": "Egypt to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "muza",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "down the middle of the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "muza",
+     "mode": "sea_coastal",
+     "note": "Muza: Arabian wine probably picked up"
+    },
+    {
+     "from": "muza",
+     "to": "barygaza",
+     "mode": "sea_open",
+     "note": "monsoon crossing of the Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "long pepper",
+     "costus",
+     "bdellium",
+     "lykion",
+     "nard (Kashmir)",
+     "Indian myrrh (?)"
+    ],
+    "other": [
+     "indigo",
+     "onyx",
+     "agate",
+     "ivory",
+     "cotton cloth of all kinds",
+     "silk cloth and yarn",
+     "wine (Italian, Laodicean, Arabian)",
+     "copper",
+     "tin",
+     "lead",
+     "raw glass",
+     "coral",
+     "storax",
+     "realgar",
+     "antimony",
+     "clothing and girdles",
+     "silverware, slave musicians, harem girls, fine wine and perfume for the king",
+     "Roman money (profit on exchange)"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)"
+   ],
+   "vessels": [
+    "large freighters"
+   ],
+   "seasonality": "Depart Egypt around July.",
+   "duration": "",
+   "method": "Mainly barter, with Roman money used for a profit on exchange. Trade in private local hands apart from royal items. Crown towing service.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Barygaza, the Saka port and India's chief emporium, was also a manufacturing town. It took raw metals and glass, wines and luxuries for the court at Minnagara. It sent west long pepper, Kashmir nard, costus, bdellium, cotton cloths from Ozene and Tagara, and Chinese silk. Few Roman coins are found in the north because the trade there was largely barter.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 33-36",
+    "PDF 39-42",
+    "PDF 47-49",
+    "PDF 51",
+    "PDF 71"
+   ],
+   "quotes": [
+    {
+     "text": "Barygaza, on the other hand, was not only a port but an industrial center as well.",
+     "page": "PDF 40"
+    },
+    {
+     "text": "the merchants from Roman Egypt got their Indian products from Barygaza in exchange for the goods they brought, whereas at Muziris/Nelkynda they had to pay cash.",
+     "page": "PDF 49"
+    }
+   ]
+  },
+  {
+   "key": "ch01_egypt_muziris_nelkynda",
+   "name": "Egypt to Muziris and Nelkynda (Malabar pepper ports)",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "muziris",
+    "nelkynda"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "down the middle of the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "muziris",
+     "mode": "sea_open",
+     "note": "direct monsoon crossing over open water"
+    },
+    {
+     "from": "muziris",
+     "to": "nelkynda",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "malabathron",
+     "nard (Gangetic)"
+    ],
+    "other": [
+     "pearls",
+     "ivory",
+     "tortoise shell (Malay)",
+     "transparent gems",
+     "diamonds",
+     "sapphires",
+     "silk cloth",
+     "fine cotton garments",
+     "'mainly a great amount of money'",
+     "copper",
+     "tin",
+     "lead",
+     "raw glass",
+     "wine",
+     "plain clothing",
+     "grain for Western shippers",
+     "realgar",
+     "antimony",
+     "orpiment"
+    ]
+   },
+   "carriers": [
+    "merchants of Roman Egypt (Greek-speaking)",
+    "resident Western middlemen at Muziris"
+   ],
+   "vessels": [
+    "large, strongly built Greco-Roman freighters (perhaps 500 tons)"
+   ],
+   "seasonality": "Depart Egypt around July; outbound in the strongest SW monsoon (to gale force).",
+   "duration": "",
+   "method": "Cash purchase: little barter, much buying. Roman coin was treated as bullion. Resident Westerners acted as middlemen; financing came from large-scale merchants and perhaps Roman investors or the imperial family.",
+   "period_label": "mid-1st c. AD (coin evidence chiefly Augustus-Tiberius)",
+   "period_start": 1,
+   "period_end": 70,
+   "summary": "This was the most valuable line. Large ships crossed the Arabian Sea on the full southwest monsoon to the Malabar ports, where black pepper was the chief export, together with malabathron, Gangetic nard, pearls and Malay tortoise shell. These had to be paid for largely in cash, hence the 6000-plus Roman coins in south India and Pliny's complaints about the drain of money. A Western colony (Templum Augusti) lived at Muziris.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 33-36",
+    "PDF 41-43",
+    "PDF 48-52",
+    "PDF 65"
+   ],
+   "quotes": [
+    {
+     "text": "for pepper was the export par excellence of the Malabar coast (cf. 56:18.16-17).",
+     "page": "PDF 41"
+    },
+    {
+     "text": "A Tamil poem describes Western merchants as “arriving with gold and departing with pepper” (App. 5)",
+     "page": "PDF 49"
+    },
+    {
+     "text": "the outbound voyage took place when the southwest monsoon was blowing its hardest, always strong and frequently increasing to gale force.",
+     "page": "PDF 52"
+    },
+    {
+     "text": "The result was a steady flow of cash out of Rome into India",
+     "page": "PDF 36"
+    }
+   ]
+  },
+  {
+   "key": "ch01_barygaza_persian_gulf",
+   "name": "Barygaza to Omana and Apologos (Indian copper and timber)",
+   "route_kind": "trade",
+   "waypoints": [
+    "barygaza",
+    "omana",
+    "strait_of_hormuz",
+    "apologos"
+   ],
+   "legs": [
+    {
+     "from": "barygaza",
+     "to": "omana",
+     "mode": "sea_coastal",
+     "note": "Omana 'a port passed en route'"
+    },
+    {
+     "from": "omana",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "apologos",
+     "mode": "sea_coastal",
+     "note": "to the head of the Persian Gulf"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "copper",
+     "teak",
+     "sissoo",
+     "ebony"
+    ]
+   },
+   "carriers": [
+    "Indian and Arab traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Commodity trade outside the Roman Egyptian luxury line.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Barygaza shipped copper and timber (teak, sissoo, ebony) to Omana and on to Apologos at the head of the Persian Gulf. Casson finds it puzzling that Barygaza imported Western copper yet exported copper. He cannot say whether this was re-exported Western metal.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 36",
+    "PDF 47"
+   ],
+   "quotes": [
+    {
+     "text": "the Periplus itself reports that Barygaza—the very place that took in shipments of copper from the West—sent out shipments to Apologos at the head of the Persian Gulf and to Omana, a port passed en route there (36:12.6).",
+     "page": "PDF 47"
+    }
+   ]
+  },
+  {
+   "key": "ch01_apologos_omana_exports",
+   "name": "Apologos and Omana exports to Arabia and Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "apologos",
+    "strait_of_hormuz",
+    "omana",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "apologos",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "omana",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "omana",
+     "to": "barygaza",
+     "mode": "sea_open",
+     "note": "also shipped to Arabia"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "low-quality pearls",
+     "purple cloth",
+     "local garments",
+     "wine",
+     "dates",
+     "gold",
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Arab and Indian shippers"
+   ],
+   "vessels": [
+    "sewn boats (at Omana)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Regional commodity trade the Periplus reports only to round out the picture.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The Persian Gulf trade was of no interest to Egyptian merchants, and the Periplus passes by the gulf's mouth. Yet it records that Apologos and Omana exported pearls, purple, garments, wine, dates, gold and slaves to Arabia and Barygaza.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37-38",
+    "PDF 71"
+   ],
+   "quotes": [
+    {
+     "text": "exports of the two ports—low-quality pearls, purple and local garments, wine, dates, gold, slaves—and informs us that these go to Arabia and Barygaza (36:12.9-12).",
+     "page": "PDF 38"
+    }
+   ]
+  },
+  {
+   "key": "ch01_charax_indus",
+   "name": "Charax Spasinu to the Indus mouth",
+   "route_kind": "trade",
+   "waypoints": [
+    "charax_spasinu",
+    "strait_of_hormuz",
+    "barbarikon"
+   ],
+   "legs": [
+    {
+     "from": "charax_spasinu",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "barbarikon",
+     "mode": "sea_coastal",
+     "note": "along the Iranian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "merchants and shippers of Charax Spasinu and neighbouring cities"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Two-way regional sea trade, known from inscriptions.",
+   "period_label": "1st-2nd c. AD",
+   "period_start": 1,
+   "period_end": 200,
+   "summary": "In a footnote Casson notes inscriptions showing a two-way line of trade from the head of the Persian Gulf to the Indus mouth, run by merchants of Charax Spasinu. The Periplus does not mention it, though it does mention the line to Barygaza.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 63"
+   ],
+   "quotes": [
+    {
+     "text": "Inscriptions reveal a line of trade that ran from the head of the Persian Gulf to the mouth of the Indus and back carried on by merchants and shippers of Charax Spasinu and other cities in the area",
+     "page": "PDF 63"
+    }
+   ]
+  },
+  {
+   "key": "ch01_india_socotra",
+   "name": "India (Barygaza, Limyrike) to Socotra",
+   "route_kind": "trade",
+   "waypoints": [
+    "barygaza",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "barygaza",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": "ships 'who by chance put in'; also ships from Limyrike"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "grain",
+     "rice",
+     "cotton cloth (cheap)",
+     "female slaves"
+    ]
+   },
+   "carriers": [
+    "Indian shippers from Limyrike and Barygaza"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Opportunistic calls by India-based ships.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Socotra's staples, including grain, rice, cheap cotton cloth and female slaves, came partly from ships out of Limyrike and Barygaza that happened to put in. The island was 'leased out', perhaps to Arab traders.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 36-37",
+    "PDF 59"
+   ],
+   "quotes": [
+    {
+     "text": "Socotra’s imports, a handful of staples, were brought by “shippers from Muza and also by those sailing out of Limyrikê and Barygaza who by chance put in” (31:10.21-22).",
+     "page": "PDF 37"
+    }
+   ]
+  },
+  {
+   "key": "ch01_muza_socotra",
+   "name": "Muza to Socotra",
+   "route_kind": "trade",
+   "waypoints": [
+    "muza",
+    "bab_el_mandeb",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "muza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "staples"
+    ]
+   },
+   "carriers": [
+    "shippers from Muza"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Arab supply of the island's staples.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Shippers from Muza supplied Socotra with staples, and Casson suggests Arab traders held the lease on the island.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37"
+   ],
+   "quotes": [
+    {
+     "text": "He further reports that at the moment Socotra was “leased out”; it could well have been to Arab traders (see under 31:10.24-25).",
+     "page": "PDF 37"
+    }
+   ]
+  },
+  {
+   "key": "ch01_india_moscha_limen",
+   "name": "India to Moscha Limen (south Arabia)",
+   "route_kind": "trade",
+   "waypoints": [
+    "barygaza",
+    "sumhuram"
+   ],
+   "legs": [
+    {
+     "from": "barygaza",
+     "to": "sumhuram",
+     "mode": "sea_open",
+     "note": "origin port not named; Indian origin stated"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense (Moscha's own export, only by special dispensation)"
+    ],
+    "other": [
+     "grain",
+     "sesame oil",
+     "cotton cloth"
+    ]
+   },
+   "carriers": [
+    "Indian or Arab traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Commodity trade. Frankincense left Moscha only with royal agents' permission.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "India supplied southern Arabia (Moscha Limen) with grain, sesame oil and cotton cloth. Casson argues Arabs or Indians, not Egyptian Greeks, handled such commodities. Barygaza as origin is an assumption.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 34",
+    "PDF 36-37"
+   ],
+   "quotes": [
+    {
+     "text": "southern Arabia (Moscha Limên [32:11.3]): grain, sesame oil, cotton cloth",
+     "page": "PDF 36"
+    }
+   ]
+  },
+  {
+   "key": "ch01_india_far_side_ports",
+   "name": "Ariake/Barygaza to the 'far-side' ports of Somalia",
+   "route_kind": "trade",
+   "waypoints": [
+    "barygaza",
+    "cape_guardafui",
+    "mosyllon",
+    "malao"
+   ],
+   "legs": [
+    {
+     "from": "barygaza",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "across the Arabian Sea"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "mosyllon",
+     "mode": "sea_coastal",
+     "note": "along the north Somali coast"
+    },
+    {
+     "from": "mosyllon",
+     "to": "malao",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "grain",
+     "rice",
+     "sesame oil",
+     "ghee",
+     "cane sugar",
+     "cotton cloth (cheap grades)",
+     "girdles"
+    ]
+   },
+   "carriers": [
+    "Arabs or Indians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Commodity trade outside the luxury line.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Northern Somalia's 'far-side' ports imported Indian foods and cheap cottons: grain, rice, sesame oil, ghee, cane sugar, cloth and girdles. Ariake produced and shipped the grain overseas. Casson sees this commodity line as run by Arabs or Indians.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 36-37",
+    "PDF 63"
+   ],
+   "quotes": [
+    {
+     "text": "northern Somalia (“far-side” ports [14:5.10-13]): grain, rice, sesame oil, ghee, cane sugar, cotton cloth, girdles",
+     "page": "PDF 36"
+    },
+    {
+     "text": "best explanation for their omission is that they were of no interest to these merchants and hence trading in them was handled by Arabs or Indians.",
+     "page": "PDF 37"
+    }
+   ]
+  },
+  {
+   "key": "ch01_india_adulis",
+   "name": "India to Adulis (Indian iron, steel, lac and cotton)",
+   "route_kind": "trade",
+   "waypoints": [
+    "barygaza",
+    "bab_el_mandeb",
+    "adulis"
+   ],
+   "legs": [
+    {
+     "from": "barygaza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "adulis",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea's western shore"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Indian iron and steel",
+     "lac dye",
+     "cotton cloth",
+     "girdles",
+     "cloaks",
+     "fine cotton garments (molochinon)"
+    ]
+   },
+   "carriers": [
+    "Arabs or Indians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Commodity trade. The finer cottons were perhaps for Adulis' resident foreign colony.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Adulis took Indian iron and steel (for finer grades than Roman iron), lac, cotton cloth and girdles, and a few deluxe cotton garments, probably for the foreigners living there.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 36-37",
+    "PDF 46"
+   ],
+   "quotes": [
+    {
+     "text": "Ethiopian coast (Adulis [6:3.1-3]): iron, steel, lac, cotton cloth, girdles, cloaks, fine cotton garments",
+     "page": "PDF 36"
+    }
+   ]
+  },
+  {
+   "key": "ch01_adulis_muza",
+   "name": "Adulis to Muza (re-export)",
+   "route_kind": "trade",
+   "waypoints": [
+    "adulis",
+    "muza"
+   ],
+   "legs": [
+    {
+     "from": "adulis",
+     "to": "muza",
+     "mode": "sea_coastal",
+     "note": "across the southern Red Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Adulis products (ivory, tortoise shell etc.) re-exported from Muza"
+    ]
+   },
+   "carriers": [
+    "Arab shippers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot re-export.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Muza was an entrepot that re-exported goods imported from Adulis on the African shore.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37"
+   ],
+   "quotes": [
+    {
+     "text": "Muza was an entrepot as well, offering for export what it had imported from Adulis (24:8.10-11).",
+     "page": "PDF 37"
+    }
+   ]
+  },
+  {
+   "key": "ch01_muza_barygaza",
+   "name": "Muza to Barygaza (Arab shippers)",
+   "route_kind": "trade",
+   "waypoints": [
+    "muza",
+    "bab_el_mandeb",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "muza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "barygaza",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Arabian wine (also carried to Barygaza by Egyptian ships)"
+    ]
+   },
+   "carriers": [
+    "Arab shippers of Muza"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Arab long-distance trade.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The throng of Arab shippers at Muza traded with Barygaza as well as with Africa. Muza produced wine, and Arabian wine reached Barygaza.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37",
+    "PDF 39-40"
+   ],
+   "quotes": [
+    {
+     "text": "In describing Muza, he remarks on the throng of Arab shippers there and the trade they carried on with African ports and Barygaza (21:7.21-23).",
+     "page": "PDF 37"
+    }
+   ]
+  },
+  {
+   "key": "ch01_muza_far_side",
+   "name": "Muza to Malao and the 'far-side' ports (Arab trade)",
+   "route_kind": "trade",
+   "waypoints": [
+    "muza",
+    "bab_el_mandeb",
+    "malao",
+    "mosyllon"
+   ],
+   "legs": [
+    {
+     "from": "muza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "malao",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "malao",
+     "to": "mosyllon",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh",
+     "frankincense",
+     "cassia"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab shippers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Arab coastal trade across the Gulf of Aden.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The Periplus notes Arabia's trade with Malao and the 'far-side' ports of Somalia, carried by Arab shippers out of Muza and other ports.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37-38"
+   ],
+   "quotes": [
+    {
+     "text": "He notes Arabia’s trade with African ports (Malaô [8:3.31-32], the “far-side” ports [21:7.23, 27:9.10-12], Rhapta [16:6.10-11]), and the Nabataean port of Leukê Kômê (19:6.30-31).",
+     "page": "PDF 38"
+    }
+   ]
+  },
+  {
+   "key": "ch01_muza_rhapta",
+   "name": "Muza to Rhapta (Arab-controlled Azania)",
+   "route_kind": "trade",
+   "waypoints": [
+    "muza",
+    "bab_el_mandeb",
+    "cape_guardafui",
+    "azania",
+    "rhapta"
+   ],
+   "legs": [
+    {
+     "from": "muza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "azania",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "azania",
+     "to": "rhapta",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "tortoise shell",
+     "rhinoceros horn"
+    ]
+   },
+   "carriers": [
+    "shippers of Muza (tax farmers of Rhapta)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Political control: Azania was a possession of the Sabaean-Homerite kingdom, governed from Mapharitis. The crown farmed Rhapta's taxes out to Muza's shippers.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Azania down to Rhapta was under Arab rule, administered by the governor of Mapharitis, whose port Muza led the kingdom's African trade. The crown farmed Rhapta's taxes to Muza's shippers, who traded there.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 38",
+    "PDF 69-70"
+   ],
+   "quotes": [
+    {
+     "text": "Rhapta, Azania’s largest and most active port, was administered, like the rest of the region, by the governor of Mapharitis, but its taxes were handled in a special fashion: the crown farmed them out to the shippers of the port of Muza",
+     "page": "PDF 70"
+    }
+   ]
+  },
+  {
+   "key": "ch01_kane_omana",
+   "name": "Kane to Omana",
+   "route_kind": "trade",
+   "waypoints": [
+    "qana",
+    "omana"
+   ],
+   "legs": [
+    {
+     "from": "qana",
+     "to": "omana",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab and Persian shippers"
+   ],
+   "vessels": [
+    "sewn boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot exchange.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Kane was an entrepot that exchanged goods with Omana on the southern coast of Iran.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37"
+   ],
+   "quotes": [
+    {
+     "text": "So too was Kanê, exchanging goods with the ports in Africa, Omana on the southern coast of Iran, and the northwestern ports of India (28:9.10-12).",
+     "page": "PDF 37"
+    }
+   ]
+  },
+  {
+   "key": "ch01_kane_northwest_india",
+   "name": "Kane to northwest India (Barbarikon, Barygaza)",
+   "route_kind": "trade",
+   "waypoints": [
+    "qana",
+    "barbarikon",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "qana",
+     "to": "barbarikon",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "barbarikon",
+     "to": "barygaza",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab and Indian shippers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot exchange; also the departure point for Roman Egyptian ships crossing to India.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Kane exchanged goods with the northwestern ports of India. The incense delivered to Barbarikon was probably picked up there.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37",
+    "PDF 39-40",
+    "PDF 62"
+   ],
+   "quotes": [
+    {
+     "text": "So too was Kanê, exchanging goods with the ports in Africa, Omana on the southern coast of Iran, and the northwestern ports of India (28:9.10-12).",
+     "page": "PDF 37"
+    },
+    {
+     "text": "The author mentions (57:19.7) that Kanê was one of the departure points for the run to India.",
+     "page": "PDF 62"
+    }
+   ]
+  },
+  {
+   "key": "ch01_kane_far_side",
+   "name": "Kane to the 'far-side' African ports",
+   "route_kind": "trade",
+   "waypoints": [
+    "qana",
+    "cape_guardafui",
+    "spice_port",
+    "mosyllon"
+   ],
+   "legs": [
+    {
+     "from": "qana",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": "across the Gulf of Aden"
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "spice_port",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "spice_port",
+     "to": "mosyllon",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "cassia",
+     "myrrh"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab shippers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot exchange.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Kane exchanged goods with the 'far-side' ports in Africa (27:9.10-12). The specific Somali ports are not named; Mosyllon and the Spice Port stand in as representative.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 37-38"
+   ],
+   "quotes": [
+    {
+     "text": "So too was Kanê, exchanging goods with the ports in Africa, Omana on the southern coast of Iran, and the northwestern ports of India (28:9.10-12).",
+     "page": "PDF 37"
+    }
+   ]
+  },
+  {
+   "key": "ch01_leuke_kome_petra",
+   "name": "Leuke Kome and the Nabataean connection to Petra",
+   "route_kind": "trade",
+   "waypoints": [
+    "leuke_kome",
+    "petra"
+   ],
+   "legs": [
+    {
+     "from": "leuke_kome",
+     "to": "petra",
+     "mode": "land",
+     "note": "Nabataean territory; overland link implied"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Nabataeans",
+    "Arab traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Arabian trade through the Nabataean port.",
+   "period_label": "AD 40-70 (reign of Malichus II)",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "The Periplus notes Arabia's trade with the Nabataean port of Leuke Kome, controlled by Malichus II from Petra. The overland link to Petra is implied by the Nabataean political geography Casson gives.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 25",
+    "PDF 38",
+    "PDF 70"
+   ],
+   "quotes": [
+    {
+     "text": "The northeast coast of the Red Sea, with its port of Leukê Kômê, was controlled by the Nabataeans; the king at this time was Malichus II, with his capital at Petra",
+     "page": "PDF 70"
+    }
+   ]
+  },
+  {
+   "key": "ch01_avalites_okelis_rafts",
+   "name": "Avalites across the straits by raft (local trade)",
+   "route_kind": "trade",
+   "waypoints": [
+    "avalites",
+    "okelis",
+    "muza"
+   ],
+   "legs": [
+    {
+     "from": "avalites",
+     "to": "okelis",
+     "mode": "sea_coastal",
+     "note": "across the Straits of Bab el Mandeb on rafts and small craft"
+    },
+    {
+     "from": "okelis",
+     "to": "muza",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aromatics",
+     "myrrh"
+    ],
+    "other": [
+     "ivory",
+     "tortoise shell"
+    ]
+   },
+   "carriers": [
+    "Barbaroi"
+   ],
+   "vessels": [
+    "rafts",
+    "small craft"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Small-scale local trade.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Barbaroi traded on rafts and small craft between Avalites and the ports opposite, Okelis and Muza, on the Arabian side of the straits.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 38"
+   ],
+   "quotes": [
+    {
+     "text": "between Avalitês and the ports across the Straits of Bab el Mandeb (7:3.18-20), carried on by Barbaroi using rafts and small craft (7:3.15)",
+     "page": "PDF 38"
+    }
+   ]
+  },
+  {
+   "key": "ch01_sarapis_kane_small_craft",
+   "name": "Isle of Sarapis to Kane (small craft) and local raft deliveries",
+   "route_kind": "trade",
+   "waypoints": [
+    "isle_of_sarapis",
+    "qana"
+   ],
+   "legs": [
+    {
+     "from": "isle_of_sarapis",
+     "to": "qana",
+     "mode": "sea_coastal",
+     "note": "along the south Arabian coast"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense (raft deliveries to Kane)"
+    ],
+    "other": [
+     "tortoise shell"
+    ]
+   },
+   "carriers": [
+    "local Arabs"
+   ],
+   "vessels": [
+    "small craft",
+    "rafts buoyed on inflated skins"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Local feeder trade.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Small craft traded between the Isle of Sarapis (Masirah) and Kane. Goods were also brought to Kane locally on rafts buoyed by inflated skins as well as by ship.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 27",
+    "PDF 38"
+   ],
+   "quotes": [
+    {
+     "text": "local deliveries to Kanê by means of buoyed rafts as well as ships (27:9.9-10); trade between the Isle of Sarapis and Kanê in small craft (33:11.18-19)",
+     "page": "PDF 38"
+    }
+   ]
+  },
+  {
+   "key": "ch01_east_coast_limyrike",
+   "name": "India's east coast to Limyrike by local craft",
+   "route_kind": "trade",
+   "waypoints": [
+    "arikamedu",
+    "kaveripattinam",
+    "palk_strait",
+    "cape_comorin",
+    "nelkynda",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "arikamedu",
+     "to": "kaveripattinam",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kaveripattinam",
+     "to": "palk_strait",
+     "mode": "sea_coastal",
+     "note": "shallow channels between India and Ceylon, impassable for big Western ships"
+    },
+    {
+     "from": "palk_strait",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "nelkynda",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "nelkynda",
+     "to": "muziris",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "malabathron",
+     "nard"
+    ],
+    "other": [
+     "pearls",
+     "cotton garments",
+     "Western goods and Roman cash on the return"
+    ]
+   },
+   "carriers": [
+    "local Indian craft",
+    "resident Westerners at Arikamedu and the Kaveri mouth (forwarding agents)"
+   ],
+   "vessels": [
+    "local craft",
+    "large canoes"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal forwarding. East coast goods were sold at Limyrike to Egyptian merchants, and craft returned loaded with Limyrike and overseas goods and Roman cash. Westerners on the east coast may have forwarded goods to associates at Muziris/Nelkynda.",
+   "period_label": "early 1st c. AD onward",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Big Western freighters could not pass the shallows between India and Ceylon, so local craft, some of them large canoes, carried east coast goods to Limyrike, where Egyptian merchants bought them. The craft went back with Malabar and Western goods and Roman cash. Western colonies at Arikamedu and the Kaveri mouth were probably forwarding agents for associates at Muziris/Nelkynda.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 38",
+    "PDF 43-44"
+   ],
+   "quotes": [
+    {
+     "text": "They could not have negotiated the shallow channels between the southern tip of India and the northern tip of Ceylon; they would have had to make the time-consuming voyage all around the island",
+     "page": "PDF 43"
+    },
+    {
+     "text": "the east coast craft that came to Limyrikê were sent back loaded down not only with products that had originated in Limyrikê but also with some that had come to it from overseas (60:20.10-11)",
+     "page": "PDF 44"
+    },
+    {
+     "text": "It could well be that the Westerners resident in these places were chiefly engaged in forwarding goods not all the way to Egypt but only to associates stationed in Muziris/Nelkynda",
+     "page": "PDF 43-44"
+    }
+   ]
+  },
+  {
+   "key": "ch01_gange_limyrike",
+   "name": "Ganges delta to Limyrike: Gangetic nard and malabathron",
+   "route_kind": "trade",
+   "waypoints": [
+    "gange",
+    "arikamedu",
+    "palk_strait",
+    "cape_comorin",
+    "nelkynda",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "gange",
+     "to": "arikamedu",
+     "mode": "sea_coastal",
+     "note": "down the east coast"
+    },
+    {
+     "from": "arikamedu",
+     "to": "palk_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "palk_strait",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "nelkynda",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "nelkynda",
+     "to": "muziris",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nard (Gangetic)",
+     "malabathron"
+    ],
+    "other": [
+     "pearls",
+     "fine Gangetic cotton garments",
+     "tortoise shell",
+     "Chinese silk cloth, yarn and floss"
+    ]
+   },
+   "carriers": [
+    "local coastal craft"
+   ],
+   "vessels": [
+    "coastal craft"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot forwarding. Gange collected inland and overseas goods. Egyptian merchants bought them at Muziris/Nelkynda rather than in the Bay of Bengal.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Gange at the Ganges mouth gathered nard and malabathron from far inland, pearls and fine garments from nearby, tortoise shell by sea and Chinese silk overland. Coastal craft forwarded them to the Malabar coast, where the merchants of Roman Egypt bought them. Although Greek ships did reach the Ganges, they did not regularly call at Bay of Bengal ports.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 35",
+    "PDF 43-45",
+    "PDF 62"
+   ],
+   "quotes": [
+    {
+     "text": "Gangetic nard is a good case in point: collected at and shipped out from a port at the mouth of the Ganges (63:21.3-5), it was picked up by the merchants of Roman Egypt at Muziris or Nelkynda (56:18.25).",
+     "page": "PDF 43"
+    },
+    {
+     "text": "Malabathron followed the same route (63:21.3-5, 56:18.25), and it was a major item in the trade of Muziris and Nelkynda (56:18.17).",
+     "page": "PDF 43"
+    }
+   ]
+  },
+  {
+   "key": "ch01_chryse_bay_of_bengal",
+   "name": "Malay Peninsula (Chryse) across the Bay of Bengal to the Ganges and Muziris",
+   "route_kind": "trade",
+   "waypoints": [
+    "chryse",
+    "gange",
+    "cape_comorin",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "chryse",
+     "to": "gange",
+     "mode": "sea_open",
+     "note": "regular traffic across the Bay of Bengal"
+    },
+    {
+     "from": "gange",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "forwarded by coastal craft"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "muziris",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tortoise shell (finest quality)",
+     "tin (possibly)"
+    ]
+   },
+   "carriers": [
+    "Indian shippers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bay of Bengal trade outside the Roman Egyptian sphere. Goods were forwarded to Western buyers at Muziris/Nelkynda.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "There was regular traffic across the Bay of Bengal in the Periplus' day. The finest tortoise shell came from Malay to Muziris/Nelkynda, almost certainly via Gange. India may also have drawn some tin from Burma, Thailand and Malay. Casson finds no good evidence of sea trade onward from Indonesia to China before the 5th century AD.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 35",
+    "PDF 38",
+    "PDF 44-46",
+    "PDF 64"
+   ],
+   "quotes": [
+    {
+     "text": "The finest quality was brought to Muziris/Nelkynda all the way from Malay to be made available to Western merchants",
+     "page": "PDF 35"
+    },
+    {
+     "text": "at the time of the Periplus there was regular traffic across the Bay of Bengal (see under 63:21.1)",
+     "page": "PDF 45"
+    }
+   ]
+  },
+  {
+   "key": "ch01_east_coast_tagara_barygaza",
+   "name": "India's east coast overland via Tagara to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "india_east_coast",
+    "tagara",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "india_east_coast",
+     "to": "tagara",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "tagara",
+     "to": "barygaza",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "'ordinary' cotton cloth",
+     "cotton garments",
+     "molochinon garments"
+    ]
+   },
+   "carriers": [
+    "Indian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland trans-peninsular transport.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Some goods crossed India by land from the east coast to Tagara and on to Barygaza. Tagara supplied 'ordinary' cotton cloth for export from Barygaza.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 43",
+    "PDF 56"
+   ],
+   "quotes": [
+    {
+     "text": "There was also some transport between the two coasts by land. Some goods, for example, went from the east coast to Tagara and from there to Barygaza (51:17.11-14 and cf. under 51:17.14).",
+     "page": "PDF 43"
+    }
+   ]
+  },
+  {
+   "key": "ch01_kashmir_ozene_barygaza",
+   "name": "Kashmir nard and Ozene cottons down to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "kashmir",
+    "ozene",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "kashmir",
+     "to": "ozene",
+     "mode": "land",
+     "note": "Kashmir nard; route via Ozene implied"
+    },
+    {
+     "from": "ozene",
+     "to": "barygaza",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nard (Kashmir)"
+    ],
+    "other": [
+     "cotton cloth",
+     "molochinon cloth",
+     "onyx",
+     "agate"
+    ]
+   },
+   "carriers": [
+    "Indian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inland supply to the port.",
+   "period_label": "mid-1st c. AD",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Barygaza's nard was the Kashmir variety, unlike the Gangetic nard of the Malabar ports, and some of its cotton cloth came from Ozene (Ujjain). The exact road from Kashmir is not stated. Casson elsewhere places Ozene on the Mathura-Barygaza road.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 41",
+    "PDF 45"
+   ],
+   "quotes": [
+    {
+     "text": "the nard shipped out of Barygaza was the variety that came from Kashmir and its neighboring regions (see under 48:16.16-18)",
+     "page": "PDF 41"
+    },
+    {
+     "text": "some kinds were supplied by Ozênê (Ujjain) inland (48:16.14-16) but some surely must have been manufactured right in town.",
+     "page": "PDF 41"
+    }
+   ]
+  },
+  {
+   "key": "ch01_silk_bactria_barbarikon",
+   "name": "Silk Route via Bactria and down the Indus to Barbarikon",
+   "route_kind": "trade",
+   "waypoints": [
+    "luoyang",
+    "xian",
+    "anxi",
+    "kashgar",
+    "pamirs",
+    "bactria",
+    "upper_indus",
+    "barbarikon"
+   ],
+   "legs": [
+    {
+     "from": "luoyang",
+     "to": "xian",
+     "mode": "land",
+     "note": "Loyang or Sian"
+    },
+    {
+     "from": "xian",
+     "to": "anxi",
+     "mode": "land",
+     "note": "inside the Great Wall"
+    },
+    {
+     "from": "anxi",
+     "to": "kashgar",
+     "mode": "land",
+     "note": "northern or southern loop around the Taklamakan"
+    },
+    {
+     "from": "kashgar",
+     "to": "pamirs",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "pamirs",
+     "to": "bactria",
+     "mode": "land",
+     "note": "into Bactria"
+    },
+    {
+     "from": "bactria",
+     "to": "upper_indus",
+     "mode": "land",
+     "note": "branch turning south perhaps near Balkh"
+    },
+    {
+     "from": "upper_indus",
+     "to": "barbarikon",
+     "mode": "river",
+     "note": "followed the Indus down"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk cloth and yarn",
+     "Chinese furs (pelts)"
+    ]
+   },
+   "carriers": [
+    "overland caravan traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland relay; India only an intermediary for Chinese silk.",
+   "period_label": "1st c. AD",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Chinese silk reached Barbarikon by the Silk Route from Loyang or Sian through An-hsi, around the Taklamakan to Kashgar, over the Pamirs into Bactria, then south from near Balkh to the upper Indus and down the river. Shipments for the Mediterranean continued west from Bactria.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 44-45",
+    "PDF 64"
+   ],
+   "quotes": [
+    {
+     "text": "The route began at Loyang or Sian and traveled inside the Great Wall to An-hsi where, to bypass the grim Taklamakan Desert, it split into a northern and a southern loop.",
+     "page": "PDF 44"
+    },
+    {
+     "text": "On reaching the upper Indus this route split: one branch followed the river down to Barbarikon",
+     "page": "PDF 45"
+    }
+   ]
+  },
+  {
+   "key": "ch01_silk_bactria_barygaza",
+   "name": "Silk Route branch via Sialkot, Mathura and Ujjain to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "kashgar",
+    "pamirs",
+    "bactria",
+    "upper_indus",
+    "sialkot",
+    "mathura",
+    "ozene",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "kashgar",
+     "to": "pamirs",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "pamirs",
+     "to": "bactria",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "bactria",
+     "to": "upper_indus",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "upper_indus",
+     "to": "sialkot",
+     "mode": "land",
+     "note": "eastern branch"
+    },
+    {
+     "from": "sialkot",
+     "to": "mathura",
+     "mode": "land",
+     "note": "well-established road"
+    },
+    {
+     "from": "mathura",
+     "to": "ozene",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "ozene",
+     "to": "barygaza",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk cloth and yarn"
+    ]
+   },
+   "carriers": [
+    "overland traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland relay to the port.",
+   "period_label": "1st c. AD",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "The Periplus' 'by land via Bactria to Barygaza' route was the Silk Route. From the upper Indus an eastern branch ran by the established road through Sialkot and Mathura to Ujjain and on to Barygaza, where Chinese silk was exported.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 44-45"
+   ],
+   "quotes": [
+    {
+     "text": "They made their way to India by a route that went “by land via Bactria to Barygaza” as well as “via the Ganges River back to Limyrikê” (64:21.14-15).",
+     "page": "PDF 44"
+    },
+    {
+     "text": "another more to the east followed the well established road that passed through Sialkot and Mathura to Ujjain (cf. under 48:16.16-18) and from there to Barygaza",
+     "page": "PDF 45"
+    }
+   ]
+  },
+  {
+   "key": "ch01_silk_kashgar_gilgit_kashmir",
+   "name": "Kashgar-Pamirs-Gilgit route to Kashmir",
+   "route_kind": "trade",
+   "waypoints": [
+    "kashgar",
+    "pamirs",
+    "gilgit",
+    "kashmir"
+   ],
+   "legs": [
+    {
+     "from": "kashgar",
+     "to": "pamirs",
+     "mode": "land",
+     "note": "southward through the Pamirs"
+    },
+    {
+     "from": "pamirs",
+     "to": "gilgit",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "gilgit",
+     "to": "kashmir",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland; shorter but harder.",
+   "period_label": "1st c. AD",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "A shorter but more difficult route ran from Kashgar south through the Pamirs past Gilgit to Kashmir.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 45"
+   ],
+   "quotes": [
+    {
+     "text": "There was also a shorter but more difficult route that from Kashgar struck out southward through the Pamirs and, passing by Gilgit, ended in Kashmir.",
+     "page": "PDF 45"
+    }
+   ]
+  },
+  {
+   "key": "ch01_silk_ganges_limyrike",
+   "name": "Silk via the Ganges: Mathura-Pataliputra-Tamralipti, then by sea to Limyrike",
+   "route_kind": "trade",
+   "waypoints": [
+    "upper_indus",
+    "mathura",
+    "pataliputra",
+    "gange",
+    "cape_comorin",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "upper_indus",
+     "to": "mathura",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "mathura",
+     "to": "pataliputra",
+     "mode": "land",
+     "note": "main road eastward"
+    },
+    {
+     "from": "pataliputra",
+     "to": "gange",
+     "mode": "land",
+     "note": "to Tamralipti in the Ganges delta"
+    },
+    {
+     "from": "gange",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": "coastal craft 'back to Limyrike'"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "muziris",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk cloth, yarn and floss"
+    ]
+   },
+   "carriers": [
+    "coastal craft operators"
+   ],
+   "vessels": [
+    "coastal craft"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland, then coastal forwarding.",
+   "period_label": "1st-2nd c. AD",
+   "period_start": 1,
+   "period_end": 150,
+   "summary": "The Periplus' 'via the Ganges River back to Limyrike' route probably followed the Silk Route branch to Mathura, then the main road east via Pataliputra to Tamralipti in the delta. From there coastal craft took the silk west to the Malabar coast. Casson thinks silk arriving by sea is unlikely.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 44-45",
+    "PDF 64"
+   ],
+   "quotes": [
+    {
+     "text": "the main road that led eastward via Pātaliputra (Patna) to Tāmralipti (Tamluk) in the Ganges Delta.",
+     "page": "PDF 45"
+    },
+    {
+     "text": "From the delta coastal craft carried the shipments “back to Limyrikê,” i.e., westward again to the Malabar coast.",
+     "page": "PDF 45"
+    }
+   ]
+  },
+  {
+   "key": "ch01_szechuan_yunnan_assam",
+   "name": "Szechuan-Yunnan-Burma-Assam route",
+   "route_kind": "trade",
+   "waypoints": [
+    "szechuan",
+    "yunnan",
+    "upper_burma",
+    "assam"
+   ],
+   "legs": [
+    {
+     "from": "szechuan",
+     "to": "yunnan",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "yunnan",
+     "to": "upper_burma",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "upper_burma",
+     "to": "assam",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk (implied)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland; much less important.",
+   "period_label": "ancient (date not given)",
+   "period_start": -200,
+   "period_end": 200,
+   "summary": "A footnote (citing Needham) mentions a much less important route from Szechuan through Yunnan to Burma and on to Assam.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 64"
+   ],
+   "quotes": [
+    {
+     "text": "There was yet another route, much less important, from Szechuan through Yunnan to Burma to Assam (Needham 1 173-74).",
+     "page": "PDF 64"
+    }
+   ]
+  },
+  {
+   "key": "ch01_tatsin_embassy_jihnan",
+   "name": "Roman merchants' 'embassy' to China via Jih-nan (AD 166)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "western_india",
+    "jih_nan"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "western_india",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "western_india",
+     "to": "jih_nan",
+     "mode": "unknown",
+     "note": "route not stated"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "rhinoceros horn",
+     "tortoise shell (gifts, all available in India)",
+     "silk (sought)"
+    ]
+   },
+   "carriers": [
+    "Western merchants claiming to be envoys of An-tun (Marcus Aurelius)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Attempt to buy silk directly from China, bypassing Indian middlemen.",
+   "period_label": "AD 166",
+   "period_start": 166,
+   "period_end": 166,
+   "summary": "A Chinese source records that in AD 166 an 'embassy' from the king of Ta-ts'in (Rome) reached the frontier of Jih-nan (Annam) offering ivory, rhinoceros horn and tortoise shell. Casson takes it to be Western merchants trying to buy silk directly from China. The route is not given, and the waypoints before Jih-nan are inferred.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 45"
+   ],
+   "quotes": [
+    {
+     "text": "the king of Ta-ts‘in, An-tun, sent an embassy which, from the frontier of Jih-nan [Annam], offered ivory, rhinoceros horns, and tortoise shell.",
+     "page": "PDF 45"
+    },
+    {
+     "text": "The embassy most likely was not an official body but a group of Western merchants trying to buy silk directly from the Chinese instead of through Indian middlemen.",
+     "page": "PDF 45"
+    }
+   ]
+  },
+  {
+   "key": "ch01_foreign_ships_to_egypt",
+   "name": "Foreign shippers to Egypt's Red Sea ports (Palmyrenes, Indians)",
+   "route_kind": "trade",
+   "waypoints": [
+    "western_india",
+    "bab_el_mandeb",
+    "berenike",
+    "coptos"
+   ],
+   "legs": [
+    {
+     "from": "western_india",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "western Indian Ocean"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_open",
+     "note": "Red Sea"
+    },
+    {
+     "from": "berenike",
+     "to": "coptos",
+     "mode": "land",
+     "note": "desert road to Koptos"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "'Palmyrene Red Sea Shipowners'",
+    "Palmyrene merchants",
+    "Indian shippers (presumed)",
+    "a merchant from Aden"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Foreign shipowners based at Koptos. Indian ships very likely also came to Egypt.",
+   "period_label": "1st-2nd c. AD (Palmyrenes from early 2nd c.)",
+   "period_start": 50,
+   "period_end": 200,
+   "summary": "Casson argues foreigners shared the trade. From the early 2nd century AD an association of 'Palmyrene Red Sea Shipowners' at Koptos sailed the Red Sea, Gulf of Aden and western Indian Ocean. A merchant from Aden is attested there, Indian merchants were seen in Alexandria, and Indian ships very likely came to Roman Egypt.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 38",
+    "PDF 51"
+   ],
+   "quotes": [
+    {
+     "text": "From at least the early second century A.D. on, there was at Koptos an association of “Palmyrene Red Sea Shipowners”",
+     "page": "PDF 38"
+    },
+    {
+     "text": "Very likely the reverse was also true, that Indian vessels voyaged as far as Roman Egypt",
+     "page": "PDF 38"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5829 @@
+{
+ "book_id": "anderson_history_spices",
+ "chapter": {
+  "number": 4,
+  "label": "Chapter 4",
+  "title": "Black Pepper and the Early Spice Trade: The First Global Commodity",
+  "pdf_pages": [
+   80,
+   117
+  ],
+  "printed_pages": "",
+  "summary": "Black pepper, native to southern India, moved from Greek medicine (learned via Persian middlemen) to Roman seasoning: first via Arab traders, then in vast quantities once Rome took Egypt (30 BCE). Anderson reconstructs the Indo-Roman trade in detail. Graeco-Roman ships left Berenike and Myos Hormos in July on the south-west monsoon for Barbarikon, Barygaza, Muziris and Nelkynda, returning on the north-east monsoon from December to March, a round trip of about nine months. Cargoes went overland to Coptos, down the Nile to Alexandria, and on to Rome, as recorded in the Muziris Papyrus and the Hermapollon's c. 544 tons of pepper. A smaller Persian Gulf-Euphrates route and the overland Silk Road also operated. Feeder networks brought Himalayan, Kashmiri and Bactrian goods down the Indus to Barbarikon, Gangetic nard and malabathrum around or across peninsular India to Muziris, and Southeast Asian goods to the east-coast ports, which traded mainly with the East. Later sections cover Sri Lanka's rise as a hub (to 641 CE), Byzantine Red Sea ports, pepper in Roman and post-Roman Britain (Vindolanda, Hoxne, the Guild of Pepperers, a Venetian galley to London in 1481), and the diffusion of other Piper species: long pepper, cubeb (Java to China), kava (Vanuatu to Polynesia, New Guinea, Micronesia and the USA) and the invasive Piper aduncum (America to Bogor and across New Guinea).",
+  "period_label": "c. 1213 BCE - present (focus 1st c. BCE - 3rd c. CE)",
+  "period_start": -1213,
+  "period_end": 2020
+ },
+ "places": [
+  {
+   "key": "malabar",
+   "name": "Malabar Coast ('Spice Garden of India'; Damirica/Limyrike)",
+   "historical_names": [
+    "Damirica",
+    "Limyrike"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "exact",
+   "role": "Native home of black pepper and the 'Spice Garden of India'; its ports exported pepper grown nearby.",
+   "spices": [
+    "black pepper",
+    "malabathrum",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 80",
+    "PDF 83",
+    "PDF 92"
+   ],
+   "quote": {
+    "text": "Black pepper (Piper nigrum) is a flowering vine native to southern India and its use dates back to the second millennium BCE.",
+    "page": "PDF 80"
+   }
+  },
+  {
+   "key": "western_ghats_hills",
+   "name": "Pepper hills of the Western Ghats",
+   "historical_names": [],
+   "modern_location": "Western Ghats, Kerala",
+   "type": "production_region",
+   "lat": 10.0,
+   "lon": 77.0,
+   "coord_confidence": "region",
+   "role": "Where hill people (in De Romanis's reading of Philostratus's monkey story) collected pepper from inaccessible trees.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 83"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cottonara",
+   "name": "Cottonara",
+   "historical_names": [
+    "Cottonara"
+   ],
+   "modern_location": "Interior of central Kerala (possibly near Cochin)",
+   "type": "production_region",
+   "lat": 9.6,
+   "lon": 76.8,
+   "coord_confidence": "region",
+   "role": "The one district near the markets where pepper was produced in quantity (Periplus); pepper carried down to Barace in dugout boats (Pliny).",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 101"
+   ],
+   "quote": {
+    "text": "There is exported pepper, which is produced in quantity in only one region near these markets, a district called Cottonara.",
+    "page": "PDF 101"
+   }
+  },
+  {
+   "key": "muziris",
+   "name": "Muziris",
+   "historical_names": [
+    "Musiri",
+    "Pattanam"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 10.15,
+   "lon": 76.21,
+   "coord_confidence": "exact",
+   "role": "Most important pepper port (Chera kingdom), probably at Kodungallur/Pattanam; abounded in Arabian and Greek ships; exported pepper, malabathrum, Gangetic spikenard, pearls, ivory, silk; departure port of the Hermapollon's cargo.",
+   "spices": [
+    "black pepper",
+    "malabathrum",
+    "spikenard",
+    "cardamom"
+   ],
+   "pages": [
+    "PDF 83",
+    "PDF 101",
+    "PDF 102",
+    "PDF 106"
+   ],
+   "quote": {
+    "text": "Muziris, of the same Kingdom [as Tyndis], abounds in ships sent there with cargoes from Arabia, and by the Greeks [from Egypt]",
+    "page": "PDF 101"
+   }
+  },
+  {
+   "key": "nelkynda",
+   "name": "Nelkynda",
+   "historical_names": [
+    "Nelcynda",
+    "Neacyndi"
+   ],
+   "modern_location": "Uncertain: Niranam/Kottayam or Kollam area, Kerala",
+   "type": "port",
+   "lat": 9.35,
+   "lon": 76.55,
+   "coord_confidence": "approximate",
+   "role": "Pandyan pepper port about 12 miles upriver; large ships could not reach it, so cargoes were transferred on small vessels to Bacare. Also exported pearls. The huge Kottayam Roman coin hoard was found nearby.",
+   "spices": [
+    "black pepper",
+    "malabathrum",
+    "spikenard"
+   ],
+   "pages": [
+    "PDF 101",
+    "PDF 103",
+    "PDF 106"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bacare",
+   "name": "Bacare (Barace)",
+   "historical_names": [
+    "Barace",
+    "Bacare"
+   ],
+   "modern_location": "Possibly Porakad, Kerala",
+   "type": "port",
+   "lat": 9.36,
+   "lon": 76.35,
+   "coord_confidence": "approximate",
+   "role": "Coastal anchorage at the river mouth where ships took on pepper from Nelkynda.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 101",
+    "PDF 103"
+   ],
+   "quote": {
+    "text": "There is another place at the mouth of this river, the village of Bacare; to which ships drop down on the outward voyage from Nelcynda, and anchor in the roadstead to take on their cargoes",
+    "page": "PDF 103"
+   }
+  },
+  {
+   "key": "tyndis",
+   "name": "Tyndis",
+   "historical_names": [],
+   "modern_location": "Ponnani?, Kerala",
+   "type": "port",
+   "lat": 10.77,
+   "lon": 75.92,
+   "coord_confidence": "approximate",
+   "role": "Cheran village-port 500 stadia from Muziris (Periplus).",
+   "spices": [],
+   "pages": [
+    "PDF 98",
+    "PDF 99",
+    "PDF 101"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barbarikon",
+   "name": "Barbarikon (Barbaricum)",
+   "historical_names": [
+    "Barbaricum"
+   ],
+   "modern_location": "Sindh, Pakistan",
+   "type": "port",
+   "lat": 24.8,
+   "lon": 67.4,
+   "coord_confidence": "exact",
+   "role": "Market-town at the one navigable mouth of the Indus; cargoes carried upriver to Minnagara. Exported costus, bdellium, lycium, nard, turquoise, lapis lazuli and silk. Traded mainly with the Persian Gulf, also the Red Sea.",
+   "spices": [
+    "costus",
+    "bdellium",
+    "lycium",
+    "nard"
+   ],
+   "pages": [
+    "PDF 94",
+    "PDF 95"
+   ],
+   "quote": {
+    "text": "Barbarikon mainly traded with the Persian Gulf ports, though as we know from the Periplus trade also likely took place with the Red Sea ports.",
+    "page": "PDF 95"
+   }
+  },
+  {
+   "key": "minnagara_indus",
+   "name": "Minnagara (Indus)",
+   "historical_names": [],
+   "modern_location": "Lower Indus, Sindh, Pakistan (location uncertain)",
+   "type": "inland_city",
+   "lat": 24.75,
+   "lon": 67.95,
+   "coord_confidence": "approximate",
+   "role": "Upriver metropolis of Scythia where Barbarikon's cargoes were taken to the king; received Himalayan and Bactrian goods by Silk Road caravans.",
+   "spices": [],
+   "pages": [
+    "PDF 94",
+    "PDF 95"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kashmir",
+   "name": "Kashmir",
+   "historical_names": [],
+   "modern_location": "Kashmir",
+   "type": "production_region",
+   "lat": 34.1,
+   "lon": 74.8,
+   "coord_confidence": "region",
+   "role": "Source of costus exported from Barbarikon.",
+   "spices": [
+    "costus"
+   ],
+   "pages": [
+    "PDF 95"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bactria",
+   "name": "Bactria",
+   "historical_names": [],
+   "modern_location": "Balkh, northern Afghanistan",
+   "type": "region",
+   "lat": 36.7,
+   "lon": 67.1,
+   "coord_confidence": "region",
+   "role": "Source of goods sent by caravan to Barbarikon/Minnagara; Pliny placed bdellium there; bdellium also came via the overland Silk Road.",
+   "spices": [
+    "bdellium"
+   ],
+   "pages": [
+    "PDF 87",
+    "PDF 95"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "himalaya",
+   "name": "Himalayan northern India and Nepal",
+   "historical_names": [],
+   "modern_location": "Northern India / Nepal",
+   "type": "production_region",
+   "lat": 28.5,
+   "lon": 83.0,
+   "coord_confidence": "region",
+   "role": "Source of spikenard and other local/Himalayan spices exported from Barbarikon and Barygaza.",
+   "spices": [
+    "spikenard"
+   ],
+   "pages": [
+    "PDF 88",
+    "PDF 95",
+    "PDF 96"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "northern_india",
+   "name": "Northern subcontinent / north-east India",
+   "historical_names": [],
+   "modern_location": "Bihar / Bengal / Assam",
+   "type": "production_region",
+   "lat": 25.5,
+   "lon": 86.0,
+   "coord_confidence": "region",
+   "role": "Origin of long pepper (Piper longum), exported from Barygaza; possibly the first pepper to reach the West overland.",
+   "spices": [
+    "long pepper"
+   ],
+   "pages": [
+    "PDF 89",
+    "PDF 111"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barygaza",
+   "name": "Barygaza (Bharuch)",
+   "historical_names": [
+    "Broach"
+   ],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 21.7,
+   "lon": 72.98,
+   "coord_confidence": "exact",
+   "role": "Port on the Gulf of Cambay near the Narmada mouth; major hub receiving ships from Arabia, East Africa and the Persian Gulf; exported spikenard, costus, bdellium, lycium, long pepper; sandalwood to the Persian Gulf.",
+   "spices": [
+    "spikenard",
+    "costus",
+    "bdellium",
+    "lycium",
+    "long pepper",
+    "sandalwood"
+   ],
+   "pages": [
+    "PDF 95",
+    "PDF 96"
+   ],
+   "quote": {
+    "text": "Barygaza was a major trading hub, receiving ships from Arabia, East Africa and the Persian Gulf.",
+    "page": "PDF 96"
+   }
+  },
+  {
+   "key": "kalliena",
+   "name": "Kalliena (Calliena)",
+   "historical_names": [
+    "Calliena"
+   ],
+   "modern_location": "Kalyan, near Mumbai",
+   "type": "port",
+   "lat": 19.24,
+   "lon": 73.13,
+   "coord_confidence": "exact",
+   "role": "City-port (cloves, sandalwood, sesame); Greek ships landing there might be taken under guard to Barygaza; cloves passed through it in the 6th c. (Cosmas).",
+   "spices": [
+    "cloves",
+    "sandalwood",
+    "sesame"
+   ],
+   "pages": [
+    "PDF 90",
+    "PDF 96",
+    "PDF 97"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sopara",
+   "name": "Sopara",
+   "historical_names": [],
+   "modern_location": "Nala Sopara, north of Mumbai",
+   "type": "port",
+   "lat": 19.42,
+   "lon": 72.82,
+   "coord_confidence": "exact",
+   "role": "Sandalwood port (via coastal commerce) trading with Rome, Arabia, Africa and Egypt.",
+   "spices": [
+    "sandalwood"
+   ],
+   "pages": [
+    "PDF 96"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Semylla (Chaul)",
+   "historical_names": [
+    "Semylla"
+   ],
+   "modern_location": "Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "exact",
+   "role": "Port that may have received spices from inland sources.",
+   "spices": [],
+   "pages": [
+    "PDF 97"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india",
+   "name": "India (unspecified)",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "Generic source of pepper and entrepot for spices from further east.",
+   "spices": [],
+   "pages": [
+    "PDF 81",
+    "PDF 90"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Comari (Cape Comorin)",
+   "historical_names": [
+    "Comari"
+   ],
+   "modern_location": "India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Harbour at the tip of India listed in the Periplus; on the coastal route around the peninsula.",
+   "spices": [],
+   "pages": [
+    "PDF 99"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kaveripattinam",
+   "name": "Camara (Kaveripattinam/Puhar)",
+   "historical_names": [
+    "Camara",
+    "Khaberis",
+    "Puhar"
+   ],
+   "modern_location": "Tamil Nadu, India",
+   "type": "port",
+   "lat": 11.15,
+   "lon": 79.85,
+   "coord_confidence": "exact",
+   "role": "East-coast port where 'everything made in Damirica' was imported; received goods from Southeast Asia and the western Indian Ocean.",
+   "spices": [
+    "pepper",
+    "malabathrum",
+    "nard"
+   ],
+   "pages": [
+    "PDF 99"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arikamedu",
+   "name": "Poduca (Arikamedu)",
+   "historical_names": [
+    "Poduca"
+   ],
+   "modern_location": "Puducherry, India",
+   "type": "port",
+   "lat": 11.9,
+   "lon": 79.82,
+   "coord_confidence": "exact",
+   "role": "Roman trading post near Pondicherry (2nd c. BCE-7th/8th c. CE); pepper, malabathrum, nard available.",
+   "spices": [
+    "pepper",
+    "malabathrum",
+    "nard"
+   ],
+   "pages": [
+    "PDF 100",
+    "PDF 102"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sopatma",
+   "name": "Sopatma (Chennai?)",
+   "historical_names": [],
+   "modern_location": "Chennai (per Schoff)",
+   "type": "port",
+   "lat": 13.08,
+   "lon": 80.28,
+   "coord_confidence": "approximate",
+   "role": "East-coast port from which spices may have gone to eastern markets.",
+   "spices": [
+    "pepper",
+    "malabathrum",
+    "nard"
+   ],
+   "pages": [
+    "PDF 100"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "karur",
+   "name": "Karur",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu, India",
+   "type": "inland_city",
+   "lat": 10.96,
+   "lon": 78.08,
+   "coord_confidence": "exact",
+   "role": "On Chakravarti's suggested overland route from Tamil Nadu to Malabar (text glosses it as Coimbatore).",
+   "spices": [],
+   "pages": [
+    "PDF 105"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palghat_gap",
+   "name": "Palghat Gap",
+   "historical_names": [],
+   "modern_location": "Palakkad, Kerala",
+   "type": "region",
+   "lat": 10.75,
+   "lon": 76.65,
+   "coord_confidence": "approximate",
+   "role": "Pass through the Western Ghats on the overland route to the Malabar coast.",
+   "spices": [],
+   "pages": [
+    "PDF 105"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ganges_port",
+   "name": "Ganges (market town; Chandraketugarh?)",
+   "historical_names": [],
+   "modern_location": "Chandraketugarh, West Bengal (Chakravarti's suggestion)",
+   "type": "port",
+   "lat": 22.7,
+   "lon": 88.69,
+   "coord_confidence": "approximate",
+   "role": "Fifth important Spice Port: malabathrum, Gangetic spikenard, pearls and muslins passed through it; spices probably trans-shipped by local vessels to western ports.",
+   "spices": [
+    "malabathrum",
+    "spikenard"
+   ],
+   "pages": [
+    "PDF 94",
+    "PDF 105"
+   ],
+   "quote": {
+    "text": "Through this place are brought malabathrum and Gangetic spikenard and pearls, and muslins of the finest sorts, which are called Gangetic.",
+    "page": "PDF 105"
+   }
+  },
+  {
+   "key": "ne_frontier",
+   "name": "North-eastern hills ('Chinese tribesmen'; beyond Kirrhadia)",
+   "historical_names": [
+    "Kirrhadia"
+   ],
+   "modern_location": "Assam / Meghalaya / Burma border",
+   "type": "production_region",
+   "lat": 25.5,
+   "lon": 92.5,
+   "coord_confidence": "region",
+   "role": "Malabathrum reaching the Ganges mouth was supplied partly by 'Chinese tribesmen'; Ptolemy placed the best malabathrum beyond Kirrhadia.",
+   "spices": [
+    "malabathrum"
+   ],
+   "pages": [
+    "PDF 86"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chryse",
+   "name": "Chryse (Southeast Asia)",
+   "historical_names": [
+    "Chryse Island"
+   ],
+   "modern_location": "Malay Peninsula / Sumatra (Golden Chersonese)",
+   "type": "region",
+   "lat": 5.0,
+   "lon": 101.0,
+   "coord_confidence": "region",
+   "role": "Destination of the large colandia ships from the east coast; source of tortoise-shell exported via Muziris.",
+   "spices": [],
+   "pages": [
+    "PDF 99",
+    "PDF 102",
+    "PDF 105"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka (Tabropane)",
+   "historical_names": [
+    "Tabropane"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "production_region",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "exact",
+   "role": "Hub between East and West with indigenous gems, pearls, cloves, cardamom, pepper, ginger and (later) cinnamon; Roman/Byzantine trade flourished until 641 CE.",
+   "spices": [
+    "ginger",
+    "cardamom",
+    "pepper",
+    "cinnamon",
+    "cloves",
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 103",
+    "PDF 104"
+   ],
+   "quote": {
+    "text": "The trade between Rome/Byzantium and Sri Lanka flourished until the Muslim capture of Alexandria in 641 CE.",
+    "page": "PDF 104"
+   }
+  },
+  {
+   "key": "mantai",
+   "name": "Mantai",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "port",
+   "lat": 8.97,
+   "lon": 79.93,
+   "coord_confidence": "exact",
+   "role": "Main harbour of the Anuradhapura period on the north-west coast, ideally placed for East-West trade; pepper remains of c. 500 CE.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 104"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "persia",
+   "name": "Persia",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "region",
+   "lat": 32.0,
+   "lon": 53.0,
+   "coord_confidence": "region",
+   "role": "Persians may have been middlemen in the pepper trade to the Greeks, who learned the word 'peperi' from them.",
+   "spices": [],
+   "pages": [
+    "PDF 81"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "arabia",
+   "name": "Arabia (Arab traders)",
+   "historical_names": [],
+   "modern_location": "Arabian peninsula",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 45.0,
+   "coord_confidence": "region",
+   "role": "Arab traders supplied pepper to Rome in the 3rd-2nd c. BCE; Arab middlemen handled cinnamon; Arabian ships frequented Muziris and Barygaza.",
+   "spices": [],
+   "pages": [
+    "PDF 81",
+    "PDF 86",
+    "PDF 96",
+    "PDF 101"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "qana",
+   "name": "Cana (Qana)",
+   "historical_names": [
+    "Cana"
+   ],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 14.0,
+   "lon": 48.33,
+   "coord_confidence": "exact",
+   "role": "Starting point (with Aden) of the early coast-hugging voyage to India in small vessels.",
+   "spices": [],
+   "pages": [
+    "PDF 93"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Eudaemon Arabia (Aden)",
+   "historical_names": [
+    "Eudaemon Arabia"
+   ],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Starting point (with Cana) of the early coastal voyage to India.",
+   "spices": [],
+   "pages": [
+    "PDF 93"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ocilia",
+   "name": "Ocelis",
+   "historical_names": [
+    "Ocelis"
+   ],
+   "modern_location": "Near Bab el-Mandeb, Yemen",
+   "type": "port",
+   "lat": 12.7,
+   "lon": 43.47,
+   "coord_confidence": "approximate",
+   "role": "Arabian Red Sea port that Pliny called the best place to embark for India.",
+   "spices": [],
+   "pages": [
+    "PDF 101"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab al-Mandab ('Gate of Tears')",
+   "historical_names": [],
+   "modern_location": "Yemen/Djibouti",
+   "type": "strait",
+   "lat": 12.6,
+   "lon": 43.4,
+   "coord_confidence": "exact",
+   "role": "Narrow strait with treacherous currents, haunt of the piratical Ascitae on inflated-oxhide rafts.",
+   "spices": [],
+   "pages": [
+    "PDF 93",
+    "PDF 94"
+   ],
+   "quote": {
+    "text": "The Strait is also known as the Gate of Tears on account of the treacherous currents that have to be negotiated there.",
+    "page": "PDF 94"
+   }
+  },
+  {
+   "key": "adulis",
+   "name": "Adulis",
+   "historical_names": [],
+   "modern_location": "Eritrea",
+   "type": "port",
+   "lat": 15.26,
+   "lon": 39.66,
+   "coord_confidence": "exact",
+   "role": "Red Sea port (probably Zula) where ships anchored well offshore for fear of attack.",
+   "spices": [],
+   "pages": [
+    "PDF 93",
+    "PDF 108"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "avalites",
+   "name": "Avalites",
+   "historical_names": [],
+   "modern_location": "Saylac (Zeila), Somalia",
+   "type": "port",
+   "lat": 11.35,
+   "lon": 43.47,
+   "coord_confidence": "approximate",
+   "role": "Port whose Berber inhabitants were 'very unruly' (Periplus).",
+   "spices": [],
+   "pages": [
+    "PDF 93"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malao",
+   "name": "Malao",
+   "historical_names": [],
+   "modern_location": "Berbera, Somalia",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "approximate",
+   "role": "Exported 'macir', possibly mace (Periplus).",
+   "spices": [
+    "mace (?)"
+   ],
+   "pages": [
+    "PDF 88"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "farasan",
+   "name": "Farasan Islands",
+   "historical_names": [],
+   "modern_location": "Saudi Arabia (southern Red Sea)",
+   "type": "island",
+   "lat": 16.7,
+   "lon": 42.0,
+   "coord_confidence": "exact",
+   "role": "Roman soldiers stationed here in the 2nd c. CE, about 1,000km south of Berenike, protecting the trade.",
+   "spices": [],
+   "pages": [
+    "PDF 108"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "berenike",
+   "name": "Berenike",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 23.91,
+   "lon": 35.47,
+   "coord_confidence": "exact",
+   "role": "Spice transshipment port (3rd c. BCE-mid 6th c. CE); about 1,600 peppercorns, a 7.5kg Indian jar of pepper, Tamil Brahmi ostraka and evidence of 11 languages; goods sent to Alexandria via desert and Nile.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 84",
+    "PDF 108",
+    "PDF 109"
+   ],
+   "quote": {
+    "text": "Its role as a spice transshipment port is undisputed.",
+    "page": "PDF 108"
+   }
+  },
+  {
+   "key": "myos_hormos",
+   "name": "Myos Hormos (Quseir al-Qadim)",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 26.15,
+   "lon": 34.25,
+   "coord_confidence": "exact",
+   "role": "Strabo's port for the 120 ships a year to India; linked to Coptos by the Wadi Hammamat road; abandoned early 3rd c. CE, reused 1050-1500.",
+   "spices": [
+    "black pepper",
+    "cardamom",
+    "ginger",
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 91",
+    "PDF 109"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "coptos",
+   "name": "Koptos (Coptos)",
+   "historical_names": [
+    "Koptos"
+   ],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 26.0,
+   "lon": 32.82,
+   "coord_confidence": "exact",
+   "role": "Nile town at the start of caravans to the Red Sea ports; goods shipped from here downriver to Alexandria.",
+   "spices": [],
+   "pages": [
+    "PDF 102",
+    "PDF 109"
+   ],
+   "quote": {
+    "text": "Onward shipment to Alexandria was by boat from Koptos, following the Nile downstream to the Mediterranean.",
+    "page": "PDF 109"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Main emporium for the spices of India before onward distribution to Rome; import duties collected under the Alexandrian Tariff (176-180 CE).",
+   "spices": [
+    "black pepper",
+    "long pepper",
+    "cardamom",
+    "cinnamon",
+    "ginger",
+    "malabathrum",
+    "nard"
+   ],
+   "pages": [
+    "PDF 109",
+    "PDF 110"
+   ],
+   "quote": {
+    "text": "It was also the main emporium for the aromatic and pungent spices of India and elsewhere, before onward distribution to Rome.",
+    "page": "PDF 110"
+   }
+  },
+  {
+   "key": "suez",
+   "name": "Clysma (Suez)",
+   "historical_names": [
+    "Clysma"
+   ],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 29.97,
+   "lon": 32.53,
+   "coord_confidence": "exact",
+   "role": "Main Byzantine Red Sea port (with Aila) for Indian Ocean trade in the 6th c.",
+   "spices": [],
+   "pages": [
+    "PDF 108"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aila",
+   "name": "Aila (Aqaba)",
+   "historical_names": [
+    "Aila"
+   ],
+   "modern_location": "Aqaba, Jordan",
+   "type": "port",
+   "lat": 29.53,
+   "lon": 35.0,
+   "coord_confidence": "exact",
+   "role": "Main Byzantine Red Sea port (with Clysma) in the 6th c.",
+   "spices": [],
+   "pages": [
+    "PDF 108"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ethiopia",
+   "name": "Ethiopia",
+   "historical_names": [],
+   "modern_location": "Ethiopia",
+   "type": "region",
+   "lat": 9.0,
+   "lon": 39.0,
+   "coord_confidence": "region",
+   "role": "Where timiz (African long pepper) is popular as cheaper than imported Indian long pepper; Pliny's supposed source of cinnamon.",
+   "spices": [
+    "timiz",
+    "long pepper"
+   ],
+   "pages": [
+    "PDF 86",
+    "PDF 116"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "east_africa",
+   "name": "East African coast",
+   "historical_names": [],
+   "modern_location": "Kenya/Tanzania coast",
+   "type": "region",
+   "lat": -4.0,
+   "lon": 39.7,
+   "coord_confidence": "region",
+   "role": "Sent ships to Barygaza.",
+   "spices": [],
+   "pages": [
+    "PDF 96"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "basra",
+   "name": "Head of the Persian Gulf (Charax area; Basra representative)",
+   "historical_names": [],
+   "modern_location": "Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "approximate",
+   "role": "Representative head-of-Gulf point for the Persian Gulf-Euphrates route.",
+   "spices": [],
+   "pages": [
+    "PDF 92"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "antioch",
+   "name": "Antioch (Roman Syria, representative)",
+   "historical_names": [],
+   "modern_location": "Antakya, Turkey",
+   "type": "inland_city",
+   "lat": 36.2,
+   "lon": 36.16,
+   "coord_confidence": "approximate",
+   "role": "Representative Roman terminus of the Euphrates and overland routes (not named in text).",
+   "spices": [],
+   "pages": [
+    "PDF 90",
+    "PDF 92"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "petra",
+   "name": "Nabataea (Petra)",
+   "historical_names": [],
+   "modern_location": "Jordan",
+   "type": "inland_city",
+   "lat": 30.33,
+   "lon": 35.44,
+   "coord_confidence": "exact",
+   "role": "Nabataeans imported aloe-wood (Pliny).",
+   "spices": [],
+   "pages": [
+    "PDF 85"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "greece",
+   "name": "Greece",
+   "historical_names": [],
+   "modern_location": "Greece",
+   "type": "region",
+   "lat": 38.0,
+   "lon": 23.7,
+   "coord_confidence": "region",
+   "role": "Pepper used mainly as medicine (Hippocrates, Theophrastus); probably too expensive for seasoning.",
+   "spices": [
+    "black pepper",
+    "long pepper"
+   ],
+   "pages": [
+    "PDF 81",
+    "PDF 111"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rome",
+   "name": "Rome",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 41.75,
+   "lon": 12.29,
+   "coord_confidence": "exact",
+   "role": "Pepper used in 76% of Apicius's recipes; Horrea Piperataria warehouses built; 3,000 lb of pepper paid to Alaric in 408 CE.",
+   "spices": [
+    "black pepper",
+    "long pepper",
+    "white pepper"
+   ],
+   "pages": [
+    "PDF 82",
+    "PDF 83",
+    "PDF 84"
+   ],
+   "quote": {
+    "text": "The volume of pepper coming to Rome was so great that warehouses called Horrea Piperataria were built to store them.",
+    "page": "PDF 83"
+   }
+  },
+  {
+   "key": "pompeii",
+   "name": "Pompeii",
+   "historical_names": [],
+   "modern_location": "Campania, Italy",
+   "type": "inland_city",
+   "lat": 40.75,
+   "lon": 14.49,
+   "coord_confidence": "exact",
+   "role": "One of the earliest Roman pepper finds (4th-2nd c. BCE).",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 81"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mursa",
+   "name": "Mursa",
+   "historical_names": [],
+   "modern_location": "Osijek, Croatia",
+   "type": "inland_city",
+   "lat": 45.55,
+   "lon": 18.69,
+   "coord_confidence": "exact",
+   "role": "Early 2nd-c. CE septic pit with pepper.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 83"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vindolanda",
+   "name": "Vindolanda (Hadrian's Wall)",
+   "historical_names": [],
+   "modern_location": "Northumberland, England",
+   "type": "inland_city",
+   "lat": 54.99,
+   "lon": -2.36,
+   "coord_confidence": "exact",
+   "role": "Fort whose tablets record Gambax son of Tappo ordering 2 denarii worth of pepper.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 83"
+   ],
+   "quote": {
+    "text": "Gambax, son of Tappo, had ordered 2 denarii worth of pepper.",
+    "page": "PDF 83"
+   }
+  },
+  {
+   "key": "roman_gaul_germany",
+   "name": "Roman Gaul and Germany",
+   "historical_names": [],
+   "modern_location": "France / Germany",
+   "type": "region",
+   "lat": 48.5,
+   "lon": 5.0,
+   "coord_confidence": "region",
+   "role": "Roman sites with preserved black peppercorns.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 83"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hoxne",
+   "name": "Hoxne",
+   "historical_names": [],
+   "modern_location": "Suffolk, England",
+   "type": "inland_city",
+   "lat": 52.35,
+   "lon": 1.2,
+   "coord_confidence": "exact",
+   "role": "Hoard (after 407 CE) with the 'Empress' and three other silver pepper-pots.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 84"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Guild of Pepperers (12th c.) oversaw importing and wholesaling; Venetian galley arrived in 1481 with over 2 tons of pepper; supplied Acton Hall in 1419.",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 84",
+    "PDF 85"
+   ],
+   "quote": {
+    "text": "Pepperers were already organised in the eleventh century and the Guild of Pepperers was founded in London in the twelfth century",
+    "page": "PDF 84"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Home of the state galley that brought over 2 tons of pepper to London in 1481.",
+   "spices": [],
+   "pages": [
+    "PDF 84"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "acton_hall",
+   "name": "Acton Hall",
+   "historical_names": [],
+   "modern_location": "Acton, Suffolk, England",
+   "type": "inland_city",
+   "lat": 52.08,
+   "lon": 0.75,
+   "coord_confidence": "approximate",
+   "role": "Wealthy household that bought 3lb of pepper from London in 1419 for 6s 3d.",
+   "spices": [],
+   "pages": [
+    "PDF 84",
+    "PDF 85"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Spain/Morocco",
+   "type": "strait",
+   "lat": 35.97,
+   "lon": -5.5,
+   "coord_confidence": "exact",
+   "role": "",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran/Oman",
+   "type": "strait",
+   "lat": 26.6,
+   "lon": 56.4,
+   "coord_confidence": "exact",
+   "role": "",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Malaysia/Indonesia",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.3,
+   "coord_confidence": "exact",
+   "role": "",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tuscany",
+   "name": "Tuscany",
+   "historical_names": [],
+   "modern_location": "Tuscany, Italy",
+   "type": "region",
+   "lat": 43.4,
+   "lon": 11.0,
+   "coord_confidence": "region",
+   "role": "Turmeric traces in the dental plaque of a woman of the late 1st-early 2nd c. CE.",
+   "spices": [
+    "turmeric"
+   ],
+   "pages": [
+    "PDF 87"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gedrosia",
+   "name": "Deserts of Baluchistan (Gedrosia)",
+   "historical_names": [],
+   "modern_location": "Makran / Baluchistan, Pakistan-Iran",
+   "type": "region",
+   "lat": 26.0,
+   "lon": 63.0,
+   "coord_confidence": "region",
+   "role": "Alexander's army trampled fragrant 'nard' (perhaps ginger grass) on its return; the Makran coast had 'nothing but bdellium' (Periplus).",
+   "spices": [
+    "ginger grass",
+    "bdellium"
+   ],
+   "pages": [
+    "PDF 87"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mediterranean_europe",
+   "name": "Mediterranean Europe (unspecified)",
+   "historical_names": [],
+   "modern_location": "Italy / Mediterranean",
+   "type": "region",
+   "lat": 41.0,
+   "lon": 12.0,
+   "coord_confidence": "region",
+   "role": "Generic destination of spices re-exported from Mamluk Egypt (not specified in text).",
+   "spices": [],
+   "pages": [
+    "PDF 110"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 32.0,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Received several spices in the Qin and Han dynasties; cubeb in early medieval times; long pepper used at the Yuan court.",
+   "spices": [
+    "cubeb",
+    "long pepper"
+   ],
+   "pages": [
+    "PDF 105",
+    "PDF 112",
+    "PDF 113"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "java_sumatra",
+   "name": "Java and Sumatra",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "production_region",
+   "lat": -3.5,
+   "lon": 106.0,
+   "coord_confidence": "region",
+   "role": "Native home of cubeb ('Java pepper').",
+   "spices": [
+    "cubeb"
+   ],
+   "pages": [
+    "PDF 113"
+   ],
+   "quote": {
+    "text": "It is also referred to as Java Pepper, as it is native there and in neighbouring Sumatra",
+    "page": "PDF 113"
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku)",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "exact",
+   "role": "Source of cloves (Table 4).",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "PDF 90"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "southeast_asia",
+   "name": "Southeast Asia",
+   "historical_names": [],
+   "modern_location": "Southeast Asia",
+   "type": "production_region",
+   "lat": 5.0,
+   "lon": 105.0,
+   "coord_confidence": "region",
+   "role": "Source of ginger, cassia, nutmeg and other spices reaching Rome via India.",
+   "spices": [
+    "ginger",
+    "cassia",
+    "nutmeg"
+   ],
+   "pages": [
+    "PDF 86",
+    "PDF 88",
+    "PDF 90",
+    "PDF 91"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vietnam",
+   "name": "Vietnam",
+   "historical_names": [],
+   "modern_location": "Vietnam",
+   "type": "production_region",
+   "lat": 14.0,
+   "lon": 108.0,
+   "coord_confidence": "region",
+   "role": "World's largest black pepper producer today (over 200,000 tonnes a year).",
+   "spices": [
+    "black pepper"
+   ],
+   "pages": [
+    "PDF 85"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vanuatu",
+   "name": "Northern Vanuatu",
+   "historical_names": [],
+   "modern_location": "Vanuatu",
+   "type": "production_region",
+   "lat": -15.4,
+   "lon": 167.0,
+   "coord_confidence": "region",
+   "role": "Where kava domestication originated, probably about 3,000 years ago.",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 115"
+   ],
+   "quote": {
+    "text": "Domestication originated in northern Vanuatu, probably starting around 3,000 years ago, after arrival of the first humans there",
+    "page": "PDF 115"
+   }
+  },
+  {
+   "key": "polynesia",
+   "name": "Polynesia",
+   "historical_names": [],
+   "modern_location": "Polynesia",
+   "type": "region",
+   "lat": -15.0,
+   "lon": -160.0,
+   "coord_confidence": "region",
+   "role": "Reached by kava cultivars carried east from Vanuatu.",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "futuna",
+   "name": "Futuna",
+   "historical_names": [],
+   "modern_location": "Wallis and Futuna",
+   "type": "island",
+   "lat": -14.28,
+   "lon": -178.13,
+   "coord_confidence": "exact",
+   "role": "Kava noted here by Le Maire and Schouten in 1616.",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "new_guinea",
+   "name": "New Guinea",
+   "historical_names": [],
+   "modern_location": "Papua New Guinea / Papua",
+   "type": "region",
+   "lat": -6.0,
+   "lon": 145.0,
+   "coord_confidence": "region",
+   "role": "Reached by kava from Vanuatu; later invaded by Piper aduncum.",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 115",
+    "PDF 117"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "micronesia",
+   "name": "Micronesia",
+   "historical_names": [],
+   "modern_location": "Micronesia",
+   "type": "region",
+   "lat": 7.0,
+   "lon": 155.0,
+   "coord_confidence": "region",
+   "role": "Reached by kava cultivars carried west/north from Vanuatu.",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hawaii",
+   "name": "Hawaii",
+   "historical_names": [],
+   "modern_location": "Hawaii, USA",
+   "type": "island",
+   "lat": 20.8,
+   "lon": -156.3,
+   "coord_confidence": "region",
+   "role": "Kava reached the US mainland from Hawaii.",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "usa",
+   "name": "Mainland United States",
+   "historical_names": [],
+   "modern_location": "USA",
+   "type": "region",
+   "lat": 38.0,
+   "lon": -97.0,
+   "coord_confidence": "region",
+   "role": "Kava sold by Sears in 1915; kava bars now popular.",
+   "spices": [
+    "kava"
+   ],
+   "pages": [
+    "PDF 115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tropical_america",
+   "name": "Central and South America",
+   "historical_names": [],
+   "modern_location": "Neotropics",
+   "type": "production_region",
+   "lat": -5.0,
+   "lon": -65.0,
+   "coord_confidence": "region",
+   "role": "Native region of spiked pepper (Piper aduncum), rough-leaved pepper and hoja santa.",
+   "spices": [
+    "Piper aduncum",
+    "hoja santa"
+   ],
+   "pages": [
+    "PDF 115",
+    "PDF 116",
+    "PDF 117"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bogor",
+   "name": "Bogor Botanical Gardens",
+   "historical_names": [],
+   "modern_location": "West Java, Indonesia",
+   "type": "inland_city",
+   "lat": -6.6,
+   "lon": 106.8,
+   "coord_confidence": "exact",
+   "role": "Where Piper aduncum was introduced in the 1860s; common within 50-100km by the late 1920s.",
+   "spices": [
+    "Piper aduncum"
+   ],
+   "pages": [
+    "PDF 117"
+   ],
+   "quote": {
+    "text": "It was introduced to the Bogor Botanical Gardens (in Java, Indonesia) in the 1860s; by the late 1920s it had become common in a radius of 50–100km around the Gardens",
+    "page": "PDF 117"
+   }
+  },
+  {
+   "key": "jayapura",
+   "name": "Jayapura",
+   "historical_names": [],
+   "modern_location": "Papua, Indonesia",
+   "type": "port",
+   "lat": -2.53,
+   "lon": 140.72,
+   "coord_confidence": "exact",
+   "role": "Piper aduncum noted 1955.",
+   "spices": [],
+   "pages": [
+    "PDF 117"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "biak",
+   "name": "Biak",
+   "historical_names": [],
+   "modern_location": "Papua, Indonesia",
+   "type": "island",
+   "lat": -1.0,
+   "lon": 136.0,
+   "coord_confidence": "exact",
+   "role": "Piper aduncum noted 1960.",
+   "spices": [],
+   "pages": [
+    "PDF 117"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "borneo",
+   "name": "Borneo / Malaysia",
+   "historical_names": [],
+   "modern_location": "Borneo",
+   "type": "region",
+   "lat": 1.0,
+   "lon": 114.0,
+   "coord_confidence": "region",
+   "role": "Piper aduncum noted in the 1960s.",
+   "spices": [],
+   "pages": [
+    "PDF 117"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Added for mapping the transfer of Piper aduncum to Java.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "constantinople",
+   "name": "Constantinople",
+   "historical_names": [],
+   "modern_location": "Istanbul, Turkey",
+   "type": "port",
+   "lat": 41.01,
+   "lon": 28.98,
+   "coord_confidence": "exact",
+   "role": "Seat of Roman power after the move to Byzantium; Sri Lankan trade grew with it.",
+   "spices": [],
+   "pages": [
+    "PDF 104"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch04_pepper_india_egypt",
+   "name": "Indian pepper reaches pharaonic Egypt (Rameses II)",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "coptos"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "coptos",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before 1213 BCE",
+   "period_start": -1300,
+   "period_end": -1213,
+   "summary": "Black peppercorns were placed in the nostrils of Rameses II (d. 1213 BCE) during embalming; pepper was used in Egypt for ritual and medicine. The route is not described; Coptos stands in for Upper Egypt.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 81"
+   ],
+   "quotes": [
+    {
+     "text": "Black peppercorns were found inserted in the nostrils of Rameses II (d. 1213 BCE) as part of the embalming process.",
+     "page": "PDF 81"
+    }
+   ]
+  },
+  {
+   "key": "ch04_persian_middlemen_greece",
+   "name": "Pepper reaches Greece through Persian middlemen",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "persia",
+    "greece"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "persia",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "persia",
+     "to": "greece",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "long pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Persians (possible middlemen)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "5th-3rd c. BCE",
+   "period_start": -450,
+   "period_end": -280,
+   "summary": "Hippocrates used pepper medicinally and knew of its Indian origin (probably long pepper from north-east India). Totelin suggests the Greeks learned the word 'peperi', and perhaps its use, from the Persians, who may have been middlemen. Its price probably kept it out of Greek cooking.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 81",
+    "PDF 111"
+   ],
+   "quotes": [
+    {
+     "text": "L. M. V. Totelin commented that the Greeks learned the word ‘peperi’ from the Persians, who may have been middlemen in the trade, and may also have learned its usage from them.",
+     "page": "PDF 81"
+    }
+   ]
+  },
+  {
+   "key": "ch04_long_pepper_overland_west",
+   "name": "Long pepper as the first pepper to reach the West overland (Mcduff)",
+   "route_kind": "trade",
+   "waypoints": [
+    "northern_india",
+    "bactria",
+    "persia",
+    "greece"
+   ],
+   "legs": [
+    {
+     "from": "northern_india",
+     "to": "bactria",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "bactria",
+     "to": "persia",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "persia",
+     "to": "greece",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "long pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st millennium BCE (speculative)",
+   "period_start": -600,
+   "period_end": -300,
+   "summary": "E. Mcduff speculated that long pepper, from the northern subcontinent, may have reached the West before black pepper because it grew closer to the likely overland trade routes. The route is not described.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 111"
+   ],
+   "quotes": [
+    {
+     "text": "E. Mcduff speculated that long pepper may have been the first kind of pepper to reach the West, as its origins in the northern Indian subcontinent were closer to the likely overland trade routes than black pepper",
+     "page": "PDF 111"
+    }
+   ]
+  },
+  {
+   "key": "ch04_arab_pepper_republican_rome",
+   "name": "Pepper to Republican Rome via trade with Arabs",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "arabia",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "arabia",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "arabia",
+     "to": "rome",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arabs"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "3rd-2nd c. BCE",
+   "period_start": -300,
+   "period_end": -31,
+   "summary": "Pepper became more widely available in the third and second centuries BCE, probably through trade with Arabs as Rome expanded. Early Roman finds include pepper of the 4th-2nd c. BCE at Pompeii.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 81"
+   ],
+   "quotes": [
+    {
+     "text": "In the third and second centuries BCE, pepper started to become more widely available, probably via trade with Arabs as Rome expanded its territory.",
+     "page": "PDF 81"
+    }
+   ]
+  },
+  {
+   "key": "ch04_coastal_small_vessels",
+   "name": "Early coast-hugging voyages from Cana and Aden to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "qana",
+    "aden",
+    "strait_of_hormuz",
+    "barbarikon",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "qana",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": "along the Arabian coast"
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "barbarikon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "barbarikon",
+     "to": "barygaza",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "small vessels"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Laborious coastal sailing before the direct monsoon routes",
+   "period_label": "before 1st c. BCE",
+   "period_start": -300,
+   "period_end": -50,
+   "summary": "The Periplus says that before the direct routes were used, the whole voyage from Cana and Eudaemon Arabia (Aden) was made in small vessels keeping close to shore, evidence that the spice trade was once conducted this way. Intermediate coastal waypoints are assumed.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 93"
+   ],
+   "quotes": [
+    {
+     "text": "‘The whole … voyage from Cana and Eudaemon Arabia [Aden] … used to be performed in small vessels which kept close to shore.’",
+     "page": "PDF 93"
+    }
+   ]
+  },
+  {
+   "key": "ch04_eudoxus_118bce",
+   "name": "Eudoxus of Cyzicus's first monsoon voyage to India",
+   "route_kind": "voyage",
+   "waypoints": [
+    "alexandria",
+    "coptos",
+    "berenike",
+    "bab_el_mandeb",
+    "india"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "coptos",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "coptos",
+     "to": "berenike",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Red Sea; departure port not named"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "india",
+     "mode": "sea_open",
+     "note": "direct monsoon crossing, guided by an Indian mariner"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aromatics"
+    ],
+    "other": [
+     "precious stones",
+     "gifts (outbound)"
+    ]
+   },
+   "carriers": [
+    "Eudoxus of Cyzicus",
+    "shipwrecked Indian mariner as guide"
+   ],
+   "vessels": [],
+   "seasonality": "South-west monsoon outbound, north-east monsoon return",
+   "duration": "",
+   "method": "Royal expedition for Ptolemy VIII; gifts exchanged for aromatics and stones, then confiscated by the king",
+   "period_label": "c. 118 BCE",
+   "period_start": -118,
+   "period_end": -117,
+   "summary": "Guided by a shipwrecked Indian sailor found half-dead on the Red Sea coast, Eudoxus sailed to India for Ptolemy VIII around 118 BCE, traded gifts for aromatics and precious stones, and returned safely, only for the king to take the treasure. He was the first Greek believed to have used the monsoons for travel to India. The Red Sea port is not named; Berenike is used.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 92",
+    "PDF 93"
+   ],
+   "quotes": [
+    {
+     "text": "The first Greek believed to have exploited the monsoons for travel to India was Eudoxus of Cyzicus, recounted in Strabo’s Geography.",
+     "page": "PDF 92"
+    },
+    {
+     "text": "They had taken with them an array of gifts and traded these for aromatics and precious stones, eventually returning safely to Egypt.",
+     "page": "PDF 92"
+    }
+   ]
+  },
+  {
+   "key": "ch04_eudoxus_116bce",
+   "name": "Eudoxus's second voyage to India (blown south along Africa on return)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "alexandria",
+    "berenike",
+    "bab_el_mandeb",
+    "india",
+    "east_africa"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "berenike",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "india",
+     "to": "east_africa",
+     "mode": "sea_open",
+     "note": "return; blown off course southwards along the African coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Eudoxus"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal trading expedition with an even greater stock of merchandise",
+   "period_label": "116 BCE",
+   "period_start": -116,
+   "period_end": -115,
+   "summary": "Ptolemy's widow sent Eudoxus out again in 116 BCE with more merchandise. He completed the round trip despite being blown south along the African coast, and was again stripped of his treasure. His main achievement was showing that the monsoon winds could take ships to India and back.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 93"
+   ],
+   "quotes": [
+    {
+     "text": "Eudoxus again completed the round trip, despite initially being blown off course southwards somewhere along the coast of Africa.",
+     "page": "PDF 93"
+    },
+    {
+     "text": "his main achievement was significant: to demonstrate the use of the monsoon winds to sail to India and back.",
+     "page": "PDF 93"
+    }
+   ]
+  },
+  {
+   "key": "ch04_red_sea_malabar_monsoon",
+   "name": "Roman Red Sea-Malabar monsoon route (Berenike/Myos Hormos to Muziris and Nelkynda)",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "muziris",
+    "nelkynda"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea past reefs and hostile coasts"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "muziris",
+     "mode": "sea_open",
+     "note": "direct Arabian Sea crossing, about two months, from July"
+    },
+    {
+     "from": "muziris",
+     "to": "nelkynda",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "malabathrum",
+     "spikenard",
+     "cardamom"
+    ],
+    "other": [
+     "pearls",
+     "ivory",
+     "tortoise-shell",
+     "silk (outbound: coin, wine, coral, glass, metals)"
+    ]
+   },
+   "carriers": [
+    "Graeco-Roman merchants"
+   ],
+   "vessels": [
+    "large ships (Periplus §56), e.g. the Hermapollon"
+   ],
+   "seasonality": "Depart Egypt about July on the south-west monsoon; wait 2-3 months; return from December/January on the north-east monsoon, home by March",
+   "duration": "About two months each way; round trip about nine months",
+   "method": "Direct monsoon sailing with archers carried against pirates; goods bought with Roman coin",
+   "period_label": "late 1st c. BCE - 3rd c. CE (peak late 1st c. CE)",
+   "period_start": -30,
+   "period_end": 250,
+   "summary": "The main Indo-Roman pepper route. Ships left Berenike or Myos Hormos about July, sailed down the dangerous Red Sea and through Bab al-Mandab, then crossed directly on the south-west monsoon to Muziris and Nelkynda in about two months. They waited two to three months for the north-east monsoon and were back by March, about nine months in all. Hazards included reefs, hostile coasts, Ascitae pirates, Force 7/8 winds and Malabar pirates.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 82",
+    "PDF 93",
+    "PDF 94",
+    "PDF 101",
+    "PDF 102"
+   ],
+   "quotes": [
+    {
+     "text": "The outbound journey to India would have typically started in July to take advantage of the south-west monsoon (Figure 9).",
+     "page": "PDF 93"
+    },
+    {
+     "text": "The journey took around two months, but there would be two or three months to wait at the destination before the return in order to exploit the north-east monsoon, which didn’t begin until late November.",
+     "page": "PDF 93"
+    },
+    {
+     "text": "They make the voyage to this place in a favorable season who set out from Egypt about the month of July, that is Epiphi.",
+     "page": "PDF 102"
+    }
+   ]
+  },
+  {
+   "key": "ch04_red_sea_nw_india",
+   "name": "Roman Red Sea route to north-west India (Barbarikon and Barygaza)",
+   "route_kind": "trade",
+   "waypoints": [
+    "myos_hormos",
+    "bab_el_mandeb",
+    "barbarikon",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "myos_hormos",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "barbarikon",
+     "mode": "sea_open",
+     "note": "monsoon crossing"
+    },
+    {
+     "from": "barbarikon",
+     "to": "barygaza",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "costus",
+     "bdellium",
+     "lycium",
+     "spikenard",
+     "long pepper"
+    ],
+    "other": [
+     "turquoise",
+     "lapis lazuli",
+     "silk",
+     "cotton cloth",
+     "indigo (exports)",
+     "wine, coral, storax, frankincense, coin (imports)"
+    ]
+   },
+   "carriers": [
+    "Graeco-Roman merchants"
+   ],
+   "vessels": [],
+   "seasonality": "South-west monsoon outbound (July); north-east monsoon return",
+   "duration": "",
+   "method": "Direct monsoon sailing; at Barbarikon cargoes went upriver to Minnagara; at Barygaza local rowing boats piloted ships through the sandbanks",
+   "period_label": "late 1st c. BCE - 2nd c. CE",
+   "period_start": -30,
+   "period_end": 200,
+   "summary": "Ships from the Red Sea also made for north-west India, to Barbarikon at the Indus mouth and Barygaza on the Gulf of Cambay, which exported Himalayan and northern goods: spikenard, costus, bdellium, lycium and long pepper. Approaching Barygaza was hazardous, as Roman amphorae and lead anchors near Bet Dwarka show.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 93",
+    "PDF 94",
+    "PDF 95",
+    "PDF 96"
+   ],
+   "quotes": [
+    {
+     "text": "Destinations were to the north-west of India (Barbarikon and Barygaza) or to the south-west (Muziris and Nelkynda).",
+     "page": "PDF 93"
+    },
+    {
+     "text": "There are exported from these places spikenard, costus, bdellium, ivory, agate and carnelian, lycium, cotton cloth of all kinds, silk cloth, mallow cloth, yarn, long pepper",
+     "page": "PDF 96"
+    }
+   ]
+  },
+  {
+   "key": "ch04_strabo_120_ships",
+   "name": "Strabo's 120 ships a year from Myos Hormos to India",
+   "route_kind": "trade",
+   "waypoints": [
+    "myos_hormos",
+    "bab_el_mandeb",
+    "india"
+   ],
+   "legs": [
+    {
+     "from": "myos_hormos",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "up to 120 vessels a year"
+   ],
+   "seasonality": "annual",
+   "duration": "",
+   "method": "Massive expansion after the capture of Egypt; De Romanis thinks fewer than twelve were large Malabar-bound ships",
+   "period_label": "26-25 BCE onward (Aelius Gallus prefect)",
+   "period_start": -26,
+   "period_end": 20,
+   "summary": "Within a few years of the capture of Egypt, large numbers of ships were sailing to India from Myos Hormos (with Berenike and Arsinoe the other main ports). Strabo learned that up to 120 vessels a year sailed, compared with very few under the Ptolemies. The 'intensity debate' questions the figure, and De Romanis suggests fewer than twelve large ships went to Malabar.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 91",
+    "PDF 107"
+   ],
+   "quotes": [
+    {
+     "text": "I learned that as many as one hundred and twenty vessels were sailing from Myos Hormos to India, whereas formerly, under the Ptolemies, only a very few ventured to undertake the voyage",
+     "page": "PDF 91"
+    }
+   ]
+  },
+  {
+   "key": "ch04_ocelis_muziris_hippalus",
+   "name": "Pliny's passage: Ocelis to Muziris in forty days with the Hippalus wind",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ocilia",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "ocilia",
+     "to": "muziris",
+     "mode": "sea_open",
+     "note": "direct crossing with the Hippalus (south-west monsoon) wind"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "When the wind called Hippalus is blowing",
+   "duration": "forty days",
+   "method": "Direct monsoon sailing; cargoes lightered to ships in the distant roadstead",
+   "period_label": "1st c. CE (Pliny)",
+   "period_start": 50,
+   "period_end": 79,
+   "summary": "Pliny names Ocelis as the best embarkation point for India: with the Hippalus wind a ship could reach Muziris in forty days. He warns that Muziris had nearby pirates, a distant roadstead and limited merchandise, and that Barace (Bacare), in Neacyndi territory, was more convenient.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 101"
+   ],
+   "quotes": [
+    {
+     "text": "Ocelis [an Arabian Red Sea port] is the best place for embarcation. If the wind, called Hippalus, happens to be blowing, it is possible to arrive in forty days at the nearest mart of India, Muziris by name.",
+     "page": "PDF 101"
+    }
+   ]
+  },
+  {
+   "key": "ch04_hermapollon_muziris_alexandria",
+   "name": "The Hermapollon: Muziris to Alexandria (Muziris Papyrus)",
+   "route_kind": "trade",
+   "waypoints": [
+    "muziris",
+    "bab_el_mandeb",
+    "berenike",
+    "coptos",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "muziris",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "monsoon return voyage"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea to Myos Hormos or Berenike"
+    },
+    {
+     "from": "berenike",
+     "to": "coptos",
+     "mode": "land",
+     "note": "across the Egyptian desert under guard"
+    },
+    {
+     "from": "coptos",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "down the Nile"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper (c. 544 tons)",
+     "malabathron",
+     "Gangetic nard"
+    ],
+    "other": [
+     "ivory",
+     "tortoiseshell",
+     "schidai"
+    ]
+   },
+   "carriers": [
+    "Graeco-Roman merchants under a loan contract"
+   ],
+   "vessels": [
+    "Hermapollon (c. 625 tons capacity)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Contract shipment with customs valuation; armed escort across the desert; 25% import duty",
+   "period_label": "mid-2nd c. CE",
+   "period_start": 140,
+   "period_end": 170,
+   "summary": "The Muziris Papyrus records a contract to carry goods from a Red Sea port (almost certainly Myos Hormos or Berenike) across the desert to Coptos and down the Nile to Alexandria, with a summary of the Hermapollon's cargo. De Romanis reconstructs about 544 tons of pepper, roughly two-thirds of the cargo's value, plus malabathron, Gangetic nard, ivory and tortoiseshell, worth about 9.2 million sesterces before tax. The cargo needed guarding through the desert.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 83",
+    "PDF 91",
+    "PDF 102",
+    "PDF 103",
+    "PDF 106"
+   ],
+   "quotes": [
+    {
+     "text": "one side of the document (the recto, Figure 15) is an agreement to transport goods from a Red Sea port (almost certainly Myos Hormos or Berenike) across the Egyptian desert to Coptos on the Nile and then downriver to Alexandria",
+     "page": "PDF 102"
+    },
+    {
+     "text": "De Romanis attempted a reconstruction and interpreted the ship to have a capacity of about 625 tons, of which the black pepper cargo used up 544 tons",
+     "page": "PDF 83"
+    }
+   ]
+  },
+  {
+   "key": "ch04_myos_hormos_wadi_hammamat",
+   "name": "Myos Hormos to Coptos by the Wadi Hammamat road, then down the Nile to Alexandria",
+   "route_kind": "trade",
+   "waypoints": [
+    "myos_hormos",
+    "coptos",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "myos_hormos",
+     "to": "coptos",
+     "mode": "land",
+     "note": "Wadi Hammamat road, protected by Roman forts and caravanserai"
+    },
+    {
+     "from": "coptos",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile downstream"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "other Indian spices"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "caravans",
+    "Nile boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Army-protected caravan road, then river transport",
+   "period_label": "late 1st c. BCE - early 3rd c. CE",
+   "period_start": -30,
+   "period_end": 230,
+   "summary": "Strabo says Myos Hormos was linked to Coptos on the Nile by a road across the Eastern Desert. It followed Wadi Hammamat and was guarded by Roman forts and caravanserai because of the wealth passing along it. From Coptos goods went by boat down the Nile to Alexandria.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 109"
+   ],
+   "quotes": [
+    {
+     "text": "The road to Myos Hormos exploited Wadi Hammamat – a dry riverbed that connected Koptos with the coast at Myos. The route was protected by the Roman army with forts and caravanserai",
+     "page": "PDF 109"
+    }
+   ]
+  },
+  {
+   "key": "ch04_berenike_desert_nile",
+   "name": "Berenike to Alexandria via desert and Nile routes",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "coptos",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "coptos",
+     "mode": "land",
+     "note": "desert route"
+    },
+    {
+     "from": "coptos",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transshipment; Berenike also housed Indian residents (Tamil Brahmi ostraka)",
+   "period_label": "3rd c. BCE - mid 6th c. CE (peak 1st c. CE)",
+   "period_start": -250,
+   "period_end": 550,
+   "summary": "Berenike's role as a spice transshipment port is undisputed: about 1,600 peppercorns and a large Indian jar holding 7.5kg of pepper were found. Its luxury goods went to Alexandria via desert and Nile routes. It peaked in the first century CE, declined in the second, partly recovered in the fourth, and was abandoned in the sixth.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 84",
+    "PDF 108",
+    "PDF 109"
+   ],
+   "quotes": [
+    {
+     "text": "The luxury goods, including pepper, were on their way to Alexandria via desert and Nile routes.",
+     "page": "PDF 108"
+    }
+   ]
+  },
+  {
+   "key": "ch04_alexandria_rome",
+   "name": "Alexandria to Rome: onward distribution of Indian spices",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "rome",
+     "mode": "sea_open",
+     "note": "Mediterranean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "long pepper",
+     "white pepper",
+     "cinnamon",
+     "cardamom",
+     "ginger",
+     "malabathrum",
+     "nard",
+     "costus",
+     "asafoetida"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Customs at the Alexandrian Emporion (Tariff of Marcus Aurelius; 'double duties'); storage in Rome's Horrea Piperataria",
+   "period_label": "1st c. BCE - 5th c. CE",
+   "period_start": -30,
+   "period_end": 476,
+   "summary": "Alexandria was the main emporium for Indian spices before they went on to Rome. Strabo described it as the greatest emporium in the world, collecting duties on both imports and exports. The Alexandrian Tariff (176-180 CE) listed 54 dutiable goods, with black pepper notably exempt. In Rome pepper was stored in the Horrea Piperataria.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 83",
+    "PDF 109",
+    "PDF 110"
+   ],
+   "quotes": [
+    {
+     "text": "Large fleets are despatched as far as India and the extremities of Aethiopia, from which the most valuable cargoes are brought to Aegypt, and thence sent forth again to the other regions",
+     "page": "PDF 110"
+    },
+    {
+     "text": "The Alexandrian Tariff of Marcus Aurelius (issued 176–180 CE) listed fifty-four commodities subject to import duty at Alexandria en route to Rome.",
+     "page": "PDF 110"
+    }
+   ]
+  },
+  {
+   "key": "ch04_persian_gulf_euphrates",
+   "name": "Persian Gulf-Euphrates route to the Roman Empire",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "strait_of_hormuz",
+    "basra",
+    "antioch"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "basra",
+     "mode": "sea_coastal",
+     "note": "Persian Gulf"
+    },
+    {
+     "from": "basra",
+     "to": "antioch",
+     "mode": "river",
+     "note": "up the Euphrates, then overland; stages not named"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Secondary route; smaller volume than the Red Sea",
+   "period_label": "1st c. BCE - 3rd c. CE",
+   "period_start": -30,
+   "period_end": 250,
+   "summary": "The Roman Empire was connected to the Indian Ocean by two main routes, the Egypt-Red Sea route and the Persian Gulf-Euphrates route, but the Red Sea predominated in the pepper trade. A smaller volume of shipping went via the Persian Gulf. Antioch is a representative Roman terminus.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 82",
+    "PDF 90",
+    "PDF 92"
+   ],
+   "quotes": [
+    {
+     "text": "The Roman Empire was connected to the Indian Ocean trading sphere through two main routes: the Egypt–Red Sea route and the Persian Gulf–Euphrates route.",
+     "page": "PDF 92"
+    },
+    {
+     "text": "Huge quantities were imported from southern India via the Red Sea–Egypt and Persian Gulf routes.",
+     "page": "PDF 82"
+    }
+   ]
+  },
+  {
+   "key": "ch04_silk_road_overland_spices",
+   "name": "Overland Silk Road share of Indo-Roman spice trade (bdellium etc.)",
+   "route_kind": "trade",
+   "waypoints": [
+    "bactria",
+    "persia",
+    "antioch"
+   ],
+   "legs": [
+    {
+     "from": "bactria",
+     "to": "persia",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "persia",
+     "to": "antioch",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "bdellium",
+     "spices (a proportion)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. BCE - 3rd c. CE",
+   "period_start": -100,
+   "period_end": 250,
+   "summary": "Part of the Indo-Roman spice trade followed the long-established overland Silk Road routes; bdellium, for example, was also imported via the overland Silk Road.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 87",
+    "PDF 90"
+   ],
+   "quotes": [
+    {
+     "text": "while a proportion of the trade would have followed the long-established overland Silk Road routes.",
+     "page": "PDF 90"
+    },
+    {
+     "text": "It also was imported via the overland Silk Road.",
+     "page": "PDF 87"
+    }
+   ]
+  },
+  {
+   "key": "ch04_indian_ships_west",
+   "name": "Indian ships carrying their own trade west (Red Sea)",
+   "route_kind": "trade",
+   "waypoints": [
+    "muziris",
+    "bab_el_mandeb",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "muziris",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Indian merchants and sailors"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. BCE - 2nd c. CE",
+   "period_start": -100,
+   "period_end": 200,
+   "summary": "Indian ships may have taken their own trade to markets across the Indian Ocean, though direct evidence is scant. Tamil Brahmi ostraka and rice at Berenike suggest Indian residents, and the Eudoxus story starts with a shipwrecked Indian mariner on the Red Sea coast.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 90",
+    "PDF 92",
+    "PDF 108"
+   ],
+   "quotes": [
+    {
+     "text": "The final point is the possibility of Indian ships taking their own trade to markets on the other side of the Indian Ocean, though direct evidence remains scant.",
+     "page": "PDF 90"
+    },
+    {
+     "text": "Residents of Berenike may well have included Indian nationals, based on the presence of ostraka (pottery sherds with writing) with Tamil Brahmi inscriptions and archaeobotanical evidence of rice.",
+     "page": "PDF 108"
+    }
+   ]
+  },
+  {
+   "key": "ch04_arab_axumite_middlemen",
+   "name": "Arab and Axumite middlemen feeding Roman markets (Parthasarathi's view)",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "adulis",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "adulis",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "adulis",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab middlemen",
+    "Axumite middlemen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Monopoly of the spice trade by middlemen (a controversial view)",
+   "period_label": "1st-3rd c. CE",
+   "period_start": 1,
+   "period_end": 300,
+   "summary": "Parthasarathi argues that the Roman coins and artefacts found in Malabar were brought by Arab and Axumite middlemen who monopolised the spice trade to Roman markets, not by Romans trading directly. Anderson calls this view rather controversial.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 92"
+   ],
+   "quotes": [
+    {
+     "text": "many of the artefacts and Roman coins found here in abundance were brought here by Arab and Axumite middlemen, who monopolised the spice trade to feed Roman markets, rather than exemplifying direct control by the Romans",
+     "page": "PDF 92"
+    }
+   ]
+  },
+  {
+   "key": "ch04_rome_to_britain_frontier",
+   "name": "Pepper supplied to the Roman north-west and Hadrian's Wall",
+   "route_kind": "trade",
+   "waypoints": [
+    "rome",
+    "roman_gaul_germany",
+    "london",
+    "vindolanda"
+   ],
+   "legs": [
+    {
+     "from": "rome",
+     "to": "roman_gaul_germany",
+     "mode": "land",
+     "note": "route not described"
+    },
+    {
+     "from": "roman_gaul_germany",
+     "to": "london",
+     "mode": "unknown",
+     "note": "Channel crossing"
+    },
+    {
+     "from": "london",
+     "to": "vindolanda",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Roman army supply"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Military and civilian supply; soldiers ordered pepper (Vindolanda tablets)",
+   "period_label": "1st-early 5th c. CE",
+   "period_start": 43,
+   "period_end": 410,
+   "summary": "Peppercorns occur at Roman sites in Germany, France and Britain. The Vindolanda tablets record a soldier ordering 2 denarii of pepper on the northern frontier, and the Hoxne hoard (after 407 CE) contained four silver pepper-pots. The supply route is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 83",
+    "PDF 84"
+   ],
+   "quotes": [
+    {
+     "text": "Black peppercorns have also been found in Roman sites in Germany, France and Britain, where waterlogged anaerobic conditions have helped preserve them.",
+     "page": "PDF 83"
+    }
+   ]
+  },
+  {
+   "key": "ch04_rome_to_mursa",
+   "name": "Pepper reaches Mursa on the Danubian frontier",
+   "route_kind": "trade",
+   "waypoints": [
+    "rome",
+    "mursa"
+   ],
+   "legs": [
+    {
+     "from": "rome",
+     "to": "mursa",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early 2nd c. CE",
+   "period_start": 100,
+   "period_end": 130,
+   "summary": "Peppercorns from an early second-century CE septic pit at Roman Mursa (Osijek, Croatia) show pepper's spread across the empire.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 82",
+    "PDF 83"
+   ],
+   "quotes": [
+    {
+     "text": "from an early second-century CE septic pit at Roman Mursa, Croatia.",
+     "page": "PDF 83"
+    }
+   ]
+  },
+  {
+   "key": "ch04_hill_collectors_malabar",
+   "name": "Hill people collecting pepper for the Malabar ports",
+   "route_kind": "trade",
+   "waypoints": [
+    "western_ghats_hills",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "western_ghats_hills",
+     "to": "muziris",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "local hill people (De Romanis)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Wild/semi-wild collection from steep slopes",
+   "period_label": "2nd-3rd c. CE (Philostratus)",
+   "period_start": 150,
+   "period_end": 250,
+   "summary": "Pepper was exported from Malabar ports such as Muziris because it grew nearby. Philostratus describes monkeys harvesting pepper from precipices in imitation of Indians, which De Romanis reinterprets as collection by local hill people.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 83"
+   ],
+   "quotes": [
+    {
+     "text": "Pepper was exported from the ports of the Malabar coast of south-west India (e.g. from the lost port of Muziris, somewhere near Cochin) as it was grown nearby.",
+     "page": "PDF 83"
+    }
+   ]
+  },
+  {
+   "key": "ch04_cottonara_bacare_dugouts",
+   "name": "Cottonara pepper carried down to Barace/Bacare in dugout boats",
+   "route_kind": "trade",
+   "waypoints": [
+    "cottonara",
+    "nelkynda",
+    "bacare"
+   ],
+   "legs": [
+    {
+     "from": "cottonara",
+     "to": "nelkynda",
+     "mode": "river",
+     "note": "dugout boats"
+    },
+    {
+     "from": "nelkynda",
+     "to": "bacare",
+     "mode": "river",
+     "note": "small vessels to the river-mouth anchorage"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "boats hollowed out of a single tree",
+    "small river vessels"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "River lighterage to an offshore roadstead",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 150,
+   "summary": "Pliny says pepper was brought down from Cottonara to Barace in boats hollowed from single trees. The Periplus adds that large ships could not reach Nelkynda, about 12 miles upriver, so they anchored at Bacare at the river mouth to load. Silting may explain Nelkynda's later decline.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 101",
+    "PDF 103"
+   ],
+   "quotes": [
+    {
+     "text": "The district from which pepper is carried down to Barace in boats hollowed out of a single tree, is known as Cottonara",
+     "page": "PDF 101"
+    },
+    {
+     "text": "large vessels were unable to sail upriver to the port and their cargoes had to be transferred upstream on smaller vessels",
+     "page": "PDF 103"
+    }
+   ]
+  },
+  {
+   "key": "ch04_ganges_coastal_muziris",
+   "name": "Gangetic nard and malabathrum carried along the coast to Malabar",
+   "route_kind": "trade",
+   "waypoints": [
+    "ganges_port",
+    "sopatma",
+    "kaveripattinam",
+    "cape_comorin",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "ganges_port",
+     "to": "sopatma",
+     "mode": "sea_coastal",
+     "note": "east-coast network (Rouletted Ware)"
+    },
+    {
+     "from": "sopatma",
+     "to": "kaveripattinam",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kaveripattinam",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "muziris",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spikenard (Gangetic)",
+     "malabathrum"
+    ],
+    "other": [
+     "pearls",
+     "muslins"
+    ]
+   },
+   "carriers": [
+    "local/indigenous shippers"
+   ],
+   "vessels": [
+    "local vessels",
+    "colandia"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trans-shipment by local vessels to the western ports for onward export",
+   "period_label": "1st-2nd c. CE",
+   "period_start": 1,
+   "period_end": 200,
+   "summary": "Spices from the Ganges port were probably trans-shipped by local vessels to the western ports. One option was carriage all along the coast, supported by Rouletted Ware along the eastern seaboard. Gangetic nard, considered the best, appears in the Muziris Papyrus.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 94",
+    "PDF 105",
+    "PDF 106"
+   ],
+   "quotes": [
+    {
+     "text": "A fifth important Spice Port was Ganges, in modern-day West Bengal; spices were probably trans-shipped by local vessels to the western ports for onward export.",
+     "page": "PDF 94"
+    },
+    {
+     "text": "Alternatively, the cargo could have been transported along the coast.",
+     "page": "PDF 105"
+    }
+   ]
+  },
+  {
+   "key": "ch04_ganges_karur_palghat",
+   "name": "Ganges goods via Tamil Nadu, Karur and the Palghat Gap to Malabar (Chakravarti)",
+   "route_kind": "trade",
+   "waypoints": [
+    "ganges_port",
+    "kaveripattinam",
+    "karur",
+    "palghat_gap",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "ganges_port",
+     "to": "kaveripattinam",
+     "mode": "sea_coastal",
+     "note": "along the coast to Tamil Nadu"
+    },
+    {
+     "from": "kaveripattinam",
+     "to": "karur",
+     "mode": "land",
+     "note": "westwards overland"
+    },
+    {
+     "from": "karur",
+     "to": "palghat_gap",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "palghat_gap",
+     "to": "muziris",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spikenard (Gangetic)",
+     "malabathrum"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st-2nd c. CE",
+   "period_start": 1,
+   "period_end": 200,
+   "summary": "Chakravarti suggested that Ganges commodities went along the coast to Tamil Nadu and then west overland via Karur and the Palghat Gap to the Malabar coast. Kaveripattinam is a representative Tamil landing point.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 105"
+   ],
+   "quotes": [
+    {
+     "text": "Chakravarti suggested that commodities may have been carried along the coast to Tamil Nadu and then westwards overland to the Malabar coast via Karur (modern Coimbatore) and then the Palghat Gap.",
+     "page": "PDF 105"
+    }
+   ]
+  },
+  {
+   "key": "ch04_malabathrum_ne_frontier_ganges",
+   "name": "Malabathrum from the north-eastern hills to the Ganges mouth",
+   "route_kind": "trade",
+   "waypoints": [
+    "ne_frontier",
+    "ganges_port"
+   ],
+   "legs": [
+    {
+     "from": "ne_frontier",
+     "to": "ganges_port",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "malabathrum"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "'Chinese tribesmen'"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st-2nd c. CE",
+   "period_start": 1,
+   "period_end": 200,
+   "summary": "The Periplus records malabathrum exported from the mouth of the Ganges, supplied in part by 'Chinese tribesmen'. Ptolemy placed the best malabathrum beyond Kirrhadia.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 86"
+   ],
+   "quotes": [
+    {
+     "text": "from the mouth of the Ganges (§63) (latter supplied in part by Chinese tribesmen).",
+     "page": "PDF 86"
+    }
+   ]
+  },
+  {
+   "key": "ch04_himalaya_indus_barbarikon",
+   "name": "Himalayan and Kashmiri goods down the Indus to Barbarikon",
+   "route_kind": "trade",
+   "waypoints": [
+    "kashmir",
+    "minnagara_indus",
+    "barbarikon"
+   ],
+   "legs": [
+    {
+     "from": "kashmir",
+     "to": "minnagara_indus",
+     "mode": "land",
+     "note": "caravans"
+    },
+    {
+     "from": "minnagara_indus",
+     "to": "barbarikon",
+     "mode": "river",
+     "note": "Indus"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "costus",
+     "nard",
+     "bdellium",
+     "lycium"
+    ],
+    "other": [
+     "turquoise (Iran)",
+     "lapis lazuli (Afghanistan)",
+     "Seric skins",
+     "silk yarn (China)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Caravan and river feeder; at Barbarikon ships anchored while cargoes went upriver to Minnagara",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 150,
+   "summary": "Most of Barbarikon's spices were of local or Himalayan origin, with costus from Kashmir. Ships anchored at Barbarikon while cargoes were carried up the Indus to the king at Minnagara.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 94",
+    "PDF 95"
+   ],
+   "quotes": [
+    {
+     "text": "Most of the spices were from a local/Himalayan origin, but costus was from Kashmir.",
+     "page": "PDF 95"
+    },
+    {
+     "text": "The ships lie at anchor at Barbaricum, but all their cargoes are carried up to the metropolis by the river, to the King.",
+     "page": "PDF 95"
+    }
+   ]
+  },
+  {
+   "key": "ch04_bactria_silk_indus",
+   "name": "Bactrian and Silk Road caravans to Minnagara/Barbarikon (silk down the Indus)",
+   "route_kind": "trade",
+   "waypoints": [
+    "bactria",
+    "minnagara_indus",
+    "barbarikon"
+   ],
+   "legs": [
+    {
+     "from": "bactria",
+     "to": "minnagara_indus",
+     "mode": "land",
+     "note": "Silk Road caravans"
+    },
+    {
+     "from": "minnagara_indus",
+     "to": "barbarikon",
+     "mode": "river",
+     "note": "down the Indus valley"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "bdellium"
+    ],
+    "other": [
+     "silk (China)",
+     "Seric skins",
+     "lapis lazuli"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Caravan feeder linking the Silk Roads with the sea",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 150,
+   "summary": "Barbarikon/Minnagara received goods from the Himalayas and Bactria by Silk Road caravans, so goods from India, Central Asia, Scythia and China were all on offer. Chinese silk may have come down the Indus from the Silk Roads for onward shipment by sea.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 95"
+   ],
+   "quotes": [
+    {
+     "text": "Barbarikon/Minnagara received goods from the Himalayas and Bactria by caravans following the Silk Roads, and so goods from India, central Asia, Scythia and China were available for trade.",
+     "page": "PDF 95"
+    }
+   ]
+  },
+  {
+   "key": "ch04_barbarikon_persian_gulf",
+   "name": "Barbarikon's trade with the Persian Gulf ports",
+   "route_kind": "trade",
+   "waypoints": [
+    "barbarikon",
+    "strait_of_hormuz",
+    "basra"
+   ],
+   "legs": [
+    {
+     "from": "barbarikon",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "basra",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "costus",
+     "bdellium",
+     "nard"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. BCE - 1st c. CE",
+   "period_start": -100,
+   "period_end": 100,
+   "summary": "Barbarikon traded mainly with the Persian Gulf ports and also with Arabia and Persia. It declined as Barygaza and the Malabar coast rose and direct Red Sea routes emerged.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 94",
+    "PDF 95"
+   ],
+   "quotes": [
+    {
+     "text": "Barbarikon mainly traded with the Persian Gulf ports",
+     "page": "PDF 95"
+    },
+    {
+     "text": "Ghosh observed that as Barygaza waxed, the fortunes of Barbarikon waned",
+     "page": "PDF 95"
+    }
+   ]
+  },
+  {
+   "key": "ch04_himalaya_barygaza",
+   "name": "Spikenard and long pepper from northern India to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "himalaya",
+    "northern_india",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "himalaya",
+     "to": "northern_india",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "northern_india",
+     "to": "barygaza",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spikenard",
+     "long pepper",
+     "costus"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inland market-towns feeding the port ('things brought here from the various market-towns')",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 150,
+   "summary": "Spikenard came from Himalayan northern India and Nepal, and long pepper's export from Barygaza reflects its origin in the northern subcontinent. The overland route to the port is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 89",
+    "PDF 96"
+   ],
+   "quotes": [
+    {
+     "text": "Spikenard was a product of Himalayan northern India and Nepal.",
+     "page": "PDF 96"
+    },
+    {
+     "text": "The Periplus notes export from Barygaza, reflecting its origin in the northern subcontinent.",
+     "page": "PDF 89"
+    }
+   ]
+  },
+  {
+   "key": "ch04_barygaza_gulf_sandalwood",
+   "name": "Sandalwood from Barygaza to the Persian Gulf (Periplus §36)",
+   "route_kind": "trade",
+   "waypoints": [
+    "barygaza",
+    "strait_of_hormuz",
+    "basra"
+   ],
+   "legs": [
+    {
+     "from": "barygaza",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "basra",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "sandalwood"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "The Periplus refers to shipments of sandalwood from Barygaza to the Persian Gulf; the wood may have come from Indonesia and India.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 89"
+   ],
+   "quotes": [
+    {
+     "text": "The Periplus (§36) refers to shipment of sandalwood from Barygaza to the Persian Gulf; its source may have been from Indonesia and India.",
+     "page": "PDF 89"
+    }
+   ]
+  },
+  {
+   "key": "ch04_arabia_barygaza",
+   "name": "Arabian ships to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "aden",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "barygaza",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Arabian wine (import)"
+    ]
+   },
+   "carriers": [
+    "Arabs"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Barygaza received ships from Arabia; Arabian wine is among its imports. Aden is a representative Arabian port.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 96"
+   ],
+   "quotes": [
+    {
+     "text": "Barygaza was a major trading hub, receiving ships from Arabia, East Africa and the Persian Gulf.",
+     "page": "PDF 96"
+    }
+   ]
+  },
+  {
+   "key": "ch04_east_africa_barygaza",
+   "name": "East African ships to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "east_africa",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "east_africa",
+     "to": "barygaza",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Barygaza also received ships from East Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 96"
+   ],
+   "quotes": [
+    {
+     "text": "receiving ships from Arabia, East Africa and the Persian Gulf.",
+     "page": "PDF 96"
+    }
+   ]
+  },
+  {
+   "key": "ch04_gulf_barygaza",
+   "name": "Persian Gulf ships to Barygaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "basra",
+    "strait_of_hormuz",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "basra",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "barygaza",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Ships from the Persian Gulf traded at Barygaza.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 96"
+   ],
+   "quotes": [
+    {
+     "text": "Barygaza was a major trading hub, receiving ships from Arabia, East Africa and the Persian Gulf.",
+     "page": "PDF 96"
+    }
+   ]
+  },
+  {
+   "key": "ch04_kalliena_guard_barygaza",
+   "name": "Greek ships at Calliena taken under guard to Barygaza",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "kalliena",
+    "barygaza"
+   ],
+   "legs": [
+    {
+     "from": "kalliena",
+     "to": "barygaza",
+     "mode": "sea_coastal",
+     "note": "under guard"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Greek ships",
+    "agents of Sandares"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Diversion of foreign ships to the controlled port of Barygaza",
+   "period_label": "1st c. CE",
+   "period_start": 40,
+   "period_end": 70,
+   "summary": "Calliena had been a lawful market-town under the elder Saraganus, but under Sandares its port was obstructed and Greek ships landing there might be taken under guard to Barygaza. This implies Greek ships did sometimes land there.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 96",
+    "PDF 97"
+   ],
+   "quotes": [
+    {
+     "text": "The Periplus does mention that any Greek ships landing at Calliena would be taken to Barygaza under guard – this surely implies that there were Greek ships landing there, at least on occasion.",
+     "page": "PDF 96"
+    }
+   ]
+  },
+  {
+   "key": "ch04_cloves_kalliena",
+   "name": "Cloves passing through Kalliena (Cosmas)",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "strait_of_malacca",
+    "sri_lanka",
+    "kalliena"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "route not described"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sri_lanka",
+     "to": "kalliena",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "6th c. CE",
+   "period_start": 500,
+   "period_end": 570,
+   "summary": "Cosmas Indicopleustes wrote that cloves passed through Kalliena in the sixth century. The route from the Moluccas is not described; Sri Lanka is an assumed intermediate hub.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 90"
+   ],
+   "quotes": [
+    {
+     "text": "Cosmas Indicopleustes, Christian Topography, wrote that cloves passed through Kalliena in the sixth century.",
+     "page": "PDF 90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_damirica_to_east_coast",
+   "name": "Malabar ('Damirica') goods to the east-coast ports Camara, Poduca and Sopatma",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "cape_comorin",
+    "kaveripattinam",
+    "arikamedu",
+    "sopatma"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "kaveripattinam",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kaveripattinam",
+     "to": "arikamedu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "arikamedu",
+     "to": "sopatma",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "malabathrum",
+     "nard"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 150,
+   "summary": "The Periplus says 'everything made in Damirica' was imported into Camara, Poduca and Sopatma, so pepper, malabathrum and nard are assumed to have been available there. The Tamil Pattinappalai also mentions pepper from the west coast. The coastal route around Comari is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 99",
+    "PDF 100"
+   ],
+   "quotes": [
+    {
+     "text": "that ‘there are imported into these places everything made in Damirica’.",
+     "page": "PDF 99"
+    }
+   ]
+  },
+  {
+   "key": "ch04_east_coast_to_east",
+   "name": "East-coast Indian spices traded to the East (Southeast Asia, China)",
+   "route_kind": "trade",
+   "waypoints": [
+    "arikamedu",
+    "strait_of_malacca",
+    "chryse",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "arikamedu",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "Bay of Bengal"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "chryse",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "chryse",
+     "to": "china",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "malabathrum",
+     "nard"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trade with eastern markets, smaller than the westward Malabar trade",
+   "period_label": "1st c. BCE - post-Roman",
+   "period_start": -100,
+   "period_end": 700,
+   "summary": "Anderson argues that Roman ships would not sail on from Malabar to buy pepper on the east coast, so the east-coast spice trade must have been with the East. Several spices reached China in the Qin and Han dynasties. The east coast was little affected by Rome's fall.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 100",
+    "PDF 105"
+   ],
+   "quotes": [
+    {
+     "text": "So this trade in spices must surely have been with the East.",
+     "page": "PDF 105"
+    },
+    {
+     "text": "Spices may have been exported via east coast ports to eastern markets, though probably on a smaller scale than that headed west from the Malabar coast.",
+     "page": "PDF 100"
+    }
+   ]
+  },
+  {
+   "key": "ch04_colandia_chryse",
+   "name": "Large colandia ships from the east coast to Chryse",
+   "route_kind": "trade",
+   "waypoints": [
+    "kaveripattinam",
+    "chryse"
+   ],
+   "legs": [
+    {
+     "from": "kaveripattinam",
+     "to": "chryse",
+     "mode": "sea_open",
+     "note": "Bay of Bengal crossing"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Indian (Tamil) mariners"
+   ],
+   "vessels": [
+    "colandia (very large indigenous ships)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "The Periplus confirms large indigenous ships, called colandia, sailing from the east coast to Chryse (Southeast Asia) and to the Ganges.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 105"
+   ],
+   "quotes": [
+    {
+     "text": "‘those which make the voyage to Chryse and to the Ganges are called colandia, and are very large.’",
+     "page": "PDF 105"
+    }
+   ]
+  },
+  {
+   "key": "ch04_colandia_ganges",
+   "name": "Large colandia ships from the east coast to the Ganges",
+   "route_kind": "trade",
+   "waypoints": [
+    "kaveripattinam",
+    "ganges_port"
+   ],
+   "legs": [
+    {
+     "from": "kaveripattinam",
+     "to": "ganges_port",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "colandia"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Colandia also sailed between the Tamil coast and the Ganges.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 105"
+   ],
+   "quotes": [
+    {
+     "text": "those which make the voyage to Chryse and to the Ganges are called colandia, and are very large.",
+     "page": "PDF 105"
+    }
+   ]
+  },
+  {
+   "key": "ch04_sea_to_kaveripattinam",
+   "name": "Southeast Asian goods to Kaveripattinam",
+   "route_kind": "trade",
+   "waypoints": [
+    "chryse",
+    "kaveripattinam"
+   ],
+   "legs": [
+    {
+     "from": "chryse",
+     "to": "kaveripattinam",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Southeast Asian goods"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early centuries CE",
+   "period_start": 1,
+   "period_end": 400,
+   "summary": "R. Chakravarti said Kaveripattinam received goods from Southeast Asia and the western Indian Ocean and was an outlet for goods in demand in the Mediterranean.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 99"
+   ],
+   "quotes": [
+    {
+     "text": "stated it received goods from Southeast Asia and West Indian Ocean and was outlet for goods in demand in Med.",
+     "page": "PDF 99"
+    }
+   ]
+  },
+  {
+   "key": "ch04_chryse_goods_muziris",
+   "name": "Chryse tortoise-shell and Chinese silk re-exported from Muziris",
+   "route_kind": "trade",
+   "waypoints": [
+    "chryse",
+    "cape_comorin",
+    "muziris"
+   ],
+   "legs": [
+    {
+     "from": "chryse",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "muziris",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tortoise-shell from Chryse Island",
+     "Chinese silk"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Re-export through India as an entrepot",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 150,
+   "summary": "Muziris exported tortoise-shell 'from Chryse Island' and Chinese silk, showing India acting as an entrepot for goods from further east. The route is not described.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 90",
+    "PDF 101",
+    "PDF 102"
+   ],
+   "quotes": [
+    {
+     "text": "While India was the source of many spices, it also acted as an entrepot for spices sourced from further east.",
+     "page": "PDF 90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_muziris_arabia",
+   "name": "Muziris to the Arabian coast (and Arabian ships to Muziris)",
+   "route_kind": "trade",
+   "waypoints": [
+    "muziris",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "muziris",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "malabathrum",
+     "spikenard"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arabs"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. BCE - 4th c. CE",
+   "period_start": -100,
+   "period_end": 350,
+   "summary": "Muziris abounded in ships with cargoes from Arabia and exported goods to the Arabian coast. Aden is a representative Arabian port.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 101"
+   ],
+   "quotes": [
+    {
+     "text": "Goods were exported to the Arabian coast, Red Sea ports, and probably northwards along the coast to Scythia and the Persian Gulf.",
+     "page": "PDF 101"
+    }
+   ]
+  },
+  {
+   "key": "ch04_muziris_north_scythia_gulf",
+   "name": "Muziris northwards along the coast to Scythia and the Persian Gulf",
+   "route_kind": "trade",
+   "waypoints": [
+    "muziris",
+    "barygaza",
+    "barbarikon",
+    "strait_of_hormuz"
+   ],
+   "legs": [
+    {
+     "from": "muziris",
+     "to": "barygaza",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "barygaza",
+     "to": "barbarikon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "barbarikon",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. BCE - 4th c. CE",
+   "period_start": -100,
+   "period_end": 350,
+   "summary": "Muziris goods probably also went north along the coast to Scythia (the Indus region) and the Persian Gulf.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 101"
+   ],
+   "quotes": [
+    {
+     "text": "and probably northwards along the coast to Scythia and the Persian Gulf.",
+     "page": "PDF 101"
+    }
+   ]
+  },
+  {
+   "key": "ch04_aloewood_srilanka_malabar",
+   "name": "Aloe-wood imported to Sri Lanka and sent on to Malabar marts (Cosmas)",
+   "route_kind": "trade",
+   "waypoints": [
+    "southeast_asia",
+    "sri_lanka",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "southeast_asia",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "origin not named"
+    },
+    {
+     "from": "sri_lanka",
+     "to": "malabar",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aloe-wood"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepot re-export",
+   "period_label": "6th c. CE",
+   "period_start": 500,
+   "period_end": 570,
+   "summary": "Cosmas noted that Sri Lanka received imported aloe-wood and sent it on to marts such as Malabar. Southeast Asia is an assumed origin.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 85"
+   ],
+   "quotes": [
+    {
+     "text": "Cosmas I noted (Sri Lanka) received imported Aloe-wood and sent it on to marts such as Malabar.",
+     "page": "PDF 85"
+    }
+   ]
+  },
+  {
+   "key": "ch04_nabataean_aloewood",
+   "name": "Aloe-wood ('tarum') imported by the Nabataeans",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "arabia",
+    "petra",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "arabia",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "arabia",
+     "to": "petra",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "petra",
+     "to": "rome",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aloe-wood"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Nabataeans"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 106,
+   "summary": "Pliny called aloe-wood 'tarum', from the cinnamon country and imported by the Nabataeans; Dioscorides said it came from India and Arabia.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 85"
+   ],
+   "quotes": [
+    {
+     "text": "Pliny referred to it as ‘tarum’, coming from the cinnamon country, imported by Nabataeans",
+     "page": "PDF 85"
+    }
+   ]
+  },
+  {
+   "key": "ch04_cinnamon_arab_middlemen",
+   "name": "Cinnamon traded west by Arab middlemen (before c. 300 CE)",
+   "route_kind": "trade",
+   "waypoints": [
+    "sri_lanka",
+    "arabia",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "arabia",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "arabia",
+     "to": "rome",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab middlemen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "before c. 300 CE",
+   "period_start": -100,
+   "period_end": 300,
+   "summary": "J. I. Miller thought some cinnamon bark may have been shipped from Malabar, though only in small amounts, and some from Ceylon after 300 CE; before that Arab middlemen probably traded it to the West.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 86"
+   ],
+   "quotes": [
+    {
+     "text": "Some also may have come from Ceylon after 300 CE. Arab middlemen probably traded it with the West before that.",
+     "page": "PDF 86"
+    }
+   ]
+  },
+  {
+   "key": "ch04_pliny_cinnamon_ethiopia_arabia",
+   "name": "Pliny's cinnamon 'from Ethiopia' carried by great sea journey to Arabia",
+   "route_kind": "trade",
+   "waypoints": [
+    "ethiopia",
+    "east_africa",
+    "arabia"
+   ],
+   "legs": [
+    {
+     "from": "ethiopia",
+     "to": "east_africa",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "east_africa",
+     "to": "arabia",
+     "mode": "sea_open",
+     "note": "the 'great sea journey' (direction disputed)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE (Pliny)",
+   "period_start": 50,
+   "period_end": 79,
+   "summary": "Pliny thought cinnamon came from Ethiopia and was carried on a great sea journey to the Arabian coast. Anderson suggests he confused Ethiopia with India, or that the sea crossing was to, not from, the East African coast.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 86"
+   ],
+   "quotes": [
+    {
+     "text": "Pliny considered cinnamon to have come from Ethiopia and thence carried on a great sea journey to the Arabian coast (he may have confused Ethiopia with India, or the great sea crossing was to and not from the East African coast).",
+     "page": "PDF 86"
+    }
+   ]
+  },
+  {
+   "key": "ch04_macir_malao",
+   "name": "'Macir' (possibly mace) exported from Malao",
+   "route_kind": "trade",
+   "waypoints": [
+    "malao",
+    "bab_el_mandeb",
+    "berenike"
+   ],
+   "legs": [
+    {
+     "from": "malao",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "macir (possibly mace)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "The Periplus records 'macir' exported from Malao (Somalia), perhaps mace; nutmeg and mace became well known in Europe by the sixth century. The destination is assumed.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 88"
+   ],
+   "quotes": [
+    {
+     "text": "The Periplus records ‘macir’ or ‘macer’ exported from Malao on the Red Sea (present Somalia) – possible mace?",
+     "page": "PDF 88"
+    }
+   ]
+  },
+  {
+   "key": "ch04_ginger_red_sea_reexport",
+   "name": "Southeast Asian ginger re-exported from the Red Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "southeast_asia",
+    "india",
+    "arabia",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "southeast_asia",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "india",
+     "to": "arabia",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "arabia",
+     "to": "rome",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Re-export through Arabian intermediaries (hence the belief that it grew in Arabia)",
+   "period_label": "1st c. CE",
+   "period_start": 1,
+   "period_end": 100,
+   "summary": "Dioscorides and Pliny wrongly said ginger grew in Arabia; it may have been re-exported from the Red Sea. Apicius regarded it as a significant import, and Sri Lanka produced ginger.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 90"
+   ],
+   "quotes": [
+    {
+     "text": "Ginger was described by Dioscorides who wrongly stated it grew in Arabia. Pliny also stated it grew in Arabia and gave its price (6d per lb). It may have been re-exported from the Red Sea.",
+     "page": "PDF 90"
+    }
+   ]
+  },
+  {
+   "key": "ch04_turmeric_tuscany",
+   "name": "Indian turmeric reaching Roman Tuscany",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "berenike",
+    "alexandria",
+    "tuscany"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "berenike",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "berenike",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "tuscany",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "turmeric"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "late 1st-early 2nd c. CE",
+   "period_start": 80,
+   "period_end": 130,
+   "summary": "Turmeric was unlikely to be widely used in Rome; Miller thought it was imported as a form of ginger. Gismondi et al. found turmeric in the dental plaque of a Tuscan woman of the late 1st-early 2nd c. CE. The route is assumed.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 87"
+   ],
+   "quotes": [
+    {
+     "text": "A. Gismondi et al. found traces of turmeric in dental plaque from remains of a Tuscan woman of late first–early second century CE.",
+     "page": "PDF 87"
+    }
+   ]
+  },
+  {
+   "key": "ch04_alexander_gedrosia",
+   "name": "Alexander's army returns through the Baluchistan deserts, trampling fragrant 'nard'",
+   "route_kind": "military",
+   "waypoints": [
+    "barbarikon",
+    "gedrosia",
+    "persia"
+   ],
+   "legs": [
+    {
+     "from": "barbarikon",
+     "to": "gedrosia",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "gedrosia",
+     "to": "persia",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger grass / nard"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Alexander's army"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "325 BCE",
+   "period_start": -325,
+   "period_end": -325,
+   "summary": "The fragrant ginger grass may have been the 'nard' Arrian says Alexander's army trampled on its return through the deserts of Baluchistan, spreading its scent far and wide. The Phoenicians are said to have collected it.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 87",
+    "PDF 88"
+   ],
+   "quotes": [
+    {
+     "text": "It may have been the ‘nard’ mentioned by Arrian during Alexander’s return through the deserts of Baluchistan: ‘much of it was trampled down by the army, and a sweet perfume was diffused far and wide.’",
+     "page": "PDF 87"
+    }
+   ]
+  },
+  {
+   "key": "ch04_plocamus_srilanka",
+   "name": "Freedman of Annius Plocamus shipwrecked on Sri Lanka",
+   "route_kind": "voyage",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "sri_lanka"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "accidental voyage"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "freedman of Annius Plocamus"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "reign of Claudius (41-54 CE)",
+   "period_start": 41,
+   "period_end": 54,
+   "summary": "Rome's first encounter with Sri Lanka, described by Pliny, came when a freedman of the merchant Annius Plocamus was shipwrecked there under Claudius. The starting point is not given; Berenike is assumed.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 103",
+    "PDF 104"
+   ],
+   "quotes": [
+    {
+     "text": "the first encounter with the Roman Empire, described by Pliny, relates to a freedman of Roman merchant Annius Plocamus, who was shipwrecked there during the reign of Claudius (41–54 CE).",
+     "page": "PDF 103"
+    }
+   ]
+  },
+  {
+   "key": "ch04_lankan_embassy_rome",
+   "name": "Lankan embassy to Rome and the start of Sri Lanka-Rome trade",
+   "route_kind": "voyage",
+   "waypoints": [
+    "sri_lanka",
+    "bab_el_mandeb",
+    "berenike",
+    "alexandria",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "berenike",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "berenike",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "rome",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "pearls",
+     "transparent stones",
+     "muslins",
+     "tortoise-shell"
+    ]
+   },
+   "carriers": [
+    "Lankan ambassadors"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "mid-1st c. CE",
+   "period_start": 41,
+   "period_end": 60,
+   "summary": "After the shipwreck the Lankan king sent ambassadors to Rome, and trade followed. The Periplus lists pearls, gems, muslins and tortoise-shell, but not the spices that were almost certainly also traded. The embassy's route is assumed.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 104"
+   ],
+   "quotes": [
+    {
+     "text": "This led to the Lankan king sending a delegation of ambassadors to Rome and the subsequent establishment of trade.",
+     "page": "PDF 104"
+    }
+   ]
+  },
+  {
+   "key": "ch04_srilanka_byzantium",
+   "name": "Sri Lanka to Byzantium via Axumite and Himyarite middlemen",
+   "route_kind": "trade",
+   "waypoints": [
+    "mantai",
+    "bab_el_mandeb",
+    "aila",
+    "alexandria",
+    "constantinople"
+   ],
+   "legs": [
+    {
+     "from": "mantai",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aila",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aila",
+     "to": "alexandria",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "constantinople",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "cardamom",
+     "cloves",
+     "ginger",
+     "cinnamon"
+    ],
+    "other": [
+     "gems",
+     "pearls",
+     "ivory"
+    ]
+   },
+   "carriers": [
+    "Axumite middlemen",
+    "Himyarite middlemen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "4th c. - 641 CE",
+   "period_start": 300,
+   "period_end": 641,
+   "summary": "Abundant fourth-century Roman coins in Sri Lanka may reflect Axumite, Himyarite and Persian middlemen, together with the shift of Roman power to Constantinople and Sri Lanka's growing trade. Trade with Rome and Byzantium flourished until the Muslim capture of Alexandria in 641. Mantai, the main harbour, has pepper remains of c. 500 CE.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 104"
+   ],
+   "quotes": [
+    {
+     "text": "The abundance of Roman coinage from the fourth century in Sri Lanka may reflect the activities of Axumite, Himyarite and Persian middlemen, and the move of the seat of Roman power to Byzantium (Constantinople)",
+     "page": "PDF 104"
+    }
+   ]
+  },
+  {
+   "key": "ch04_srilanka_persian_middlemen",
+   "name": "Sri Lanka trade through Persian middlemen",
+   "route_kind": "trade",
+   "waypoints": [
+    "mantai",
+    "strait_of_hormuz",
+    "persia"
+   ],
+   "legs": [
+    {
+     "from": "mantai",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "persia",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper",
+     "cardamom",
+     "ginger"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Persian middlemen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "4th-7th c. CE",
+   "period_start": 300,
+   "period_end": 641,
+   "summary": "Persians were among the middlemen trading with Sri Lanka from the fourth century.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 104"
+   ],
+   "quotes": [
+    {
+     "text": "may reflect the activities of Axumite, Himyarite and Persian middlemen",
+     "page": "PDF 104"
+    }
+   ]
+  },
+  {
+   "key": "ch04_byzantine_clysma",
+   "name": "Byzantine Indian Ocean trade through Clysma",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "suez",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "suez",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "suez",
+     "to": "alexandria",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "4th-6th c. CE",
+   "period_start": 300,
+   "period_end": 600,
+   "summary": "Red Sea ports picked up in the fourth and fifth centuries, with a late Roman preference for northerly ports nearer the Egyptian heartland. Clysma and Aila became the main Byzantine ports for Indian Ocean trade in the sixth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 108"
+   ],
+   "quotes": [
+    {
+     "text": "According to T. Power, Clysma and Aila (modern Aqaba) became the main Byzantine ports in the sixth century dealing with Indian Ocean trade.",
+     "page": "PDF 108"
+    }
+   ]
+  },
+  {
+   "key": "ch04_byzantine_aila",
+   "name": "Byzantine Indian Ocean trade through Aila",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "bab_el_mandeb",
+    "aila"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aila",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "6th c. CE",
+   "period_start": 500,
+   "period_end": 600,
+   "summary": "Aila (Aqaba) was the other main Byzantine Red Sea port of the sixth century.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 108"
+   ],
+   "quotes": [
+    {
+     "text": "The late Roman period also saw a preference for use of northerly Red Sea ports over southerly locations, probably a defensive preference",
+     "page": "PDF 108"
+    }
+   ]
+  },
+  {
+   "key": "ch04_medieval_myos_hormos",
+   "name": "Medieval Indian spices to Quseir (Myos Hormos reused 1050-1500)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "bab_el_mandeb",
+    "myos_hormos"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "myos_hormos",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cardamom",
+     "ginger",
+     "turmeric",
+     "betel nut"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1050-1500",
+   "period_start": 1050,
+   "period_end": 1500,
+   "summary": "Myos Hormos came back into use between 1050 and 1500; finds there include medieval cardamom, ginger, turmeric and betel nut. The route is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 109"
+   ],
+   "quotes": [
+    {
+     "text": "These include black pepper from the Roman era and cardamom, ginger, turmeric and betel nut from the medieval period.",
+     "page": "PDF 109"
+    }
+   ]
+  },
+  {
+   "key": "ch04_mamluk_reexport",
+   "name": "Spices re-exported from Mamluk Egypt",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "mediterranean_europe"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "mediterranean_europe",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (unspecified)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1250-1517",
+   "period_start": 1250,
+   "period_end": 1517,
+   "summary": "After Alexandria's golden age ended (Persian capture 619, Arab conquest 641), the city remained influential under the Mamluk sultanate, and spices re-exported from Egypt brought great wealth. Destinations are not named.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 110"
+   ],
+   "quotes": [
+    {
+     "text": "However, the city continued to exert significant influence during the medieval era, encouraged by the Mamluk sultanate (1250–1517), and spices and other goods re-exported from Egypt brought in considerable wealth.",
+     "page": "PDF 110"
+    }
+   ]
+  },
+  {
+   "key": "ch04_venetian_galley_london",
+   "name": "Venetian state galley brings pepper to London",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "strait_of_gibraltar",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": "Mediterranean"
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "Atlantic coast and Channel"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper (over 2 tons)"
+    ],
+    "other": [
+     "citronade",
+     "succade"
+    ]
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [
+    "Venetian state galley"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1481",
+   "period_start": 1481,
+   "period_end": 1481,
+   "summary": "Pepper was imported to Britain in large amounts. P. W. Hammond refers to a Venetian state galley that reached London in 1481 with citronade, succade and over 2 tons of pepper. London's Guild of Pepperers (12th c.) oversaw importing and wholesaling.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 84"
+   ],
+   "quotes": [
+    {
+     "text": "P. W. Hammond referred to a Venetian state galley brought into London in 1481 with a cargo of citronade, succade and over 2 tons of pepper.",
+     "page": "PDF 84"
+    }
+   ]
+  },
+  {
+   "key": "ch04_london_acton_hall",
+   "name": "Pepper bought in London for Acton Hall, Suffolk",
+   "route_kind": "trade",
+   "waypoints": [
+    "london",
+    "acton_hall"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "acton_hall",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "black pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Household purchasing from the London market",
+   "period_label": "1419",
+   "period_start": 1419,
+   "period_end": 1419,
+   "summary": "The steward's account of Michaelmas 1419 at Acton Hall, Suffolk, records 3lb of pepper bought from London for 6s 3d, with many other spices.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 84",
+    "PDF 85"
+   ],
+   "quotes": [
+    {
+     "text": "The steward’s account of Michaelmas 1419 shows that 3lb of pepper was bought from London at the price of 6s 3d (expensive!) among numerous other spices.",
+     "page": "PDF 85"
+    }
+   ]
+  },
+  {
+   "key": "ch04_long_pepper_to_rome",
+   "name": "Long pepper from northern India via Barygaza to Rome",
+   "route_kind": "trade",
+   "waypoints": [
+    "northern_india",
+    "barygaza",
+    "bab_el_mandeb",
+    "alexandria",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "northern_india",
+     "to": "barygaza",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "barygaza",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "rome",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "long pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dutiable import (Alexandrian Tariff; Justinian's Digest)",
+   "period_label": "1st-6th c. CE",
+   "period_start": 1,
+   "period_end": 533,
+   "summary": "The Periplus documents long pepper among the goods Romans obtained at Barygaza. Pliny priced it at 15 denarii per lb against 7 for white and 4 for black, and it appears in the Alexandrian Tariff and Justinian's Digest. Black pepper prevailed through lower price and greater availability.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 89",
+    "PDF 111",
+    "PDF 112"
+   ],
+   "quotes": [
+    {
+     "text": "The trade of long pepper is documented in the first-century CE Periplus Maris Erythraei among the goods obtained by the Romans from Barygaza",
+     "page": "PDF 111"
+    },
+    {
+     "text": "Matthew Cobb notes that there is no reason to doubt that long pepper was imported to the Roman Empire",
+     "page": "PDF 112"
+    }
+   ]
+  },
+  {
+   "key": "ch04_cubeb_to_china",
+   "name": "Cubeb spreads from Java to China",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "java_sumatra",
+    "strait_of_malacca",
+    "china"
+   ],
+   "legs": [
+    {
+     "from": "java_sumatra",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "china",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cubeb"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early medieval",
+   "period_start": 500,
+   "period_end": 1000,
+   "summary": "Cubeb, native to Java and Sumatra, spread to China in early medieval times. Its use by the Greeks and Romans is doubtful.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 113"
+   ],
+   "quotes": [
+    {
+     "text": "Cubeb spread to China in early medieval times.",
+     "page": "PDF 113"
+    }
+   ]
+  },
+  {
+   "key": "ch04_cubeb_to_india",
+   "name": "Cubeb in ancient Indian medicine",
+   "route_kind": "trade",
+   "waypoints": [
+    "java_sumatra",
+    "india"
+   ],
+   "legs": [
+    {
+     "from": "java_sumatra",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cubeb"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Sushruta and Charaka era",
+   "period_start": -500,
+   "period_end": 200,
+   "summary": "Ancient Sanskrit texts, including those of Charaka and Sushruta, prescribed cubeb as a remedy, implying it was imported from Java and Sumatra. The route is not described.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 113"
+   ],
+   "quotes": [
+    {
+     "text": "In India, ancient Sanskrit texts included cubeb in various remedies.",
+     "page": "PDF 113"
+    }
+   ]
+  },
+  {
+   "key": "ch04_cubeb_to_england",
+   "name": "Cubeb reaches Anglo-Saxon and medieval England",
+   "route_kind": "trade",
+   "waypoints": [
+    "java_sumatra",
+    "india",
+    "alexandria",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "java_sumatra",
+     "to": "india",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "india",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "london",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cubeb"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "by 735 CE; 14th c.",
+   "period_start": 700,
+   "period_end": 1650,
+   "summary": "Bede left cubeb to his brethren in 735, and it appears 53 times in late medieval English recipes, but it faded from the seventeenth century as black pepper was promoted. The route is not described.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 114"
+   ],
+   "quotes": [
+    {
+     "text": "Cubeb was included among the spices that Bede left to his brethren in 735.",
+     "page": "PDF 114"
+    }
+   ]
+  },
+  {
+   "key": "ch04_indian_long_pepper_ethiopia",
+   "name": "Imported Indian long pepper in Ethiopia (versus local timiz)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india",
+    "bab_el_mandeb",
+    "ethiopia"
+   ],
+   "legs": [
+    {
+     "from": "india",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "ethiopia",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "long pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "present day",
+   "period_start": 1950,
+   "period_end": 2023,
+   "summary": "Timiz (Piper capense) is popular in Ethiopia because it is available and cheaper than imported Indian long pepper. The route is assumed.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 116"
+   ],
+   "quotes": [
+    {
+     "text": "It is a popular spice in Ethiopia because of its availability and lower price than imported Indian long pepper.",
+     "page": "PDF 116"
+    }
+   ]
+  },
+  {
+   "key": "ch04_kava_east_polynesia",
+   "name": "Kava carried from Vanuatu east to Polynesia",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "vanuatu",
+    "futuna",
+    "polynesia"
+   ],
+   "legs": [
+    {
+     "from": "vanuatu",
+     "to": "futuna",
+     "mode": "sea_open",
+     "note": "human transport between islands"
+    },
+    {
+     "from": "futuna",
+     "to": "polynesia",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "kava"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Pacific Islanders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Human transport of cultivars; new varieties arising on different islands",
+   "period_label": "from c. 1000 BCE",
+   "period_start": -1000,
+   "period_end": 1616,
+   "summary": "Kava domestication began in northern Vanuatu about 3,000 years ago, and cultivars were probably carried east to Polynesia, with new varieties emerging on different islands (over 100 cultivars today). Le Maire and Schouten noted kava on Futuna in 1616.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 115"
+   ],
+   "quotes": [
+    {
+     "text": "cultivars were probably carried from Vanuatu eastwards to Polynesia and westwards to New Guinea and Micronesia.",
+     "page": "PDF 115"
+    }
+   ]
+  },
+  {
+   "key": "ch04_kava_west_newguinea",
+   "name": "Kava carried from Vanuatu west to New Guinea",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "vanuatu",
+    "new_guinea"
+   ],
+   "legs": [
+    {
+     "from": "vanuatu",
+     "to": "new_guinea",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "kava"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Pacific Islanders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "from c. 1000 BCE",
+   "period_start": -1000,
+   "period_end": 1800,
+   "summary": "Kava cultivars were probably also carried west from Vanuatu to New Guinea.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 115"
+   ],
+   "quotes": [
+    {
+     "text": "Kava has a possible origin in Vanuatu and may have spread throughout islands by human transport, with new varieties emerging on different islands",
+     "page": "PDF 115"
+    }
+   ]
+  },
+  {
+   "key": "ch04_kava_micronesia",
+   "name": "Kava carried from Vanuatu to Micronesia",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "vanuatu",
+    "micronesia"
+   ],
+   "legs": [
+    {
+     "from": "vanuatu",
+     "to": "micronesia",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "kava"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "from c. 1000 BCE",
+   "period_start": -1000,
+   "period_end": 1800,
+   "summary": "Kava cultivars probably reached Micronesia from Vanuatu as well.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 115"
+   ],
+   "quotes": [
+    {
+     "text": "westwards to New Guinea and Micronesia.",
+     "page": "PDF 115"
+    }
+   ]
+  },
+  {
+   "key": "ch04_kava_hawaii_usa",
+   "name": "Kava reaches the United States from Hawaii",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "hawaii",
+    "usa"
+   ],
+   "legs": [
+    {
+     "from": "hawaii",
+     "to": "usa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "kava"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Commercial sale (1915 Sears catalogue); modern kava bars",
+   "period_label": "by 1915 to present",
+   "period_start": 1900,
+   "period_end": 2023,
+   "summary": "Kava reached the United States from Hawaii. A 1915 Sears catalogue advertised it as 'the greatest non-alcoholic wine', and kava bars are now increasingly popular in the USA.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 115"
+   ],
+   "quotes": [
+    {
+     "text": "Kava reached the United States from Hawaii. A Sears catalogue from 1915 included an advertisement for kava.",
+     "page": "PDF 115"
+    }
+   ]
+  },
+  {
+   "key": "ch04_piper_aduncum_to_bogor",
+   "name": "Spiked pepper (Piper aduncum) introduced from tropical America to Bogor",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "tropical_america",
+    "cape_of_good_hope",
+    "bogor"
+   ],
+   "legs": [
+    {
+     "from": "tropical_america",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "route of introduction not described"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "bogor",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "Piper aduncum (spiked pepper/matico)"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Botanical-garden introduction",
+   "period_label": "1860s",
+   "period_start": 1860,
+   "period_end": 1869,
+   "summary": "Piper aduncum, native to Central and South America and the most invasive Piper, was introduced to the Bogor Botanical Gardens in Java in the 1860s and was common within 50-100km by the late 1920s. The route is not described.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 116",
+    "PDF 117"
+   ],
+   "quotes": [
+    {
+     "text": "It was introduced to the Bogor Botanical Gardens (in Java, Indonesia) in the 1860s; by the late 1920s it had become common in a radius of 50–100km around the Gardens",
+     "page": "PDF 117"
+    }
+   ]
+  },
+  {
+   "key": "ch04_piper_aduncum_spread",
+   "name": "Invasive spread of Piper aduncum from Java to New Guinea",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "bogor",
+    "borneo",
+    "biak",
+    "jayapura",
+    "new_guinea"
+   ],
+   "legs": [
+    {
+     "from": "bogor",
+     "to": "borneo",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "borneo",
+     "to": "biak",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "biak",
+     "to": "jayapura",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "jayapura",
+     "to": "new_guinea",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "Piper aduncum"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Invasive naturalisation",
+   "period_label": "1920s-1990s",
+   "period_start": 1920,
+   "period_end": 1999,
+   "summary": "Piper aduncum was noted at Jayapura in 1955, Biak in 1960, and in Irian Jaya, Malaysia and Borneo in the 1960s, also in Singapore and Sumatra. It was very common in Papua New Guinea by the late 1990s. The order of waypoints is approximate.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 117"
+   ],
+   "quotes": [
+    {
+     "text": "It was noted in Jayapura in 1955, Biak in 1960 and Irian Jaya, Malaysia and Borneo in the 1960s. It was also recorded in Singapore and Sumatra. It had become very common in Papua New Guinea by the late 1990s.",
+     "page": "PDF 117"
+    }
+   ]
+  }
+ ]
+}

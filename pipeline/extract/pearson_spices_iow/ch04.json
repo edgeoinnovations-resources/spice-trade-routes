@@ -1,0 +1,960 @@
+{
+ "book_id": "pearson_spices_iow",
+ "chapter": {
+  "number": 4,
+  "label": "Article 4",
+  "title": "Pepper Prices Before da Gama — Frederic C. Lane",
+  "author": "Frederic C. Lane",
+  "pdf_pages": [
+   125,
+   132
+  ],
+  "printed_pages": "85-92",
+  "summary": "Lane uses a series of wholesale pepper prices at Venice, 1363-1510 (Table 1), to show that pepper fell by about half between the 1420s and the 1440s and stayed low (rarely above 55 ducats per cargo) until the Venetian-Ottoman war of 1499. He argues that Venetian prices tracked prices at Alexandria, where Venetians bought most of their pepper (over 1,000,000 lb a year), and that the Soldan's forced sales of 210 sporta a year added only a few ducats per cargo. The fall is explained by the Mamluk Soldan Barsbay's reorganisation of the Red Sea route: bypassing Aden, direct shipment from Calicut to Jiddah (first by the captain Ibrahim in 1424), transshipment at Tor, and Nile carriage to Alexandria, which lowered protection costs. The Portuguese arrival in the Arabian Sea raised protection costs on the Calicut-Red Sea route and so raised prices; the Portuguese fixed Lisbon pepper at the equivalent of 52 ducats per cargo in 1506, and by 1527 were getting 66 percent more in Antwerp than in 1509.",
+  "period_label": "1363-1527, focus on the 15th century before da Gama",
+  "period_start": 1363,
+  "period_end": 1527
+ },
+ "places": [
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Preeminent western market for pepper in the 15th century; its wholesale price series (in ducats per cargo of 400 lire sottile) explains price movements in northern and western Europe. Prices fell from 83-157 ducats per cargo (1411-1426) to 50 in 1432 and often below 40 in the 1440s-1470s.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.85-92"
+   ],
+   "quote": {
+    "text": "After selling at between 83 and 157 ducats per cargo in 1411-1426, pepper prices at Venice fell to 50 in 1432 and drifted lower in the 1440's and 1470's, occasionally even going below 40.",
+    "page": "p.85"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Place where the Venetians bought most of their pepper; Venetian prices closely followed Alexandrian prices. The Venetians also had to buy about 210 sporta a year from the Mamluk Soldan there.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.85-87",
+    "p.91"
+   ],
+   "quote": {
+    "text": "Such low prices at Venice suggest low prices at the place where the Venetians bought most of their pepper, Alexandria.",
+    "page": "p.85"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Stage on the Red Sea-Nile route between Tor and Alexandria; pepper prices there fell from 75 to 60 ducats per sporta c. 1500-1501, when Genoese, Catalans and Ragusans were buying.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.87-88"
+   ],
+   "quote": {
+    "text": "Meanwhile the price of pepper fell in Cairo from 75 to 60, equivalent of 42 to 35 ducats per cargo and Genoese, Catalans, and Ragusans were buying.",
+    "page": "p.87"
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jiddah",
+   "historical_names": [
+    "Jiddah"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Port of Mecca, to which Barsbay extended his power; from 1424 ships came directly from Calicut, bypassing Aden, and Chinese junks were soon seen in its harbour. Barsbay garrisoned it to protect the Red Sea route.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.88"
+   ],
+   "quote": {
+    "text": "Barsbay extended his power to Jiddah (the port of Mecca) and encouraged the bypassing of Aden, thus squeezing out the Arab chieftains who had been taxing or disrupting the transport of spices through the Red Sea.",
+    "page": "p.88"
+   }
+  },
+  {
+   "key": "tor",
+   "name": "Tor (El-Tor)",
+   "historical_names": [
+    "Tor"
+   ],
+   "modern_location": "El-Tor, South Sinai, Egypt",
+   "type": "port",
+   "lat": 28.24,
+   "lon": 33.62,
+   "coord_confidence": "exact",
+   "role": "Port near the tip of the Sinai peninsula developed under Mamluk control as a place of reshipment that avoided the perilous navigation of the Gulf of Suez.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.88"
+   ],
+   "quote": {
+    "text": "The development of Tor, a port near the tip of the Sinai peninsula, as a place of reshipment which was safely under Mamluk control and which avoided perilous navigation in the Gulf of Suez",
+    "page": "p.88"
+   }
+  },
+  {
+   "key": "calicut",
+   "name": "Calicut",
+   "historical_names": [],
+   "modern_location": "Kozhikode, Kerala, India",
+   "type": "port",
+   "lat": 11.25,
+   "lon": 75.78,
+   "coord_confidence": "exact",
+   "role": "Indian origin of the pepper shipped to the Red Sea; the Portuguese appearance in the Arabian Sea interrupted the flow from Calicut to the Red Sea.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.88",
+    "p.91"
+   ],
+   "quote": {
+    "text": "The appearance of the Portuguese in the Arabian Sea, interrupting the flow from Calicut to the Red Sea, had the effect of a rise in protection costs in that part of the trade.",
+    "page": "p.91"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Port whose rulers taxed or pillaged the spice trade; bypassed from 1424 when ships sailed directly from Calicut to Jiddah.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.88"
+   ],
+   "quote": {
+    "text": "a sea captain from India named Ibrahim who, seeking a way to avoid being pillaged in Aden, is recorded as the first to bring his ship from Calicut directly into the port of Jiddah. That was in 1424.",
+    "page": "p.88"
+   }
+  },
+  {
+   "key": "damascus",
+   "name": "Damascus",
+   "historical_names": [],
+   "modern_location": "Syria",
+   "type": "inland_city",
+   "lat": 33.51,
+   "lon": 36.29,
+   "coord_confidence": "exact",
+   "role": "Second Levant market whose prices a 1464 Venetian forecast counted as a determining factor of pepper prices at Venice.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.86"
+   ],
+   "quote": {
+    "text": "A forecast for 1464 of pepper prices under various circumstances reckoned as determining factors not only the supply on hand in Venice and the cargoes and arrival dates of the galleys but also the prices in Damascus and Alexandria.",
+    "page": "p.86"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Portuguese pepper market after da Gama; in 1506 the Portuguese fixed their price at the equivalent of 52 ducats per cargo, and the Venetian price then followed the Lisbon price.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.91"
+   ],
+   "quote": {
+    "text": "but in 1506 they fixed their price at the equivalent of 52 ducats per cargo. The Venetian price of pepper then followed the movement of the Lisbon price; in 1509 it also was 52 ducats per cargo.",
+    "page": "p.91"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "port",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "Northern market whose price series (van der Wee) shows pepper falling about 50 percent between the 1420s and 1440s; later the outlet for Portuguese pepper, which fetched 66 percent more there in 1527 than in 1509.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.85",
+    "p.92"
+   ],
+   "quote": {
+    "text": "prices rose so that the Portuguese were getting in Antwerp 66 percent more for their pepper in 1527 than in 1509.",
+    "page": "p.92"
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "Implied pepper-producing hinterland of Calicut; the Portuguese king seized 'some sources of supply' in India.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.91"
+   ],
+   "quote": {
+    "text": "his seizure of some sources of supply and the destruction of Arab shipping were sufficient, for decades, to raise the protection costs of the Red Sea route.",
+    "page": "p.91"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "region",
+   "role": "Origin of the Chinese junks seen at Jiddah soon after 1424 (port of departure not named; point placed at Guangzhou).",
+   "spices": [],
+   "pages": [
+    "p.88"
+   ],
+   "quote": {
+    "text": "Soon Chinese junks also were seen in that harbor.",
+    "page": "p.88"
+   }
+  },
+  {
+   "key": "genoa",
+   "name": "Genoa",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 44.41,
+   "lon": 8.93,
+   "coord_confidence": "exact",
+   "role": "Home of Genoese merchants buying pepper in Cairo c. 1500-1501 while Venetian galleys were withheld for war.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.87"
+   ],
+   "quote": {
+    "text": "Genoese, Catalans, and Ragusans were buying.",
+    "page": "p.87"
+   }
+  },
+  {
+   "key": "barcelona",
+   "name": "Barcelona (Catalonia)",
+   "historical_names": [
+    "Catalans"
+   ],
+   "modern_location": "Catalonia, Spain",
+   "type": "port",
+   "lat": 41.38,
+   "lon": 2.18,
+   "coord_confidence": "approximate",
+   "role": "Representative port for the Catalan merchants buying pepper in Cairo c. 1500-1501.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.87"
+   ],
+   "quote": {
+    "text": "Genoese, Catalans, and Ragusans were buying.",
+    "page": "p.87"
+   }
+  },
+  {
+   "key": "ragusa",
+   "name": "Ragusa (Dubrovnik)",
+   "historical_names": [
+    "Ragusa"
+   ],
+   "modern_location": "Dubrovnik, Croatia",
+   "type": "port",
+   "lat": 42.65,
+   "lon": 18.09,
+   "coord_confidence": "exact",
+   "role": "Home of the Ragusan merchants buying pepper in Cairo c. 1500-1501.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.87"
+   ],
+   "quote": {
+    "text": "Genoese, Catalans, and Ragusans were buying.",
+    "page": "p.87"
+   }
+  },
+  {
+   "key": "vienna",
+   "name": "Klosterneuburg (Vienna)",
+   "historical_names": [
+    "Klosterneuburg"
+   ],
+   "modern_location": "Klosterneuburg near Vienna, Austria",
+   "type": "inland_city",
+   "lat": 48.31,
+   "lon": 16.33,
+   "coord_confidence": "exact",
+   "role": "One of the places (with Navarre and England) whose older scattered price figures show the 15th-century fall in pepper prices that Lane traces to Venice.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.85"
+   ],
+   "quote": {
+    "text": "reinforces the suggestion of older scattered figures from Navarre, England, and Klosterneuburg (Vienna).",
+    "page": "p.85"
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [],
+   "modern_location": "Between Malaysia and Sumatra",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Chokepoint added for the implied passage of Chinese junks to the Red Sea (not named in the text).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Entrance to the Red Sea, passed by ships from Calicut to Jiddah (geography requires it).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Rounded by Vasco da Gama; the Portuguese circumnavigation of Africa did not lower spice prices for Europeans.",
+   "spices": [],
+   "pages": [
+    "p.91-92"
+   ],
+   "quote": {
+    "text": "Portuguese circumnavigation of Africa did not lower the price of spices for Europeans; its immediate effect was rather to increase their cost.",
+    "page": "p.92"
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [],
+   "modern_location": "Between Spain and Morocco",
+   "type": "strait",
+   "lat": 35.97,
+   "lon": -5.6,
+   "coord_confidence": "exact",
+   "role": "Chokepoint for implied sea distribution from Venice to Antwerp (geography requires it).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch04_calicut_jiddah_tor_alexandria",
+   "name": "Barsbay's Red Sea route: Calicut-Jiddah-Tor-Cairo-Alexandria",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "bab_el_mandeb",
+    "jeddah",
+    "tor",
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "direct shipment from Calicut, bypassing Aden (from 1424)"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea to the port of Mecca"
+    },
+    {
+     "from": "jeddah",
+     "to": "tor",
+     "mode": "sea_coastal",
+     "note": "reshipment northward to Tor, under Mamluk control"
+    },
+    {
+     "from": "tor",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "Tor used to avoid perilous navigation in the Gulf of Suez; text says the route was 'largely by ship'"
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "timed to the high water of the Nile for the passage from Cairo to Alexandria"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Indian ship captains (e.g. Ibrahim)",
+    "Mamluk officials",
+    "Karimi merchants (squeezed out)"
+   ],
+   "vessels": [
+    "ship"
+   ],
+   "seasonality": "Shipments adjusted to the seasonal winds and to the high water of the Nile for the Cairo-Alexandria passage.",
+   "duration": "",
+   "method": "Direct shipment from Calicut to Jiddah bypassing Aden; reshipment at Tor; Nile transport; Mamluk garrisons at Jiddah and Tor lowered protection costs while the Soldan collected tribute and tried to monopolise sales to westerners.",
+   "period_label": "1424-1498",
+   "period_start": 1424,
+   "period_end": 1498,
+   "summary": "Under Soldan Barsbay (1422-1438) the eastern end of the Egyptian spice trade was reorganised: an Indian captain, Ibrahim, first sailed directly from Calicut to Jiddah in 1424 to avoid pillage at Aden, and Barsbay sent soldiers to Jiddah and Tor. Reshipment at Tor and Nile carriage timed to high water made transport efficient. Lane argues this cut protection costs and explains the fall of pepper prices at Venice in the second quarter of the 15th century.",
+   "evidence": "explicit",
+   "pages": [
+    "p.88",
+    "p.91"
+   ],
+   "quotes": [
+    {
+     "text": "combined with the low transport costs in relatively direct shipment, largely by ship, from Calicut to Jiddah to Tor to Cairo to Alexandria to Venice, made possible a reduction in",
+     "page": "p.88"
+    },
+    {
+     "text": "together with the adjustment of shipments to the seasonal winds and to the high water of the Nile for the passage from Cairo to Alexandria, enabled Egypt to make the most of its natural advantages.",
+     "page": "p.88"
+    }
+   ]
+  },
+  {
+   "key": "ch04_calicut_aden_bypassed",
+   "name": "Older Calicut-Aden Red Sea route (bypassed from 1424)",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "calicut",
+    "aden",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "earlier call at Aden, where ships risked being pillaged"
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Indian and Arab shippers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Before 1424 spices passing through the Red Sea were taxed or plundered by Arab chieftains at Aden and Jiddah; Barsbay encouraged bypassing Aden.",
+   "period_label": "before 1424",
+   "period_start": 1400,
+   "period_end": 1424,
+   "summary": "Lane implies that before Barsbay's reforms spices from India passed through Aden, whose rulers taxed, pillaged or disrupted the trade. The diversion of shipping directly to Jiddah from 1424 eliminated those exactions.",
+   "evidence": "implied",
+   "pages": [
+    "p.88"
+   ],
+   "quotes": [
+    {
+     "text": "But the elimination of the rulers who had previously been collecting tribute or just plain booty at Aden and Jiddah",
+     "page": "p.88"
+    }
+   ]
+  },
+  {
+   "key": "ch04_china_jiddah_junks",
+   "name": "Chinese junks to Jiddah",
+   "route_kind": "voyage",
+   "waypoints": [
+    "china",
+    "strait_of_malacca",
+    "calicut",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "strait_of_malacca",
+     "mode": "unknown",
+     "note": "route not described; waypoints are geographic inference"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "calicut",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "calicut",
+     "to": "bab_el_mandeb",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Chinese"
+   ],
+   "vessels": [
+    "junk"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "soon after 1424",
+   "period_start": 1424,
+   "period_end": 1440,
+   "summary": "Lane notes in passing that soon after Ibrahim's direct voyage of 1424, Chinese junks also appeared in Jiddah harbour. The text gives no route or cargo; the waypoints are only a geographic sketch.",
+   "evidence": "implied",
+   "pages": [
+    "p.88"
+   ],
+   "quotes": [
+    {
+     "text": "Soon Chinese junks also were seen in that harbor.",
+     "page": "p.88"
+    }
+   ]
+  },
+  {
+   "key": "ch04_alexandria_venice_galleys",
+   "name": "Venetian galleys: Alexandria to Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Venetian great galleys across the eastern Mediterranean and up the Adriatic"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [
+    "great galley"
+   ],
+   "seasonality": "Galley fleets with set arrival dates; e.g. a quick return from Alexandria in 1482.",
+   "duration": "",
+   "method": "Purchase in the Alexandrian market plus an obligatory annual purchase of about 210 sporta (c. 100,000 lb) from the Mamluk Soldan at 80-100 ducats per sporta; resale in Venice by the cargo (400 lire sottile; 1 sporta = c. 720 lire sottile). Pepper bought at 40 sold in Venice at 50 (1482).",
+   "period_label": "15th century to 1499 (galleys withdrawn for war 1499), resumed 1501",
+   "period_start": 1400,
+   "period_end": 1504,
+   "summary": "The Venetians shipped considerably more than 1,000,000 lb of pepper a year directly from Alexandria to Venice (exports over 3,000 cargi), of which only about a tenth was bought from the Soldan. The Soldan's surcharge added only some 2-5 ducats per cargo. In 1499 the great galleys were sent into the war fleet, interrupting the run; when galleys returned early in 1501 they paid 90-102 ducats per sporta, and in 1503 the Venetians agreed to pay the Soldan 105, in 1505 he asked 192.",
+   "evidence": "explicit",
+   "pages": [
+    "p.85-87",
+    "p.91"
+   ],
+   "quotes": [
+    {
+     "text": "The Venetians bought from the Soldan in the latter part of the fifteenth century only about one-tenth of the total pepper they shipped directly from Alexandria to Venice. They shipped considerably more than 1,000,000 pounds a year",
+     "page": "p.86"
+    },
+    {
+     "text": "the merchants were able to sell in Venice at 50 what they had bought in Alexandria at 40.",
+     "page": "p.85-86"
+    },
+    {
+     "text": "This pepper, bought at the equivalent of between 40 and 50 ducats per cargo was brought by the last fleet to arrive for some time because the great galleys were sent into the war fleet in 1499.",
+     "page": "p.87"
+    }
+   ]
+  },
+  {
+   "key": "ch04_damascus_venice",
+   "name": "Syrian market (Damascus) to Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "damascus",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "damascus",
+     "to": "venice",
+     "mode": "unknown",
+     "note": "via a Syrian port (not named in this article)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Venetians"
+   ],
+   "vessels": [
+    "galley"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Venetian purchases in the Syrian market; Damascus prices were a determinant of Venetian price forecasts.",
+   "period_label": "15th century (1464 forecast)",
+   "period_start": 1400,
+   "period_end": 1499,
+   "summary": "Lane mentions that a Venetian price forecast for 1464 counted Damascus prices, alongside those of Alexandria, as a determining factor of pepper prices in Venice, implying a second Levant supply route through Syria.",
+   "evidence": "implied",
+   "pages": [
+    "p.86"
+   ],
+   "quotes": [
+    {
+     "text": "but also the prices in Damascus and Alexandria.",
+     "page": "p.86"
+    }
+   ]
+  },
+  {
+   "key": "ch04_venice_northern_europe",
+   "name": "Venice to northern and western European markets",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "strait_of_gibraltar",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "strait_of_gibraltar",
+     "mode": "unknown",
+     "note": "means of distribution not described"
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "antwerp",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Redistribution from Venice; Venetian prices set the level for Antwerp, Navarre, England and Klosterneuburg (Vienna).",
+   "period_label": "15th century",
+   "period_start": 1420,
+   "period_end": 1498,
+   "summary": "Lane argues that because of Venice's preeminent position in the trade, the fall of pepper prices at Venice explains the roughly 50 percent fall in Antwerp, Navarre, England and Klosterneuburg between the 1420s and 1440s. The text implies Venice supplied these markets but does not describe how pepper travelled to them.",
+   "evidence": "implied",
+   "pages": [
+    "p.85"
+   ],
+   "quotes": [
+    {
+     "text": "In view of Venice's preeminent position in the trade in those decades, Venice is the obvious place to look for the source of a decline of prices generally in the West.",
+     "page": "p.85"
+    }
+   ]
+  },
+  {
+   "key": "ch04_western_buyers_cairo",
+   "name": "Genoese, Catalan and Ragusan buying in Egypt during the Venetian absence",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "alexandria",
+    "genoa"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": "Nile"
+    },
+    {
+     "from": "alexandria",
+     "to": "genoa",
+     "mode": "sea_open",
+     "note": "Catalans (Barcelona) and Ragusans (Ragusa) also bought; destinations implied"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Genoese",
+    "Catalans",
+    "Ragusans"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase in Cairo at falling prices while Venetian galleys were withheld for war.",
+   "period_label": "1500-1501",
+   "period_start": 1500,
+   "period_end": 1501,
+   "summary": "In a note Lane records that while the Venetian galleys were in the war fleet, pepper fell in Cairo from 75 to 60 ducats per sporta and Genoese, Catalans and Ragusans were buying. Mamluk succession fighting then raised Egyptian prices so the Venetian galleys of early 1501 paid 90-102 ducats per sporta.",
+   "evidence": "implied",
+   "pages": [
+    "p.87"
+   ],
+   "quotes": [
+    {
+     "text": "Meanwhile the price of pepper fell in Cairo from 75 to 60, equivalent of 42 to 35 ducats per cargo and Genoese, Catalans, and Ragusans were buying.",
+     "page": "p.87"
+    }
+   ]
+  },
+  {
+   "key": "ch04_portuguese_blockade_red_sea",
+   "name": "Portuguese disruption of the India-Red Sea trade",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "calicut",
+    "bab_el_mandeb",
+    "jeddah"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "flow interrupted by the Portuguese in the Arabian Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "jeddah",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Arab shipping (destroyed)",
+    "Portuguese (blockaders)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seizure of sources of supply and destruction of Arab shipping, raising protection costs of the Red Sea route without stopping it altogether.",
+   "period_label": "c. 1500-1530",
+   "period_start": 1500,
+   "period_end": 1530,
+   "summary": "The Portuguese king relied on disrupting trade between India and the Red Sea. Although he failed to stop it, the raised protection costs pushed Egyptian prices up: the Soldan asked 105 ducats per sporta in 1503 and 192 in 1505, and Venetian prices reached 80-100 ducats per cargo in 1502-1504.",
+   "evidence": "explicit",
+   "pages": [
+    "p.91"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese king relied on disrupting the trade between India and the Red Sea. Although he failed to stop that commerce altogether, his seizure of some sources of supply and the destruction of Arab shipping were sufficient, for decades, to raise the protection costs",
+     "page": "p.91"
+    }
+   ]
+  },
+  {
+   "key": "ch04_cape_route_lisbon_antwerp",
+   "name": "Portuguese Cape route: India to Lisbon and Antwerp",
+   "route_kind": "trade",
+   "waypoints": [
+    "calicut",
+    "cape_of_good_hope",
+    "lisbon",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "calicut",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "lisbon",
+     "to": "antwerp",
+     "mode": "sea_coastal",
+     "note": "Portuguese sales of pepper in Antwerp"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese crown"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal pepper sold at first at high prices, then fixed in 1506 at the equivalent of 52 ducats per cargo; later raised (66 percent more in Antwerp in 1527 than in 1509).",
+   "period_label": "1498-1527",
+   "period_start": 1498,
+   "period_end": 1527,
+   "summary": "After da Gama, the Portuguese captured most of the spice trade by methods that raised rather than lowered prices. They fixed their price at 52 ducats per cargo in 1506, with Venice following the Lisbon price, but by 1527 got 66 percent more in Antwerp than in 1509. Lane concludes the Cape route did not lower spice prices in Europe.",
+   "evidence": "explicit",
+   "pages": [
+    "p.91-92"
+   ],
+   "quotes": [
+    {
+     "text": "Consequently the Portuguese were able to sell for prices higher than those the Venetians had received in the fifteenth century before Vasco da Gama rounded the Cape.",
+     "page": "p.91"
+    },
+    {
+     "text": "Portuguese circumnavigation of Africa did not lower the price of spices for Europeans; its immediate effect was rather to increase their cost.",
+     "page": "p.92"
+    }
+   ]
+  }
+ ]
+}

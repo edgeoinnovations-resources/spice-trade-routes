@@ -1,0 +1,1490 @@
+{
+ "book_id": "tibbetts_arab_navigation",
+ "chapter": {
+  "number": 6,
+  "label": "Sixth Fā'ida",
+  "title": "The three sorts of routes: coastal (Dirat al-Mul), direct cross-sea (Dirat al-Matlaq) and indirect latitude-sailing (Dirat al-Iqtida')",
+  "pdf_pages": [
+   195,
+   200
+  ],
+  "printed_pages": "165-170",
+  "summary": "Ibn Majid sorts sailing routes into three kinds and gives a worked example of each. The Dirat al-Mul follows the mainland coast and is the original kind (Aden to Darzina, al-Khulab to Ra's al-Thaur on the Red Sea coast of Yemen). The Dirat al-Matlaq is a straight course on a fixed bearing across open water. Its accuracy depends on good Pole Star altitudes at both ends, and almost all his examples cross the Gulf of Aden between South Arabia and the Somali coast; the others are Khuriya Muriya to Soqotra, Comorin to Ceylon and Jask to Muscat. The Dirat al-Iqtida' takes a general bearing to a known latitude and then follows that latitude to the destination, as from Muscat or Ra's al-Hadd SE to Ra's al-Fal in the Laccadives. Ibn Majid ends with a debate between 'route' and 'latitude measurement', concluding that the course is their child. Every cape (Muscat, Fartak, Ra's al-Hadd, Masira) is a turning point between routes. No seasonal dates are given, apart from warnings about the Damani wind and bad visibility.",
+  "period_label": "Late 15th century (Fawa'id completed A.H. 895 / 1490 CE)",
+  "period_start": 1460,
+  "period_end": 1490
+ },
+ "places": [
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Aden"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Start of the coastal (Mul) example route to Darzina across the bay; Tibbetts calls it the most important place on the South Arabian coast (p.440).",
+   "spices": [],
+   "pages": [
+    "p.165"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "darzina",
+   "name": "Darzina",
+   "historical_names": [
+    "Darzina",
+    "Dārzīna"
+   ],
+   "modern_location": "Ras Kaan or Ras 'Imran, across the bay west of Aden (Little Aden), Yemen",
+   "type": "cape",
+   "lat": 12.76,
+   "lon": 44.74,
+   "coord_confidence": "approximate",
+   "role": "Cape across the bay from Aden. It is the end of the coastal run from Aden and the start of a Matlaq crossing to Quriat al-Shaikh on the Somali coast. Tibbetts (p.440) suggests Ras Kaan or Ras 'Imran.",
+   "spices": [],
+   "pages": [
+    "p.165",
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_khulab",
+   "name": "Ra's al-Khulab",
+   "historical_names": [
+    "Ra's al-Khulab",
+    "Ra's al-Khalb"
+   ],
+   "modern_location": "Ras Mutaina, Yemeni Red Sea coast opposite Zuqar island",
+   "type": "cape",
+   "lat": 14.0,
+   "lon": 43.08,
+   "coord_confidence": "approximate",
+   "role": "Start of the difficult coastal run to Ra's al-Thaur, and the landfall reached if a ship from the Zubair islands steers SE instead of for al-Zuqar. Tibbetts (p.420) identifies it as Ras Mutaina opposite al-Zuqar.",
+   "spices": [],
+   "pages": [
+    "p.165",
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_thaur",
+   "name": "Ra's al-Thaur",
+   "historical_names": [
+    "Ra's al-Thaur"
+   ],
+   "modern_location": "Headland just south of Mocha (al-Mukha), Yemen (tentative)",
+   "type": "cape",
+   "lat": 13.22,
+   "lon": 43.26,
+   "coord_confidence": "approximate",
+   "role": "A dangerous cape on which ships are wrecked if the bearing is wrong. Tibbetts (p.421) finds no prominent cape there and suggests the land jutting out south of Mukha.",
+   "spices": [],
+   "pages": [
+    "p.165",
+    "p.166"
+   ],
+   "quote": {
+    "text": "you will be on the wrong road from the beginning and you will destroy your ship on Ra’s al-Thaur.",
+    "page": "p.166"
+   }
+  },
+  {
+   "key": "zafar",
+   "name": "Zafar (Dhofar)",
+   "historical_names": [
+    "Zafar",
+    "Ẓafār"
+   ],
+   "modern_location": "Dhofar coast around Salalah, Oman",
+   "type": "port",
+   "lat": 17.01,
+   "lon": 54.1,
+   "coord_confidence": "approximate",
+   "role": "Departure point of a Matlaq route S by W to Bandar Musa on the Somali coast. Tibbetts (p.442) calls it an important place for setting out on Indian Ocean voyages.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bandar_musa",
+   "name": "Bandar Musa",
+   "historical_names": [
+    "Bandar Mūsā"
+   ],
+   "modern_location": "Bandar Alula or Bereda, north-east Somalia",
+   "type": "port",
+   "lat": 11.9,
+   "lon": 50.9,
+   "coord_confidence": "approximate",
+   "role": "Somali-coast landfall of the S by W crossing from Zafar. Tibbetts (p.424) equates it with Bandar Alula or perhaps Bereda.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "fartak",
+   "name": "Ra's Fartak",
+   "historical_names": [
+    "Fartak",
+    "Ra's Fartak",
+    "Syagros (Periplus)",
+    "C. de fartaque (Portuguese)"
+   ],
+   "modern_location": "Ras Fartak, al-Mahra, Yemen",
+   "type": "cape",
+   "lat": 15.62,
+   "lon": 52.24,
+   "coord_confidence": "exact",
+   "role": "A great cape where routes change; landfall of the crossing from Guardafui and departure of the S by W crossing to Failak. Tibbetts (p.441-2) says ships left the coast here to sail direct to north India.",
+   "spices": [],
+   "pages": [
+    "p.166",
+    "p.168"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_failak",
+   "name": "Ra's Failak",
+   "historical_names": [
+    "Failak",
+    "Ra's Failak",
+    "Cabo de Feliz (Portuguese)"
+   ],
+   "modern_location": "Ras Alula (Ras Filuk), northern Somalia",
+   "type": "cape",
+   "lat": 11.97,
+   "lon": 50.7,
+   "coord_confidence": "approximate",
+   "role": "Somali landfall of the S by W crossing from Fartak. Tibbetts (p.422-3) makes it Ras Alula, the boundary between Berbera and Somaliland.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zubair_islands",
+   "name": "al-Aba'il (Zubair islands)",
+   "historical_names": [
+    "al-Ab'ala",
+    "al-Aba'il",
+    "al-Aba'il (Zubair islands)"
+   ],
+   "modern_location": "Zubair Islands, southern Red Sea, Yemen",
+   "type": "island",
+   "lat": 15.05,
+   "lon": 42.17,
+   "coord_confidence": "approximate",
+   "role": "Landmark islands in the southern Red Sea and the start of the run to al-Zuqar (Tibbetts p.419).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zuqar",
+   "name": "al-Zuqar",
+   "historical_names": [
+    "al-Zuqar"
+   ],
+   "modern_location": "Zuqar Island (Hanish group), southern Red Sea, Yemen",
+   "type": "island",
+   "lat": 14.0,
+   "lon": 42.75,
+   "coord_confidence": "approximate",
+   "role": "The last important mid-sea landmark before the Straits, where ships checked their bearings (Tibbetts p.419-20).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "khuriya_muriya",
+   "name": "Khuriya Muriya",
+   "historical_names": [
+    "Khūriyā Mūriyā",
+    "Hairawan"
+   ],
+   "modern_location": "Hallaniyat (Kuria Muria) Islands, Oman",
+   "type": "island",
+   "lat": 17.5,
+   "lon": 56.0,
+   "coord_confidence": "approximate",
+   "role": "Departure point of the Matlaq crossing to Soqotra (Tibbetts p.442).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Soqotra",
+   "historical_names": [
+    "Soqotra"
+   ],
+   "modern_location": "Socotra, Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "region",
+   "role": "Landfall of the crossing from Khuriya Muriya.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [
+    "Ra's Jardafun",
+    "Guardafui"
+   ],
+   "modern_location": "Ras Asir, Somalia",
+   "type": "cape",
+   "lat": 11.82,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Start of the Matlaq crossing to Fartak.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin (Kumhara)",
+   "historical_names": [
+    "Kumhara"
+   ],
+   "modern_location": "Kanyakumari, Tamil Nadu, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Start of the Matlaq crossing to Tutajam in Ceylon; Tibbetts (p.458) identifies Kumhara as Cape Comorin.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bentota",
+   "name": "Tutajam",
+   "historical_names": [
+    "Tūtajam",
+    "Tutajam"
+   ],
+   "modern_location": "Bentota, south-west Sri Lanka",
+   "type": "port",
+   "lat": 6.42,
+   "lon": 79.99,
+   "coord_confidence": "approximate",
+   "role": "Landfall in Ceylon of the crossing from Comorin. Tibbetts (p.464) calls it 'the place where ships from Malabar to the Far East first reach Ceylon' and identifies it with Bentota.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jask",
+   "name": "Jash (Jask)",
+   "historical_names": [
+    "Jash",
+    "Jash (Jask)"
+   ],
+   "modern_location": "Jask, Hormozgan, Iran",
+   "type": "port",
+   "lat": 25.64,
+   "lon": 57.77,
+   "coord_confidence": "exact",
+   "role": "Persian-coast departure point of the Matlaq crossing to Muscat (Tibbetts p.448).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Muscat (Maskat)",
+   "historical_names": [
+    "Maskat",
+    "Masqat"
+   ],
+   "modern_location": "Muscat, Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "Landfall of the crossing from Jask and a departure point for the Iqtida' route to Ra's al-Fal. Ibn Majid counts it among the capes that are changing points between routes.",
+   "spices": [],
+   "pages": [
+    "p.166",
+    "p.167",
+    "p.168"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "shihr",
+   "name": "al-Shihr",
+   "historical_names": [
+    "Shihr",
+    "Xaher (Portuguese)"
+   ],
+   "modern_location": "Ash Shihr, Hadramawt, Yemen",
+   "type": "port",
+   "lat": 14.76,
+   "lon": 49.6,
+   "coord_confidence": "exact",
+   "role": "Start of the due-south crossing to Ba'ad on the Somali coast. Tibbetts (p.441) calls it the most important port on the coast after Aden.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "baad",
+   "name": "Ba'ad",
+   "historical_names": [
+    "Ba'ad"
+   ],
+   "modern_location": "Village west of Ras Coraghe, c.16 miles east of Bandar Kasim (Bosaso), Somalia",
+   "type": "port",
+   "lat": 11.3,
+   "lon": 49.45,
+   "coord_confidence": "approximate",
+   "role": "Somali landfall of the due-south crossing from Shihr (Tibbetts p.423).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jebel_al_miss",
+   "name": "Quriat al-Shaikh",
+   "historical_names": [
+    "Quriat al-Shaikh"
+   ],
+   "modern_location": "El-Sheikh, coast north-west of Bulhar, Somaliland",
+   "type": "port",
+   "lat": 10.42,
+   "lon": 44.33,
+   "coord_confidence": "approximate",
+   "role": "Somali landfall of the crossing from Darzina. Tibbetts (p.422-3) calls it a fairly important port in the navigators' time, now vanished.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "al_umaira",
+   "name": "al-'Umaira",
+   "historical_names": [
+    "al-'Umaira"
+   ],
+   "modern_location": "Khor Umeira lagoon, west of Aden, Yemen",
+   "type": "port",
+   "lat": 12.67,
+   "lon": 44.17,
+   "coord_confidence": "approximate",
+   "role": "Lagoon harbour and the start of the crossing to Ra's Birr (Tibbetts p.440).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_birr",
+   "name": "Ra's Birr",
+   "historical_names": [
+    "Ra's Birr"
+   ],
+   "modern_location": "Ras Bir, northern end of the Gulf of Tadjoura, Djibouti",
+   "type": "cape",
+   "lat": 11.98,
+   "lon": 43.4,
+   "coord_confidence": "approximate",
+   "role": "African landfall of the crossing from al-'Umaira (Tibbetts p.422).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jazair_al_qana",
+   "name": "Islands of al-Qana",
+   "historical_names": [
+    "Jaza'ir al-Qana"
+   ],
+   "modern_location": "Islands off Husn al-Ghurab (ancient Qana), Bir 'Ali, Yemen",
+   "type": "island",
+   "lat": 13.95,
+   "lon": 48.38,
+   "coord_confidence": "approximate",
+   "role": "Start of the crossing to Mait. Tibbetts (p.441) notes this single reference is the navigators' only mention of the ancient Periplus port of Qana.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mait",
+   "name": "Mait",
+   "historical_names": [
+    "Mait"
+   ],
+   "modern_location": "Maydh, Sanaag coast, Somaliland",
+   "type": "port",
+   "lat": 10.99,
+   "lon": 47.1,
+   "coord_confidence": "approximate",
+   "role": "Somali landfall of the crossing from the islands of al-Qana (Tibbetts p.423).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ahwar",
+   "name": "Ahwar (Haura)",
+   "historical_names": [
+    "Haura",
+    "Ahwar"
+   ],
+   "modern_location": "Ahwar, Abyan governorate, Yemen",
+   "type": "port",
+   "lat": 13.52,
+   "lon": 46.72,
+   "coord_confidence": "approximate",
+   "role": "Start of the crossing to Siyara (Tibbetts p.440).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "siyara",
+   "name": "Siyara",
+   "historical_names": [
+    "Siyāra"
+   ],
+   "modern_location": "Ruined town c.18 miles east of Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.5,
+   "lon": 45.28,
+   "coord_confidence": "approximate",
+   "role": "Somali landfall of the crossing from Ahwar. Tibbetts (p.423) notes that Ibn Majid says its season differs from Zaila's.",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "maqatin",
+   "name": "Maqatin",
+   "historical_names": [
+    "Maqatin"
+   ],
+   "modern_location": "Deserted village between Ahwar and Abyan, Yemen",
+   "type": "port",
+   "lat": 13.35,
+   "lon": 46.2,
+   "coord_confidence": "approximate",
+   "role": "Start of the crossing to Berbera (Tibbetts p.440).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "berbera",
+   "name": "Berbera",
+   "historical_names": [
+    "Barbara",
+    "al-Khor al-Sa'id"
+   ],
+   "modern_location": "Berbera, Somaliland",
+   "type": "port",
+   "lat": 10.44,
+   "lon": 45.01,
+   "coord_confidence": "exact",
+   "role": "Landfall of the crossing from Maqatin. Tibbetts (p.423) notes the harbour gave its name to the region and to the whole Gulf of Aden (Berbera Gulf).",
+   "spices": [],
+   "pages": [
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_hadd",
+   "name": "Ra's al-Hadd",
+   "historical_names": [
+    "Ra's al-Hadd",
+    "Ra's al-Jumjuma",
+    "Cabo de Rosalgate (Portuguese)"
+   ],
+   "modern_location": "Ras al-Hadd, Oman",
+   "type": "cape",
+   "lat": 22.53,
+   "lon": 59.8,
+   "coord_confidence": "exact",
+   "role": "Departure point of both Iqtida' examples; for Ibn Majid a key cape and changing point between routes.",
+   "spices": [],
+   "pages": [
+    "p.167",
+    "p.168"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_al_fal",
+   "name": "Ra's al-Fal",
+   "historical_names": [
+    "Ra's al-Fal"
+   ],
+   "modern_location": "Northern extremity of the Laccadives (Cherbaniani/Baleapani reef), India",
+   "type": "cape",
+   "lat": 12.3,
+   "lon": 71.87,
+   "coord_confidence": "approximate",
+   "role": "Destination of the Iqtida' example from Muscat/Ra's al-Hadd. Tibbetts (p.459) places it on the latitude of Mangalore and calls it a fairly important point in Arab navigation.",
+   "spices": [],
+   "pages": [
+    "p.167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ras_zajd",
+   "name": "Zajd",
+   "historical_names": [
+    "Zajd",
+    "Punto de jaquete (Portuguese)"
+   ],
+   "modern_location": "Cape Dwarka (Jagat Point), Gujarat, India",
+   "type": "cape",
+   "lat": 22.24,
+   "lon": 68.97,
+   "coord_confidence": "approximate",
+   "role": "Start of the second Iqtida' example. Tibbetts (p.448) says India proper begins here and it lies on the latitude of Ra's al-Hadd.",
+   "spices": [],
+   "pages": [
+    "p.168"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "masira",
+   "name": "Masira",
+   "historical_names": [
+    "Masira"
+   ],
+   "modern_location": "Masirah Island, Oman",
+   "type": "island",
+   "lat": 20.45,
+   "lon": 58.8,
+   "coord_confidence": "region",
+   "role": "Named with Muscat, Fartak and Ra's al-Hadd as capes that are 'a changing point between two different routes'.",
+   "spices": [],
+   "pages": [
+    "p.168"
+   ],
+   "quote": {
+    "text": "for every cape is a changing point between two different routes, e.g. Masqat, Fartak, Ra’s al-Hadd or Masira",
+    "page": "p.168"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch07_aden_darzina",
+   "name": "Aden to Darzina coastal run (Dirat al-Mul)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "aden",
+    "darzina"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "darzina",
+     "mode": "sea_coastal",
+     "note": "across the bay west of Aden; steer in toward land in bad visibility"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Dangerous in bad visibility or in the Damani wind. Tibbetts gives the Damani as mid-August to the end of September (p.133 n.41), the steadier second part of the SW monsoon (p.365), and says ships based on Aden preferred to leave for India in the Damani season, in August (p.368).",
+   "duration": "",
+   "method": "Dirat al-Mul (coastal route): keep the land in sight without running onto it; risks are tides, wind, compass defect (samka), a dozing helmsman, ignorance of Pole Star altitudes. Example of a bay between capes where the pilot must turn in toward the land when visibility is low.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid's first example of the coastal route. When crossing the bay from Aden to Darzina in dust or haze, or with the Damani wind blowing, the pilot should turn in toward the land.",
+   "evidence": "explicit",
+   "pages": [
+    "p.165"
+   ],
+   "quotes": [
+    {
+     "text": "He should turn into land whenever he is in a bay or between two capes, for example the two horns of Ra’s al-Asad, when visibility is low or [when sailing] from Aden to Darzina in bad visibility or in the Damani wind",
+     "page": "p.165"
+    }
+   ]
+  },
+  {
+   "key": "ch07_khulab_thaur",
+   "name": "Ra's al-Khulab to Ra's al-Thaur, Yemeni Red Sea coast (Dirat al-Mul)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_al_khulab",
+    "ras_al_thaur"
+   ],
+   "legs": [
+    {
+     "from": "ras_al_khulab",
+     "to": "ras_al_thaur",
+     "mode": "sea_coastal",
+     "note": "southward along the Yemeni Red Sea coast toward Mocha and the Straits"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Hazardous when the north wind is light; Ibn Majid advises not sailing it at night.",
+   "duration": "",
+   "method": "Dirat al-Mul (coastal route): keep the land in sight without running onto it; risks are tides, wind, compass defect (samka), a dozing helmsman, ignorance of Pole Star altitudes. Hold the correct bearing when tacking or inclining toward land; do not sail it at night.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A coastal run down the Red Sea coast of Yemen that Ibn Majid calls 'a most difficult place'. With a light north wind any error in bearing leads to shipwreck on Ra's al-Thaur, so it should not be sailed at night.",
+   "evidence": "explicit",
+   "pages": [
+    "p.165-166"
+   ],
+   "quotes": [
+    {
+     "text": "or from al-Khulab to Ra’s al-Thaur. This latter is a most difficult place and whenever you tack or incline to land, and the north wind is light, then the correct bearing is necessary",
+     "page": "p.165"
+    },
+    {
+     "text": "There is no need to refuse to sail this route except during the night",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_zafar_bandar_musa",
+   "name": "Zafar to Bandar Musa, Somali coast (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zafar",
+    "bandar_musa"
+   ],
+   "legs": [
+    {
+     "from": "zafar",
+     "to": "bandar_musa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing: S by W.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid's first example of the direct route out of a port on a fixed bearing: from Zafar in Dhofar S by W across the open sea to Bandar Musa on the Somali coast. Tibbetts finds Ibn Majid's left/right remark obscure for this crossing.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "Such an example is the route from Zafar to Bandar Mūsā, S by W where you leave it (?) to the right",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_fartak_failak",
+   "name": "Ra's Fartak to Ra's Failak (Ras Alula), across the Gulf of Aden (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "fartak",
+    "ras_failak"
+   ],
+   "legs": [
+    {
+     "from": "fartak",
+     "to": "ras_failak",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing: S by W.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Second Matlaq example: from Ras Fartak S by W to Failak (Ras Alula) at the northern tip of Somalia, keeping the coast on the left.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "and from Fartak [f. 47v] to Failak also S by W where you make it left",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_abail_zuqar",
+   "name": "Zubair islands (al-Aba'il) to al-Zuqar, southern Red Sea (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "zubair_islands",
+    "zuqar"
+   ],
+   "legs": [
+    {
+     "from": "zubair_islands",
+     "to": "zuqar",
+     "mode": "sea_open",
+     "note": "leave the Zubair islands well to starboard; a SE bearing instead brings you to Ra's al-Khulab on the Yemeni coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "Difficult in bad visibility, at night and especially in a Damani wind.",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Unstated bearing to al-Zuqar; SE leads instead to Ra's al-Khulab.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A Matlaq crossing in the southern Red Sea from the Zubair islands to Zuqar island, the last mid-sea landmark before the Straits. If al-Zuqar cannot be seen and the ship steers SE, it fetches Ra's al-Khulab on the Yemeni shore.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "from al-Aba‘il to al-Zuqar, if you leave al-Aba‘la to the right some distance and you cannot see al-Zuqar in bad visibility or at night especially in a Damani wind and if you take a bearing SE then you will reach Ra’s al-Khulab.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_khuriya_muriya_soqotra",
+   "name": "Khuriya Muriya to Soqotra (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "khuriya_muriya",
+    "socotra"
+   ],
+   "legs": [
+    {
+     "from": "khuriya_muriya",
+     "to": "socotra",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct open-sea crossing from the Kuria Muria islands off Oman to Soqotra, given as a typical Matlaq route.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "This is the sort of route one takes from Khūriya Mūriya to Soqotra, from Guardafui to Fartak, from Kumhara to Tūtajam and from Jash to Maskat; also from Shihr to Ba’ad due south",
+     "page": "p.166"
+    },
+    {
+     "text": "every Matlaq route is accurate: but its accuracy depends on the accuracy of the altitude readings of the Pole Star at both ends.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_guardafui_fartak",
+   "name": "Cape Guardafui to Ra's Fartak (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_guardafui",
+    "fartak"
+   ],
+   "legs": [
+    {
+     "from": "cape_guardafui",
+     "to": "fartak",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing from the Horn of Africa at Guardafui north to Ras Fartak in South Arabia.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "This is the sort of route one takes from Khūriya Mūriya to Soqotra, from Guardafui to Fartak, from Kumhara to Tūtajam and from Jash to Maskat; also from Shihr to Ba’ad due south",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_comorin_tutajam",
+   "name": "Cape Comorin (Kumhara) to Tutajam (Bentota), Ceylon (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "cape_comorin",
+    "bentota"
+   ],
+   "legs": [
+    {
+     "from": "cape_comorin",
+     "to": "bentota",
+     "mode": "sea_open",
+     "note": "Gulf of Mannar crossing"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing from Cape Comorin to Tutajam (Bentota) on the south-west coast of Ceylon, where, Tibbetts notes, ships from Malabar bound for the Far East first reached Ceylon (p.464).",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "This is the sort of route one takes from Khūriya Mūriya to Soqotra, from Guardafui to Fartak, from Kumhara to Tūtajam and from Jash to Maskat; also from Shihr to Ba’ad due south",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_jash_muscat",
+   "name": "Jask to Muscat across the Gulf of Oman (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jask",
+    "muscat"
+   ],
+   "legs": [
+    {
+     "from": "jask",
+     "to": "muscat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing of the Gulf of Oman from Jask on the Persian coast to Muscat.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "This is the sort of route one takes from Khūriya Mūriya to Soqotra, from Guardafui to Fartak, from Kumhara to Tūtajam and from Jash to Maskat; also from Shihr to Ba’ad due south",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_shihr_baad",
+   "name": "al-Shihr to Ba'ad, Somali coast (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "shihr",
+    "baad"
+   ],
+   "legs": [
+    {
+     "from": "shihr",
+     "to": "baad",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing: due south.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing of the Gulf of Aden due south from al-Shihr in Hadramawt to Ba'ad near Bosaso on the Somali coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "This is the sort of route one takes from Khūriya Mūriya to Soqotra, from Guardafui to Fartak, from Kumhara to Tūtajam and from Jash to Maskat; also from Shihr to Ba’ad due south",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_darzina_quriat_al_shaikh",
+   "name": "Darzina to Quriat al-Shaikh, across the Gulf of Aden (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "darzina",
+    "jebel_al_miss"
+   ],
+   "legs": [
+    {
+     "from": "darzina",
+     "to": "jebel_al_miss",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing of the Gulf of Aden from Darzina near Aden to Quriat al-Shaikh west of Berbera.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "from Darzina to Quriat al-Shaikh, from Hajara to Barim, from al-‘Umaira to Ra’s Birr, from the islands of al-Qana to Mait, and from Haura or Ahwar to Siyāra, or from Maqatin to Berbera.",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_umaira_ras_birr",
+   "name": "al-'Umaira to Ra's Birr, across the Gulf of Aden (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "al_umaira",
+    "ras_birr"
+   ],
+   "legs": [
+    {
+     "from": "al_umaira",
+     "to": "ras_birr",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing from Khor Umeira west of Aden to Ras Bir at the entrance of the Gulf of Tadjoura.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "from Darzina to Quriat al-Shaikh, from Hajara to Barim, from al-‘Umaira to Ra’s Birr, from the islands of al-Qana to Mait, and from Haura or Ahwar to Siyāra, or from Maqatin to Berbera.",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_qana_mait",
+   "name": "Islands of al-Qana to Mait, across the Gulf of Aden (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "jazair_al_qana",
+    "mait"
+   ],
+   "legs": [
+    {
+     "from": "jazair_al_qana",
+     "to": "mait",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing from the islands off Husn al-Ghurab, the ancient port of Qana, to Mait (Maydh) on the Somali coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "from Darzina to Quriat al-Shaikh, from Hajara to Barim, from al-‘Umaira to Ra’s Birr, from the islands of al-Qana to Mait, and from Haura or Ahwar to Siyāra, or from Maqatin to Berbera.",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_ahwar_siyara",
+   "name": "Ahwar (Haura) to Siyara, across the Gulf of Aden (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ahwar",
+    "siyara"
+   ],
+   "legs": [
+    {
+     "from": "ahwar",
+     "to": "siyara",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing from Ahwar on the South Arabian coast to Siyara east of Berbera.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "from Darzina to Quriat al-Shaikh, from Hajara to Barim, from al-‘Umaira to Ra’s Birr, from the islands of al-Qana to Mait, and from Haura or Ahwar to Siyāra, or from Maqatin to Berbera.",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_maqatin_berbera",
+   "name": "Maqatin to Berbera, across the Gulf of Aden (Dirat al-Matlaq)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "maqatin",
+    "berbera"
+   ],
+   "legs": [
+    {
+     "from": "maqatin",
+     "to": "berbera",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Matlaq (direct route on a fixed bearing out of a port across open water); accuracy depends on Pole Star altitude readings at both ends. Bearing not given.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A direct crossing from Maqatin, between Ahwar and Abyan, to the harbour of Berbera.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "from Darzina to Quriat al-Shaikh, from Hajara to Barim, from al-‘Umaira to Ra’s Birr, from the islands of al-Qana to Mait, and from Haura or Ahwar to Siyāra, or from Maqatin to Berbera.",
+     "page": "p.166"
+    },
+    {
+     "text": "With the exception of the Kumhara-Tūtajam and the Jash-Maskat routes, all these examples are taken across the Gulf of Aden.",
+     "page": "p.166"
+    }
+   ]
+  },
+  {
+   "key": "ch07_muscat_ras_al_fal",
+   "name": "Muscat / Ra's al-Hadd to Ra's al-Fal, Laccadives (Dirat al-Iqtida')",
+   "route_kind": "navigation",
+   "waypoints": [
+    "muscat",
+    "ras_al_hadd",
+    "ras_al_fal"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "ras_al_hadd",
+     "mode": "sea_coastal",
+     "note": "alternative departure points (Maskat or Ra's al-Hadd)"
+    },
+    {
+     "from": "ras_al_hadd",
+     "to": "ras_al_fal",
+     "mode": "sea_open",
+     "note": "Arabian Sea crossing; SE to the latitude of Ra's al-Fal, then turn"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Iqtida' (indirect route): ship 1 steers SE until 4 zam from Ra's al-Fal, then turns. Ship 2 steers a fraction of a rhumb between SE and SE by E straight to Ra's al-Fal, 7 tirfa direct. Ibn Majid gives 117 zam sailed on the two bearings (Tibbetts calculates 116). Proves 'the corruption of tirfa values of rhumbs close to the east point'.",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "Ibn Majid's example of the indirect route: a ship leaves Muscat or Ra's al-Hadd steering SE across the Arabian Sea and, near Ra's al-Fal (the northern Laccadives off Malabar), turns onto a new course. A second ship sails direct. Both cover about the same distance. Tibbetts calls the figures corrupt but the method clear: take a general bearing to the right latitude, then follow it.",
+   "evidence": "explicit",
+   "pages": [
+    "p.167"
+   ],
+   "quotes": [
+    {
+     "text": "For instance a ship sets out SE from Maskat or Ra’s al-Hadd and then reaches a spot 4 zām from Ra’s al-Fal and then turns [on a new course].",
+     "page": "p.167"
+    },
+    {
+     "text": "The whole amount which has been sailed is 117 zām on two bearings and the other ship sails the same distance.",
+     "page": "p.167"
+    }
+   ]
+  },
+  {
+   "key": "ch07_zajd_ras_al_hadd",
+   "name": "Zajd (Cape Dwarka) and Ra's al-Hadd: converging courses across the Arabian Sea (Dirat al-Iqtida')",
+   "route_kind": "navigation",
+   "waypoints": [
+    "ras_zajd",
+    "ras_al_hadd"
+   ],
+   "legs": [
+    {
+     "from": "ras_zajd",
+     "to": "ras_al_hadd",
+     "mode": "sea_open",
+     "note": "two ships: one from Zajd steering SW, one from Ra's al-Hadd steering SE; they meet in mid-ocean at a Pole Star altitude of 8 and a fraction isba'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arab navigators (mu'allims)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dirat al-Iqtida': from Zajd bearing SW and from Ra's al-Hadd bearing SE, meeting at Pole Star altitude 8 and a fraction isba' (the OCR prints '84°'; the fraction is illegible).",
+   "period_label": "Late 15th century (Ibn Majid's practice, Fawa'id completed 1490)",
+   "period_start": 1460,
+   "period_end": 1490,
+   "summary": "A second Iqtida' example joins the two key capes on either side of the Arabian Sea: Zajd (Cape Dwarka), where India begins, and Ra's al-Hadd in Oman, which share the same latitude. Two ships leave them on converging bearings and meet at a known latitude.",
+   "evidence": "explicit",
+   "pages": [
+    "p.168"
+   ],
+   "quotes": [
+    {
+     "text": "Alternatively, a ship sets sail from Zajd, SW and another ship sails from Ra’s al-Hadd, SE both wishing to meet each other.",
+     "page": "p.168"
+    },
+    {
+     "text": "This is known as the Dirat al-Iqtida’.",
+     "page": "p.168"
+    }
+   ]
+  }
+ ]
+}

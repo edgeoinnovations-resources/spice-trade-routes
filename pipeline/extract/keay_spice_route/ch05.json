@@ -1,0 +1,2393 @@
+{
+  "book_id": "keay_spice_route",
+  "chapter": {
+    "number": 5,
+    "label": "Chapter 5",
+    "title": "Land of the Luminous Carbuncle",
+    "pdf_pages": [
+      96,
+      120
+    ],
+    "printed_pages": "72-88",
+    "summary": "Keay sizes up Rome's spice trade at its first-century peak: syndicated cargoes from Muziris crossed to the Red Sea, went down the Nile from Coptos to Alexandria and on via Puteoli to Rome, with pepper the bulk staple and Pliny's 100 million sesterces a possible measure of the Red Sea trade deficit. From the second century the Red Sea route declined as Himyarites and Axumites took over, coin finds dwindled after Nero, and the Gulf-Palmyra transit route rose. Ptolemy's Geography adds a Bay of Bengal routing from the Godavari to Takola with an isthmian crossing and a possible Malacca Strait emporium, while Indonesian cloves, nutmeg and camphor reached China and India via kolandiophota but hardly Rome. By the sixth century Cosmas Indicopleustes shows Sri Lanka as the central entrepot, receiving silk, cloves, sandalwood and aloes-wood from the east and passing them to Malabar, Kalyan, Sind, Persia, Himyar and Adulis, with Asian (perhaps Srivijayan) carriers replacing Roman ones.",
+    "period_label": "1st c. BCE - 6th c. CE",
+    "period_start": -30,
+    "period_end": 550
+  },
+  "places": [
+    {
+      "key": "muziris",
+      "name": "Muziris",
+      "historical_names": [
+        "Mouziris"
+      ],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 10.15,
+      "lon": 76.21,
+      "coord_confidence": "exact",
+      "role": "Kerala pepper port from which an Alexandria-based investor group received a consignment of ivory, nard and textiles; vessels returning from Kerala were assumed to be 'awash' with pepper.",
+      "spices": [
+        "pepper",
+        "nard"
+      ],
+      "pages": [
+        "p.72"
+      ],
+      "quote": {
+        "text": "The merchandise had come from Mouziris in Kerala and consisted of over 4,700 pounds (2,100kg) of ivory",
+        "page": "p.72"
+      }
+    },
+    {
+      "key": "malabar",
+      "name": "Malabar Coast",
+      "historical_names": [
+        "Male"
+      ],
+      "modern_location": "Kerala, India",
+      "type": "production_region",
+      "lat": 10.8,
+      "lon": 76.1,
+      "coord_confidence": "exact",
+      "role": "The pepper coast; its pepper ports traded with the Red Sea in the 'passage-across' trade; in Cosmas' day (6th c.) 'Male' with five ports received goods passed on from Sri Lanka.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.79",
+        "p.85",
+        "p.87"
+      ],
+      "quote": {
+        "text": "such as those of Male [Malabar] where the pepper grows",
+        "page": "p.85"
+      }
+    },
+    {
+      "key": "berenike",
+      "name": "Berenike",
+      "historical_names": [
+        "Berenice"
+      ],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 23.91,
+      "lon": 35.47,
+      "coord_confidence": "exact",
+      "role": "Egyptian Red Sea port; with Clysma and Myos Hormos it never acquired the 'pillared permanence' of inland caravan cities.",
+      "spices": [],
+      "pages": [
+        "p.79"
+      ],
+      "quote": {
+        "text": "Nor do the Egyptian Red Sea ports of Clysma (Suez), Myos Hormos and Berenice seem to have acquired the pillared permanence of their metropolitian equivalents inland",
+        "page": "p.79"
+      }
+    },
+    {
+      "key": "myos_hormos",
+      "name": "Myos Hormos (Quseir al-Qadim)",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 26.15,
+      "lon": 34.25,
+      "coord_confidence": "exact",
+      "role": "Egyptian Red Sea port of the Roman India trade.",
+      "spices": [],
+      "pages": [
+        "p.79"
+      ],
+      "quote": {
+        "text": "the Egyptian Red Sea ports of Clysma (Suez), Myos Hormos and Berenice",
+        "page": "p.79"
+      }
+    },
+    {
+      "key": "suez",
+      "name": "Suez / Clysma",
+      "historical_names": [
+        "Clysma"
+      ],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 29.97,
+      "lon": 32.53,
+      "coord_confidence": "exact",
+      "role": "Red Sea terminus of Trajan's Nile-Suez canal, of whose use 'little is heard'.",
+      "spices": [],
+      "pages": [
+        "p.79"
+      ],
+      "quote": {
+        "text": "Of Trajan’s Nile–Suez canal actually being used for transit between the Mediterranean and the Red Sea little is heard.",
+        "page": "p.79"
+      }
+    },
+    {
+      "key": "coptos",
+      "name": "Coptos (Qift)",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 26.0,
+      "lon": 32.82,
+      "coord_confidence": "exact",
+      "role": "Nile town from which eastern spices and goods were shipped down the Nile to Alexandria.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.74"
+      ],
+      "quote": {
+        "text": "came gliding down the Nile from Coptos",
+        "page": "p.74"
+      }
+    },
+    {
+      "key": "cairo",
+      "name": "Nile at Babylon (later Cairo)",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04,
+      "lon": 31.24,
+      "coord_confidence": "approximate",
+      "role": "Nile junction of Trajan's Nile-Suez canal (point used for mapping; the text names only the canal).",
+      "spices": [],
+      "pages": [
+        "p.79"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Warehousing and workshop hub for eastern goods and home of investor groups financing the India trade; Ptolemy worked there and Cosmas returned there.",
+      "spices": [
+        "pepper",
+        "nard"
+      ],
+      "pages": [
+        "p.72",
+        "p.74",
+        "p.79",
+        "p.85"
+      ],
+      "quote": {
+        "text": "eddied through the warehouses and workshops of Alexandria",
+        "page": "p.74"
+      }
+    },
+    {
+      "key": "puteoli",
+      "name": "Puteoli",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 40.82,
+      "lon": 14.12,
+      "coord_confidence": "exact",
+      "role": "Italian port receiving eastern goods from Alexandria for onward carriage to Rome.",
+      "spices": [],
+      "pages": [
+        "p.74"
+      ],
+      "quote": {
+        "text": "spilled across the Mediterranean to ports like Puteoli for onward carriage to Rome",
+        "page": "p.74"
+      }
+    },
+    {
+      "key": "rome",
+      "name": "Rome",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 41.75,
+      "lon": 12.29,
+      "coord_confidence": "exact",
+      "role": "Main consumer market; Domitian built 'horrea pipertaria' (pepper warehouses) in 92 AD; in 408 Alaric's ransom included 3,000 pounds of pepper.",
+      "spices": [
+        "pepper",
+        "ginger",
+        "cinnamon",
+        "malabathron",
+        "spikenard",
+        "costus",
+        "cardamom",
+        "turmeric",
+        "asafoetida"
+      ],
+      "pages": [
+        "p.74-76",
+        "p.84"
+      ],
+      "quote": {
+        "text": "In 92 AD the emperor Domitian built new horrea pipertaria — literally ‘pepper godowns’ but used for the storage of all spices — near the city’s Via Sacra.",
+        "page": "p.74-75"
+      }
+    },
+    {
+      "key": "qana",
+      "name": "South Arabia (frankincense coast)",
+      "historical_names": [
+        "Arabia Felix"
+      ],
+      "modern_location": "Yemen",
+      "type": "region",
+      "lat": 14.0,
+      "lon": 48.33,
+      "coord_confidence": "region",
+      "role": "Source region of the frankincense traded with Rome by sea and land (Qana used as representative port; not named in this chapter).",
+      "spices": [
+        "frankincense"
+      ],
+      "pages": [
+        "p.73"
+      ],
+      "quote": {
+        "text": "the trade, by both sea and land, in mainly frankincense with south Arabia",
+        "page": "p.73"
+      }
+    },
+    {
+      "key": "punt",
+      "name": "North-east Africa (myrrh lands)",
+      "historical_names": [],
+      "modern_location": "Horn of Africa",
+      "type": "region",
+      "lat": 12.0,
+      "lon": 43.0,
+      "coord_confidence": "region",
+      "role": "Source of myrrh traded with Rome (representative point).",
+      "spices": [
+        "myrrh"
+      ],
+      "pages": [
+        "p.73"
+      ],
+      "quote": {
+        "text": "myrrh with north-east Africa",
+        "page": "p.73"
+      }
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab el-Mandeb",
+      "historical_names": [],
+      "modern_location": "Between Yemen and Djibouti",
+      "type": "strait",
+      "lat": 12.6,
+      "lon": 43.35,
+      "coord_confidence": "exact",
+      "role": "Mouth of the Red Sea (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "strait_of_hormuz",
+      "name": "Strait of Hormuz",
+      "historical_names": [],
+      "modern_location": "Between Iran and Oman",
+      "type": "strait",
+      "lat": 26.57,
+      "lon": 56.25,
+      "coord_confidence": "exact",
+      "role": "Mouth of the Gulf (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Strait of Malacca",
+      "historical_names": [],
+      "modern_location": "Between Sumatra and the Malay Peninsula",
+      "type": "strait",
+      "lat": 2.5,
+      "lon": 101.3,
+      "coord_confidence": "exact",
+      "role": "Possible east-west trade corridor suggested by Ptolemy's 'Sabara Emporion'.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "could indicate that the Malacca Strait was also in use as an east-west trade corridor",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "palk_strait",
+      "name": "Palk Strait",
+      "historical_names": [],
+      "modern_location": "Between India and Sri Lanka",
+      "type": "strait",
+      "lat": 9.9,
+      "lon": 79.6,
+      "coord_confidence": "exact",
+      "role": "Channel between Coromandel and Sri Lanka (chokepoint added for mapping).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "barygaza",
+      "name": "Gujarat (Barygaza)",
+      "historical_names": [
+        "Gujerat"
+      ],
+      "modern_location": "Gujarat, India",
+      "type": "port",
+      "lat": 21.7,
+      "lon": 72.98,
+      "coord_confidence": "exact",
+      "role": "Gujarat, whose revived trade with the Gulf sapped the Malabar-Red Sea route; source of cottons in Cosmas' day; a saddhu from Barygaza was among Porus' gifts to Augustus.",
+      "spices": [],
+      "pages": [
+        "p.77",
+        "p.79",
+        "p.87"
+      ],
+      "quote": {
+        "text": "a revival of trade between Gujerat and the Gulf",
+        "page": "p.79"
+      }
+    },
+    {
+      "key": "basra",
+      "name": "Head of the Gulf (Basra area)",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "port",
+      "lat": 30.51,
+      "lon": 47.81,
+      "coord_confidence": "approximate",
+      "role": "Head of the Gulf where goods entered Mesopotamia for the transit trade to Palmyra (Basra used as proxy point; text does not name a port).",
+      "spices": [],
+      "pages": [
+        "p.79"
+      ],
+      "quote": {
+        "text": "the transit trade between the Gulf and the Mediterranean",
+        "page": "p.79"
+      }
+    },
+    {
+      "key": "palmyra",
+      "name": "Palmyra",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 34.55,
+      "lon": 38.27,
+      "coord_confidence": "exact",
+      "role": "Desert city that profited from the Gulf-Mediterranean transit trade; its merchants acted as carriers and financiers; the 137 AD 'Palmyrene Tariff' lists dry goods including spices second only to slaves.",
+      "spices": [
+        "spices (unspecified)",
+        "perfumes",
+        "oils"
+      ],
+      "pages": [
+        "p.79-80"
+      ],
+      "quote": {
+        "text": "acting as both carriers and financiers, Palmyrenes of the second to third century AD may have exercised a control over trade with the East as comprehensive as that later exercised throughout the Mediterranean by the Venetians.",
+        "page": "p.80"
+      }
+    },
+    {
+      "key": "levant",
+      "name": "Syria and the Levant (Mediterranean coast)",
+      "historical_names": [],
+      "modern_location": "Syria / Lebanon coast",
+      "type": "region",
+      "lat": 34.5,
+      "lon": 35.9,
+      "coord_confidence": "region",
+      "role": "Mediterranean end of the Gulf transit trade; Syria and the Levant became the empire's most productive provinces.",
+      "spices": [],
+      "pages": [
+        "p.79-80"
+      ],
+      "quote": {
+        "text": "Syria and the Levant were becoming the empire’s most productive provinces.",
+        "page": "p.80"
+      }
+    },
+    {
+      "key": "mesopotamia",
+      "name": "Mesopotamia",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "region",
+      "lat": 32.5,
+      "lon": 44.5,
+      "coord_confidence": "region",
+      "role": "Where Aetius (6th c.) encountered galanga and cloves arriving via the Gulf route; earlier the target of Trajan's advance.",
+      "spices": [
+        "galanga",
+        "cloves"
+      ],
+      "pages": [
+        "p.78-79",
+        "p.84"
+      ],
+      "quote": {
+        "text": "Aetius was from Mesopotamia and it was there that he encountered the galanga and the cloves.",
+        "page": "p.84"
+      }
+    },
+    {
+      "key": "china",
+      "name": "China (Seres / Tzinista)",
+      "historical_names": [
+        "Seres",
+        "Sinai",
+        "Thinai",
+        "Tzinista"
+      ],
+      "modern_location": "Southern China coast",
+      "type": "region",
+      "lat": 23.0,
+      "lon": 113.0,
+      "coord_confidence": "region",
+      "role": "Source of silk; already receiving archipelago spices in Roman times; in Cosmas' day sending silk to Sri Lanka.",
+      "spices": [
+        "cloves",
+        "nutmeg",
+        "mace"
+      ],
+      "pages": [
+        "p.74-77",
+        "p.81",
+        "p.84-87"
+      ],
+      "quote": {
+        "text": "And from the furthest east, I mean Tzinista [China] and other trading places, it receives silk, aloes-wood, cloves, sandalwood",
+        "page": "p.84"
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "Source of cloves, which reached China and India in Roman times; Cosmas' 'clove country'.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.76-77",
+        "p.87"
+      ],
+      "quote": {
+        "text": "the cloves of the Moluccas were already reaching both China and India",
+        "page": "p.76-77"
+      }
+    },
+    {
+      "key": "banda_islands",
+      "name": "Banda Islands",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "production_region",
+      "lat": -4.53,
+      "lon": 129.9,
+      "coord_confidence": "exact",
+      "role": "Source of nutmeg and mace; already reaching China and India but scarcely the West.",
+      "spices": [
+        "nutmeg",
+        "mace"
+      ],
+      "pages": [
+        "p.76"
+      ],
+      "quote": {
+        "text": "Like nutmeg and mace from the Banda Islands, camphor from Sumatra and Borneo, and sandalwood from Timor",
+        "page": "p.76"
+      }
+    },
+    {
+      "key": "timor",
+      "name": "Timor",
+      "historical_names": [],
+      "modern_location": "Timor island",
+      "type": "production_region",
+      "lat": -9.3,
+      "lon": 124.5,
+      "coord_confidence": "exact",
+      "role": "Source of sandalwood.",
+      "spices": [
+        "sandalwood"
+      ],
+      "pages": [
+        "p.76"
+      ],
+      "quote": {
+        "text": "sandalwood from Timor",
+        "page": "p.76"
+      }
+    },
+    {
+      "key": "sumatra_borneo_camphor",
+      "name": "Sumatra and Borneo (camphor)",
+      "historical_names": [],
+      "modern_location": "Sumatra and Borneo, Indonesia/Malaysia",
+      "type": "production_region",
+      "lat": 0.5,
+      "lon": 105.0,
+      "coord_confidence": "region",
+      "role": "Source of camphor.",
+      "spices": [
+        "camphor"
+      ],
+      "pages": [
+        "p.76"
+      ],
+      "quote": {
+        "text": "camphor from Sumatra and Borneo",
+        "page": "p.76"
+      }
+    },
+    {
+      "key": "coromandel_coast",
+      "name": "Coromandel coast ports",
+      "historical_names": [
+        "Coromandel"
+      ],
+      "modern_location": "Tamil Nadu / Andhra Pradesh coast, India",
+      "type": "region",
+      "lat": 12.0,
+      "lon": 80.0,
+      "coord_confidence": "region",
+      "role": "Ports with 'foreign quarters' where kolandiophota from the archipelago landed exotic produce; end of the coin-strewn trail from Kerala.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.76",
+        "p.78",
+        "p.87"
+      ],
+      "quote": {
+        "text": "one of those Coromandel ports to which the great kolandiophota, presumably Malay/Indonesian vessels, came laden with the archipelago’s exotic produce",
+        "page": "p.76"
+      }
+    },
+    {
+      "key": "sopatma",
+      "name": "Sopatma",
+      "historical_names": [
+        "Sopatma"
+      ],
+      "modern_location": "Chennai (Madras) area, Tamil Nadu, India",
+      "type": "port",
+      "lat": 13.03,
+      "lon": 80.27,
+      "coord_confidence": "approximate",
+      "role": "One-time Coromandel port of the Periplus, adjacent to the area of Chennai associated with St Thomas.",
+      "spices": [],
+      "pages": [
+        "p.78"
+      ],
+      "quote": {
+        "text": "adjacent to the one-time port of Sopatma mentioned in the Periplus",
+        "page": "p.78"
+      }
+    },
+    {
+      "key": "godavari_emporion",
+      "name": "Emporion near the Godavari mouth",
+      "historical_names": [],
+      "modern_location": "Godavari delta, Andhra Pradesh, India",
+      "type": "emporium",
+      "lat": 16.6,
+      "lon": 82.3,
+      "coord_confidence": "approximate",
+      "role": "Ptolemy's emporium on the Coromandel coast, 'the place of embarkation for those who sail to the Golden Chersonese'.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "identified as ‘the place of embarkation for those who sail to the Golden Chersonese’",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "takola",
+      "name": "Takola Emporion",
+      "historical_names": [
+        "Takola Emporion"
+      ],
+      "modern_location": "Near Phuket, southern Thailand",
+      "type": "emporium",
+      "lat": 8.3,
+      "lon": 98.3,
+      "coord_confidence": "approximate",
+      "role": "Ptolemy's emporium on the 'Golden Chersonese', apparently near Phuket.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "including ‘Takola Emporion’ which looks to have been in the neighbourhood of Phuket in southern Thailand",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "malay_isthmus_east",
+      "name": "East coast of the Malay isthmus (unnamed)",
+      "historical_names": [],
+      "modern_location": "Gulf of Thailand coast, southern Thailand",
+      "type": "region",
+      "lat": 9.3,
+      "lon": 99.3,
+      "coord_confidence": "region",
+      "role": "Eastern end of the isthmian portage implied by Ptolemy's Malay rivers (point added for mapping).",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "the mention of several Malay rivers strongly suggests an ‘isthmian’ crossing of the peninsula",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "golden_chersonese",
+      "name": "Golden Chersonese (Malay Peninsula)",
+      "historical_names": [
+        "Golden Chersonese"
+      ],
+      "modern_location": "Malay Peninsula",
+      "type": "region",
+      "lat": 5.0,
+      "lon": 101.0,
+      "coord_confidence": "region",
+      "role": "Ptolemy's name for the Malay Peninsula, following the 'Silver' country of Arakan.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "the ‘Golden’ Chersonese of the Malay Peninsula",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "arakan",
+      "name": "Arakan coast ('Silver' country)",
+      "historical_names": [
+        "Silver country"
+      ],
+      "modern_location": "Rakhine coast, Myanmar",
+      "type": "region",
+      "lat": 20.1,
+      "lon": 93.0,
+      "coord_confidence": "region",
+      "role": "Ptolemy's 'Silver' country east of the Ganges.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "the Arakan coast of Burma makes its debut as the ‘Silver’ country",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "sabara",
+      "name": "Sabara Emporion",
+      "historical_names": [
+        "Sabara Emporion"
+      ],
+      "modern_location": "Near Singapore or Melaka (location sought by archaeologists)",
+      "type": "emporium",
+      "lat": 1.8,
+      "lon": 103.0,
+      "coord_confidence": "approximate",
+      "role": "Ptolemy's emporium near the tip of the Chersonese, suggesting use of the Malacca Strait.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "Archaeologists have sought it in the vicinity of Singapore or Melaka",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Sri Lanka (Taprobane/Ceylon)",
+      "historical_names": [
+        "Taprobane",
+        "Sielediba",
+        "Serendib",
+        "Zeylan",
+        "Ceylon"
+      ],
+      "modern_location": "Sri Lanka",
+      "type": "production_region",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "exact",
+      "role": "Ptolemy's notable addition; by Cosmas' 6th-century account the central entrepot of the Indies, receiving silk, aloes-wood, cloves and sandalwood from the east and passing them west.",
+      "spices": [
+        "ginger",
+        "cloves",
+        "sandalwood",
+        "aloes-wood"
+      ],
+      "pages": [
+        "p.77-78",
+        "p.83-87"
+      ],
+      "quote": {
+        "text": "[The island] is a great mart for the people in those parts... Being, as it is, in a central position, it is much frequented by ships from all parts of India, and from Persia and Ethiopia",
+        "page": "p.84"
+      }
+    },
+    {
+      "key": "trincomalee",
+      "name": "Trincomalee",
+      "historical_names": [],
+      "modern_location": "Trincomalee, Sri Lanka",
+      "type": "port",
+      "lat": 8.57,
+      "lon": 81.23,
+      "coord_confidence": "approximate",
+      "role": "Probably the main port of one of Sri Lanka's two kingdoms in Cosmas' account.",
+      "spices": [],
+      "pages": [
+        "p.87"
+      ],
+      "quote": {
+        "text": "one possessed the main port, probably Trincomalee",
+        "page": "p.87"
+      }
+    },
+    {
+      "key": "anuradhapura",
+      "name": "Anuradhapura",
+      "historical_names": [
+        "Anourogrammon"
+      ],
+      "modern_location": "Anuradhapura, Sri Lanka",
+      "type": "inland_city",
+      "lat": 8.31,
+      "lon": 80.4,
+      "coord_confidence": "exact",
+      "role": "Ptolemy's 'royal residence' in Sri Lanka.",
+      "spices": [],
+      "pages": [
+        "p.83"
+      ],
+      "quote": {
+        "text": "‘Anourogrammon, the royal residence’",
+        "page": "p.83"
+      }
+    },
+    {
+      "key": "kaveripattinam",
+      "name": "Kaveripattinam (Puhar)",
+      "historical_names": [
+        "Kaveripatnam"
+      ],
+      "modern_location": "Tamil Nadu, India",
+      "type": "port",
+      "lat": 11.15,
+      "lon": 79.85,
+      "coord_confidence": "exact",
+      "role": "Coromandel port at the Kaveri mouth sending tortoiseshell and 'alabandenum' to Sri Lanka in Cosmas' day.",
+      "spices": [],
+      "pages": [
+        "p.87"
+      ],
+      "quote": {
+        "text": "two Coromandel ports, one of them Kaveripatnam at the mouth of the Kaveri river in Tamil Nadu, send to Sri Lanka tortoiseshell and something called ‘alabandenum’",
+        "page": "p.87"
+      }
+    },
+    {
+      "key": "kalyan",
+      "name": "Calliana (Kalyan)",
+      "historical_names": [
+        "Calliana"
+      ],
+      "modern_location": "Kalyan, Mumbai region, India",
+      "type": "port",
+      "lat": 19.24,
+      "lon": 73.13,
+      "coord_confidence": "exact",
+      "role": "'A great place of business' receiving goods from Sri Lanka and exporting copper, sesame logs and cloth.",
+      "spices": [],
+      "pages": [
+        "p.85"
+      ],
+      "quote": {
+        "text": "Calliana [Kalyan, in Mumbai] which exports copper and sesame logs and cloth for making dresses, for it too is a great place of business",
+        "page": "p.85"
+      }
+    },
+    {
+      "key": "sind",
+      "name": "Sindu (Sind)",
+      "historical_names": [
+        "Sindu"
+      ],
+      "modern_location": "Sindh, Pakistan",
+      "type": "region",
+      "lat": 24.8,
+      "lon": 67.6,
+      "coord_confidence": "region",
+      "role": "Mart where musk, castor and spikenard were procured; received goods passed on from Sri Lanka.",
+      "spices": [
+        "musk",
+        "spikenard"
+      ],
+      "pages": [
+        "p.85",
+        "p.87"
+      ],
+      "quote": {
+        "text": "And to Sindu [Sind] also, where musk and castor is procured and androstachys [spikenard]",
+        "page": "p.85"
+      }
+    },
+    {
+      "key": "persia",
+      "name": "Persia (Gulf coast)",
+      "historical_names": [],
+      "modern_location": "Iranian Gulf coast",
+      "type": "region",
+      "lat": 28.9,
+      "lon": 50.8,
+      "coord_confidence": "region",
+      "role": "Its ships frequented Sri Lanka and it received goods from the island (6th c.).",
+      "spices": [],
+      "pages": [
+        "p.85-86"
+      ],
+      "quote": {
+        "text": "Ships from India, Persia and Ethiopia frequent its ports, though none apparently from Egypt or the Roman world.",
+        "page": "p.86"
+      }
+    },
+    {
+      "key": "himyar",
+      "name": "Homerite (Himyarite) country",
+      "historical_names": [
+        "Homerite country"
+      ],
+      "modern_location": "Yemen",
+      "type": "region",
+      "lat": 14.2,
+      "lon": 44.4,
+      "coord_confidence": "region",
+      "role": "Himyarites replaced the Sabaeans in south Arabia and, with Axum, participated in Egypt-India trade, perhaps ousting Graeco-Roman shipping; received Sri Lankan transshipments in the 6th c.",
+      "spices": [],
+      "pages": [
+        "p.79",
+        "p.85"
+      ],
+      "quote": {
+        "text": "The Himyarites, another Arabian people, were replacing the Sabaeans as the paramount power in southern Arabia",
+        "page": "p.79"
+      }
+    },
+    {
+      "key": "adulis",
+      "name": "Adulis",
+      "historical_names": [
+        "Adule"
+      ],
+      "modern_location": "Eritrea",
+      "type": "port",
+      "lat": 15.26,
+      "lon": 39.66,
+      "coord_confidence": "exact",
+      "role": "Ethiopian (Axumite) Red Sea port receiving goods from Sri Lanka in Cosmas' day; Axum controlled the sea's African shore.",
+      "spices": [],
+      "pages": [
+        "p.79",
+        "p.85"
+      ],
+      "quote": {
+        "text": "and to Adule [Adulis, on the Red Sea’s Ethiopian coast]",
+        "page": "p.85"
+      }
+    },
+    {
+      "key": "jiaozhi",
+      "name": "North Vietnam (Han territory)",
+      "historical_names": [],
+      "modern_location": "Red River delta, northern Vietnam",
+      "type": "region",
+      "lat": 21.0,
+      "lon": 105.8,
+      "coord_confidence": "region",
+      "role": "Where a mission claiming to come from Ta-t'sin (Rome/'the West') arrived in 166 AD according to the Han annals.",
+      "spices": [],
+      "pages": [
+        "p.78"
+      ],
+      "quote": {
+        "text": "having reached what is now north Vietnam in 166 AD",
+        "page": "p.78"
+      }
+    },
+    {
+      "key": "palembang",
+      "name": "Palembang (Srivijaya)",
+      "historical_names": [
+        "Srivijaya"
+      ],
+      "modern_location": "South Sumatra, Indonesia",
+      "type": "port",
+      "lat": -2.99,
+      "lon": 104.76,
+      "coord_confidence": "exact",
+      "role": "Seat of Sumatra's Srivijaya, the 'emerging pelagic empire' on which conjecture focuses as carrier of eastern goods to Sri Lanka in the 6th c.",
+      "spices": [],
+      "pages": [
+        "p.87"
+      ],
+      "quote": {
+        "text": "conjecture may — and will — focus on the emerging pelagic empire of Sumatra’s Srivijaya.",
+        "page": "p.87"
+      }
+    },
+    {
+      "key": "cape_comorin",
+      "name": "Cape Comorin",
+      "historical_names": [
+        "Cape Cory",
+        "Kumari"
+      ],
+      "modern_location": "India",
+      "type": "cape",
+      "lat": 8.08,
+      "lon": 77.55,
+      "coord_confidence": "exact",
+      "role": "Southern tip of India, which Ptolemy places opposite Sri Lanka's north cape.",
+      "spices": [],
+      "pages": [
+        "p.83"
+      ],
+      "quote": {
+        "text": "its north cape lies ‘opposite Cape Cory (Comorin, Kumari)",
+        "page": "p.83"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch05_muziris_rome_passage_across",
+      "name": "Muziris-Red Sea-Nile-Alexandria-Rome 'passage across'",
+      "route_kind": "trade",
+      "waypoints": [
+        "muziris",
+        "bab_el_mandeb",
+        "berenike",
+        "coptos",
+        "alexandria",
+        "puteoli",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "muziris",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": "the 'passage across' the Arabian Sea from Kerala"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "berenike",
+          "mode": "sea_coastal",
+          "note": "up the Red Sea; Egyptian Red Sea port not named here (Berenice or Myos Hormos, p.79)"
+        },
+        {
+          "from": "berenike",
+          "to": "coptos",
+          "mode": "land",
+          "note": "desert crossing to the Nile (implied)"
+        },
+        {
+          "from": "coptos",
+          "to": "alexandria",
+          "mode": "river",
+          "note": "'gliding down the Nile from Coptos'"
+        },
+        {
+          "from": "alexandria",
+          "to": "puteoli",
+          "mode": "sea_open",
+          "note": "'spilled across the Mediterranean'"
+        },
+        {
+          "from": "puteoli",
+          "to": "rome",
+          "mode": "unknown",
+          "note": "'onward carriage to Rome'"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper",
+          "nard (spikenard)",
+          "ginger",
+          "cinnamon",
+          "malabathron"
+        ],
+        "other": [
+          "ivory",
+          "textiles (fine cottons)",
+          "tortoiseshell",
+          "jewels"
+        ]
+      },
+      "carriers": [
+        "Alexandria-based investor groups",
+        "Graeco-Roman merchants"
+      ],
+      "vessels": [
+        "Roman vessels of up to 500 tons"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Syndicated investment: several investors each supplied part of the capital in goods or currency and took a pre-arranged share of the return cargo or profits; goods warehoused at Alexandria then shipped to Italy; Roman coin exported to balance the trade.",
+      "period_label": "1st-2nd c. CE (peak under Augustus and Tiberius; declining after Nero)",
+      "period_start": -30,
+      "period_end": 200,
+      "summary": "The main Roman spice route: perhaps two hundred ships a year crossed from India's pepper ports to the Red Sea; cargoes went down the Nile from Coptos to Alexandria and across the Mediterranean via Puteoli to Rome. A papyrus records one Muziris cargo of ivory, nard and textiles worth 131 talents. Pliny's 100 million sesterces may refer to the deficit on this Red Sea trade. Roman coin finds in south India dwindle after Nero.",
+      "evidence": "explicit",
+      "pages": [
+        "p.72-75",
+        "p.79"
+      ],
+      "quotes": [
+        {
+          "text": "spices from the East, along with ivory, tortoiseshell, jewels and textiles, came gliding down the Nile from Coptos, eddied through the warehouses and workshops of Alexandria, and then spilled across the Mediterranean to ports like Puteoli for onward carriage to Rome.",
+          "page": "p.74"
+        },
+        {
+          "text": "there would have been more than a hundred other consignments, albeit of lesser value, on each of the perhaps two hundred ships annually making ‘the passage across’",
+          "page": "p.73"
+        },
+        {
+          "text": "The merchandise had come from Mouziris in Kerala and consisted of over 4,700 pounds (2,100kg) of ivory",
+          "page": "p.72"
+        }
+      ]
+    },
+    {
+      "key": "ch05_south_arabia_frankincense",
+      "name": "South Arabian frankincense to Rome",
+      "route_kind": "trade",
+      "waypoints": [
+        "qana",
+        "bab_el_mandeb",
+        "berenike",
+        "coptos",
+        "alexandria",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "qana",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": "sea route (the book says trade went 'by both sea and land')"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "berenike",
+          "mode": "sea_coastal",
+          "note": "up the Red Sea"
+        },
+        {
+          "from": "berenike",
+          "to": "coptos",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "coptos",
+          "to": "alexandria",
+          "mode": "river",
+          "note": "Nile"
+        },
+        {
+          "from": "alexandria",
+          "to": "rome",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "frankincense"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "By sea and by land; details not given in this chapter.",
+      "period_label": "1st c. CE",
+      "period_start": -30,
+      "period_end": 150,
+      "summary": "Alongside the India trade Rome imported mainly frankincense from south Arabia 'by both sea and land'. Pliny complains that more aromatics were burnt at Poppaea's funeral than Arabia produced in a year. Waypoints show the sea option via Egypt; the land alternative is not described here.",
+      "evidence": "implied",
+      "pages": [
+        "p.73-74"
+      ],
+      "quotes": [
+        {
+          "text": "this did not include the trade, by both sea and land, in mainly frankincense with south Arabia and myrrh with north-east Africa",
+          "page": "p.73"
+        },
+        {
+          "text": "more aromatics were burnt than Arabia could produce in a whole year",
+          "page": "p.74"
+        }
+      ]
+    },
+    {
+      "key": "ch05_ne_africa_myrrh",
+      "name": "North-east African myrrh to Rome",
+      "route_kind": "trade",
+      "waypoints": [
+        "punt",
+        "bab_el_mandeb",
+        "berenike",
+        "coptos",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "punt",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "berenike",
+          "mode": "sea_coastal",
+          "note": "Red Sea"
+        },
+        {
+          "from": "berenike",
+          "to": "coptos",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "coptos",
+          "to": "alexandria",
+          "mode": "river",
+          "note": "Nile"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "myrrh",
+          "stacte (myrrh oil)"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "By sea and land; details not given.",
+      "period_label": "1st c. CE",
+      "period_start": -30,
+      "period_end": 150,
+      "summary": "Myrrh came from north-east Africa as a separate strand of Rome's aromatics trade. Stacte, an oil obtained from myrrh, commanded exorbitant prices because of limited supply. Waypoints are a representative Red Sea-Nile path.",
+      "evidence": "implied",
+      "pages": [
+        "p.73"
+      ],
+      "quotes": [
+        {
+          "text": "the trade, by both sea and land, in mainly frankincense with south Arabia and myrrh with north-east Africa",
+          "page": "p.73"
+        }
+      ]
+    },
+    {
+      "key": "ch05_gujarat_gulf_palmyra",
+      "name": "Gujarat-Gulf-Palmyra transit route",
+      "route_kind": "trade",
+      "waypoints": [
+        "barygaza",
+        "strait_of_hormuz",
+        "basra",
+        "palmyra",
+        "levant"
+      ],
+      "legs": [
+        {
+          "from": "barygaza",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": "Gujarat to the Gulf"
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "basra",
+          "mode": "sea_coastal",
+          "note": "up the Gulf"
+        },
+        {
+          "from": "basra",
+          "to": "palmyra",
+          "mode": "land",
+          "note": "desert transit via Palmyra (overland trade from the Gulf)"
+        },
+        {
+          "from": "palmyra",
+          "to": "levant",
+          "mode": "land",
+          "note": "to the Mediterranean"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (dry goods)",
+          "perfumes",
+          "oils"
+        ],
+        "other": [
+          "slaves"
+        ]
+      },
+      "carriers": [
+        "Palmyrene merchants (carriers and financiers)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transit trade taxed under the Palmyrene Tariff (137 AD); Palmyrenes acted as both carriers and financiers.",
+      "period_label": "2nd-3rd c. CE",
+      "period_start": 100,
+      "period_end": 273,
+      "summary": "Trajan's advance into Mesopotamia alerted Roman importers to this 'shorter route to India'. A revival of Gujarat-Gulf trade may have sapped the Malabar-Red Sea route, and Palmyra grew rich on the transit trade between the Gulf and the Mediterranean, its tariff listing spices second only to slaves.",
+      "evidence": "explicit",
+      "pages": [
+        "p.73",
+        "p.79-80"
+      ],
+      "quotes": [
+        {
+          "text": "Trajan’s advance into Mesopotamia had alerted Roman importers to this shorter route to India. On the proceeds of the transit trade between the Gulf and the Mediterranean, Palmyra was already profiting sensationally and building gloriously.",
+          "page": "p.79"
+        },
+        {
+          "text": "the ‘passage-across’ trade between the pepper ports of the Malabar coast and the Red Sea was being sapped by a revival of trade between Gujerat and the Gulf.",
+          "page": "p.79"
+        },
+        {
+          "text": "‘dry goods’ including spices were second only to slaves, with perfumes and oils not far behind.",
+          "page": "p.79-80"
+        }
+      ]
+    },
+    {
+      "key": "ch05_silk_road",
+      "name": "Silk Road overland trade from China",
+      "route_kind": "trade",
+      "waypoints": [
+        "china",
+        "levant",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "china",
+          "to": "levant",
+          "mode": "land",
+          "note": "'via the Silk Road'; stages not described in this chapter"
+        },
+        {
+          "from": "levant",
+          "to": "rome",
+          "mode": "sea_open",
+          "note": "Mediterranean (implied)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland caravan trade (not detailed).",
+      "period_label": "1st-2nd c. CE",
+      "period_start": -30,
+      "period_end": 200,
+      "summary": "The book mentions an overland trade 'via the Silk Road' alongside the sea trade, bringing 'the finest silks of China' to Rome; Pliny counts Seres (China) among the lands draining Roman treasure. Intermediate stages are not described; waypoints are schematic.",
+      "evidence": "implied",
+      "pages": [
+        "p.73-75",
+        "p.80"
+      ],
+      "quotes": [
+        {
+          "text": "nor the overland trade from the Gulf and via the Silk Road.",
+          "page": "p.73"
+        },
+        {
+          "text": "For the first time in history the doors of western Europe were open to the heavy scents of south Asia and the finest silks of China.",
+          "page": "p.75"
+        }
+      ]
+    },
+    {
+      "key": "ch05_archipelago_coromandel_kolandiophota",
+      "name": "Archipelago spices to Coromandel ports by kolandiophota",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "banda_islands",
+        "strait_of_malacca",
+        "coromandel_coast"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "banda_islands",
+          "mode": "sea_open",
+          "note": "within the archipelago (not described)"
+        },
+        {
+          "from": "banda_islands",
+          "to": "strait_of_malacca",
+          "mode": "unknown",
+          "note": "passage west not described; strait added for mapping"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "coromandel_coast",
+          "mode": "sea_open",
+          "note": "across the Bay of Bengal"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "nutmeg",
+          "mace",
+          "camphor",
+          "sandalwood"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Malay/Indonesian mariners (presumed)"
+      ],
+      "vessels": [
+        "kolandiophota (presumably Malay/Indonesian vessels)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Archipelago vessels brought produce to Coromandel ports with 'foreign quarters'; spices too valued in India to be re-exported west.",
+      "period_label": "1st c. CE",
+      "period_start": 1,
+      "period_end": 100,
+      "summary": "Cloves, nutmeg, mace, camphor and sandalwood were already reaching India (and China) in Roman times, carried to Coromandel ports by large 'kolandiophota', presumably Malay/Indonesian ships. Keay suggests Pliny's hearsay of cloves came from a merchant who picked some up there; they were too highly valued in Asia to be re-exported to Rome.",
+      "evidence": "explicit",
+      "pages": [
+        "p.76-77"
+      ],
+      "quotes": [
+        {
+          "text": "one of those Coromandel ports to which the great kolandiophota, presumably Malay/Indonesian vessels, came laden with the archipelago’s exotic produce.",
+          "page": "p.76"
+        },
+        {
+          "text": "the cloves of the Moluccas were already reaching both China and India but were perhaps too highly valued in these countries to be available for re-export.",
+          "page": "p.76-77"
+        }
+      ]
+    },
+    {
+      "key": "ch05_archipelago_china",
+      "name": "Archipelago spices to China",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "china"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "china",
+          "mode": "sea_open",
+          "note": "route not described"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "nutmeg",
+          "mace",
+          "camphor",
+          "sandalwood"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1st c. CE",
+      "period_start": 1,
+      "period_end": 100,
+      "summary": "The book notes that Spice Islands produce was already reaching China in Roman times but was too highly valued there for re-export.",
+      "evidence": "explicit",
+      "pages": [
+        "p.76-77"
+      ],
+      "quotes": [
+        {
+          "text": "the cloves of the Moluccas were already reaching both China and India but were perhaps too highly valued in these countries to be available for re-export.",
+          "page": "p.76-77"
+        }
+      ]
+    },
+    {
+      "key": "ch05_kerala_coromandel_coin_trail",
+      "name": "Kerala-Coromandel trans-peninsular 'coin-strewn trail'",
+      "route_kind": "trade",
+      "waypoints": [
+        "muziris",
+        "coromandel_coast",
+        "sopatma"
+      ],
+      "legs": [
+        {
+          "from": "muziris",
+          "to": "coromandel_coast",
+          "mode": "land",
+          "note": "overland across the peninsula"
+        },
+        {
+          "from": "coromandel_coast",
+          "to": "sopatma",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper (Malabar spice trade)"
+        ],
+        "other": [
+          "Roman coin"
+        ]
+      },
+      "carriers": [
+        "Syrian Christian merchants (later)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland portage across south India marked by Roman coin finds.",
+      "period_label": "1st c. CE",
+      "period_start": 1,
+      "period_end": 100,
+      "summary": "The St Thomas tradition has the apostle sail to Kerala and then tread 'that coin-strewn trail across the peninsula to the Coromandel ports'. Kerala's Syrian Christians' association with the Malabar spice trade may date from Roman-era Christian merchants.",
+      "evidence": "implied",
+      "pages": [
+        "p.78"
+      ],
+      "quotes": [
+        {
+          "text": "Later he is said to have sailed as a missionary to Kerala, whence he trod that coin-strewn trail across the peninsula to the Coromandel ports.",
+          "page": "p.78"
+        }
+      ]
+    },
+    {
+      "key": "ch05_ptolemy_bay_of_bengal_isthmus",
+      "name": "Godavari emporium to Takola and the isthmian crossing (Ptolemy)",
+      "route_kind": "trade",
+      "waypoints": [
+        "godavari_emporion",
+        "takola",
+        "malay_isthmus_east"
+      ],
+      "legs": [
+        {
+          "from": "godavari_emporion",
+          "to": "takola",
+          "mode": "sea_open",
+          "note": "across the Bay of Bengal"
+        },
+        {
+          "from": "takola",
+          "to": "malay_isthmus_east",
+          "mode": "land",
+          "note": "'isthmian' crossing of the peninsula via Malay rivers"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Sailing from a legally established emporium; portage across the Malay isthmus implied.",
+      "period_label": "2nd c. CE (Ptolemy's Geography)",
+      "period_start": 100,
+      "period_end": 200,
+      "summary": "Ptolemy names an emporium near the Godavari mouth as 'the place of embarkation for those who sail to the Golden Chersonese' and a Takola Emporion near Phuket. Keay reads this as an established Bay of Bengal routing, with Malay rivers suggesting a portage across the isthmus.",
+      "evidence": "explicit",
+      "pages": [
+        "p.82"
+      ],
+      "quotes": [
+        {
+          "text": "A corresponding ‘emporion’ near the mouth of the Godavari river on India’s Coromandel coast is identified as ‘the place of embarkation for those who sail to the Golden Chersonese’.",
+          "page": "p.82"
+        },
+        {
+          "text": "This routing across the Bay of Bengal between India and what is now southern Thailand was also established, and the mention of several Malay rivers strongly suggests an ‘isthmian’ crossing of the peninsula.",
+          "page": "p.82"
+        }
+      ]
+    },
+    {
+      "key": "ch05_ptolemy_malacca_strait",
+      "name": "Malacca Strait corridor via Sabara Emporion (Ptolemy)",
+      "route_kind": "trade",
+      "waypoints": [
+        "coromandel_coast",
+        "strait_of_malacca",
+        "sabara"
+      ],
+      "legs": [
+        {
+          "from": "coromandel_coast",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "Bay of Bengal"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "sabara",
+          "mode": "sea_coastal",
+          "note": "down the Strait"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "2nd c. CE",
+      "period_start": 100,
+      "period_end": 200,
+      "summary": "Ptolemy's 'Sabara Emporion' near the tip of the Chersonese (sought near Singapore or Melaka) could indicate the Malacca Strait was also used as an east-west corridor, though Ptolemy does not say his informant had been there.",
+      "evidence": "implied",
+      "pages": [
+        "p.82"
+      ],
+      "quotes": [
+        {
+          "text": "the establishment of an emporium thereabouts could indicate that the Malacca Strait was also in use as an east-west trade corridor.",
+          "page": "p.82"
+        }
+      ]
+    },
+    {
+      "key": "ch05_red_sea_sri_lanka",
+      "name": "Red Sea ships begin calling at Sri Lanka",
+      "route_kind": "trade",
+      "waypoints": [
+        "berenike",
+        "bab_el_mandeb",
+        "sri_lanka"
+      ],
+      "legs": [
+        {
+          "from": "berenike",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": "Red Sea"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Red Sea (Graeco-Roman) shipping"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "late 1st-2nd c. CE",
+      "period_start": 70,
+      "period_end": 200,
+      "summary": "Ptolemy's unusually detailed Sri Lanka is taken to mean ships from the Red Sea had just started calling there; Roman coins in Sri Lanka begin only with Vespasian. The island produced ginger, rice, honey and gems.",
+      "evidence": "implied",
+      "pages": [
+        "p.83"
+      ],
+      "quotes": [
+        {
+          "text": "taken to mean that ships from the Red Sea had just started calling there and that information on the island was therefore newsworthy.",
+          "page": "p.83"
+        },
+        {
+          "text": "The few Roman coins found in Sri Lanka appear to support its belated discovery, with no emperors earlier than Vespasian being represented.",
+          "page": "p.83"
+        }
+      ]
+    },
+    {
+      "key": "ch05_himyar_axum_red_sea",
+      "name": "Himyarite and Axumite carriage of Egypt-India trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "malabar",
+        "bab_el_mandeb",
+        "adulis",
+        "berenike"
+      ],
+      "legs": [
+        {
+          "from": "malabar",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "adulis",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "adulis",
+          "to": "berenike",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Himyarites",
+        "Ethiopians of Axum"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Middlemen ousting Graeco-Roman shipping.",
+      "period_label": "2nd-3rd c. CE",
+      "period_start": 150,
+      "period_end": 300,
+      "summary": "As the Red Sea became 'a hostile environment', Himyarites in south Arabia and Axumites on the African shore participated in the Egypt-India maritime trade and may have largely ousted Graeco-Roman shipping.",
+      "evidence": "explicit",
+      "pages": [
+        "p.79"
+      ],
+      "quotes": [
+        {
+          "text": "More seriously for Roman participation in the spice trade, the Red Sea was becoming a hostile environment.",
+          "page": "p.79"
+        },
+        {
+          "text": "Both participated in the maritime trade between Egypt and India and may have largely ousted Graeco-Roman shipping.",
+          "page": "p.79"
+        }
+      ]
+    },
+    {
+      "key": "ch05_trajan_canal",
+      "name": "Trajan's Nile-Suez canal",
+      "route_kind": "trade",
+      "waypoints": [
+        "alexandria",
+        "cairo",
+        "suez"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "cairo",
+          "mode": "river",
+          "note": "Nile"
+        },
+        {
+          "from": "cairo",
+          "to": "suez",
+          "mode": "river",
+          "note": "canal to the Red Sea"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Canal transit between Mediterranean and Red Sea (little evidence of use).",
+      "period_label": "2nd c. CE",
+      "period_start": 100,
+      "period_end": 200,
+      "summary": "Trajan's canal linked the Nile and the Red Sea at Clysma, but little is heard of it actually being used for transit; the Red Sea ports never gained the permanence of inland caravan cities.",
+      "evidence": "explicit",
+      "pages": [
+        "p.79"
+      ],
+      "quotes": [
+        {
+          "text": "Of Trajan’s Nile–Suez canal actually being used for transit between the Mediterranean and the Red Sea little is heard.",
+          "page": "p.79"
+        }
+      ]
+    },
+    {
+      "key": "ch05_tatsin_mission_vietnam",
+      "name": "Ta-t'sin mission to north Vietnam (166 AD)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "levant",
+        "jiaozhi"
+      ],
+      "legs": [
+        {
+          "from": "levant",
+          "to": "jiaozhi",
+          "mode": "unknown",
+          "note": "route unknown; probably not on its own ships"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "self-styled envoys of Marcus Aurelius"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic/trade mission, probably travelling on others' ships.",
+      "period_label": "166 CE",
+      "period_start": 166,
+      "period_end": 166,
+      "summary": "Han annals record a mission from Ta-t'sin ('Syria' or 'the West') reaching north Vietnam in 166 AD. Keay doubts it came under its own sail or truly represented Marcus Aurelius; Roman sources do not mention it.",
+      "evidence": "explicit",
+      "pages": [
+        "p.78"
+      ],
+      "quotes": [
+        {
+          "text": "A mission from Ta-t’sin (‘Syria’ or more vaguely ‘the West’) is noticed in the annals of the Chinese Han dynasty as having reached what is now north Vietnam in 166 AD.",
+          "page": "p.78"
+        }
+      ]
+    },
+    {
+      "key": "ch05_gulf_route_6th_c",
+      "name": "Far Eastern spices to the Roman world via the Gulf (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "sri_lanka",
+        "strait_of_hormuz",
+        "mesopotamia"
+      ],
+      "legs": [
+        {
+          "from": "sri_lanka",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": "from India and possibly Sri Lanka"
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "mesopotamia",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "galanga",
+          "cloves",
+          "camphor"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "late 2nd-6th c. CE",
+      "period_start": 180,
+      "period_end": 550,
+      "summary": "Galen mentions camphor and Aetius (6th c.) galanga and cloves, which Aetius encountered in Mesopotamia; Far Eastern spices were reaching the Roman world via the Gulf from India and possibly Sri Lanka, no longer in Roman hands nor necessarily via the Red Sea.",
+      "evidence": "explicit",
+      "pages": [
+        "p.84"
+      ],
+      "quotes": [
+        {
+          "text": "Far Eastern spices were evidently reaching the Roman world via the Gulf route from India and possibly from Sri Lanka.",
+          "page": "p.84"
+        },
+        {
+          "text": "The trade in spices continued, though probably not in Roman hands nor in Romano-Greek ships under Graeco-Egyptian command, nor necessarily via the Red Sea.",
+          "page": "p.84"
+        }
+      ]
+    },
+    {
+      "key": "ch05_east_to_sri_lanka_cloves",
+      "name": "Clove country and south-east Asia to Sri Lanka (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "palembang",
+        "strait_of_malacca",
+        "sri_lanka"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "palembang",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "palembang",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": "Srivijaya role is conjecture"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "sandalwood",
+          "aloes-wood"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Srivijaya (conjectured)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct shipment to the Sri Lankan entrepot (carriers unknown).",
+      "period_label": "6th c. CE",
+      "period_start": 500,
+      "period_end": 550,
+      "summary": "Cosmas says Sri Lanka received cloves, sandalwood and aloes-wood from the east, from 'the clove country' further away than Tamil Nadu, apparently direct from south-east Asia rather than via Coromandel. He does not say who carried them; Keay notes conjecture focuses on Sumatra's Srivijaya.",
+      "evidence": "explicit",
+      "pages": [
+        "p.84-87"
+      ],
+      "quotes": [
+        {
+          "text": "Presumably, then, these exotica were now reaching the island direct from south-east Asia or, in the case of the silk, perhaps direct from China.",
+          "page": "p.87"
+        },
+        {
+          "text": "Cosmas knows only that ‘the clove country’ is ‘further away’ than Tamil Nadu",
+          "page": "p.87"
+        },
+        {
+          "text": "conjecture may — and will — focus on the emerging pelagic empire of Sumatra’s Srivijaya.",
+          "page": "p.87"
+        }
+      ]
+    },
+    {
+      "key": "ch05_china_sri_lanka_silk",
+      "name": "Tzinista (China) silk to Sri Lanka (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "china",
+        "strait_of_malacca",
+        "sri_lanka"
+      ],
+      "legs": [
+        {
+          "from": "china",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "route not described"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "aloes-wood"
+        ],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "6th c. CE",
+      "period_start": 500,
+      "period_end": 550,
+      "summary": "Cosmas lists Tzinista (China) among the 'furthest east' sources from which Sri Lanka received silk, perhaps shipped direct from China.",
+      "evidence": "explicit",
+      "pages": [
+        "p.84-87"
+      ],
+      "quotes": [
+        {
+          "text": "And from the furthest east, I mean Tzinista [China] and other trading places, it receives silk, aloes-wood, cloves, sandalwood and other products",
+          "page": "p.84-85"
+        }
+      ]
+    },
+    {
+      "key": "ch05_sri_lanka_west_india_coast",
+      "name": "Sri Lanka to Malabar, Calliana and Sind (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "sri_lanka",
+        "cape_comorin",
+        "malabar",
+        "kalyan",
+        "sind"
+      ],
+      "legs": [
+        {
+          "from": "sri_lanka",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "malabar",
+          "mode": "sea_coastal",
+          "note": "'Male' with five pepper ports"
+        },
+        {
+          "from": "malabar",
+          "to": "kalyan",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "kalyan",
+          "to": "sind",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "sandalwood",
+          "aloes-wood",
+          "pepper",
+          "musk",
+          "spikenard"
+        ],
+        "other": [
+          "silk",
+          "copper",
+          "sesame logs",
+          "cloth",
+          "castor",
+          "cottons (Gujarat)"
+        ]
+      },
+      "carriers": [
+        "Sri Lankan ships",
+        "Indian ships"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Entrepot transshipment: Sri Lanka 'passes on' eastern goods to western marts.",
+      "period_label": "6th c. CE",
+      "period_start": 500,
+      "period_end": 550,
+      "summary": "Sri Lanka passed eastern goods westward to the marts 'on this side': the five Malabar pepper ports, Calliana (Kalyan) which exported copper, sesame logs and cloth, and Sind for musk and spikenard. The flow of goods was predominantly east to west.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85",
+        "p.86-87"
+      ],
+      "quotes": [
+        {
+          "text": "and these again are passed on to marts on this side, such as those of Male [Malabar] where the pepper grows, and to Calliana [Kalyan, in Mumbai] which exports copper and sesame logs and cloth for making dresses",
+          "page": "p.85"
+        },
+        {
+          "text": "And to Sindu [Sind] also, where musk and castor is procured and androstachys [spikenard]",
+          "page": "p.85"
+        },
+        {
+          "text": "The movement of goods is predominantly from east to west",
+          "page": "p.86"
+        }
+      ]
+    },
+    {
+      "key": "ch05_sri_lanka_persia",
+      "name": "Sri Lanka to Persia (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "sri_lanka",
+        "strait_of_hormuz",
+        "persia"
+      ],
+      "legs": [
+        {
+          "from": "sri_lanka",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "persia",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "sandalwood",
+          "aloes-wood"
+        ],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [
+        "Persian ships",
+        "Sri Lankan ships"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Entrepot transshipment.",
+      "period_label": "6th c. CE",
+      "period_start": 500,
+      "period_end": 550,
+      "summary": "Persian ships frequented Sri Lanka and the island passed eastern produce on to Persia.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85-86"
+      ],
+      "quotes": [
+        {
+          "text": "and to Persia and the Homerite [Himyarite, i.e. South Arabian] country, and to Adule [Adulis, on the Red Sea’s Ethiopian coast].",
+          "page": "p.85"
+        },
+        {
+          "text": "Ships from India, Persia and Ethiopia frequent its ports, though none apparently from Egypt or the Roman world.",
+          "page": "p.86"
+        }
+      ]
+    },
+    {
+      "key": "ch05_sri_lanka_himyar",
+      "name": "Sri Lanka to the Himyarite country (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "sri_lanka",
+        "himyar"
+      ],
+      "legs": [
+        {
+          "from": "sri_lanka",
+          "to": "himyar",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "sandalwood",
+          "aloes-wood"
+        ],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Entrepot transshipment.",
+      "period_label": "6th c. CE",
+      "period_start": 500,
+      "period_end": 550,
+      "summary": "Cosmas lists the Homerite (Himyarite, south Arabian) country among destinations of goods passed on from Sri Lanka.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85"
+      ],
+      "quotes": [
+        {
+          "text": "and to Persia and the Homerite [Himyarite, i.e. South Arabian] country",
+          "page": "p.85"
+        }
+      ]
+    },
+    {
+      "key": "ch05_sri_lanka_adulis",
+      "name": "Sri Lanka to Adulis (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "sri_lanka",
+        "bab_el_mandeb",
+        "adulis"
+      ],
+      "legs": [
+        {
+          "from": "sri_lanka",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "adulis",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "sandalwood",
+          "aloes-wood"
+        ],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [
+        "Ethiopian ships",
+        "Sri Lankan ships"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Entrepot transshipment.",
+      "period_label": "6th c. CE",
+      "period_start": 500,
+      "period_end": 550,
+      "summary": "Ethiopian ships frequented Sri Lanka and goods were passed on to Adulis on the Red Sea's Ethiopian coast; no Egyptian or Roman ships apparently called.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85-86"
+      ],
+      "quotes": [
+        {
+          "text": "and to Adule [Adulis, on the Red Sea’s Ethiopian coast].",
+          "page": "p.85"
+        },
+        {
+          "text": "Ships from India, Persia and Ethiopia frequent its ports, though none apparently from Egypt or the Roman world.",
+          "page": "p.86"
+        }
+      ]
+    },
+    {
+      "key": "ch05_kaveripatnam_sri_lanka",
+      "name": "Coromandel (Kaveripatnam) to Sri Lanka (6th c.)",
+      "route_kind": "trade",
+      "waypoints": [
+        "kaveripattinam",
+        "palk_strait",
+        "sri_lanka"
+      ],
+      "legs": [
+        {
+          "from": "kaveripattinam",
+          "to": "palk_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "palk_strait",
+          "to": "sri_lanka",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "tortoiseshell",
+          "alabandenum"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "6th c. CE",
+      "period_start": 500,
+      "period_end": 550,
+      "summary": "Two Coromandel ports, one of them Kaveripatnam, sent tortoiseshell and 'alabandenum' to Sri Lanka - but not the eastern cloves, sandalwood, aloes-wood or silk, implying those came direct from south-east Asia.",
+      "evidence": "explicit",
+      "pages": [
+        "p.87"
+      ],
+      "quotes": [
+        {
+          "text": "two Coromandel ports, one of them Kaveripatnam at the mouth of the Kaveri river in Tamil Nadu, send to Sri Lanka tortoiseshell and something called ‘alabandenum’, but not the cloves, sandalwood, aloes-wood and silk.",
+          "page": "p.87"
+        }
+      ]
+    },
+    {
+      "key": "ch05_cosmas_voyage",
+      "name": "Voyage of Cosmas Indicopleustes from the Red Sea to Sri Lanka",
+      "route_kind": "voyage",
+      "waypoints": [
+        "alexandria",
+        "suez",
+        "bab_el_mandeb",
+        "sri_lanka"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "suez",
+          "mode": "unknown",
+          "note": "to an unnamed Red Sea port (Clysma used as proxy)"
+        },
+        {
+          "from": "suez",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": "Red Sea"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Cosmas Indicopleustes (merchant-mariner)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "Sri Lanka lies 'about five days and nights sailing from the continent'",
+      "method": "Merchant voyage",
+      "period_label": "early-mid 6th c. CE",
+      "period_start": 520,
+      "period_end": 550,
+      "summary": "Cosmas, an Alexandrian merchant-mariner, sailed from the Red Sea to Sri Lanka in the wake of the Periplus, earning the name 'India-sailor', before returning to Alexandria to write his Christian Topography with its book on Taprobane.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85-86"
+      ],
+      "quotes": [
+        {
+          "text": "Other references make it clear that he had sailed from the Red Sea and that, as a merchant-mariner following in the wake of the Periplus, he had earned both his sea-legs and his name, or nickname, of Indicopleustes — ‘the India-sailor’.",
+          "page": "p.85"
+        },
+        {
+          "text": "It lies out in the ocean ‘about five days and nights sailing from the continent’",
+          "page": "p.86"
+        }
+      ]
+    }
+  ]
+}

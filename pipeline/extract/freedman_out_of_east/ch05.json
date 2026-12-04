@@ -1,0 +1,1467 @@
+{
+ "book_id": "freedman_out_of_east",
+ "chapter": {
+  "number": 5,
+  "label": "Chapter 5",
+  "title": "Scarcity, Abundance, and Profit",
+  "pdf_pages": [
+   136,
+   151
+  ],
+  "printed_pages": "PDF 136-151",
+  "summary": "Freedman asks how medieval Europeans explained the high price of spices: as intrinsic rarity, as 'circumstantial' rarity (legends of snakes guarding the pepper forests of India, birds' nests of cinnamon in Arabia), or as artificial scarcity created by the many middlemen, mostly Muslim, on a long and fragmented import route. Fourteenth-century visitors to India (Odoric of Pordenone, Jordan of Sévérac, John of Marignolli) described pepper as an ordinary, abundant crop of the Malabar Coast exported through Quilon, while Niccolò de' Conti added Sumatra as a pepper source. Martin Behaim's 1492 globe spells out a twelve-stage relay from 'Java Major' through Ceylon, the Golden Khersonese, Taprobane, Aden, Cairo, Venice, Frankfurt and Bruges to Germany, blaming tolls and markups at each transfer. Freedman argues that it was fantasies of limitless Asian abundance (Polo's golden roofs of Japan, Zaiton's vast pepper imports) more than accurate knowledge that drove da Gama, Columbus and Magellan to seek the spice lands directly, and that the profits of the first Portuguese voyages bore out the gamble.",
+  "period_label": "5th c. BCE legends to the Portuguese India voyages (1500-1634); focus 13th-15th c.",
+  "period_start": -450,
+  "period_end": 1634
+ },
+ "places": [
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [
+    "Malabar"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "region",
+   "role": "The pepper country described by Marco Polo, Odoric, Jordan of Sévérac and John of Marignolli; Odoric says pepper grows nowhere else and that the pepper forest stretches eighteen days' travel. Conti adds ginger, brazil and cinnamon growing there.",
+   "spices": [
+    "pepper",
+    "ginger",
+    "cinnamon",
+    "brazilwood"
+   ],
+   "pages": [
+    "PDF 143",
+    "PDF 144-146"
+   ],
+   "quote": {
+    "text": "on the Malabar Coast of India, pepper is as plentiful as grain is in Europe.",
+    "page": "PDF 143"
+   }
+  },
+  {
+   "key": "quilon",
+   "name": "Quilon",
+   "historical_names": [
+    "Quilon"
+   ],
+   "modern_location": "Kollam, Kerala, India",
+   "type": "port",
+   "lat": 8.89,
+   "lon": 76.59,
+   "coord_confidence": "exact",
+   "role": "Port through which, according to John of Marignolli, the world's entire supply of pepper was exported.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 145"
+   ],
+   "quote": {
+    "text": "the entire world's supply of pepper comes from India and adds that it is exported through the Indian port of Quilon on the Malabar Coast.",
+    "page": "PDF 145"
+   }
+  },
+  {
+   "key": "india",
+   "name": "India",
+   "historical_names": [
+    "India",
+    "the Three Indias"
+   ],
+   "modern_location": "Indian subcontinent",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 78.0,
+   "coord_confidence": "region",
+   "role": "In Isidore of Seville's legend, the land of pepper forests 'on the side of Mount Caucasus' guarded by serpents that natives drive off with fire; also the land of snake-guarded diamond gorges.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 139-140",
+    "PDF 142"
+   ],
+   "quote": {
+    "text": "The pepper tree grows in India on the side of Mount Caucasus exposed to the sun.",
+    "page": "PDF 140"
+   }
+  },
+  {
+   "key": "arabia",
+   "name": "Arabia",
+   "historical_names": [
+    "Arabia"
+   ],
+   "modern_location": "Arabian Peninsula",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 45.0,
+   "coord_confidence": "region",
+   "role": "In Herodotus' legends, the land where frankincense is guarded by snakes, cassia by bat-like creatures, and cinnamon is got from birds' nests in inaccessible mountains; Pausanias places balsam surrounded by vipers here.",
+   "spices": [
+    "cinnamon",
+    "cassia",
+    "frankincense",
+    "balsam"
+   ],
+   "pages": [
+    "PDF 140-141"
+   ],
+   "quote": {
+    "text": "Cinnamon does not have perilous guardians, but it grows in inaccessible mountains in Arabia.",
+    "page": "PDF 140"
+   }
+  },
+  {
+   "key": "chios",
+   "name": "Chios",
+   "historical_names": [
+    "Chios"
+   ],
+   "modern_location": "Chios, Greece",
+   "type": "island",
+   "lat": 38.25,
+   "lon": 26.0,
+   "coord_confidence": "exact",
+   "role": "Sole source of mastic, a resin highly valued in medieval medicine; Freedman's example of a rare substance whose value later collapsed.",
+   "spices": [
+    "mastic"
+   ],
+   "pages": [
+    "PDF 137-138"
+   ],
+   "quote": {
+    "text": "mastic has never been transplanted and it still grows only in Chios (and only in southern Chios at that)",
+    "page": "PDF 138"
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java ('Java Major')",
+   "historical_names": [
+    "Java Major"
+   ],
+   "modern_location": "Java, Indonesia (Freedman notes Behaim's 'Java Major' may be Borneo)",
+   "type": "island",
+   "lat": -7.5,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "First stage of Behaim's twelve-stage chain: islanders collect spices from other islands and sell them to merchants from Ceylon. Conti travelled as far east as Java.",
+   "spices": [],
+   "pages": [
+    "PDF 145",
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "First the inhabitants of the island he calls \"Java Major\" (Java or perhaps Borneo), collect spices from other islands and sell them to merchants coming from Ceylon.",
+    "page": "PDF 147"
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [
+    "Ceylon"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Second stage in Behaim's chain, where spices brought from Java Major are sold to traders from the Golden Khersonese.",
+   "spices": [],
+   "pages": [
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "golden_khersonese",
+   "name": "Golden Khersonese",
+   "historical_names": [
+    "Golden Khersonese",
+    "Golden Chersonese"
+   ],
+   "modern_location": "Possibly the Malay Peninsula (legendary)",
+   "type": "region",
+   "lat": 4.0,
+   "lon": 102.0,
+   "coord_confidence": "region",
+   "role": "Legendary land whose traders buy spices in Ceylon in Behaim's chain; Freedman suggests a dim reflection of the Malay Peninsula.",
+   "spices": [],
+   "pages": [
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "the legendary \"Golden Khersonese,\" which may be a dim reflection of the Malay Peninsula",
+    "page": "PDF 147"
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra ('Taprobane')",
+   "historical_names": [
+    "Taprobane"
+   ],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "island",
+   "lat": -0.5,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Conti knew pepper grew in 'Taprobane' (Sumatra) as well as India; in Behaim's chain merchants of Taprobane take the spices onward before Muslims carry them west.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 146-147"
+   ],
+   "quote": {
+    "text": "Conti was aware that it grows in \"Taprobane\" (here meaning Sumatra) as well as in India.",
+    "page": "PDF 146"
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "Aden"
+   ],
+   "modern_location": "Aden, Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Entry point of the westward Muslim leg in Behaim's chain; in Columbus' notes a port teeming with ships carrying aromatics.",
+   "spices": [],
+   "pages": [
+    "PDF 147",
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "The port of Aden teems with \"many ships carrying aromatics.\"",
+    "page": "PDF 149"
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Strait between Yemen and Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for mapping the Aden-Cairo leg; not named in the text.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [
+    "Cairo"
+   ],
+   "modern_location": "Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Muslim transfer point between Aden and Venice in Behaim's chain.",
+   "spices": [],
+   "pages": [
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "Behaim becomes more accurate as the spices are brought westward by the \"heathen Mohammedans\" via Aden and Cairo.",
+    "page": "PDF 147"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [
+    "Venice"
+   ],
+   "modern_location": "Venice, Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "European distribution point in Behaim's chain; home of Niccolò de' Conti; da Gama's second voyage brought back as much spice as Venice obtained in an average year.",
+   "spices": [],
+   "pages": [
+    "PDF 138",
+    "PDF 145",
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "Da Gama's second voyage to India in 1502–3 resulted in the acquisition of 1,700 tons of spices, equivalent to what Venice obtained in an average year",
+    "page": "PDF 138"
+   }
+  },
+  {
+   "key": "frankfurt",
+   "name": "Frankfurt",
+   "historical_names": [
+    "Frankfurt"
+   ],
+   "modern_location": "Frankfurt am Main, Germany",
+   "type": "inland_city",
+   "lat": 50.11,
+   "lon": 8.68,
+   "coord_confidence": "exact",
+   "role": "Distribution stage after Venice in Behaim's chain.",
+   "spices": [],
+   "pages": [
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bruges",
+   "name": "Bruges",
+   "historical_names": [
+    "Bruges"
+   ],
+   "modern_location": "Bruges, Belgium",
+   "type": "inland_city",
+   "lat": 51.21,
+   "lon": 3.22,
+   "coord_confidence": "exact",
+   "role": "Penultimate distribution stage in Behaim's chain before retailers in Germany.",
+   "spices": [],
+   "pages": [
+    "PDF 147"
+   ],
+   "quote": {
+    "text": "The remaining steps involve the distribution of spices by way of Venice, Frankfurt, Bruges, and finally to retailers in Germany.",
+    "page": "PDF 147"
+   }
+  },
+  {
+   "key": "germany",
+   "name": "Germany (Behaim's Nuremberg)",
+   "historical_names": [
+    "Germany"
+   ],
+   "modern_location": "Germany (point placed at Nuremberg, where Behaim worked)",
+   "type": "region",
+   "lat": 49.45,
+   "lon": 11.08,
+   "coord_confidence": "region",
+   "role": "Final destination of Behaim's twelve-stage chain, where spices 'cost their weight in gold'.",
+   "spices": [],
+   "pages": [
+    "PDF 146-147"
+   ],
+   "quote": {
+    "text": "One must know that the spices from the islands in East India must pass through many hands before they come here to our land. … No wonder spices for us cost their weight in gold.",
+    "page": "PDF 147"
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Zaiton",
+   "historical_names": [
+    "Zaiton"
+   ],
+   "modern_location": "Quanzhou, Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "In Marco Polo's account, China's great pepper-importing port, receiving a hundred times as much as Alexandria.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "It imports all that pepper into Zaiton, a hundred times as much as Alexandria receives.",
+    "page": "PDF 149"
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [
+    "Alexandria"
+   ],
+   "modern_location": "Alexandria, Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Mediterranean pepper market used by Marco Polo as the yardstick for Zaiton's far larger imports.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hangzhou",
+   "name": "Quinsay",
+   "historical_names": [
+    "Quinsay"
+   ],
+   "modern_location": "Hangzhou, China",
+   "type": "inland_city",
+   "lat": 30.27,
+   "lon": 120.15,
+   "coord_confidence": "exact",
+   "role": "Polo's example of China's man-made wealth: a hundred miles round with twelve thousand bridges.",
+   "spices": [],
+   "pages": [
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "Quinsay is one hundred miles in circumference and has twelve thousand bridges.",
+    "page": "PDF 149"
+   }
+  },
+  {
+   "key": "japan",
+   "name": "Japan (Cipangu)",
+   "historical_names": [
+    "Japan"
+   ],
+   "modern_location": "Japan",
+   "type": "region",
+   "lat": 36.0,
+   "lon": 138.0,
+   "coord_confidence": "region",
+   "role": "Polo's land of golden roofs, a lure in recruiting for Columbus' first voyage; wrongly listed by Behaim as a spice-producing land.",
+   "spices": [],
+   "pages": [
+    "PDF 143",
+    "PDF 147-149"
+   ],
+   "quote": {
+    "text": "Marco Polo's golden roofs of Japan are a classic example of overpromising.",
+    "page": "PDF 148"
+   }
+  },
+  {
+   "key": "east_indies",
+   "name": "East Indies (islands south of China)",
+   "historical_names": [
+    "the Indies",
+    "islands south of China"
+   ],
+   "modern_location": "Maritime Southeast Asia",
+   "type": "region",
+   "lat": -2.0,
+   "lon": 115.0,
+   "coord_confidence": "region",
+   "role": "In Columbus' marginal notes, islands with 'infinite spices', 'whitest pepper' and abundant perfumes.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 148-149"
+   ],
+   "quote": {
+    "text": "The islands south of China (the East Indies) have \"infinite spices,\" \"whitest pepper,\" and \"perfumes in abundance.\"",
+    "page": "PDF 149"
+   }
+  },
+  {
+   "key": "china",
+   "name": "China",
+   "historical_names": [
+    "Cathay"
+   ],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 34.0,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Where John of Marignolli stayed before India; in Polo's account productive on a gargantuan scale and a huge importer of pepper.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "PDF 145",
+    "PDF 149"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "europe",
+   "name": "Europe (unspecified)",
+   "historical_names": [],
+   "modern_location": "Western Europe (representative point)",
+   "type": "region",
+   "lat": 45.5,
+   "lon": 9.0,
+   "coord_confidence": "region",
+   "role": "Unspecified European end-point of returning travellers (Marignolli, Conti).",
+   "spices": [],
+   "pages": [
+    "PDF 145"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "egypt",
+   "name": "Egypt",
+   "historical_names": [
+    "Egypt"
+   ],
+   "modern_location": "Egypt",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 31.0,
+   "coord_confidence": "region",
+   "role": "Where Conti was forced to convert to Islam; in Joinville's legend, where the Nile brings down aloe wood and cinnamon from paradise.",
+   "spices": [
+    "cinnamon",
+    "aloe wood"
+   ],
+   "pages": [
+    "PDF 143",
+    "PDF 145"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "earthly_paradise",
+   "name": "Earthly Paradise (legendary source of the Nile)",
+   "historical_names": [
+    "paradise"
+   ],
+   "modern_location": "Imaginary; point placed on the upper Nile for mapping only",
+   "type": "region",
+   "lat": 10.0,
+   "lon": 32.0,
+   "coord_confidence": "region",
+   "role": "Legendary source from which, in Joinville's account, the Nile carries aloe wood and cinnamon down to Egypt.",
+   "spices": [
+    "cinnamon",
+    "aloe wood"
+   ],
+   "pages": [
+    "PDF 143"
+   ],
+   "quote": {
+    "text": "how the Nile brings down from paradise pieces of aloe wood and cinnamon that fall into it just as regular trees drop unexciting branches into European rivers.",
+    "page": "PDF 143"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [
+    "Lisbon"
+   ],
+   "modern_location": "Lisbon, Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Departure point of Portuguese ships bound for India, 28 percent of which were lost at sea between 1500 and 1634; named (perhaps in error) as the return port of Magellan's survivors.",
+   "spices": [],
+   "pages": [
+    "PDF 138"
+   ],
+   "quote": {
+    "text": "Between 1500 and 1634, 28 percent of all ships that set out from Portugal bound for India were lost at sea",
+    "page": "PDF 138"
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "Western Cape, South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for mapping the Portugal-India sea route; not named in this chapter.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Seville, Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Placeholder Spanish departure point for Magellan's fleet (not named in the book).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_magellan",
+   "name": "Strait of Magellan",
+   "historical_names": [],
+   "modern_location": "Southern Chile",
+   "type": "strait",
+   "lat": -53.5,
+   "lon": -70.5,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for mapping Magellan's passage around South America (described in ch. 8).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Spice Islands (Moluccas)",
+   "historical_names": [
+    "Spice Islands"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Goal of Magellan's voyage (named in ch. 8, not in this chapter).",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vijayanagar",
+   "name": "Vijayanagar ('Bezengalia')",
+   "historical_names": [
+    "Bezengalia"
+   ],
+   "modern_location": "Hampi area, Karnataka, India",
+   "type": "region",
+   "lat": 15.33,
+   "lon": 76.46,
+   "coord_confidence": "region",
+   "role": "Southern Indian kingdom identified by Conti as the source of diamonds.",
+   "spices": [],
+   "pages": [
+    "PDF 146"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch05_behaim_twelve_stages",
+   "name": "Behaim's twelve-stage spice relay from Java Major to Germany (1492 globe)",
+   "route_kind": "trade",
+   "waypoints": [
+    "java",
+    "sri_lanka",
+    "golden_khersonese",
+    "sumatra",
+    "aden",
+    "bab_el_mandeb",
+    "cairo",
+    "venice",
+    "frankfurt",
+    "bruges",
+    "germany"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": "Spices gathered from 'other islands' by the people of Java Major, sold to merchants coming from Ceylon."
+    },
+    {
+     "from": "sri_lanka",
+     "to": "golden_khersonese",
+     "mode": "unknown",
+     "note": "Sold in Ceylon to traders from the Golden Khersonese (possibly the Malay Peninsula)."
+    },
+    {
+     "from": "golden_khersonese",
+     "to": "sumatra",
+     "mode": "unknown",
+     "note": "Transferred again to merchants from Taprobane (probably Sumatra); Freedman calls this eastern stretch 'sophisticated, if inaccurate'."
+    },
+    {
+     "from": "sumatra",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "Brought westward by 'heathen Mohammedans'."
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "Chokepoint added for mapping."
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cairo",
+     "mode": "unknown",
+     "note": "Red Sea and overland to Cairo; the text names only Aden and Cairo."
+    },
+    {
+     "from": "cairo",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Across the Mediterranean; no Egyptian port named."
+    },
+    {
+     "from": "venice",
+     "to": "frankfurt",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "frankfurt",
+     "to": "bruges",
+     "mode": "unknown",
+     "note": ""
+    },
+    {
+     "from": "bruges",
+     "to": "germany",
+     "mode": "land",
+     "note": "To retailers in Germany."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (unspecified)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "inhabitants of Java Major",
+    "merchants of Ceylon",
+    "traders of the Golden Khersonese",
+    "merchants of Taprobane",
+    "Muslim ('heathen Mohammedans') merchants",
+    "Venetian and German distributors"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay of repeated sales between merchant groups, with customs levies and private markups at each of twelve transfer points.",
+   "period_label": "Late 15th c. (as understood in 1492)",
+   "period_start": 1450,
+   "period_end": 1492,
+   "summary": "Martin Behaim's 1492 Nuremberg globe explains the high price of spices not by rarity but by transaction costs: spices pass through twelve stages, from Java Major via Ceylon, the Golden Khersonese and Taprobane, then westward with Muslim merchants via Aden and Cairo, and on through Venice, Frankfurt and Bruges to German retailers. Freedman judges the eastern part a meandering and inaccurate picture, the western part more accurate. Tolls and profits at every transfer produce an 'astronomical' markup.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 146-147"
+   ],
+   "quotes": [
+    {
+     "text": "There are no fewer than twelve stages that spices have to pass through before arriving in Behaim's native Germany.",
+     "page": "PDF 147"
+    },
+    {
+     "text": "The many points of transfer in the shipment of spices from their origins in Asia to the consumer in Europe offer opportunities for governments and traders to profit, elevating the price at each step of the route.",
+     "page": "PDF 146"
+    }
+   ]
+  },
+  {
+   "key": "ch05_quilon_pepper_export",
+   "name": "Malabar pepper exported through Quilon (John of Marignolli)",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "quilon"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "quilon",
+     "mode": "unknown",
+     "note": "From the pepper orchards to the export port; onward destinations not named."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Marco Polo reports the pepper harvest from May through July (PDF 144).",
+   "duration": "",
+   "method": "Cultivated pepper harvested 'in a prosaic way' and exported through a single port.",
+   "period_label": "Mid-14th c.",
+   "period_start": 1340,
+   "period_end": 1353,
+   "summary": "John of Marignolli, who saw pepper harvested in India, held that the whole world's supply of pepper came from India and was exported through Quilon on the Malabar Coast. Freedman uses this and Odoric's eighteen-day pepper forest to show that by the fourteenth century visitors portrayed pepper as an abundant, ordinary crop.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 144-145"
+   ],
+   "quotes": [
+    {
+     "text": "the entire world's supply of pepper comes from India and adds that it is exported through the Indian port of Quilon on the Malabar Coast.",
+     "page": "PDF 145"
+    },
+    {
+     "text": "the unique pepper forest extends as far as a man can travel in eighteen days, so the supply is in fact immense.",
+     "page": "PDF 144"
+    }
+   ]
+  },
+  {
+   "key": "ch05_marignolli_journey",
+   "name": "John of Marignolli's mission: China, India and return to Europe",
+   "route_kind": "voyage",
+   "waypoints": [
+    "china",
+    "quilon",
+    "europe"
+   ],
+   "legs": [
+    {
+     "from": "china",
+     "to": "quilon",
+     "mode": "unknown",
+     "note": "After a long stay in China he went to India; Quilon is the Indian place he names in connection with pepper."
+    },
+    {
+     "from": "quilon",
+     "to": "europe",
+     "mode": "unknown",
+     "note": "Returned to Europe in 1353; route not given."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper (observed)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Franciscan missionary (John of Marignolli)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Missionary travel bringing eyewitness knowledge of pepper cultivation back to Europe.",
+   "period_label": "c. 1340-1353",
+   "period_start": 1338,
+   "period_end": 1353,
+   "summary": "The Franciscan John of Marignolli returned to Europe in 1353 after long stays first in China and then India, where he saw pepper harvested. This is a missionary journey, not a commercial one, and it carried knowledge rather than spices. Freedman calls him the most naturalistic observer of pepper. The book does not give his route; the waypoints are implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 145"
+   ],
+   "quotes": [
+    {
+     "text": "The Franciscan missionary John of Marignolli returned to Europe in 1353 after a long stay in first China and then India.",
+     "page": "PDF 145"
+    }
+   ]
+  },
+  {
+   "key": "ch05_conti_travels",
+   "name": "Niccolò de' Conti's travels to India and Java",
+   "route_kind": "voyage",
+   "waypoints": [
+    "venice",
+    "egypt",
+    "malabar",
+    "sumatra",
+    "java",
+    "europe"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "egypt",
+     "mode": "unknown",
+     "note": "Conti was forced to convert to Islam while in Egypt; sequence implied."
+    },
+    {
+     "from": "egypt",
+     "to": "malabar",
+     "mode": "unknown",
+     "note": "He reports on Malabar's pepper, ginger, brazil and cinnamon."
+    },
+    {
+     "from": "malabar",
+     "to": "sumatra",
+     "mode": "unknown",
+     "note": "He knew pepper grew in Taprobane (Sumatra)."
+    },
+    {
+     "from": "sumatra",
+     "to": "java",
+     "mode": "unknown",
+     "note": "Travelled 'as far east as Java'."
+    },
+    {
+     "from": "java",
+     "to": "europe",
+     "mode": "unknown",
+     "note": "Returned around 1440 after twenty-five years; debriefed by Poggio Bracciolini."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger",
+     "cinnamon",
+     "brazilwood"
+    ],
+    "other": [
+     "diamonds (reported)"
+    ]
+   },
+   "carriers": [
+    "Venetian merchant (Niccolò de' Conti)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Twenty-five years away (returned c. 1440)",
+   "method": "Merchant travel; source of information on spice origins rather than a described cargo route.",
+   "period_label": "c. 1415-1440",
+   "period_start": 1415,
+   "period_end": 1440,
+   "summary": "The Venetian merchant Niccolò de' Conti spent twenty-five years travelling to India and as far east as Java, returning around 1440. His reports confirmed Polo on China and the islands east of India, added Sumatra as a pepper source, and described Malabar's spices and harmless serpents. The book gives no itinerary here, so the order of waypoints is implied.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 145-146"
+   ],
+   "quotes": [
+    {
+     "text": "The Venetian merchant Niccolò de' Conti, who traveled to India and as far east as Java, returned to Europe around 1440 after having been away for twenty-five years.",
+     "page": "PDF 145"
+    },
+    {
+     "text": "The serpents in Malabar (where along with pepper, ginger, brazil nut, and cinnamon also flourish) are not very formidable",
+     "page": "PDF 146"
+    }
+   ]
+  },
+  {
+   "key": "ch05_polo_pepper_zaiton",
+   "name": "Pepper imports into Zaiton (Marco Polo)",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "quanzhou"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "quanzhou",
+     "mode": "sea_open",
+     "note": "Origin not stated in this passage; Polo describes pepper as a crop of Malabar (PDF 144)."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bulk import into the Chinese market.",
+   "period_label": "Late 13th c.",
+   "period_start": 1275,
+   "period_end": 1295,
+   "summary": "Marco Polo claimed that China imported pepper into Zaiton on a vast scale, a hundred times what Alexandria received. Freedman cites it as part of Polo's picture of China as productive on a gargantuan scale. The passage does not name the pepper's origin; Malabar is implied from Polo's description of pepper growing there.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 149"
+   ],
+   "quotes": [
+    {
+     "text": "It imports all that pepper into Zaiton, a hundred times as much as Alexandria receives.",
+     "page": "PDF 149"
+    }
+   ]
+  },
+  {
+   "key": "ch05_polo_pepper_alexandria",
+   "name": "Pepper to Alexandria (Polo's point of comparison)",
+   "route_kind": "trade",
+   "waypoints": [
+    "malabar",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "malabar",
+     "to": "alexandria",
+     "mode": "unknown",
+     "note": "Route not described; implied by Polo's comparison."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Late 13th c.",
+   "period_start": 1275,
+   "period_end": 1295,
+   "summary": "Polo uses Alexandria's pepper receipts as the European-facing yardstick, a hundredth of what Zaiton took. The route is implied, not described.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 149"
+   ],
+   "quotes": [
+    {
+     "text": "It imports all that pepper into Zaiton, a hundred times as much as Alexandria receives.",
+     "page": "PDF 149"
+    }
+   ]
+  },
+  {
+   "key": "ch05_aden_aromatics_columbus",
+   "name": "Ships carrying aromatics to Aden (Columbus' notes)",
+   "route_kind": "trade",
+   "waypoints": [
+    "east_indies",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "east_indies",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": "Origin implied from the same notes' 'infinite spices' of the islands south of China."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aromatics"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Late 15th c. (Columbus' reading notes)",
+   "period_start": 1480,
+   "period_end": 1492,
+   "summary": "Columbus' marginal notes on Polo, d'Ailly and Pius II picture Aden teeming with ships carrying aromatics and the islands south of China full of 'infinite spices'. The link is Columbus' imagined geography of Asian abundance, not a described trade route.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 148-149"
+   ],
+   "quotes": [
+    {
+     "text": "The port of Aden teems with \"many ships carrying aromatics.\"",
+     "page": "PDF 149"
+    }
+   ]
+  },
+  {
+   "key": "ch05_joinville_nile_paradise",
+   "name": "Legendary Nile delivery of aloe wood and cinnamon from paradise (Joinville)",
+   "route_kind": "trade",
+   "waypoints": [
+    "earthly_paradise",
+    "egypt"
+   ],
+   "legs": [
+    {
+     "from": "earthly_paradise",
+     "to": "egypt",
+     "mode": "river",
+     "note": "Imagined: the Nile carries spice wood down from paradise."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "aloe wood",
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Legendary natural supply by river (no human carriers).",
+   "period_label": "13th c. (Joinville)",
+   "period_start": 1250,
+   "period_end": 1309,
+   "summary": "Legendary and imagined: recalling an earlier-quoted passage from Joinville, Freedman notes the belief that the Nile brought aloe wood and cinnamon down from the earthly paradise, as ordinary branches fall into European rivers. He uses it to illustrate the idea that what is rare in Europe is commonplace at its source. route_kind 'trade' is used only for want of a better category; this is an imagined supply, not a trade route.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 143"
+   ],
+   "quotes": [
+    {
+     "text": "how the Nile brings down from paradise pieces of aloe wood and cinnamon that fall into it just as regular trees drop unexciting branches into European rivers.",
+     "page": "PDF 143"
+    }
+   ]
+  },
+  {
+   "key": "ch05_dagama_first_voyage",
+   "name": "Vasco da Gama's first voyage to India (1497-99)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "malabar",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Cape added for mapping; not named in this chapter."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "The text says only 'India'."
+    },
+    {
+     "from": "malabar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "Less than half the crew returned."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (sought)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "1497-99",
+   "method": "Exploratory voyage to bypass Muslim-controlled Mediterranean entrepôts.",
+   "period_label": "1497-1499",
+   "period_start": 1497,
+   "period_end": 1499,
+   "summary": "Freedman cites da Gama's first voyage to show the deadly risk of seeking spices at the source: fewer than half the crew came back. Such a voyage only made sense if spices were believed abundant and cheap in India and dear in Europe only because of Muslim middlemen.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "less than half of Vasco da Gama's crew returned from his first voyage to India in 1497–99.",
+     "page": "PDF 138"
+    }
+   ]
+  },
+  {
+   "key": "ch05_dagama_second_voyage",
+   "name": "Vasco da Gama's second voyage: 1,700 tons of spices (1502-3)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "malabar",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Cape added for mapping."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "The text says only 'India'."
+    },
+    {
+     "from": "malabar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Return with spices."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (1,700 tons)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "1502-3",
+   "method": "Direct purchase at source, cutting out intermediaries.",
+   "period_label": "1502-1503",
+   "period_start": 1502,
+   "period_end": 1503,
+   "summary": "Da Gama's second voyage brought back 1,700 tons of spices, as much as Venice obtained in an average year, at a profit of some 400 percent. Freedman cites it as proof that spice prices at the source really were low enough to justify the long voyage.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "Da Gama's second voyage to India in 1502–3 resulted in the acquisition of 1,700 tons of spices, equivalent to what Venice obtained in an average year, and the profit realized was something on the order of 400 percent.",
+     "page": "PDF 138"
+    }
+   ]
+  },
+  {
+   "key": "ch05_portugal_india_run",
+   "name": "Portuguese ships bound for India, 1500-1634",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Cape added for mapping."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": "Destination given only as 'India'; Malabar used as representative point."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Regular state-sponsored sailings; 28 percent of ships lost at sea.",
+   "period_label": "1500-1634",
+   "period_start": 1500,
+   "period_end": 1634,
+   "summary": "Even after the pioneering voyages, the run from Portugal to India stayed perilous: 28 percent of ships that set out between 1500 and 1634 were lost at sea, not counting deaths from disease and malnutrition. Freedman uses this to show what level of expected profit was needed to justify the trade.",
+   "evidence": "explicit",
+   "pages": [
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "Between 1500 and 1634, 28 percent of all ships that set out from Portugal bound for India were lost at sea",
+     "page": "PDF 138"
+    }
+   ]
+  },
+  {
+   "key": "ch05_magellan_circumnavigation",
+   "name": "Magellan's fleet: first circumnavigation (1519-22)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "strait_of_magellan",
+    "moluccas",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "strait_of_magellan",
+     "mode": "sea_open",
+     "note": "Departure port not named in the book; the Spanish commission is described in ch. 8."
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": "Across the Pacific (ch. 8)."
+    },
+    {
+     "from": "moluccas",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "Return route not described; cape added for mapping."
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "The book says the 18 survivors 'made it back to Lisbon'."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish-commissioned fleet"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyage westward to the Spice Islands.",
+   "period_label": "1519-1522",
+   "period_start": 1519,
+   "period_end": 1522,
+   "summary": "Freedman gives Magellan's circumnavigation as another measure of the risk of seeking spices at the source: about 260 men set out and only 18 returned. Here the chapter mentions only the departure and the survivors' return; the westward route via South America to the Spice Islands comes from ch. 8. The book's 'back to Lisbon' differs from the Spanish return (Seville/Sanlúcar) generally reported.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 138"
+   ],
+   "quotes": [
+    {
+     "text": "The first circumnavigation of the globe by Magellan's ships set out with something on the order of 260 men, but only 18 made it back to Lisbon.",
+     "page": "PDF 138"
+    }
+   ]
+  },
+  {
+   "key": "ch05_columbus_first_voyage_lure",
+   "name": "Columbus' first voyage, recruited with the lure of golden-roofed Asia",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "japan"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "japan",
+     "mode": "sea_open",
+     "note": "Intended, not achieved: Columbus sailed west expecting Japan and the Great Khan's lands. Departure port not named; Seville is a placeholder for Spain."
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cinnamon",
+     "spices (expected)"
+    ],
+    "other": [
+     "gold (expected)"
+    ]
+   },
+   "carriers": [
+    "Spanish (Columbus, Martín Alonso Pinzón)"
+   ],
+   "vessels": [
+    "Pinta"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploratory voyage driven by imagined abundance.",
+   "period_label": "1492",
+   "period_start": 1492,
+   "period_end": 1493,
+   "summary": "An imagined destination: Pinzón recruited sailors for Columbus' first voyage with the promise of lands 'where the roofs are made of gold', and Columbus' reading notes expected pepper, cinnamon and 'infinite spices' in Asia. Freedman argues such fantasies of abundance, not accurate information, drove the voyage. Columbus found instead people he regarded as savages; the route shown is the intended one.",
+   "evidence": "implied",
+   "pages": [
+    "PDF 148-150"
+   ],
+   "quotes": [
+    {
+     "text": "When Martín Alonso Pinzón, the captain of the Pinta, addressed prospective sailors, he contrasted their current miserable poverty with the allure of the lands they were about to explore, \"where the roofs are made of gold.\"",
+     "page": "PDF 148"
+    }
+   ]
+  }
+ ]
+}

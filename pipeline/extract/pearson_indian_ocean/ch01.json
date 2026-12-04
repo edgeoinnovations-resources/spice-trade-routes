@@ -1,0 +1,1306 @@
+{
+  "book_id": "pearson_indian_ocean",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter 1",
+    "title": "Deep structure",
+    "pdf_pages": [26, 39],
+    "printed_pages": "13-26",
+    "summary": "A Braudelian survey of the 'invariant' physical frame of the Indian Ocean: its name and limits (Cape Agulhas to the Malay peninsula/Sunda Islands and Cape Leeuwin), its marginal seas, and its chokepoints (Strait of Melaka, Hurmuz, Bab al Mandeb, Tiran, Suez), at which port cities usually grew. The core of the chapter is the monsoon system, which 'very largely determined when people could sail where': southwest May-September and northeast November-March in the Arabian Sea, making round trips easy but forcing fixed sailing seasons (Calicut-Red Sea, Surat-Mocha, India/Arabia-Swahili coast with the Cape Delgado divide, and a stopover in south India on any Red Sea-Melaka passage). It details the dangers of Red Sea navigation (Gulf ships transshipping at Jiddah, day-only sailing to Suez), the southern trade winds and roaring forties used by later European square-riggers and VOC ships, the Agulhas and Somali currents, tides (silting and decline of Cambay) and lee-shore surf on the Malabar, Malay and Coromandel coasts. No spices are named in this chapter; it supplies the seasonal and navigational rules that govern the spice routes discussed later.",
+    "period_label": "invariant 'deep structure' of the age of sail, with examples from the 9th to 20th c.",
+    "period_start": 800,
+    "period_end": 1990
+  },
+  "places": [
+    {
+      "key": "siraf",
+      "name": "Siraf",
+      "historical_names": [],
+      "modern_location": "Bushehr province, Iran",
+      "type": "port",
+      "lat": 27.66, "lon": 52.34,
+      "coord_confidence": "exact",
+      "role": "Ninth-century Gulf port whose ships went to Jiddah but did not dare sail the dangerous northern Red Sea.",
+      "spices": [],
+      "pages": ["p.17"],
+      "quote": {"text": "Ships from the Gulf port of Siraf put into Judda, where they remain", "page": "p.17"}
+    },
+    {
+      "key": "jeddah",
+      "name": "Jiddah",
+      "historical_names": ["Judda", "Gedda"],
+      "modern_location": "Saudi Arabia",
+      "type": "port",
+      "lat": 21.49, "lon": 39.19,
+      "coord_confidence": "exact",
+      "role": "Key Red Sea transshipment port: Gulf ships unloaded here and cargo went on to Egypt in small specialised local ships; reached by ships from Suez on the northwest wind and from India on the southwest monsoon; entry was difficult through reefs.",
+      "spices": [],
+      "pages": ["p.17", "p.18", "p.20-21"],
+      "quote": {"text": "Past Jiddah was especially bad, so that only small specialised ships could make the passage from there to Suez.", "page": "p.17"}
+    },
+    {
+      "key": "suez",
+      "name": "Suez / Qulzum",
+      "historical_names": ["Kolzum", "Clysma"],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 29.97, "lon": 32.53,
+      "coord_confidence": "exact",
+      "role": "Head of the Red Sea; the 'Ships of Kolzum' that knew Red Sea navigation carried cargo on from Jiddah toward Cairo; pilgrims sailed from Suez to Jiddah on the northwest wind and back on the Khamsin.",
+      "spices": [],
+      "pages": ["p.17", "p.18", "p.20-21"],
+      "quote": {"text": "their Cargo is thence transported to Kahira [Cairo] by Ships of Kolzum, who are acquainted with the Navigation of the Red Sea", "page": "p.17"}
+    },
+    {
+      "key": "cairo",
+      "name": "Cairo",
+      "historical_names": ["Kahira"],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04, "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "Final destination of Gulf cargoes transshipped at Jiddah in the ninth-century account.",
+      "spices": [],
+      "pages": ["p.17"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "kamaran",
+      "name": "Kamaran",
+      "historical_names": [],
+      "modern_location": "Kamaran Island, Yemen",
+      "type": "island",
+      "lat": 15.35, "lon": 42.60,
+      "coord_confidence": "exact",
+      "role": "Stage in Tomé Pires's Red Sea sailing directions; the best sailing was from the strait to Kamaran.",
+      "spices": [],
+      "pages": ["p.18"],
+      "quote": {"text": "The best sailing is from the entrance to the strait as far as Kamaran.", "page": "p.18"}
+    },
+    {
+      "key": "tor",
+      "name": "Tor (El Tor)",
+      "historical_names": [],
+      "modern_location": "South Sinai, Egypt",
+      "type": "port",
+      "lat": 28.24, "lon": 33.62,
+      "coord_confidence": "exact",
+      "role": "Stage in Pires's Red Sea directions; from Tor to Suez was a route only for small boats, even by day.",
+      "spices": [],
+      "pages": ["p.18"],
+      "quote": {"text": "From Tor to Suez is a route for small boats even by day", "page": "p.18"}
+    },
+    {
+      "key": "yanbu",
+      "name": "Yanbo (Yanbu)",
+      "historical_names": ["Yanbo"],
+      "modern_location": "Saudi Arabia",
+      "type": "port",
+      "lat": 24.09, "lon": 38.06,
+      "coord_confidence": "exact",
+      "role": "Port of Medina, reached from Suez in 1700 after a month of night anchorages.",
+      "spices": [],
+      "pages": ["p.18"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "farasan",
+      "name": "Far-Sans (Farasan) reef complex",
+      "historical_names": ["Far-Sans"],
+      "modern_location": "Farasan Islands, Saudi Arabia/Yemen coast",
+      "type": "island",
+      "lat": 16.70, "lon": 42.00,
+      "coord_confidence": "region",
+      "role": "350-mile reef complex along the Yemen and Hijaz coasts, still largely uncharted and dangerous in the 1950s.",
+      "spices": [],
+      "pages": ["p.18"],
+      "quote": {"text": "a 'demented masterpiece of outcrops, shoals, foaming reefs, and other lurking ship-breakers.'", "page": "p.18"}
+    },
+    {
+      "key": "red_sea",
+      "name": "Red Sea",
+      "historical_names": [],
+      "modern_location": "Red Sea",
+      "type": "region",
+      "lat": 20.00, "lon": 38.50,
+      "coord_confidence": "region",
+      "role": "Difficult sea to navigate (reefs, fogs, gales, prevailing north-northwesterlies); its trade with western India was governed strictly by the monsoons.",
+      "spices": [],
+      "pages": ["p.17-18", "p.20-22"],
+      "quote": {"text": "Topography provides other important bounds and constraints. Some areas were very difficult to navigate. The Gulf is one such, but the Red Sea provides the best example.", "page": "p.17"}
+    },
+    {
+      "key": "bab_el_mandeb",
+      "name": "Bab al Mandeb",
+      "historical_names": ["Babelmandel"],
+      "modern_location": "between Yemen and Djibouti",
+      "type": "strait",
+      "lat": 12.58, "lon": 43.33,
+      "coord_confidence": "exact",
+      "role": "Chokepoint at the entrance to the Red Sea, only 12 km wide; India-bound ships had to be out of it before the end of August.",
+      "spices": [],
+      "pages": ["p.17", "p.21"],
+      "quote": {"text": "the India vessels must also quit Gedda so as to be out of the straits of Babelmandel before the end of August.", "page": "p.21"}
+    },
+    {
+      "key": "strait_of_hormuz",
+      "name": "Straits of Hurmuz",
+      "historical_names": ["Hurmuz"],
+      "modern_location": "between Iran and Oman",
+      "type": "strait",
+      "lat": 26.57, "lon": 56.25,
+      "coord_confidence": "exact",
+      "role": "Gulf chokepoint, 48 km wide at its narrowest, made more difficult by islands and reefs.",
+      "spices": [],
+      "pages": ["p.17"],
+      "quote": {"text": "The Persian/Arabian Gulf at its narrowest section, in the Straits of Hurmuz, is only 48 km (21 nautical miles) wide", "page": "p.17"}
+    },
+    {
+      "key": "hormuz",
+      "name": "Hurmuz",
+      "historical_names": ["Hormuz"],
+      "modern_location": "Iran",
+      "type": "port",
+      "lat": 27.10, "lon": 56.45,
+      "coord_confidence": "exact",
+      "role": "Port where Marco Polo described the killing summer winds; Teixeira sailed from here for Basra in 1604 and was forced back.",
+      "spices": [],
+      "pages": ["p.18", "p.25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "basra",
+      "name": "Basra",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "port",
+      "lat": 30.51, "lon": 47.81,
+      "coord_confidence": "exact",
+      "role": "Intended destination of Teixeira's 1604 voyage up the Gulf; Gulf tides are felt 100 miles up the Shatt al Arab.",
+      "spices": [],
+      "pages": ["p.25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "persian_gulf",
+      "name": "The Gulf",
+      "historical_names": ["Persian/Arabian Gulf"],
+      "modern_location": "Persian Gulf",
+      "type": "region",
+      "lat": 27.00, "lon": 51.50,
+      "coord_confidence": "region",
+      "role": "Difficult sea to navigate; starting point of voyages to Siam and China described in the chapter.",
+      "spices": [],
+      "pages": ["p.16", "p.17", "p.22"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "aden",
+      "name": "Aden",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "port",
+      "lat": 12.79, "lon": 45.03,
+      "coord_confidence": "exact",
+      "role": "Gulf of Aden position gave nearby places a role in servicing ships bound for East Africa or western India; noted for its heat.",
+      "spices": [],
+      "pages": ["p.16", "p.18"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "hadhramaut",
+      "name": "Hadhramaut",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "region",
+      "lat": 15.50, "lon": 48.50,
+      "coord_confidence": "region",
+      "role": "Area east of Aden that topography gave a possible role in servicing ships going to East Africa or western India.",
+      "spices": [],
+      "pages": ["p.16"],
+      "quote": {"text": "this gives places around there, especially the Hadhramaut area east of Aden, a possible role in servicing ships going to East Africa or western India.", "page": "p.16"}
+    },
+    {
+      "key": "south_arabia",
+      "name": "Arabian coast (South Arabia / Arabia Felix)",
+      "historical_names": ["Arabia Felix"],
+      "modern_location": "Yemen and Oman coast",
+      "type": "region",
+      "lat": 14.50, "lon": 49.00,
+      "coord_confidence": "region",
+      "role": "Departure coast for the Swahili coast on the northeast monsoon from November; ships from Arabia Felix reached Jiddah on the southwest monsoon.",
+      "spices": [],
+      "pages": ["p.20-21"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "calicut",
+      "name": "Calicut",
+      "historical_names": [],
+      "modern_location": "Kozhikode, Kerala, India",
+      "type": "port",
+      "lat": 11.25, "lon": 75.78,
+      "coord_confidence": "exact",
+      "role": "Hub of the great fifteenth-century trade with the Red Sea; in the 1530s its ships evaded Portuguese blockades by sailing just before or after the southwest monsoon.",
+      "spices": [],
+      "pages": ["p.21"],
+      "quote": {"text": "In the great fifteenth-century trade between Calicut and the Red Sea, ships left Calicut in January, and vessels from the Red Sea arrived there between August and November.", "page": "p.21"}
+    },
+    {
+      "key": "malabar",
+      "name": "Malabar coast",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "region",
+      "lat": 10.80, "lon": 76.10,
+      "coord_confidence": "region",
+      "role": "Unnavigable for sailing ships roughly June-September (lee shore in the southwest monsoon); fertile coastal fringe backed by the Western Ghats.",
+      "spices": [],
+      "pages": ["p.16", "p.21", "p.25"],
+      "quote": {"text": "The west coast of India was unnavigable for sailing ships between roughly June and September.", "page": "p.21"}
+    },
+    {
+      "key": "surat",
+      "name": "Surat",
+      "historical_names": [],
+      "modern_location": "Gujarat, India",
+      "type": "port",
+      "lat": 21.17, "lon": 72.83,
+      "coord_confidence": "exact",
+      "role": "Gujarati port from which the great ship sailed to Mocha each March.",
+      "spices": [],
+      "pages": ["p.21"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "mocha",
+      "name": "Mocha",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "port",
+      "lat": 13.32, "lon": 43.25,
+      "coord_confidence": "exact",
+      "role": "Red Sea destination of the great ship from Surat.",
+      "spices": [],
+      "pages": ["p.21"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "cambay",
+      "name": "Cambay",
+      "historical_names": [],
+      "modern_location": "Khambhat, Gujarat, India",
+      "type": "port",
+      "lat": 22.31, "lon": 72.62,
+      "coord_confidence": "exact",
+      "role": "Port at the head of the Gulf of Cambay that declined because of fierce tides combined with silting.",
+      "spices": [],
+      "pages": ["p.19", "p.25"],
+      "quote": {"text": "In the Gulf of Cambay the tide purportedly travelled as fast as a man on horseback, and this, combined with silting, led to the decline of the port of Cambay", "page": "p.25"}
+    },
+    {
+      "key": "vallabhi",
+      "name": "Vallabhi",
+      "historical_names": [],
+      "modern_location": "Vala, Gujarat, India",
+      "type": "inland_city",
+      "lat": 21.89, "lon": 71.88,
+      "coord_confidence": "exact",
+      "role": "Once a riverine port, now 40 km inland because of silting of the Gulf of Cambay.",
+      "spices": [],
+      "pages": ["p.19"],
+      "quote": {"text": "Vallabhi, now 40 kms inland, was once a riverine port.", "page": "p.19"}
+    },
+    {
+      "key": "india",
+      "name": "India (west coast)",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "region",
+      "lat": 15.00, "lon": 74.00,
+      "coord_confidence": "region",
+      "role": "Origin of voyages to the Swahili coast and Red Sea on fixed monsoon calendars; destination of returning Portuguese fleets.",
+      "spices": [],
+      "pages": ["p.20-22"],
+      "quote": {"text": "He who leaves India on the 100th day [2 March] is a sound man, he who leaves on the 110th will be all right.", "page": "p.21"}
+    },
+    {
+      "key": "south_india",
+      "name": "South India",
+      "historical_names": [],
+      "modern_location": "southern India",
+      "type": "region",
+      "lat": 10.00, "lon": 76.50,
+      "coord_confidence": "region",
+      "role": "Probable stop-over for ships sailing between the Red Sea and Melaka, waiting for the next monsoon.",
+      "spices": [],
+      "pages": ["p.21"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "mogadishu",
+      "name": "Mogadishu",
+      "historical_names": [],
+      "modern_location": "Somalia",
+      "type": "port",
+      "lat": 2.04, "lon": 45.34,
+      "coord_confidence": "exact",
+      "role": "Reachable from the Arabian coast on the northeast monsoon from November.",
+      "spices": [],
+      "pages": ["p.20"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "zanzibar",
+      "name": "Zanzibar",
+      "historical_names": [],
+      "modern_location": "Tanzania",
+      "type": "port",
+      "lat": -6.16, "lon": 39.19,
+      "coord_confidence": "exact",
+      "role": "Southern reach of the well-established northeast monsoon by December, 20-25 days from India; Lancaster sailed from here in 1592; Marco Polo said Muslim sailors would not go south of Madagascar or even Zanzibar.",
+      "spices": [],
+      "pages": ["p.20", "p.25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "cape_delgado",
+      "name": "Cape Delgado",
+      "historical_names": [],
+      "modern_location": "Mozambique-Tanzania border",
+      "type": "cape",
+      "lat": -10.67, "lon": 40.63,
+      "coord_confidence": "exact",
+      "role": "Monsoon divide on the Swahili coast: down to here is one monsoon from Arabia and India, south of it two, privileging the northern Swahili coast.",
+      "spices": [],
+      "pages": ["p.20"],
+      "quote": {"text": "As a rule of thumb, down to Cape Delgado is one monsoon from Arabia and India, but south of there is two.", "page": "p.20"}
+    },
+    {
+      "key": "mozambique_island",
+      "name": "Mozambique Island",
+      "historical_names": [],
+      "modern_location": "Mozambique",
+      "type": "port",
+      "lat": -15.03, "lon": 40.73,
+      "coord_confidence": "exact",
+      "role": "Effectively outside the monsoon system: up to Mozambique Island 'there was really no monsoon'.",
+      "spices": [],
+      "pages": ["p.20", "p.23"],
+      "quote": {"text": "Up to Mozambique Island there was really no monsoon", "page": "p.20"}
+    },
+    {
+      "key": "mozambique_channel",
+      "name": "Mozambique Channel",
+      "historical_names": [],
+      "modern_location": "between Mozambique and Madagascar",
+      "type": "region",
+      "lat": -18.00, "lon": 41.50,
+      "coord_confidence": "region",
+      "role": "Channel of the strong southward Agulhas current.",
+      "spices": [],
+      "pages": ["p.24-25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "madagascar",
+      "name": "Madagascar",
+      "historical_names": [],
+      "modern_location": "Madagascar",
+      "type": "island",
+      "lat": -19.00, "lon": 46.70,
+      "coord_confidence": "region",
+      "role": "Reachable from Indonesia on the southeast trades (but with no easy return); divides the South Equatorial Current; per Marco Polo the southern limit of Muslim sailing.",
+      "spices": [],
+      "pages": ["p.23", "p.24-25"],
+      "quote": {"text": "Marco Polo claimed that this meant Muslim sailors never went south of Madagascar, or even Zanzibar, because they thought the current meant there was no way to return to the north.", "page": "p.24-25"}
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka",
+      "historical_names": [],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 2.19, "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Eastern terminus that could not be reached from the Red Sea in one monsoon; the west Malaysian coast is a lee shore in the southwest monsoon.",
+      "spices": [],
+      "pages": ["p.17", "p.21"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "strait_of_malacca",
+      "name": "Straits of Melaka",
+      "historical_names": [],
+      "modern_location": "between Malay peninsula and Sumatra",
+      "type": "strait",
+      "lat": 2.50, "lon": 101.20,
+      "coord_confidence": "region",
+      "role": "Chokepoint only 8 nautical miles wide at its narrowest (Singapore Strait junction), used today by 50,000 ships a year.",
+      "spices": [],
+      "pages": ["p.17"],
+      "quote": {"text": "The Straits of Melaka, at their narrowest, where they join the Singapore Strait north of the Karimum Islands, are only 8 nautical miles wide.", "page": "p.17"}
+    },
+    {
+      "key": "gulf_of_mannar",
+      "name": "Gulf of Mannar ('Sea of Ceylon')",
+      "historical_names": ["Sea of Ceylon"],
+      "modern_location": "between Sri Lanka and Tamil Nadu",
+      "type": "region",
+      "lat": 8.60, "lon": 79.00,
+      "coord_confidence": "region",
+      "role": "The one area of the true Indian Ocean comparable to the island-studded Malay world, where the sea is central because land is close on both sides.",
+      "spices": [],
+      "pages": ["p.17"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Sri Lanka (Ceylon)",
+      "historical_names": ["Ceylon"],
+      "modern_location": "Sri Lanka",
+      "type": "island",
+      "lat": 7.80, "lon": 80.70,
+      "coord_confidence": "region",
+      "role": "Severin was becalmed east of Sri Lanka for 35 days in March-April 1980; Lancaster rounded Ceylon in May 1592.",
+      "spices": [],
+      "pages": ["p.19", "p.22", "p.25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "cape_comorin",
+      "name": "Cape Comorin (Kanya Kumari)",
+      "historical_names": ["Kanya Kumari"],
+      "modern_location": "Tamil Nadu, India",
+      "type": "cape",
+      "lat": 8.08, "lon": 77.55,
+      "coord_confidence": "exact",
+      "role": "Lancaster's intended destination for taking prizes in 1592.",
+      "spices": [],
+      "pages": ["p.25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "socotra",
+      "name": "Socotra",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "island",
+      "lat": 12.50, "lon": 53.90,
+      "coord_confidence": "region",
+      "role": "Where Lancaster's ship was carried by current and wind in 1592 instead of reaching Cape Comorin.",
+      "spices": [],
+      "pages": ["p.25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "bay_of_bengal",
+      "name": "Bay of Bengal",
+      "historical_names": [],
+      "modern_location": "Bay of Bengal",
+      "type": "region",
+      "lat": 15.00, "lon": 88.00,
+      "coord_confidence": "region",
+      "role": "Gets the southwest monsoon by a separate arm, often before Mumbai; prone to destructive cyclones; pirates shifted here from the west coast each May.",
+      "spices": [],
+      "pages": ["p.19-20", "p.22"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "west_coast_india",
+      "name": "West coast of India",
+      "historical_names": [],
+      "modern_location": "Konkan and Malabar coasts, India",
+      "type": "region",
+      "lat": 15.50, "lon": 73.50,
+      "coord_confidence": "region",
+      "role": "Base of pirates who left for the Bay of Bengal each May; unapproachable lee shore in the southwest monsoon.",
+      "spices": [],
+      "pages": ["p.22", "p.25"],
+      "quote": {"text": "Pirates moved according to the season, leaving the west coast of India for the Bay of Bengal around May each year.", "page": "p.22"}
+    },
+    {
+      "key": "coromandel",
+      "name": "Coromandel coast (Chennai)",
+      "historical_names": [],
+      "modern_location": "Tamil Nadu, India",
+      "type": "region",
+      "lat": 13.08, "lon": 80.29,
+      "coord_confidence": "region",
+      "role": "Coast with almost constant high surf and no good harbours.",
+      "spices": [],
+      "pages": ["p.26"],
+      "quote": {"text": "The east coast of India, the Coromandel coast, has a perilous combination of more or less constant high surf and no harbours of any merit.", "page": "p.26"}
+    },
+    {
+      "key": "ayutthaya",
+      "name": "Siam (Ayutthaya)",
+      "historical_names": ["Siam"],
+      "modern_location": "Thailand",
+      "type": "inland_city",
+      "lat": 14.36, "lon": 100.57,
+      "coord_confidence": "approximate",
+      "role": "Destination of the Persian traveller Sulaiman's voyage from the Gulf (the text says only 'Siam').",
+      "spices": [],
+      "pages": ["p.16"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "china",
+      "name": "China",
+      "historical_names": [],
+      "modern_location": "China (south coast as representative point)",
+      "type": "region",
+      "lat": 23.10, "lon": 113.30,
+      "coord_confidence": "region",
+      "role": "Destination of Severin's 1980 Sindbad voyage from the Gulf.",
+      "spices": [],
+      "pages": ["p.22"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "indonesia",
+      "name": "Indonesia (archipelago)",
+      "historical_names": [],
+      "modern_location": "Indonesia",
+      "type": "region",
+      "lat": -5.00, "lon": 110.00,
+      "coord_confidence": "region",
+      "role": "Island-studded 'Mediterranean' of the Malay world, which Pearson places outside the Indian Ocean proper; Indonesians could reach Madagascar on the southeast trades.",
+      "spices": [],
+      "pages": ["p.16", "p.23"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "cape_of_good_hope",
+      "name": "Cape of Good Hope",
+      "historical_names": ["Good Hope"],
+      "modern_location": "Western Cape, South Africa",
+      "type": "cape",
+      "lat": -34.36, "lon": 18.47,
+      "coord_confidence": "exact",
+      "role": "Gateway between the Atlantic and Indian Oceans; start of the roaring-forties run to Australia and end of the southeast-trades route from Australia.",
+      "spices": [],
+      "pages": ["p.23-25"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "cape_leeuwin",
+      "name": "Cape Leeuwin",
+      "historical_names": ["the Leeuwin"],
+      "modern_location": "Western Australia",
+      "type": "cape",
+      "lat": -34.37, "lon": 115.14,
+      "coord_confidence": "exact",
+      "role": "Pearson's preferred southeastern limit of the Indian Ocean; landfall after the roaring-forties run from the Cape.",
+      "spices": [],
+      "pages": ["p.15", "p.23"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "south_of_madagascar",
+      "name": "Waters south of Madagascar",
+      "historical_names": [],
+      "modern_location": "south of Madagascar",
+      "type": "region",
+      "lat": -27.00, "lon": 45.50,
+      "coord_confidence": "region",
+      "role": "Point on the southeast-trades route where ships picked up the Agulhas current to the Cape.",
+      "spices": [],
+      "pages": ["p.23"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "melbourne",
+      "name": "Melbourne",
+      "historical_names": [],
+      "modern_location": "Victoria, Australia",
+      "type": "port",
+      "lat": -37.81, "lon": 144.96,
+      "coord_confidence": "exact",
+      "role": "Departure port of Villiers's grain barque in the 1930s and of the Inverneil.",
+      "spices": [],
+      "pages": ["p.23"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "bunbury",
+      "name": "Bunbury",
+      "historical_names": [],
+      "modern_location": "Western Australia",
+      "type": "port",
+      "lat": -33.33, "lon": 115.64,
+      "coord_confidence": "exact",
+      "role": "Destination of the barque Inverneil, which reached it from Melbourne by sailing east around the world.",
+      "spices": [],
+      "pages": ["p.23-24"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "cape_horn",
+      "name": "Cape Horn",
+      "historical_names": [],
+      "modern_location": "Chile",
+      "type": "cape",
+      "lat": -55.98, "lon": -67.27,
+      "coord_confidence": "exact",
+      "role": "Usual homeward route for Australian grain ships; rounded by the Inverneil on its eastward circuit.",
+      "spices": [],
+      "pages": ["p.23-24"],
+      "quote": {"text": "", "page": ""}
+    },
+    {
+      "key": "kolkata",
+      "name": "Kolkata (Hugli approach)",
+      "historical_names": ["Hugli"],
+      "modern_location": "West Bengal, India",
+      "type": "port",
+      "lat": 22.57, "lon": 88.36,
+      "coord_confidence": "exact",
+      "role": "Its approach up the Hugli 'has always presented a daunting challenge to mariners'.",
+      "spices": [],
+      "pages": ["p.25"],
+      "quote": {"text": "", "page": ""}
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_siraf_jiddah_cairo",
+      "name": "Siraf to Jiddah, transshipment to Qulzum ships for Cairo (9th c.)",
+      "route_kind": "trade",
+      "waypoints": ["siraf", "strait_of_hormuz", "bab_el_mandeb", "jeddah", "suez", "cairo"],
+      "legs": [
+        {"from": "siraf", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": "down the Gulf"},
+        {"from": "strait_of_hormuz", "to": "bab_el_mandeb", "mode": "unknown", "note": "not described"},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": "Siraf ships go no further than Jiddah"},
+        {"from": "jeddah", "to": "suez", "mode": "sea_coastal", "note": "cargo transshipped to 'Ships of Kolzum'; day sailing only, anchoring each night"},
+        {"from": "suez", "to": "cairo", "mode": "land", "note": "onward to Kahira [Cairo]; final stage not described, mode assumed"}
+      ],
+      "commodities": {"spices": [], "other": ["Gulf cargoes (unspecified)"]},
+      "carriers": ["Siraf shipowners", "Red Sea (Qulzum) mariners"],
+      "vessels": ["Siraf ships", "Ships of Kolzum (small specialised Red Sea craft)"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transshipment at Jiddah: Gulf ships 'dare not' sail the northern Red Sea, so local pilots with specialised ships carry the cargo on.",
+      "period_label": "9th c.",
+      "period_start": 850, "period_end": 900,
+      "summary": "A ninth-century Arabic account describes Siraf ships unloading at Jiddah because the northern Red Sea was too dangerous (reefs, no harbours or rulers, fogs and gales). Their cargo went on to Cairo in ships of Kolzum whose crews knew the sea, sailing only by day. The Hurmuz and Bab al Mandeb waypoints are added for mapping.",
+      "evidence": "explicit",
+      "pages": ["p.17"],
+      "quotes": [
+        {"text": "put into Judda, where they remain; for their Cargo is thence transported to Kahira [Cairo] by Ships of Kolzum, who are acquainted with the Navigation of the Red Sea, which those of Siraf dare not attempt", "page": "p.17"},
+        {"text": "they sail in the Day time only, and all the Night ride fast at Anchor.", "page": "p.17"}
+      ]
+    },
+    {
+      "key": "ch01_pires_red_sea_directions",
+      "name": "Red Sea sailing directions: the strait to Suez (Tomé Pires)",
+      "route_kind": "navigation",
+      "waypoints": ["bab_el_mandeb", "kamaran", "jeddah", "tor", "suez"],
+      "legs": [
+        {"from": "bab_el_mandeb", "to": "kamaran", "mode": "sea_coastal", "note": "'The best sailing'"},
+        {"from": "kamaran", "to": "jeddah", "mode": "sea_coastal", "note": "worse"},
+        {"from": "jeddah", "to": "tor", "mode": "sea_coastal", "note": "much worse"},
+        {"from": "tor", "to": "suez", "mode": "sea_coastal", "note": "small boats only, by day"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": ["small boats (Tor-Suez)", "jilabah (Jiddah approach, 1183 account)"],
+      "seasonality": "Prevailing winds north and northwesterly for most of the year, making the southward run very hot.",
+      "duration": "A pilgrim in 1183 spent eight days at sea before entering Jiddah.",
+      "method": "Day-only coastal pilotage among reefs, anchoring at night.",
+      "period_label": "early 16th c. (with 1183 and 1950s testimony)",
+      "period_start": 1512, "period_end": 1515,
+      "summary": "Pires describes Red Sea navigation as possible only by day, with conditions worsening from south to north: good from the strait to Kamaran, worse to Jiddah, much worse to Tor, and only for small boats from Tor to Suez. A pilgrim of 1183 marvelled at captains threading the reefs into Jiddah, and the Farasan reefs remained uncharted into the 1950s.",
+      "evidence": "explicit",
+      "pages": ["p.17-18"],
+      "quotes": [
+        {"text": "The best sailing is from the entrance to the strait as far as Kamaran. It is worse from Kamaran to Jiddah and much worse from Jiddah to Tor. From Tor to Suez is a route for small boats even by day", "page": "p.18"},
+        {"text": "Men do not navigate except by day; they can always anchor.", "page": "p.18"}
+      ]
+    },
+    {
+      "key": "ch01_daniel_suez_yanbo_1700",
+      "name": "Suez to Yanbo and Jiddah (Daniel, 1700)",
+      "route_kind": "voyage",
+      "waypoints": ["suez", "yanbu", "jeddah"],
+      "legs": [
+        {"from": "suez", "to": "yanbu", "mode": "sea_coastal", "note": "anchoring every night; 12 July to 10 August"},
+        {"from": "yanbu", "to": "jeddah", "mode": "sea_coastal", "note": "arrived 29 August"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "July-August",
+      "duration": "Suez-Yanbo 12 July-10 August; Jiddah reached 29 August",
+      "method": "Coastal sailing with nightly anchorage to avoid reefs, rocks and shoals.",
+      "period_label": "1700",
+      "period_start": 1700, "period_end": 1700,
+      "summary": "Daniel's 1700 voyage from Suez to Yanbo, the port of Medina, took almost a month because the ship anchored every night; it reached Jiddah only on 29 August, illustrating the slowness of the northern Red Sea.",
+      "evidence": "explicit",
+      "pages": ["p.18"],
+      "quotes": [
+        {"text": "His ship anchored each night in order to avoid reefs, rocks and shoals, and this short voyage took from 12 July to 10 August. They only reached Jiddah on 29 August.", "page": "p.18"}
+      ]
+    },
+    {
+      "key": "ch01_suez_jiddah_seasonal",
+      "name": "Suez-Jiddah seasonal sailings (northwest wind out, Khamsin back)",
+      "route_kind": "navigation",
+      "waypoints": ["suez", "jeddah"],
+      "legs": [
+        {"from": "suez", "to": "jeddah", "mode": "sea_coastal", "note": "southbound on the NW wind, November-January; pilgrims return northward on the Khamsin"}
+      ],
+      "commodities": {"spices": [], "other": ["pilgrims"]},
+      "carriers": ["pilgrims"],
+      "vessels": [],
+      "seasonality": "Suez to Jiddah November-January on the northwest wind; Jiddah to Suez on the southerly Khamsin, end of March to mid May.",
+      "duration": "Return Jiddah-Suez 'in less than a month'",
+      "method": "Seasonal wind-timed sailing.",
+      "period_label": "c. 1780",
+      "period_start": 1780, "period_end": 1780,
+      "summary": "An English traveller of 1780 explains that because different winds blow on either side of the Tropic in the Red Sea, ships reached Jiddah from Suez and from India in the same season. Pilgrims sailed back from Jiddah to Suez in under a month on the Khamsin.",
+      "evidence": "explicit",
+      "pages": ["p.20-21"],
+      "quotes": [
+        {"text": "those which come from Suez at the above mentioned time [that is, November to January], benefit by the N.W. wind", "page": "p.20-21"},
+        {"text": "The pilgrims . . . embark at Gedda time enough to avail themselves of the Khumseen", "page": "p.21"}
+      ]
+    },
+    {
+      "key": "ch01_india_jiddah_monsoon",
+      "name": "India and Arabia Felix to Jiddah on the southwest monsoon",
+      "route_kind": "navigation",
+      "waypoints": ["india", "bab_el_mandeb", "jeddah"],
+      "legs": [
+        {"from": "india", "to": "bab_el_mandeb", "mode": "sea_open", "note": "southwest monsoon"},
+        {"from": "bab_el_mandeb", "to": "jeddah", "mode": "sea_coastal", "note": "India vessels had to leave Jiddah and clear the strait before the end of August"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": ["India vessels"],
+      "seasonality": "Arrive with the southwest monsoon; must be out of Bab al Mandeb before the end of August.",
+      "duration": "",
+      "method": "Monsoon-timed sailing.",
+      "period_label": "c. 1780 (pattern valid for the age of sail)",
+      "period_start": 1780, "period_end": 1780,
+      "summary": "Ships from India and Arabia Felix were carried to Jiddah by the southwest monsoon and had to leave in time to clear the Bab al Mandeb by the end of August. Pearson notes the monsoons still govern traditional Red Sea navigators today.",
+      "evidence": "explicit",
+      "pages": ["p.20-21"],
+      "quotes": [
+        {"text": "those that come from India and Arabia Felix are assisted by the regular S.W. monsoon.", "page": "p.21"},
+        {"text": "the India vessels must also quit Gedda so as to be out of the straits of Babelmandel before the end of August.", "page": "p.21"}
+      ]
+    },
+    {
+      "key": "ch01_calicut_red_sea",
+      "name": "Calicut-Red Sea trade (15th c.)",
+      "route_kind": "trade",
+      "waypoints": ["calicut", "bab_el_mandeb", "red_sea"],
+      "legs": [
+        {"from": "calicut", "to": "bab_el_mandeb", "mode": "sea_open", "note": "ships left Calicut in January (northeast monsoon)"},
+        {"from": "bab_el_mandeb", "to": "red_sea", "mode": "sea_coastal", "note": "Red Sea ports not named here"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "Ships left Calicut in January; vessels from the Red Sea arrived at Calicut August-November; the Malabar coast was closed to sailing ships roughly June-September.",
+      "duration": "",
+      "method": "Monsoon-timed long-distance trade.",
+      "period_label": "15th c.",
+      "period_start": 1400, "period_end": 1500,
+      "summary": "In the great fifteenth-century Calicut-Red Sea trade, ships sailed from Calicut in January and Red Sea vessels arrived between August and November, after the southwest monsoon slackened. Pearson does not name the cargoes in this chapter.",
+      "evidence": "explicit",
+      "pages": ["p.21"],
+      "quotes": [
+        {"text": "In the great fifteenth-century trade between Calicut and the Red Sea, ships left Calicut in January, and vessels from the Red Sea arrived there between August and November.", "page": "p.21"}
+      ]
+    },
+    {
+      "key": "ch01_portuguese_calicut_blockade",
+      "name": "Portuguese blockade of Calicut shipping (1530s)",
+      "route_kind": "ban_or_diversion",
+      "waypoints": ["calicut", "red_sea"],
+      "legs": [
+        {"from": "calicut", "to": "red_sea", "mode": "sea_open", "note": "Calicut ships slipping out just before or after the southwest monsoon closure"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Calicut shippers", "Portuguese blockading fleets"],
+      "vessels": [],
+      "seasonality": "Navigation impossible roughly June-September; blockade to run until end of May and resume early September.",
+      "duration": "",
+      "method": "Naval blockade; proposed fort near Calicut so patrols could stay on station until the monsoon closed and resume as soon as it slackened.",
+      "period_label": "1530s",
+      "period_start": 1530, "period_end": 1540,
+      "summary": "In the 1530s the Portuguese worried that ships from hostile Calicut sailed just before or after the monsoon closure, when their blockading fleets were absent. Their answer was to build a fort very near Calicut so they could patrol right up to the end of May and resume in early September.",
+      "evidence": "explicit",
+      "pages": ["p.21"],
+      "quotes": [
+        {"text": "In the 1530s the Portuguese were concerned at the way ships from the hostile port of Calicut could sail just before or just after this, before their blockading fleets could arrive.", "page": "p.21"}
+      ]
+    },
+    {
+      "key": "ch01_surat_mocha",
+      "name": "Surat to Mocha: the great ship (17th c.)",
+      "route_kind": "trade",
+      "waypoints": ["surat", "bab_el_mandeb", "mocha"],
+      "legs": [
+        {"from": "surat", "to": "bab_el_mandeb", "mode": "sea_open", "note": "departs about 20 March"},
+        {"from": "bab_el_mandeb", "to": "mocha", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Gujarati shipping"],
+      "vessels": ["the great ship"],
+      "seasonality": "Leaves Surat about 20 March; round voyage ends towards the end of September; the rainy-season winds make the Indian seas hazardous. An Arab rule of thumb: leave India by the 100th day (2 March); the 130th day is a gamble.",
+      "duration": "Could be done in two months but takes about six because of the monsoon.",
+      "method": "Annual monsoon voyage.",
+      "period_label": "early 17th c. (Terry)",
+      "period_start": 1615, "period_end": 1620,
+      "summary": "Edward Terry describes the great ship from Surat to Mocha leaving about 20 March and completing its voyage at the end of September: a short passage stretched to six months by the rains and violent winds. An Arab author's rule is quoted alongside: leaving India on the 100th day is sound, on the 130th the act of an ignorant gambler.",
+      "evidence": "explicit",
+      "pages": ["p.21"],
+      "quotes": [
+        {"text": "beginnes her voyage about the twentieth of March, and finisheth it towards the end of September following. The voyage is but short and might easily bee made in two months", "page": "p.21"},
+        {"text": "He who leaves India on the 100th day [2 March] is a sound man, he who leaves on the 110th will be all right.", "page": "p.21"}
+      ]
+    },
+    {
+      "key": "ch01_arabia_mogadishu_nem",
+      "name": "Arabian coast to Mogadishu on the northeast monsoon",
+      "route_kind": "navigation",
+      "waypoints": ["south_arabia", "mogadishu"],
+      "legs": [
+        {"from": "south_arabia", "to": "mogadishu", "mode": "sea_open", "note": "northeast monsoon from November"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "Leave the Arabian coast from November.",
+      "duration": "",
+      "method": "Monsoon sailing.",
+      "period_label": "age of sail (invariant pattern)",
+      "period_start": 800, "period_end": 1850,
+      "summary": "The northeast monsoon starts in November, when ships can leave the Arabian coast and reach at least Mogadishu. The pattern is presented as a timeless structural feature.",
+      "evidence": "explicit",
+      "pages": ["p.20"],
+      "quotes": [
+        {"text": "The northeast monsoon starts in November and one can leave the Arabian coast at this time and reach at least Mogadishu.", "page": "p.20"}
+      ]
+    },
+    {
+      "key": "ch01_india_zanzibar_nem",
+      "name": "India to the Swahili coast (Zanzibar) on the northeast monsoon",
+      "route_kind": "navigation",
+      "waypoints": ["india", "zanzibar"],
+      "legs": [
+        {"from": "india", "to": "zanzibar", "mode": "sea_open", "note": "leave in December to avoid October-November storms"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "Leave India in December, once the northeast monsoon is established as far south as Zanzibar; avoid October-November cyclones.",
+      "duration": "Rapid passage of 20-25 days",
+      "method": "Monsoon sailing.",
+      "period_label": "age of sail (invariant pattern)",
+      "period_start": 800, "period_end": 1850,
+      "summary": "Because of tropical storms in the eastern Arabian Sea in October-November, the best time to sail from India to the Swahili coast was December, when a 20-25 day passage to Zanzibar could be expected.",
+      "evidence": "explicit",
+      "pages": ["p.20"],
+      "quotes": [
+        {"text": "for a voyage from India to the coast it was best to leave in December, by which time the northeast monsoon was well established as far south as Zanzibar: a rapid passage of twenty to twenty-five days could be expected.", "page": "p.20"}
+      ]
+    },
+    {
+      "key": "ch01_swahili_return_swm",
+      "name": "Swahili coast to the north and east on the southwest monsoon",
+      "route_kind": "navigation",
+      "waypoints": ["zanzibar", "india"],
+      "legs": [
+        {"from": "zanzibar", "to": "india", "mode": "sea_open", "note": "also northward to Arabia; depart May or August, avoiding stormy June-July"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "Southwest wind prevails by April; ships left in May as the monsoon built up or in August at its tail; June-July too stormy.",
+      "duration": "",
+      "method": "Monsoon sailing.",
+      "period_label": "age of sail (invariant pattern)",
+      "period_start": 800, "period_end": 1850,
+      "summary": "From April the southwest wind was the season for sailing from the Swahili coast to the north (Arabia) and east (India); ships left in May or August, as June-July were too stormy. Both monsoons lasted longer the further north one was on the coast.",
+      "evidence": "explicit",
+      "pages": ["p.20"],
+      "quotes": [
+        {"text": "by April the prevailing wind was from the southwest. This was the season for sailing from the coast to the north and east. At its height, in June and July, the weather was too stormy", "page": "p.20"}
+      ]
+    },
+    {
+      "key": "ch01_cape_delgado_two_monsoons",
+      "name": "Arabia/India to the southern Swahili coast: the Cape Delgado divide",
+      "route_kind": "navigation",
+      "waypoints": ["india", "cape_delgado", "mozambique_island"],
+      "legs": [
+        {"from": "india", "to": "cape_delgado", "mode": "sea_open", "note": "one monsoon"},
+        {"from": "cape_delgado", "to": "mozambique_island", "mode": "sea_coastal", "note": "beyond Cape Delgado a second monsoon is needed; south of here practically no monsoon"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "One monsoon to Cape Delgado; two monsoons south of it.",
+      "duration": "",
+      "method": "Monsoon sailing; structural advantage of the northern Swahili coast.",
+      "period_label": "age of sail (invariant pattern)",
+      "period_start": 800, "period_end": 1850,
+      "summary": "As a rule of thumb, the Swahili coast down to Cape Delgado was one monsoon from Arabia and India, but beyond it two, which made the northern coast more accessible to Indian and Arabian centres. Further south, up to Mozambique Island, there was really no monsoon, and square-riggers had to wait for Antarctic cold fronts.",
+      "evidence": "explicit",
+      "pages": ["p.20", "p.23"],
+      "quotes": [
+        {"text": "As a rule of thumb, down to Cape Delgado is one monsoon from Arabia and India, but south of there is two.", "page": "p.20"},
+        {"text": "Square rigged ships had to wait for the occasional cold front from Antarctica, take it until it petered out, and then wait for the next one.", "page": "p.23"}
+      ]
+    },
+    {
+      "key": "ch01_red_sea_melaka_stopover",
+      "name": "Red Sea to Melaka with a south Indian stopover",
+      "route_kind": "navigation",
+      "waypoints": ["red_sea", "bab_el_mandeb", "south_india", "strait_of_malacca", "melaka"],
+      "legs": [
+        {"from": "red_sea", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": ""},
+        {"from": "bab_el_mandeb", "to": "south_india", "mode": "sea_open", "note": "first monsoon"},
+        {"from": "south_india", "to": "strait_of_malacca", "mode": "sea_open", "note": "wait in south India for the correct monsoon"},
+        {"from": "strait_of_malacca", "to": "melaka", "mode": "sea_coastal", "note": "west Malaysian coast is a lee shore in the southwest monsoon"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "Cannot be done 'in one hit': a stop in southern India to await the next monsoon was necessary.",
+      "duration": "",
+      "method": "Segmented voyage dictated by the monsoon pattern.",
+      "period_label": "age of sail (invariant pattern)",
+      "period_start": 800, "period_end": 1850,
+      "summary": "The monsoon pattern meant a passage from the far west of the ocean (the Red Sea) to the far east (Melaka) could not be done in one voyage; ships stopped over, probably in southern India, until the right monsoon came. This structural constraint underpins the segmented, relay character of long-distance trade.",
+      "evidence": "explicit",
+      "pages": ["p.21"],
+      "quotes": [
+        {"text": "This monsoon pattern also dictated that a passage from the far west of the ocean, say the Red Sea, to the far east, to Melaka, could not be accomplished in one hit; rather a stop over was necessary, probably in southern India", "page": "p.21"}
+      ]
+    },
+    {
+      "key": "ch01_portuguese_red_sea_1541",
+      "name": "Portuguese Red Sea fleet's return to India (1541)",
+      "route_kind": "military",
+      "waypoints": ["red_sea", "bab_el_mandeb", "india"],
+      "legs": [
+        {"from": "red_sea", "to": "bab_el_mandeb", "mode": "sea_coastal", "note": "set sail early July"},
+        {"from": "bab_el_mandeb", "to": "india", "mode": "sea_open", "note": "Arabian Sea unnavigable in the southwest monsoon; the fleet came to grief"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese", "Muslim pilots"],
+      "vessels": [],
+      "seasonality": "Left in early July, against pilots' advice: the Arabian Sea was then unnavigable.",
+      "duration": "",
+      "method": "Naval expedition.",
+      "period_label": "1541",
+      "period_start": 1541, "period_end": 1541,
+      "summary": "In 1541 a Portuguese marauding fleet in the Red Sea set out for India in early July, ignoring its Muslim pilots, who warned that it would reach the strait easily but then meet impossible weather in the Arabian Sea. The pilots proved right.",
+      "evidence": "explicit",
+      "pages": ["p.21-22"],
+      "quotes": [
+        {"text": "The headstrong captain refused to listen to the advice of his Muslim pilots, who, basing their views on centuries of experience, told him that by leaving at this time he would have no trouble getting to the entrance to the Red Sea", "page": "p.22"}
+      ]
+    },
+    {
+      "key": "ch01_sulaiman_gulf_siam",
+      "name": "Persian embassy voyage from the Gulf to Siam (Sulaiman)",
+      "route_kind": "voyage",
+      "waypoints": ["persian_gulf", "strait_of_hormuz", "strait_of_malacca", "ayutthaya"],
+      "legs": [
+        {"from": "persian_gulf", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_hormuz", "to": "strait_of_malacca", "mode": "sea_open", "note": "intermediate route not given; Malacca strait added for mapping"},
+        {"from": "strait_of_malacca", "to": "ayutthaya", "mode": "sea_coastal", "note": ""}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Persians"],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Sea voyage across what geographers divided into 'seven distinct' seas.",
+      "period_label": "as given: 18th c. (Persian traveller Sulaiman)",
+      "period_start": 1680, "period_end": 1720,
+      "summary": "The Persian traveller Sulaiman, sailing from the Gulf to Siam, described the open ocean as a 'limitless desert of water' and remarked that a traveller could not tell where one sea ended and the next began, although geographers divided the route into seven seas. Pearson dates him to the eighteenth century; the period range is widened slightly to allow for this.",
+      "evidence": "explicit",
+      "pages": ["p.15-16"],
+      "quotes": [
+        {"text": "There is not really a clear separation between the seas we crossed [from the Gulf to Siam]. An ordinary traveller would not be able to perceive where one sea ended and the next began.", "page": "p.16"}
+      ]
+    },
+    {
+      "key": "ch01_severin_sohar_1980",
+      "name": "Severin's Sohar replica dhow: the Gulf to China (1980)",
+      "route_kind": "voyage",
+      "waypoints": ["persian_gulf", "strait_of_hormuz", "sri_lanka", "strait_of_malacca", "china"],
+      "legs": [
+        {"from": "persian_gulf", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": ""},
+        {"from": "strait_of_hormuz", "to": "sri_lanka", "mode": "sea_open", "note": ""},
+        {"from": "sri_lanka", "to": "strait_of_malacca", "mode": "sea_open", "note": "becalmed east of Sri Lanka for 35 days in March-April; southwest wind picked up in early April"},
+        {"from": "strait_of_malacca", "to": "china", "mode": "sea_open", "note": "added for mapping"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": ["Sohar (replica dhow)"],
+      "seasonality": "Becalmed March-April; southwest wind earlier than the books allow.",
+      "duration": "35 days becalmed",
+      "method": "Experimental replica voyage retracing the medieval Gulf-China route.",
+      "period_label": "1980",
+      "period_start": 1980, "period_end": 1981,
+      "summary": "Tim Severin's 1980 'Sindbad' voyage from the Gulf to China in the replica dhow Sohar was becalmed east of Sri Lanka for 35 days, as earlier voyagers could have predicted, but also caught the southwest wind earlier than expected, showing the monsoons are not clockwork.",
+      "evidence": "explicit",
+      "pages": ["p.22"],
+      "quotes": [
+        {"text": "In 1980 Tim Severin, sailing on his Sindbad voyage from the Gulf to China, was becalmed east of Sri Lanka on the replica dhow Sohar for thirty-five days in March and April", "page": "p.22"}
+      ]
+    },
+    {
+      "key": "ch01_heyerdahl_hormuz",
+      "name": "Heyerdahl's reed boat out of the Gulf into the monsoon zone",
+      "route_kind": "voyage",
+      "waypoints": ["persian_gulf", "strait_of_hormuz"],
+      "legs": [
+        {"from": "persian_gulf", "to": "strait_of_hormuz", "mode": "sea_coastal", "note": "then into the Arabian Sea, where the expected NE monsoon failed to appear in January"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": ["reed boat (replica)"],
+      "seasonality": "January; contrary south-southwest then north-northwest winds instead of the northeast monsoon.",
+      "duration": "",
+      "method": "Experimental replica voyage.",
+      "period_label": "late 1970s (undated in text)",
+      "period_start": 1977, "period_end": 1978,
+      "summary": "Thor Heyerdahl, after passing the Straits of Hurmuz in a reed boat, found no sign of the expected strong northeast monsoon in mid January, an illustration of monsoon variability. The text gives no destination; dates are from the expedition, not the text.",
+      "evidence": "explicit",
+      "pages": ["p.22"],
+      "quotes": [
+        {"text": "there was no sign of the strong northeast winter monsoon we could have expected in the middle of January", "page": "p.22"}
+      ]
+    },
+    {
+      "key": "ch01_pirates_west_coast_bengal",
+      "name": "Seasonal shift of pirates from India's west coast to the Bay of Bengal",
+      "route_kind": "navigation",
+      "waypoints": ["west_coast_india", "cape_comorin", "bay_of_bengal"],
+      "legs": [
+        {"from": "west_coast_india", "to": "cape_comorin", "mode": "sea_coastal", "note": "around May"},
+        {"from": "cape_comorin", "to": "bay_of_bengal", "mode": "sea_coastal", "note": "Cape Comorin added for mapping"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["pirates"],
+      "vessels": [],
+      "seasonality": "Around May each year, as the southwest monsoon closes the west coast.",
+      "duration": "",
+      "method": "Seasonal relocation of predatory shipping.",
+      "period_label": "age of sail (undated)",
+      "period_start": 1500, "period_end": 1800,
+      "summary": "Pirates moved with the seasons, leaving the west coast of India for the Bay of Bengal around May each year, when the southwest monsoon made the west coast a lee shore.",
+      "evidence": "explicit",
+      "pages": ["p.22"],
+      "quotes": [
+        {"text": "Pirates moved according to the season, leaving the west coast of India for the Bay of Bengal around May each year.", "page": "p.22"}
+      ]
+    },
+    {
+      "key": "ch01_indonesia_madagascar_trades",
+      "name": "Indonesia to Madagascar on the southeast trades (one-way)",
+      "route_kind": "migration",
+      "waypoints": ["indonesia", "madagascar"],
+      "legs": [
+        {"from": "indonesia", "to": "madagascar", "mode": "sea_open", "note": "southeast trades, 15-30 S; return in the same latitude near impossible"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["people from Indonesia"],
+      "vessels": [],
+      "seasonality": "Southeast trades blow more or less year-round between about 15 and 30 S.",
+      "duration": "",
+      "method": "Downwind ocean crossing; returning would have required going south to 40-50 S for the westerlies.",
+      "period_label": "undated",
+      "period_start": 0, "period_end": 1000,
+      "summary": "People from Indonesia could ride the year-round southeast trades to Madagascar, but returning in the same latitude was 'near enough to impossible'; they would have had to go south to the westerlies at 40-50 S. Period values are placeholders as the text gives no date.",
+      "evidence": "explicit",
+      "pages": ["p.23"],
+      "quotes": [
+        {"text": "People from Indonesia could pick them up and reach Madagascar, but getting back in the same latitude was near enough to impossible.", "page": "p.23"}
+      ]
+    },
+    {
+      "key": "ch01_voc_southeast_trades_homeward",
+      "name": "Southeast trades and Agulhas current to the Cape (VOC route)",
+      "route_kind": "navigation",
+      "waypoints": ["cape_leeuwin", "south_of_madagascar", "cape_of_good_hope"],
+      "legs": [
+        {"from": "cape_leeuwin", "to": "south_of_madagascar", "mode": "sea_open", "note": "southeast trades in 25-28 S"},
+        {"from": "south_of_madagascar", "to": "cape_of_good_hope", "mode": "sea_open", "note": "Agulhas current southwest to the Cape"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Dutch East India Company (VOC)"],
+      "vessels": [],
+      "seasonality": "Southeast trades year-round.",
+      "duration": "",
+      "method": "Westbound trade-wind route.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600, "period_end": 1799,
+      "summary": "Pearson notes that the westward route through the southeast trades south of Madagascar and then on the Agulhas current to the Cape was 'a recognised route' used by some VOC ships in the seventeenth and eighteenth centuries. The VOC ships' starting point is not stated; the line starts at Cape Leeuwin as in Villiers's description.",
+      "evidence": "explicit",
+      "pages": ["p.23"],
+      "quotes": [
+        {"text": "This was a recognised route, being used by some Dutch East India Company ships in the seventeenth and eighteenth centuries", "page": "p.23"}
+      ]
+    },
+    {
+      "key": "ch01_villiers_grain_melbourne_cape",
+      "name": "Victorian grain barque: Melbourne to the Cape via the southeast trades (1930s)",
+      "route_kind": "trade",
+      "waypoints": ["melbourne", "cape_leeuwin", "south_of_madagascar", "cape_of_good_hope"],
+      "legs": [
+        {"from": "melbourne", "to": "cape_leeuwin", "mode": "sea_open", "note": "easterly on departure"},
+        {"from": "cape_leeuwin", "to": "south_of_madagascar", "mode": "sea_open", "note": "southeast trades in 25-28 S"},
+        {"from": "south_of_madagascar", "to": "cape_of_good_hope", "mode": "sea_open", "note": "Agulhas current; then the Atlantic southeast trades"}
+      ],
+      "commodities": {"spices": [], "other": ["5,000 tons of Victorian grain"]},
+      "carriers": [],
+      "vessels": ["four-masted barque ('Cape Horn ship')", "Torrens (earlier)"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bulk grain carriage under sail.",
+      "period_label": "1930s",
+      "period_start": 1930, "period_end": 1939,
+      "summary": "In the 1930s Alan Villiers sailed in a four-masted barque carrying 5,000 tons of Victorian grain; an easterly at Melbourne made the captain go via the Cape of Good Hope instead of the usual Cape Horn, using the southeast trades past Cape Leeuwin and the Agulhas current. The Torrens, with Conrad as first mate, also used this route.",
+      "evidence": "explicit",
+      "pages": ["p.23"],
+      "quotes": [
+        {"text": "Past Cape Leeuwin they got the southeast trades in latitudes 25–28° S. These would carry them to the south of Madagascar, where they would pick up the Agulhas current which would take them southeast to the Cape.", "page": "p.23"}
+      ]
+    },
+    {
+      "key": "ch01_roaring_forties_cape_leeuwin",
+      "name": "Roaring forties: Cape of Good Hope to Cape Leeuwin",
+      "route_kind": "navigation",
+      "waypoints": ["cape_of_good_hope", "cape_leeuwin"],
+      "legs": [
+        {"from": "cape_of_good_hope", "to": "cape_leeuwin", "mode": "sea_open", "note": "westerlies at 40-50 S; about 6,000 miles"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": ["square-rigged ships", "Joseph Conrad (Villiers, mid 1930s)"],
+      "seasonality": "Westerlies blow year-round; winds up to 70 knots in winter.",
+      "duration": "Three weeks or less for 6,000 miles",
+      "method": "Fast eastward run in the southern westerlies.",
+      "period_label": "late 18th-20th c.",
+      "period_start": 1780, "period_end": 1940,
+      "summary": "South of the trades, the westerlies of the roaring forties and 'screeching' fifties could blow a square-rigger the 6,000 miles from the Cape to Australia in three weeks or less; Villiers did it in the Joseph Conrad in the mid 1930s. For most of history, however, ships never went south of the tropic of Capricorn.",
+      "evidence": "explicit",
+      "pages": ["p.15", "p.23"],
+      "quotes": [
+        {"text": "Villiers said that these westerlies in the roaring 40s and fearsome or screeching 50s could blow a square rigged ship from the Cape to Australia, 6,000 miles, in three weeks or less.", "page": "p.23"},
+        {"text": "For most of history ships never went below the tropic of Capricorn.", "page": "p.15"}
+      ]
+    },
+    {
+      "key": "ch01_inverneil_melbourne_bunbury",
+      "name": "Barque Inverneil: Melbourne to Bunbury eastward round the world",
+      "route_kind": "voyage",
+      "waypoints": ["melbourne", "cape_horn", "cape_of_good_hope", "bunbury"],
+      "legs": [
+        {"from": "melbourne", "to": "cape_horn", "mode": "sea_open", "note": "gave up beating west in the Great Australian Bight"},
+        {"from": "cape_horn", "to": "cape_of_good_hope", "mode": "sea_open", "note": ""},
+        {"from": "cape_of_good_hope", "to": "bunbury", "mode": "sea_open", "note": "roaring forties"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": [],
+      "vessels": ["barque Inverneil"],
+      "seasonality": "",
+      "duration": "",
+      "method": "Running before the westerlies rather than beating against them.",
+      "period_label": "early 20th c. (undated)",
+      "period_start": 1900, "period_end": 1939,
+      "summary": "Villiers tells of the barque Inverneil, bound from Melbourne to Bunbury (about 3,000 miles), whose captain found the westerlies in the Great Australian Bight so strong that he sailed east right round the world via Cape Horn and the Cape of Good Hope instead.",
+      "evidence": "explicit",
+      "pages": ["p.23-24"],
+      "quotes": [
+        {"text": "the captain found the westerlies so strong that he gave up and simply headed east right around Cape Horn, the Cape of Good Hope, and so to Bunbury.", "page": "p.24"}
+      ]
+    },
+    {
+      "key": "ch01_agulhas_current_south",
+      "name": "Agulhas current: southward through the Mozambique Channel to the Cape",
+      "route_kind": "navigation",
+      "waypoints": ["zanzibar", "mozambique_channel", "cape_of_good_hope"],
+      "legs": [
+        {"from": "zanzibar", "to": "mozambique_channel", "mode": "sea_coastal", "note": "Marco Polo: Muslim sailors did not go south of Zanzibar or Madagascar"},
+        {"from": "mozambique_channel", "to": "cape_of_good_hope", "mode": "sea_coastal", "note": "strong southward Agulhas current, even against contrary winds"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Portuguese (Lobo)", "British navy (Mrs Graham, 1811)"],
+      "vessels": ["navy frigate (1811)"],
+      "seasonality": "",
+      "duration": "Current carried Mrs Graham's frigate 93 miles south in 24 hours (1811).",
+      "method": "Using the current along the southeast African coast.",
+      "period_label": "c. 1300-1811",
+      "period_start": 1290, "period_end": 1811,
+      "summary": "The South Equatorial Current divides at Madagascar; its western arm, the Agulhas current, runs south between Madagascar and Africa. Marco Polo claimed Muslim sailors therefore never went south of Madagascar or Zanzibar for fear of not returning, while Lobo and Mrs Graham (1811) testify to its strength carrying ships south toward the Cape.",
+      "evidence": "explicit",
+      "pages": ["p.24-25"],
+      "quotes": [
+        {"text": "the Agulhas current between Madagascar and the East African coast was so strong that it would carry a ship to the south even when the winds were contrary.", "page": "p.25"},
+        {"text": "carried us ninety-three miles to the southward of our reckoning in twenty-four hours.", "page": "p.25"}
+      ]
+    },
+    {
+      "key": "ch01_lancaster_1592",
+      "name": "James Lancaster: Zanzibar towards Cape Comorin, swept to Socotra (1592)",
+      "route_kind": "voyage",
+      "waypoints": ["zanzibar", "socotra", "cape_comorin", "sri_lanka"],
+      "legs": [
+        {"from": "zanzibar", "to": "socotra", "mode": "sea_open", "note": "left February; carried north and west by current and NE/E winds"},
+        {"from": "socotra", "to": "cape_comorin", "mode": "sea_open", "note": "wind went northwest"},
+        {"from": "cape_comorin", "to": "sri_lanka", "mode": "sea_open", "note": "rounded Ceylon in May, just before the southwest monsoon"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["English (Lancaster)"],
+      "vessels": [],
+      "seasonality": "Left Zanzibar February; got round Ceylon May 1592.",
+      "duration": "February-May 1592",
+      "method": "Privateering voyage to take prizes.",
+      "period_label": "1592",
+      "period_start": 1592, "period_end": 1592,
+      "summary": "In 1592 James Lancaster left Zanzibar in February for Cape Comorin to take prizes but was carried by strong currents and northeast winds to near Socotra; when the wind went northwest he got round Ceylon in May, just ahead of the southwest monsoon.",
+      "evidence": "explicit",
+      "pages": ["p.25"],
+      "quotes": [
+        {"text": "In 1592 James Lancaster was in Zanzibar, and wanted to go northeast to Kanya Kumari (Cape Comorin) to take prizes.", "page": "p.25"},
+        {"text": "ended up near Socotra. Then the wind went to northwest and they got around Ceylon in May 1592, just in time to avoid the monsoon from the southwest.", "page": "p.25"}
+      ]
+    },
+    {
+      "key": "ch01_teixeira_hormuz_basra_1604",
+      "name": "Teixeira's failed passage from Hurmuz to Basra (1604)",
+      "route_kind": "voyage",
+      "waypoints": ["hormuz", "basra"],
+      "legs": [
+        {"from": "hormuz", "to": "basra", "mode": "sea_coastal", "note": "attempted only; returned to Hurmuz after five weeks"}
+      ],
+      "commodities": {"spices": [], "other": []},
+      "carriers": ["Pedro Teixeira"],
+      "vessels": [],
+      "seasonality": "March: contrary winds predictable at this season.",
+      "duration": "Five weeks battered in the Gulf before turning back",
+      "method": "Gulf sailing defeated by wind and current.",
+      "period_label": "1604",
+      "period_start": 1604, "period_end": 1604,
+      "summary": "In March 1604 Pedro Teixeira left Hurmuz for Basra but, foiled by weather, currents, lack of provisions and seasonally contrary winds, spent five weeks in the Gulf and returned to Hurmuz. The line shows the intended route, which was not completed.",
+      "evidence": "explicit",
+      "pages": ["p.25"],
+      "quotes": [
+        {"text": "In March 1604 Pedro Teixeira left Hurmuz to sail north to Basra.", "page": "p.25"},
+        {"text": "After five weeks spent being battered in the Gulf, they returned to Hurmuz.", "page": "p.25"}
+      ]
+    }
+  ]
+}
