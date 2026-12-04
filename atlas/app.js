@@ -1,5 +1,5 @@
 import * as maplibregl from './vendor/maplibre-gl.mjs';
-import { asyncBufferFromUrl, parquetReadObjects } from './vendor/hyparquet.mjs';
+import { parquetReadObjects } from './vendor/hyparquet.mjs';
 
 /* ------------------------------------------------------------------ data */
 const DATA = 'data/';
@@ -47,7 +47,11 @@ function clean(v) {
   return v;
 }
 async function readParquet(path) {
-  const file = await asyncBufferFromUrl({ url: DATA + path });
+  // Fetch the whole file: some static hosts (GitHub Pages) compress responses, which breaks
+  // byte-range reads. Every per-book file is under 1 MB, so a full download is cheap.
+  const res = await fetch(DATA + path);
+  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+  const file = await res.arrayBuffer();
   const rows = await parquetReadObjects({ file });
   return rows.map(r => {
     const o = {};
