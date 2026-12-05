@@ -1,0 +1,4498 @@
+{
+  "book_id": "giraldez_age_of_trade",
+  "chapter": {
+    "number": 4,
+    "label": "Chapter 4",
+    "title": "The Seventeenth Century",
+    "pdf_pages": [
+      102,
+      131
+    ],
+    "printed_pages": "89-118",
+    "summary": "Giraldez sets Manila's seventeenth century inside a global crisis: the Little Ice Age, the end of the silver cycle about 1640, the fall of the Ming and the Qing coastal evacuation, and the Eighty Years' War in which the Dutch attacked Iberian shipping, blockaded Manila and seized Chinese junks to break the Manila-China silk trade. He follows the war's cost in forced shipbuilding labour at Cavite, the Moro wars and slave raids from Jolo and Mindanao, and the rise and collapse of Spanish dealings with Japan (tea jars, red-seal ships, the Manila-Kwanto ship, wrecked galleons, embassies, expulsion). The second half surveys who supplied Manila when the junks faltered: Portuguese from Macao, Malacca, India and the Moluccas, the VOC's clove and nutmeg monopoly and its new Indian Ocean route, Spanish cloves through Ternate and Makassar, English and Armenian country traders from Madras, and the New Christian network that tied Manila to Seville, Mexico and Peru. The chapter closes with the galleon line's string of lost and missing sailings between 1636 and 1694.",
+    "period_label": "c. 1578-1700 (mainly 1600-1694)",
+    "period_start": 1578,
+    "period_end": 1715
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Capital of the Spanish Philippines and the market where Chinese silk met American silver; blockaded by the Dutch (1621-22), supplied by Chinese, Japanese, Portuguese, Makassar and Madras shipping, and upset by every interruption of the silver flow to China.",
+      "spices": [
+        "pepper",
+        "cloves"
+      ],
+      "pages": [
+        "p.90",
+        "p.94-95",
+        "p.105-106",
+        "p.110-111",
+        "p.113-114",
+        "p.117"
+      ],
+      "quote": {
+        "text": "We must do our utmost to destroy the trade between China and Manila",
+        "page": "p.95"
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Guerrero, Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "American terminus of the galleon line; the Dutch sailed there in 1615 and missed the Manila galleon; a Portuguese vessel from Macao was confiscated there in 1590.",
+      "spices": [],
+      "pages": [
+        "p.92",
+        "p.98",
+        "p.108",
+        "p.110",
+        "p.116"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "callao",
+      "name": "Callao (Peru)",
+      "historical_names": [],
+      "modern_location": "Peru",
+      "type": "port",
+      "lat": -12.06,
+      "lon": -77.15,
+      "coord_confidence": "exact",
+      "role": "Port of Peru (not named in the chapter; representative point for 'Peru'): source of silver taking the transpacific route and a market for goods shipped from Manila; the Dutch attacked the coast of Peru in 1615.",
+      "spices": [],
+      "pages": [
+        "p.92-93",
+        "p.115-116"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lima",
+      "name": "Lima",
+      "historical_names": [],
+      "modern_location": "Peru",
+      "type": "inland_city",
+      "lat": -12.05,
+      "lon": -77.04,
+      "coord_confidence": "exact",
+      "role": "Capital of the Viceroyalty of Peru, where Portuguese merchants who arrived after 1628 came to control wholesale and retail trade until the Inquisition's trial of 1636-39.",
+      "spices": [],
+      "pages": [
+        "p.116-117"
+      ],
+      "quote": {
+        "text": "They had become the lords of the trade: From brocade to sayal and from diamonds to cumin everything was in their hands.",
+        "page": "p.117"
+      }
+    },
+    {
+      "key": "china_coast",
+      "name": "China (coast; port not named)",
+      "historical_names": [],
+      "modern_location": "South China coast",
+      "type": "region",
+      "lat": 23.1,
+      "lon": 113.3,
+      "coord_confidence": "region",
+      "role": "China as the destination of American silver and the source of silk; the Qing relocation of coastal populations halted silver imports until 1681; in 1685 the government sent junks to Nagasaki for copper.",
+      "spices": [],
+      "pages": [
+        "p.90",
+        "p.93",
+        "p.110"
+      ],
+      "quote": {
+        "text": "which halted the importation of silver and provoked a deflationary spiral of silver prices",
+        "page": "p.90"
+      }
+    },
+    {
+      "key": "fujian",
+      "name": "Fujian coast",
+      "historical_names": [],
+      "modern_location": "Fujian, China",
+      "type": "region",
+      "lat": 25.5,
+      "lon": 118.8,
+      "coord_confidence": "region",
+      "role": "Home of the merchants who traded with Manila; a Fujianese delegation visited Batavia in Coen's time, a sign of the new commercial configuration.",
+      "spices": [],
+      "pages": [
+        "p.95"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "amoy",
+      "name": "Amoy (Xiamen)",
+      "historical_names": [],
+      "modern_location": "Xiamen, Fujian, China",
+      "type": "port",
+      "lat": 24.45,
+      "lon": 118.08,
+      "coord_confidence": "exact",
+      "role": "Home port of the silk junks to Manila, whose route was disrupted by Dutch assaults from Taiwan; the English ship China Merchant arrived here in 1685.",
+      "spices": [],
+      "pages": [
+        "p.95",
+        "p.110"
+      ],
+      "quote": {
+        "text": "The silk trade began to decline when assaults from Taiwan disrupted the route of Amoy junks.",
+        "page": "p.95"
+      }
+    },
+    {
+      "key": "penghu",
+      "name": "Penghu Islands (Pescadores)",
+      "historical_names": [],
+      "modern_location": "Penghu, Taiwan",
+      "type": "island",
+      "lat": 23.57,
+      "lon": 119.58,
+      "coord_confidence": "exact",
+      "role": "Islands off mainland China ('Penhgu') where the Dutch occupied an enclave after failing to take Macao.",
+      "spices": [],
+      "pages": [
+        "p.94"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "fort_zeelandia",
+      "name": "Fort Zeelandia (Taiwan)",
+      "historical_names": [],
+      "modern_location": "Anping, Tainan, Taiwan",
+      "type": "port",
+      "lat": 23.0,
+      "lon": 120.16,
+      "coord_confidence": "exact",
+      "role": "Dutch fort on Taiwan from which junks on the Amoy-Manila route were attacked; the Dutch factor Peter Nuyts wrote from Taiwan urging the destruction of the China-Manila trade.",
+      "spices": [],
+      "pages": [
+        "p.94-95"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "batavia",
+      "name": "Batavia",
+      "historical_names": [],
+      "modern_location": "Jakarta, Indonesia",
+      "type": "port",
+      "lat": -6.13,
+      "lon": 106.81,
+      "coord_confidence": "exact",
+      "role": "Capital of the Dutch East Indies founded by Coen in 1619 near the Sunda Strait; slave mart for Moro captives; visited by Fujianese merchants; Spaniards had to pay the same prices for spices here as at Cadiz.",
+      "spices": [
+        "cloves",
+        "nutmeg"
+      ],
+      "pages": [
+        "p.95",
+        "p.99",
+        "p.112-113"
+      ],
+      "quote": {
+        "text": "Coen’s 1619 founding of Batavia placed the capital of the Dutch East Indies in a strategic point on the Sunda Strait, on the island of Java.",
+        "page": "p.112"
+      }
+    },
+    {
+      "key": "goa",
+      "name": "Goa",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "port",
+      "lat": 15.5,
+      "lon": 73.83,
+      "coord_confidence": "exact",
+      "role": "Seat of the viceroy of the Estado da India, to which two Manila Jesuits sailed in 1615 to arrange a joint fleet; source of 'Portuguese preserves' brought to Manila; Linschoten's base 1583-89.",
+      "spices": [],
+      "pages": [
+        "p.94",
+        "p.111-112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Rendezvous for the planned Portuguese-Spanish fleet of 1615-16; Portuguese ships from here sailed yearly to Manila; lost by the Portuguese to the Dutch.",
+      "spices": [],
+      "pages": [
+        "p.93",
+        "p.95",
+        "p.110"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "laguna_de_bay",
+      "name": "Laguna de Bay",
+      "historical_names": [],
+      "modern_location": "Laguna, Luzon, Philippines",
+      "type": "region",
+      "lat": 14.38,
+      "lon": 121.25,
+      "coord_confidence": "approximate",
+      "role": "Lake to which masts cut in the mountains were hauled by thousands of labourers and from which they went by water to the Cavite yard.",
+      "spices": [],
+      "pages": [
+        "p.97"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cavite",
+      "name": "Cavite",
+      "historical_names": [],
+      "modern_location": "Cavite, Philippines",
+      "type": "port",
+      "lat": 14.48,
+      "lon": 120.9,
+      "coord_confidence": "exact",
+      "role": "Royal shipyard and navy yard of Manila where Filipino draft labour built the galleons; burned by Sulu raiders.",
+      "spices": [],
+      "pages": [
+        "p.96-98",
+        "p.101"
+      ],
+      "quote": {
+        "text": "Pineda indicated that at Cavite, the construction of a fleet required 1,400 carpenters.",
+        "page": "p.96"
+      }
+    },
+    {
+      "key": "cambodia_mekong",
+      "name": "Cambodia (Mekong mouths)",
+      "historical_names": [],
+      "modern_location": "Mekong delta, Vietnam/Cambodia",
+      "type": "region",
+      "lat": 10.2,
+      "lon": 106.9,
+      "coord_confidence": "region",
+      "role": "Cambodia, where Governor Nino de Tabora had a galleon built in 1629 at a cost of 100,000 pesos; also a leading destination of Japanese red-seal ships.",
+      "spices": [],
+      "pages": [
+        "p.97",
+        "p.105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sulu",
+      "name": "Jolo (Sulu archipelago)",
+      "historical_names": [
+        "Jolo",
+        "Sulu"
+      ],
+      "modern_location": "Sulu, Philippines",
+      "type": "island",
+      "lat": 6.05,
+      "lon": 121.0,
+      "coord_confidence": "exact",
+      "role": "Jolo, seat of the Sulu sultanate: base of Moro slave raids on the Visayas and of the raids on Pantao and Cavite; captured by Corcuera in 1638.",
+      "spices": [],
+      "pages": [
+        "p.98-99",
+        "p.101-102"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pintados",
+      "name": "Visayas (Pintados)",
+      "historical_names": [],
+      "modern_location": "Visayas, Philippines",
+      "type": "region",
+      "lat": 10.69,
+      "lon": 122.48,
+      "coord_confidence": "region",
+      "role": "The Visayas, raided yearly by Moros from Jolo and Mindanao for captives; source of conscript labour from 1649.",
+      "spices": [],
+      "pages": [
+        "p.98-99",
+        "p.101"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "red_sea",
+      "name": "Red Sea",
+      "historical_names": [],
+      "modern_location": "Red Sea",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 38.5,
+      "coord_confidence": "region",
+      "role": "Sea through which, with the Strait of Malacca, Muslim preachers sailed to the southern Philippines according to Morga.",
+      "spices": [],
+      "pages": [
+        "p.99"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "brunei",
+      "name": "Brunei (Borneo)",
+      "historical_names": [],
+      "modern_location": "Brunei",
+      "type": "port",
+      "lat": 4.94,
+      "lon": 114.95,
+      "coord_confidence": "exact",
+      "role": "Sultanate on the north coast of Borneo linked to Muslim Manila; its capital was captured and sacked by Governor Sande in 1578.",
+      "spices": [],
+      "pages": [
+        "p.99"
+      ],
+      "quote": {
+        "text": "In 1578, Governor Francisco de Sande sailed for Brunei in the north coast of Borneo and commanded an expedition that was able to capture the capital.",
+        "page": "p.99"
+      }
+    },
+    {
+      "key": "cebu",
+      "name": "Cebu",
+      "historical_names": [],
+      "modern_location": "Cebu, Philippines",
+      "type": "port",
+      "lat": 10.32,
+      "lon": 123.89,
+      "coord_confidence": "exact",
+      "role": "First Spanish base, to which Muslims from Manila brought foodstuffs for the starving Spaniards; Cebuans served in the 1621 Bohol expedition.",
+      "spices": [],
+      "pages": [
+        "p.97",
+        "p.99"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pantao",
+      "name": "Pantao shipyard (Camarines)",
+      "historical_names": [],
+      "modern_location": "Bicol coast, Luzon, Philippines",
+      "type": "port",
+      "lat": 13.2,
+      "lon": 123.3,
+      "coord_confidence": "approximate",
+      "role": "Shipyard in Camarines where galleons were built and which Moro raiders burned (the book gives both a 1617 raid 'from Mindanao' and a 1616 Sulu attack, repeated in 1627).",
+      "spices": [],
+      "pages": [
+        "p.96",
+        "p.101"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "zamboanga",
+      "name": "Zamboanga",
+      "historical_names": [],
+      "modern_location": "Zamboanga, Mindanao, Philippines",
+      "type": "port",
+      "lat": 6.91,
+      "lon": 122.07,
+      "coord_confidence": "exact",
+      "role": "Spanish fort built in 1635 to protect the Visayas and neutralise Sulu; the book calls it 'a peninsula in northern Mindanao' (it lies at the island's south-western tip); garrison withdrawn to Manila in 1662.",
+      "spices": [],
+      "pages": [
+        "p.98-99",
+        "p.102",
+        "p.113"
+      ],
+      "quote": {
+        "text": "The government built the fort of Zamboanga (1635) to neutralize the sultanate of Sulu.",
+        "page": "p.102"
+      }
+    },
+    {
+      "key": "mindanao_river",
+      "name": "Great River of Mindanao (Magindanau)",
+      "historical_names": [],
+      "modern_location": "Cotabato, Mindanao, Philippines",
+      "type": "port",
+      "lat": 7.22,
+      "lon": 124.25,
+      "coord_confidence": "approximate",
+      "role": "Heartland of the Magindanau on the Great River of Mindanao: no trade goods of its own, hence slave-raiding; allied with Ternate; target of the Figueroa, Ronquillo and Corcuera expeditions.",
+      "spices": [],
+      "pages": [
+        "p.100-102"
+      ],
+      "quote": {
+        "text": "slaves were the only available commodity allowing them to participate in trade networks",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "ternate",
+      "name": "Ternate",
+      "historical_names": [],
+      "modern_location": "North Maluku, Indonesia",
+      "type": "production_region",
+      "lat": 0.79,
+      "lon": 127.37,
+      "coord_confidence": "exact",
+      "role": "Clove island whose sultan the Spaniards captured in 1606, after which a base with 200 men was kept there until 1662; its Muslims supported Mindanao's resistance.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.101",
+        "p.113"
+      ],
+      "quote": {
+        "text": "In 1606, Governor Pedro Bravo de Acuña established a base in Ternate with a garrison of two hundred men",
+        "page": "p.113"
+      }
+    },
+    {
+      "key": "tidore",
+      "name": "Tidore",
+      "historical_names": [],
+      "modern_location": "North Maluku, Indonesia",
+      "type": "production_region",
+      "lat": 0.68,
+      "lon": 127.4,
+      "coord_confidence": "exact",
+      "role": "Spanish outpost of 150 men in the Moluccas, withdrawn in 1662.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.113"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "The Spice Islands: one of the two Dutch objectives against Manila; Portuguese ships came from here to Manila with spices; four more Spanish expeditions went there between 1582 and 1603.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.94",
+        "p.110",
+        "p.113"
+      ],
+      "quote": {
+        "text": "where they find that brown gold that they call cloves",
+        "page": "p.113"
+      }
+    },
+    {
+      "key": "japan_ports",
+      "name": "Japan (ports, representative point on Kyushu)",
+      "historical_names": [],
+      "modern_location": "Kyushu, Japan",
+      "type": "region",
+      "lat": 32.75,
+      "lon": 129.85,
+      "coord_confidence": "region",
+      "role": "Japan as trading partner of Luzon since the fifteenth century: buyer of Philippine tea jars, deerskins and gold and of Chinese silk and pepper via Manila; sender of red-seal ships.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.102",
+        "p.105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nagasaki",
+      "name": "Nagasaki",
+      "historical_names": [
+        "Deshima"
+      ],
+      "modern_location": "Japan",
+      "type": "port",
+      "lat": 32.74,
+      "lon": 129.87,
+      "coord_confidence": "exact",
+      "role": "Terminus of the Portuguese silk carrack from Macao; site of the 1597 martyrdom; after sakoku the only port for the Chinese and for the Dutch on Deshima; Qing junks came here for copper from 1685.",
+      "spices": [],
+      "pages": [
+        "p.102-104",
+        "p.109-110"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kyoto",
+      "name": "Kyoto (Meako)",
+      "historical_names": [
+        "Meako"
+      ],
+      "modern_location": "Kyoto, Japan",
+      "type": "inland_city",
+      "lat": 35.01,
+      "lon": 135.77,
+      "coord_confidence": "exact",
+      "role": "Hideyoshi's capital ('Meako'), where the Franciscan envoys from Manila stayed hoping to attract Manila traders.",
+      "spices": [],
+      "pages": [
+        "p.104"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "urado",
+      "name": "Urado (Tosa)",
+      "historical_names": [
+        "'Hirado in Tosa' (as printed)"
+      ],
+      "modern_location": "Kochi, Shikoku, Japan",
+      "type": "port",
+      "lat": 33.5,
+      "lon": 133.57,
+      "coord_confidence": "exact",
+      "role": "Harbour in Tosa where the galleon San Felipe was driven ashore in 1596 and the Santo Espiritu put in in 1602; the book prints the name as 'Hirado in Tosa' (Hirado is in Kyushu; the Tosa harbour is Urado).",
+      "spices": [],
+      "pages": [
+        "p.104",
+        "p.106"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kanto",
+      "name": "Kanto ('Kwanto')",
+      "historical_names": [
+        "Kwanto"
+      ],
+      "modern_location": "Uraga / Tokyo Bay, Japan",
+      "type": "region",
+      "lat": 35.24,
+      "lon": 139.72,
+      "coord_confidence": "region",
+      "role": "Ieyasu's home region ('Kwanto'): destination of the yearly ship from Manila with Chinese silks; the San Francisco was wrecked on this coast in 1609; Vizcaino surveyed its ports for the galleons.",
+      "spices": [],
+      "pages": [
+        "p.106-108"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sendai",
+      "name": "Sendai (domain of Date Masamune)",
+      "historical_names": [],
+      "modern_location": "Miyagi coast, Japan",
+      "type": "port",
+      "lat": 38.27,
+      "lon": 141.05,
+      "coord_confidence": "approximate",
+      "role": "Domain of Date Masamune, who sent the Franciscan Sotelo and a Japanese embassy to Spain and Rome with Vizcaino in 1613.",
+      "spices": [],
+      "pages": [
+        "p.108"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Port where the Japanese boy envoys landed in 1584 and from which they sailed in 1586; source of the East India goods imported to Amsterdam by Portuguese Jews; Houtman spied on the spice trade here in 1592.",
+      "spices": [],
+      "pages": [
+        "p.103",
+        "p.112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "madrid",
+      "name": "Madrid",
+      "historical_names": [],
+      "modern_location": "Spain",
+      "type": "inland_city",
+      "lat": 40.42,
+      "lon": -3.7,
+      "coord_confidence": "exact",
+      "role": "Spanish court that received the Date embassy and refused the English a licence to trade at Manila.",
+      "spices": [],
+      "pages": [
+        "p.109",
+        "p.114"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "el_escorial",
+      "name": "El Escorial",
+      "historical_names": [],
+      "modern_location": "Madrid region, Spain",
+      "type": "inland_city",
+      "lat": 40.59,
+      "lon": -4.15,
+      "coord_confidence": "exact",
+      "role": "Monastery where Philip II received the Japanese envoys.",
+      "spices": [],
+      "pages": [
+        "p.103"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pisa",
+      "name": "Pisa",
+      "historical_names": [],
+      "modern_location": "Tuscany, Italy",
+      "type": "inland_city",
+      "lat": 43.72,
+      "lon": 10.4,
+      "coord_confidence": "exact",
+      "role": "Stop on the Japanese embassy's Italian tour.",
+      "spices": [],
+      "pages": [
+        "p.103"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "florence",
+      "name": "Florence",
+      "historical_names": [],
+      "modern_location": "Tuscany, Italy",
+      "type": "inland_city",
+      "lat": 43.77,
+      "lon": 11.25,
+      "coord_confidence": "exact",
+      "role": "Stop on the Japanese embassy's Italian tour.",
+      "spices": [],
+      "pages": [
+        "p.103"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "siena",
+      "name": "Siena",
+      "historical_names": [],
+      "modern_location": "Tuscany, Italy",
+      "type": "inland_city",
+      "lat": 43.32,
+      "lon": 11.33,
+      "coord_confidence": "exact",
+      "role": "Stop on the Japanese embassy's Italian tour ('Sienna').",
+      "spices": [],
+      "pages": [
+        "p.103"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "rome",
+      "name": "Rome",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "inland_city",
+      "lat": 41.75,
+      "lon": 12.29,
+      "coord_confidence": "approximate",
+      "role": "Goal of both Japanese embassies (1585 and c. 1615), received in audience by the pope.",
+      "spices": [],
+      "pages": [
+        "p.103",
+        "p.109"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "venice",
+      "name": "Venice",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 45.44,
+      "lon": 12.33,
+      "coord_confidence": "exact",
+      "role": "City that held a grand reception for the Japanese envoys of 1585.",
+      "spices": [],
+      "pages": [
+        "p.103"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "tonkin",
+      "name": "Tonkin ('Tongking')",
+      "historical_names": [],
+      "modern_location": "Red River delta, Vietnam",
+      "type": "region",
+      "lat": 20.65,
+      "lon": 106.85,
+      "coord_confidence": "region",
+      "role": "'Tongking', with Cambodia and Siam a more popular red-seal destination than the Philippines.",
+      "spices": [],
+      "pages": [
+        "p.105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "siam",
+      "name": "Siam (Gulf of Siam, Chao Phraya mouth)",
+      "historical_names": [],
+      "modern_location": "Thailand",
+      "type": "region",
+      "lat": 13.45,
+      "lon": 100.6,
+      "coord_confidence": "region",
+      "role": "With Cambodia and Tongking a more popular red-seal destination than the Philippines.",
+      "spices": [],
+      "pages": [
+        "p.105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "amsterdam",
+      "name": "Amsterdam",
+      "historical_names": [],
+      "modern_location": "Netherlands",
+      "type": "port",
+      "lat": 52.37,
+      "lon": 4.9,
+      "coord_confidence": "exact",
+      "role": "Dutch business centre that drew capital from Antwerp and Portuguese Jewish importers of East India goods; home port (Holland) of the VOC's route to Java.",
+      "spices": [],
+      "pages": [
+        "p.112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "london",
+      "name": "London",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "port",
+      "lat": 51.51,
+      "lon": -0.08,
+      "coord_confidence": "exact",
+      "role": "Seat of the EIC directors, who expected large profits from Manila; destination (Europe) of the EIC's Indian textile exports.",
+      "spices": [],
+      "pages": [
+        "p.114"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "west_australia_offing",
+      "name": "Southern Indian Ocean off western Australia",
+      "historical_names": [],
+      "modern_location": "Indian Ocean west of Australia",
+      "type": "region",
+      "lat": -30.0,
+      "lon": 108.0,
+      "coord_confidence": "region",
+      "role": "Waters 'almost as far as Australia' reached by Dutch East Indiamen running before the roaring forties before turning north for the Sunda Strait.",
+      "spices": [],
+      "pages": [
+        "p.112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ambon",
+      "name": "Ambon",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "port",
+      "lat": -3.7,
+      "lon": 128.18,
+      "coord_confidence": "exact",
+      "role": "With Ceram the island on which the VOC concentrated clove production; source of spices for the Manila merchant Fernandes Vitoria.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.113",
+        "p.115"
+      ],
+      "quote": {
+        "text": "Production was concentrated on the islands of Ambon and Ceram, and the Dutch forbade the remaining islands from growing them.",
+        "page": "p.113"
+      }
+    },
+    {
+      "key": "ceram",
+      "name": "Ceram (Seram)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "island",
+      "lat": -3.1,
+      "lon": 129.5,
+      "coord_confidence": "region",
+      "role": "With Ambon the island on which the VOC concentrated clove production.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.113"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "banda_islands",
+      "name": "Banda Islands",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "production_region",
+      "lat": -4.53,
+      "lon": 129.9,
+      "coord_confidence": "exact",
+      "role": "With the Moluccas a Dutch war aim; source of spices sent to Fernandes Vitoria in Manila; the VOC destroyed villages to control nutmeg (islands not named in that passage).",
+      "spices": [
+        "nutmeg"
+      ],
+      "pages": [
+        "p.94",
+        "p.113",
+        "p.115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "makassar",
+      "name": "Makassar",
+      "historical_names": [],
+      "modern_location": "South Sulawesi, Indonesia",
+      "type": "port",
+      "lat": -5.13,
+      "lon": 119.41,
+      "coord_confidence": "exact",
+      "role": "Port in south Sulawesi where the Spaniards kept an agent from 1615 to keep buying cloves; its ships came to Manila until the Dutch expelled other Europeans in 1667.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.113"
+      ],
+      "quote": {
+        "text": "Ships from that city landed in Manila until 1667, when all European merchants except the Dutch were expelled from Makassar.",
+        "page": "p.113"
+      }
+    },
+    {
+      "key": "madras",
+      "name": "Madras (Chennai)",
+      "historical_names": [],
+      "modern_location": "Tamil Nadu, India",
+      "type": "port",
+      "lat": 13.08,
+      "lon": 80.29,
+      "coord_confidence": "exact",
+      "role": "English post (1639) whose trade with Manila, carried by Portuguese, Armenians, Muslims and Hindus under cover, became a substantial part of its economy after 1682.",
+      "spices": [],
+      "pages": [
+        "p.114"
+      ],
+      "quote": {
+        "text": "trade with Manila became a substantial part of Madras’s economic life",
+        "page": "p.114"
+      }
+    },
+    {
+      "key": "coromandel",
+      "name": "Coromandel Coast",
+      "historical_names": [],
+      "modern_location": "Tamil Nadu / Andhra Pradesh, India",
+      "type": "region",
+      "lat": 12.0,
+      "lon": 79.9,
+      "coord_confidence": "region",
+      "role": "Indian coast linked to Manila by private merchants in the late seventeenth century; one of the EIC's most profitable regions; source of goods for Fernandes Vitoria; hit by the 1685 smallpox.",
+      "spices": [],
+      "pages": [
+        "p.90",
+        "p.114-115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "banten",
+      "name": "Banten (Bantam)",
+      "historical_names": [],
+      "modern_location": "West Java, Indonesia",
+      "type": "port",
+      "lat": -6.03,
+      "lon": 106.16,
+      "coord_confidence": "exact",
+      "role": "Bantam in Java, whose sultan collaborated with the British on trade (to Manila); the EIC was expelled by the Dutch in 1682.",
+      "spices": [],
+      "pages": [
+        "p.110",
+        "p.114"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "surat",
+      "name": "Surat",
+      "historical_names": [],
+      "modern_location": "Gujarat, India",
+      "type": "port",
+      "lat": 21.17,
+      "lon": 72.83,
+      "coord_confidence": "exact",
+      "role": "First English trading post in India (1615), in Gujarat, one of the EIC's most profitable regions for textiles.",
+      "spices": [],
+      "pages": [
+        "p.114"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "luanda",
+      "name": "Sao Paulo de Loanda (Luanda)",
+      "historical_names": [],
+      "modern_location": "Angola",
+      "type": "port",
+      "lat": -8.81,
+      "lon": 13.23,
+      "coord_confidence": "exact",
+      "role": "Sao Paulo de Loanda in Angola, 'the source of slaves for Brazilian plantations', taken by the Dutch.",
+      "spices": [],
+      "pages": [
+        "p.93"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pernambuco",
+      "name": "Pernambuco (Recife)",
+      "historical_names": [],
+      "modern_location": "Pernambuco, Brazil",
+      "type": "port",
+      "lat": -8.05,
+      "lon": -34.87,
+      "coord_confidence": "exact",
+      "role": "Brazilian sugar region taken by Johan Maurits of Nassau in 1637.",
+      "spices": [],
+      "pages": [
+        "p.93"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "salvador_bahia",
+      "name": "Bahia (Salvador)",
+      "historical_names": [],
+      "modern_location": "Bahia, Brazil",
+      "type": "port",
+      "lat": -12.97,
+      "lon": -38.51,
+      "coord_confidence": "exact",
+      "role": "Bahia, 'Brazil's main sugar producer', attacked by the Dutch in 1638.",
+      "spices": [],
+      "pages": [
+        "p.93"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "guam",
+      "name": "Ladrones (Marianas; Guam)",
+      "historical_names": [],
+      "modern_location": "Mariana Islands",
+      "type": "island",
+      "lat": 13.44,
+      "lon": 144.79,
+      "coord_confidence": "region",
+      "role": "The Ladrones, where the galleon Concepcion was lost in 1638.",
+      "spices": [],
+      "pages": [
+        "p.117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cagayan_coast",
+      "name": "Coast of Cagayan",
+      "historical_names": [],
+      "modern_location": "northern Luzon, Philippines",
+      "type": "region",
+      "lat": 18.4,
+      "lon": 121.9,
+      "coord_confidence": "region",
+      "role": "Coast of northern Luzon where the incoming galleon was lost in 1645.",
+      "spices": [],
+      "pages": [
+        "p.117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "buenos_aires",
+      "name": "Argentina (Rio de la Plata, Buenos Aires)",
+      "historical_names": [],
+      "modern_location": "Argentina",
+      "type": "port",
+      "lat": -34.6,
+      "lon": -58.37,
+      "coord_confidence": "region",
+      "role": "Argentina (representative point), one of the regions from which Portuguese merchants entered the Viceroyalty of Peru after 1628.",
+      "spices": [],
+      "pages": [
+        "p.117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "veracruz",
+      "name": "Veracruz",
+      "historical_names": [],
+      "modern_location": "Veracruz, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Port of the Spanish fleets that brought spices to the American colonies.",
+      "spices": [],
+      "pages": [
+        "p.113"
+      ],
+      "quote": {
+        "text": "The American colonies received spices from the fleets that sailed to Veracruz, in addition to the considerable quantities brought by smugglers.",
+        "page": "p.113"
+      }
+    },
+    {
+      "key": "seville",
+      "name": "Seville",
+      "historical_names": [],
+      "modern_location": "Spain",
+      "type": "port",
+      "lat": 37.39,
+      "lon": -5.99,
+      "coord_confidence": "exact",
+      "role": "Seat of the merchants who feared Portuguese penetration of the galleon trade; its New Christians invested in the Manila galleons in the 1620s; reached by the Date embassy.",
+      "spices": [
+        "musk"
+      ],
+      "pages": [
+        "p.92",
+        "p.108",
+        "p.116"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cadiz",
+      "name": "Cadiz",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.53,
+      "lon": -6.29,
+      "coord_confidence": "exact",
+      "role": "Port whose merchants reportedly agreed with the Dutch to keep Manila out of the spice trade; departure point of the 1613 relief fleet to Manila by the Cape route.",
+      "spices": [],
+      "pages": [
+        "p.109",
+        "p.113"
+      ],
+      "quote": {
+        "text": "for the Spaniards had to pay the same prices at Batavia as in Cadiz",
+        "page": "p.113"
+      }
+    },
+    {
+      "key": "macau",
+      "name": "Macau (Macao)",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 22.19,
+      "lon": 113.54,
+      "coord_confidence": "exact",
+      "role": "Portuguese city whose silk carrack served Nagasaki and whose ships dominated Manila's Chinese supply from 1619 to 1640; attacked without success by the Dutch; Japanese merchants reached Manila from here after 1620.",
+      "spices": [],
+      "pages": [
+        "p.94",
+        "p.102",
+        "p.104",
+        "p.109-111"
+      ],
+      "quote": {
+        "text": "After 1619, ships arrived regularly in Manila from Macao carrying Chinese merchandise.",
+        "page": "p.111"
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "Guangzhou (Canton)",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "exact",
+      "role": "Canton, whose fairs supplied the silks bought by Macao's Portuguese and by Fernandes Vitoria's Chinese agents; its merchants made 25-30 percent selling to Macao.",
+      "spices": [],
+      "pages": [
+        "p.111",
+        "p.115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "Capital of New Spain crossed by the Date embassy; seat of the Inquisition that condemned Fernandes Vitoria and tried over a hundred New Christians in 1642-45.",
+      "spices": [],
+      "pages": [
+        "p.108",
+        "p.115-116"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Sri Lanka (Ceylon)",
+      "historical_names": [],
+      "modern_location": "Sri Lanka",
+      "type": "production_region",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "region",
+      "role": "Ceylon: source of products received in Manila by Fernandes Vitoria; a Portuguese loss to the Dutch.",
+      "spices": [],
+      "pages": [
+        "p.93",
+        "p.115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch04_silver_mexico_peru_china",
+      "name": "Transpacific silver from Mexico and Peru to China",
+      "route_kind": "trade",
+      "waypoints": [
+        "callao",
+        "acapulco",
+        "manila",
+        "china_coast"
+      ],
+      "legs": [
+        {
+          "from": "callao",
+          "to": "acapulco",
+          "mode": "sea_coastal",
+          "note": "Peru to New Spain; port not named"
+        },
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "galleon crossing"
+        },
+        {
+          "from": "manila",
+          "to": "china_coast",
+          "mode": "sea_open",
+          "note": "junk trade to China; port not named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Crown and private silver shipped on the Manila galleons and exchanged for Chinese goods",
+      "period_label": "to c. 1640",
+      "period_start": 1571,
+      "period_end": 1640,
+      "summary": "Giraldez explains the disappointing silver remittances to Spain in the 1630s partly by the large quantities that left Mexico and Peru by the transpacific route for China. By about 1640 the relocation of silver had equalised bimetallic ratios worldwide and the silver cycle ended. Ports are not named in the passage; Callao, Acapulco and Manila stand for Peru, Mexico and the Philippines.",
+      "evidence": "explicit",
+      "pages": [
+        "p.91",
+        "p.93"
+      ],
+      "quotes": [
+        {
+          "text": "the large quantities taking the transpacific route from Mexico and Peru to China",
+          "page": "p.93"
+        }
+      ]
+    },
+    {
+      "key": "ch04_qing_coastal_ban_silver",
+      "name": "Qing coastal evacuation cuts the silver flow from Manila",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "manila",
+        "fujian"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "fujian",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver"
+        ]
+      },
+      "carriers": [
+        "Chinese (Fujianese) junk traders"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Imperial decree relocating coastal populations; maritime trade suspended",
+      "period_label": "c. 1661-1681",
+      "period_start": 1661,
+      "period_end": 1681,
+      "summary": "To fight the Ming loyalist Zheng Chenggong (Koxinga) the Qing ordered coastal populations moved inland, which halted the import of silver and caused deflation in China. The prohibition was lifted in 1681; Giraldez says the whole sequence greatly upset the Manila market. The route (Manila to the Fujian coast) is implied; no port is named.",
+      "evidence": "implied",
+      "pages": [
+        "p.90"
+      ],
+      "quotes": [
+        {
+          "text": "The Qing lifted the prohibition in 1681, but all these events greatly upset the Manila market.",
+          "page": "p.90"
+        }
+      ]
+    },
+    {
+      "key": "ch04_dutch_1615_peru_acapulco",
+      "name": "Dutch raid on Peru and Acapulco, 1615",
+      "route_kind": "military",
+      "waypoints": [
+        "callao",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "callao",
+          "to": "acapulco",
+          "mode": "sea_coastal",
+          "note": "coast of Peru; port not named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Dutch"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Naval raid; prisoners exchanged for supplies",
+      "period_label": "1615",
+      "period_start": 1615,
+      "period_end": 1615,
+      "summary": "During the Twelve Years' Truce in Europe the Dutch attacked the coast of Peru in 1615 and sailed on to Acapulco, where they exchanged prisoners for supplies and left the Mexican coast after missing the Manila galleon. The Peruvian port is not named; Callao is a representative point.",
+      "evidence": "explicit",
+      "pages": [
+        "p.92"
+      ],
+      "quotes": [
+        {
+          "text": "In 1615 they attacked the coast of Peru and sailed to Acapulco, where they exchanged prisoners for supplies and left the Mexican coast after missing the Manila galleon.",
+          "page": "p.92"
+        }
+      ]
+    },
+    {
+      "key": "ch04_luanda_brazil_slaves",
+      "name": "Angolan slaves to the Brazilian sugar plantations",
+      "route_kind": "trade",
+      "waypoints": [
+        "luanda",
+        "salvador_bahia",
+        "pernambuco"
+      ],
+      "legs": [
+        {
+          "from": "luanda",
+          "to": "salvador_bahia",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "salvador_bahia",
+          "to": "pernambuco",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "slaves",
+          "sugar (Brazilian product)"
+        ]
+      },
+      "carriers": [
+        "Portuguese",
+        "Dutch (after conquest)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Atlantic slave trade supplying sugar plantations",
+      "period_label": "1630s-1640s",
+      "period_start": 1630,
+      "period_end": 1648,
+      "summary": "In the Dutch offensive of the 1630s-40s, Pernambuco was taken (1637) and Bahia, Brazil's main sugar producer, attacked; the Dutch then conquered Sao Paulo de Loanda in Angola, which the text calls the source of slaves for the Brazilian plantations, with Sao Thome and Annobom.",
+      "evidence": "implied",
+      "pages": [
+        "p.93"
+      ],
+      "quotes": [
+        {
+          "text": "the conquest of Sao Paulo de Loanda in Angola—the source of slaves for Brazilian plantations",
+          "page": "p.93"
+        }
+      ]
+    },
+    {
+      "key": "ch04_jesuits_manila_goa_1615",
+      "name": "Jesuit mission from Manila to Goa to arrange a joint fleet, 1615",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "singapore_strait",
+        "strait_of_malacca",
+        "cape_comorin",
+        "goa"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "singapore_strait",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "cape_comorin",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "goa",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Jesuits"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic voyage",
+      "period_label": "1615",
+      "period_start": 1615,
+      "period_end": 1615,
+      "summary": "Two Jesuits, the rector of the College of Manila and the superior of the Ternate missions, sailed to Goa in 1615 to persuade the viceroy of the Estado da India to join a combined operation against the Dutch in the Moluccas. Intermediate points are not given; the straits are added for geography.",
+      "evidence": "explicit",
+      "pages": [
+        "p.94-95"
+      ],
+      "quotes": [
+        {
+          "text": "sailed to Goa in 1615 to persuade the viceroy of the Estado da India to undertake a combined fleet",
+          "page": "p.94"
+        }
+      ]
+    },
+    {
+      "key": "ch04_portuguese_galleons_goa_melaka_1615",
+      "name": "Portuguese galleons from Goa to Malacca for the joint fleet",
+      "route_kind": "military",
+      "waypoints": [
+        "goa",
+        "cape_comorin",
+        "strait_of_malacca",
+        "melaka"
+      ],
+      "legs": [
+        {
+          "from": "goa",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese (Estado da India)"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Naval squadron",
+      "period_label": "1615-1616",
+      "period_start": 1615,
+      "period_end": 1616,
+      "summary": "The Portuguese viceroy was to send four galleons to Malacca to meet the Spanish fleet from Manila. The Dutch destroyed the Portuguese ships before Juan de Silva arrived.",
+      "evidence": "explicit",
+      "pages": [
+        "p.95"
+      ],
+      "quotes": [
+        {
+          "text": "The Portuguese viceroy would send four galleons to Malacca to encounter the Spanish fleet.",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch04_silva_armada_1616",
+      "name": "Juan de Silva's armada from Manila toward Malacca and back, 1616",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "singapore_strait",
+        "melaka",
+        "singapore_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "singapore_strait",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": "rendezvous at Malacca (the text says only that the Portuguese ships were destroyed before de Silva could arrive)"
+        },
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish",
+        "Japanese infantry"
+      ],
+      "vessels": [
+        "galleon",
+        "galley"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "War fleet",
+      "period_label": "1616",
+      "period_start": 1616,
+      "period_end": 1616,
+      "summary": "Governor Juan de Silva sailed with ten galleons (flagship the 1,700-ton San Marcos), four galleys, 300 cannon and 5,000 soldiers including 500 Japanese, to join the Portuguese at Malacca and attack the Dutch in Java and the Moluccas. The Portuguese ships had already been destroyed; the armada returned to Manila on 1 June 1616 with fever aboard, and the governor died. Giraldez compares the failure to the Armada of 1588.",
+      "evidence": "explicit",
+      "pages": [
+        "p.95"
+      ],
+      "quotes": [
+        {
+          "text": "the armada returned to Manila on June 1, 1616, with sailors ill from fever; many died, including the governor",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch04_amoy_manila_junks",
+      "name": "Amoy junk trade to Manila under Dutch attack",
+      "route_kind": "trade",
+      "waypoints": [
+        "amoy",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "amoy",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "foodstuffs",
+          "silver (return)"
+        ]
+      },
+      "carriers": [
+        "Chinese (Fujianese)"
+      ],
+      "vessels": [
+        "junk",
+        "smaller oared boats"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private junk trade for American silver",
+      "period_label": "c. 1600-1648",
+      "period_start": 1600,
+      "period_end": 1648,
+      "summary": "Chinese junks, usually of 350 tons, carried silks and foodstuffs ('fruit junks') to Manila, which imported its supplies from abroad. Dutch attacks cut arrivals from fifty or sixty to seven in 1616; the Chinese switched to smaller boats with oars as well as sails, and the silk trade declined when assaults from Taiwan disrupted the route of the Amoy junks. After the war Spanish ships were still needed to protect junks sailing to Manila.",
+      "evidence": "explicit",
+      "pages": [
+        "p.94-95",
+        "p.98"
+      ],
+      "quotes": [
+        {
+          "text": "In 1616, only seven junks had reached Manila instead of the fifty or sixty of former times",
+          "page": "p.95"
+        },
+        {
+          "text": "Junks usually weighed 350 tons; due to Dutch hostilities the Chinese decided to use smaller boats provided with oars as well as sails.",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch04_dutch_blockade_manila",
+      "name": "Dutch campaign from Penghu and Taiwan against the Manila junk trade",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "penghu",
+        "fort_zeelandia",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "penghu",
+          "to": "fort_zeelandia",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "fort_zeelandia",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk (captured)",
+          "foodstuffs (captured)"
+        ]
+      },
+      "carriers": [
+        "Dutch (VOC)",
+        "English (1621-22)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Blockade and seizure of junks",
+      "period_label": "1617-1647",
+      "period_start": 1617,
+      "period_end": 1647,
+      "summary": "Coen's openly hostile policy aimed to control the China trade: after failing at Macao the Dutch occupied an enclave in the Penghu Islands, built Fort Zeelandia on Taiwan and blockaded Manila. Admiral Lam took ten junks in 1617; a Dutch-English fleet blockaded Manila from 1621 to May 1622; eighty junks were destroyed off China in 1622; and in 1640 many Manila-bound junks were intercepted. The Dutch kept forty to fifty armed ships in Philippine waters in any year.",
+      "evidence": "explicit",
+      "pages": [
+        "p.94-95",
+        "p.117"
+      ],
+      "quotes": [
+        {
+          "text": "the Dutch were able to occupy an enclave in the Penhgu Islands off mainland China, establish Fort Zeelandia in Taiwan, and blockade Manila to disrupt the junk trade",
+          "page": "p.94"
+        },
+        {
+          "text": "In 1621, a combined Dutch and English fleet blockaded the city until May 1622, and in the same year a Dutch fleet destroyed eighty junks off the coast of China.",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch04_fujian_batavia",
+      "name": "Fujianese merchants turn to Batavia",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "fujian",
+        "batavia"
+      ],
+      "legs": [
+        {
+          "from": "fujian",
+          "to": "batavia",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [
+        "Chinese (Fujianese)"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diversion of the junk trade toward the Dutch",
+      "period_label": "1620s",
+      "period_start": 1619,
+      "period_end": 1629,
+      "summary": "By the end of the war Dutch competitors had removed Manila and Macao from their privileged positions in the Chinese market. A delegation of Fujianese merchants who traded with Manila visited Batavia during Coen's governorship, which Giraldez reads as a sign of the new commercial configuration.",
+      "evidence": "implied",
+      "pages": [
+        "p.95"
+      ],
+      "quotes": [
+        {
+          "text": "When a Fujianese delegation of merchants who traded with Manila visited Batavia during Coen’s time as governor general, it was an indication of the new commercial configuration.",
+          "page": "p.95"
+        }
+      ]
+    },
+    {
+      "key": "ch04_masts_laguna_cavite",
+      "name": "Timber haul from the mountains by Laguna de Bay to Cavite",
+      "route_kind": "trade",
+      "waypoints": [
+        "laguna_de_bay",
+        "cavite"
+      ],
+      "legs": [
+        {
+          "from": "laguna_de_bay",
+          "to": "cavite",
+          "mode": "river",
+          "note": "from the lake by water (Pasig River and Manila Bay) to the yard"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "ship timber (masts)"
+        ]
+      },
+      "carriers": [
+        "Filipino draft labourers (Tagalog, Pampango)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "three months for the haul to the lake",
+      "method": "Forced labour (cortes de madera); haulage overland, then by water",
+      "period_label": "c. 1610-1618",
+      "period_start": 1609,
+      "period_end": 1660,
+      "summary": "Draft labourers cut and hauled timber for the galleons. According to Rios Coronel it took 6,000 men three months to drag the masts of one of de Silva's galleons from the mountains to Laguna de Bay, from where they went by water to the Cavite yard. The labour (polo) and unpaid wages provoked revolts.",
+      "evidence": "explicit",
+      "pages": [
+        "p.96-97"
+      ],
+      "quotes": [
+        {
+          "text": "to Laguna de Bay, whence they were transported by water to Cavite",
+          "page": "p.97"
+        }
+      ]
+    },
+    {
+      "key": "ch04_cambodia_galleon_1629",
+      "name": "Galleon built in Cambodia and wrecked on the way to Manila",
+      "route_kind": "voyage",
+      "waypoints": [
+        "cambodia_mekong",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "cambodia_mekong",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Shipbuilding abroad; delivery voyage",
+      "period_label": "1629",
+      "period_start": 1629,
+      "period_end": 1629,
+      "summary": "Philip III suggested building galleons outside the Philippines. In 1629 Governor Juan Nino de Tabora commissioned one in Cambodia for 100,000 pesos, but a storm wrecked it while it was sailing to Manila and the project lapsed.",
+      "evidence": "explicit",
+      "pages": [
+        "p.97"
+      ],
+      "quotes": [
+        {
+          "text": "commissioned a galleon in Cambodia at a cost of 100,000 pesos, but a storm wrecked it while it was sailing to Manila",
+          "page": "p.97"
+        }
+      ]
+    },
+    {
+      "key": "ch04_muslim_preachers_red_sea",
+      "name": "Muslim preachers to the southern Philippines by the Red Sea and Strait of Malacca",
+      "route_kind": "migration",
+      "waypoints": [
+        "red_sea",
+        "bab_el_mandeb",
+        "cape_comorin",
+        "strait_of_malacca",
+        "singapore_strait",
+        "brunei",
+        "sulu",
+        "mindanao_river"
+      ],
+      "legs": [
+        {
+          "from": "red_sea",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "cape_comorin",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "brunei",
+          "mode": "sea_open",
+          "note": "to Borneo (not named in the quote)"
+        },
+        {
+          "from": "brunei",
+          "to": "sulu",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "sulu",
+          "to": "mindanao_river",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Muslim teachers (gacizes, morabitos)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Travel of religious teachers along the trade route",
+      "period_label": "late 16th-early 17th c.",
+      "period_start": 1570,
+      "period_end": 1610,
+      "summary": "Morga wrote that the Moros' 'gacizes and other morabitos' often came to preach and teach by way of the Strait of Malacca and the Red Sea. Only the Red Sea, the Strait and 'these islands' are named; the other waypoints are added for geography.",
+      "evidence": "explicit",
+      "pages": [
+        "p.99"
+      ],
+      "quotes": [
+        {
+          "text": "who often come to preach and teach them, by way of the Strait of Malaca and the Red Sea, through which they sail",
+          "page": "p.99"
+        }
+      ]
+    },
+    {
+      "key": "ch04_moro_slave_raids",
+      "name": "Moro raids on the Visayas and the slave traffic to Batavia",
+      "route_kind": "trade",
+      "waypoints": [
+        "pintados",
+        "sulu",
+        "makassar_strait",
+        "batavia"
+      ],
+      "legs": [
+        {
+          "from": "pintados",
+          "to": "sulu",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "sulu",
+          "to": "makassar_strait",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "makassar_strait",
+          "to": "batavia",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "slaves"
+        ]
+      },
+      "carriers": [
+        "Moros of Jolo (Sulu) and Mindanao (Magindanau)"
+      ],
+      "vessels": [
+        "karakoa"
+      ],
+      "seasonality": "yearly raids",
+      "duration": "",
+      "method": "Raiding for captives sold at slave marts",
+      "period_label": "late 16th-17th c.",
+      "period_start": 1580,
+      "period_end": 1700,
+      "summary": "From Jolo and Lake Lanao in Mindanao the Moros raided the Visayas and carried captives to slave marts in Indonesia and Batavia. Because Muslims could not enslave co-religionists, non-Muslim Filipinos became a major source of captives; the Magindanau had no other trade commodity. The Dutch encouraged the raids. The Makassar Strait is added for geography.",
+      "evidence": "explicit",
+      "pages": [
+        "p.99-101"
+      ],
+      "quotes": [
+        {
+          "text": "took captives to slave marts in Indonesia and Batavia, the capital of the Dutch East India Company",
+          "page": "p.99"
+        }
+      ]
+    },
+    {
+      "key": "ch04_manila_cebu_foodstuffs",
+      "name": "Manila Muslims supply the Spaniards at Cebu",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "cebu"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "cebu",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "foodstuffs"
+        ]
+      },
+      "carriers": [
+        "Muslim traders of Manila"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Inter-island provisioning trade",
+      "period_label": "1565-1571",
+      "period_start": 1565,
+      "period_end": 1571,
+      "summary": "Citing Scott, Giraldez notes that early Spanish success rested on cordial dealings with Moros: Muslims from Manila brought foodstuffs to the starving Spaniards at Cebu, a normal commercial procedure while the Spaniards looked like any other merchant group.",
+      "evidence": "explicit",
+      "pages": [
+        "p.99"
+      ],
+      "quotes": [
+        {
+          "text": "Muslims from Manila brought foodstuffs to the starving Spaniards in Cebu",
+          "page": "p.99"
+        }
+      ]
+    },
+    {
+      "key": "ch04_sande_brunei_1578",
+      "name": "Sande's expedition from Manila to Brunei, 1578",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "brunei",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "brunei",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "brunei",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Punitive expedition",
+      "period_label": "1578",
+      "period_start": 1578,
+      "period_end": 1578,
+      "summary": "Governor Francisco de Sande sailed to Brunei, captured and sacked the capital, carried the artillery and the mosque doors back to Manila, and declared Brunei a vassal, but abandoned it because of sickness and inability to maintain a garrison.",
+      "evidence": "explicit",
+      "pages": [
+        "p.99"
+      ],
+      "quotes": [
+        {
+          "text": "In 1578, Governor Francisco de Sande sailed for Brunei in the north coast of Borneo",
+          "page": "p.99"
+        }
+      ]
+    },
+    {
+      "key": "ch04_ternate_mindanao_alliance",
+      "name": "Ternate's support for Mindanao",
+      "route_kind": "military",
+      "waypoints": [
+        "ternate",
+        "mindanao_river"
+      ],
+      "legs": [
+        {
+          "from": "ternate",
+          "to": "mindanao_river",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ternatans"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Alliance; religious teachers and military support",
+      "period_label": "1590s-1606",
+      "period_start": 1591,
+      "period_end": 1606,
+      "summary": "Muslims from Ternate contributed to Mindanao's resistance: a Spanish captain met a casis from Ternate teaching there, and Ronquillo demanded that the Magindanao break their peace and confederation with the people of Ternate. The institution of the kachil (prince) had also come from the Moluccas.",
+      "evidence": "implied",
+      "pages": [
+        "p.100-101"
+      ],
+      "quotes": [
+        {
+          "text": "break the peace and confederation made with the people of Terrenate, and must not admit the latter into their country",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch04_spanish_mindanao_expeditions",
+      "name": "Spanish expeditions from Manila against Mindanao and Jolo",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "zamboanga",
+        "mindanao_river",
+        "sulu"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "zamboanga",
+          "mode": "sea_coastal",
+          "note": "Zamboanga fort from 1635"
+        },
+        {
+          "from": "zamboanga",
+          "to": "mindanao_river",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "mindanao_river",
+          "to": "sulu",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish",
+        "Filipino auxiliaries"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Military expeditions and coastal forts",
+      "period_label": "1578-1638",
+      "period_start": 1578,
+      "period_end": 1638,
+      "summary": "After failing in 1578 to make vassals of Sulu and Magindanau, Manila sent Figueroa (who died in battle on the Mindanao River) and then Ronquillo, who destroyed some 50,000 coconut and sago palms; a fort at Zamboanga followed in 1635, and Corcuera led successful expeditions in 1637 and 1638 against Mindanao and took Jolo. The strategic balance did not change, and the effort left the Spanish fort in Taiwan to fall to the Dutch in 1642.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100-102"
+      ],
+      "quotes": [
+        {
+          "text": "Governor Gustavo de Corcuera commanded two successful expeditions in 1637 and 1638 against Mindanao and captured the city of Jolo in the Sulu archipelago.",
+          "page": "p.102"
+        }
+      ]
+    },
+    {
+      "key": "ch04_sulu_raid_pantao_cavite",
+      "name": "Sulu raids on the Pantao and Cavite shipyards",
+      "route_kind": "military",
+      "waypoints": [
+        "sulu",
+        "pantao",
+        "cavite"
+      ],
+      "legs": [
+        {
+          "from": "sulu",
+          "to": "pantao",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "pantao",
+          "to": "cavite",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "captives"
+        ]
+      },
+      "carriers": [
+        "Sulu (Jolo) raiders"
+      ],
+      "vessels": [
+        "karakoa"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Sea raid on shipyards, encouraged by the Dutch",
+      "period_label": "1616/1617 and 1627",
+      "period_start": 1616,
+      "period_end": 1627,
+      "summary": "Alerted to a Dutch squadron near Manila, the Sulu attacked the shipyards at Pantao in Camarines, entered Manila Bay, burned the Cavite navy yard and carried off Spanish prisoners; they attacked Camarines again in 1627. The book dates this to 1616 on p.101 but on p.96 reports Pineda on 'the 1617 raid from Mindanao' that burned one galleon and two pataches, apparently the same event.",
+      "evidence": "explicit",
+      "pages": [
+        "p.96",
+        "p.101"
+      ],
+      "quotes": [
+        {
+          "text": "They entered Manila Bay, burned the Cavite navy yard, and carried away a number of Spanish prisoners.",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch04_luzon_japan_jars",
+      "name": "Luzon exports to Japan (tea jars, deerskins, gold)",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "japan_ports"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "japan_ports",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "earthenware tea jars",
+          "forest products",
+          "gold",
+          "pearls",
+          "deerskins"
+        ]
+      },
+      "carriers": [
+        "Japanese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private trade",
+      "period_label": "15th c.-1595",
+      "period_start": 1400,
+      "period_end": 1600,
+      "summary": "Exchanges between the islands and Japan began in the fifteenth century. The Philippines exported forest products, gold, pearls, deerskins and old earthenware jars prized in Japan for the tea ceremony; Morga priced some jars at 2,750 pieces of eight, and in 1595 Hideyoshi confiscated all tea jars coming from Manila, worth 80,000 taels.",
+      "evidence": "explicit",
+      "pages": [
+        "p.102"
+      ],
+      "quotes": [
+        {
+          "text": "Export items from the Philippines included forest products, gold, pearls, deerskins, and earthen jars used for tea ceremonies.",
+          "page": "p.102"
+        }
+      ]
+    },
+    {
+      "key": "ch04_macau_nagasaki_silk",
+      "name": "Portuguese Macao-Nagasaki silk trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "macau",
+        "nagasaki"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "nagasaki",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silk",
+          "gold",
+          "silver (return, implied)"
+        ]
+      },
+      "carriers": [
+        "Portuguese",
+        "Jesuits"
+      ],
+      "vessels": [
+        "carrack"
+      ],
+      "seasonality": "one carrack a year",
+      "duration": "",
+      "method": "Monopoly voyage",
+      "period_label": "to 1639",
+      "period_start": 1571,
+      "period_end": 1639,
+      "summary": "The Portuguese carrack from Macao held a monopoly of supplying Japan with Chinese silk and gold, with the Jesuits actively involved. Hideyoshi courted the Spaniards of Manila as competitors to break it, and Vivero later claimed Manila ships could replace the carrack. Relations with the Portuguese ceased after the Shimabara rebellion.",
+      "evidence": "explicit",
+      "pages": [
+        "p.102",
+        "p.104",
+        "p.108",
+        "p.110"
+      ],
+      "quotes": [
+        {
+          "text": "He wanted to break the Macao-Nagasaki trade monopoly so that Japan could acquire Chinese silks and gold at cheaper prices.",
+          "page": "p.104"
+        }
+      ]
+    },
+    {
+      "key": "ch04_tensho_embassy",
+      "name": "Jesuit embassy of four Japanese youths to Rome, 1582-1586",
+      "route_kind": "voyage",
+      "waypoints": [
+        "nagasaki",
+        "strait_of_malacca",
+        "cape_of_good_hope",
+        "lisbon",
+        "el_escorial",
+        "pisa",
+        "florence",
+        "siena",
+        "rome",
+        "venice"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "route not described"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "route not described"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "lisbon",
+          "mode": "sea_open",
+          "note": "route not described"
+        },
+        {
+          "from": "lisbon",
+          "to": "el_escorial",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "el_escorial",
+          "to": "pisa",
+          "mode": "unknown",
+          "note": "Spain to Italy; route not described"
+        },
+        {
+          "from": "pisa",
+          "to": "florence",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "florence",
+          "to": "siena",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "siena",
+          "to": "rome",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "rome",
+          "to": "venice",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Jesuits",
+        "Japanese envoys"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "two and a half years, Nagasaki to Lisbon",
+      "method": "Diplomatic and religious embassy",
+      "period_label": "1582-1586",
+      "period_start": 1582,
+      "period_end": 1586,
+      "summary": "To show the success of their mission the Jesuits of Japan sent four young envoys under Nuno Rodrigues. They reached Lisbon in August 1584, two and a half years after leaving Nagasaki, were received by Philip II at El Escorial, visited Pisa, Florence and Siena, were received by the pope in Rome in March 1585, feted in Venice, and sailed home from Lisbon on 18 April 1586. The sea route is not described; the Portuguese Cape route is assumed.",
+      "evidence": "explicit",
+      "pages": [
+        "p.103"
+      ],
+      "quotes": [
+        {
+          "text": "The group reached Lisbon in August of 1584, two and a half years after leaving Nagasaki.",
+          "page": "p.103"
+        }
+      ]
+    },
+    {
+      "key": "ch04_manila_hideyoshi_embassies",
+      "name": "Embassies between Manila and Hideyoshi",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "japan_ports",
+        "kyoto"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "japan_ports",
+          "mode": "sea_open",
+          "note": "Japanese port not named"
+        },
+        {
+          "from": "japan_ports",
+          "to": "kyoto",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "diplomatic gifts (3,000 pesos, an elephant)"
+        ]
+      },
+      "carriers": [
+        "Spanish envoys",
+        "Japanese envoys"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic missions",
+      "period_label": "c. 1592-1598",
+      "period_start": 1592,
+      "period_end": 1598,
+      "summary": "Hideyoshi's envoy Harada ('Faranda Quiemon') twice came to Manila demanding vassalage. Governor Dasmarinas replied with the Dominican Juan Cobo, who was lost by shipwreck on the return, then with the Franciscan Pedro Bautista and three companions, who stayed at Kyoto hoping to draw Manila traders. After the San Felipe affair and the 1597 martyrdoms Governor Tello sent Luis Navarrete with gifts including an elephant.",
+      "evidence": "explicit",
+      "pages": [
+        "p.103-105"
+      ],
+      "quotes": [
+        {
+          "text": "The four Franciscans remained at Kyoto, hoping that their presence would encourage the arrival of Manila traders.",
+          "page": "p.104"
+        }
+      ]
+    },
+    {
+      "key": "ch04_san_felipe_1596",
+      "name": "Galleon San Felipe driven ashore in Japan, 1596",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "urado"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "urado",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon cargo worth 1.5 million pesos"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "typhoon in October",
+      "duration": "",
+      "method": "Galleon voyage driven off course",
+      "period_label": "1596",
+      "period_start": 1596,
+      "period_end": 1596,
+      "summary": "The Acapulco-bound galleon San Felipe was forced ashore by a typhoon on the Japanese coast on 19 October 1596 (in Tosa, by the reference on p.106), and its cargo, valued at 1.5 million pesos, was confiscated. The pilot's boast about friars preceding conquest led Hideyoshi to keep the cargo and execute twenty-six Christians at Nagasaki in February 1597.",
+      "evidence": "explicit",
+      "pages": [
+        "p.104",
+        "p.106"
+      ],
+      "quotes": [
+        {
+          "text": "Forced ashore by a typhoon, the San Felipe made landfall off the Japanese coast on October 19, 1596, and the local samurai confiscated the cargo, valued at 1.5 million pesos.",
+          "page": "p.104"
+        }
+      ]
+    },
+    {
+      "key": "ch04_santo_espiritu_1602",
+      "name": "Galleon Santo Espiritu puts into Tosa, 1602",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "urado"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "urado",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Galleon voyage driven off course",
+      "period_label": "1602",
+      "period_start": 1602,
+      "period_end": 1602,
+      "summary": "The Mexico-bound Santo Espiritu, forced off course by weather, entered what the book calls 'the port of Hirado in Tosa' (Tosa's harbour is Urado; Hirado is in Kyushu), the place of the San Felipe misfortune, and fought her way out. Ieyasu called the Tosa people pirates and gave the Spaniards a document authorising trade with Japan.",
+      "evidence": "explicit",
+      "pages": [
+        "p.106"
+      ],
+      "quotes": [
+        {
+          "text": "The Mexico-bound galleon Santo Espíritu, forced off course by the weather, entered the port of Hirado in Tosa in 1602, the same place of the San Felipe misfortune six years earlier.",
+          "page": "p.106"
+        }
+      ]
+    },
+    {
+      "key": "ch04_japan_manila_junks",
+      "name": "Japanese junk trade to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "nagasaki",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "Japanese port not named"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "pepper"
+        ],
+        "other": [
+          "Chinese raw silk",
+          "wheat flour",
+          "hemp",
+          "iron",
+          "powder",
+          "saltpetre",
+          "copper",
+          "silver",
+          "pears",
+          "tuna",
+          "screens",
+          "desks",
+          "boxes"
+        ]
+      },
+      "carriers": [
+        "Japanese"
+      ],
+      "vessels": [
+        "junk",
+        "red-seal ship (Go-shuin-sen)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Licensed red-seal voyages; reduced customs at Manila",
+      "period_label": "1600-1624",
+      "period_start": 1600,
+      "period_end": 1627,
+      "summary": "Under Ieyasu's early tolerance Japanese junks brought wheat flour, hemp, iron, powder, foodstuffs, screens, desks and boxes to Manila (accounts of 1600-1603), paying 3 percent duty instead of the Chinese 6. In return they took pepper and Chinese raw silk; a Spanish officer lists saltpetre, hemp, flour, iron goods, copper and silver coming from Japan. About thirty red-seal ships took licences for the Philippines in 1604-1606. The Japanese port is not named; Nagasaki is a representative point. Not a single Japanese ship appears in Manila's tax records for 1627.",
+      "evidence": "explicit",
+      "pages": [
+        "p.105",
+        "p.109"
+      ],
+      "quotes": [
+        {
+          "text": "trade between both countries consisted in pepper and raw silk from China, which were exchanged for saltpeter, hemp, flour, iron goods, copper",
+          "page": "p.105"
+        },
+        {
+          "text": "About thirty ships took out licenses for the Philippines between 1604 and 1606.",
+          "page": "p.105"
+        }
+      ]
+    },
+    {
+      "key": "ch04_red_seal_southeast_asia",
+      "name": "Red-seal ships to Tongking, Cambodia and Siam",
+      "route_kind": "trade",
+      "waypoints": [
+        "nagasaki",
+        "tonkin",
+        "cambodia_mekong",
+        "siam"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "tonkin",
+          "mode": "sea_open",
+          "note": "Japanese port not named"
+        },
+        {
+          "from": "tonkin",
+          "to": "cambodia_mekong",
+          "mode": "sea_coastal",
+          "note": "separate destination"
+        },
+        {
+          "from": "cambodia_mekong",
+          "to": "siam",
+          "mode": "sea_coastal",
+          "note": "separate destination"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Japanese"
+      ],
+      "vessels": [
+        "red-seal ship (Go-shuin-sen)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Voyages under shogunal red-seal licence",
+      "period_label": "c. 1600-1638",
+      "period_start": 1600,
+      "period_end": 1638,
+      "summary": "The shogun licensed Go-shuin-sen ('August red seal ships') to trade in Southeast Asia. The Philippines were a common destination, surpassed in popularity only by Cambodia, Tongking and Siam; these were separate destinations, chained here as one line. Licences stopped after the Shimabara rebellion.",
+      "evidence": "explicit",
+      "pages": [
+        "p.105",
+        "p.110"
+      ],
+      "quotes": [
+        {
+          "text": "The Philippines were a common destination for these vessels, surpassed in popularity only by Cambodia, Tongking, and Siam.",
+          "page": "p.105"
+        }
+      ]
+    },
+    {
+      "key": "ch04_manila_kanto_ship",
+      "name": "Annual Manila ship to the Kwanto",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "kanto"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "kanto",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks",
+          "Japanese products"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "one ship a year",
+      "duration": "",
+      "method": "Official annual voyage",
+      "period_label": "1602-1614",
+      "period_start": 1602,
+      "period_end": 1614,
+      "summary": "At Ieyasu's request Manila sent a ship every year to the Kwanto with Chinese silks and other goods in exchange for Japanese products, mainly to keep his goodwill toward the friars. Silk shipments were taxed on a value of 63,500 pesos in 1605 and 111,300 in 1606. Modest trade continued until the ban on Christianity in 1614; the Spanish were banished in 1624.",
+      "evidence": "explicit",
+      "pages": [
+        "p.106",
+        "p.109"
+      ],
+      "quotes": [
+        {
+          "text": "they sent a ship from the Philippines to the Kwanto every year at Ieyasu’s request, bringing Chinese silks and other merchandise in exchange for Japanese products",
+          "page": "p.106"
+        }
+      ]
+    },
+    {
+      "key": "ch04_takayama_exiles_1614",
+      "name": "Japanese Christian exiles to Manila, 1614",
+      "route_kind": "migration",
+      "waypoints": [
+        "nagasaki",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "port of departure implied from p.109"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Japanese Christians"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Exile",
+      "period_label": "1614",
+      "period_start": 1614,
+      "period_end": 1614,
+      "summary": "After Ieyasu's final prohibition of Christianity the missionaries were gathered at Nagasaki for exile; Takayama Ukon and some three hundred Japanese Christians reached Manila at the end of 1614 and re-founded the Japanese quarter of Dilao, which numbered two thousand by 1619.",
+      "evidence": "explicit",
+      "pages": [
+        "p.106",
+        "p.109"
+      ],
+      "quotes": [
+        {
+          "text": "Takayama Ukon and some three hundred Japanese Christians arrived in Manila at the end of that year",
+          "page": "p.106"
+        }
+      ]
+    },
+    {
+      "key": "ch04_san_francisco_1609",
+      "name": "Wreck of the San Francisco on the Kwanto coast, 1609",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "kanto"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "kanto",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "left Manila 25 July, too late in the season",
+      "duration": "",
+      "method": "Galleon voyage; alleged clandestine call in Japan",
+      "period_label": "1609",
+      "period_start": 1609,
+      "period_end": 1609,
+      "summary": "On 25 July 1609 the galleons San Francisco and San Antonio and the smaller Santa Ana left Manila for New Spain. The San Francisco, carrying the former interim governor Vivero and said to be of 'one thousand tons', was wrecked off the Kwanto coast: Velasco blamed the late departure, while Cevicos and Silva said the ship was covertly making for a Japanese port to sell silk. The text says both that the Santa Ana 'arrived in Mexico' and that it reached the safety of a Japanese port.",
+      "evidence": "explicit",
+      "pages": [
+        "p.107"
+      ],
+      "quotes": [
+        {
+          "text": "because the galleon was too close to the coast as it was covertly sailing to a Japanese port to sell silk",
+          "page": "p.107"
+        }
+      ]
+    },
+    {
+      "key": "ch04_vivero_japan_new_spain_1610",
+      "name": "Vivero's crossing from Japan to New Spain in an Adams-built ship",
+      "route_kind": "voyage",
+      "waypoints": [
+        "kanto",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "kanto",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish",
+        "Japanese"
+      ],
+      "vessels": [
+        "San Buenaventura (European-style ship built in Japan)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic voyage",
+      "period_label": "1610",
+      "period_start": 1610,
+      "period_end": 1610,
+      "summary": "Ieyasu lent Vivero a European-style ship built by William Adams, the San Buenaventura, and 4,000 ducats, and sent the friar Alonso Munoz as ambassador; Vivero reached Mexico with a party of Japanese. He had proposed bringing Mexican miners to Japan and a port for the galleons; the plan was opposed by Jesuits, Portuguese, Manila merchants and the governor. Ports of departure and arrival are not named.",
+      "evidence": "implied",
+      "pages": [
+        "p.107-108"
+      ],
+      "quotes": [
+        {
+          "text": "To the surprise of the people in Mexico, Rodrigo de Vivero arrived on the San Buenaventura with a Japanese contingent.",
+          "page": "p.108"
+        }
+      ]
+    },
+    {
+      "key": "ch04_vizcaino_1611_1613",
+      "name": "Vizcaino's survey of Japan's east coast and return to Mexico",
+      "route_kind": "voyage",
+      "waypoints": [
+        "acapulco",
+        "kanto",
+        "sendai",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "kanto",
+          "mode": "sea_open",
+          "note": "outward voyage implied"
+        },
+        {
+          "from": "kanto",
+          "to": "sendai",
+          "mode": "sea_coastal",
+          "note": "survey of the east coast"
+        },
+        {
+          "from": "sendai",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "returned October 1613"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Survey and embassy",
+      "period_label": "1611-1613",
+      "period_start": 1611,
+      "period_end": 1613,
+      "summary": "Sebastian Vizcaino obtained the shogun's leave in 1611-12 to chart the east coast of Japan so that the Manila galleons could use Kwanto ports in emergencies. He sailed back to Mexico in October 1613 carrying the Franciscan Luis Sotelo and the envoys of Date Masamune of Sendai. Ports are not named in the text.",
+      "evidence": "implied",
+      "pages": [
+        "p.108"
+      ],
+      "quotes": [
+        {
+          "text": "to map out the east coast of Japan to facilitate the use of Kwanto ports by the Manila galleons in case of bad weather or other emergencies",
+          "page": "p.108"
+        }
+      ]
+    },
+    {
+      "key": "ch04_date_embassy",
+      "name": "Date Masamune's embassy to Seville, Madrid and Rome",
+      "route_kind": "voyage",
+      "waypoints": [
+        "acapulco",
+        "mexico_city",
+        "veracruz",
+        "seville",
+        "madrid",
+        "rome"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": "crossing Mexico (implied)"
+        },
+        {
+          "from": "mexico_city",
+          "to": "veracruz",
+          "mode": "land",
+          "note": "implied"
+        },
+        {
+          "from": "veracruz",
+          "to": "seville",
+          "mode": "sea_open",
+          "note": "Atlantic crossing"
+        },
+        {
+          "from": "seville",
+          "to": "madrid",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "madrid",
+          "to": "rome",
+          "mode": "unknown",
+          "note": "route not described"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Japanese envoys",
+        "Franciscans"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic embassy",
+      "period_label": "1613-1617",
+      "period_start": 1613,
+      "period_end": 1617,
+      "summary": "Sotelo and Date Masamune's Japanese envoys crossed Mexico from Acapulco and arrived at Seville, proposing a direct commercial line between Japan and Seville. The court at Madrid received them with the protocol for Italian dukes; they went on to Rome and an audience with the pope, returned to Spain, and embarked for New Spain in July 1617. The enterprise achieved nothing. Mexico City and Veracruz are implied by 'crossing Mexico'.",
+      "evidence": "explicit",
+      "pages": [
+        "p.108-109"
+      ],
+      "quotes": [
+        {
+          "text": "proposed the establishment of a direct commercial line between Japan and Seville",
+          "page": "p.109"
+        }
+      ]
+    },
+    {
+      "key": "ch04_cadiz_cape_manila_1613",
+      "name": "Relief fleet from Cadiz to Manila by the Cape of Good Hope, 1613",
+      "route_kind": "voyage",
+      "waypoints": [
+        "cadiz",
+        "cape_of_good_hope",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "cadiz",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Military relief fleet by the Cape route",
+      "period_label": "1613",
+      "period_start": 1613,
+      "period_end": 1613,
+      "summary": "The Portuguese merchant Pedro de Baeza proposed to the Council of Indies that trade with Asia follow the Cape route. Giraldez notes it was feasible: in 1613 a fleet under Rui Gonzalez Sequeira left Cadiz, sailed that course and brought support to Manila.",
+      "evidence": "explicit",
+      "pages": [
+        "p.109"
+      ],
+      "quotes": [
+        {
+          "text": "in 1613 a fleet under Rui González Sequeira departing from Cadiz and sailing the same course brought support to Manila",
+          "page": "p.109"
+        }
+      ]
+    },
+    {
+      "key": "ch04_japanese_via_macau",
+      "name": "Japanese merchants reach Manila by way of Macao",
+      "route_kind": "trade",
+      "waypoints": [
+        "nagasaki",
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": "implied"
+        },
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Japanese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Indirect trade through Macao",
+      "period_label": "1620-1627",
+      "period_start": 1620,
+      "period_end": 1627,
+      "summary": "The laws against missionaries did not at once stop trade: Japanese merchants kept visiting Manila, but after 1620 they came from Macao. Diplomatic relations ended after a fruitless embassy of Governor Fernando de Silva, and no Japanese ship is in the Manila tax records for 1627.",
+      "evidence": "explicit",
+      "pages": [
+        "p.109"
+      ],
+      "quotes": [
+        {
+          "text": "Japanese merchants continued their visits to Manila, but after 1620 they reached the Philippines from Macao.",
+          "page": "p.109"
+        }
+      ]
+    },
+    {
+      "key": "ch04_qing_junks_nagasaki",
+      "name": "Chinese junks to Nagasaki for copper",
+      "route_kind": "trade",
+      "waypoints": [
+        "china_coast",
+        "nagasaki"
+      ],
+      "legs": [
+        {
+          "from": "china_coast",
+          "to": "nagasaki",
+          "mode": "sea_open",
+          "note": "Chinese port not named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "sugar",
+          "copper (return)"
+        ]
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Government-sponsored junk fleet; barter for copper",
+      "period_label": "from 1685",
+      "period_start": 1685,
+      "period_end": 1715,
+      "summary": "Under sakoku Chinese merchants and the VOC (confined to Deshima) still traded at Nagasaki. Because Qing China used copper coin in quantity, the government sent a fleet of junks in 1685 to exchange silk and sugar for Japanese copper; the resulting Sino-Japanese trade competed with the Dutch copper trade and reduced silk exports to the Philippines.",
+      "evidence": "explicit",
+      "pages": [
+        "p.110"
+      ],
+      "quotes": [
+        {
+          "text": "the government decided to send a fleet of junks to Nagasaki to exchange silk and sugar for Japanese copper in 1685",
+          "page": "p.110"
+        }
+      ]
+    },
+    {
+      "key": "ch04_voc_japan_metals",
+      "name": "VOC export of Japanese silver and copper",
+      "route_kind": "trade",
+      "waypoints": [
+        "nagasaki",
+        "batavia"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "batavia",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver",
+          "copper"
+        ]
+      },
+      "carriers": [
+        "Dutch (VOC)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Company monopoly at Deshima",
+      "period_label": "17th c.-1715",
+      "period_start": 1609,
+      "period_end": 1715,
+      "summary": "Giraldez argues the VOC's prosperity rested first on exporting silver from Tokugawa Japan and later copper, which found a wide market throughout Asia until the shogunate limited its export in 1715, and secondly on its violent monopoly of Indonesian spices. The Dutch traded at Nagasaki from Deshima; Batavia as the destination is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.110",
+        "p.113"
+      ],
+      "quotes": [
+        {
+          "text": "its prosperity resided, first, on the export of silver from Tokugawa’s Japan and, later, on copper, which found a wide market throughout Asia until 1715",
+          "page": "p.113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_macau_acapulco_1590",
+      "name": "Portuguese vessel from Macao to Acapulco, confiscated 1590",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "macau",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Unlicensed voyage; cargo confiscated",
+      "period_label": "1590",
+      "period_start": 1590,
+      "period_end": 1590,
+      "summary": "The union of the crowns gave the Portuguese no access to America: when a Portuguese vessel from Macao went to Acapulco in 1590, the Mexican authorities confiscated the cargo and arrested the merchant for breaking the ban on foreigners trading with Spain's American colonies.",
+      "evidence": "explicit",
+      "pages": [
+        "p.110"
+      ],
+      "quotes": [
+        {
+          "text": "When, in 1590, a Portuguese vessel from Macao went to Acapulco, authorities in Mexico confiscated the cargo, arrested the merchant",
+          "page": "p.110"
+        }
+      ]
+    },
+    {
+      "key": "ch04_portuguese_india_malacca_manila",
+      "name": "Portuguese ships from India and Malacca to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "goa",
+        "cape_comorin",
+        "strait_of_malacca",
+        "melaka",
+        "singapore_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "goa",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": [
+          "cotton goods",
+          "diamonds",
+          "rubies",
+          "sapphires",
+          "topaz",
+          "Persian and Turkish tapestries",
+          "Portuguese preserves from Goa",
+          "slaves ('blacks and Kaffirs')"
+        ]
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [],
+      "seasonality": "each year with the south-west winds",
+      "duration": "",
+      "method": "Annual private voyages",
+      "period_label": "c. 1583-1609",
+      "period_start": 1583,
+      "period_end": 1640,
+      "summary": "Morga reported that Portuguese ships from the Moluccas, Malacca and India sailed to Manila each year with the south-west winds, bringing spices, cotton goods and precious stones from India, tapestries from Persia and Turkey, preserves from Goa, and African slaves. Earlier, Governor Diego Ronquillo (1583-84) had welcomed a Portuguese junk with wine, oil and Chinese goods.",
+      "evidence": "explicit",
+      "pages": [
+        "p.110-111"
+      ],
+      "quotes": [
+        {
+          "text": "each year with the southwest winds, bringing spices, cotton goods, and precious stones—diamonds, rubies, sapphires, topaz—from India",
+          "page": "p.111"
+        }
+      ]
+    },
+    {
+      "key": "ch04_moluccas_manila_portuguese",
+      "name": "Portuguese ships from the Moluccas to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [],
+      "seasonality": "each year with the south-west winds",
+      "duration": "",
+      "method": "Annual private voyages",
+      "period_label": "c. 1583-1609",
+      "period_start": 1583,
+      "period_end": 1609,
+      "summary": "In Morga's list the Moluccas are the first origin of the Portuguese ships that came to Manila each year with the south-west winds bringing spices.",
+      "evidence": "explicit",
+      "pages": [
+        "p.110-111"
+      ],
+      "quotes": [
+        {
+          "text": "Portuguese ships from the Moluccas, Malacca, and India sailed",
+          "page": "p.110"
+        }
+      ]
+    },
+    {
+      "key": "ch04_macau_manila_silk",
+      "name": "Macao's silk trade to Manila, 1619-1640",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "macau",
+          "mode": "river",
+          "note": "Pearl River"
+        },
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silk",
+          "Chinese merchandise",
+          "silver (return)"
+        ]
+      },
+      "carriers": [
+        "Portuguese of Macao",
+        "Canton merchants (as principals)"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Portuguese carrying and brokerage (5 percent) for Canton merchants",
+      "period_label": "1619-1640",
+      "period_start": 1619,
+      "period_end": 1640,
+      "summary": "After 1619 ships came regularly from Macao with Chinese merchandise bought at Canton; the Macanese made over 60 percent at Manila and the Canton Chinese 25-30 percent, so the sangleys stopped coming themselves. The Portuguese also acted as brokers at 5 percent and some sent silk on to Acapulco under Manila names. Chinese duty payments fell from 574,627 pesos (1606-18) to 90,641 (1619-31); silk imports from Macao ran at 1.5 million pesos a year in the 1630s. Portugal's independence ended the trade; contacts resumed under Governor Leon (1669-77) but never regained their place.",
+      "evidence": "explicit",
+      "pages": [
+        "p.111"
+      ],
+      "quotes": [
+        {
+          "text": "Silk imports from Macao amounted to 1.5 million pesos per year during the 1630s.",
+          "page": "p.111"
+        },
+        {
+          "text": "That arrangement is so agreeable to the Sangleys, with the said profit in their own land and without trouble that they have ceased to come to this city as they did formerly.",
+          "page": "p.111"
+        }
+      ]
+    },
+    {
+      "key": "ch04_ban_macau_manila_1633",
+      "name": "Royal ban on the Macao-Manila trade, 1633",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "silver"
+        ]
+      },
+      "carriers": [
+        "Portuguese of Macao"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal prohibition, ignored",
+      "period_label": "1633-1634",
+      "period_start": 1633,
+      "period_end": 1634,
+      "summary": "In 1633 the king prohibited trade between Macao and Manila on the ground that Macao's merchants carried off three times the silver the Chinese usually took. The ban had no effect: forty junks brought so much silk that the galleons of 1634 could not load it all.",
+      "evidence": "explicit",
+      "pages": [
+        "p.111"
+      ],
+      "quotes": [
+        {
+          "text": "The royal prohibitions had no effect; forty junks brought such quantities of silk to Manila that the galleons of 1634 could not take it all.",
+          "page": "p.111"
+        }
+      ]
+    },
+    {
+      "key": "ch04_voc_roaring_forties",
+      "name": "VOC route from Holland by the Cape and the roaring forties to the Sunda Strait",
+      "route_kind": "navigation",
+      "waypoints": [
+        "amsterdam",
+        "cape_of_good_hope",
+        "west_australia_offing",
+        "sunda_strait",
+        "batavia"
+      ],
+      "legs": [
+        {
+          "from": "amsterdam",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "Holland to the Cape"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "west_australia_offing",
+          "mode": "sea_open",
+          "note": "before the westerlies"
+        },
+        {
+          "from": "west_australia_offing",
+          "to": "sunda_strait",
+          "mode": "sea_open",
+          "note": "north with the current"
+        },
+        {
+          "from": "sunda_strait",
+          "to": "batavia",
+          "mode": "sea_coastal",
+          "note": "to Batavia"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "nutmeg"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Dutch (VOC)"
+      ],
+      "vessels": [
+        "East Indiaman"
+      ],
+      "seasonality": "westerly winds of the roaring forties",
+      "duration": "",
+      "method": "Company fleets on a new open-ocean route",
+      "period_label": "17th c.",
+      "period_start": 1602,
+      "period_end": 1700,
+      "summary": "After the Cape of Good Hope, Dutch East Indiamen ran before the westerlies of the 'roaring forties' almost as far as Australia, where a current carried them north toward the Sunda Strait. This direct and much faster route strengthened the VOC in the spice trade, and its length explains the Dutch enclave at the Cape from 1652. Batavia, founded 1619, sat by the Sunda Strait.",
+      "evidence": "explicit",
+      "pages": [
+        "p.112"
+      ],
+      "quotes": [
+        {
+          "text": "Dutch East India men sailed the westerly winds, the “roaring forties,” almost as far as Australia",
+          "page": "p.112"
+        },
+        {
+          "text": "This direct and much faster route from Europe to Asia enhanced the VOC’s position in the spice trade.",
+          "page": "p.112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_lisbon_amsterdam_spices",
+      "name": "East India goods from Lisbon to Amsterdam",
+      "route_kind": "trade",
+      "waypoints": [
+        "lisbon",
+        "amsterdam"
+      ],
+      "legs": [
+        {
+          "from": "lisbon",
+          "to": "amsterdam",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": [
+          "East India commodities"
+        ]
+      },
+      "carriers": [
+        "Portuguese Jewish merchants of Amsterdam"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Re-export trade and commercial intelligence",
+      "period_label": "1590s",
+      "period_start": 1590,
+      "period_end": 1602,
+      "summary": "Before the Dutch sailed east themselves, Amsterdam drew on Lisbon: Portuguese Jews who arrived in the late 1590s specialised in importing East India commodities from Lisbon, and in 1592 Amsterdam merchants sent Cornelis de Houtman to Lisbon to report on the Spice Islands.",
+      "evidence": "explicit",
+      "pages": [
+        "p.112"
+      ],
+      "quotes": [
+        {
+          "text": "a population of Portuguese Jews who had arrived in the late 1590s and specialized in importing East India commodities from Lisbon",
+          "page": "p.112"
+        }
+      ]
+    },
+    {
+      "key": "ch04_voc_clove_monopoly",
+      "name": "VOC clove monopoly: Ambon and Ceram to Batavia",
+      "route_kind": "trade",
+      "waypoints": [
+        "ceram",
+        "ambon",
+        "batavia"
+      ],
+      "legs": [
+        {
+          "from": "ceram",
+          "to": "ambon",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "ambon",
+          "to": "batavia",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "nutmeg"
+        ],
+        "other": [
+          "slaves (to Java)"
+        ]
+      },
+      "carriers": [
+        "Dutch (VOC)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Enforced monopoly: extirpation of trees, restricted cultivation",
+      "period_label": "1619-late 17th c.",
+      "period_start": 1619,
+      "period_end": 1700,
+      "summary": "From Batavia Coen sought a monopoly over the production and trade of cloves and nutmeg. VOC forces burned clove villages, uprooted tens of thousands of trees, concentrated production on Ambon and Ceram and forbade it elsewhere; nutmeg villages were demolished and their people ended up as slaves in Java. By the late seventeenth century the company controlled the main ports of Java and the Spice Islands. The shipping route itself is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.112-113"
+      ],
+      "quotes": [
+        {
+          "text": "The plan was to set up a monopoly over the production and trade of cloves and nutmeg",
+          "page": "p.112"
+        },
+        {
+          "text": "VOC forces burned down clove farming villages and uprooted tens of thousands of clove trees.",
+          "page": "p.113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_spanish_ternate_garrison",
+      "name": "Spanish expeditions and garrison line from Manila to Ternate and Tidore",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "zamboanga",
+        "ternate",
+        "tidore"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "zamboanga",
+          "mode": "sea_coastal",
+          "note": "via Mindanao (implied)"
+        },
+        {
+          "from": "zamboanga",
+          "to": "ternate",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "ternate",
+          "to": "tidore",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Military expeditions; garrisons",
+      "period_label": "1582-1662",
+      "period_start": 1582,
+      "period_end": 1662,
+      "summary": "Between 1582 and 1603 four more Spanish expeditions went to the Moluccas without success; in 1606 Governor Bravo de Acuna captured the sultan of Ternate and set up a base there with 200 men and an outpost of 150 on Tidore. Giraldez adds that the spice trade was never profitable for the Spaniards. The route via Mindanao is implied (Mindanao's 'strategic value' for conquering the Moluccas).",
+      "evidence": "explicit",
+      "pages": [
+        "p.100-101",
+        "p.113"
+      ],
+      "quotes": [
+        {
+          "text": "The Spaniards did not forget the Spice Islands, and between 1582 and 1603, four more expeditions traveled to the Moluccas without success.",
+          "page": "p.113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_moluccas_withdrawal_1662",
+      "name": "Withdrawal of the southern garrisons to Manila, 1662",
+      "route_kind": "military",
+      "waypoints": [
+        "ternate",
+        "zamboanga",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "ternate",
+          "to": "zamboanga",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "zamboanga",
+          "to": "manila",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Evacuation of garrisons",
+      "period_label": "1662",
+      "period_start": 1662,
+      "period_end": 1662,
+      "summary": "When the Ming loyalist Zheng Chenggong (Koxinga) threatened the Philippines from Taiwan in 1662, the forces in Zamboanga, Mindanao, Ternate and Tidore were redeployed to Manila, ending the Spanish presence in the Spice Islands.",
+      "evidence": "explicit",
+      "pages": [
+        "p.113"
+      ],
+      "quotes": [
+        {
+          "text": "that forces in Zamboanga, Mindanao, Ternate, and Tidore were redeployed back to Manila",
+          "page": "p.113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_cadiz_veracruz_spices",
+      "name": "Spices to Spanish America by the Veracruz fleets",
+      "route_kind": "trade",
+      "waypoints": [
+        "cadiz",
+        "veracruz"
+      ],
+      "legs": [
+        {
+          "from": "cadiz",
+          "to": "veracruz",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Spanish fleets",
+        "smugglers"
+      ],
+      "vessels": [
+        "flota"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Atlantic fleet system; Dutch-supplied spices re-exported from Cadiz",
+      "period_label": "17th c.",
+      "period_start": 1620,
+      "period_end": 1700,
+      "summary": "The Dutch seem to have had an agreement with Cadiz merchants to keep Manila out of the spice trade, the Spaniards paying the same prices at Batavia as at Cadiz. The American colonies therefore got their spices from the Atlantic fleets to Veracruz and from smugglers rather than across the Pacific. Cadiz as the fleets' origin is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.113"
+      ],
+      "quotes": [
+        {
+          "text": "The American colonies received spices from the fleets that sailed to Veracruz, in addition to the considerable quantities brought by smugglers.",
+          "page": "p.113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_makassar_manila_cloves",
+      "name": "Makassar ships to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "makassar",
+        "makassar_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "makassar",
+          "to": "makassar_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "makassar_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Makassar shipping",
+        "Spanish agent"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchase through a resident agent at a free port",
+      "period_label": "1615-1667",
+      "period_start": 1615,
+      "period_end": 1667,
+      "summary": "From 1615 the Spaniards kept an agent at Makassar in south Sulawesi to continue their trade in cloves outside the Dutch monopoly. Ships from Makassar landed at Manila until 1667, when all European merchants except the Dutch were expelled from the port.",
+      "evidence": "explicit",
+      "pages": [
+        "p.113"
+      ],
+      "quotes": [
+        {
+          "text": "Since 1615, the Spaniards had an agent in Makassar, a port in the south of Sulawesi, Indonesia, to continue their trade in such a unique commodity.",
+          "page": "p.113"
+        }
+      ]
+    },
+    {
+      "key": "ch04_eic_indian_textiles",
+      "name": "EIC exports of Indian textiles to Europe",
+      "route_kind": "trade",
+      "waypoints": [
+        "surat",
+        "cape_of_good_hope",
+        "london"
+      ],
+      "legs": [
+        {
+          "from": "surat",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "london",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Indian textiles"
+        ]
+      },
+      "carriers": [
+        "English East India Company"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Chartered company trade from Indian factories",
+      "period_label": "1615-1700",
+      "period_start": 1615,
+      "period_end": 1700,
+      "summary": "Weaker than the Dutch in Southeast Asia, the English concentrated on India, with posts at Surat (1615), Madras (1639), Bombay (1665) and Calcutta (1690). Gujarat, Coromandel and Bengal were the most profitable regions, and the export of Indian textiles to Europe was showing a profit by mid-century. The sea route is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.114"
+      ],
+      "quotes": [
+        {
+          "text": "the EIC export of Indian textiles to Europe had already begun to show a profit by the middle of the seventeenth century",
+          "page": "p.114"
+        }
+      ]
+    },
+    {
+      "key": "ch04_madras_manila_country_trade",
+      "name": "Country trade from Madras and Coromandel to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "madras",
+        "strait_of_malacca",
+        "singapore_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "madras",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Indian goods (textiles)",
+          "silver bullion (return)"
+        ]
+      },
+      "carriers": [
+        "English country traders",
+        "Armenians",
+        "Portuguese",
+        "Muslims",
+        "Hindus"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Covert trade under Asian flags and crews",
+      "period_label": "1644-1700",
+      "period_start": 1644,
+      "period_end": 1700,
+      "summary": "Two EIC ships visited Manila in 1644-45 and Madrid refused to license English trade, but the ban was circumvented: ships from European enclaves in India sailed under the flag of an Islamic state with Muslim crews. Private merchants linked the Coromandel Coast and Madras with the Philippines, and after 1682 the Manila trade became a substantial part of Madras's economy; Portuguese, Armenians, Muslims and Hindus exchanged Indian goods for bullion, English interests extracting 10,000-100,000 pesos a year by the 1680s. Armenians had their own quarter at Manila when their ships were in port. The straits are added for geography.",
+      "evidence": "explicit",
+      "pages": [
+        "p.114-115"
+      ],
+      "quotes": [
+        {
+          "text": "Ships going from European enclaves on the subcontinent to the Philippines used the flag of an Islamic state and a crew of Muslim sailors.",
+          "page": "p.114"
+        },
+        {
+          "text": "Portuguese, Armenians, Muslims, and Hindus eagerly exchanged Indian goods for bullion",
+          "page": "p.114"
+        }
+      ]
+    },
+    {
+      "key": "ch04_bantam_manila",
+      "name": "Bantam's collaboration in English trade to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "banten",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "banten",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Bantam shipping",
+        "English"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Trade under the cover of an Islamic state",
+      "period_label": "c. 1650-1682",
+      "period_start": 1644,
+      "period_end": 1682,
+      "summary": "The sultan of Bantam, 'Abdull Retama (1633-1666)', collaborated with the British on mercantile operations, in the context of the English use of Islamic flags to reach Manila. The EIC was expelled from Bantam by the Dutch in 1682. The route to Manila is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.114"
+      ],
+      "quotes": [
+        {
+          "text": "The sultan of Bantam, Abdull Retama (1633–1666), collaborated with the British on mercantile operations.",
+          "page": "p.114"
+        }
+      ]
+    },
+    {
+      "key": "ch04_canton_manila_vitoria_silk",
+      "name": "Canton silks to Manila for Fernandes Vitoria",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "raw silk",
+          "silk fabrics"
+        ]
+      },
+      "carriers": [
+        "Chinese agents",
+        "Japanese junks"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchase by agents at the Canton fairs",
+      "period_label": "1580-1598",
+      "period_start": 1580,
+      "period_end": 1598,
+      "summary": "The New Christian merchant Diogo Fernandes Vitoria, active at Manila 1580-1598, had Chinese agents buy silks for him at the Canton fairs; Japanese junks brought them to Manila. Raw silk and fabrics were 89 percent of his capital.",
+      "evidence": "explicit",
+      "pages": [
+        "p.115"
+      ],
+      "quotes": [
+        {
+          "text": "His Chinese agents purchased silks on his behalf at the Canton fairs, and Japanese junks brought them to Manila.",
+          "page": "p.115"
+        }
+      ]
+    },
+    {
+      "key": "ch04_banda_ambon_manila_spices",
+      "name": "Spices from Banda and Ambon to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "banda_islands",
+        "ambon",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "banda_islands",
+          "to": "ambon",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "ambon",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "spices (unspecified)"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese New Christian network"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Consignment through correspondents",
+      "period_label": "1580-1598",
+      "period_start": 1580,
+      "period_end": 1598,
+      "summary": "Fernandes Vitoria received spices from the Banda Islands and Ambon, along with products from the Coromandel Coast, Sri Lanka, Burma and Indonesia; 4,707 cruzados of his estate were in spices. His correspondents were in Mexico, Macao, Malacca and the Moluccas.",
+      "evidence": "explicit",
+      "pages": [
+        "p.115"
+      ],
+      "quotes": [
+        {
+          "text": "He received spices from the Banda Islands and Ambon in the Moluccas, along with products from the Coromandel Coast in India, Sri Lanka, Burma, and Indonesia.",
+          "page": "p.115"
+        }
+      ]
+    },
+    {
+      "key": "ch04_manila_mexico_peru_goods",
+      "name": "Asian goods from Manila to Mexico and Peru for silver",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "callao"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "callao",
+          "mode": "sea_coastal",
+          "note": "to Peru; port not named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "Asian goods",
+          "silver (return)"
+        ]
+      },
+      "carriers": [
+        "New Christian merchants",
+        "Spanish galleons"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Galleon consignments sold for silver",
+      "period_label": "1580-1640",
+      "period_start": 1580,
+      "period_end": 1640,
+      "summary": "The main source of Fernandes Vitoria's profits was American silver exchanged for the goods he shipped to Peru, Mexico and the Caribbean. In the seventeenth century New Christians held an important position in exchanges from Acapulco and Peru to the Philippines. Ports other than Acapulco are not named.",
+      "evidence": "explicit",
+      "pages": [
+        "p.115-116"
+      ],
+      "quotes": [
+        {
+          "text": "the main source of his profits was the American silver exchanged for goods he shipped to Peru, Mexico, and the Caribbean",
+          "page": "p.115"
+        }
+      ]
+    },
+    {
+      "key": "ch04_pacific_route_gems_seville",
+      "name": "Diamonds and Asian valuables to Europe by the Pacific route",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "mexico_city",
+        "veracruz",
+        "seville"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "mexico_city",
+          "to": "veracruz",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "veracruz",
+          "to": "seville",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "musk"
+        ],
+        "other": [
+          "diamonds",
+          "rubies",
+          "pearls",
+          "amber"
+        ]
+      },
+      "carriers": [
+        "New Christian merchants"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Concealed high-value consignments avoiding taxation",
+      "period_label": "c. 1580-1650",
+      "period_start": 1580,
+      "period_end": 1650,
+      "summary": "Precious stones were easy to conceal and the galleons carried them in quantity: the Pacific route was an alternative to the Portuguese carracks for taking diamonds to Europe until, from the later seventeenth century, New Christians used British India instead. In the 1620s Seville's New Christians invested in the Manila galleons; Martins d'Orta of Seville received 200,000 cruzados in pearls, amber and musk in 1629. The stages across Mexico and the Atlantic are implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.116"
+      ],
+      "quotes": [
+        {
+          "text": "The Pacific route was an alternative to the Portuguese carracks for taking diamonds to Europe",
+          "page": "p.116"
+        },
+        {
+          "text": "who in 1629 received the astonishing sum of 200,000 cruzados in pearls, amber, and musk",
+          "page": "p.116"
+        }
+      ]
+    },
+    {
+      "key": "ch04_portuguese_into_peru",
+      "name": "Portuguese merchants enter Peru overland from the Rio de la Plata",
+      "route_kind": "migration",
+      "waypoints": [
+        "buenos_aires",
+        "lima"
+      ],
+      "legs": [
+        {
+          "from": "buenos_aires",
+          "to": "lima",
+          "mode": "land",
+          "note": "one of four named regions of origin"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese New Christian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Migration of merchants",
+      "period_label": "1628-1639",
+      "period_start": 1628,
+      "period_end": 1639,
+      "summary": "After the royal edict of 1628 many Portuguese merchants entered the Viceroyalty of Peru from Argentina, Brazil, New Spain and Central America and soon controlled Lima's wholesale and retail trade, buying whole galleon cargoes on credit. The Inquisition's great trial ended in the auto-da-fe of 1639. Only the Argentine entry is drawn.",
+      "evidence": "explicit",
+      "pages": [
+        "p.116-117"
+      ],
+      "quotes": [
+        {
+          "text": "Portuguese merchants had entered the Viceroyalty of Peru from Argentina, Brazil, New Spain, and Central America",
+          "page": "p.117"
+        }
+      ]
+    },
+    {
+      "key": "ch04_galleon_line_crisis",
+      "name": "The galleon line in its decades of misfortune, 1636-1694",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "guam",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "guam",
+          "mode": "sea_open",
+          "note": "the Ladrones named as the place of the 1638 wreck"
+        },
+        {
+          "from": "guam",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "silver"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Annual galleon sailings",
+      "period_label": "1636-1694",
+      "period_start": 1636,
+      "period_end": 1694,
+      "summary": "After 1640 economic activity in the Philippines collapsed and the galleon trade suffered repeated losses: no ships left in 1636 and 1637, the Concepcion was lost in the Ladrones in 1638, a galleon turned back in 1643, the incoming galleon was lost off Cagayan in 1645, none came from Mexico in 1647, 1648 and 1652, four more were lost, and the San Jose sank in 1694 with 400 dead. Business recovered from the 1680s.",
+      "evidence": "explicit",
+      "pages": [
+        "p.117"
+      ],
+      "quotes": [
+        {
+          "text": "No ships were dispatched from the Philippines in 1636 and 1637, the Concepción was lost in the Ladrones in 1638",
+          "page": "p.117"
+        }
+      ]
+    }
+  ]
+}

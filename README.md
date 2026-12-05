@@ -1,6 +1,6 @@
 # Spice Routes Atlas
 
-Trade routes described in 24 books on the spice trade, mapped book by book and chapter by chapter.
+Trade routes described in 25 books on the spice trade, mapped book by book and chapter by chapter.
 The website is in `atlas/` (static, no build step) and is published to GitHub Pages on every push to `main`.
 
 - `atlas/`: the map (MapLibre + hyparquet) and its GeoParquet data. Run locally with `python3 atlas/serve.py`.

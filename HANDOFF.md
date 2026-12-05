@@ -2,11 +2,11 @@
 
 You are taking over a finished, working project from another Claude session. This note tells you what the project is for, what is in the folder, how it was built, which books the data comes from, and what is known to be imperfect. Read it before changing anything.
 
-Project folder: `/Users/paulstrootman/Desktop/Spice Trade Museums/Spice Trade Routes`
+Project folder: `Spice Trade Routes` (on the owner's computer)
 
 ## What the owner wants
 
-The owner is studying the spice trade in depth. They have 24 books (12 at first, 12 more added on 5 December 2026) and want to see, book by book and chapter by chapter, the trade routes each one discusses: where spice moved, through which ports, and by what methods.
+The owner is studying the spice trade in depth. They have 25 books (12 at first, 13 more added on 5 December 2026) and want to see, book by book and chapter by chapter, the trade routes each one discusses: where spice moved, through which ports, and by what methods.
 
 Their requirements, in their own priority order:
 
@@ -23,7 +23,7 @@ The owner writes informally and reads results on the map. Describe changes by wh
 
 ## The books
 
-All data comes from these 24 books (21 PDFs, two EPUBs and one zip of OCR pages), which sit in the project folder under their titles. Nothing was taken from outside sources except coordinates and modern place names.
+All data comes from these 25 books (22 PDFs, two EPUBs and one zip of OCR pages), which sit in the project folder under their titles. Nothing was taken from outside sources except coordinates and modern place names.
 
 | Book id | Author | Title | Publisher, year | Routes |
 |---|---|---|---|---|
@@ -51,10 +51,11 @@ All data comes from these 24 books (21 PDFs, two EPUBs and one zip of OCR pages)
 | `benton_world_at_sea` | Lauren Benton and Nathan Perl-Rosenthal (eds) | A World at Sea: Maritime Practices and Global History | University of Pennsylvania Press, 2020 | 67 |
 | `villamar_portuguese_merchants` | Cuauhtémoc Villamar | Portuguese Merchants in the Manila Galleon System, 1565–1600 | Routledge, 2021 | 148 |
 | `smits_early_ryukyuan` | Gregory Smits | Early Ryukyuan History: A New Model | University of Hawai‘i Press, 2024 | 173 |
+| `giraldez_age_of_trade` | Arturo Giraldez | The Age of Trade: The Manila Galleons and the Dawn of the Global Economy | Rowman & Littlefield, 2015 | 281 |
 
-Total: 7,040 routes, 18,866 route legs, 13,123 place records, 312 chapters.
+Total: 7,321 routes, 19,506 route legs, 13,554 place records, 320 chapters.
 
-The table lists the first 12 books (added by 4 December 2026) and then the 12 added on 5 December 2026; the website sorts all 24 by year. `NEW_BOOKS_2026-12-05.md` in the project folder is the report on the second 12: full citations, which edition or copy was used, page-reference schemes and every judgment call. Read it before touching those books. In short:
+The table lists the first 12 books (added by 4 December 2026) and then the 13 added on 5 December 2026 (Giraldez last, added that afternoon); the website sorts all 25 by year. `BIBLIOGRAPHY_Chicago.md` in the project folder is the Chicago full-note bibliography of all 25 books. `NEW_BOOKS_2026-12-05.md` in the project folder is the report on the second 12: full citations, which edition or copy was used, page-reference schemes and every judgment call. Read it before touching those books. In short:
 
 - Two of the new books are EPUBs (Abulafia, Benton); both cite printed pages taken from the e-book's page-break marks. The Abulafia PDF is in `_superseded/` and is not used.
 - Schurz is the 1915 thesis typescript as OCR page files in a zip; it cites scan leaves (`scan 139`) because its page numbers restart in every chapter. Benjamin of Tudela was OCR'd from a scan (`pipeline/ocr/tudela_ocr.pdf`).
@@ -65,7 +66,7 @@ The years are those of the editions in the folder. Pires wrote around 1512–15;
 
 ## What is in the folder
 
-- **The 24 book files.** Renamed to their titles at the owner's request. Do not rename or move them; `pipeline/books.json` refers to them by file name.
+- **The 25 book files.** Renamed to their titles at the owner's request. Do not rename or move them; `pipeline/books.json` refers to them by file name.
 - **`atlas/`** is the website.
   - `index.html`, `style.css`, `app.js`: the whole app, no build step.
   - `serve.py`: local server. Run `python3 atlas/serve.py` and open `http://127.0.0.1:8817`. Port 8765 is used by another app on this machine.

@@ -18,6 +18,7 @@ NEW_BOOKS = [
  {"book_id": "benton_world_at_sea", "title": "A World at Sea: Maritime Practices and Global History", "author": "Lauren Benton & Nathan Perl-Rosenthal (eds)", "year": 2020, "publisher": "University of Pennsylvania Press", "file": "A World at Sea.epub"},
  {"book_id": "villamar_portuguese_merchants", "title": "Portuguese Merchants in the Manila Galleon System, 1565-1600", "author": "Cuauhtémoc Villamar", "year": 2021, "publisher": "Routledge", "file": "Portuguese Merchants in the Manila Galleon System, 1565-1600.pdf"},
  {"book_id": "smits_early_ryukyuan", "title": "Early Ryukyuan History: A New Model", "author": "Gregory Smits", "year": 2024, "publisher": "University of Hawai‘i Press", "file": "Early Ryukyuan History - A New Model.pdf"},
+ {"book_id": "giraldez_age_of_trade", "title": "The Age of Trade: The Manila Galleons and the Dawn of the Global Economy", "author": "Arturo Giraldez", "year": 2015, "publisher": "Rowman & Littlefield (Exploring World History)", "file": "The Age of Trade - The Manila Galleons and the Dawn of the Global Economy.pdf"},   # 13th book, added later the same day
 ]
 
 def ch(stem, label, number, title, a, b, note=""):
@@ -128,6 +129,17 @@ for i, t in enumerate(AT, 1):
     ab.append(ch(f"ch{i:02d}", f"Chapter {i}", i, t, *sp[f"chapter{i:03d}.xhtml"], part))
 ab.append(ch("ch99", "Conclusion", None, "Conclusion", *sp["conclusion.xhtml"]))
 M["abulafia_boundless_sea"] = ab
+
+M["giraldez_age_of_trade"] = [
+    ch("ch00", "Introduction", None, "Introduction", 14, 19),
+    ch("ch01", "Chapter 1", 1, "The Philippines before the Spaniards", 20, 41),
+    ch("ch02", "Chapter 2", 2, "The Origins of Spanish Settlement in the Philippines", 42, 73),
+    ch("ch03", "Chapter 3", 3, "Spanish Settlement in the Philippines", 74, 101),
+    ch("ch04", "Chapter 4", 4, "The Seventeenth Century", 102, 131),
+    ch("ch05", "Chapter 5", 5, "The Galleons", 132, 157),
+    ch("ch06", "Chapter 6", 6, "The Economy of the Line", 158, 181),
+    ch("ch07", "Chapter 7", 7, "The Eighteenth Century and the Galleon Line", 182, 205),
+]
 
 for bid, rows in M.items():
     json.dump(rows, open(os.path.join(PIPE, "chapters", f"{bid}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

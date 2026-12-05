@@ -1,0 +1,796 @@
+{
+ "book_id": "giraldez_age_of_trade",
+ "chapter": {
+  "number": null,
+  "label": "Introduction",
+  "title": "Introduction",
+  "pdf_pages": [
+   14,
+   19
+  ],
+  "printed_pages": "1-5",
+  "summary": "Giraldez opens with Maynila in 1570 as a Southeast Asian entrepot ruled by rajahs related to Brunei: Chinese and Bruneian merchants exchanged silks, porcelain, gongs and guns for gold, beeswax and forest products, Muslim seamen redistributed the junk cargoes among the islands, and two or three vessels a year went to Malacca, where Luzon merchants had settled. The town lay on the routes linking Ming China, Japan and the clove and nutmeg islands of the Moluccas and Banda. With Manila's founding in 1571 the galleon line from Acapulco added a Pacific link to the Atlantic, Indian Ocean and South China Sea exchanges: American silver flowed toward China, cheap Chinese silks to the American viceroyalties, and the Acapulco-Manila route was the only direct access to Asian markets for merchants of New Spain and Peru. The rest of the introduction is argument (empire as a multinational enterprise) and examples of what the galleons carried: Filipinos, 'Chinos' and Africans to Acapulco and Mexico City, palm-wine making, Chinese silks and a tabernacle to the California missions.",
+  "period_label": "15th c. - 1815 (focus on 1570-71 and the galleon era)",
+  "period_start": 1400,
+  "period_end": 1815
+ },
+ "places": [
+  {
+   "key": "manila",
+   "name": "Manila (Maynila)",
+   "historical_names": [
+    "Maynila"
+   ],
+   "modern_location": "Philippines",
+   "type": "port",
+   "lat": 14.59,
+   "lon": 120.97,
+   "coord_confidence": "exact",
+   "role": "Maynila in 1570: a thriving marketplace on Manila Bay with a palisade, an artillery foundry and quarters for Chinese and Japanese merchants; refounded by Legazpi in 1571 as the Asian terminus of the galleon line.",
+   "spices": [],
+   "pages": [
+    "p.1",
+    "p.2-3"
+   ],
+   "quote": {
+    "text": "Maynila, the “Place of the Water Lilies,” was a thriving marketplace in 1570.",
+    "page": "p.1"
+   }
+  },
+  {
+   "key": "brunei",
+   "name": "Brunei (Borneo)",
+   "historical_names": [
+    "Borneo"
+   ],
+   "modern_location": "Brunei",
+   "type": "port",
+   "lat": 4.94,
+   "lon": 114.95,
+   "coord_confidence": "exact",
+   "role": "Sultanate in Borneo to which Maynila's rajahs were related by marriage; Bruneian merchants came regularly to trade.",
+   "spices": [],
+   "pages": [
+    "p.1"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "china_coast",
+   "name": "China (coast; port not named)",
+   "historical_names": [
+    "Ming China"
+   ],
+   "modern_location": "southern China",
+   "type": "region",
+   "lat": 23.1,
+   "lon": 113.3,
+   "coord_confidence": "region",
+   "role": "Ming China, source of the junks bringing silks, porcelain, gongs and guns to Maynila; later the supplier of cheap manufactures to the world market and the destination of American silver.",
+   "spices": [],
+   "pages": [
+    "p.1",
+    "p.3"
+   ],
+   "quote": {
+    "text": "Until the nineteenth century the global economy’s monetary regime was dependent upon China’s demand for American silver.",
+    "page": "p.3"
+   }
+  },
+  {
+   "key": "japan_ports",
+   "name": "Japan (ports, representative point on Kyushu)",
+   "historical_names": [],
+   "modern_location": "Kyushu, Japan",
+   "type": "region",
+   "lat": 32.75,
+   "lon": 129.85,
+   "coord_confidence": "region",
+   "role": "Japan: linked with Maynila by trade routes; Japanese merchants had quarters there, and friars from the Philippines later played a part in Japan's 'Christian Century'.",
+   "spices": [],
+   "pages": [
+    "p.1",
+    "p.5"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku)",
+   "historical_names": [
+    "Molucca archipelago",
+    "Spice Islands"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "With Banda, the Spice Islands: the only places in the world where clove and nutmeg grew.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.1"
+   ],
+   "quote": {
+    "text": "the only locations in the world in which the coveted clove and nutmeg grew",
+    "page": "p.1"
+   }
+  },
+  {
+   "key": "banda_islands",
+   "name": "Banda Islands",
+   "historical_names": [
+    "Banda archipelago"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -4.53,
+   "lon": 129.9,
+   "coord_confidence": "exact",
+   "role": "With the Moluccas, the Spice Islands where nutmeg grew.",
+   "spices": [
+    "nutmeg"
+   ],
+   "pages": [
+    "p.1"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "philippines",
+   "name": "Philippine islands (unspecified)",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 122.5,
+   "coord_confidence": "region",
+   "role": "The 'numerous islands' among which smaller boats manned by Muslim seamen distributed the goods the Chinese junks landed at Maynila.",
+   "spices": [],
+   "pages": [
+    "p.1"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "The crucial entrepot between the Indian Ocean and the China Sea, where merchants from Luzon became rich businessmen; two or three vessels a year came from Maynila.",
+   "spices": [],
+   "pages": [
+    "p.1"
+   ],
+   "quote": {
+    "text": "the crucial entrepôt between the Indian Ocean and the China Sea where merchants from Luzon became rich businessmen",
+    "page": "p.1"
+   }
+  },
+  {
+   "key": "singapore_strait",
+   "name": "Singapore Strait",
+   "historical_names": [],
+   "modern_location": "Singapore",
+   "type": "strait",
+   "lat": 1.2,
+   "lon": 103.9,
+   "coord_confidence": "exact",
+   "role": "Chokepoint between the South China Sea and Malacca (not named in the text).",
+   "spices": [],
+   "pages": [
+    "p.1"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "acapulco",
+   "name": "Acapulco",
+   "historical_names": [],
+   "modern_location": "Guerrero, Mexico",
+   "type": "port",
+   "lat": 16.85,
+   "lon": -99.89,
+   "coord_confidence": "exact",
+   "role": "American terminus of the galleon line; Africans arriving on the galleons lived and worked there.",
+   "spices": [],
+   "pages": [
+    "p.3",
+    "p.5"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mexico_city",
+   "name": "Mexico City",
+   "historical_names": [
+    "Mexico"
+   ],
+   "modern_location": "Mexico",
+   "type": "inland_city",
+   "lat": 19.43,
+   "lon": -99.13,
+   "coord_confidence": "exact",
+   "role": "Capital of New Spain, market for the silks brought from the Philippines; Filipinos ('Chinos'), Africans and Chinese barbers lived and worked there.",
+   "spices": [],
+   "pages": [
+    "p.2",
+    "p.5"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "san_francisco",
+   "name": "San Francisco (Mission Dolores)",
+   "historical_names": [],
+   "modern_location": "California, USA",
+   "type": "port",
+   "lat": 37.78,
+   "lon": -122.42,
+   "coord_confidence": "exact",
+   "role": "Mission Dolores holds a revolving tabernacle brought from Manila, a sign of the link between the galleon line and the Spanish colonization of California.",
+   "spices": [],
+   "pages": [
+    "p.5"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch00_china_maynila",
+   "name": "Chinese junk trade to Maynila",
+   "route_kind": "trade",
+   "waypoints": [
+    "china_coast",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "china_coast",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": "Chinese home port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silks",
+     "porcelain",
+     "gongs",
+     "guns",
+     "gold (return)",
+     "beeswax (return)",
+     "forest products (return)"
+    ]
+   },
+   "carriers": [
+    "Chinese"
+   ],
+   "vessels": [
+    "large Chinese junks"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exchange at a palisaded entrepot ruled by rajahs",
+   "period_label": "15th c. - 1570",
+   "period_start": 1400,
+   "period_end": 1570,
+   "summary": "In 1570 Chinese merchants came regularly to Maynila, bringing silks, porcelain, gongs and guns in large junks and taking away gold, beeswax and forest products. The town had a plaza and quarters for Chinese and Japanese merchants. No Chinese port is named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "Chinese and Bruneian merchants regularly arrived to exchange gold, beeswax, and forest products for silks, porcelain, gongs, and guns.",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch00_brunei_maynila",
+   "name": "Bruneian trade to Maynila",
+   "route_kind": "trade",
+   "waypoints": [
+    "brunei",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "brunei",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silks",
+     "porcelain",
+     "gongs",
+     "guns",
+     "gold (return)",
+     "beeswax (return)",
+     "forest products (return)"
+    ]
+   },
+   "carriers": [
+    "Bruneian"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exchange between related ruling houses",
+   "period_label": "15th c. - 1570",
+   "period_start": 1400,
+   "period_end": 1570,
+   "summary": "Bruneian merchants came regularly to Maynila alongside the Chinese to exchange silks, porcelain, gongs and guns for gold, beeswax and forest products. Maynila's rulers, Rajah Ladyang Matanda and Rajah Suleyman, were related by marriage to the Sultanate of Brunei.",
+   "evidence": "explicit",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "Chinese and Bruneian merchants regularly arrived to exchange gold, beeswax, and forest products for silks, porcelain, gongs, and guns.",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch00_spice_islands_maynila_china",
+   "name": "Spice Islands - Maynila - Ming China",
+   "route_kind": "trade",
+   "waypoints": [
+    "banda_islands",
+    "moluccas",
+    "manila",
+    "china_coast"
+   ],
+   "legs": [
+    {
+     "from": "banda_islands",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "moluccas",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "manila",
+     "to": "china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "15th-16th c.",
+   "period_start": 1400,
+   "period_end": 1570,
+   "summary": "Maynila lay on the routes connecting Ming China and Japan with the Spice Islands, the Molucca and Banda archipelagos, the only places where clove and nutmeg grew. The introduction gives no further detail of carriers or stages; chapter 1 describes the relay.",
+   "evidence": "explicit",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "This enclave was located on the routes connecting Ming China, Japan, and the Spice Islands",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch00_japan_maynila",
+   "name": "Japan - Maynila",
+   "route_kind": "trade",
+   "waypoints": [
+    "japan_ports",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "japan_ports",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": "Japanese port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Japanese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "16th c. (to 1570)",
+   "period_start": 1500,
+   "period_end": 1570,
+   "summary": "Japan is named with Ming China as one end of the routes on which Maynila stood, and Japanese merchants had quarters in the town in 1570. No Japanese port or cargo is named here.",
+   "evidence": "explicit",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "There was a plaza and quarters for Chinese and Japanese merchants.",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch00_maynila_interisland",
+   "name": "Redistribution of junk cargoes from Maynila among the islands",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "philippines"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "philippines",
+     "mode": "sea_coastal",
+     "note": "islands not named; representative point"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese goods"
+    ]
+   },
+   "carriers": [
+    "Muslim Filipino seamen"
+   ],
+   "vessels": [
+    "smaller boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transshipment from junks to small craft",
+   "period_label": "15th c. - 1570",
+   "period_start": 1400,
+   "period_end": 1570,
+   "summary": "Large Chinese junks unloaded at Maynila and smaller boats manned by Muslim seamen distributed the goods among numerous islands, which are not named. Giraldez calls these carriers a Filipino merchant class.",
+   "evidence": "explicit",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "There, large Chinese junks brought their goods, and smaller boats manned by Muslim seamen distributed them among numerous islands.",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch00_maynila_malacca",
+   "name": "Maynila - Malacca annual vessels",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "singapore_strait",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": "course not described"
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "forest products",
+     "foodstuffs"
+    ]
+   },
+   "carriers": [
+    "Luzon merchants"
+   ],
+   "vessels": [],
+   "seasonality": "Annual",
+   "duration": "",
+   "method": "",
+   "period_label": "15th c. - 1570",
+   "period_start": 1400,
+   "period_end": 1570,
+   "summary": "Each year two or three vessels sailed from Maynila to Malacca with gold, forest products and foodstuffs. The Filipino merchant class had spread to Malacca, where Luzon merchants became rich.",
+   "evidence": "explicit",
+   "pages": [
+    "p.1"
+   ],
+   "quotes": [
+    {
+     "text": "each year two or three vessels sailed from Maynila to Malacca carrying gold, forest products, and foodstuffs",
+     "page": "p.1"
+    }
+   ]
+  },
+  {
+   "key": "ch00_galleon_line",
+   "name": "The Manila galleon line (Acapulco - Manila)",
+   "route_kind": "trade",
+   "waypoints": [
+    "acapulco",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "acapulco",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver",
+     "Spanish commodities",
+     "Flemish wares"
+    ]
+   },
+   "carriers": [
+    "Spanish",
+    "merchants of New Spain and Peru"
+   ],
+   "vessels": [
+    "Manila galleons"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Speculative trade on price differentials between American and Asian markets",
+   "period_label": "1571 - late 18th c.",
+   "period_start": 1571,
+   "period_end": 1815,
+   "summary": "From Manila's founding in 1571 the galleons added a Pacific link to world trade. Direct access to American silver gave large profits because of price differences between American and Asian markets, and the route was the only direct access to Asian markets for the merchants of New Spain and Peru. Sebastian Biscaino wrote in 1590 that 200 ducats of Spanish and Flemish goods fetched 1,400 in the Philippines. When revenues vanished in the last decades of the 18th century the line folded.",
+   "evidence": "explicit",
+   "pages": [
+    "p.2-3",
+    "p.5"
+   ],
+   "quotes": [
+    {
+     "text": "the only place for businessmen to have direct access to Asian markets was the route connecting Acapulco and Manila",
+     "page": "p.3"
+    },
+    {
+     "text": "200 ducats in Spanish commodities, and some Flemish wares which I carried with me thither, I made worth 1,400 ducats there in the country",
+     "page": "p.2"
+    }
+   ]
+  },
+  {
+   "key": "ch00_china_silk_new_spain",
+   "name": "Chinese silks via Manila to New Spain",
+   "route_kind": "trade",
+   "waypoints": [
+    "china_coast",
+    "manila",
+    "acapulco",
+    "mexico_city"
+   ],
+   "legs": [
+    {
+     "from": "china_coast",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": "implied; Chinese port not named"
+    },
+    {
+     "from": "manila",
+     "to": "acapulco",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "acapulco",
+     "to": "mexico_city",
+     "mode": "land",
+     "note": "'to Mexico'; road not described"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese silks",
+     "other commodities",
+     "silver (return)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [
+    "Manila galleons"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1571 - late 18th c.",
+   "period_start": 1571,
+   "period_end": 1815,
+   "summary": "Cheap Chinese silks were highly marketable in the American viceroyalties, and Biscaino reckoned 2,500 ducats' gain on the silks and other goods he brought back from the Philippines to Mexico. China supplied inexpensive manufactures and absorbed American silver. The China-Manila leg of the galleon era is implied here, not described; Puebla potters copied Ming porcelain decoration.",
+   "evidence": "implied",
+   "pages": [
+    "p.2-3",
+    "p.5"
+   ],
+   "quotes": [
+    {
+     "text": "So I make account that with those silks and other commodities which I brought with me from thence to Mexico, I got 2,500 ducats by the voyage",
+     "page": "p.2"
+    },
+    {
+     "text": "cheap Chinese silks were highly marketable in the viceroyalties",
+     "page": "p.3"
+    }
+   ]
+  },
+  {
+   "key": "ch00_asians_africans_to_mexico",
+   "name": "Filipinos, 'Chinos' and Africans carried to New Spain by the galleons",
+   "route_kind": "migration",
+   "waypoints": [
+    "manila",
+    "acapulco",
+    "mexico_city"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "acapulco",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "acapulco",
+     "to": "mexico_city",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "palm-wine making (knowledge)"
+    ]
+   },
+   "carriers": [
+    "Filipinos",
+    "Chinese",
+    "Africans"
+   ],
+   "vessels": [
+    "Manila galleons"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "17th c.",
+   "period_start": 1600,
+   "period_end": 1700,
+   "summary": "The galleons carried people as well as goods: Africans arriving on them lived and worked in Acapulco, Filipinos and Africans belonged to brotherhoods in Mexico City, and in 1635 two hundred Chinese barbers practised in the Plaza Mayor. Filipinos taught native Mexicans to make wine from palm trees.",
+   "evidence": "explicit",
+   "pages": [
+    "p.5"
+   ],
+   "quotes": [
+    {
+     "text": "Filipinos taught native Mexicans how to manufacture wine from palm trees.",
+     "page": "p.5"
+    },
+    {
+     "text": "Africans arriving on the galleons lived and worked in Acapulco.",
+     "page": "p.5"
+    }
+   ]
+  },
+  {
+   "key": "ch00_manila_california",
+   "name": "Manila goods to the California missions",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "san_francisco"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "san_francisco",
+     "mode": "sea_open",
+     "note": "landing place not stated"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese silks (vestments)",
+     "revolving tabernacle"
+    ]
+   },
+   "carriers": [],
+   "vessels": [
+    "San Carlos"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1701 (as printed)",
+   "period_start": 1701,
+   "period_end": 1701,
+   "summary": "Vestments for the California missions were made of Chinese silks, and a revolving tabernacle brought from Manila by the San Carlos is still in Mission Dolores, San Francisco. The date is given as printed (1701); the text does not say where the ship landed.",
+   "evidence": "explicit",
+   "pages": [
+    "p.5"
+   ],
+   "quotes": [
+    {
+     "text": "a revolving tabernacle, brought in 1701 by the San Carlos from Manila, can still be seen today in Mission Dolores in San Francisco",
+     "page": "p.5"
+    }
+   ]
+  }
+ ]
+}

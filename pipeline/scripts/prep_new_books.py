@@ -81,11 +81,14 @@ PDFS = [  # book_id, file, labelling
     ("akamine_ryukyu_kingdom", "The Ryukyu Kingdom - Cornerstone of East Asia.pdf", ("label",)),
     ("villamar_portuguese_merchants", "Portuguese Merchants in the Manila Galleon System, 1565-1600.pdf", ("label",)),
     ("konstam_spanish_galleon", "Spanish Galleon 1530-1690.pdf", ("offset", 3, 2, 50)),
+    ("giraldez_age_of_trade", "The Age of Trade - The Manila Galleons and the Dawn of the Global Economy.pdf", ("label",)),   # added later on 2026-12-05
 ]
 
 
-def do_pdfs():
+def do_pdfs(only=None):
     for bid, fn, rule in PDFS:
+        if only and bid not in only:
+            continue
         path = os.path.join(ROOT, fn)
         pages = pdf_pages(path)
         labs = by_label(path, pages) if rule[0] == "label" else by_offset(len(pages), *rule[1:])
@@ -202,4 +205,7 @@ def do_schurz():
 
 
 if __name__ == "__main__":
-    do_pdfs(); do_epubs(); do_schurz()
+    if len(sys.argv) > 1:            # e.g. prep_new_books.py giraldez_age_of_trade  (PDF books only)
+        do_pdfs(set(sys.argv[1:]))
+    else:
+        do_pdfs(); do_epubs(); do_schurz()
