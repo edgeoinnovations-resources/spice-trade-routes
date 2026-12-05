@@ -1,0 +1,1113 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 4,
+  "label": "Chapter 4",
+  "title": "The Journey to the Land of the God",
+  "pdf_pages": [
+   88,
+   101
+  ],
+  "printed_pages": "70-84",
+  "summary": "Abulafia traces the earliest use of the Red Sea as a trade route: Egyptian expeditions to Punt ('the god's land') in search of myrrh ('ntyw), incense, ebony, ivory, gold and exotic animals, known from the 'Tale of the Shipwrecked Sailor', Queen Hatshepsut's reliefs at Dair al-Bahri and the Middle Kingdom harbour at Mersa/Wadi Gawasis, which was linked overland to the Nile at Koptos. He argues that Punt was a broad region on both the Eritrean and Yemeni shores of the southern Red Sea, that these voyages sought perfumes rather than spices, and that the traffic was intermittent, competing with overland routes along the Nile and down western Arabia. After Egypt's Red Sea trade went into recession c.1100 BC, the Bible records the fleets of Solomon and Hiram of Tyre (and Jehosaphat's failed fleet) sailing from Etzion-Geber to Ophir for gold, sandalwood and jewels. The Red Sea, he concludes, only flourished later as a passageway linking the Mediterranean to Africa, India and Malaya.",
+  "period_label": "c.2600 BC - 6th c. BC (Egyptian Punt voyages; Solomon and Hiram's Ophir fleets)",
+  "period_start": -2700,
+  "period_end": -500
+ },
+ "places": [
+  {
+   "key": "punt",
+   "name": "Punt (Pwene, 'the god's land')",
+   "historical_names": [
+    "Pwene",
+    "the god's land"
+   ],
+   "modern_location": "southern Red Sea shores (Eritrea / Yemen)",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 43.0,
+   "coord_confidence": "region",
+   "role": "Destination of the Egyptian Red Sea expeditions; source of myrrh, incense, ebony, ivory, gold and exotic animals. Abulafia concludes it was a broad 'land of Punt' on both the Eritrean and Yemeni sides of the southern Red Sea rather than a single place.",
+   "spices": [
+    "myrrh",
+    "frankincense",
+    "malabathrum",
+    "camphor"
+   ],
+   "pages": [
+    "p.73-79",
+    "p.84"
+   ],
+   "quote": {
+    "text": "Punt was a broad region encompassing the southern shores of the Red Sea on both sides, the Eritrean and the Yemeni",
+    "page": "p.79"
+   }
+  },
+  {
+   "key": "mersa_gawasis",
+   "name": "Mersa Gawasis (Wadi Gawasis harbour)",
+   "historical_names": [
+    "Wadi Gawasis"
+   ],
+   "modern_location": "Red Sea coast, Egypt",
+   "type": "port",
+   "lat": 26.56,
+   "lon": 34.04,
+   "coord_confidence": "exact",
+   "role": "Bronze Age Egyptian harbour on the Red Sea, in use c.2000-1600 BC, a major trans-shipment station on the route down the Red Sea; finds include cargo boxes, papyrus rope, ship timbers, anchors and pottery from Nubia, Eritrea, Sudan and Yemen.",
+   "spices": [],
+   "pages": [
+    "p.78-79"
+   ],
+   "quote": {
+    "text": "so it was evidently one of the major trans-shipment stations on the route down the Red Sea",
+    "page": "p.78"
+   }
+  },
+  {
+   "key": "coptos",
+   "name": "Koptos (Qift) / Qos",
+   "historical_names": [
+    "Koptos",
+    "Qos"
+   ],
+   "modern_location": "Qift, Egypt",
+   "type": "inland_city",
+   "lat": 26.0,
+   "lon": 32.82,
+   "coord_confidence": "exact",
+   "role": "One of the most important Nile stations for the Red Sea, in a river bend that shortened the desert crossing to Wadi Gawasis; goods were reloaded there onto Nile freighters. Medieval Qos still served merchants bound for the Red Sea.",
+   "spices": [],
+   "pages": [
+    "p.78"
+   ],
+   "quote": {
+    "text": "One of the most important Nile stations was at Koptos near Luxor, which gave relatively easy access to Wadi Gawasis",
+    "page": "p.78"
+   }
+  },
+  {
+   "key": "thebes",
+   "name": "Thebes / Luxor (Dair al-Bahri)",
+   "historical_names": [
+    "Luxor",
+    "Dair al-Bahri"
+   ],
+   "modern_location": "Luxor, Egypt",
+   "type": "inland_city",
+   "lat": 25.74,
+   "lon": 32.61,
+   "coord_confidence": "exact",
+   "role": "Seat of Hatshepsut's court; her funerary temple at Dair al-Bahri records the Punt expedition and the myrrh brought back to anoint the statue of Amun-Ra.",
+   "spices": [],
+   "pages": [
+    "p.75-77"
+   ],
+   "quote": {
+    "text": "the queen’s magnificent funerary temple at Dair al-Bahri, close to Luxor in Upper Egypt",
+    "page": "p.76"
+   }
+  },
+  {
+   "key": "memphis",
+   "name": "Lower Egypt (Memphis as representative point)",
+   "historical_names": [],
+   "modern_location": "near Cairo, Egypt",
+   "type": "inland_city",
+   "lat": 29.85,
+   "lon": 31.25,
+   "coord_confidence": "region",
+   "role": "Stands for the kings of Lower Egypt, to whom the marvels of Punt came 'from hand to hand' through Upper Egypt before Hatshepsut's direct voyages.",
+   "spices": [],
+   "pages": [
+    "p.76"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "eritrea_highlands",
+   "name": "Eritrean highlands (Bia-Punt)",
+   "historical_names": [
+    "Bia-Punt"
+   ],
+   "modern_location": "Eritrea",
+   "type": "production_region",
+   "lat": 15.3,
+   "lon": 38.9,
+   "coord_confidence": "region",
+   "role": "Source of ebony (worked into rods before export) and of the gold of Bia-Punt, the 'royal mines' of the Shipwrecked Sailor tale; reachable from Egypt by river and land as well as by sea.",
+   "spices": [],
+   "pages": [
+    "p.78-79",
+    "p.84"
+   ],
+   "quote": {
+    "text": "Gold was mined in an area known as Bia-Punt, which explains the reference to the ‘royal mines’ in the ‘Tale of the Shipwrecked Sailor’",
+    "page": "p.79"
+   }
+  },
+  {
+   "key": "socotra",
+   "name": "Socotra",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "island",
+   "lat": 12.5,
+   "lon": 53.9,
+   "coord_confidence": "exact",
+   "role": "Abulafia suggests the Shipwrecked Sailor's island was conceivably Socotra, later visited for resins and luxury goods.",
+   "spices": [],
+   "pages": [
+    "p.75"
+   ],
+   "quote": {
+    "text": "Conceivably the island upon which the sailor was cast was Socotra",
+    "page": "p.75"
+   }
+  },
+  {
+   "key": "nile_delta",
+   "name": "Nile delta (eastern arms)",
+   "historical_names": [],
+   "modern_location": "Lower Egypt",
+   "type": "region",
+   "lat": 30.6,
+   "lon": 31.6,
+   "coord_confidence": "region",
+   "role": "Start of the channel dug from the Lower Nile through the eastern delta into the lakes above Suez and the Red Sea.",
+   "spices": [],
+   "pages": [
+    "p.78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "suez",
+   "name": "Suez (lakes above Suez)",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 29.97,
+   "lon": 32.53,
+   "coord_confidence": "exact",
+   "role": "Red Sea end of the ancient Nile-Red Sea channel, unlikely to have carried Hatshepsut's large ships.",
+   "spices": [],
+   "pages": [
+    "p.78"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aila",
+   "name": "Etzion-Geber (Aqaba / Eilat)",
+   "historical_names": [
+    "Etzion-Geber",
+    "Tell el-Kheleifeh",
+    "Aqaba",
+    "Eilat"
+   ],
+   "modern_location": "Aqaba, Jordan / Eilat, Israel",
+   "type": "port",
+   "lat": 29.53,
+   "lon": 35.0,
+   "coord_confidence": "exact",
+   "role": "Port at the head of the Gulf of Aqaba where Solomon and Hiram, and later Jehosaphat, built Red Sea fleets for Ophir; identified with Tell el-Kheleifeh (pottery of 8th-6th c. BC, a south Arabian inscribed sherd) or with 'Pharaoh's island'.",
+   "spices": [],
+   "pages": [
+    "p.80-83"
+   ],
+   "quote": {
+    "text": "Kings tells how Solomon put together a fleet of ships at a place called Etzion-Geber on the Gulf of Aqaba–Eilat",
+    "page": "p.80"
+   }
+  },
+  {
+   "key": "ophir",
+   "name": "Ophir",
+   "historical_names": [],
+   "modern_location": "southern Red Sea (location uncertain)",
+   "type": "region",
+   "lat": 16.0,
+   "lon": 40.0,
+   "coord_confidence": "region",
+   "role": "Biblical land of gold, sandalwood and jewels reached by Solomon's and Hiram's ships; Abulafia treats it as more or less the same place as Punt.",
+   "spices": [
+    "sandalwood"
+   ],
+   "pages": [
+    "p.73",
+    "p.80-83"
+   ],
+   "quote": {
+    "text": "trade not to Punt but to Ophir, which seems to have been more or less the same place, since it lay in a similar direction and produced similar goods",
+    "page": "p.80"
+   }
+  },
+  {
+   "key": "jerusalem",
+   "name": "Jerusalem",
+   "historical_names": [],
+   "modern_location": "Israel / Palestine",
+   "type": "inland_city",
+   "lat": 31.78,
+   "lon": 35.23,
+   "coord_confidence": "exact",
+   "role": "Solomon's capital; Ophir gold and sandalwood were used for the Temple and palace, and the queen of Sheba arrived overland by camel caravan.",
+   "spices": [],
+   "pages": [
+    "p.80-81"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tyre",
+   "name": "Tyre",
+   "historical_names": [],
+   "modern_location": "Lebanon",
+   "type": "port",
+   "lat": 33.27,
+   "lon": 35.2,
+   "coord_confidence": "exact",
+   "role": "Hiram's Phoenician capital, which supplied sailors, ships and timber for the Ophir fleets and traded across the Mediterranean to north Africa, Sardinia and Spain and overland to Assyria; Ezekiel lists Arabia and Sheba among its trading partners.",
+   "spices": [],
+   "pages": [
+    "p.80-82"
+   ],
+   "quote": {
+    "text": "and listed all the lands where Tyre traded",
+    "page": "p.81"
+   }
+  },
+  {
+   "key": "lebanon_mountains",
+   "name": "Mount Lebanon (cedar forests)",
+   "historical_names": [],
+   "modern_location": "Lebanon",
+   "type": "production_region",
+   "lat": 34.2,
+   "lon": 36.0,
+   "coord_confidence": "region",
+   "role": "Cedar forests in the hinterland of Tyre; source of timber for Solomon's buildings and, earlier, for Egyptian ships such as Khufu's barge.",
+   "spices": [],
+   "pages": [
+    "p.73",
+    "p.81"
+   ],
+   "quote": {
+    "text": "the cedar forests of Lebanon in the hinterland of Tyre",
+    "page": "p.81"
+   }
+  },
+  {
+   "key": "yemen",
+   "name": "Yemen / Sheba (south-west Arabia)",
+   "historical_names": [
+    "Sheba"
+   ],
+   "modern_location": "Yemen",
+   "type": "production_region",
+   "lat": 15.0,
+   "lon": 44.5,
+   "coord_confidence": "region",
+   "role": "South Arabian land of frankincense and myrrh (Sheba); its pottery reached Mersa Gawasis and its writing Tell el-Kheleifeh; reachable overland along western Arabia by camel.",
+   "spices": [
+    "myrrh",
+    "frankincense"
+   ],
+   "pages": [
+    "p.71-73",
+    "p.78",
+    "p.81-84"
+   ],
+   "quote": {
+    "text": "but also Arabia and Sheba, meaning Yemen or somewhere nearby",
+    "page": "p.82"
+   }
+  },
+  {
+   "key": "petra",
+   "name": "Petra",
+   "historical_names": [],
+   "modern_location": "Jordan",
+   "type": "inland_city",
+   "lat": 30.33,
+   "lon": 35.44,
+   "coord_confidence": "exact",
+   "role": "City of the Nabataeans, who later maintained the perfume and resin connection with south Arabia by sea and by land.",
+   "spices": [],
+   "pages": [
+    "p.79"
+   ],
+   "quote": {
+    "text": "others, including the Nabataeans of Petra, would maintain the connection by sea and by land",
+    "page": "p.79"
+   }
+  },
+  {
+   "key": "sardinia",
+   "name": "Sardinia",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "island",
+   "lat": 40.0,
+   "lon": 9.0,
+   "coord_confidence": "exact",
+   "role": "One of the destinations of Phoenician sea routes from Tyre.",
+   "spices": [],
+   "pages": [
+    "p.81"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cadiz",
+   "name": "Cádiz",
+   "historical_names": [
+    "Tartessos (region)"
+   ],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 36.53,
+   "lon": -6.29,
+   "coord_confidence": "exact",
+   "role": "Phoenician outpost beyond the Strait of Gibraltar (traditional date 1104 BC), gateway to the silver of Tartessos in southern Spain.",
+   "spices": [],
+   "pages": [
+    "p.81",
+    "p.83"
+   ],
+   "quote": {
+    "text": "This was the time when the Phoenicians were beginning to create their outposts as far afield as Cádiz",
+    "page": "p.81"
+   }
+  },
+  {
+   "key": "tell_qasile",
+   "name": "Tell Qasile",
+   "historical_names": [],
+   "modern_location": "Tel Aviv, Israel",
+   "type": "port",
+   "lat": 32.1,
+   "lon": 34.79,
+   "coord_confidence": "exact",
+   "role": "Philistine-founded coastal town north of Jaffa where an 8th-century BC sherd inscribed 'the gold of Ophir to Beth-Horon, thirty shekels' was found: evidence that Ophir gold was real.",
+   "spices": [],
+   "pages": [
+    "p.83"
+   ],
+   "quote": {
+    "text": "‘the gold of Ophir to Beth-Horon, thirty shekels’",
+    "page": "p.83"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch04_shipwrecked_sailor_punt",
+   "name": "Voyage of the 'Shipwrecked Sailor' to the region of Punt",
+   "route_kind": "voyage",
+   "waypoints": [
+    "mersa_gawasis",
+    "bab_el_mandeb",
+    "punt"
+   ],
+   "legs": [
+    {
+     "from": "mersa_gawasis",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea; the Egyptian departure harbour is not named in the tale"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "punt",
+     "mode": "sea_coastal",
+     "note": "the sailor is wrecked on an island ruled by the serpent 'ruler of Punt' (conceivably Socotra)"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh",
+     "malabathrum",
+     "camphor",
+     "incense",
+     "balsam",
+     "terebinth"
+    ],
+    "other": [
+     "black eye-paint",
+     "hunting dogs",
+     "apes and baboons",
+     "elephant ivory",
+     "giraffe tails"
+    ]
+   },
+   "carriers": [
+    "Egyptians (120 sailors 'of the pick of Egypt')"
+   ],
+   "vessels": [
+    "ship 120 cubits long and 40 wide"
+   ],
+   "seasonality": "A layover of four months on the island before a boat came from home",
+   "duration": "Two months to reach home from the island",
+   "method": "Royal expedition bound for the royal (gold) mines; the cargo is presented as the serpent-god's gift and delivered to the ruler",
+   "period_label": "c.2500-2200 BC (date of the papyrus tale)",
+   "period_start": -2500,
+   "period_end": -2200,
+   "summary": "A literary tale on papyrus tells of a sailor bound for the royal mines who is wrecked on an island of the 'ruler of Punt', stays four months and sails north home in two months with myrrh, malabathrum, camphor, incense, ivory and animals. Abulafia reads it as evidence of what Punt supplied, the length of stopover and return, and that Punt lay south down the Red Sea; the island was conceivably Socotra.",
+   "evidence": "explicit",
+   "pages": [
+    "p.74-75"
+   ],
+   "quotes": [
+    {
+     "text": "But I am the ruler of Punt, myrrh is mine. That malabathrum you said would be brought, a large quantity is from this island.",
+     "page": "p.75"
+    },
+    {
+     "text": "how long it would take to return, and the simple fact that it lay to the south, which must mean down the Red Sea",
+     "page": "p.75"
+    }
+   ]
+  },
+  {
+   "key": "ch04_hatshepsut_punt",
+   "name": "Queen Hatshepsut's royal expedition to Punt",
+   "route_kind": "trade",
+   "waypoints": [
+    "thebes",
+    "coptos",
+    "mersa_gawasis",
+    "bab_el_mandeb",
+    "punt"
+   ],
+   "legs": [
+    {
+     "from": "thebes",
+     "to": "coptos",
+     "mode": "river",
+     "note": "down the Nile to the Koptos bend"
+    },
+    {
+     "from": "coptos",
+     "to": "mersa_gawasis",
+     "mode": "land",
+     "note": "short overland trip from the Nile to the Red Sea coast (the best option for large ships; her harbour is not named, Koptos gave access to Wadi Gawasis)"
+    },
+    {
+     "from": "mersa_gawasis",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "punt",
+     "mode": "sea_coastal",
+     "note": "landing place in Punt unknown"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh"
+    ],
+    "other": [
+     "ebony",
+     "ivory",
+     "baboons",
+     "gold",
+     "Egyptian beer, meat, fruit and wine (outbound gifts)"
+    ]
+   },
+   "carriers": [
+    "Egyptian royal fleet"
+   ],
+   "vessels": [
+    "large sailing ships with oarsmen and stern rudders"
+   ],
+   "seasonality": "A layover of several months in Punt was needed before winds and currents allowed the return",
+   "duration": "",
+   "method": "Royal, not private, fleets; exchange presented as tribute from the chiefs of Punt but in fact barter for Egyptian gifts",
+   "period_label": "early 15th c. BC (a few years before 1458 BC)",
+   "period_start": -1480,
+   "period_end": -1458,
+   "summary": "Hatshepsut's reliefs at Dair al-Bahri record a royal fleet sent to Punt for myrrh ('ntyw) to anoint Amun-Ra's statue, ebony, ivory, baboons and gold. Abulafia sees her as reviving the Punt trade and integrating its many stages into a single maritime route run by royal fleets, bypassing the overland routes; the goods were described as tribute though Pharaoh bartered for them.",
+   "evidence": "explicit",
+   "pages": [
+    "p.75-78"
+   ],
+   "quotes": [
+    {
+     "text": "perhaps reviving the trade to Punt, and integrating its many stages into a single maritime route managed by royal, rather than private, fleets",
+     "page": "p.76"
+    },
+    {
+     "text": "the best option remained a short trip overland from the Nile to the coast of the Red Sea",
+     "page": "p.78"
+    }
+   ]
+  },
+  {
+   "key": "ch04_gawasis_koptos_nile",
+   "name": "Middle Kingdom Punt trade through Mersa Gawasis and Koptos",
+   "route_kind": "trade",
+   "waypoints": [
+    "eritrea_highlands",
+    "punt",
+    "bab_el_mandeb",
+    "mersa_gawasis",
+    "coptos"
+   ],
+   "legs": [
+    {
+     "from": "eritrea_highlands",
+     "to": "punt",
+     "mode": "land",
+     "note": "ebony and Bia-Punt gold brought down to the southern Red Sea shore"
+    },
+    {
+     "from": "punt",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "mersa_gawasis",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea to the Egyptian harbour"
+    },
+    {
+     "from": "mersa_gawasis",
+     "to": "coptos",
+     "mode": "land",
+     "note": "desert routes through low passes to the Nile, where goods were reloaded onto freighters for passage downriver"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "myrrh",
+     "frankincense"
+    ],
+    "other": [
+     "ebony rods",
+     "gold",
+     "blocks of resin",
+     "cargo in wooden boxes"
+    ]
+   },
+   "carriers": [
+    "Egyptians"
+   ],
+   "vessels": [
+    "seagoing ships of cedar, pine and oak with limestone anchors"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sea voyage to a Red Sea harbour, overland portage to a Nile port, then river freighters",
+   "period_label": "c.2000-1600 BC (Twelfth Dynasty finds c.2000-1800 BC)",
+   "period_start": -2000,
+   "period_end": -1600,
+   "summary": "Excavations at Wadi/Mersa Gawasis show a harbour used c.2000-1600 BC as a trans-shipment station: cargo boxes, papyrus ropes, ship timbers and pottery from Nubia, Eritrea, Sudan and Yemen. Ebony rods and gold came from Eritrea, perfumes and aromatics up the Red Sea, and overland routes linked the coast to Nile ports such as Koptos.",
+   "evidence": "explicit",
+   "pages": [
+    "p.78-79"
+   ],
+   "quotes": [
+    {
+     "text": "to reach the Red Sea from the Egyptian desert there were a number of overland routes that linked the coast to Nile ports, where goods were reloaded on to freighters for passage downriver",
+     "page": "p.78"
+    },
+    {
+     "text": "the perfumes and aromatics carried up the Red Sea",
+     "page": "p.79"
+    }
+   ]
+  },
+  {
+   "key": "ch04_nile_red_sea_channel",
+   "name": "Ancient channel from the Lower Nile to the Red Sea",
+   "route_kind": "navigation",
+   "waypoints": [
+    "nile_delta",
+    "suez"
+   ],
+   "legs": [
+    {
+     "from": "nile_delta",
+     "to": "suez",
+     "mode": "river",
+     "note": "through the eastern arms of the delta into the lakes above Suez, then into the Red Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Egyptians"
+   ],
+   "vessels": [
+    "boats (not large seagoing ships)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Dug channel for boats",
+   "period_label": "pharaonic (by Hatshepsut's time, 15th c. BC)",
+   "period_start": -2000,
+   "period_end": -1450,
+   "summary": "Abulafia notes good evidence for a dug channel letting boats sail from the Lower Nile through the eastern delta to the lakes above Suez and down into the Red Sea, but thinks it unlikely to have served Hatshepsut's large ships.",
+   "evidence": "explicit",
+   "pages": [
+    "p.78"
+   ],
+   "quotes": [
+    {
+     "text": "a channel was dug that would enable boats to sail from the Lower Nile through the eastern arms of the delta into the lakes above Suez, and then down into the Red Sea",
+     "page": "p.78"
+    }
+   ]
+  },
+  {
+   "key": "ch04_punt_overland_relay",
+   "name": "Hand-to-hand relay of southern luxuries through Upper Egypt",
+   "route_kind": "trade",
+   "waypoints": [
+    "eritrea_highlands",
+    "thebes",
+    "memphis"
+   ],
+   "legs": [
+    {
+     "from": "eritrea_highlands",
+     "to": "thebes",
+     "mode": "land",
+     "note": "by river and land along the Nile corridor; 'straggly overland routes heading off from the Nile'"
+    },
+    {
+     "from": "thebes",
+     "to": "memphis",
+     "mode": "river",
+     "note": "on to the kings of Lower Egypt"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "spices and aromatics (unspecified)",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "intermediaries ('from hand to hand')"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Indirect exchange in many stages",
+   "period_label": "before Hatshepsut (3rd-mid 2nd millennium BC)",
+   "period_start": -3000,
+   "period_end": -1480,
+   "summary": "Hatshepsut's inscription says the marvels of Punt formerly came 'from hand to hand'. Abulafia infers that luxuries and gold from the south passed through Upper Egypt first, and that overland routes from the Nile were at many times an alternative to the Red Sea; Eritrea could be reached by river and land.",
+   "evidence": "implied",
+   "pages": [
+    "p.76",
+    "p.84"
+   ],
+   "quotes": [
+    {
+     "text": "fine luxury items such as spices and aromatics brought from further south would have passed through Upper Egypt first",
+     "page": "p.76"
+    },
+    {
+     "text": "One could reach Eritrea by river and land, and one could reach Arabia by following the coast of western Arabia overland.",
+     "page": "p.84"
+    }
+   ]
+  },
+  {
+   "key": "ch04_west_arabia_overland",
+   "name": "Overland route down the west coast of Arabia to the incense lands",
+   "route_kind": "trade",
+   "waypoints": [
+    "yemen",
+    "petra"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "petra",
+     "mode": "land",
+     "note": "along the coast of western Arabia by camel caravan"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "myrrh"
+    ],
+    "other": [
+     "perfumes and resins"
+    ]
+   },
+   "carriers": [
+    "Arabian caravaneers",
+    "Nabataeans of Petra (later)"
+   ],
+   "vessels": [
+    "camel caravans"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Camel caravan, in long-running competition with the Red Sea sea route",
+   "period_label": "from c.1000 BC (domestication of the camel) onwards",
+   "period_start": -1000,
+   "period_end": -100,
+   "summary": "Abulafia stresses that land routes down western Arabia were an alternative to the Red Sea, made much easier by the domestication of the camel perhaps by 1000 BC, and that after Egypt's Red Sea trade declined others, including the Nabataeans of Petra, kept the perfume and resin connection going by sea and land.",
+   "evidence": "explicit",
+   "pages": [
+    "p.76",
+    "p.79",
+    "p.84"
+   ],
+   "quotes": [
+    {
+     "text": "This traffic was rendered much easier by the domestication of the camel, whose date is disputed but may have been achieved, at least in parts of Arabia, by 1000 BC.",
+     "page": "p.84"
+    }
+   ]
+  },
+  {
+   "key": "ch04_solomon_hiram_ophir",
+   "name": "Solomon's and Hiram's fleets from Etzion-Geber to Ophir",
+   "route_kind": "trade",
+   "waypoints": [
+    "ophir",
+    "aila",
+    "jerusalem"
+   ],
+   "legs": [
+    {
+     "from": "ophir",
+     "to": "aila",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea to Etzion-Geber on the Gulf of Aqaba (fleet built and launched there)"
+    },
+    {
+     "from": "aila",
+     "to": "jerusalem",
+     "mode": "land",
+     "note": "gold and sandalwood taken up to Solomon's Temple and palace"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "sandalwood"
+    ],
+    "other": [
+     "gold (420 talents)",
+     "jewels",
+     "silver",
+     "ivory",
+     "monkeys",
+     "peacocks or baboons"
+    ]
+   },
+   "carriers": [
+    "Israelites",
+    "Phoenician sailors of Hiram of Tyre"
+   ],
+   "vessels": [
+    "'ships of Tarshish' (capacious sailing vessels)"
+   ],
+   "seasonality": "",
+   "duration": "Sent out every three years",
+   "method": "Royal fleets built at Etzion-Geber with Phoenician crews",
+   "period_label": "10th c. BC (biblical account; possibly a later projection)",
+   "period_start": -970,
+   "period_end": -930,
+   "summary": "The book of Kings has Solomon build a fleet at Etzion-Geber, crewed by Hiram's sailors, which brought 420 talents of gold from Ophir; later ships of Hiram brought gold, sandalwood and jewels, and every three years gold, silver, ivory, monkeys and peacocks. Abulafia notes the aim was gold rather than resins, that Hiram probably played the larger role, and that the story may be a projection back from later times.",
+   "evidence": "explicit",
+   "pages": [
+    "p.80-82"
+   ],
+   "quotes": [
+    {
+     "text": "They brought gold, sandalwood and jewels from Ophir, and Solomon used the wood in the building both of the Temple in Jerusalem and of his palace next door.",
+     "page": "p.81"
+    },
+    {
+     "text": "the Bible is emphatic that Solomon’s ships were launched on the Red Sea, and the goods they brought back were not the produce of the Mediterranean",
+     "page": "p.81"
+    }
+   ]
+  },
+  {
+   "key": "ch04_jehosaphat_ophir_fleet",
+   "name": "Jehosaphat's and Ahaziah's fleet for Ophir, wrecked at Etzion-Geber",
+   "route_kind": "trade",
+   "waypoints": [
+    "aila",
+    "ophir"
+   ],
+   "legs": [
+    {
+     "from": "aila",
+     "to": "ophir",
+     "mode": "sea_coastal",
+     "note": "intended voyage down the Red Sea; never sailed"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold (sought)"
+    ]
+   },
+   "carriers": [
+    "kingdom of Judah",
+    "kingdom of Israel"
+   ],
+   "vessels": [
+    "'ships of Tarshish'"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal mercantile consortium of two kings; the ships were wrecked or broke up before sailing",
+   "period_label": "c.873-849 BC",
+   "period_start": -873,
+   "period_end": -849,
+   "summary": "Jehosaphat of Judah, with Ahaziah of Israel, built ships of Tarshish at Etzion-Geber to go to Ophir for gold, but they were wrecked there and never went. Abulafia notes Chronicles confuses Ophir and Tarshish, and takes the episode as a sign of how hard the little-known Red Sea was to navigate.",
+   "evidence": "explicit",
+   "pages": [
+    "p.82"
+   ],
+   "quotes": [
+    {
+     "text": "‘made ships of Tarshish to go to Ophir for gold, but they did not go, for they were wrecked at Etzion-Geber",
+     "page": "p.82"
+    }
+   ]
+  },
+  {
+   "key": "ch04_queen_of_sheba_caravan",
+   "name": "Queen of Sheba's camel caravan to Jerusalem",
+   "route_kind": "voyage",
+   "waypoints": [
+    "yemen",
+    "jerusalem"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "jerusalem",
+     "mode": "land",
+     "note": "overland in a great camel caravan"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Sheba"
+   ],
+   "vessels": [
+    "camel caravan"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal visit by caravan",
+   "period_label": "10th c. BC (biblical)",
+   "period_start": -970,
+   "period_end": -930,
+   "summary": "In passing, Abulafia notes that the queen of Sheba came to Solomon's Jerusalem overland in a great camel caravan, in contrast to the sea route to Ophir; Sheba is glossed as Yemen or somewhere nearby.",
+   "evidence": "explicit",
+   "pages": [
+    "p.81-82"
+   ],
+   "quotes": [
+    {
+     "text": "the famous visit to Jerusalem of the queen of Sheba (who came overland in a great camel caravan)",
+     "page": "p.81"
+    }
+   ]
+  },
+  {
+   "key": "ch04_phoenician_western_routes",
+   "name": "Phoenician sea routes from Tyre to north Africa, Sardinia and Spain",
+   "route_kind": "trade",
+   "waypoints": [
+    "tyre",
+    "sardinia",
+    "strait_of_gibraltar",
+    "cadiz"
+   ],
+   "legs": [
+    {
+     "from": "tyre",
+     "to": "sardinia",
+     "mode": "sea_open",
+     "note": "across the Mediterranean, also touching north Africa"
+    },
+    {
+     "from": "sardinia",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "cadiz",
+     "mode": "sea_coastal",
+     "note": "outpost beyond the Strait; silver of Tartessos in southern Spain"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver from Spain"
+    ]
+   },
+   "carriers": [
+    "Phoenicians (Canaanite traders of Tyre)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trading outposts, preferably on offshore islands",
+   "period_label": "c.11th-6th c. BC",
+   "period_start": -1100,
+   "period_end": -550,
+   "summary": "The Red Sea venture was a subsidiary, exotic addition to Phoenician routes that led across the sea to north Africa, Sardinia and Spain (and overland to Assyria). So much silver came from Spain (Tartessos) that it was easy to obtain; outposts reached Cádiz, though perhaps later than the traditional 1104 BC.",
+   "evidence": "explicit",
+   "pages": [
+    "p.81",
+    "p.83"
+   ],
+   "quotes": [
+    {
+     "text": "The Red Sea was a subsidiary, but exotic, addition to the Phoenician trade routes that led across the sea to north Africa, Sardinia and Spain and overland to Assyria.",
+     "page": "p.81"
+    }
+   ]
+  },
+  {
+   "key": "ch04_lebanon_cedar",
+   "name": "Lebanese cedar from Tyre's hinterland to Jerusalem",
+   "route_kind": "trade",
+   "waypoints": [
+    "lebanon_mountains",
+    "tyre",
+    "jerusalem"
+   ],
+   "legs": [
+    {
+     "from": "lebanon_mountains",
+     "to": "tyre",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "tyre",
+     "to": "jerusalem",
+     "mode": "unknown",
+     "note": "the text does not say how the timber travelled"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cedar timber",
+     "other goods from the Phoenician trading world"
+    ]
+   },
+   "carriers": [
+    "Phoenicians of Tyre"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Supplied by King Hiram for the building of the Temple",
+   "period_label": "10th c. BC (biblical)",
+   "period_start": -970,
+   "period_end": -930,
+   "summary": "Hiram supplied Solomon with fine timber from the cedar forests of Lebanon behind Tyre, and other goods from across the Phoenician trading world. Earlier the chapter notes Egypt too depended on Lebanese cedar (Khufu's funeral boat; ship timbers at Wadi Gawasis).",
+   "evidence": "explicit",
+   "pages": [
+    "p.73",
+    "p.81"
+   ],
+   "quotes": [
+    {
+     "text": "Hiram supplied Solomon with fine timber not just from distant Ophir but from the cedar forests of Lebanon in the hinterland of Tyre",
+     "page": "p.81"
+    }
+   ]
+  },
+  {
+   "key": "ch04_south_arabia_red_sea_north",
+   "name": "South Arabian traffic up the Red Sea to the Gulf of Aqaba",
+   "route_kind": "trade",
+   "waypoints": [
+    "yemen",
+    "bab_el_mandeb",
+    "aila"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aila",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea to Tell el-Kheleifeh"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "south Arabians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inferred from a potsherd with south Arabian writing",
+   "period_label": "7th c. BC or a little later",
+   "period_start": -700,
+   "period_end": -550,
+   "summary": "A sherd with south Arabian writing from Tell el-Kheleifeh (7th century BC or a little later) shows that traffic up the Red Sea existed even if the biblical Ophir stories are doubtful.",
+   "evidence": "explicit",
+   "pages": [
+    "p.83"
+   ],
+   "quotes": [
+    {
+     "text": "a potsherd with south Arabian writing, dating from the seventh century BC or a little later, so traffic up the Red Sea certainly existed",
+     "page": "p.83"
+    }
+   ]
+  }
+ ]
+}

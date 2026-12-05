@@ -1,0 +1,762 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 5,
+    "label": "Chapter 5",
+    "title": "Java and the Trade",
+    "pdf_pages": [
+      217,
+      220
+    ],
+    "printed_pages": "scan 217-220",
+    "summary": "A two-leaf chapter on the spice branch of the Manila trade. While the Dutch wars lasted there was no Manila-Batavia traffic; after peace and the Spanish abandonment of the Moluccas, Manila bought most of its spices (cinnamon, pepper, nutmeg, cloves) at the Dutch factories in Batavia, in Malay or Spanish ships, with some coming from Sumatra, Banda and Macassar. From the 1730s one or two Spanish ships a year went to Java and returned with Ceylon cinnamon, Molucca cloves and cheap cottons; the Dutch were refused leave to trade at Manila in 1744. The spice trade never counted for much in the galleon because cinnamon cost the same at Batavia and Cadiz, so the flota merchants undersold Manila in Spanish America. A final paragraph notes the Borneo trade in Moro vessels (wax, camphor, sago, slaves).",
+    "period_label": "c. 1660-1780",
+    "period_start": 1640,
+    "period_end": 1780
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Buyer of spices at Batavia for the American trade and for the colony's own use after the Dutch wars ended; one or two Spanish ships a year went to Java after the 1730s; the Dutch were refused leave to trade here in 1744.",
+      "spices": [],
+      "pages": [
+        "scan 217",
+        "scan 219"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "batavia",
+      "name": "Batavia",
+      "historical_names": [],
+      "modern_location": "Jakarta, Indonesia",
+      "type": "port",
+      "lat": -6.13,
+      "lon": 106.81,
+      "coord_confidence": "exact",
+      "role": "Dutch factories and 'principal spice market of the archipelago', from which Manila drew the bulk of its spices; price of cinnamon here kept equal to that at Cadiz.",
+      "spices": [
+        "cinnamon",
+        "pepper",
+        "nutmeg",
+        "cloves"
+      ],
+      "pages": [
+        "scan 217",
+        "scan 219"
+      ],
+      "quote": {
+        "text": "Although that place was the principal spice market of the archipelago",
+        "page": "scan 217"
+      }
+    },
+    {
+      "key": "sumatra",
+      "name": "Sumatra",
+      "historical_names": [],
+      "modern_location": "Indonesia",
+      "type": "island",
+      "lat": -0.5,
+      "lon": 101.5,
+      "coord_confidence": "region",
+      "role": "One of the places besides Batavia from which some spices were imported to Manila.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "scan 217"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "banda_islands",
+      "name": "Banda Islands",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "production_region",
+      "lat": -4.53,
+      "lon": 129.9,
+      "coord_confidence": "exact",
+      "role": "Source of some of the spices imported to Manila.",
+      "spices": [
+        "nutmeg"
+      ],
+      "pages": [
+        "scan 217"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "makassar",
+      "name": "Makassar",
+      "historical_names": [
+        "Macassar"
+      ],
+      "modern_location": "South Sulawesi, Indonesia",
+      "type": "port",
+      "lat": -5.13,
+      "lon": 119.41,
+      "coord_confidence": "exact",
+      "role": "Source of some of the spices imported to Manila ('Macassar').",
+      "spices": [],
+      "pages": [
+        "scan 217"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "makassar_strait",
+      "name": "Makassar Strait",
+      "historical_names": [],
+      "modern_location": "between Borneo and Sulawesi, Indonesia",
+      "type": "strait",
+      "lat": -2.0,
+      "lon": 117.5,
+      "coord_confidence": "exact",
+      "role": "Passage north from Makassar towards the Philippines (added for routing).",
+      "spices": [],
+      "pages": [
+        "scan 217"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "Abandoned by the Spaniards, after which they turned to Batavia for spices; source of the 'Molucca cloves' shipped from the Dutch colony.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "scan 217",
+        "scan 219"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Sri Lanka (Ceylon)",
+      "historical_names": [
+        "Ceylon"
+      ],
+      "modern_location": "Sri Lanka",
+      "type": "production_region",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "region",
+      "role": "Source of the 'Ceylon cinnamon' that formed the usual lading of ships from Batavia to Manila.",
+      "spices": [
+        "cinnamon"
+      ],
+      "pages": [
+        "scan 217"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "brunei",
+      "name": "Borneo (Brunei)",
+      "historical_names": [
+        "Borneo"
+      ],
+      "modern_location": "Brunei",
+      "type": "port",
+      "lat": 4.94,
+      "lon": 114.95,
+      "coord_confidence": "region",
+      "role": "The text speaks only of 'Borneo': its people had traded with the Filipinos before the Spaniards came and still supplied native demand; wax occasionally went into the galleon. Brunei is used as the representative port.",
+      "spices": [
+        "camphor"
+      ],
+      "pages": [
+        "scan 219"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cadiz",
+      "name": "Cádiz",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.53,
+      "lon": -6.29,
+      "coord_confidence": "exact",
+      "role": "Seat of the commercial interests said to have an arrangement with the Dutch East India Company keeping cinnamon at the same price as at Batavia, so that the flota merchants supplied Spanish America with spices.",
+      "spices": [
+        "cinnamon"
+      ],
+      "pages": [
+        "scan 219"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "veracruz",
+      "name": "Veracruz",
+      "historical_names": [],
+      "modern_location": "Veracruz, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Flota port of New Spain (not named in this chapter; added as the terminus of the flota merchants' spice supply).",
+      "spices": [],
+      "pages": [
+        "scan 219"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "Destination of spices sent 'to Mexico via Manila'.",
+      "spices": [],
+      "pages": [
+        "scan 219"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "san_bernardino_strait",
+      "name": "San Bernardino Strait (Embocadero)",
+      "historical_names": [],
+      "modern_location": "between Luzon and Samar, Philippines",
+      "type": "strait",
+      "lat": 12.55,
+      "lon": 124.2,
+      "coord_confidence": "exact",
+      "role": "Galleon exit from the Philippines to the Pacific (added for routing; not named in this chapter).",
+      "spices": [],
+      "pages": [
+        "scan 219"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch05_batavia_manila_spices",
+      "name": "Spices from the Dutch factories at Batavia to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "batavia",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "batavia",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "pepper",
+          "nutmeg",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Malay",
+        "Spanish"
+      ],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchase at the Dutch factories; carried in Malay or Spanish bottoms because the Dutch seldom entered Manila Bay in peacetime.",
+      "period_label": "after the Dutch wars and the abandonment of the Moluccas (1660s) to the 18th c.",
+      "period_start": 1663,
+      "period_end": 1780,
+      "summary": "While the Dutch wars lasted there could be no Manila-Batavia trade. After peace and the Spanish withdrawal from the Moluccas, Manila bought the bulk of its spices, for the American trade and for its own use, at the Dutch factories in Batavia; a flourishing spice trade with Java is reported in Governor Salcedo's time (1660s). Malay or Spanish ships carried it.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 217"
+      ],
+      "quotes": [
+        {
+          "text": "the Spaniards had recourse to the Dutch factories at Batavia for the bulk of the spices for the American trade and for consumption in the colony.",
+          "page": "scan 217"
+        },
+        {
+          "text": "This trade was carried on either by Malay or by Spanish ships, as the Dutch seldom entered Manila bay in time of peace.",
+          "page": "scan 217"
+        }
+      ]
+    },
+    {
+      "key": "ch05_spanish_ships_java_yearly",
+      "name": "Annual Spanish voyages from Manila to Java",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "batavia",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "batavia",
+          "mode": "sea_open",
+          "note": "outward voyage"
+        },
+        {
+          "from": "batavia",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "return with spices and cottons"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "cloves"
+        ],
+        "other": [
+          "cheap cottons of Javanese or British Indian manufacture"
+        ]
+      },
+      "carriers": [
+        "Spanish (Manila merchants)"
+      ],
+      "vessels": [
+        "ship",
+        "patache"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "One or two Manila ships a year made the round voyage; cargoes were declared and paid almojarifazgo at Manila (lists for 1734-67 are cited).",
+      "period_label": "after c. 1730 to 1767",
+      "period_start": 1730,
+      "period_end": 1767,
+      "summary": "After the third decade of the eighteenth century one or two Spanish ships went to Java each year. Their usual return lading was Ceylon cinnamon and Molucca cloves, with some cheap cottons of Javanese or sometimes British Indian make.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 217",
+        "scan 219"
+      ],
+      "quotes": [
+        {
+          "text": "After the third decade of the 18th century one or two Spanish ships",
+          "page": "scan 217"
+        },
+        {
+          "text": "Molucca cloves shipp from the Dutch colony usually carried some",
+          "page": "scan 219"
+        }
+      ]
+    },
+    {
+      "key": "ch05_makassar_manila_spices",
+      "name": "Spices from Makassar to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "makassar",
+        "makassar_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "makassar",
+          "to": "makassar_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "makassar_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "pepper",
+          "nutmeg",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Secondary source beside the Batavia market.",
+      "period_label": "17th-18th c.",
+      "period_start": 1663,
+      "period_end": 1780,
+      "summary": "Although Batavia was the main spice market, the text says some cinnamon, pepper, nutmeg and cloves were imported from Sumatra, Banda and Macassar. It does not say which spice came from which place or who carried it.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 217"
+      ],
+      "quotes": [
+        {
+          "text": "cinnamon , pepper,nutmeg and cloves were imported from Sumatra",
+          "page": "scan 217"
+        }
+      ]
+    },
+    {
+      "key": "ch05_banda_manila_spices",
+      "name": "Spices from Banda to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "banda_islands",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "banda_islands",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "pepper",
+          "nutmeg",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Secondary source beside the Batavia market.",
+      "period_label": "17th-18th c.",
+      "period_start": 1663,
+      "period_end": 1780,
+      "summary": "Banda is named with Sumatra and Macassar as a place from which some of Manila's cinnamon, pepper, nutmeg and cloves were imported; no detail of carriers or sailing route is given.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 217"
+      ],
+      "quotes": [
+        {
+          "text": "cinnamon , pepper,nutmeg and cloves were imported from Sumatra",
+          "page": "scan 217"
+        }
+      ]
+    },
+    {
+      "key": "ch05_sumatra_manila_spices",
+      "name": "Spices from Sumatra to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "sumatra",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "sumatra",
+          "to": "manila",
+          "mode": "unknown",
+          "note": "Sumatran port not named"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "pepper",
+          "nutmeg",
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Secondary source beside the Batavia market.",
+      "period_label": "17th-18th c.",
+      "period_start": 1663,
+      "period_end": 1780,
+      "summary": "Sumatra is named with Banda and Macassar as a place from which some of Manila's spices were imported; no port, carrier or sailing route is given.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 217"
+      ],
+      "quotes": [
+        {
+          "text": "cinnamon , pepper,nutmeg and cloves were imported from Sumatra",
+          "page": "scan 217"
+        }
+      ]
+    },
+    {
+      "key": "ch05_dutch_request_refused_1744",
+      "name": "Dutch request to trade at Manila from Batavia refused, 1744",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "batavia",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "batavia",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Dutch (refused)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Spanish refusal of a request made through a commissioner from Batavia.",
+      "period_label": "1744",
+      "period_start": 1744,
+      "period_end": 1747,
+      "summary": "The Spaniards refused the Dutch request of 1744 to trade at Manila from Batavia; the Spanish ambassador recalled the refusal to the States-General in 1747, when the Dutch were suspected of designs on the Acapulco trade.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 217"
+      ],
+      "quotes": [
+        {
+          "text": "The Spanish refused the Dutch request in 1744 to trade at Manila from Batavia.",
+          "page": "scan 217"
+        }
+      ]
+    },
+    {
+      "key": "ch05_batavia_manila_mexico_spices",
+      "name": "Batavia spices to Mexico via Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "batavia",
+        "manila",
+        "san_bernardino_strait",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "batavia",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "san_bernardino_strait",
+          "mode": "sea_coastal",
+          "note": "galleon track out of the Philippines; not described in this chapter"
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "cloves",
+          "pepper",
+          "nutmeg"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Re-export in the Acapulco galleon; uncompetitive because cinnamon cost the same at Batavia as at Cadiz and the Pacific haul was dearer.",
+      "period_label": "18th c. (argument dated 1768)",
+      "period_start": 1730,
+      "period_end": 1768,
+      "summary": "Spices bought at Batavia were meant partly for the American trade, but the spice branch never mattered much to the galleon. Schurz explains this by an apparent arrangement between the Dutch East India Company and Cadiz interests that kept cinnamon at one price in Batavia and Cadiz; with the greater cost of carriage from Batavia to Mexico via Manila, Philippine merchants could not compete.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 217",
+        "scan 219"
+      ],
+      "quotes": [
+        {
+          "text": "Batavia to Mexico via Manila, the merchants in the Philippines were not able to seriously compete with the flota merchants for supplying the",
+          "page": "scan 219"
+        }
+      ]
+    },
+    {
+      "key": "ch05_cadiz_flota_spices",
+      "name": "Flota merchants supplying Spanish America with spices",
+      "route_kind": "trade",
+      "waypoints": [
+        "cadiz",
+        "veracruz"
+      ],
+      "legs": [
+        {
+          "from": "cadiz",
+          "to": "veracruz",
+          "mode": "sea_open",
+          "note": "American flota port not named in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (flota merchants of Cadiz)"
+      ],
+      "vessels": [
+        "flota"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Atlantic flota trade, favoured by the equal price of cinnamon at Batavia and Cadiz.",
+      "period_label": "18th c.",
+      "period_start": 1730,
+      "period_end": 1768,
+      "summary": "The competing channel: Cadiz interests, with cinnamon priced there as at Batavia, supplied Spanish America with spices through the flotas. The chapter names Cadiz and the flota merchants but not the American port.",
+      "evidence": "implied",
+      "pages": [
+        "scan 219"
+      ],
+      "quotes": [
+        {
+          "text": "was due to an apparent arrangement between the Dutch East India Company and the Cádiz commercial interests by which the price of cinnamon at Batavia",
+          "page": "scan 219"
+        }
+      ]
+    },
+    {
+      "key": "ch05_borneo_manila",
+      "name": "Borneo trade to Manila in Moro vessels",
+      "route_kind": "trade",
+      "waypoints": [
+        "brunei",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "brunei",
+          "to": "manila",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "camphor"
+        ],
+        "other": [
+          "wax",
+          "precious stones",
+          "palm mats",
+          "slaves",
+          "sago",
+          "water jars"
+        ]
+      },
+      "carriers": [
+        "Moro",
+        "Bornean"
+      ],
+      "vessels": [
+        "native vessels"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Native trade older than the Spanish conquest, serving mainly native demand; a little wax went into the galleon cargo.",
+      "period_label": "pre-Spanish to 17th c. (sources 1609, 1640)",
+      "period_start": 1565,
+      "period_end": 1640,
+      "summary": "The people of Borneo had trafficked with the Filipinos before the Spaniards came and still catered chiefly to native demand, though Bornean goods such as wax were sometimes put into the galleon. The trade was largely in Moro vessels; Morga (cited in the note) lists palm mats, slaves, sago, water jars and camphor.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 219"
+      ],
+      "quotes": [
+        {
+          "text": "though Bornean goods, such as wax, were occasionally included in",
+          "page": "scan 219"
+        },
+        {
+          "text": "This trade was largely carried on by Moro vessels.",
+          "page": "scan 219"
+        }
+      ]
+    }
+  ]
+}

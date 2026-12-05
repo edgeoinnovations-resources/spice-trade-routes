@@ -1,0 +1,1225 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": null,
+  "label": "Preface",
+  "title": "Preface",
+  "pdf_pages": [
+   11,
+   24
+  ],
+  "printed_pages": "xvi-xxix",
+  "summary": "Abulafia sets out the book's programme: a human history of the three great oceans treated together, whose heroes are the merchants who turned explorers' tenuous links into regular routes. He names in passing the corridors the book will follow: Greco-Roman entrepreneurs sailing from Bereniké to Pondicherry, relay trading with customs taken at each stop, the 'Silk Route of the Sea' carrying Chinese porcelain by way of Malaya and India to the Red Sea and Egypt in far greater bulk than the overland Silk Road, spices of the East Indies reaching medieval Atlantic ports through the Mediterranean, and after Columbus and da Gama the China-Manila-Mexico and East Indies-Lisbon/Amsterdam routes. He also flags island settlement (Polynesians, Austronesians in Madagascar), Neolithic and Hanseatic Atlantic trade, and the transplanting of crops such as sugar, and explains that the Mediterranean stays offstage. The second half of the Preface is acknowledgements and contains no routes.",
+  "period_label": "Overview: Neolithic to the 21st century",
+  "period_start": -3000,
+  "period_end": 2019
+ },
+ "places": [
+  {
+   "key": "berenike",
+   "name": "Berenike",
+   "historical_names": [
+    "Bereniké"
+   ],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 23.91,
+   "lon": 35.47,
+   "coord_confidence": "exact",
+   "role": "Red Sea port of Egypt from which, in the Greco-Roman Indian Ocean, some entrepreneurs travelled the whole route to south-east India.",
+   "spices": [],
+   "pages": [
+    "p.xx"
+   ],
+   "quote": {
+    "text": "from, say, Bereniké on the Red Sea coast of Egypt to Pondicherry on the south-east coast of India",
+    "page": "p.xx"
+   }
+  },
+  {
+   "key": "pondicherry",
+   "name": "Pondicherry",
+   "historical_names": [
+    "Arikamedu area"
+   ],
+   "modern_location": "Puducherry, India",
+   "type": "port",
+   "lat": 11.93,
+   "lon": 79.83,
+   "coord_confidence": "exact",
+   "role": "Named as the far end of a through-voyage by Greco-Roman entrepreneurs from the Egyptian Red Sea coast.",
+   "spices": [],
+   "pages": [
+    "p.xx"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [
+    "Bab al-Mandeb Strait"
+   ],
+   "modern_location": "Yemen / Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint between the Red Sea and the Indian Ocean (not named in the Preface; added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Southern tip of India (not named in the Preface; added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_malacca",
+   "name": "Strait of Malacca",
+   "historical_names": [
+    "Malacca Strait"
+   ],
+   "modern_location": "Malaysia / Indonesia",
+   "type": "strait",
+   "lat": 2.5,
+   "lon": 101.3,
+   "coord_confidence": "exact",
+   "role": "Chokepoint for the sea route 'by way of Malaya' (added for routing).",
+   "spices": [],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sunda_strait",
+   "name": "Sunda Strait",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "strait",
+   "lat": -5.9,
+   "lon": 105.8,
+   "coord_confidence": "exact",
+   "role": "Chokepoint between the East Indies and the Indian Ocean (added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "The 'southern tip of Africa' by which the route from Europe to Asia ran after da Gama.",
+   "spices": [],
+   "pages": [
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "the route from Europe to Asia by way of the southern tip of Africa",
+    "page": "p.xxiii"
+   }
+  },
+  {
+   "key": "strait_of_gibraltar",
+   "name": "Strait of Gibraltar",
+   "historical_names": [
+    "Pillars of Herakles"
+   ],
+   "modern_location": "Spain / Morocco",
+   "type": "strait",
+   "lat": 35.96,
+   "lon": -5.5,
+   "coord_confidence": "exact",
+   "role": "Passage from the Mediterranean to the ports of the medieval Atlantic (added for routing).",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Quanzhou (Zayton)",
+   "historical_names": [
+    "Ch'üan-chou"
+   ],
+   "modern_location": "Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "Medieval Chinese port that grew as an unofficial port when others were closed, a meeting point for merchants from Java, Malaya, India, the Arab world and even Venice and Genoa; also listed among trading stations that became major ports.",
+   "spices": [],
+   "pages": [
+    "p.xx",
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "as at Quanzhou in medieval China, which became a meeting point for merchants from Java, Malaya, India, the Arab world, and even Venice and Genoa",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (Canton)",
+   "historical_names": [
+    "Canton"
+   ],
+   "modern_location": "Guangdong, China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "exact",
+   "role": "Canton: representative Chinese port for the porcelain and tea trade to Europe (the Preface says only 'China' here; the Note on Transliteration reserves 'Canton' for the period of intensive European trade up the Pearl River).",
+   "spices": [],
+   "pages": [
+    "p.xxi",
+    "p.xxiii",
+    "p.xxxi"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "manila",
+   "name": "Manila",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "port",
+   "lat": 14.59,
+   "lon": 120.97,
+   "coord_confidence": "exact",
+   "role": "Hinge of the new post-Columbian route linking China to Mexico.",
+   "spices": [],
+   "pages": [
+    "p.xx"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "acapulco",
+   "name": "Acapulco",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "port",
+   "lat": 16.85,
+   "lon": -99.89,
+   "coord_confidence": "exact",
+   "role": "Representative Mexican terminus of the China-Manila-Mexico route (the Preface says only 'Mexico').",
+   "spices": [],
+   "pages": [
+    "p.xx"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku)",
+   "historical_names": [
+    "East Indies"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Source of 'sacks of cloves and nutmeg'; the East Indies whose spices reached medieval Atlantic ports via the Mediterranean and were later linked by sea to Lisbon and Amsterdam.",
+   "spices": [
+    "cloves",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.xx",
+    "p.xxi",
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "sacks of cloves and nutmeg from the Moluccas",
+    "page": "p.xxi"
+   }
+  },
+  {
+   "key": "insulindia",
+   "name": "East Indies (Indonesia)",
+   "historical_names": [
+    "East Indies"
+   ],
+   "modern_location": "Indonesia",
+   "type": "region",
+   "lat": -2.0,
+   "lon": 105.0,
+   "coord_confidence": "region",
+   "role": "The East Indies, from which Austronesians settled Madagascar in the Middle Ages.",
+   "spices": [],
+   "pages": [
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "A 'miniature continent' settled by Austronesians from the East Indies during the Middle Ages.",
+   "spices": [],
+   "pages": [
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "European terminus of the new ocean route from the East Indies; also the far end of late-medieval Hanseatic trading from Danzig.",
+   "spices": [],
+   "pages": [
+    "p.xx",
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "amsterdam",
+   "name": "Amsterdam",
+   "historical_names": [],
+   "modern_location": "Netherlands",
+   "type": "port",
+   "lat": 52.37,
+   "lon": 4.9,
+   "coord_confidence": "exact",
+   "role": "European terminus (with Lisbon) of the route from the East Indies; Holland bought Chinese porcelain in large quantities.",
+   "spices": [],
+   "pages": [
+    "p.xx",
+    "p.xxi"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "egypt_red_sea_coast",
+   "name": "Egyptian Red Sea coast",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "region",
+   "lat": 26.55,
+   "lon": 34.04,
+   "coord_confidence": "region",
+   "role": "The Red Sea, to which late medieval junk-loads of Chinese porcelain were transferred on the way to Egypt.",
+   "spices": [],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo",
+   "historical_names": [
+    "Fustat",
+    "Old Cairo",
+    "Babylon (of Egypt)"
+   ],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Fustat (Old Cairo), under which at least 700,000 sherds of prized Chinese porcelain have been found.",
+   "spices": [],
+   "pages": [
+    "p.xxii"
+   ],
+   "quote": {
+    "text": "at least 700,000 sherds have been found underneath Fustat, or Old Cairo",
+    "page": "p.xxii"
+   }
+  },
+  {
+   "key": "mediterranean",
+   "name": "Mediterranean (eastern)",
+   "historical_names": [],
+   "modern_location": "Eastern Mediterranean",
+   "type": "region",
+   "lat": 33.0,
+   "lon": 30.0,
+   "coord_confidence": "region",
+   "role": "The 'non-oceanic sea' through which goods, mainly spices, passed from the East Indies to the ports of the medieval Atlantic; deliberately kept offstage in this book.",
+   "spices": [],
+   "pages": [
+    "p.xxiii",
+    "p.xxv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "danzig",
+   "name": "Danzig (Gdańsk)",
+   "historical_names": [
+    "Danzig"
+   ],
+   "modern_location": "Poland",
+   "type": "port",
+   "lat": 54.35,
+   "lon": 18.66,
+   "coord_confidence": "exact",
+   "role": "Baltic starting point of late-medieval Hanseatic trade that reached as far as Lisbon.",
+   "spices": [],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "orkney_shetland",
+   "name": "Orkney and Shetland",
+   "historical_names": [],
+   "modern_location": "Scotland, UK",
+   "type": "island",
+   "lat": 59.5,
+   "lon": -2.3,
+   "coord_confidence": "region",
+   "role": "Northern end of the eastern Atlantic trade attested from Neolithic times.",
+   "spices": [],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "denmark",
+   "name": "Denmark",
+   "historical_names": [],
+   "modern_location": "Denmark",
+   "type": "region",
+   "lat": 56.0,
+   "lon": 8.1,
+   "coord_confidence": "region",
+   "role": "Linked with Orkney and Shetland to Atlantic France and Iberia by trade from Neolithic times.",
+   "spices": [],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "atlantic_france",
+   "name": "Atlantic France",
+   "historical_names": [],
+   "modern_location": "Brittany / Bay of Biscay coast, France",
+   "type": "region",
+   "lat": 47.7,
+   "lon": -3.4,
+   "coord_confidence": "region",
+   "role": "Linked by eastern Atlantic trade to Orkney, Shetland and Denmark from the Neolithic.",
+   "spices": [],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "atlantic_iberia",
+   "name": "Atlantic Iberia",
+   "historical_names": [],
+   "modern_location": "Portugal / north-west Spain",
+   "type": "region",
+   "lat": 41.1,
+   "lon": -8.8,
+   "coord_confidence": "region",
+   "role": "Southern end of the Neolithic eastern Atlantic trade.",
+   "spices": [],
+   "pages": [
+    "p.xxiv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sweden_gothenburg",
+   "name": "Sweden (Gothenburg as representative port)",
+   "historical_names": [],
+   "modern_location": "Sweden",
+   "type": "region",
+   "lat": 57.7,
+   "lon": 11.9,
+   "coord_confidence": "region",
+   "role": "Sweden, named as one of the places far from China on which the trade in Chinese tea and porcelain had an enormous impact.",
+   "spices": [],
+   "pages": [
+    "p.xvii",
+    "p.xxiii"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madeira",
+   "name": "Madeira",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "island",
+   "lat": 32.75,
+   "lon": -16.95,
+   "coord_confidence": "exact",
+   "role": "Atlantic island where Asiatic sugar took root; one of the small islands with an importance far beyond its size.",
+   "spices": [],
+   "pages": [
+    "p.xxiii",
+    "p.xxv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brazil",
+   "name": "Brazil",
+   "historical_names": [],
+   "modern_location": "Brazil",
+   "type": "region",
+   "lat": -16.4,
+   "lon": -39.0,
+   "coord_confidence": "region",
+   "role": "Later destination of sugar cultivation.",
+   "spices": [],
+   "pages": [
+    "p.xxv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "caribbean",
+   "name": "Caribbean",
+   "historical_names": [],
+   "modern_location": "Caribbean",
+   "type": "region",
+   "lat": 21.0,
+   "lon": -74.0,
+   "coord_confidence": "region",
+   "role": "Later destination of sugar cultivation.",
+   "spices": [],
+   "pages": [
+    "p.xxv"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch00_berenike_pondicherry",
+   "name": "Greco-Roman through-voyages from Bereniké to Pondicherry",
+   "route_kind": "trade",
+   "waypoints": [
+    "berenike",
+    "bab_el_mandeb",
+    "cape_comorin",
+    "pondicherry"
+   ],
+   "legs": [
+    {
+     "from": "berenike",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "down the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean to southern India (course not described here)"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "pondicherry",
+     "mode": "sea_coastal",
+     "note": "round to the south-east coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Greco-Roman entrepreneurs",
+    "Greeks",
+    "Jews from Egypt (later)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sometimes a relay of traders and ship types with customs duties at each stop; sometimes entrepreneurs travelling the whole route.",
+   "period_label": "Greco-Roman period (from the age of Augustus)",
+   "period_start": -30,
+   "period_end": 300,
+   "summary": "Abulafia contrasts relay trading, where goods passed from one set of traders and ships to another with rulers taking customs at each stop, with entrepreneurs who even in the Greco-Roman Indian Ocean travelled the whole way from Bereniké on Egypt's Red Sea coast to Pondicherry in south-east India.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xx"
+   ],
+   "quotes": [
+    {
+     "text": "they were managed by entrepreneurs who travelled the whole route from, say, Bereniké on the Red Sea coast of Egypt to Pondicherry on the south-east coast of India",
+     "page": "p.xx"
+    }
+   ]
+  },
+  {
+   "key": "ch00_silk_route_of_the_sea",
+   "name": "'Silk Route of the Sea': China and south-east Asia to Egypt",
+   "route_kind": "trade",
+   "waypoints": [
+    "quanzhou",
+    "strait_of_malacca",
+    "cape_comorin",
+    "bab_el_mandeb",
+    "egypt_red_sea_coast",
+    "cairo"
+   ],
+   "legs": [
+    {
+     "from": "quanzhou",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": "South China Sea, where porcelain-laden wrecks are found"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": "by way of Malaya and India"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "towards the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "egypt_red_sea_coast",
+     "mode": "sea_coastal",
+     "note": "up the Red Sea"
+    },
+    {
+     "from": "egypt_red_sea_coast",
+     "to": "cairo",
+     "mode": "land",
+     "note": "to Fustat (Old Cairo); Egyptian leg not described"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese porcelain (hundreds of thousands of plates and bowls)",
+     "silk"
+    ]
+   },
+   "carriers": [
+    "merchants from Java, Malaya, India and the Arab world"
+   ],
+   "vessels": [
+    "junk"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bulk seaborne trade, contrasted with camel transport on the overland Silk Road.",
+   "period_label": "Age of Augustus to the late Middle Ages",
+   "period_start": -30,
+   "period_end": 1500,
+   "summary": "Abulafia argues that the overland Silk Road carried only a small fraction of what went by ship from China and south-east Asia by way of Malaya and India towards Egypt and the Mediterranean, a sea route with an uninterrupted 2,000-year history. Porcelain shows the scale: late medieval junks carried hundreds of thousands of pieces for transfer to the Red Sea, one eleventh-century wreck holds half a million, and at least 700,000 sherds lie under Fustat. Quanzhou is named elsewhere in the Preface as the medieval Chinese meeting point of these merchants; the text here says only 'China'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxi",
+    "p.xxii"
+   ],
+   "quotes": [
+    {
+     "text": "the goods that could be and were conveyed by ship from China and south-east Asia by way of Malaya and India towards Egypt and the Mediterranean",
+     "page": "p.xxii"
+    },
+    {
+     "text": "the hundreds of thousands of plates and bowls loaded on late medieval junks for transfer to the Red Sea simply could not have been carried overland on the backs of camels",
+     "page": "p.xxii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_east_indies_spices_to_atlantic",
+   "name": "East Indies spices to medieval Atlantic ports via the Mediterranean",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "strait_of_malacca",
+    "cape_comorin",
+    "bab_el_mandeb",
+    "egypt_red_sea_coast",
+    "mediterranean",
+    "strait_of_gibraltar"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "egypt_red_sea_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "egypt_red_sea_coast",
+     "to": "mediterranean",
+     "mode": "unknown",
+     "note": "transit from the Red Sea to the Mediterranean not described"
+    },
+    {
+     "from": "mediterranean",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": "to the ports of the medieval Atlantic"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Goods, not people, passed between oceans before 1492.",
+   "period_label": "Medieval (before 1492)",
+   "period_start": 1000,
+   "period_end": 1492,
+   "summary": "Before Columbus the three oceans were separate spheres of human movement, yet goods, mainly spices, reached the ports of the medieval Atlantic from as far away as the East Indies after passing through the Mediterranean. The Preface gives no intermediate stops; the line follows the Malaya-India-Red Sea corridor it describes elsewhere.",
+   "evidence": "implied",
+   "pages": [
+    "p.xxi",
+    "p.xxiii"
+   ],
+   "quotes": [
+    {
+     "text": "goods (mainly spices) reached the ports of the medieval Atlantic from as far away as the East Indies, having passed through a non-oceanic sea, the Mediterranean",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_china_manila_mexico",
+   "name": "China to Mexico via Manila",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "manila",
+    "acapulco"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": "China (port not named in the text)"
+    },
+    {
+     "from": "manila",
+     "to": "acapulco",
+     "mode": "sea_open",
+     "note": "across the Pacific to Mexico (port not named in the text)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "New long-distance oceanic route created after 1500.",
+   "period_label": "After Columbus and da Gama (16th c. onwards)",
+   "period_start": 1500,
+   "period_end": 1800,
+   "summary": "Among the 'ambitious new routes, longer than anything attempted before' that bound the oceans together after Columbus and da Gama, Abulafia names the link from China to Mexico via Manila. The Preface names no Chinese or Mexican port; Guangzhou and Acapulco stand in as representative points.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xx"
+   ],
+   "quotes": [
+    {
+     "text": "Ambitious new routes, longer than anything attempted before, criss-crossed the world, linking China to Mexico via Manila or the East Indies to Lisbon and Amsterdam.",
+     "page": "p.xx"
+    }
+   ]
+  },
+  {
+   "key": "ch00_east_indies_lisbon_amsterdam",
+   "name": "East Indies to Lisbon and Amsterdam round Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "lisbon",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "by way of the southern tip of Africa"
+    },
+    {
+     "from": "lisbon",
+     "to": "amsterdam",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "Dutch"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "After da Gama (16th-18th c.)",
+   "period_start": 1498,
+   "period_end": 1800,
+   "summary": "After da Gama the East Indies were linked by sea to Lisbon and Amsterdam, part of the interconnection of the oceans that followed the discovery of the route from Europe to Asia by way of the southern tip of Africa. The Preface mentions sacks of cloves and nutmeg from the Moluccas among the exotic cargoes carried over enormous distances.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xx",
+    "p.xxi",
+    "p.xxiii"
+   ],
+   "quotes": [
+    {
+     "text": "the discovery of the Americas and of the route from Europe to Asia by way of the southern tip of Africa",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_china_porcelain_tea_to_europe",
+   "name": "Chinese porcelain and tea to Holland and Sweden",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "sunda_strait",
+    "cape_of_good_hope",
+    "amsterdam",
+    "sweden_gothenburg"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "sunda_strait",
+     "mode": "sea_open",
+     "note": "China (port not named here)"
+    },
+    {
+     "from": "sunda_strait",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "amsterdam",
+     "to": "sweden_gothenburg",
+     "mode": "sea_coastal",
+     "note": "Sweden named separately as a destination"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "porcelain",
+     "tea"
+    ]
+   },
+   "carriers": [
+    "Dutch",
+    "Swedes (implied)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "17th-18th c.",
+   "period_start": 1600,
+   "period_end": 1800,
+   "summary": "Long-distance trade stimulated growth at both ends of the line: Chinese cities producing fine porcelain and cities in Holland buying large quantities of it. The trade in Chinese tea and porcelain is said to have had an enormous cultural and economic impact as far away as Sweden and New England, and the eighteenth-century shipments dwarfed the medieval ones. The sea route itself is not described in the Preface.",
+   "evidence": "implied",
+   "pages": [
+    "p.xvii",
+    "p.xxi",
+    "p.xxii",
+    "p.xxiii"
+   ],
+   "quotes": [
+    {
+     "text": "cities in China producing fine porcelain, for instance, and cities in Holland buying large quantities of it",
+     "page": "p.xxi"
+    },
+    {
+     "text": "the trade in Chinese tea and porcelain, had an enormous cultural and economic impact on places as far from China as Sweden and New England",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_austronesians_to_madagascar",
+   "name": "Austronesian settlement of Madagascar from the East Indies",
+   "route_kind": "migration",
+   "waypoints": [
+    "insulindia",
+    "sunda_strait",
+    "madagascar"
+   ],
+   "legs": [
+    {
+     "from": "insulindia",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": "across the Indian Ocean (course not described)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Austronesians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "'Middle Ages'",
+   "period_start": 500,
+   "period_end": 1500,
+   "summary": "Madagascar, a miniature continent with its own wildlife, was settled by Austronesians from the East Indies during what European historians call the Middle Ages; the Malagasy language belongs to the Austronesian family.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxiii"
+   ],
+   "quotes": [
+    {
+     "text": "it was settled by Austronesians from the East Indies during what historians of Europe call the Middle Ages",
+     "page": "p.xxiii"
+    }
+   ]
+  },
+  {
+   "key": "ch00_hanse_danzig_lisbon",
+   "name": "Hanseatic trade from Danzig to Lisbon",
+   "route_kind": "trade",
+   "waypoints": [
+    "danzig",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "danzig",
+     "to": "lisbon",
+     "mode": "sea_coastal",
+     "note": "through the Baltic and North Sea, treated as extensions of the Atlantic"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "herring",
+     "cod"
+    ]
+   },
+   "carriers": [
+    "Hanseatic merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Late Middle Ages",
+   "period_start": 1300,
+   "period_end": 1500,
+   "summary": "As evidence that Atlantic history does not begin with Columbus, Abulafia points to Hanseatic merchants of the late Middle Ages trading from Danzig to Lisbon; the Baltic and North Sea are to be treated as extensions of the Atlantic. Herring and cod aboard Hanseatic vessels are mentioned separately.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxiv",
+    "p.xxv"
+   ],
+   "quotes": [
+    {
+     "text": "we can watch the Hanseatic merchants of the late Middle Ages trading from Danzig to Lisbon",
+     "page": "p.xxiv"
+    }
+   ]
+  },
+  {
+   "key": "ch00_neolithic_eastern_atlantic",
+   "name": "Neolithic eastern Atlantic trade: Orkney and Shetland to Iberia",
+   "route_kind": "trade",
+   "waypoints": [
+    "orkney_shetland",
+    "denmark",
+    "atlantic_france",
+    "atlantic_iberia"
+   ],
+   "legs": [
+    {
+     "from": "orkney_shetland",
+     "to": "denmark",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "denmark",
+     "to": "atlantic_france",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "atlantic_france",
+     "to": "atlantic_iberia",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Neolithic onwards",
+   "period_start": -3000,
+   "period_end": -1000,
+   "summary": "Rich evidence exists for trade in eastern Atlantic waters from Neolithic times onwards, linking Orkney and Shetland, as well as Denmark, to Atlantic France and Iberia. The order of stops is not given; the line simply joins the regions named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxiv"
+   ],
+   "quotes": [
+    {
+     "text": "trade in eastern Atlantic waters from Neolithic times onwards, linking Orkney and Shetland, as well as Denmark, to Atlantic France and Iberia",
+     "page": "p.xxiv"
+    }
+   ]
+  },
+  {
+   "key": "ch00_sugar_diffusion_westwards",
+   "name": "Spread of Asiatic sugar to the Mediterranean, Madeira, Brazil and the Caribbean",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "mediterranean",
+    "strait_of_gibraltar",
+    "madeira",
+    "brazil",
+    "caribbean"
+   ],
+   "legs": [
+    {
+     "from": "mediterranean",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "madeira",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "madeira",
+     "to": "brazil",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "brazil",
+     "to": "caribbean",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "sugar",
+     "oranges",
+     "bananas"
+    ]
+   },
+   "carriers": [
+    "the Islamic world (as conduit)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "Medieval to early modern",
+   "period_start": 700,
+   "period_end": 1700,
+   "summary": "New contacts between distant lands moved crops far from their homes: the Islamic world carried oranges and bananas as far west as Spain, while Asiatic sugar struck roots in the Mediterranean, in Atlantic islands such as Madeira, and eventually in Brazil and the Caribbean. Abulafia says he will tell only the part of the story concerned with the routes these products took.",
+   "evidence": "explicit",
+   "pages": [
+    "p.xxv"
+   ],
+   "quotes": [
+    {
+     "text": "Asiatic sugar struck roots in the Mediterranean, in Atlantic islands such as Madeira, and eventually in Brazil and the Caribbean",
+     "page": "p.xxv"
+    }
+   ]
+  }
+ ]
+}

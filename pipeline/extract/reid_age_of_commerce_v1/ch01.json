@@ -1,0 +1,609 @@
+{
+  "book_id": "reid_age_of_commerce_v1",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter I",
+    "title": "Introduction: The Lands below the Winds",
+    "pdf_pages": [
+      19,
+      28
+    ],
+    "printed_pages": "1-10",
+    "summary": "Reid defines Southeast Asia as a maritime region bound together by water: sheltered, monsoon-governed seas (winds from the west or south in May-August, from the northwest or northeast in December-March), abundant shipbuilding timber and 'constant intercourse' between its peoples. Outsiders reached it only by sea - Indians, Persians and Arabs with the monsoon across the Indian Ocean ('the lands below the winds'), Chinese to the Nanyang - and until the Dutch Company's Cape shipping of the 17th century trade within the region outweighed trade beyond it. A chain of Malay-speaking entrepots (Sri Vijaya, then Pasai, Melaka, Johor, Patani, Aceh, Brunei) made Malay the language of trade from the Philippines to Pegu. Vietnam is treated as a frontier: its people sailed to China and Champa but no longer to Melaka. The chapter gives a framework rather than itineraries; few specific routes are stated.",
+    "period_label": "15th-17th centuries (the 'age of commerce')",
+    "period_start": 1400,
+    "period_end": 1700
+  },
+  "places": [
+    {
+      "key": "india",
+      "name": "India",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 78.0,
+      "coord_confidence": "region",
+      "role": "With China, one of the two great neighbours whose influence reached Southeast Asia by maritime trade, with the monsoon.",
+      "spices": [],
+      "pages": [
+        "p.2",
+        "p.6"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [],
+      "modern_location": "Malacca, Malaysia",
+      "type": "emporium",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Central marketing point and Malay-speaking entrepot, far easier for Southeast Asians to reach than for outsiders; the Vietnamese no longer sailed to it.",
+      "spices": [],
+      "pages": [
+        "p.2",
+        "p.6"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "southeast_asia",
+      "name": "Southeast Asia ('the lands below the winds')",
+      "historical_names": [
+        "Nanyang",
+        "Southern Ocean",
+        "below the winds"
+      ],
+      "modern_location": "Southeast Asia",
+      "type": "region",
+      "lat": 3.0,
+      "lon": 101.0,
+      "coord_confidence": "region",
+      "role": "The maritime region itself, reached from India and China only by sea; used where the text names no narrower destination.",
+      "spices": [],
+      "pages": [
+        "p.6-7",
+        "p.8",
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cape_of_good_hope",
+      "name": "Cape of Good Hope",
+      "historical_names": [],
+      "modern_location": "South Africa",
+      "type": "cape",
+      "lat": -34.36,
+      "lon": 18.47,
+      "coord_confidence": "exact",
+      "role": "The Dutch East India Company's regular shipping carried a large share of the region's export produce round the Cape in the 17th century.",
+      "spices": [],
+      "pages": [
+        "p.6-7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "amsterdam",
+      "name": "Netherlands (Amsterdam as representative port)",
+      "historical_names": [],
+      "modern_location": "Netherlands",
+      "type": "port",
+      "lat": 52.37,
+      "lon": 4.9,
+      "coord_confidence": "region",
+      "role": "Home end of the Dutch East India Company's shipping network round the Cape; the text names only the Company and the Cape.",
+      "spices": [],
+      "pages": [
+        "p.6-7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "south_china_coast",
+      "name": "China (south coast)",
+      "historical_names": [
+        "China"
+      ],
+      "modern_location": "Guangdong, China",
+      "type": "region",
+      "lat": 22.5,
+      "lon": 113.5,
+      "coord_confidence": "region",
+      "role": "Reid's 'China': Chinese reached the Nanyang only by sea, as traders; the Vietnamese sailed here.",
+      "spices": [],
+      "pages": [
+        "p.6-7",
+        "p.8",
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "red_river_delta",
+      "name": "Northern Vietnam (Red River delta, Tonkin)",
+      "historical_names": [
+        "Tonkin",
+        "Annam"
+      ],
+      "modern_location": "northern Vietnam",
+      "type": "region",
+      "lat": 20.6,
+      "lon": 106.4,
+      "coord_confidence": "region",
+      "role": "Vietnam (Trinh-ruled north): a frontier between Southeast Asia and China, sailing to China and Champa but not to Melaka.",
+      "spices": [],
+      "pages": [
+        "p.8"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "champa",
+      "name": "Champa",
+      "historical_names": [],
+      "modern_location": "central Vietnam",
+      "type": "region",
+      "lat": 15.88,
+      "lon": 108.33,
+      "coord_confidence": "region",
+      "role": "Southeast Asian in commerce and culture; the Vietnamese of the 16th-17th centuries sailed here and to China but not to Melaka.",
+      "spices": [],
+      "pages": [
+        "p.8"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "palembang",
+      "name": "Palembang (Sri Vijaya)",
+      "historical_names": [
+        "Sri Vijaya"
+      ],
+      "modern_location": "South Sumatra, Indonesia",
+      "type": "emporium",
+      "lat": -2.99,
+      "lon": 104.76,
+      "coord_confidence": "exact",
+      "role": "As Sri Vijaya, the first of the Malay-speaking central entrepots.",
+      "spices": [],
+      "pages": [
+        "p.6-7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pasai",
+      "name": "Pasai",
+      "historical_names": [
+        "Samudra-Pasai",
+        "Pase"
+      ],
+      "modern_location": "Aceh, Sumatra, Indonesia",
+      "type": "emporium",
+      "lat": 5.15,
+      "lon": 97.25,
+      "coord_confidence": "exact",
+      "role": "Malay-speaking entrepot, successor of Sri Vijaya.",
+      "spices": [],
+      "pages": [
+        "p.7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "johor",
+      "name": "Johor",
+      "historical_names": [],
+      "modern_location": "Johor, Malaysia",
+      "type": "emporium",
+      "lat": 1.6,
+      "lon": 103.9,
+      "coord_confidence": "exact",
+      "role": "One of the Malay-speaking successor entrepots of Sri Vijaya.",
+      "spices": [],
+      "pages": [
+        "p.7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "patani",
+      "name": "Patani",
+      "historical_names": [],
+      "modern_location": "Pattani, Thailand",
+      "type": "emporium",
+      "lat": 6.87,
+      "lon": 101.25,
+      "coord_confidence": "exact",
+      "role": "Malay-speaking entrepot, successor of Sri Vijaya.",
+      "spices": [],
+      "pages": [
+        "p.7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aceh",
+      "name": "Aceh",
+      "historical_names": [
+        "Achin"
+      ],
+      "modern_location": "Banda Aceh, Sumatra, Indonesia",
+      "type": "emporium",
+      "lat": 5.55,
+      "lon": 95.32,
+      "coord_confidence": "exact",
+      "role": "Malay-speaking entrepot, successor of Sri Vijaya.",
+      "spices": [],
+      "pages": [
+        "p.7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "brunei",
+      "name": "Brunei",
+      "historical_names": [],
+      "modern_location": "Brunei",
+      "type": "emporium",
+      "lat": 4.94,
+      "lon": 114.95,
+      "coord_confidence": "exact",
+      "role": "Malay-speaking entrepot, successor of Sri Vijaya.",
+      "spices": [],
+      "pages": [
+        "p.7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "banten",
+      "name": "Banten (Bantam)",
+      "historical_names": [],
+      "modern_location": "Banten, Java, Indonesia",
+      "type": "emporium",
+      "lat": -6.03,
+      "lon": 106.16,
+      "coord_confidence": "exact",
+      "role": "Named with Sri Vijaya and Melaka as a central marketing point of the region.",
+      "spices": [
+        "pepper"
+      ],
+      "pages": [
+        "p.6"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_monsoon_indian_ocean",
+      "name": "Monsoon passage across the Indian Ocean to 'the lands below the winds'",
+      "route_kind": "navigation",
+      "waypoints": [
+        "india",
+        "strait_of_malacca",
+        "melaka"
+      ],
+      "legs": [
+        {
+          "from": "india",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "melaka",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Indians",
+        "Persians",
+        "Arabs",
+        "Malays"
+      ],
+      "vessels": [],
+      "seasonality": "Monsoon from the west or south in May-August and from the northwest or northeast in December-March.",
+      "duration": "",
+      "method": "Seasonal monsoon sailing",
+      "period_label": "to the 17th century",
+      "period_start": 1400,
+      "period_end": 1680,
+      "summary": "Reid explains the Indian, Persian, Arab and Malay name for Southeast Asia, 'the lands below the winds', by the seasonal monsoons that carried shipping to it across the Indian Ocean; within the region winds were moderate and predictable, from the west or south in May-August and from the northwest or northeast in December-March. Melaka stands here for the 'central marketing points' (Sri Vijaya, Melaka, Banten) he names; no ports of departure are given.",
+      "evidence": "explicit",
+      "pages": [
+        "p.2",
+        "p.6"
+      ],
+      "quotes": [
+        {
+          "text": "Winds were moderate and predictable, with the monsoon blowing from the west or south in May-August and from the northwest or northeast in DecemberMarch.",
+          "page": "p.2"
+        },
+        {
+          "text": "Persians, Arabs, and Malays named the region \"the lands below the winds\" because of the seasonal monsoons which carried shipping to it across the Indian Ocean.",
+          "page": "p.6"
+        }
+      ]
+    },
+    {
+      "key": "ch01_voc_cape_network",
+      "name": "Dutch East India Company shipping round the Cape of Good Hope",
+      "route_kind": "trade",
+      "waypoints": [
+        "southeast_asia",
+        "cape_of_good_hope",
+        "amsterdam"
+      ],
+      "legs": [
+        {
+          "from": "southeast_asia",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "amsterdam",
+          "mode": "sea_open",
+          "note": "European terminus not named in the text"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "the region's export produce"
+        ]
+      },
+      "carriers": [
+        "Dutch East India Company (VOC)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regular company shipping network",
+      "period_label": "17th century",
+      "period_start": 1600,
+      "period_end": 1700,
+      "summary": "Until the 'trade revolution of the seventeenth century' the trading links within Southeast Asia mattered more than those beyond it; then the Dutch East India Company set up a regular, intensive shipping network that took a large share of the region's export produce round the Cape of Good Hope. Reid names only the Cape; the Dutch home port is supplied here.",
+      "evidence": "implied",
+      "pages": [
+        "p.6-7"
+      ],
+      "quotes": [
+        {
+          "text": "when the Dutch East India Company established an astonishingly regular and intensive shipping network to take a large share of the region's export produce around the Cape of Good Hope",
+          "page": "p.6"
+        }
+      ]
+    },
+    {
+      "key": "ch01_chinese_shipping_nanyang",
+      "name": "Chinese shipping to the Nanyang ('Southern Ocean')",
+      "route_kind": "trade",
+      "waypoints": [
+        "south_china_coast",
+        "southeast_asia"
+      ],
+      "legs": [
+        {
+          "from": "south_china_coast",
+          "to": "southeast_asia",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Peaceful seaborne trade",
+      "period_label": "15th-17th centuries",
+      "period_start": 1400,
+      "period_end": 1700,
+      "summary": "Because Vietnam held its independence, the Chinese could reach the Nanyang only by sea and almost exclusively as peaceful traders; Chinese and Indian influence came to most of the region by maritime trade, not conquest. Chinese shipping to the Nanyang increased in the 17th century alongside the Dutch network.",
+      "evidence": "explicit",
+      "pages": [
+        "p.6-7",
+        "p.10"
+      ],
+      "quotes": [
+        {
+          "text": "Vietnam forced the Chinese to reach the Nanyang only by sea, and almost exclusively as peaceful traders",
+          "page": "p.10"
+        }
+      ]
+    },
+    {
+      "key": "ch01_vietnam_to_champa",
+      "name": "Vietnamese sailings to Champa (and not to Melaka)",
+      "route_kind": "trade",
+      "waypoints": [
+        "red_river_delta",
+        "champa"
+      ],
+      "legs": [
+        {
+          "from": "red_river_delta",
+          "to": "champa",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Vietnamese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "16th-17th centuries",
+      "period_start": 1500,
+      "period_end": 1700,
+      "summary": "Citing Pires, Reid notes that in the 16th and 17th centuries the Vietnamese did not sail to Melaka but only to China and Champa, which makes Vietnam a frontier between Southeast Asia and China rather than a full member of the maritime region.",
+      "evidence": "explicit",
+      "pages": [
+        "p.8"
+      ],
+      "quotes": [
+        {
+          "text": "They do not sail to Malacca, but to China and to Champa",
+          "page": "p.8"
+        }
+      ]
+    },
+    {
+      "key": "ch01_vietnam_to_china",
+      "name": "Vietnamese sailings to China",
+      "route_kind": "trade",
+      "waypoints": [
+        "red_river_delta",
+        "south_china_coast"
+      ],
+      "legs": [
+        {
+          "from": "red_river_delta",
+          "to": "south_china_coast",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Vietnamese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "16th-17th centuries",
+      "period_start": 1500,
+      "period_end": 1700,
+      "summary": "The other of the two directions in which, according to Pires, the Vietnamese sailed in the 16th-17th centuries: to China, to whose southernmost provinces Vietnam was closely linked.",
+      "evidence": "explicit",
+      "pages": [
+        "p.8"
+      ],
+      "quotes": [
+        {
+          "text": "They do not sail to Malacca, but to China and to Champa",
+          "page": "p.8"
+        }
+      ]
+    },
+    {
+      "key": "ch01_annamese_ceramics_south",
+      "name": "Vietnamese trade with the south, 12th-15th centuries (dispersion of 'Annamese' ceramics)",
+      "route_kind": "trade",
+      "waypoints": [
+        "red_river_delta",
+        "southeast_asia"
+      ],
+      "legs": [
+        {
+          "from": "red_river_delta",
+          "to": "southeast_asia",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "'Annamese' ceramics"
+        ]
+      },
+      "carriers": [
+        "Vietnamese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "12th-15th centuries",
+      "period_start": 1100,
+      "period_end": 1500,
+      "summary": "Reid infers from the dispersion of 'Annamese' ceramics that the Vietnamese traded with the south in the twelfth to fifteenth centuries, a trade they had given up by the sixteenth. No destinations are named.",
+      "evidence": "implied",
+      "pages": [
+        "p.8"
+      ],
+      "quotes": [
+        {
+          "text": "Although the Vietnamese appear to have traded with the south in the twelfth to fifteenth centuries, at least to judge from the dispersion of \"Annamese\" ceramics",
+          "page": "p.8"
+        }
+      ]
+    }
+  ]
+}

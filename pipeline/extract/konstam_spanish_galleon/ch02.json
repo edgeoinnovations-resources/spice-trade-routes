@@ -1,0 +1,1289 @@
+{
+  "book_id": "konstam_spanish_galleon",
+  "chapter": {
+    "number": 2,
+    "label": "Operation",
+    "title": "Operation: The flota system, Shipboard organisation, Life on board, Galleons as warships",
+    "pdf_pages": [
+      19,
+      44
+    ],
+    "printed_pages": "17-43",
+    "summary": "The section opens with a compact account of the Indies flota system. From 1522 Seville shipowners asked for protection, an averia tax paid for escorts, at first only between Spain and the Azores, and from 1526 all transatlantic shipping had to sail in convoy from Seville; from about 1555 each convoy had four naos or galleons. Two fleets sailed each year, the New Spain flota in April and the Tierra Firme flota in August, both by the Canaries to the southern Windward Islands; the first loaded Mexican silver, 'oriental spices', porcelain and other goods and wintered at Vera Cruz, the second took the king's share of Peruvian silver at Porto Bello and wintered at Cartagena; both went on to Havana and returned, usually separately, to Seville in October and November. The escorting galleons (Armada de la Guardia, drawn from the Armada del Mar Oceano based at Seville-Cadiz, La Coruna-Santander and Lisbon) left the flota in the Caribbean and came home from Havana with the previous year's fleet. The rest covers crews, life on board and tactics, with fleet actions as examples: the loss of the 1628 flota to Piet Heyn at Matanzas Bay, Don Fadrique de Toledo's expeditions to Bahia (1625) and to the Azores, St Kitts and Nevis (1629), the convoys between Spain and Flanders, and the Battle of the Downs (1639). Konstam does not mention Sanlucar, Nombre de Dios, Panama, Callao, the isthmus mule trail, Acapulco, Manila or the Florida/Bahama channel; the only hint of the Pacific link is the 'oriental spices, porcelain' loaded at Vera Cruz.",
+    "period_label": "1522-c. 1660",
+    "period_start": 1522,
+    "period_end": 1660
+  },
+  "places": [
+    {
+      "key": "seville",
+      "name": "Seville",
+      "historical_names": [
+        "Sevilla"
+      ],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 37.39,
+      "lon": -5.99,
+      "coord_confidence": "exact",
+      "role": "Home port of the Indies flota system: both annual convoys left from and returned to Seville, where the specie was delivered; also a base (with Cadiz) of a squadron of the Armada del Mar Oceano. Ships needed bar pilots for the Guadalquivir between Seville and the sea.",
+      "spices": [],
+      "pages": [
+        "p.17-18",
+        "p.22"
+      ],
+      "quote": {
+        "text": "the protection and later the shipment of specie from the Spanish New World back to Seville",
+        "page": "p.17"
+      }
+    },
+    {
+      "key": "sanlucar_de_barrameda",
+      "name": "Sanlúcar de Barrameda",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.78,
+      "lon": -6.35,
+      "coord_confidence": "exact",
+      "role": "Not named by Konstam; mouth of the Guadalquivir, used here only as the point where the river passage 'between Seville and the sea' meets the Atlantic.",
+      "spices": [],
+      "pages": [
+        "p.22"
+      ],
+      "quote": {
+        "text": "when transiting the Guadalquivir River between Seville and the sea",
+        "page": "p.22"
+      }
+    },
+    {
+      "key": "cadiz",
+      "name": "Cádiz",
+      "historical_names": [
+        "Cadiz"
+      ],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.53,
+      "lon": -6.29,
+      "coord_confidence": "exact",
+      "role": "Base, with Seville, of one squadron of the Armada del Mar Oceano; Spanish galleons and galleys supported the infantry against an attempted English landing near Cadiz in 1625 (caption).",
+      "spices": [],
+      "pages": [
+        "p.18",
+        "p.20"
+      ],
+      "quote": {
+        "text": "based in Seville and Cadiz, La Coruna and Santander, and in Lisbon",
+        "page": "p.18"
+      }
+    },
+    {
+      "key": "la_coruna",
+      "name": "La Coruña",
+      "historical_names": [
+        "La Coruna"
+      ],
+      "modern_location": "Galicia, Spain",
+      "type": "port",
+      "lat": 43.37,
+      "lon": -8.4,
+      "coord_confidence": "exact",
+      "role": "Base, with Santander, of a squadron of the Armada del Mar Oceano.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "santander",
+      "name": "Santander",
+      "historical_names": [],
+      "modern_location": "Cantabria, Spain",
+      "type": "port",
+      "lat": 43.46,
+      "lon": -3.8,
+      "coord_confidence": "exact",
+      "role": "Base, with La Coruna, of a squadron of the Armada del Mar Oceano.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Base of the Squadron of Portugal, the main striking force and core of the Armada del Mar Oceano from 1580.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "azores",
+      "name": "Azores",
+      "historical_names": [],
+      "modern_location": "Azores, Portugal",
+      "type": "island",
+      "lat": 38.5,
+      "lon": -28.0,
+      "coord_confidence": "region",
+      "role": "Limit of the first escorts (Spain-Azores) before 1526; scene of the Battle of the Azores (1582) and of Don Fadrique de Toledo's action against a Dutch squadron in 1629.",
+      "spices": [],
+      "pages": [
+        "p.18",
+        "p.38",
+        "p.41"
+      ],
+      "quote": {
+        "text": "At first, merchantmen were escorted between Spain and the Azores",
+        "page": "p.18"
+      }
+    },
+    {
+      "key": "canary_islands",
+      "name": "Canary Islands",
+      "historical_names": [
+        "the Canaries"
+      ],
+      "modern_location": "Canary Islands, Spain",
+      "type": "island",
+      "lat": 28.3,
+      "lon": -15.6,
+      "coord_confidence": "region",
+      "role": "First leg of both outward flotas, which followed a south-westerly route to the Canaries.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "windward_islands",
+      "name": "Windward Islands (southern part)",
+      "historical_names": [],
+      "modern_location": "southern Lesser Antilles (around St Vincent / St Lucia)",
+      "type": "island",
+      "lat": 13.2,
+      "lon": -61.2,
+      "coord_confidence": "region",
+      "role": "Caribbean landfall of both outward flotas ('the southern part of the Windward Islands').",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "caribbean",
+      "name": "Caribbean / the Indies",
+      "historical_names": [
+        "the Indies",
+        "New World"
+      ],
+      "modern_location": "Caribbean Sea",
+      "type": "region",
+      "lat": 21.0,
+      "lon": -74.0,
+      "coord_confidence": "region",
+      "role": "Where the escorting Armada de la Guardia left the outward flota; galleons worked here in small groups as flota escorts and later specie carriers.",
+      "spices": [],
+      "pages": [
+        "p.18-19"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "veracruz",
+      "name": "Veracruz",
+      "historical_names": [
+        "Vera Cruz"
+      ],
+      "modern_location": "Veracruz, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Terminal of the New Spain flota, which wintered here after collecting Mexican silver, oriental spices, porcelain and other goods.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "After collecting Mexican silver, oriental spices, porcelain and other goods, the New Spain flota wintered in Vera Cruz",
+        "page": "p.18"
+      }
+    },
+    {
+      "key": "portobelo",
+      "name": "Portobelo",
+      "historical_names": [
+        "Porto Bello"
+      ],
+      "modern_location": "Colón, Panama",
+      "type": "port",
+      "lat": 9.55,
+      "lon": -79.65,
+      "coord_confidence": "exact",
+      "role": "Where the Tierra Firme flota collected the king's share of the annual Peruvian silver production.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cartagena_de_indias",
+      "name": "Cartagena de Indias",
+      "historical_names": [
+        "Cartagena"
+      ],
+      "modern_location": "Colombia",
+      "type": "port",
+      "lat": 10.42,
+      "lon": -75.55,
+      "coord_confidence": "exact",
+      "role": "Wintering port of the Tierra Firme flota.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "the Tierra Firme flota wintered in Cartagena",
+        "page": "p.18"
+      }
+    },
+    {
+      "key": "peru",
+      "name": "Peru",
+      "historical_names": [],
+      "modern_location": "Peru (point placed on the central coast)",
+      "type": "production_region",
+      "lat": -12.05,
+      "lon": -77.05,
+      "coord_confidence": "region",
+      "role": "Source of the annual silver production whose royal share was collected at Porto Bello.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "havana",
+      "name": "Havana",
+      "historical_names": [],
+      "modern_location": "Cuba",
+      "type": "port",
+      "lat": 23.14,
+      "lon": -82.36,
+      "coord_confidence": "exact",
+      "role": "Assembly port for both homeward flotas and for the returning escort galleons; the 1622 treasure flota prepared for its homeward voyage here.",
+      "spices": [],
+      "pages": [
+        "p.18",
+        "p.34"
+      ],
+      "quote": {
+        "text": "It then sailed to Havana before heading back across the Atlantic",
+        "page": "p.18"
+      }
+    },
+    {
+      "key": "florida_keys",
+      "name": "Florida Keys",
+      "historical_names": [],
+      "modern_location": "Florida, USA",
+      "type": "island",
+      "lat": 24.55,
+      "lon": -82.1,
+      "coord_confidence": "exact",
+      "role": "Where the galleon Santa Margarita (and the Nuestra Senora de Atocha) of the 1622 flota sank; the survivors buoyed the Atocha wreck, found in 1985 with its silver ingots still stacked.",
+      "spices": [],
+      "pages": [
+        "p.17",
+        "p.18",
+        "p.23"
+      ],
+      "quote": {
+        "text": "the wreck of the Spanish galleon Santa Margarita, which sank off the Florida Keys in 1622",
+        "page": "p.17"
+      }
+    },
+    {
+      "key": "matanzas_bay",
+      "name": "Matanzas Bay",
+      "historical_names": [],
+      "modern_location": "Matanzas, Cuba",
+      "type": "port",
+      "lat": 23.06,
+      "lon": -81.55,
+      "coord_confidence": "exact",
+      "role": "Where the whole Indies flota of 1628 under Don Juan de Benavides ran aground and was captured by Piet Heyn's Dutch squadron.",
+      "spices": [],
+      "pages": [
+        "p.41"
+      ],
+      "quote": {
+        "text": "the total loss of the Indies flota of 1628 at Matanzas Bay in Cuba was the result of mismanagement",
+        "page": "p.41"
+      }
+    },
+    {
+      "key": "st_kitts",
+      "name": "St Kitts",
+      "historical_names": [
+        "San Cristobal",
+        "St. Christopher"
+      ],
+      "modern_location": "St Kitts and Nevis",
+      "type": "island",
+      "lat": 17.33,
+      "lon": -62.75,
+      "coord_confidence": "exact",
+      "role": "San Cristobal, captured from the Dutch or English by Don Fadrique de Toledo's shipborne troops in 1629 under cover of the galleons' guns.",
+      "spices": [],
+      "pages": [
+        "p.40",
+        "p.41"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nevis",
+      "name": "Nevis",
+      "historical_names": [
+        "Nieves"
+      ],
+      "modern_location": "St Kitts and Nevis",
+      "type": "island",
+      "lat": 17.15,
+      "lon": -62.58,
+      "coord_confidence": "exact",
+      "role": "Nieves, captured with San Cristobal in 1629.",
+      "spices": [],
+      "pages": [
+        "p.41"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "salvador_bahia",
+      "name": "Bahia (Salvador)",
+      "historical_names": [
+        "Bahia"
+      ],
+      "modern_location": "Salvador, Bahia, Brazil",
+      "type": "port",
+      "lat": -12.97,
+      "lon": -38.51,
+      "coord_confidence": "exact",
+      "role": "Recaptured by Don Fadrique de Toledo in 1625 with naval bombardment in support.",
+      "spices": [],
+      "pages": [
+        "p.41"
+      ],
+      "quote": {
+        "text": "the recapture of Bahia in Brazil (1625)",
+        "page": "p.41"
+      }
+    },
+    {
+      "key": "pernambuco",
+      "name": "Pernambuco (Recife)",
+      "historical_names": [
+        "Pemambuco"
+      ],
+      "modern_location": "Recife, Pernambuco, Brazil",
+      "type": "port",
+      "lat": -8.05,
+      "lon": -34.87,
+      "coord_confidence": "exact",
+      "role": "Scene of a Spanish galleon operation in 1635 under Don Lope de Hoces, known here only from two picture captions.",
+      "spices": [],
+      "pages": [
+        "p.15",
+        "p.19"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "flanders",
+      "name": "Flanders (Spanish Netherlands)",
+      "historical_names": [
+        "Spanish Netherlands"
+      ],
+      "modern_location": "Flemish coast around Dunkirk, France/Belgium",
+      "type": "region",
+      "lat": 51.05,
+      "lon": 2.37,
+      "coord_confidence": "region",
+      "role": "Destination of the regular Spanish convoys of the Thirty Years War and of troops carried to the Spanish Netherlands; home of the Squadron of Flanders that rescued Oquendo at the Downs.",
+      "spices": [],
+      "pages": [
+        "p.20",
+        "p.41",
+        "p.42"
+      ],
+      "quote": {
+        "text": "the regular operation of convoys between Spain and Flanders",
+        "page": "p.41"
+      }
+    },
+    {
+      "key": "english_channel",
+      "name": "English Channel",
+      "historical_names": [],
+      "modern_location": "English Channel",
+      "type": "strait",
+      "lat": 50.0,
+      "lon": -2.0,
+      "coord_confidence": "region",
+      "role": "The Armada of 1588 kept formation up the Channel; running fights against Dutch and French squadrons in 1637 and the first stage of the Battle of the Downs (16-18 September 1639) were fought here.",
+      "spices": [],
+      "pages": [
+        "p.39",
+        "p.41",
+        "p.42"
+      ],
+      "quote": {
+        "text": "maintaining a tight formation as it progressed up the English Channel",
+        "page": "p.39"
+      }
+    },
+    {
+      "key": "the_downs",
+      "name": "The Downs",
+      "historical_names": [],
+      "modern_location": "anchorage off Deal, Kent, England",
+      "type": "port",
+      "lat": 51.22,
+      "lon": 1.45,
+      "coord_confidence": "exact",
+      "role": "Anchorage on the neutral English side where Oquendo's armada replenished powder and was attacked by Tromp on 21 October 1639.",
+      "spices": [],
+      "pages": [
+        "p.42"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch02_early_escort_spain_azores",
+      "name": "First escorts of Indies merchantmen between Spain and the Azores (1522-26)",
+      "route_kind": "military",
+      "waypoints": [
+        "seville",
+        "sanlucar_de_barrameda",
+        "azores"
+      ],
+      "legs": [
+        {
+          "from": "seville",
+          "to": "sanlucar_de_barrameda",
+          "mode": "river",
+          "note": "down the Guadalquivir 'between Seville and the sea' (p.22); Konstam does not name Sanlúcar, the river-mouth port is added for the line"
+        },
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "azores",
+          "mode": "sea_open",
+          "note": "escort limit; 'between Spain and the Azores'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "warships funded by the averia",
+        "merchantmen"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Escort funded by the averia, a shipowners' tax on goods shipped across the Atlantic.",
+      "period_label": "1522-1526",
+      "period_start": 1522,
+      "period_end": 1526,
+      "summary": "Ships at first crossed the Atlantic singly. By 1522 the shipowners of Seville were begging the king for protection; an averia was levied to build warships, and merchantmen were at first escorted only between Spain and the Azores, until the 1526 decree made convoys compulsory.",
+      "evidence": "explicit",
+      "pages": [
+        "p.17-18"
+      ],
+      "quotes": [
+        {
+          "text": "At first, merchantmen were escorted between Spain and the Azores, but in 1526 the King decreed that transatlantic shipping should travel in convoys",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch02_new_spain_flota_outward",
+      "name": "New Spain flota outward: Seville - Canaries - Windward Islands - Vera Cruz",
+      "route_kind": "trade",
+      "waypoints": [
+        "seville",
+        "sanlucar_de_barrameda",
+        "canary_islands",
+        "windward_islands",
+        "veracruz"
+      ],
+      "legs": [
+        {
+          "from": "seville",
+          "to": "sanlucar_de_barrameda",
+          "mode": "river",
+          "note": "down the Guadalquivir 'between Seville and the sea' (p.22); Konstam does not name Sanlúcar, the river-mouth port is added for the line"
+        },
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "canary_islands",
+          "mode": "sea_open",
+          "note": "south-westerly route to the Canaries"
+        },
+        {
+          "from": "canary_islands",
+          "to": "windward_islands",
+          "mode": "sea_open",
+          "note": "across to the southern part of the Windward Islands"
+        },
+        {
+          "from": "windward_islands",
+          "to": "veracruz",
+          "mode": "sea_open",
+          "note": "through the Caribbean to Vera Cruz; track not described"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "passengers",
+          "troops",
+          "horses and cattle for colonists (occasionally)"
+        ]
+      },
+      "carriers": [
+        "Spanish (Seville merchants, crown)"
+      ],
+      "vessels": [
+        "merchantmen",
+        "nao",
+        "galleon (escort)"
+      ],
+      "seasonality": "Usually left Seville in April",
+      "duration": "",
+      "method": "Regulated annual convoy under royal monopoly, paid for by the averia; from c. 1555 escorted by four naos or galleons.",
+      "period_label": "1526-c. 1660",
+      "period_start": 1526,
+      "period_end": 1660,
+      "summary": "One of the two annual sailings from Seville, bound for New Spain (now Mexico). It usually left in April, took a south-westerly route to the Canaries and crossed to the southern Windward Islands, then went on to Vera Cruz, where it loaded and wintered. Konstam gives no outward cargo.",
+      "evidence": "explicit",
+      "pages": [
+        "p.18",
+        "p.22",
+        "p.34"
+      ],
+      "quotes": [
+        {
+          "text": "Usually the New Spain flota left Seville in April, and the Tierra Firme flota departed in August, both following a south-westerly route to the Canaries and across to the southern part of the Windward Islands",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch02_new_spain_flota_return",
+      "name": "New Spain flota homeward: Vera Cruz - Havana - Seville",
+      "route_kind": "trade",
+      "waypoints": [
+        "veracruz",
+        "havana",
+        "sanlucar_de_barrameda",
+        "seville"
+      ],
+      "legs": [
+        {
+          "from": "veracruz",
+          "to": "havana",
+          "mode": "sea_open",
+          "note": "sailed to Havana the summer after wintering"
+        },
+        {
+          "from": "havana",
+          "to": "sanlucar_de_barrameda",
+          "mode": "sea_open",
+          "note": "back across the Atlantic; Konstam names no channel or islands on the return"
+        },
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "seville",
+          "mode": "river",
+          "note": "down the Guadalquivir 'between Seville and the sea' (p.22); Konstam does not name Sanlúcar, the river-mouth port is added for the line"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Mexican silver",
+          "oriental spices (unspecified)",
+          "porcelain",
+          "other goods"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "merchantmen",
+        "galleon"
+      ],
+      "seasonality": "Wintered at Vera Cruz; to Havana the following summer; arrived Seville October-November",
+      "duration": "",
+      "method": "Annual convoy; royal specie registered by the maestre de plata of the Casa de Contratacion.",
+      "period_label": "1526-c. 1660",
+      "period_start": 1526,
+      "period_end": 1660,
+      "summary": "After collecting Mexican silver, oriental spices, porcelain and other goods the New Spain flota wintered in Vera Cruz, sailed to Havana the following summer and recrossed the Atlantic, the two flotas usually returning separately and reaching Seville in October and November, after that year's convoys had sailed. The 'oriental spices' and porcelain are the book's only trace of the Pacific (Manila-Acapulco) connection, which it does not describe; no spice is named. Mortality of 15-20 per cent of a ship's company was commonplace on a return trip to the Indies.",
+      "evidence": "explicit",
+      "pages": [
+        "p.18",
+        "p.36"
+      ],
+      "quotes": [
+        {
+          "text": "After collecting Mexican silver, oriental spices, porcelain and other goods, the New Spain flota wintered in Vera Cruz, then sailed to Havana the following summer",
+          "page": "p.18"
+        },
+        {
+          "text": "the two flotas returned separately, arriving back in Seville in October and November",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch02_tierra_firme_flota_outward",
+      "name": "Tierra Firme flota outward: Seville - Canaries - Windward Islands - Porto Bello - Cartagena",
+      "route_kind": "trade",
+      "waypoints": [
+        "seville",
+        "sanlucar_de_barrameda",
+        "canary_islands",
+        "windward_islands",
+        "portobelo",
+        "cartagena_de_indias"
+      ],
+      "legs": [
+        {
+          "from": "seville",
+          "to": "sanlucar_de_barrameda",
+          "mode": "river",
+          "note": "down the Guadalquivir 'between Seville and the sea' (p.22); Konstam does not name Sanlúcar, the river-mouth port is added for the line"
+        },
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "canary_islands",
+          "mode": "sea_open",
+          "note": "south-westerly route to the Canaries"
+        },
+        {
+          "from": "canary_islands",
+          "to": "windward_islands",
+          "mode": "sea_open",
+          "note": "across to the southern part of the Windward Islands"
+        },
+        {
+          "from": "windward_islands",
+          "to": "portobelo",
+          "mode": "sea_open",
+          "note": "along the Tierra Firme (Caribbean coast of South America); order of calls as the text gives it"
+        },
+        {
+          "from": "portobelo",
+          "to": "cartagena_de_indias",
+          "mode": "sea_coastal",
+          "note": "wintered in Cartagena 'after collecting' the silver at Porto Bello"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "king's share of Peruvian silver (loaded at Porto Bello)"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "merchantmen",
+        "galleon (most escort galleons sailed with this flota)"
+      ],
+      "seasonality": "Usually left Seville in August; wintered at Cartagena",
+      "duration": "",
+      "method": "Regulated annual convoy; because most escort galleons went with it, the Tierra Firme fleet came to be called the 'galeones'.",
+      "period_label": "1526-c. 1660",
+      "period_start": 1526,
+      "period_end": 1660,
+      "summary": "The second annual sailing went to the Tierra Firme, the Caribbean coast of South America, usually leaving Seville in August by the same Canaries-Windward Islands route. It collected the king's share of the annual Peruvian silver production at Porto Bello and wintered in Cartagena. It was the more valuable fleet and took most of the escorting galleons.",
+      "evidence": "explicit",
+      "pages": [
+        "p.18"
+      ],
+      "quotes": [
+        {
+          "text": "the Tierra Firme flota wintered in Cartagena after collecting the king's share of the annual Peruvian silver production from Porto Bello",
+          "page": "p.18"
+        },
+        {
+          "text": "One sailed to the Tierra Firme (the Caribbean coast of South America), the other to New Spain (now Mexico)",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch02_tierra_firme_flota_return",
+      "name": "Tierra Firme flota homeward: Cartagena - Havana - Seville",
+      "route_kind": "trade",
+      "waypoints": [
+        "cartagena_de_indias",
+        "havana",
+        "sanlucar_de_barrameda",
+        "seville"
+      ],
+      "legs": [
+        {
+          "from": "cartagena_de_indias",
+          "to": "havana",
+          "mode": "sea_open",
+          "note": "after wintering in Cartagena"
+        },
+        {
+          "from": "havana",
+          "to": "sanlucar_de_barrameda",
+          "mode": "sea_open",
+          "note": "back across the Atlantic; return track not described"
+        },
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "seville",
+          "mode": "river",
+          "note": "down the Guadalquivir 'between Seville and the sea' (p.22); Konstam does not name Sanlúcar, the river-mouth port is added for the line"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Peruvian silver",
+          "gold",
+          "precious minerals"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon",
+        "merchantmen"
+      ],
+      "seasonality": "Arrived Seville October-November",
+      "duration": "",
+      "method": "Annual convoy; the crown relied on the yearly arrival of silver and gold to fund its wars in Europe.",
+      "period_label": "1526-c. 1660",
+      "period_start": 1526,
+      "period_end": 1660,
+      "summary": "From Cartagena the Tierra Firme flota sailed to Havana before heading back across the Atlantic, usually separately from the New Spain fleet, to reach Seville in October or November. The Spanish crown came to depend on this annual arrival of silver, gold and precious minerals.",
+      "evidence": "explicit",
+      "pages": [
+        "p.18"
+      ],
+      "quotes": [
+        {
+          "text": "It then sailed to Havana before heading back across the Atlantic",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch02_peruvian_silver_to_portobelo",
+      "name": "Peruvian silver brought to Porto Bello for the Tierra Firme flota",
+      "route_kind": "trade",
+      "waypoints": [
+        "peru",
+        "portobelo"
+      ],
+      "legs": [
+        {
+          "from": "peru",
+          "to": "portobelo",
+          "mode": "unknown",
+          "note": "Konstam gives no route: neither the Pacific leg nor the isthmus crossing is described"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver (king's share of annual Peruvian production)"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "annual",
+      "duration": "",
+      "method": "Royal share of Peruvian silver delivered to the Caribbean side for collection by the flota.",
+      "period_label": "16th-17th c.",
+      "period_start": 1555,
+      "period_end": 1660,
+      "summary": "The text says only that the Tierra Firme flota collected the king's share of the annual Peruvian silver production at Porto Bello, which implies its carriage from Peru to that port. How it got there (Callao, Panama, the isthmus trail) is not stated in this book, so the leg is left as 'unknown'.",
+      "evidence": "implied",
+      "pages": [
+        "p.18"
+      ],
+      "quotes": [
+        {
+          "text": "collecting the king's share of the annual Peruvian silver production from Porto Bello",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch02_armada_de_la_guardia_circuit",
+      "name": "Armada de la Guardia: escort galleons out with one flota, home from Havana with the previous year's",
+      "route_kind": "military",
+      "waypoints": [
+        "seville",
+        "sanlucar_de_barrameda",
+        "canary_islands",
+        "windward_islands",
+        "havana",
+        "sanlucar_de_barrameda",
+        "seville"
+      ],
+      "legs": [
+        {
+          "from": "seville",
+          "to": "sanlucar_de_barrameda",
+          "mode": "river",
+          "note": "down the Guadalquivir 'between Seville and the sea' (p.22); Konstam does not name Sanlúcar, the river-mouth port is added for the line"
+        },
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "canary_islands",
+          "mode": "sea_open",
+          "note": "with the outward flota"
+        },
+        {
+          "from": "canary_islands",
+          "to": "windward_islands",
+          "mode": "sea_open",
+          "note": "escort left the flota when it reached the Caribbean"
+        },
+        {
+          "from": "windward_islands",
+          "to": "havana",
+          "mode": "sea_open",
+          "note": "to Havana to pick up the previous year's flota"
+        },
+        {
+          "from": "havana",
+          "to": "sanlucar_de_barrameda",
+          "mode": "sea_open",
+          "note": "homeward with that flota"
+        },
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "seville",
+          "mode": "river",
+          "note": "down the Guadalquivir 'between Seville and the sea' (p.22); Konstam does not name Sanlúcar, the river-mouth port is added for the line"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "royal specie (carried in the escort galleons from the late 16th c.)"
+        ]
+      },
+      "carriers": [
+        "Spanish crown (Armada del Mar Oceano)"
+      ],
+      "vessels": [
+        "galleon (c. 400-500 toneladas)"
+      ],
+      "seasonality": "",
+      "duration": "Galleons usually did not have to winter in American waters",
+      "method": "Escort squadron seconded from the home fleet; a convoy with escort was an 'armada y flota' or 'flota y galleones'.",
+      "period_label": "c. 1555-c. 1660",
+      "period_start": 1555,
+      "period_end": 1660,
+      "summary": "The escorting galleons did not always follow the merchantmen. They usually left the outward flota when it reached the Caribbean and returned from Havana with the previous year's flota, so that they need not winter in America. They were seconded from the home fleet, from 1580 the Armada del Mar Oceano, whose squadrons were based at Seville and Cadiz, La Coruna and Santander, and Lisbon; special 'galiflotas' were also sent to the Americas in 1625 and 1629-30.",
+      "evidence": "explicit",
+      "pages": [
+        "p.18-19"
+      ],
+      "quotes": [
+        {
+          "text": "to leave the flota when it reached the Caribbean, then return from Havana with the previous year's flota",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch02_1622_treasure_flota",
+      "name": "Treasure flota of 1622: Havana to the Florida Keys (Atocha and Santa Margarita lost)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "havana",
+        "florida_keys"
+      ],
+      "legs": [
+        {
+          "from": "havana",
+          "to": "florida_keys",
+          "mode": "sea_open",
+          "note": "homeward voyage cut short; the Santa Margarita 'sank off the Florida Keys'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver ingots (70-pound)",
+          "specie"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon (Nuestra Senora de Atocha, Santa Margarita)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Homeward-bound treasure flota.",
+      "period_label": "1622",
+      "period_start": 1622,
+      "period_end": 1622,
+      "summary": "The galleons of the 1622 treasure flota, including the Nuestra Senora de Atocha, prepared for their homeward voyage at Havana, plagued by rats. The Santa Margarita sank off the Florida Keys in 1622 and the Atocha was lost in the same disaster; survivors marked her wreck with a buoy chained to an old verso, and her silver ingots were found still stacked in 1985. The storm itself is described in the other sections (p.12, p.46).",
+      "evidence": "explicit",
+      "pages": [
+        "p.17",
+        "p.18",
+        "p.23",
+        "p.34"
+      ],
+      "quotes": [
+        {
+          "text": "while preparing for their homeward voyage at Havana in 1622, galleons of the 1622 treasure flota (including the Nuestra Senora de Atocha) suffered from an infestation of rats",
+          "page": "p.34"
+        },
+        {
+          "text": "the wreck of the Spanish galleon Santa Margarita, which sank off the Florida Keys in 1622",
+          "page": "p.17"
+        }
+      ]
+    },
+    {
+      "key": "ch02_1628_matanzas_piet_heyn",
+      "name": "Loss of the Indies flota of 1628 to Piet Heyn at Matanzas Bay",
+      "route_kind": "military",
+      "waypoints": [
+        "matanzas_bay",
+        "havana"
+      ],
+      "legs": [
+        {
+          "from": "matanzas_bay",
+          "to": "havana",
+          "mode": "sea_coastal",
+          "note": "line drawn only to place the event beside the Havana rendezvous; the text gives the place of capture, not the flota's track or which flota it was"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Indies flota cargo (not itemised)"
+        ]
+      },
+      "carriers": [
+        "Spanish (Don Juan de Benavides)",
+        "Dutch (Piet Heyn)"
+      ],
+      "vessels": [
+        "four galleons",
+        "merchantmen"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Capture of a whole flota by a Dutch squadron after it ran aground.",
+      "period_label": "1628",
+      "period_start": 1628,
+      "period_end": 1628,
+      "summary": "Konstam calls the total loss of the Indies flota of 1628 at Matanzas Bay in Cuba a result of mismanagement: its commander Don Juan de Benavides accidentally ran his four galleons and the merchantmen aground, and the Dutch squadron of Piet Heyn captured them. Heyn noted that the galleons' guns were on four-truck carriages. That the fleet was making for Havana is inferred from the flota system, not stated.",
+      "evidence": "implied",
+      "pages": [
+        "p.41"
+      ],
+      "quotes": [
+        {
+          "text": "accidentally ran his four galleons and accompanying merchantmen aground, allowing them to be captured by the Dutch squadron of Piet Heyn",
+          "page": "p.41"
+        }
+      ]
+    },
+    {
+      "key": "ch02_1629_toledo_galiflota",
+      "name": "Don Fadrique de Toledo's galiflota, 1629: Azores to St Kitts and Nevis",
+      "route_kind": "military",
+      "waypoints": [
+        "azores",
+        "st_kitts",
+        "nevis"
+      ],
+      "legs": [
+        {
+          "from": "azores",
+          "to": "st_kitts",
+          "mode": "sea_open",
+          "note": "after engaging a Dutch squadron off the Azores"
+        },
+        {
+          "from": "st_kitts",
+          "to": "nevis",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "shipborne troops"
+        ]
+      },
+      "carriers": [
+        "Spanish (Don Fadrique de Toledo y Osorio)"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Galiflota detached from the Armada del Mar Oceano for an amphibious campaign.",
+      "period_label": "1629-1630",
+      "period_start": 1629,
+      "period_end": 1630,
+      "summary": "The year after Matanzas, Don Fadrique de Toledo engaged a Dutch squadron off the Azores, then took his squadron to the West Indies, where its troops captured San Cristobal (St Christopher) and Nieves (Nevis) from the Dutch or English under cover of the galleons' guns. Konstam cites it as one of the galiflotas sent to the Americas (1625 and 1629-30).",
+      "evidence": "explicit",
+      "pages": [
+        "p.19",
+        "p.40",
+        "p.41"
+      ],
+      "quotes": [
+        {
+          "text": "where they captured the islands of San Cristobal (St. Christopher) and Nieves (Nevis) under cover of supporting naval gunfire from the galleons",
+          "page": "p.41"
+        },
+        {
+          "text": "he successfully engaged a Dutch squadron off the Azores",
+          "page": "p.41"
+        }
+      ]
+    },
+    {
+      "key": "ch02_1625_bahia_expedition",
+      "name": "Galiflota of 1625: recapture of Bahia in Brazil",
+      "route_kind": "military",
+      "waypoints": [
+        "cadiz",
+        "salvador_bahia"
+      ],
+      "legs": [
+        {
+          "from": "cadiz",
+          "to": "salvador_bahia",
+          "mode": "sea_open",
+          "note": "port of departure not given; Cadiz is used only as one of the named home bases of the Armada del Mar Oceano"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "troops"
+        ]
+      },
+      "carriers": [
+        "Spanish (Don Fadrique de Toledo)"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Galiflota detached from the home fleet; naval bombardment in support of a landing.",
+      "period_label": "1625",
+      "period_start": 1625,
+      "period_end": 1625,
+      "summary": "A specially created galiflota was detached from the Armada del Mar Oceano and sent to the Americas in 1625; Don Fadrique de Toledo recaptured Bahia in Brazil that year with the support of naval bombardment. The text does not say where the fleet sailed from.",
+      "evidence": "implied",
+      "pages": [
+        "p.19",
+        "p.41"
+      ],
+      "quotes": [
+        {
+          "text": "sent to the Americas for a particular purpose, as happened in 1625 and 1629-30",
+          "page": "p.19"
+        }
+      ]
+    },
+    {
+      "key": "ch02_spain_flanders_convoys",
+      "name": "Convoys and troop transports between Spain and Flanders",
+      "route_kind": "military",
+      "waypoints": [
+        "la_coruna",
+        "english_channel",
+        "flanders"
+      ],
+      "legs": [
+        {
+          "from": "la_coruna",
+          "to": "english_channel",
+          "mode": "sea_open",
+          "note": "Spanish terminal not named; La Coruna is one of the named northern squadron bases"
+        },
+        {
+          "from": "english_channel",
+          "to": "flanders",
+          "mode": "sea_coastal",
+          "note": "running fights with Dutch and French squadrons here in 1637"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "troops",
+          "supplies"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regular armed convoys to the Spanish Netherlands.",
+      "period_label": "1618-1648",
+      "period_start": 1618,
+      "period_end": 1648,
+      "summary": "Galleons often carried troops to the Spanish Netherlands, and for much of the Thirty Years War the Spanish fleet did little beyond running regular convoys between Spain and Flanders. In 1637 a Spanish armada beat off Dutch and French squadrons in the English Channel with long-range gunfire. Only 'Spain' and 'Flanders' are named as terminals.",
+      "evidence": "explicit",
+      "pages": [
+        "p.20",
+        "p.41"
+      ],
+      "quotes": [
+        {
+          "text": "the Spanish fleet achieved little apart from the regular operation of convoys between Spain and Flanders",
+          "page": "p.41"
+        }
+      ]
+    },
+    {
+      "key": "ch02_1639_battle_of_the_downs",
+      "name": "Oquendo's armada, 1639: up the Channel to the Downs",
+      "route_kind": "military",
+      "waypoints": [
+        "english_channel",
+        "the_downs"
+      ],
+      "legs": [
+        {
+          "from": "english_channel",
+          "to": "the_downs",
+          "mode": "sea_coastal",
+          "note": "three-day running fight 16-18 September, then across to the neutral English side"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "powder (replenished off the Downs)"
+        ]
+      },
+      "carriers": [
+        "Spanish (Don Antonio de Oquendo)",
+        "Dutch (Maarten Tromp)"
+      ],
+      "vessels": [
+        "galleon (67 ships, most of them galleons)"
+      ],
+      "seasonality": "16-18 September and 21 October 1639",
+      "duration": "",
+      "method": "Fleet action; long-range artillery duel.",
+      "period_label": "1639",
+      "period_start": 1639,
+      "period_end": 1639,
+      "summary": "A Spanish armada of 67 ships fought a three-day running artillery duel with a smaller Dutch squadron on 16-18 September 1639, then crossed to the neutral English side to take on powder off the Downs. Reinforced under Tromp, the Dutch attacked again on 21 October as the Spanish tried to break out: most escaped, nine galleons were taken or destroyed, and Oquendo's capitana was brought off by the Squadron of Flanders. The text prints 'Olivares set sail' where Oquendo is meant.",
+      "evidence": "explicit",
+      "pages": [
+        "p.42"
+      ],
+      "quotes": [
+        {
+          "text": "led his fleets over to the neutral English side of the channel, where his ships replenished their supplies of powder off the Downs",
+          "page": "p.42"
+        }
+      ]
+    }
+  ]
+}

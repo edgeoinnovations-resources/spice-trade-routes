@@ -1,0 +1,1122 @@
+{
+  "book_id": "dunn_ibn_battuta",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter 1",
+    "title": "Tangier",
+    "pdf_pages": [
+      28,
+      41
+    ],
+    "printed_pages": "13-26",
+    "summary": "The chapter sets Ibn Battuta's birthplace in the changing world of the Strait of Gibraltar in the early fourteenth century. The five strait towns (Tarifa, Algeciras, Gibraltar, Ceuta, Tangier) were entrepots of trade between Africa and Europe and bases of war; Latin shipping - Genoese first, then Catalans, Marseillais, Majorcans, Venetians and Pisans - carried almost all Christian-Muslim trade, bringing grain, wine, hardware, spices, weapons and textiles for North African wool, hides, leather, wax, alum, grain and oil and for trans-Saharan gold, ivory and slaves. From the later twelfth century Genoese ships passed Tangier to Sale and Safi, and after 1275 Genoese and Venetian galleys linked the Mediterranean to England and Flanders. The second half covers his family, Maliki legal education and Sufi background, the migration of Andalusian scholars to North Africa, and the pull of Fez, Cairo and Damascus on ambitious students.",
+    "period_label": "12th c. - 1325 (focus on c. 1275-1325)",
+    "period_start": 1137,
+    "period_end": 1325
+  },
+  "places": [
+    {
+      "key": "tangier",
+      "name": "Tangier",
+      "historical_names": [
+        "Tanja"
+      ],
+      "modern_location": "Morocco",
+      "type": "port",
+      "lat": 35.77,
+      "lon": -5.8,
+      "coord_confidence": "exact",
+      "role": "Port at the south-western end of the strait, growing as an entrepot between Mediterranean and North Atlantic networks; Marinid from 1275, embarkation point for troops and cargo bound for Iberia, haunt of pirates, and on the south-westerly route to Atlantic Morocco. Least important of the five strait towns.",
+      "spices": [],
+      "pages": [
+        "p.13",
+        "p.16-18"
+      ],
+      "quote": {
+        "text": "Tangier was growing along with the other ports of the strait",
+        "page": "p.13"
+      }
+    },
+    {
+      "key": "ceuta",
+      "name": "Ceuta",
+      "historical_names": [
+        "Sabta"
+      ],
+      "modern_location": "Spanish enclave, North Africa",
+      "type": "port",
+      "lat": 35.89,
+      "lon": -5.32,
+      "coord_confidence": "exact",
+      "role": "The busiest and most prosperous town on either side of the strait in the early fourteenth century; Genoese traded there from the 1160s.",
+      "spices": [],
+      "pages": [
+        "p.16-18"
+      ],
+      "quote": {
+        "text": "Ceuta was the busiest and most prosperous of the towns on either side of the channel in the early fourteenth century",
+        "page": "p.18"
+      }
+    },
+    {
+      "key": "algeciras",
+      "name": "Algeciras",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.13,
+      "lon": -5.45,
+      "coord_confidence": "exact",
+      "role": "Strait port on the European side, repeatedly changing hands: Marinid 1275, Granada 1294, Morocco 1333, Castile 1344; besieged by Castile in 1279.",
+      "spices": [],
+      "pages": [
+        "p.16"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "gibraltar",
+      "name": "Gibraltar",
+      "historical_names": [],
+      "modern_location": "Gibraltar",
+      "type": "port",
+      "lat": 36.14,
+      "lon": -5.35,
+      "coord_confidence": "exact",
+      "role": "One of the three strait towns on the European side.",
+      "spices": [],
+      "pages": [
+        "p.13",
+        "p.16"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "tarifa",
+      "name": "Tarifa",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.01,
+      "lon": -5.61,
+      "coord_confidence": "exact",
+      "role": "One of the three strait towns on the European side.",
+      "spices": [],
+      "pages": [
+        "p.16"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "genoa",
+      "name": "Genoa",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 44.41,
+      "lon": 8.93,
+      "coord_confidence": "exact",
+      "role": "Leading Latin trader in the western Mediterranean: treaty with the Almohads 1137-38, Maghribi ports from the 1160s, Atlantic Morocco by the later twelfth century, England and Flanders after 1275.",
+      "spices": [],
+      "pages": [
+        "p.17-18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "barcelona",
+      "name": "Barcelona",
+      "historical_names": [],
+      "modern_location": "Catalonia, Spain",
+      "type": "port",
+      "lat": 41.38,
+      "lon": 2.17,
+      "coord_confidence": "exact",
+      "role": "Base of the Catalan merchants who extended their operations to North Africa by the early 1200s under the protection of the kings of Aragon.",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "marseille",
+      "name": "Marseille",
+      "historical_names": [],
+      "modern_location": "France",
+      "type": "port",
+      "lat": 43.3,
+      "lon": 5.37,
+      "coord_confidence": "exact",
+      "role": "Its traders joined the competition for the Maghrib trade; its vessels were seen in Tangier bay.",
+      "spices": [],
+      "pages": [
+        "p.17-18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "majorca",
+      "name": "Majorca",
+      "historical_names": [],
+      "modern_location": "Balearic Islands, Spain",
+      "type": "island",
+      "lat": 39.57,
+      "lon": 2.65,
+      "coord_confidence": "exact",
+      "role": "Its traders joined the Maghrib trade; Majorcan vessels called at Tangier.",
+      "spices": [],
+      "pages": [
+        "p.17-18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pisa",
+      "name": "Pisa",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 43.72,
+      "lon": 10.4,
+      "coord_confidence": "exact",
+      "role": "Pisan traders joined the Maghrib trade and their ships might be seen in Tangier bay.",
+      "spices": [],
+      "pages": [
+        "p.17-18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "venice",
+      "name": "Venice",
+      "historical_names": [],
+      "modern_location": "Italy",
+      "type": "port",
+      "lat": 45.44,
+      "lon": 12.33,
+      "coord_confidence": "exact",
+      "role": "Venetians traded to North Africa, were established in the strait towns in the 1300s, and by 1300 sent galleys regularly to England and Flanders.",
+      "spices": [],
+      "pages": [
+        "p.17-18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sale",
+      "name": "Sale",
+      "historical_names": [],
+      "modern_location": "Morocco",
+      "type": "port",
+      "lat": 34.04,
+      "lon": -6.8,
+      "coord_confidence": "exact",
+      "role": "Atlantic Moroccan port reached by Genoese vessels by the later twelfth century.",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "safi",
+      "name": "Safi",
+      "historical_names": [],
+      "modern_location": "Morocco",
+      "type": "port",
+      "lat": 32.3,
+      "lon": -9.24,
+      "coord_confidence": "exact",
+      "role": "Atlantic Moroccan port reached by Genoese vessels by the later twelfth century.",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "atlantic_morocco",
+      "name": "Atlantic coast and plains of Morocco",
+      "historical_names": [],
+      "modern_location": "Morocco",
+      "type": "region",
+      "lat": 33.25,
+      "lon": -8.5,
+      "coord_confidence": "region",
+      "role": "The coast down which the Vivaldi brothers sailed in 1291; its ports offered a chance to divert West African gold before it reached the Mediterranean outlets.",
+      "spices": [],
+      "pages": [
+        "p.17-18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "london",
+      "name": "England (ports unnamed; London as representative point)",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "port",
+      "lat": 51.51,
+      "lon": -0.08,
+      "coord_confidence": "approximate",
+      "role": "Genoese and Venetian galleys made regular trips to ports in England by 1300.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "flanders",
+      "name": "Flanders",
+      "historical_names": [],
+      "modern_location": "Belgium",
+      "type": "region",
+      "lat": 51.35,
+      "lon": 3.2,
+      "coord_confidence": "region",
+      "role": "Northern terminus of the Genoese and Venetian galley runs; source of woolens and other northern products.",
+      "spices": [],
+      "pages": [
+        "p.18"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "western_sudan",
+      "name": "Lands beyond the Sahara (West Africa)",
+      "historical_names": [],
+      "modern_location": "Mali / Sahel",
+      "type": "region",
+      "lat": 15.0,
+      "lon": -4.0,
+      "coord_confidence": "region",
+      "role": "Source of the gold, ivory and slaves that European traders obtained in Maghribi ports.",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "the gold, ivory, and slaves of the lands beyond the Sahara",
+        "page": "p.17"
+      }
+    },
+    {
+      "key": "al_andalus",
+      "name": "Andalusia (Muslim Iberia)",
+      "historical_names": [
+        "al-Andalus"
+      ],
+      "modern_location": "Spain",
+      "type": "region",
+      "lat": 37.5,
+      "lon": -4.5,
+      "coord_confidence": "region",
+      "role": "Muslim Iberia, reduced by the reconquista to Granada by mid thirteenth century; source of a one-way migration of scholars and craftsmen to North Africa.",
+      "spices": [],
+      "pages": [
+        "p.14-15",
+        "p.25"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "granada",
+      "name": "Granada",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "inland_city",
+      "lat": 37.18,
+      "lon": -3.6,
+      "coord_confidence": "exact",
+      "role": "The Nasrid kingdom, all that remained of Muslim power north of the strait; scholars shuttled between it and Moroccan cities.",
+      "spices": [],
+      "pages": [
+        "p.15-16",
+        "p.25"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "fez",
+      "name": "Fez",
+      "historical_names": [],
+      "modern_location": "Morocco",
+      "type": "inland_city",
+      "lat": 34.03,
+      "lon": -5.0,
+      "coord_confidence": "exact",
+      "role": "Marinid capital a few days' travel south of Tangier, whose new colleges drew students from Morocco's provincial towns and which took in Andalusian immigrants.",
+      "spices": [],
+      "pages": [
+        "p.15",
+        "p.25"
+      ],
+      "quote": {
+        "text": "Fez lay only a few days traveling time to the south",
+        "page": "p.25"
+      }
+    },
+    {
+      "key": "cairo",
+      "name": "Cairo",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04,
+      "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "With Damascus, one of the great cultural centres of the Middle East whose teachers and credentials drew ambitious Maghribi scholars.",
+      "spices": [],
+      "pages": [
+        "p.25"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "damascus",
+      "name": "Damascus",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 33.51,
+      "lon": 36.29,
+      "coord_confidence": "exact",
+      "role": "Named with Cairo as a pre-eminent centre of learning.",
+      "spices": [],
+      "pages": [
+        "p.25"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_strait_crossing_trade",
+      "name": "Cross-strait cargo traffic between Tangier and the Iberian ports",
+      "route_kind": "trade",
+      "waypoints": [
+        "tangier",
+        "strait_of_gibraltar",
+        "algeciras"
+      ],
+      "legs": [
+        {
+          "from": "tangier",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "algeciras",
+          "mode": "sea_coastal",
+          "note": "representative Iberian port"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Muslim (Maghribi) vessels"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "as little as three hours in fair weather",
+      "method": "short-haul ferrying and coastal tramping",
+      "period_label": "later 13th - early 14th c.",
+      "period_start": 1275,
+      "period_end": 1325,
+      "summary": "The strait, only 16 miles wide at its narrowest, was crossed in as little as three hours in fair weather; the five strait towns (Tarifa, Algeciras, Gibraltar, Ceuta, Tangier) were entrepots of trade between the continents. Tangier had for centuries been an embarkation point for cargo vessels bound for Iberia, and a swarm of Muslim vessels shuttled cargo to Iberian ports and tramped the Maghribi coast. Algeciras stands here for the Iberian ports, which the text does not single out for this trade.",
+      "evidence": "explicit",
+      "pages": [
+        "p.13",
+        "p.16",
+        "p.18"
+      ],
+      "quotes": [
+        {
+          "text": "the strait was indeed a river, only 16 miles across at its narrowest point and traversed in as little as three hours in fair weather",
+          "page": "p.13"
+        },
+        {
+          "text": "a swarm of Muslim vessels put out from the harbor to \"tramp\" the Maghribi coast, shuttle cargo to Iberian ports, or fish the waters of the strait",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch01_strait_passage_navigation",
+      "name": "Passage through the Strait of Gibraltar between Mediterranean and Atlantic",
+      "route_kind": "navigation",
+      "waypoints": [
+        "ceuta",
+        "strait_of_gibraltar",
+        "tangier"
+      ],
+      "legs": [
+        {
+          "from": "ceuta",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "tangier",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "medieval; increasingly frequent by the 13th-14th c.",
+      "period_start": 1137,
+      "period_end": 1325,
+      "summary": "Sailing east or west through the strait from one sea to the other was more dangerous and exacting than crossing it, because of capricious winds and currents and the reefs and sandbars along the shores; a cold Atlantic surface current flows in toward the Mediterranean 45 miles away. Merchant ships nonetheless made the passage more and more often in medieval times.",
+      "evidence": "explicit",
+      "pages": [
+        "p.13"
+      ],
+      "quotes": [
+        {
+          "text": "To sail east or west from one sea to the other was a more dangerous and exacting feat than the crossing, owing to capricious winds and currents as well as reefs and sandbars along the shores.",
+          "page": "p.13"
+        }
+      ]
+    },
+    {
+      "key": "ch01_marinid_fleet_1279",
+      "name": "Marinid relief fleet from Tangier bay to Algeciras, 1279",
+      "route_kind": "military",
+      "waypoints": [
+        "tangier",
+        "strait_of_gibraltar",
+        "algeciras"
+      ],
+      "legs": [
+        {
+          "from": "tangier",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "algeciras",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "troops",
+          "horses",
+          "materiel"
+        ]
+      },
+      "carriers": [
+        "Marinid fleet"
+      ],
+      "vessels": [
+        "galley"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1279",
+      "period_start": 1279,
+      "period_end": 1279,
+      "summary": "In 1279 Sultan Abu Yusuf, founder of the Marinid dynasty, massed 72 galleys in Tangier bay to send troops to relieve a Castilian siege of Algeciras; Marinid troops, horses and materiel moved through the port recurrently.",
+      "evidence": "explicit",
+      "pages": [
+        "p.16"
+      ],
+      "quotes": [
+        {
+          "text": "In 1279 Sultan Abu Yusuf, founder of the Marinid dynasty, supervised the massing of a fleet of 72 galleys in the bay in order to send troops to relieve a Castilian siege of",
+          "page": "p.16"
+        }
+      ]
+    },
+    {
+      "key": "ch01_tangier_pirate_raids",
+      "name": "Muslim pirate raids from Tangier on strait shipping and the Spanish coast",
+      "route_kind": "military",
+      "waypoints": [
+        "tangier",
+        "strait_of_gibraltar"
+      ],
+      "legs": [
+        {
+          "from": "tangier",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "plunder"
+        ]
+      },
+      "carriers": [
+        "Muslim pirates"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "later 13th - early 14th c.",
+      "period_start": 1275,
+      "period_end": 1325,
+      "summary": "Tangier hosted numerous bands of Muslim pirates who harassed shipping in the strait and raided the Spanish coast, disposing of their plunder in the town's bazaar; an end-note reports an upsurge of piracy from Moroccan ports in the early fourteenth century.",
+      "evidence": "explicit",
+      "pages": [
+        "p.16-18",
+        "p.26"
+      ],
+      "quotes": [
+        {
+          "text": "the city also played host to numerous bands of Muslim pirates. who harassed shipping in the strait and made raids on the Spanish",
+          "page": "p.16"
+        }
+      ]
+    },
+    {
+      "key": "ch01_genoa_maghrib_trade",
+      "name": "Genoese trade with the Maghribi ports",
+      "route_kind": "trade",
+      "waypoints": [
+        "genoa",
+        "ceuta",
+        "tangier"
+      ],
+      "legs": [
+        {
+          "from": "genoa",
+          "to": "ceuta",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "ceuta",
+          "to": "tangier",
+          "mode": "sea_coastal",
+          "note": "possibly Tangier (the text is tentative)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "spices (unspecified)",
+          "grain",
+          "wine",
+          "hardware",
+          "weaponry",
+          "cotton, woolen and linen textiles",
+          "wool",
+          "hides",
+          "leather",
+          "wax",
+          "alum",
+          "oil",
+          "gold",
+          "ivory",
+          "slaves"
+        ]
+      },
+      "carriers": [
+        "Genoese"
+      ],
+      "vessels": [
+        "galley",
+        "round ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "treaty-based trade in Latin vessels",
+      "period_label": "1137-38 onward",
+      "period_start": 1137,
+      "period_end": 1325,
+      "summary": "With European shipping in almost full command of the Mediterranean, the Genoese led in the western sea: a commercial treaty with the Almohads in 1137-38, then trade with Maghribi ports including Ceuta and possibly Tangier from the 1160s. Latin traders offered grain, wine, hardware, spices, weaponry and cotton, woolen and linen textiles for North African wool, hides, leather, wax, alum, grain and oil and for the gold, ivory and slaves of the lands beyond the Sahara. The spices are not specified.",
+      "evidence": "explicit",
+      "pages": [
+        "p.17"
+      ],
+      "quotes": [
+        {
+          "text": "In the western sea the Genoese took the lead, signing a commercial treaty with the Almohads in 1137-38 and thereafter opening up trade with a number of Maghribi ports, including Ceuta",
+          "page": "p.17"
+        },
+        {
+          "text": "offering grain, wine. hardware, spices, and weaponry, plus cotton, woolen, and linen textiles in return for the wool, hides, leather, wax, alum. grain, and oil of North Africa and the gold, ivory, and slaves of the lands beyond the Sahara",
+          "page": "p.17"
+        }
+      ]
+    },
+    {
+      "key": "ch01_catalan_maghrib_trade",
+      "name": "Catalan trade from Barcelona to North Africa and the strait",
+      "route_kind": "trade",
+      "waypoints": [
+        "barcelona",
+        "ceuta",
+        "tangier"
+      ],
+      "legs": [
+        {
+          "from": "barcelona",
+          "to": "ceuta",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "ceuta",
+          "to": "tangier",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "same exchange of European goods for Maghribi and Saharan products as the Genoese trade"
+        ]
+      },
+      "carriers": [
+        "Catalans"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "early 1200s onward",
+      "period_start": 1200,
+      "period_end": 1325,
+      "summary": "Catalan merchants, working chiefly from Barcelona under the protection of the kings of Aragon, extended their operations to North Africa by the early 1200s; Catalans were established in the strait towns in the 1300s and Catalan vessels might be seen in Tangier bay. The North African ports are not named for the Catalans; Ceuta and Tangier are the strait towns the chapter names.",
+      "evidence": "explicit",
+      "pages": [
+        "p.17-18"
+      ],
+      "quotes": [
+        {
+          "text": "Merchants of Catalonia. operating principally from Barcelona and protected by the rising power of the kings of Aragon, extended their commercial operations to North Africa by the early 1200s.",
+          "page": "p.17"
+        }
+      ]
+    },
+    {
+      "key": "ch01_marseille_majorca_tangier",
+      "name": "Provencal, Majorcan, Pisan and Venetian shipping to Tangier",
+      "route_kind": "trade",
+      "waypoints": [
+        "marseille",
+        "majorca",
+        "tangier"
+      ],
+      "legs": [
+        {
+          "from": "marseille",
+          "to": "majorca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "majorca",
+          "to": "tangier",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Marseillais",
+        "Majorcans",
+        "Pisans",
+        "Venetians"
+      ],
+      "vessels": [
+        "galley",
+        "round ship",
+        "cog"
+      ],
+      "seasonality": "fair-weather months",
+      "duration": "",
+      "method": "",
+      "period_label": "13th - early 14th c.",
+      "period_start": 1200,
+      "period_end": 1325,
+      "summary": "Traders from Marseille, Majorca, Venice and Pisa joined the competition for the Maghrib trade; in the fair-weather months vessels from Genoa, Catalonia, Pisa, Marseille and Majorca might all be seen in Tangier bay - low galleys, high-sided round ships with triangular sails and, perhaps after 1300, square-rigged cogs from Atlantic Iberia. The track via Majorca is only a convenient way of drawing it.",
+      "evidence": "implied",
+      "pages": [
+        "p.17-18"
+      ],
+      "quotes": [
+        {
+          "text": "vessels from Genoa, Catalonia, Pisa, Marseille, and Majorca might all be seen in Tangier bay",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch01_genoa_atlantic_morocco",
+      "name": "Genoese route past Tangier to the Atlantic ports of Morocco",
+      "route_kind": "trade",
+      "waypoints": [
+        "genoa",
+        "strait_of_gibraltar",
+        "tangier",
+        "sale",
+        "safi"
+      ],
+      "legs": [
+        {
+          "from": "genoa",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "tangier",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "tangier",
+          "to": "sale",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "sale",
+          "to": "safi",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "gold"
+        ]
+      },
+      "carriers": [
+        "Genoese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "later 12th c. onward",
+      "period_start": 1170,
+      "period_end": 1325,
+      "summary": "By the later twelfth century Genoese vessels were sailing beyond Tangier, round the north-western tip of Africa and down the coast to Sale, Safi and other Moroccan ports, hoping to expand the Maghribi trade and to divert some West African gold before it reached the Mediterranean outlets. Tangier, on this south-westerly route, got its share of the new traffic.",
+      "evidence": "explicit",
+      "pages": [
+        "p.17-18"
+      ],
+      "quotes": [
+        {
+          "text": "By the later twelfth century Genoese vessels were already sailing beyond Tangier, round the northwestern tip of Africa, and down the coast to Sale, Safi, and other Moroccan ports.",
+          "page": "p.17"
+        },
+        {
+          "text": "diverting some of the gold brought up from West Africa before it reached the Mediterranean outlets",
+          "page": "p.17"
+        }
+      ]
+    },
+    {
+      "key": "ch01_vivaldi_1291",
+      "name": "Vivaldi brothers' voyage down the Moroccan coast, 1291",
+      "route_kind": "voyage",
+      "waypoints": [
+        "genoa",
+        "strait_of_gibraltar",
+        "atlantic_morocco"
+      ],
+      "legs": [
+        {
+          "from": "genoa",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "atlantic_morocco",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Genoese (Vivaldi brothers)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "exploration voyage seeking a sea route to India",
+      "period_label": "1291",
+      "period_start": 1291,
+      "period_end": 1291,
+      "summary": "In 1291 the Vivaldi brothers of Genoa set sail down the coast of Morocco, bound for India, and vanished - 'two centuries too soon'.",
+      "evidence": "explicit",
+      "pages": [
+        "p.17-18"
+      ],
+      "quotes": [
+        {
+          "text": "Vivaldi brothers of Genoa vanished into terra incognita after setting sail down the coast of Morocco, bound for India two centuries too soon.",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch01_genoa_england_flanders",
+      "name": "Genoese galley route from the strait to England and Flanders",
+      "route_kind": "trade",
+      "waypoints": [
+        "genoa",
+        "strait_of_gibraltar",
+        "london",
+        "flanders"
+      ],
+      "legs": [
+        {
+          "from": "genoa",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "london",
+          "mode": "sea_open",
+          "note": "around the great bulge of Iberia; English ports unnamed"
+        },
+        {
+          "from": "london",
+          "to": "flanders",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "goods from all the Mediterranean lands",
+          "woolens",
+          "timber"
+        ]
+      },
+      "carriers": [
+        "Genoese"
+      ],
+      "vessels": [
+        "galley"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "after 1275; regular by 1300",
+      "period_start": 1275,
+      "period_end": 1325,
+      "summary": "After 1275 Genoese merchants began sailing north-west from the strait around the bulge of Iberia into the North Atlantic; by 1300 their galleys made regular trips to ports in England and Flanders with goods from all the Mediterranean lands, returning with woolens, timber and other northern products. Dunn calls this the great maritime link-up between ocean and sea.",
+      "evidence": "explicit",
+      "pages": [
+        "p.18"
+      ],
+      "quotes": [
+        {
+          "text": "By 1300 both Genoese and Venetian galleys were making regular trips to ports in England and Flanders, carrying goods from all the Mediterranean lands and returning with woolens, timber, and other products of northern Europe.",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch01_venice_england_flanders",
+      "name": "Venetian galley route to England and Flanders",
+      "route_kind": "trade",
+      "waypoints": [
+        "venice",
+        "strait_of_gibraltar",
+        "london",
+        "flanders"
+      ],
+      "legs": [
+        {
+          "from": "venice",
+          "to": "strait_of_gibraltar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "london",
+          "mode": "sea_open",
+          "note": "English ports unnamed"
+        },
+        {
+          "from": "london",
+          "to": "flanders",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "goods from all the Mediterranean lands",
+          "woolens",
+          "timber"
+        ]
+      },
+      "carriers": [
+        "Venetians"
+      ],
+      "vessels": [
+        "galley"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "by 1300",
+      "period_start": 1300,
+      "period_end": 1325,
+      "summary": "By 1300 Venetian galleys, like the Genoese, were making regular trips through the strait to ports in England and Flanders, carrying Mediterranean goods and returning with woolens, timber and other products of northern Europe.",
+      "evidence": "explicit",
+      "pages": [
+        "p.18"
+      ],
+      "quotes": [
+        {
+          "text": "By 1300 both Genoese and Venetian galleys were making regular trips to ports in England and Flanders",
+          "page": "p.18"
+        }
+      ]
+    },
+    {
+      "key": "ch01_andalusian_migration_maghrib",
+      "name": "Migration of Andalusian scholars and craftsmen to North Africa",
+      "route_kind": "migration",
+      "waypoints": [
+        "al_andalus",
+        "strait_of_gibraltar",
+        "fez"
+      ],
+      "legs": [
+        {
+          "from": "al_andalus",
+          "to": "strait_of_gibraltar",
+          "mode": "land",
+          "note": "to the strait"
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "fez",
+          "mode": "land",
+          "note": "sea crossing, then overland to Fez and other cities"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Andalusian scholars and craftsmen"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "13th-15th c.",
+      "period_start": 1200,
+      "period_end": 1500,
+      "summary": "Besides the routine shuttling of scholars across the strait between Moroccan cities and the Nasrid sultanate, there was a long-run one-way migration of educated people from Andalusia to North Africa, accelerating with each surge of Christian power; arriving in sporadic streams between the thirteenth and fifteenth centuries, they enlivened Maghribi towns - Fez and other premier cities more than Tangier.",
+      "evidence": "explicit",
+      "pages": [
+        "p.25"
+      ],
+      "quotes": [
+        {
+          "text": "a pattern of one-way migration of educated people from Andalusia to North Africa",
+          "page": "p.25"
+        }
+      ]
+    }
+  ]
+}

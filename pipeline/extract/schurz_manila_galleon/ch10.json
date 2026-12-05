@@ -1,0 +1,628 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 10,
+    "label": "Chapter 10",
+    "title": "Officers of the Galleons",
+    "pdf_pages": [
+      411,
+      446
+    ],
+    "printed_pages": "scan 411-446",
+    "summary": "A chapter on personnel rather than routes: the general, admiral, pilots, accountant and overseer, master of the silver and troop officers of the galleons; the long quarrel between viceroy and governor over appointments (laws of 1599-1620, 1784, 1800); the sale of commands by the governors and the huge private gains of officers. It describes the scarce professional pilots (Urdaneta, Cabrera Bueno, Montero, Boncourt, Fraslin, Thomson, Juan Perez, Vicente Vila) and the crews of Spaniards, Filipinos and Lascars, their wages, desertion at Acapulco and sufferings on the long cold eastward passage. Route detail is incidental: the seven-month crossing, the return voyage with silver and troops, the road between Acapulco and Mexico, and a few named voyages and captures.",
+    "period_label": "1565-1800",
+    "period_start": 1565,
+    "period_end": 1800
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Where the governor named (and sold) the galleon commands, the richest gift in his power; seamen and pilots were chronically scarce here.",
+      "spices": [],
+      "pages": [
+        "scan 419-425",
+        "scan 429"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "Where officers and crews often left the galleon to trade in Mexico, wages were paid, seamen deserted or were fleeced by royal officials, and the viceroy filled vacant posts for the return voyage.",
+      "spices": [],
+      "pages": [
+        "scan 413",
+        "scan 417",
+        "scan 441-443"
+      ],
+      "quote": {
+        "text": "customary for the officers to leave the galleon at Acapulco to go to Mexico where they remained or went on to Spain with the proceeds of their sales.",
+        "page": "scan 417"
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [
+        "Mexico"
+      ],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "Seat of the viceroy, who long disputed the appointment of galleon officers with the governor; officers sold their goods here, and vagabonds were pressed here for the return crew.",
+      "spices": [],
+      "pages": [
+        "scan 413-419",
+        "scan 423",
+        "scan 443"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ternate",
+      "name": "Ternate",
+      "historical_names": [
+        "the Moluccas"
+      ],
+      "modern_location": "North Maluku, Indonesia",
+      "type": "production_region",
+      "lat": 0.79,
+      "lon": 127.37,
+      "coord_confidence": "region",
+      "role": "Stands for 'the Moluccas', whose garrisons, like those of the Philippines, were reinforced by troops carried on the return galleon.",
+      "spices": [],
+      "pages": [
+        "scan 411"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "japan_south_coast",
+      "name": "Japan (unnamed harbour)",
+      "historical_names": [
+        "a Japanese harbor"
+      ],
+      "modern_location": "Pacific coast of southern Japan (harbour not named in the text)",
+      "type": "region",
+      "lat": 33.4,
+      "lon": 133.6,
+      "coord_confidence": "region",
+      "role": "A Japanese harbour (not named) where Lope de Ulloa, general of the Espiritu Santo, saved his galleon from the fate of the San Felipe.",
+      "spices": [],
+      "pages": [
+        "scan 415"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch10_return_voyage_troops_silver",
+      "name": "Return galleon Acapulco-Manila with the silver master and troops",
+      "route_kind": "trade",
+      "waypoints": [
+        "mexico_city",
+        "acapulco",
+        "manila",
+        "ternate"
+      ],
+      "legs": [
+        {
+          "from": "mexico_city",
+          "to": "acapulco",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "ternate",
+          "mode": "sea_open",
+          "note": "implied: garrisons in the Moluccas"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver",
+          "troops and their officers"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal galleon carrying the registered silver and the military reinforcement (socorro).",
+      "period_label": "16th-18th c.",
+      "period_start": 1570,
+      "period_end": 1815,
+      "summary": "On the return voyage from Acapulco the galleon added a maestre de plata (master of the silver), an ensign, a sergeant-major and captains of the troops sent to reinforce the garrisons in the Philippines or the Moluccas; two or three hundred soldiers were sometimes carried from Mexico. The onward leg to the Moluccas is implied by the destination of the troops.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 411",
+        "scan 445"
+      ],
+      "quotes": [
+        {
+          "text": "and several captains of the troops carried to reinforce the garrisons in the Philippines or the Moluccas.",
+          "page": "scan 411"
+        },
+        {
+          "text": "however two or three hundred troops were sometimes carried from Mexico to reenforce the forces in the islands.",
+          "page": "scan 445"
+        }
+      ]
+    },
+    {
+      "key": "ch10_eastbound_crews",
+      "name": "The Manila-Acapulco passage as the crews knew it",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "officers' and seamen's private ventures (often a third of the cargo)"
+        ]
+      },
+      "carriers": [
+        "Spanish officers",
+        "Filipino and Lascar seamen"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "seven months or longer (1660)",
+      "method": "Officers bought their posts from the governor and traded on commission; pilots did the actual navigating.",
+      "period_label": "1584-c. 1800",
+      "period_start": 1584,
+      "period_end": 1800,
+      "summary": "The earlier galleons carried 60 to 100 men, the Santisima Trinidad 384; Spaniards were to Malays about one to two. The crossing took 'seven months or longer' (Governor Manrique, 1660); Filipinos from inland Luzon died of cold in the higher latitudes, 'three or four dead men' each dawn according to Rios Coronel, and were given half rations. A single passage could enrich everyone from boatswain to general (the commander clearing 50,000 to 200,000 pesos), which discouraged long service.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 423-427",
+        "scan 437-445"
+      ],
+      "quotes": [
+        {
+          "text": "\"On reaching Acapulco\", he says \" after a voyage of seven months or longer",
+          "page": "scan 443"
+        },
+        {
+          "text": "Malays, especially those from the interior of Luzon could not endure the cold of the higher latitudes.",
+          "page": "scan 443"
+        }
+      ]
+    },
+    {
+      "key": "ch10_espiritu_santo_japan",
+      "name": "The Espiritu Santo driven into a Japanese harbour under Lope de Ulloa",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "japan_south_coast",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "japan_south_coast",
+          "mode": "sea_open",
+          "note": "harbour not named"
+        },
+        {
+          "from": "japan_south_coast",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "implied"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon cargo"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleons Espiritu Santo, San Felipe"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "after 1597 (undated in the text)",
+      "period_start": 1597,
+      "period_end": 1604,
+      "summary": "Lope de Ulloa, a captain of the viceregal guard made second in command of a galleon at twenty-seven (Monterey's letter of 1597), later as general of the Espiritu Santo saved his ship in a Japanese harbour from the fate of the San Felipe. The harbour and year are not given; the continuation to Acapulco is implied.",
+      "evidence": "implied",
+      "pages": [
+        "scan 415"
+      ],
+      "quotes": [
+        {
+          "text": "Japanese harbor, by his resourcefulness and daring, from suffering the fate of the San Felipe",
+          "page": "scan 415"
+        }
+      ]
+    },
+    {
+      "key": "ch10_medina_new_route_1662",
+      "name": "An attempted new westward route to the islands, 1662",
+      "route_kind": "navigation",
+      "waypoints": [
+        "acapulco",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1662",
+      "period_start": 1662,
+      "period_end": 1662,
+      "summary": "In 1662 the viceroy removed the general Garcia del Fresno and put Andres de Medina in his place; when Medina ordered the pilot to try a new route to the islands those on board deposed him and reinstated Garcia. The proposed course is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 417"
+      ],
+      "quotes": [
+        {
+          "text": "ordered the pilot to try a new route to the islands those on board deposed him from command and reinstated Garcia",
+          "page": "scan 417"
+        }
+      ]
+    },
+    {
+      "key": "ch10_officers_acapulco_to_mexico",
+      "name": "Galleon officers leaving ship at Acapulco to sell in Mexico",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "officers' private merchandise",
+          "proceeds of sales"
+        ]
+      },
+      "carriers": [
+        "galleon officers"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private trade by officers; onward travel to Spain mentioned but not routed.",
+      "period_label": "1611-1769",
+      "period_start": 1611,
+      "period_end": 1769,
+      "summary": "Viceroy Salinas reported in 1611 that the officers customarily left the galleon at Acapulco for Mexico, where they stayed or went on to Spain with the proceeds of their sales; General Gonzalez de Ribero likewise deserted his ship to sell his goods in Mexico (Anda, 1769). The viceroy then had to supply officers for the westward voyage.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 417",
+        "scan 423"
+      ],
+      "quotes": [
+        {
+          "text": "customary for the officers to leave the galleon at Acapulco to go to Mexico where they remained or went on to Spain with the proceeds of their sales.",
+          "page": "scan 417"
+        }
+      ]
+    },
+    {
+      "key": "ch10_south_road_pressed_men",
+      "name": "Pressed men sent down the south road to Acapulco",
+      "route_kind": "migration",
+      "waypoints": [
+        "mexico_city",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "mexico_city",
+          "to": "acapulco",
+          "mode": "land",
+          "note": "starting point taken as the capital; the text says only 'the south road'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "impressed seamen"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1576 and later",
+      "period_start": 1576,
+      "period_end": 1660,
+      "summary": "When men were lacking to take the galleon back to Manila the press was used, and vagabonds and other men of no occupation were hurried over the south road to Acapulco to be mustered into the galleon (Viceroy Enriquez, 1576). Seventy of one commander's seventy-five native seamen had been hired away by Mexican Indians to teach palm-wine making.",
+      "evidence": "implied",
+      "pages": [
+        "scan 441-443"
+      ],
+      "quotes": [
+        {
+          "text": "over the south road to Acapulco to be mustered into the galleon.",
+          "page": "scan 443"
+        }
+      ]
+    },
+    {
+      "key": "ch10_santisima_trinidad_1755",
+      "name": "Boncourt pilots the Santisima Trinidad to Acapulco and back, 1755-56",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon cargo"
+        ]
+      },
+      "carriers": [
+        "Spanish, with French pilot"
+      ],
+      "vessels": [
+        "galleon Santisima Trinidad"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1755-1756",
+      "period_start": 1755,
+      "period_end": 1756,
+      "summary": "The French chief pilot Antoine Limarie Boncourt brought the great Santisima Trinidad to Acapulco in 1755 and took her back to Manila the next year. Foreign pilots (French, Irish, English, Portuguese, German) were common in spite of a cedula of 1696 against them.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 433"
+      ],
+      "quotes": [
+        {
+          "text": "who brought the great Santísima Trinidad to Acapulco in",
+          "page": "scan 433"
+        },
+        {
+          "text": "1755 and took her back to Manila the next year, was a Frenchman",
+          "page": "scan 433"
+        }
+      ]
+    },
+    {
+      "key": "ch10_fraslin_shorter_route",
+      "name": "The pilot Fraslin's shorter route to New Spain",
+      "route_kind": "navigation",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Pilots' practice and printed sailing directions.",
+      "period_label": "1565; c. 1750-1766",
+      "period_start": 1565,
+      "period_end": 1766,
+      "summary": "Le Gentil reports that the French pilot Fraslin (died 1766) let the galleons shorten the voyage considerably by carrying more sail and following a shorter route to New Spain. Urdaneta charted the eastern passage in 1565 and Cabrera Bueno's book (1734) supplemented his charts.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 431-433"
+      ],
+      "quotes": [
+        {
+          "text": "says that Fraslin had enabled the galleons to considerably shorten the voyage by increasing the spread of sail, by following a shorter route to New Spain.",
+          "page": "scan 433"
+        },
+        {
+          "text": "de la Cesa of the Pacific who charted the eastern passage in 1565. Cabrera",
+          "page": "scan 431"
+        }
+      ]
+    },
+    {
+      "key": "ch10_covadonga_anson",
+      "name": "The Covadonga under Montero taken by Anson",
+      "route_kind": "military",
+      "waypoints": [
+        "acapulco",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "place of capture not stated in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon lading"
+        ]
+      },
+      "carriers": [
+        "Spanish",
+        "English (Anson)"
+      ],
+      "vessels": [
+        "galleon Covadonga"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1743",
+      "period_start": 1743,
+      "period_end": 1743,
+      "summary": "Montero, the Portuguese general of the Covadonga, had crossed the Pacific sixteen times as pilot, admiral and general before his ship was taken by Anson (expediente of 1743-1753). Schurz adds that no galleon ever carried the 1200 men of whom the author of Anson's Voyage writes. Place and direction of the capture are not stated in this chapter.",
+      "evidence": "implied",
+      "pages": [
+        "scan 431",
+        "scan 437"
+      ],
+      "quotes": [
+        {
+          "text": "line as long as did Montero the general of the Covadonga",
+          "page": "scan 431"
+        },
+        {
+          "text": "was taken by Anson The first of the pilots was Andrés de Urdaneta",
+          "page": "scan 431"
+        }
+      ]
+    },
+    {
+      "key": "ch10_encarnacion_rogers",
+      "name": "Woodes Rogers's prisoners from the Encarnacion",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "place of capture not stated in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon lading"
+        ]
+      },
+      "carriers": [
+        "Spanish",
+        "English (Woodes Rogers)"
+      ],
+      "vessels": [
+        "Encarnacion"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "c. 1709-1712",
+      "period_start": 1709,
+      "period_end": 1712,
+      "summary": "Spanish prisoners from the Encarnacion told Woodes Rogers that the least subaltern gained 20,000 pesos by a voyage and the general seldom less than 150,000 or 200,000. The capture itself is only implied here, and its place is not given.",
+      "evidence": "implied",
+      "pages": [
+        "scan 425-427"
+      ],
+      "quotes": [
+        {
+          "text": "Encarnacion told him that while the most insignificant subaltern could gain",
+          "page": "scan 427"
+        }
+      ]
+    }
+  ]
+}

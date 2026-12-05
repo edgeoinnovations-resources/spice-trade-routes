@@ -1,0 +1,1468 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 23,
+  "label": "Chapter 23",
+  "title": "Stockfish and Spices",
+  "pdf_pages": [
+   421,
+   433
+  ],
+  "printed_pages": "432-446",
+  "summary": "After the Black Death the Hansa tightened into a 'Hansa of the Towns' (first Diet at Lübeck, 1356) and prospered by moving bulk foodstuffs by sea, while fighting Danes and the Vitalienbrüder pirates. The letters and accounts of the Veckinchusen brothers (found in a chest of peppercorns at Tallinn) show the working routes around 1390-1426: the Hanseatic sea route through the Øresund between Bruges and Lübeck, Flemish cloth and wine to Tallinn, Riga and Novgorod against Russian furs, rice from Bruges to Danzig, Bourgneuf and Livonian salt, and a loss-making overland 'Venice Company' sending furs, cloth and amber rosaries from Cologne through the south German cities to Venice. The last section describes Bergen: wind-dried cod (stockfish), butter, hides and furs from northern Norway and the Atlantic islands exchanged for English and, later, Baltic grain, and the growth of the Lübeck-run Kontor at the Bryggen. Despite the title, spices appear only in passing.",
+  "period_label": "1186-c. 1500 (mainly 1347-1440)",
+  "period_start": 1070,
+  "period_end": 1500
+ },
+ "places": [
+  {
+   "key": "lubeck",
+   "name": "Lübeck",
+   "historical_names": [
+    "Liubice",
+    "Alt-Lübeck"
+   ],
+   "modern_location": "Schleswig-Holstein, Germany",
+   "type": "port",
+   "lat": 53.87,
+   "lon": 10.69,
+   "coord_confidence": "exact",
+   "role": "De facto head of the Hansa: 54 of the 72 Diets held by 1480 met here; home of Sivert Veckinchusen; mother city of the Bergen Kontor and eastern end of the Hanseatic sea route from Bruges.",
+   "spices": [],
+   "pages": [
+    "p.432-433",
+    "p.436-441",
+    "p.444-446"
+   ],
+   "quote": {
+    "text": "‘the counter was a branch office of Lübeck’",
+    "page": "p.445"
+   }
+  },
+  {
+   "key": "bruges",
+   "name": "Bruges",
+   "historical_names": [],
+   "modern_location": "West Flanders, Belgium",
+   "type": "port",
+   "lat": 51.21,
+   "lon": 3.22,
+   "coord_confidence": "exact",
+   "role": "With Lübeck one of the two most important trading centres of northern Europe and its chief financial centre; Hansards lived dispersed across the city (Oosterlingenhuis begun 1478) and received Baltic rye, herring and furs. Its channels silted up and most communities moved to Antwerp around 1500.",
+   "spices": [],
+   "pages": [
+    "p.433",
+    "p.438-441"
+   ],
+   "quote": {
+    "text": "They therefore operated between the two most important trading centres of northern Europe, which were linked by the Hanseatic sea route through the Øresund.",
+    "page": "p.438"
+   }
+  },
+  {
+   "key": "danish_sound",
+   "name": "Danish Sound (Øresund)",
+   "historical_names": [
+    "Øresund",
+    "the Sound"
+   ],
+   "modern_location": "Denmark/Sweden",
+   "type": "strait",
+   "lat": 55.9,
+   "lon": 12.7,
+   "coord_confidence": "exact",
+   "role": "The passage through which the Hanseatic sea route between Bruges and Lübeck ran.",
+   "spices": [],
+   "pages": [
+    "p.438"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dordrecht",
+   "name": "Dordrecht",
+   "historical_names": [],
+   "modern_location": "South Holland, Netherlands",
+   "type": "port",
+   "lat": 51.81,
+   "lon": 4.67,
+   "coord_confidence": "exact",
+   "role": "Lesser rival of Bruges to which the Hansards moved their business in 1388 after losses in Bruges; Hildebrand Veckinchusen shipped cloth and wine from here in 1390.",
+   "spices": [],
+   "pages": [
+    "p.439"
+   ],
+   "quote": {
+    "text": "so in 1388 the Hansards did decamp to Dordrecht",
+    "page": "p.439"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "port",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "More accessible port favoured by Habsburg politics, to which most Hansards and other merchant communities moved from Bruges soon after 1500; Hildebrand Veckinchusen fled here from his creditors.",
+   "spices": [],
+   "pages": [
+    "p.438-439",
+    "p.441"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tallinn",
+   "name": "Tallinn (Reval)",
+   "historical_names": [
+    "Reval"
+   ],
+   "modern_location": "Estonia",
+   "type": "port",
+   "lat": 59.44,
+   "lon": 24.75,
+   "coord_confidence": "exact",
+   "role": "Hansa town outside the Empire; destination of Flemish cloth and wine (1390) and source of furs sent to Bruges. The Veckinchusen letters were found here in a chest filled with peppercorns.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.433",
+    "p.438-440"
+   ],
+   "quote": {
+    "text": "a pile of over 500 letters between members of the family was found buried in a mass of peppercorns within a chest",
+    "page": "p.438"
+   }
+  },
+  {
+   "key": "tartu",
+   "name": "Tartu (Dorpat)",
+   "historical_names": [
+    "Dorpat"
+   ],
+   "modern_location": "Estonia",
+   "type": "inland_city",
+   "lat": 58.38,
+   "lon": 26.72,
+   "coord_confidence": "exact",
+   "role": "Dorpat, the Estonian town from which the Veckinchusen brothers came and where they kept agents.",
+   "spices": [],
+   "pages": [
+    "p.438"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "riga",
+   "name": "Riga",
+   "historical_names": [],
+   "modern_location": "Latvia",
+   "type": "port",
+   "lat": 56.95,
+   "lon": 24.1,
+   "coord_confidence": "exact",
+   "role": "Most important of the newer east Baltic Hansa cities; home of Hildebrand Veckinchusen's bride and a stage on the way to Novgorod.",
+   "spices": [],
+   "pages": [
+    "p.433",
+    "p.436",
+    "p.438",
+    "p.440"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "novgorod",
+   "name": "Novgorod",
+   "historical_names": [
+    "New City"
+   ],
+   "modern_location": "Veliky Novgorod, Russia",
+   "type": "emporium",
+   "lat": 58.52,
+   "lon": 31.27,
+   "coord_confidence": "exact",
+   "role": "Site of the Hansa Kontor (Peterhof), where Hildebrand Veckinchusen sold thirteen bolts of Ypres cloth for 6,500 furs.",
+   "spices": [],
+   "pages": [
+    "p.440-441",
+    "p.445"
+   ],
+   "quote": {
+    "text": "These he sold for 6,500 furs",
+    "page": "p.440"
+   }
+  },
+  {
+   "key": "ypres",
+   "name": "Ypres",
+   "historical_names": [],
+   "modern_location": "West Flanders, Belgium",
+   "type": "inland_city",
+   "lat": 50.85,
+   "lon": 2.89,
+   "coord_confidence": "exact",
+   "role": "Flemish cloth town whose woollens, among the best Flanders produced, were taken to Novgorod.",
+   "spices": [],
+   "pages": [
+    "p.440"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "danzig",
+   "name": "Danzig (Gdańsk)",
+   "historical_names": [],
+   "modern_location": "Gdańsk, Poland",
+   "type": "port",
+   "lat": 54.35,
+   "lon": 18.66,
+   "coord_confidence": "exact",
+   "role": "Major Baltic member of the Hansa, sometimes challenging Lübeck; Veckinchusen agents worked here and rice was shipped here from Bruges.",
+   "spices": [],
+   "pages": [
+    "p.433",
+    "p.436",
+    "p.438",
+    "p.441"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cologne",
+   "name": "Cologne",
+   "historical_names": [],
+   "modern_location": "North Rhine-Westphalia, Germany",
+   "type": "inland_city",
+   "lat": 50.94,
+   "lon": 6.96,
+   "coord_confidence": "exact",
+   "role": "Dominant city of the Rhineland Hansa and the Hanseatic 'outlier' inland; seat of Sivert Veckinchusen's Venice Company; its region ferried wine downriver to the North Sea.",
+   "spices": [],
+   "pages": [
+    "p.433",
+    "p.438",
+    "p.441-442",
+    "p.444"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nuremberg",
+   "name": "Nuremberg",
+   "historical_names": [],
+   "modern_location": "Bavaria, Germany",
+   "type": "inland_city",
+   "lat": 49.45,
+   "lon": 11.08,
+   "coord_confidence": "exact",
+   "role": "Stands for the south German cities through which the Veckinchusens' overland ventures to Venice passed (the chapter does not name them individually).",
+   "spices": [],
+   "pages": [
+    "p.442"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "emporium",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Distant Italian market where the Veckinchusens had agents and to which their Venice Company sent furs, cloth and amber rosaries, misjudging demand.",
+   "spices": [],
+   "pages": [
+    "p.438",
+    "p.441-442"
+   ],
+   "quote": {
+    "text": "‘I wish I had never become involved in Venice,’ Sivert complained",
+    "page": "p.441"
+   }
+  },
+  {
+   "key": "prussia",
+   "name": "Prussia (Teutonic Order lands)",
+   "historical_names": [],
+   "modern_location": "Kaliningrad Oblast / northern Poland",
+   "type": "production_region",
+   "lat": 54.7,
+   "lon": 20.5,
+   "coord_confidence": "region",
+   "role": "Lands of the Teutonic Knights, who held the monopoly of Baltic amber.",
+   "spices": [],
+   "pages": [
+    "p.436-437",
+    "p.441"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bay_of_bourgneuf",
+   "name": "Bay of Bourgneuf",
+   "historical_names": [],
+   "modern_location": "Loire-Atlantique, France",
+   "type": "production_region",
+   "lat": 47.05,
+   "lon": -2.1,
+   "coord_confidence": "exact",
+   "role": "Usual source of salt collected by Hansa ships; in 1420 its salt was reported unavailable.",
+   "spices": [],
+   "pages": [
+    "p.441"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "stockholm",
+   "name": "Stockholm",
+   "historical_names": [],
+   "modern_location": "Sweden",
+   "type": "port",
+   "lat": 59.33,
+   "lon": 18.07,
+   "coord_confidence": "exact",
+   "role": "Boom city with a sizeable German community, kept supplied with food by the Vitalienbrüder during the Danish siege of 1392.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "kept Stockholm supplied with food during a Danish siege in 1392",
+    "page": "p.436"
+   }
+  },
+  {
+   "key": "visby",
+   "name": "Visby (Gotland)",
+   "historical_names": [
+    "Gotland"
+   ],
+   "modern_location": "Gotland, Sweden",
+   "type": "emporium",
+   "lat": 57.64,
+   "lon": 18.29,
+   "coord_confidence": "exact",
+   "role": "Gotland, base of the Vitalienbrüder pirates until the Teutonic Knights expelled them in 1394; sold to the Nordic crown fifteen years later.",
+   "spices": [],
+   "pages": [
+    "p.436-437"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "east_frisian_islands",
+   "name": "East Frisian islands",
+   "historical_names": [],
+   "modern_location": "Lower Saxony, Germany",
+   "type": "island",
+   "lat": 53.72,
+   "lon": 7.4,
+   "coord_confidence": "region",
+   "role": "North Sea refuge to which the Vitalienbrüder moved when the Baltic became too risky.",
+   "spices": [],
+   "pages": [
+    "p.437"
+   ],
+   "quote": {
+    "text": "they decamped to the East Frisian islands in the North Sea and carried on marauding there",
+    "page": "p.437"
+   }
+  },
+  {
+   "key": "hamburg",
+   "name": "Hamburg",
+   "historical_names": [],
+   "modern_location": "Germany",
+   "type": "port",
+   "lat": 53.55,
+   "lon": 9.99,
+   "coord_confidence": "exact",
+   "role": "City whose citizens executed Klaus Störtebeker and dozens of his companions about 1400; also represented in the Bergen Kontor.",
+   "spices": [],
+   "pages": [
+    "p.437",
+    "p.445"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "skania_fairs",
+   "name": "Skania herring fairs (Skanör-Falsterbo)",
+   "historical_names": [
+    "Skania"
+   ],
+   "modern_location": "Skåne, Sweden",
+   "type": "emporium",
+   "lat": 55.41,
+   "lon": 12.85,
+   "coord_confidence": "exact",
+   "role": "Skania herring fisheries, threatened by the Vitalienbrüder so that supplies faltered for a few years, prompting a search for North Sea herring.",
+   "spices": [],
+   "pages": [
+    "p.436"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bergen",
+   "name": "Bergen",
+   "historical_names": [],
+   "modern_location": "Norway",
+   "type": "emporium",
+   "lat": 60.39,
+   "lon": 5.32,
+   "coord_confidence": "exact",
+   "role": "Royal town and 'natural gateway' for furs, fish, seal products and the Iceland traffic; seat of the Hansa Kontor (formed before 1365) in the Bryggen wharves, with about 3,000 Germans among 14,000 inhabitants around 1400.",
+   "spices": [],
+   "pages": [
+    "p.437",
+    "p.442-446"
+   ],
+   "quote": {
+    "text": "it was already the harbour to which ships moving back and forth to Iceland would come",
+    "page": "p.443"
+   }
+  },
+  {
+   "key": "north_norway",
+   "name": "Northern Norway (cod fisheries)",
+   "historical_names": [],
+   "modern_location": "Lofoten, Norway",
+   "type": "production_region",
+   "lat": 68.2,
+   "lon": 14.4,
+   "coord_confidence": "region",
+   "role": "Cod fisheries of northern Norway, where fish were wind-dried in little harbours into stockfish; Hansa merchants were forbidden (1295) to travel north of Bergen.",
+   "spices": [],
+   "pages": [
+    "p.442",
+    "p.444"
+   ],
+   "quote": {
+    "text": "they were forbidden from travelling north of Bergen into the land where Norwegian traders obtained their wares",
+    "page": "p.444"
+   }
+  },
+  {
+   "key": "iceland",
+   "name": "Iceland",
+   "historical_names": [],
+   "modern_location": "Iceland",
+   "type": "island",
+   "lat": 64.15,
+   "lon": -21.94,
+   "coord_confidence": "region",
+   "role": "Atlantic island whose ships came to Bergen and off which cod could be caught.",
+   "spices": [],
+   "pages": [
+    "p.442-444"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "faroes",
+   "name": "Faroe Islands",
+   "historical_names": [],
+   "modern_location": "Faroe Islands",
+   "type": "island",
+   "lat": 62.01,
+   "lon": -6.77,
+   "coord_confidence": "region",
+   "role": "North Atlantic islands whose traders King Sverre thanked at Bergen in 1186.",
+   "spices": [],
+   "pages": [
+    "p.444"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "orkney_shetland",
+   "name": "Orkney and Shetland",
+   "historical_names": [],
+   "modern_location": "Scotland, UK",
+   "type": "island",
+   "lat": 59.5,
+   "lon": -2.3,
+   "coord_confidence": "region",
+   "role": "Orkney, whose traders King Sverre thanked at Bergen in 1186.",
+   "spices": [],
+   "pages": [
+    "p.444"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "greenland",
+   "name": "Greenland (Norse settlements)",
+   "historical_names": [],
+   "modern_location": "South Greenland",
+   "type": "region",
+   "lat": 60.9,
+   "lon": -45.8,
+   "coord_confidence": "region",
+   "role": "Probable source of the walrus tusks implied by an inscribed walrus skull found at Bergen; cod could also be caught off it.",
+   "spices": [],
+   "pages": [
+    "p.442-443"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "england_east_coast",
+   "name": "England (east coast)",
+   "historical_names": [],
+   "modern_location": "England, UK",
+   "type": "region",
+   "lat": 52.95,
+   "lon": 0.5,
+   "coord_confidence": "region",
+   "role": "England, whose wheat, barley, honey, flour and cloth were regularly exported to Bergen in the twelfth and thirteenth centuries.",
+   "spices": [],
+   "pages": [
+    "p.444"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch23_bruges_lubeck_sound",
+   "name": "Hanseatic sea route between Bruges and Lübeck through the Øresund",
+   "route_kind": "trade",
+   "waypoints": [
+    "lubeck",
+    "danish_sound",
+    "bruges"
+   ],
+   "legs": [
+    {
+     "from": "lubeck",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "danish_sound",
+     "to": "bruges",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Baltic rye",
+     "herring",
+     "furs"
+    ]
+   },
+   "carriers": [
+    "Hansards"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Regular Hanseatic shipping between the two chief trading centres of northern Europe; bills were settled at Bruges.",
+   "period_label": "late 14th-15th c.",
+   "period_start": 1356,
+   "period_end": 1500,
+   "summary": "The Veckinchusens operated between Bruges and Lübeck, linked by the Hanseatic sea route through the Sound. Large amounts of Baltic rye and herring reached Bruges, and Sivert later judged that the family should have kept to the sea trade from Bruges to the eastern Baltic.",
+   "evidence": "explicit",
+   "pages": [
+    "p.438-439",
+    "p.441"
+   ],
+   "quotes": [
+    {
+     "text": "which were linked by the Hanseatic sea route through the Øresund",
+     "page": "p.438"
+    },
+    {
+     "text": "the arrival of large amounts of Baltic rye and herring did help to keep the citizens well fed",
+     "page": "p.439"
+    }
+   ]
+  },
+  {
+   "key": "ch23_dordrecht_tallinn",
+   "name": "Flemish cloth and wine from Dordrecht to Tallinn, 1390",
+   "route_kind": "trade",
+   "waypoints": [
+    "dordrecht",
+    "danish_sound",
+    "tallinn"
+   ],
+   "legs": [
+    {
+     "from": "dordrecht",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "passage of the Sound implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "tallinn",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Flemish cloth",
+     "wine"
+    ]
+   },
+   "carriers": [
+    "Hildebrand Veckinchusen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Consignment trade by a Hansa merchant during the Hansards' withdrawal from Bruges.",
+   "period_label": "1390",
+   "period_start": 1390,
+   "period_end": 1390,
+   "summary": "During the Hansa's move to Dordrecht, Hildebrand Veckinchusen was there in 1390 sending Flemish cloth and a fair amount of wine all the way to Tallinn. The passage of the Sound is implied.",
+   "evidence": "explicit",
+   "pages": [
+    "p.439"
+   ],
+   "quotes": [
+    {
+     "text": "in 1390 Hildebrand Veckinchusen was there, sending Flemish cloth and a fair amount of wine all the way to Tallinn",
+     "page": "p.439"
+    }
+   ]
+  },
+  {
+   "key": "ch23_hansa_leaves_bruges",
+   "name": "Hansa transfer of business from Bruges to Dordrecht, 1388",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "bruges",
+    "dordrecht"
+   ],
+   "legs": [
+    {
+     "from": "bruges",
+     "to": "dordrecht",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Hansards"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Collective withdrawal of the Hansa community to force compensation and restoration of rights.",
+   "period_label": "1388-c. 1392",
+   "period_start": 1388,
+   "period_end": 1392,
+   "summary": "After losing property and lives in Bruges in the 1380s and being refused compensation by Philip the Bold, the Hansards moved to Dordrecht in 1388; relations with Bruges were restored after a couple more years.",
+   "evidence": "explicit",
+   "pages": [
+    "p.433",
+    "p.439"
+   ],
+   "quotes": [
+    {
+     "text": "the Hanseatic merchants were thinking seriously about moving their business away from Bruges, northwards towards Dordrecht",
+     "page": "p.439"
+    }
+   ]
+  },
+  {
+   "key": "ch23_bruges_to_antwerp",
+   "name": "Shift of merchant communities from Bruges to Antwerp",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "bruges",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "bruges",
+     "to": "antwerp",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Hansards",
+    "other foreign merchant communities"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relocation as Bruges's water channels silted up.",
+   "period_label": "soon after 1500",
+   "period_start": 1500,
+   "period_end": 1520,
+   "summary": "Around 1500 many nations had houses in Bruges, but most of them, including most Hansards, moved to Antwerp a few years later as the channels to the sea silted up and Habsburg ascendancy favoured the more accessible port.",
+   "evidence": "explicit",
+   "pages": [
+    "p.438-439"
+   ],
+   "quotes": [
+    {
+     "text": "Bruges became less attractive for business as the water channels leading to the open sea silted up",
+     "page": "p.438"
+    }
+   ]
+  },
+  {
+   "key": "ch23_ypres_cloth_novgorod",
+   "name": "Ypres cloth from Bruges via Riga to Novgorod",
+   "route_kind": "trade",
+   "waypoints": [
+    "bruges",
+    "danish_sound",
+    "riga",
+    "novgorod"
+   ],
+   "legs": [
+    {
+     "from": "bruges",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "riga",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "riga",
+     "to": "novgorod",
+     "mode": "land",
+     "note": "route beyond Riga not described"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Ypres woollen cloth (13 bolts)",
+     "furs (6,500, return)"
+    ]
+   },
+   "carriers": [
+    "Hildebrand Veckinchusen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Cloth sold for furs at the Hansa Kontor in Novgorod.",
+   "period_label": "c. 1395-1400",
+   "period_start": 1392,
+   "period_end": 1402,
+   "summary": "Going to Riga for his wedding let Hildebrand Veckinchusen experience the route to Novgorod, where he sold thirteen bolts of fine Ypres cloth for 6,500 furs, a measure of the value of Flemish cloth and the abundance of Russian skins. The stages between Flanders and Riga are implied.",
+   "evidence": "explicit",
+   "pages": [
+    "p.440"
+   ],
+   "quotes": [
+    {
+     "text": "where he brought for sale thirteen bolts of cloth of Ypres, in other words a sizeable quantity of some of the best woollen cloth Flanders looms were then producing",
+     "page": "p.440"
+    }
+   ]
+  },
+  {
+   "key": "ch23_estonia_furs_bruges",
+   "name": "Furs from Estonia to Bruges",
+   "route_kind": "trade",
+   "waypoints": [
+    "tallinn",
+    "danish_sound",
+    "bruges"
+   ],
+   "legs": [
+    {
+     "from": "tallinn",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "Estonian port not named; passage of the Sound implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "bruges",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "furs (15,000 in one consignment)"
+    ]
+   },
+   "carriers": [
+    "Sivert Veckinchusen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Forwarding between family partners; profits of 15-20 per cent in good years.",
+   "period_label": "c. 1400",
+   "period_start": 1395,
+   "period_end": 1410,
+   "summary": "Sivert Veckinchusen forwarded 15,000 furs from Estonia to Bruges, where Hildebrand had re-established himself by 1402. The Estonian port is not named (Tallinn is assumed).",
+   "evidence": "explicit",
+   "pages": [
+    "p.440"
+   ],
+   "quotes": [
+    {
+     "text": "On another occasion his brother Sivert forwarded 15,000 furs from Estonia to Bruges",
+     "page": "p.440"
+    }
+   ]
+  },
+  {
+   "key": "ch23_venice_company",
+   "name": "The Veckinchusens' overland 'Venice Company'",
+   "route_kind": "trade",
+   "waypoints": [
+    "cologne",
+    "nuremberg",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "cologne",
+     "to": "nuremberg",
+     "mode": "land",
+     "note": "south German cities (not individually named)"
+    },
+    {
+     "from": "nuremberg",
+     "to": "venice",
+     "mode": "land",
+     "note": "across the Alps"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "furs",
+     "cloth",
+     "rosaries of Baltic amber"
+    ]
+   },
+   "carriers": [
+    "Sivert and Hildebrand Veckinchusen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Company (venedyesche selskop) based in Cologne trading overland with Italy; return goods were brought to Lübeck and the north by sea and overland.",
+   "period_label": "c. 1408-1418",
+   "period_start": 1408,
+   "period_end": 1420,
+   "summary": "Exiled to Cologne, Sivert set up a Venice Company supplying the Italians with furs, cloth and amber rosaries. They were cheated, chose return goods badly and misjudged Venetian demand; Abulafia calls these 'mistaken ventures overland through the south German cities to Venice'. Individual south German cities are not named in this chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.441-442"
+   ],
+   "quotes": [
+    {
+     "text": "setting up a venedyesche selskop, or ‘Venice Company’, in Cologne that supplied the Italians with furs, cloth and rosaries made from Baltic amber (a monopoly of the Teutonic Knights)",
+     "page": "p.441"
+    },
+    {
+     "text": "their mistaken ventures overland through the south German cities to Venice",
+     "page": "p.442"
+    }
+   ]
+  },
+  {
+   "key": "ch23_amber_to_venice",
+   "name": "Baltic amber from Prussia towards Cologne and Venice",
+   "route_kind": "trade",
+   "waypoints": [
+    "prussia",
+    "lubeck",
+    "cologne"
+   ],
+   "legs": [
+    {
+     "from": "prussia",
+     "to": "lubeck",
+     "mode": "sea_coastal",
+     "note": "implied"
+    },
+    {
+     "from": "lubeck",
+     "to": "cologne",
+     "mode": "land",
+     "note": "implied"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "amber (worked into rosaries)"
+    ]
+   },
+   "carriers": [
+    "Teutonic Knights",
+    "Hansa merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Amber was a monopoly of the Teutonic Knights.",
+   "period_label": "early 15th c.",
+   "period_start": 1400,
+   "period_end": 1420,
+   "summary": "The rosaries sold by the Venice Company were made of Baltic amber, a monopoly of the Teutonic Knights; how the amber reached Cologne is not described.",
+   "evidence": "implied",
+   "pages": [
+    "p.441"
+   ],
+   "quotes": [
+    {
+     "text": "rosaries made from Baltic amber (a monopoly of the Teutonic Knights)",
+     "page": "p.441"
+    }
+   ]
+  },
+  {
+   "key": "ch23_bruges_danzig_rice",
+   "name": "Rice and cloth from Bruges to Danzig and Livonia",
+   "route_kind": "trade",
+   "waypoints": [
+    "bruges",
+    "danish_sound",
+    "danzig",
+    "riga"
+   ],
+   "legs": [
+    {
+     "from": "bruges",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "danzig",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "danzig",
+     "to": "riga",
+     "mode": "sea_coastal",
+     "note": "Livonia (Riga stands for it)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rice",
+     "woollen cloth"
+    ]
+   },
+   "carriers": [
+    "Veckinchusen family"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sea trade from Bruges to the eastern Baltic; cargo losses from damp and moths.",
+   "period_label": "c. 1408-1418",
+   "period_start": 1408,
+   "period_end": 1418,
+   "summary": "Even the family's Baltic trade went badly: woollen cloth sent to Livonia arrived moth-eaten and rice carried from Bruges to Danzig was waterlogged, in a decade of saturated markets and poor profits.",
+   "evidence": "explicit",
+   "pages": [
+    "p.441"
+   ],
+   "quotes": [
+    {
+     "text": "woollen cloth despatched to Livonia was found to be riddled with moth-holes; and rice carried from Bruges to Danzig became waterlogged",
+     "page": "p.441"
+    }
+   ]
+  },
+  {
+   "key": "ch23_salt_bourgneuf_livonia",
+   "name": "Salt for Lübeck: Bay of Bourgneuf and the Livonian substitute of 1420",
+   "route_kind": "trade",
+   "waypoints": [
+    "bay_of_bourgneuf",
+    "danish_sound",
+    "riga",
+    "lubeck"
+   ],
+   "legs": [
+    {
+     "from": "bay_of_bourgneuf",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "normal supply of bay salt (implied)"
+    },
+    {
+     "from": "danish_sound",
+     "to": "riga",
+     "mode": "sea_coastal",
+     "note": "to the Baltic (implied)"
+    },
+    {
+     "from": "riga",
+     "to": "lubeck",
+     "mode": "sea_coastal",
+     "note": "1420 attempt, Livonia westwards to Lübeck"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "salt"
+    ]
+   },
+   "carriers": [
+    "Hansa merchants",
+    "Hildebrand Veckinchusen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bay salt normally collected in western France; in 1420 a failed attempt to corner Livonian salt stocks and send them west.",
+   "period_label": "1420",
+   "period_start": 1400,
+   "period_end": 1420,
+   "summary": "Hearing in 1420 that the salt normally collected in the Bay of Bourgneuf was unavailable, Hildebrand tried to buy up Livonia's salt and send it westwards to Lübeck, but poor information and competitors defeated him. The waypoints join the normal Bourgneuf supply and the 1420 Livonia-Lübeck shipment.",
+   "evidence": "explicit",
+   "pages": [
+    "p.441"
+   ],
+   "quotes": [
+    {
+     "text": "he thought he could restore his fortunes by snapping up the salt supplies of Livonia and sending them westwards towards Lübeck",
+     "page": "p.441"
+    }
+   ]
+  },
+  {
+   "key": "ch23_vitalienbruder",
+   "name": "The Vitalienbrüder: from Stockholm and Gotland to the East Frisian islands",
+   "route_kind": "military",
+   "waypoints": [
+    "stockholm",
+    "visby",
+    "danish_sound",
+    "east_frisian_islands"
+   ],
+   "legs": [
+    {
+     "from": "stockholm",
+     "to": "visby",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "visby",
+     "to": "danish_sound",
+     "mode": "sea_open",
+     "note": "implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "east_frisian_islands",
+     "mode": "sea_coastal",
+     "note": "implied"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "victuals for besieged Stockholm"
+    ]
+   },
+   "carriers": [
+    "Vitalienbrüder (Victual Brothers)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Privateering turned piracy against Hanseatic and other shipping.",
+   "period_label": "1392-c. 1400",
+   "period_start": 1392,
+   "period_end": 1400,
+   "summary": "Privateers who had kept Stockholm fed during the Danish siege of 1392 then preyed on Baltic shipping, threatening the herring fisheries; expelled from Gotland by the Teutonic Knights in 1394, they moved to the East Frisian islands, and Störtebeker was executed at Hamburg about 1400.",
+   "evidence": "explicit",
+   "pages": [
+    "p.436-437"
+   ],
+   "quotes": [
+    {
+     "text": "When conditions in the Baltic became too risky, they decamped to the East Frisian islands in the North Sea and carried on marauding there.",
+     "page": "p.437"
+    }
+   ]
+  },
+  {
+   "key": "ch23_stockfish_bergen",
+   "name": "Stockfish from northern Norway through Bergen to the Hansa towns",
+   "route_kind": "trade",
+   "waypoints": [
+    "north_norway",
+    "bergen",
+    "lubeck"
+   ],
+   "legs": [
+    {
+     "from": "north_norway",
+     "to": "bergen",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bergen",
+     "to": "lubeck",
+     "mode": "sea_coastal",
+     "note": "destination implied"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "stockfish (wind-dried cod)",
+     "butter",
+     "hides",
+     "furs",
+     "seal products"
+    ]
+   },
+   "carriers": [
+    "Norwegian traders (north of Bergen)",
+    "Hansa merchants (mainly Lübeckers)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Norwegians brought the wares of the north to Bergen; Germans, barred from going north, exported them through the Kontor.",
+   "period_label": "12th-15th c.",
+   "period_start": 1186,
+   "period_end": 1500,
+   "summary": "Wind-dried cod from little harbours along the Norwegian coast kept for years and met post-plague demand for protein. Bergen was already the exchange for the products of the north before the Germans made it their base; from 1295 they could not go north of Bergen. The onward destination (Lübeck) is implied by the Kontor being 'a branch office of Lübeck'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.442-445"
+   ],
+   "quotes": [
+    {
+     "text": "the development of wind-drying in little harbours along the coast of Norway, where Atlantic winds turned the supple flesh of these large fish into leathery triangular slabs, created an article of trade that lasted for years without rotting",
+     "page": "p.442"
+    }
+   ]
+  },
+  {
+   "key": "ch23_baltic_grain_bergen",
+   "name": "Baltic rye, flour and malt to Bergen",
+   "route_kind": "trade",
+   "waypoints": [
+    "lubeck",
+    "danish_sound",
+    "bergen"
+   ],
+   "legs": [
+    {
+     "from": "lubeck",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "bergen",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rye",
+     "flour",
+     "malt",
+     "wheat"
+    ]
+   },
+   "carriers": [
+    "Hansa merchants (Lübeckers)"
+   ],
+   "vessels": [],
+   "seasonality": "Arrival by sea each spring; winter restrictions between the Cross Masses (14 September to 30 May).",
+   "duration": "",
+   "method": "Grain imports were made a condition of exporting fish: from 1295 winter-sitters who brought no flour, malt or rye could buy no butter, furs or dried fish between 14 September and 30 May.",
+   "period_label": "1278-15th c.",
+   "period_start": 1278,
+   "period_end": 1500,
+   "summary": "As England grew reluctant to export grain, Norway's kings welcomed the Germans and 'Baltic rye was turning into black gold'; dairy products and fish were exchanged for imported rye and wheat. Merchants arrived by sea each spring. The passage of the Sound is implied.",
+   "evidence": "explicit",
+   "pages": [
+    "p.442",
+    "p.444-445"
+   ],
+   "quotes": [
+    {
+     "text": "‘such foreigners as sit here during the winter and do not bring flour, malt or rye, shall purchase neither butter, furs nor dried fish between the Cross Masses’",
+     "page": "p.445"
+    }
+   ]
+  },
+  {
+   "key": "ch23_english_grain_bergen",
+   "name": "English grain and cloth to Bergen",
+   "route_kind": "trade",
+   "waypoints": [
+    "england_east_coast",
+    "bergen"
+   ],
+   "legs": [
+    {
+     "from": "england_east_coast",
+     "to": "bergen",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "wheat",
+     "barley",
+     "honey",
+     "flour",
+     "cloth",
+     "linen",
+     "flax",
+     "wax",
+     "kettles"
+    ]
+   },
+   "carriers": [
+    "Englishmen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "12th-13th c.",
+   "period_start": 1100,
+   "period_end": 1300,
+   "summary": "In the twelfth and thirteenth centuries English wheat and barley were regularly exported to Bergen; King Sverre thanked the Englishmen in 1186. Rising population later made England reluctant to export grain. English ports are not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.444"
+   ],
+   "quotes": [
+    {
+     "text": "In the twelfth and thirteenth centuries English wheat and barley were regularly exported to Bergen.",
+     "page": "p.444"
+    }
+   ]
+  },
+  {
+   "key": "ch23_atlantic_islands_bergen",
+   "name": "North Atlantic islands to Bergen",
+   "route_kind": "trade",
+   "waypoints": [
+    "greenland",
+    "iceland",
+    "faroes",
+    "orkney_shetland",
+    "bergen"
+   ],
+   "legs": [
+    {
+     "from": "greenland",
+     "to": "iceland",
+     "mode": "sea_open",
+     "note": "implied (walrus skull)"
+    },
+    {
+     "from": "iceland",
+     "to": "faroes",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "faroes",
+     "to": "orkney_shetland",
+     "mode": "sea_open",
+     "note": "islands named as separate origins"
+    },
+    {
+     "from": "orkney_shetland",
+     "to": "bergen",
+     "mode": "sea_open",
+     "note": "islands named as separate origins"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "walrus tusks (Greenland, implied)",
+     "fish",
+     "'such things as we cannot do without'"
+    ]
+   },
+   "carriers": [
+    "Icelanders",
+    "Faroese",
+    "Orcadians",
+    "Norwegians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Bergen as the 'nodal point of trans-shipment' for the Atlantic islands.",
+   "period_label": "12th-14th c.",
+   "period_start": 1120,
+   "period_end": 1400,
+   "summary": "Bergen was the harbour for ships going back and forth to Iceland, and King Sverre in 1186 thanked those who came from all the north Atlantic islands such as the Faroes and Orkney. A walrus skull inscribed in runes suggests tusks arriving from Greenland. The islands are listed, not described as a single itinerary.",
+   "evidence": "explicit",
+   "pages": [
+    "p.443-444"
+   ],
+   "quotes": [
+    {
+     "text": "who had come from all the north Atlantic islands, such as the Faroes and Orkney",
+     "page": "p.444"
+    }
+   ]
+  },
+  {
+   "key": "ch23_rhine_wine_bergen",
+   "name": "German wine from the Rhineland to Bergen",
+   "route_kind": "trade",
+   "waypoints": [
+    "cologne",
+    "dordrecht",
+    "bergen"
+   ],
+   "legs": [
+    {
+     "from": "cologne",
+     "to": "dordrecht",
+     "mode": "river",
+     "note": "down the Rhine; Dordrecht only marks the river mouth and is not named for this route"
+    },
+    {
+     "from": "dordrecht",
+     "to": "bergen",
+     "mode": "sea_open",
+     "note": "across the North Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "wine"
+    ]
+   },
+   "carriers": [
+    "German merchants (Cologne and neighbours)"
+   ],
+   "vessels": [
+    "'great boats'"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Wine ferried down the Rhine and fed into the North Sea networks of the early Hansa; butter and codfish taken away.",
+   "period_label": "c. 1186",
+   "period_start": 1186,
+   "period_end": 1200,
+   "summary": "King Sverre's speech of 1186 complained that the Germans took away butter and codfish and brought wine; Abulafia sees a hint that the German network reached the vineyards of central Germany, with Cologne and its neighbours ferrying wine downriver into the North Sea.",
+   "evidence": "implied",
+   "pages": [
+    "p.444"
+   ],
+   "quotes": [
+    {
+     "text": "Cologne and its neighbours would have ferried the wine downriver, where it would have been pumped into the North Sea networks of the early Hansa",
+     "page": "p.444"
+    }
+   ]
+  }
+ ]
+}

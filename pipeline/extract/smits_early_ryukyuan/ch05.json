@@ -1,0 +1,1415 @@
+{
+ "book_id": "smits_early_ryukyuan",
+ "chapter": {
+  "number": 5,
+  "label": "Chapter 5",
+  "title": "Spokes and Hubs: Modeling East China Sea Regional Trade",
+  "pdf_pages": [
+   119,
+   129
+  ],
+  "printed_pages": "106-116",
+  "summary": "Smits models early gusuku-era trade (11th to early 13th c.) as hubs and spokes. Hakata was the main hub, linked to Korea via Iki and Tsushima, to Ningbo directly across the East China Sea via Ojika in the Gotō Islands, and to Fuzhou by the 'southern islands route' through Okinawa and the northern Ryukyus. The 'Northern Tier' islands (Kikaijima with its Gusuku site, Amami-Ōshima, Tokunoshima) formed the Ryukyu hub, tied north to Mottaimatsu on the Satsuma Peninsula and Hakata (Chinese and Korean ceramics, Nishisonogi soapstone cauldrons against shells and other southern products) and south to Okinawa, Miyako and Yaeyama (kamuiyaki, glazed ware, iron). From the late 12th century the Hakata-Northern Tier spoke declined, Okinawa replaced Kikaijima as the centre, and a possible Korea-Northern Tier link is inferred from Korean kiln and iron technology.",
+  "period_label": "11th - early 13th c. (early gusuku era)",
+  "period_start": 1000,
+  "period_end": 1300
+ },
+ "places": [
+  {
+   "key": "hakata",
+   "name": "Hakata",
+   "historical_names": [
+    "Hakata-tsu"
+   ],
+   "modern_location": "Fukuoka, Japan",
+   "type": "port",
+   "lat": 33.6,
+   "lon": 130.4,
+   "coord_confidence": "exact",
+   "role": "Kyushu's most important port from the mid-to-late 11th c., with a resident Chinese merchant community (Japan's earliest Chinatown); gateway for Chinese and Korean goods into Japan and the Ryukyus and base for trade reaching from Tōhoku to the Ryukyu Islands.",
+   "spices": [
+    "incense"
+   ],
+   "pages": [
+    "p.106",
+    "p.108-110"
+   ],
+   "quote": {
+    "text": "The Chinese merchant community in Hakata composed Japan’s earliest Chinatown.",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "dazaifu",
+   "name": "Dazaifu (Kōrokan)",
+   "historical_names": [],
+   "modern_location": "Fukuoka Prefecture, Japan",
+   "type": "inland_city",
+   "lat": 33.51,
+   "lon": 130.52,
+   "coord_confidence": "exact",
+   "role": "Its Kōrokan lodged foreign envoys until about the mid-11th c.; it faded as Hakata rose.",
+   "spices": [],
+   "pages": [
+    "p.106"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "iki",
+   "name": "Iki Island",
+   "historical_names": [],
+   "modern_location": "Nagasaki Prefecture, Japan",
+   "type": "island",
+   "lat": 33.78,
+   "lon": 129.72,
+   "coord_confidence": "exact",
+   "role": "Stepping stone, with Tsushima, on the Hakata-Korea spoke.",
+   "spices": [],
+   "pages": [
+    "p.108"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tsushima",
+   "name": "Tsushima",
+   "historical_names": [],
+   "modern_location": "Nagasaki Prefecture, Japan",
+   "type": "island",
+   "lat": 34.4,
+   "lon": 129.3,
+   "coord_confidence": "exact",
+   "role": "Stepping stone on the Hakata-Korea spoke and one of the usual segments by which Koreans reached the Ryukyus.",
+   "spices": [],
+   "pages": [
+    "p.108",
+    "p.115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pusan",
+   "name": "Busan",
+   "historical_names": [
+    "Pusan"
+   ],
+   "modern_location": "Busan, South Korea",
+   "type": "port",
+   "lat": 35.1,
+   "lon": 129.04,
+   "coord_confidence": "exact",
+   "role": "Korean end of the usual segments Busan-Tsushima-Hakata-western Kyushu-Kikaijima/Tokunoshima.",
+   "spices": [],
+   "pages": [
+    "p.115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ningbo",
+   "name": "Ningbo",
+   "historical_names": [
+    "Níngbō"
+   ],
+   "modern_location": "Zhejiang, China",
+   "type": "port",
+   "lat": 29.87,
+   "lon": 121.55,
+   "coord_confidence": "exact",
+   "role": "Chinese terminus of the direct East China Sea route to Hakata, as short as one week with monsoon winds.",
+   "spices": [],
+   "pages": [
+    "p.108-109"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ojika",
+   "name": "Ojika (Maegata harbor), Gotō Islands",
+   "historical_names": [],
+   "modern_location": "Nagasaki Prefecture, Japan",
+   "type": "island",
+   "lat": 33.19,
+   "lon": 129.06,
+   "coord_confidence": "exact",
+   "role": "Small island in the Gotō group; anchor stones and Chinese ceramics from Maegata harbor show it was a pivotal anchorage on the Ningbo-Hakata route.",
+   "spices": [],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "It is now clear that the island was a pivotal anchorage along a trade route",
+    "page": "p.109"
+   }
+  },
+  {
+   "key": "fuzhou",
+   "name": "Fuzhou",
+   "historical_names": [
+    "Fúzhōu"
+   ],
+   "modern_location": "Fujian, China",
+   "type": "port",
+   "lat": 26.07,
+   "lon": 119.3,
+   "coord_confidence": "exact",
+   "role": "Southern Chinese start of the southern islands route to Okinawa, the northern Ryukyus and Hakata early in the gusuku era.",
+   "spices": [],
+   "pages": [
+    "p.109"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Quanzhou",
+   "historical_names": [
+    "Quánzhōu"
+   ],
+   "modern_location": "Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "Song history places 'Liúqiú' (Taiwan) east of Quanzhou; villages in Quanzhou were raided in 1174-1189 by marauders Smits identifies with the southern Ryukyus.",
+   "spices": [],
+   "pages": [
+    "p.114"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "western_kyushu",
+   "name": "Western Kyushu coast",
+   "historical_names": [
+    "Higo and Satsuma coasts"
+   ],
+   "modern_location": "Kumamoto/Kagoshima/Nagasaki Prefectures, Japan",
+   "type": "region",
+   "lat": 32.75,
+   "lon": 129.85,
+   "coord_confidence": "region",
+   "role": "Coast along which ships sailed between the Satsuma Peninsula and Hakata; some twenty coastal places with Tōbō/Karabō ('Chinatown') names where Hakata-bound Chinese ships probably stopped.",
+   "spices": [],
+   "pages": [
+    "p.106",
+    "p.109-110",
+    "p.115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nishisonogi",
+   "name": "Nishisonogi Peninsula",
+   "historical_names": [],
+   "modern_location": "Nagasaki Prefecture, Japan",
+   "type": "production_region",
+   "lat": 32.93,
+   "lon": 129.68,
+   "coord_confidence": "approximate",
+   "role": "Main production area of soapstone cauldrons, which entered the Ryukyus via the Hakata-Northern Tier spoke until about the end of the 12th c.",
+   "spices": [],
+   "pages": [
+    "p.110-111"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mottaimatsu",
+   "name": "Mottaimatsu (Manose River mouth)",
+   "historical_names": [
+    "Manose River area"
+   ],
+   "modern_location": "Minamisatsuma, Kagoshima, Japan",
+   "type": "port",
+   "lat": 31.42,
+   "lon": 130.3,
+   "coord_confidence": "approximate",
+   "role": "Smits's name for the trading area at the mouth of the Manose River, southern Satsuma Peninsula: 11th-12th c. site rich in Chinese blueware, whiteware and containers, kamuiyaki and turbo shells; stopping point for Chinese ships and northern end of the Northern Tier spoke.",
+   "spices": [],
+   "pages": [
+    "p.106",
+    "p.111-112"
+   ],
+   "quote": {
+    "text": "In short, Mottaimatsu was a site at which imported Chinese and",
+    "page": "p.112"
+   }
+  },
+  {
+   "key": "bonotsu",
+   "name": "Bōnotsu",
+   "historical_names": [
+    "Yaunotsu",
+    "Bōtomari (nearby)"
+   ],
+   "modern_location": "Minamisatsuma, Kagoshima, Japan",
+   "type": "port",
+   "lat": 31.27,
+   "lon": 130.23,
+   "coord_confidence": "exact",
+   "role": "Just south of the Manose River; later the largest international port of the region. Bōtomari nearby is where the legendary Ishigaki brothers bought iron tools.",
+   "spices": [],
+   "pages": [
+    "p.112",
+    "p.114"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tokara_islands",
+   "name": "Tokara Islands",
+   "historical_names": [
+    "Shichitō",
+    "Gaja / Wasa Islands"
+   ],
+   "modern_location": "Kagoshima Prefecture, Japan",
+   "type": "island",
+   "lat": 29.6,
+   "lon": 129.7,
+   "coord_confidence": "approximate",
+   "role": "Island chain between Satsuma and Amami, part of the Northern Tier-Mottaimatsu trading zone.",
+   "spices": [],
+   "pages": [
+    "p.112"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kikaijima",
+   "name": "Kikaijima (Gusuku site)",
+   "historical_names": [
+    "Kikaigashima"
+   ],
+   "modern_location": "Kagoshima Prefecture, Japan",
+   "type": "island",
+   "lat": 28.32,
+   "lon": 129.94,
+   "coord_confidence": "exact",
+   "role": "Site of Gusuku, centre of the Northern Tier hub that regulated trade through the Ryukyus in the 11th-12th c.; iron goods made with Korean-derived furnaces; invaded by Minamoto Yoritomo's forces in 1188, after which the hub declined.",
+   "spices": [],
+   "pages": [
+    "p.106",
+    "p.110-111",
+    "p.115-116"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "amami_oshima",
+   "name": "Amami-Ōshima",
+   "historical_names": [
+    "Ōshima",
+    "Amemi"
+   ],
+   "modern_location": "Kagoshima Prefecture, Japan",
+   "type": "island",
+   "lat": 28.33,
+   "lon": 129.45,
+   "coord_confidence": "exact",
+   "role": "Northern Tier island; the Kurakizaki undersea site off Uken preserves the 12th-13th c. cargo (nearly 1,400 pieces of Tong'an and Longquan blueware) of a Chinese ship bound for Hakata.",
+   "spices": [],
+   "pages": [
+    "p.106",
+    "p.109",
+    "p.112"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tokunoshima",
+   "name": "Tokunoshima",
+   "historical_names": [],
+   "modern_location": "Kagoshima Prefecture, Japan",
+   "type": "island",
+   "lat": 27.77,
+   "lon": 128.97,
+   "coord_confidence": "exact",
+   "role": "Northern Tier island; large-scale kamuiyaki stoneware production using Korean technology, exported north to Satsuma and south to Miyako and Yaeyama.",
+   "spices": [],
+   "pages": [
+    "p.106",
+    "p.113",
+    "p.115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "okinawa",
+   "name": "Okinawa Island",
+   "historical_names": [
+    "Ushima"
+   ],
+   "modern_location": "Okinawa, Japan",
+   "type": "island",
+   "lat": 26.45,
+   "lon": 127.95,
+   "coord_confidence": "exact",
+   "role": "Received goods through the Northern Tier until the late 12th c., then gained population and trade and replaced the Northern Tier as the centre, with its own spoke to the southern Ryukyus from the 13th c.",
+   "spices": [],
+   "pages": [
+    "p.109-111",
+    "p.113-115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "miyako",
+   "name": "Miyako Island",
+   "historical_names": [],
+   "modern_location": "Okinawa Prefecture, Japan",
+   "type": "island",
+   "lat": 24.8,
+   "lon": 125.28,
+   "coord_confidence": "exact",
+   "role": "Early settlements of mariners on the north-east coast received kamuiyaki and dark-brown glazed ware from the north in greater quantity than Chinese ware.",
+   "spices": [],
+   "pages": [
+    "p.113"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "yaeyama",
+   "name": "Yaeyama Islands",
+   "historical_names": [],
+   "modern_location": "Okinawa Prefecture, Japan",
+   "type": "island",
+   "lat": 24.4,
+   "lon": 124.0,
+   "coord_confidence": "exact",
+   "role": "Traded with groups from Japan travelling south in the 11th-13th c. (soapstone cauldrons, Chinese whiteware, kamuiyaki); blacksmithing spread there in the 12th-13th c.; possible base of the raiders of Quanzhou.",
+   "spices": [],
+   "pages": [
+    "p.113-115"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ishigaki",
+   "name": "Ishigaki Island (Nagura Bay)",
+   "historical_names": [],
+   "modern_location": "Okinawa Prefecture, Japan",
+   "type": "island",
+   "lat": 24.39,
+   "lon": 124.14,
+   "coord_confidence": "exact",
+   "role": "Yaeyama island whose Sakibaru grove legend tells of two brothers sailing to Bōtomari near Bōnotsu to buy iron farm tools.",
+   "spices": [],
+   "pages": [
+    "p.114"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch05_hakata_northern_tier_spoke",
+   "name": "Hakata - Northern Tier spoke (ceramics for southern island products)",
+   "route_kind": "trade",
+   "waypoints": [
+    "hakata",
+    "western_kyushu",
+    "mottaimatsu",
+    "kikaijima"
+   ],
+   "legs": [
+    {
+     "from": "hakata",
+     "to": "western_kyushu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "western_kyushu",
+     "to": "mottaimatsu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mottaimatsu",
+     "to": "kikaijima",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese ceramics (whiteware, blueware)",
+     "Korean ceramics",
+     "soapstone cauldrons",
+     "southern island products (return)",
+     "turbo shells (return)"
+    ]
+   },
+   "carriers": [
+    "Chinese merchants of Hakata or their agents",
+    "Japanese traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Hub-and-spoke distribution: goods moved from Hakata to Gusuku on Kikaijima and were redistributed from there through the Ryukyus",
+   "period_label": "11th - late 12th c.",
+   "period_start": 1050,
+   "period_end": 1200,
+   "summary": "Hakata was the primary conduit for Chinese and Korean products coming into the Ryukyu Islands, reached by coastal sailing along western Kyushu from the Satsuma Peninsula. Of 842 imported kitchenware sherds of the late 11th to mid-12th c., 480 come from the Northern Tier islands. The spoke was vigorous in the 11th and most of the 12th century and then declined, replaced by trade between merchants at various Kyushu locations and Okinawa.",
+   "evidence": "explicit",
+   "pages": [
+    "p.106",
+    "p.110-111"
+   ],
+   "quotes": [
+    {
+     "text": "Hakata was the main gateway into Japan for Chinese people and products early in the gusuku era. It was also the primary conduit for Chinese and Korean products coming into the Ryukyu Islands.",
+     "page": "p.110"
+    },
+    {
+     "text": "North from Mottaimatsu, coastal sailing along western Kyushu led to the region’s most important port, Hakata (Fukuoka City).",
+     "page": "p.106"
+    }
+   ]
+  },
+  {
+   "key": "ch05_soapstone_cauldrons",
+   "name": "Nishisonogi soapstone cauldrons to Gusuku and on through the Ryukyus",
+   "route_kind": "trade",
+   "waypoints": [
+    "nishisonogi",
+    "hakata",
+    "kikaijima",
+    "okinawa"
+   ],
+   "legs": [
+    {
+     "from": "nishisonogi",
+     "to": "hakata",
+     "mode": "sea_coastal",
+     "note": "leg from the production area to Hakata is implied"
+    },
+    {
+     "from": "hakata",
+     "to": "kikaijima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "kikaijima",
+     "to": "okinawa",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "soapstone cauldrons (lug-handled type)",
+     "southern island products (return)"
+    ]
+   },
+   "carriers": [
+    "Chinese merchants in Hakata or their agents"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Multitiered delivery: main conduit Hakata to Gusuku (Kikaijima), secondary distribution from Gusuku to other Ryukyu islands; many cauldrons were ground up for soapstone-tempered local pottery",
+   "period_label": "11th - end of 12th c.",
+   "period_start": 1050,
+   "period_end": 1200,
+   "summary": "Soapstone cauldrons made mainly in the Nishisonogi Peninsula entered the Ryukyus by the Hakata-Northern Tier spoke, and some moved on southward; the great majority has been excavated at Gusuku and very little in the southern Ryukyus. Because they spread with Chinese trade ceramics, Smits follows Shinzato in thinking Hakata's Chinese merchants sent them in exchange for southern island products. The later brimmed type is extremely rare in the Ryukyus, so imports stopped around the end of the 12th century.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110-111"
+   ],
+   "quotes": [
+    {
+     "text": "soapstone cauldrons, manufactured mainly in the Nishisonogi Peninsula of Nagasaki, entered the Ryukyu Islands via the Hakata–Northern Tier spoke before some moved southward",
+     "page": "p.110"
+    },
+    {
+     "text": "likely that Chinese merchants in Hakata or their agents sent cauldrons to Gusuku in exchange for southern island products",
+     "page": "p.111"
+    }
+   ]
+  },
+  {
+   "key": "ch05_hakata_korea_spoke",
+   "name": "Hakata - Korea spoke via Iki and Tsushima",
+   "route_kind": "trade",
+   "waypoints": [
+    "hakata",
+    "iki",
+    "tsushima",
+    "pusan"
+   ],
+   "legs": [
+    {
+     "from": "hakata",
+     "to": "iki",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "iki",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tsushima",
+     "to": "pusan",
+     "mode": "sea_open",
+     "note": "Korean port not named for this spoke; Busan appears in the chapter's 'usual segments' (p.115)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "mother-of-pearl inlaid saddles",
+     "swords",
+     "writing tool boxes",
+     "mirror boxes",
+     "combs",
+     "desks",
+     "folding screens",
+     "incense burners",
+     "arrow quivers",
+     "mercury",
+     "mother-of-pearl",
+     "pearls",
+     "livestock",
+     "sulfur",
+     "turbo and spiral (conch) shells",
+     "Korean ceramics (return)"
+    ]
+   },
+   "carriers": [
+    "Japanese traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Maritime trade recorded in Goryeo History; Hakata as storage and transshipment point",
+   "period_label": "second half of 11th - 12th c.",
+   "period_start": 1050,
+   "period_end": 1200,
+   "summary": "As East China Sea trade quickened in the 11th century, Hakata became the major conduit, via Iki and Tsushima, for goods between the Korean Peninsula and the Japanese mainland. Goryeo History lists the goods Japanese traders brought to Korea in the later 11th century. Korean ceramics are abundant in and near Hakata but become much rarer further south in Kyushu. The Korean landing place is not named; Busan is used here from the chapter's list of usual segments.",
+   "evidence": "explicit",
+   "pages": [
+    "p.108"
+   ],
+   "quotes": [
+    {
+     "text": "Hakata, via Iki and Tsushima, became the major conduit for goods flowing between the Korean Peninsula and the Japanese mainland.",
+     "page": "p.108"
+    }
+   ]
+  },
+  {
+   "key": "ch05_ryukyu_shells_to_korea",
+   "name": "Ryukyu shells to Korea by transshipment at Hakata",
+   "route_kind": "trade",
+   "waypoints": [
+    "kikaijima",
+    "mottaimatsu",
+    "western_kyushu",
+    "hakata",
+    "iki",
+    "tsushima",
+    "pusan"
+   ],
+   "legs": [
+    {
+     "from": "kikaijima",
+     "to": "mottaimatsu",
+     "mode": "sea_open",
+     "note": "Ryukyu-to-Hakata legs follow the chapter's spokes; not spelled out for the shells"
+    },
+    {
+     "from": "mottaimatsu",
+     "to": "western_kyushu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "western_kyushu",
+     "to": "hakata",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hakata",
+     "to": "iki",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "iki",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tsushima",
+     "to": "pusan",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "turbo shells",
+     "spiral (conch) shells",
+     "mother-of-pearl"
+    ]
+   },
+   "carriers": [
+    "Japanese traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay: southern island shells collected through the Northern Tier, stored at Hakata and transshipped to Korea",
+   "period_label": "second half of 11th c.",
+   "period_start": 1050,
+   "period_end": 1100,
+   "summary": "The turbo and spiral shells listed among Japanese goods brought to Goryeo were southern (Ryukyu) products. Smits, following Tanigawa, holds that they most likely went to Korea from Hakata, where they were stored for transshipment. The leg from the Ryukyus to Hakata follows the Northern Tier-Mottaimatsu-Hakata spokes described in the chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.108",
+    "p.112"
+   ],
+   "quotes": [
+    {
+     "text": "The southern products such as spiral and turbo shells most likely shipped to Korea from Hakata and would have been stored there for transshipment",
+     "page": "p.108"
+    }
+   ]
+  },
+  {
+   "key": "ch05_ningbo_ojika_hakata",
+   "name": "Direct Song route: Ningbo - Ojika (Gotō) - Hakata",
+   "route_kind": "trade",
+   "waypoints": [
+    "ningbo",
+    "ojika",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "ningbo",
+     "to": "ojika",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ojika",
+     "to": "hakata",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "incense"
+    ],
+    "other": [
+     "brocade",
+     "copper coins",
+     "writing tools",
+     "books",
+     "sugar",
+     "sappanwood",
+     "porcelain",
+     "gold or silver (export)",
+     "sulfur (export)",
+     "mercury (export)",
+     "pearls (export)",
+     "lumber (export)",
+     "fine jewelry and crafts (export)",
+     "weapons (export)"
+    ]
+   },
+   "carriers": [
+    "Chinese (Song) merchants",
+    "Japanese sailors and merchants"
+   ],
+   "vessels": [
+    "Chinese merchant ships (anchor stones recovered)"
+   ],
+   "seasonality": "Monsoon winds used by Japanese sailors from the late Heian/early Kamakura period",
+   "duration": "as short as one week Hakata-Ningbo",
+   "method": "Direct crossing of the East China Sea; Chinese merchant associations (gāng) with shops at Hakata",
+   "period_label": "second half of 11th - 13th c.",
+   "period_start": 1050,
+   "period_end": 1250,
+   "summary": "Chinese merchants set up shops in Hakata in the 11th century; imports from China were incense, brocade, copper coins, writing tools, books, sugar, sappanwood and porcelain, and exports were gold or silver, sulfur, mercury, pearls, lumber, crafts and weapons, with lumber and sulfur prominent by volume. In the late Heian and early Kamakura periods Japanese sailors also began using the monsoon, making Hakata-Ningbo as short as a week. Underwater finds at Maegata harbor show Ojika was a pivotal anchorage on the route.",
+   "evidence": "explicit",
+   "pages": [
+    "p.108-109"
+   ],
+   "quotes": [
+    {
+     "text": "a trade route that ran directly across the East China Sea from Níngbō to Ojika and then north to Hakata",
+     "page": "p.109"
+    },
+    {
+     "text": "journey from Hakata to Níngbō in China as short as one week",
+     "page": "p.108"
+    }
+   ]
+  },
+  {
+   "key": "ch05_southern_islands_route",
+   "name": "Southern islands route: Fuzhou - Okinawa - northern Ryukyus - western Kyushu - Hakata",
+   "route_kind": "trade",
+   "waypoints": [
+    "fuzhou",
+    "okinawa",
+    "amami_oshima",
+    "mottaimatsu",
+    "western_kyushu",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "fuzhou",
+     "to": "okinawa",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "okinawa",
+     "to": "amami_oshima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "amami_oshima",
+     "to": "mottaimatsu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mottaimatsu",
+     "to": "western_kyushu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "western_kyushu",
+     "to": "hakata",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese blueware (Tong'an and Longquan kilns)",
+     "Chinese whiteware",
+     "Chinese containers"
+    ]
+   },
+   "carriers": [
+    "Chinese merchants"
+   ],
+   "vessels": [
+    "Chinese merchant ship (Kurakizaki wreck; anchor stones)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Island-hopping alternative to the direct Ningbo route; ships bound for Hakata put in at Ryukyu and Kyushu anchorages such as the Manose River mouth",
+   "period_label": "12th - 13th c.",
+   "period_start": 1100,
+   "period_end": 1300,
+   "summary": "Besides the direct route, early in the gusuku era a southern islands route ran from Fuzhou or nearby across to Okinawa, up through the northern Ryukyus and along western Kyushu to Hakata. The Kurakizaki undersea site off Uken in Amami-Ōshima, with nearly 1,400 pieces of blueware and two Chinese anchor stones, is the cargo of a single Chinese ship bound for Hakata. The matching ceramic assemblage at Mottaimatsu and the Tōbō/Karabō place-names of western Kyushu suggest Hakata-bound Chinese ships stopped along the way.",
+   "evidence": "explicit",
+   "pages": [
+    "p.109-110",
+    "p.112"
+   ],
+   "quotes": [
+    {
+     "text": "this route ran from Fúzhōu or nearby areas in southern China across to Okinawa, then up through the northern Ryukyu Islands and along western Kyushu to Hakata",
+     "page": "p.109"
+    },
+    {
+     "text": "These and other excavated items came from a single Chinese ship bound for Hakata",
+     "page": "p.109"
+    }
+   ]
+  },
+  {
+   "key": "ch05_northern_tier_mottaimatsu_spoke",
+   "name": "Northern Tier - Mottaimatsu spoke (kamuiyaki and shells to Satsuma)",
+   "route_kind": "trade",
+   "waypoints": [
+    "tokunoshima",
+    "kikaijima",
+    "tokara_islands",
+    "mottaimatsu"
+   ],
+   "legs": [
+    {
+     "from": "tokunoshima",
+     "to": "kikaijima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "kikaijima",
+     "to": "tokara_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tokara_islands",
+     "to": "mottaimatsu",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "kamuiyaki stoneware",
+     "turbo shells",
+     "Chinese ceramics",
+     "Japanese pottery",
+     "iron goods"
+    ]
+   },
+   "carriers": [
+    "traders of the northern Ryukyu Islands and Satsuma"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Regional exchange at a river-mouth port, probably overseen by a resident group with connections to the capital",
+   "period_label": "11th - 12th c.",
+   "period_start": 1050,
+   "period_end": 1200,
+   "summary": "Kamuiyaki, rare elsewhere in Kyushu, is widespread in the Manose River area, and turbo shells were excavated at the Shiraitobaru site there. Smits reads this as a significant regional spoke between the northern Ryukyus, the Tokara Islands and the Satsuma Peninsula in the early gusuku era, which may explain why the southern Satsuma Peninsula counted as 'Yamato' from a Ryukyuan viewpoint.",
+   "evidence": "explicit",
+   "pages": [
+    "p.111-112"
+   ],
+   "quotes": [
+    {
+     "text": "a significant regional spoke extending from the Northern Tier islands to the Mottaimatsu area for the conduct of trade between the northern Ryukyu Islands, the Tokara Islands, and the Satsuma Peninsula during the early gusuku era",
+     "page": "p.112"
+    }
+   ]
+  },
+  {
+   "key": "ch05_northern_tier_southern_spoke",
+   "name": "Northern Tier - central and southern Ryukyu spoke",
+   "route_kind": "trade",
+   "waypoints": [
+    "kikaijima",
+    "tokunoshima",
+    "okinawa",
+    "miyako",
+    "yaeyama"
+   ],
+   "legs": [
+    {
+     "from": "kikaijima",
+     "to": "tokunoshima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tokunoshima",
+     "to": "okinawa",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "okinawa",
+     "to": "miyako",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "miyako",
+     "to": "yaeyama",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "kamuiyaki stoneware",
+     "dark-brown glazed ware",
+     "soapstone cauldrons",
+     "Chinese whiteware and blueware",
+     "eating utensils",
+     "magatama and beads",
+     "iron tools"
+    ]
+   },
+   "carriers": [
+    "trading groups based in the northern Ryukyu Islands",
+    "groups from Japan travelling south"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Redistribution from the Gusuku hub; coastal trading posts in Okinawa used as temporary residences by northern trading groups",
+   "period_label": "11th - 12th c.",
+   "period_start": 1050,
+   "period_end": 1200,
+   "summary": "Until the late 12th century all the Ryukyu Islands moved in step with Gusuku and the Northern Tier. Trade-oriented coastal communities in Okinawa were probably temporary bases of northern Ryukyu trading groups; on Miyako, kamuiyaki from Tokunoshima and dark-brown glazed ware arrived from the north in greater quantity than Chinese ware; in Yaeyama, groups from Japan brought soapstone cauldrons, whiteware and other goods. The spoke did not last long and was replaced in the 13th century by an Okinawa-southern Ryukyu spoke.",
+   "evidence": "explicit",
+   "pages": [
+    "p.111",
+    "p.113-115"
+   ],
+   "quotes": [
+    {
+     "text": "The majority of the dark-brown glazed ware and kamuiyaki came into Miyako from points further north.",
+     "page": "p.113"
+    },
+    {
+     "text": "In the Yaeyama Islands between the eleventh to thirteenth centuries, trade was conducted by groups from Japan traveling south.",
+     "page": "p.113"
+    }
+   ]
+  },
+  {
+   "key": "ch05_okinawa_southern_spoke",
+   "name": "Okinawa - southern Ryukyu spoke (13th c. replacement)",
+   "route_kind": "trade",
+   "waypoints": [
+    "okinawa",
+    "miyako",
+    "yaeyama"
+   ],
+   "legs": [
+    {
+     "from": "okinawa",
+     "to": "miyako",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "miyako",
+     "to": "yaeyama",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese ceramics",
+     "trade goods (not itemised)"
+    ]
+   },
+   "carriers": [
+    "Okinawa-based traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Okinawa replaces the Northern Tier as hub for the southern islands",
+   "period_label": "13th c.",
+   "period_start": 1200,
+   "period_end": 1300,
+   "summary": "With the decline of Gusuku and the rise of Okinawa in the late 12th century, the Northern Tier-southern Ryukyu spoke gave way in the 13th century to an Okinawa-southern Ryukyu spoke. Sherd counts show the shift: imported kitchenware rises to 902 sherds in Okinawa and 99 in the southern Ryukyus while falling to 259 in the Northern Tier.",
+   "evidence": "explicit",
+   "pages": [
+    "p.110",
+    "p.114-115"
+   ],
+   "quotes": [
+    {
+     "text": "During the thirteenth century, it was replaced by an Okinawa-southern Ryukyu Islands spoke.",
+     "page": "p.115"
+    }
+   ]
+  },
+  {
+   "key": "ch05_north_south_migration",
+   "name": "North-to-south settlement of the Ryukyu Islands",
+   "route_kind": "migration",
+   "waypoints": [
+    "western_kyushu",
+    "kikaijima",
+    "okinawa",
+    "miyako",
+    "yaeyama"
+   ],
+   "legs": [
+    {
+     "from": "western_kyushu",
+     "to": "kikaijima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "kikaijima",
+     "to": "okinawa",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "okinawa",
+     "to": "miyako",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "miyako",
+     "to": "yaeyama",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "pottery package",
+     "iron and blacksmithing",
+     "agriculture"
+    ]
+   },
+   "carriers": [
+    "Japanese and northern Ryukyu migrants",
+    "mariners"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Migration of trading communities southward through the island chain",
+   "period_label": "11th - early 12th c.",
+   "period_start": 1000,
+   "period_end": 1150,
+   "summary": "The gusuku era began in the 11th century in the northern and central Ryukyus but only in the early 12th century in the south, which Smits takes as a marker of the north-to-south movement of people and culture. Miyako's early communities of mariners were probably founded by people from Okinawa, the northern Ryukyus or Japan.",
+   "evidence": "explicit",
+   "pages": [
+    "p.113",
+    "p.115"
+   ],
+   "quotes": [
+    {
+     "text": "This time difference is another indicator of the north-to-south movement of people and culture characterizing the era.",
+     "page": "p.113"
+    }
+   ]
+  },
+  {
+   "key": "ch05_ishigaki_bonotsu_iron",
+   "name": "Ishigaki to Bōtomari for iron tools (Sakibaru grove legend)",
+   "route_kind": "trade",
+   "waypoints": [
+    "ishigaki",
+    "bonotsu"
+   ],
+   "legs": [
+    {
+     "from": "ishigaki",
+     "to": "bonotsu",
+     "mode": "sea_open",
+     "note": "intermediate stops not given"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "iron farm tools",
+     "blacksmithing know-how"
+    ]
+   },
+   "carriers": [
+    "the brothers Hirumakui and Kōchitamagane of Ishigaki"
+   ],
+   "vessels": [
+    "ship built by the brothers"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Legendary purchasing voyage; reflects the northern origin of iron and ironworking in the southern Ryukyus",
+   "period_label": "12th - 13th c. (legend recorded 1713)",
+   "period_start": 1100,
+   "period_end": 1300,
+   "summary": "Origins of Ryukyu tells how two brothers of Ōhama, Ishigaki, seeing there were no iron farm tools on the island, built a ship and sailed to Bōtomari near Bōnotsu to buy them, returning with a box that carried a blacksmith deity. Smits treats the tale as one of hundreds reflecting the importance of iron and its northern origin; tuyeres show blacksmithing spread through the southern Ryukyus in the 12th-13th centuries.",
+   "evidence": "explicit",
+   "pages": [
+    "p.114"
+   ],
+   "quotes": [
+    {
+     "text": "the brothers built a ship and sailed with a small crew to Bōtomari, near Bōnotsu in the southern Satsuma Peninsula, to buy these items",
+     "page": "p.114"
+    }
+   ]
+  },
+  {
+   "key": "ch05_yaeyama_raids_quanzhou",
+   "name": "Raids on the Quanzhou coast from the southern Ryukyus, 1174-1189",
+   "route_kind": "military",
+   "waypoints": [
+    "yaeyama",
+    "quanzhou"
+   ],
+   "legs": [
+    {
+     "from": "yaeyama",
+     "to": "quanzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "iron tools and armor (plunder)"
+    ]
+   },
+   "carriers": [
+    "marauders of an island 'next to' Liúqiú (Taiwan), identified by Smits with the southern Ryukyus"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal raiding for iron",
+   "period_label": "Chúnxī era, 1174-1189",
+   "period_start": 1174,
+   "period_end": 1189,
+   "summary": "History of Song records that chieftains of an 'evil country' next to Liúqiú (here Taiwan) led hundreds of followers against villages such as Shuǐàotóu in Quanzhou, seeking iron above all. Smits suggests the raiders came from the Yaeyama Islands and that such marauding might explain the lack of a China-southern Ryukyu trade spoke in the early gusuku era. The identification is the author's inference from the Chinese text.",
+   "evidence": "explicit",
+   "pages": [
+    "p.114",
+    "p.116"
+   ],
+   "quotes": [
+    {
+     "text": "the chieftains of this country led hundreds of followers in attacks on villages such as Shuǐàotóu in Quánzhōu, wantonly killing and pillaging",
+     "page": "p.114"
+    }
+   ]
+  },
+  {
+   "key": "ch05_korea_northern_tier_segments",
+   "name": "Korean technicians to the Northern Tier by the usual segments",
+   "route_kind": "migration",
+   "waypoints": [
+    "pusan",
+    "tsushima",
+    "hakata",
+    "western_kyushu",
+    "kikaijima",
+    "tokunoshima"
+   ],
+   "legs": [
+    {
+     "from": "pusan",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tsushima",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hakata",
+     "to": "western_kyushu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "western_kyushu",
+     "to": "kikaijima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "kikaijima",
+     "to": "tokunoshima",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "kiln (kamuiyaki) technology",
+     "iron furnace technology"
+    ]
+   },
+   "carriers": [
+    "Korean technicians and merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Movement of craftsmen along the Korea-Kyushu-Ryukyu sea lanes",
+   "period_label": "11th - 12th c.",
+   "period_start": 1000,
+   "period_end": 1200,
+   "summary": "Koreans probably lived at Gusuku on Kikaijima, where iron furnaces follow a Korean-derived model also found on the Ariake Sea coast of Higo, and Korean technicians probably resided on Tokunoshima for kamuiyaki production. How they arrived is unclear; Smits thinks most travelled by the usual segments from Busan through Tsushima, Hakata and western Kyushu.",
+   "evidence": "explicit",
+   "pages": [
+    "p.115-116"
+   ],
+   "quotes": [
+    {
+     "text": "Many or most probably traveled via the usual segments, such as Busan, Tsushima, Hakata, western Kyushu, Kikaijima, or Tokunoshima.",
+     "page": "p.115"
+    }
+   ]
+  },
+  {
+   "key": "ch05_korea_northern_tier_direct",
+   "name": "Possible direct Korea - Northern Tier route",
+   "route_kind": "trade",
+   "waypoints": [
+    "pusan",
+    "tokunoshima"
+   ],
+   "legs": [
+    {
+     "from": "pusan",
+     "to": "tokunoshima",
+     "mode": "sea_open",
+     "note": "hypothetical; Korean port not specified"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Korean ceramics",
+     "kiln technology"
+    ]
+   },
+   "carriers": [
+    "Koreans"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Hypothetical direct sailing, poorly attested in documents",
+   "period_label": "11th - 12th c.",
+   "period_start": 1000,
+   "period_end": 1200,
+   "summary": "If Korean technicians lived on Tokunoshima, this indicates direct trade with Korea, otherwise poorly attested; Smits (citing Naka) allows that a direct route from Korea to the northern Ryukyus, bypassing Hakata, is also possible. The Korean starting point is not specified.",
+   "evidence": "implied",
+   "pages": [
+    "p.115"
+   ],
+   "quotes": [
+    {
+     "text": "However, a direct route from Korea to the northern Ryukyu Islands is also possible",
+     "page": "p.115"
+    }
+   ]
+  },
+  {
+   "key": "ch05_kikaijima_invasion_1188",
+   "name": "Minamoto Yoritomo's forces invade Kikaijima, 1188",
+   "route_kind": "military",
+   "waypoints": [
+    "western_kyushu",
+    "kikaijima"
+   ],
+   "legs": [
+    {
+     "from": "western_kyushu",
+     "to": "kikaijima",
+     "mode": "unknown",
+     "note": "point of departure not stated in the text"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "forces of Minamoto Yoritomo"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Military expedition",
+   "period_label": "1188",
+   "period_start": 1188,
+   "period_end": 1188,
+   "summary": "The 1188 invasion of Kikaijima by Yoritomo's forces was, for Smits (following Yoshinari), a major reason both for the fall in imported kitchenware reaching the Northern Tier and for Okinawa slipping out of Gusuku's control. The chapter does not say where the force sailed from; the Kyushu starting point here is only schematic.",
+   "evidence": "explicit",
+   "pages": [
+    "p.111"
+   ],
+   "quotes": [
+    {
+     "text": "The invasion of Kikaijima by the forces of Minamoto Yoritomo in 1188 was undoubtedly a major reason for both the decline of imported kitchenware into the Northern Tier and for Okinawa moving away from Gusuku’s control",
+     "page": "p.111"
+    }
+   ]
+  }
+ ]
+}

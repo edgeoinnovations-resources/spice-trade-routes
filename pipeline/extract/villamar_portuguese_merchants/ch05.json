@@ -1,0 +1,884 @@
+{
+  "book_id": "villamar_portuguese_merchants",
+  "chapter": {
+    "number": 5,
+    "label": "Chapter 5",
+    "title": "Wealth and power",
+    "pdf_pages": [
+      97,
+      111
+    ],
+    "printed_pages": "80-94",
+    "summary": "Villamar describes the merchant elites of Macao and Manila and how their trade began to interlock after the Union of Crowns. Contaduria figures give 1,055 vessels from China at Manila in 1580-1642, only 77 of them direct from Macao, although the technically forbidden Macao-Manila trade flourished after 1600; Morga's account lists the cloves, cinnamon, pepper, slaves and Indian textiles the Portuguese brought from Maluku and Malacca on the south-west monsoon, returning in January with rice, wine and crockery (to Maluku) or gold and silver (to Malacca). Strategic saltpetre and mercury moved from Macao under special permits. The chapter then follows the Peruvian attempts to open a Manila-Callao trade (the Nuestra Senora de Cinta in 1581-83, the mutiny of the San Juan Bautista in 1583-85), the crown's restriction of Philippine trade to New Spain, and the rescue voyages of the Macao magnate Bartolomeu Vaz Landeiro that opened the Macao-Manila corridor.",
+    "period_label": "1580-1642 (mainly 1580s)",
+    "period_start": 1576,
+    "period_end": 1644
+  },
+  "places": [
+    {
+      "key": "macau",
+      "name": "Macau",
+      "historical_names": [
+        "Macao",
+        "Macan",
+        "Amacon"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 22.19,
+      "lon": 113.54,
+      "coord_confidence": "exact",
+      "role": "Portuguese port city whose merchant elite, represented by the Senado da Camara from 1582-83, traded with Manila despite the formal prohibition; source of Canton silk, saltpetre, mercury and gilt furniture; base of Bartolomeu Vaz Landeiro.",
+      "spices": [],
+      "pages": [
+        "p.83-84",
+        "p.84-85",
+        "p.85-86",
+        "p.86-88",
+        "p.87-88",
+        "p.88"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Capital of the Spanish Philippines and by 1600 a trading hub for the whole region, receiving Chinese junks, Portuguese ships from Macao, Maluku and Malacca, and paying in American silver brought by the galleon.",
+      "spices": [],
+      "pages": [
+        "p.80-81",
+        "p.83-84",
+        "p.84-85",
+        "p.85",
+        "p.85-86",
+        "p.86",
+        "p.86-88",
+        "p.87-88",
+        "p.88-89",
+        "p.88"
+      ],
+      "quote": {
+        "text": "making the Philippine capital a trading hub for the whole region",
+        "page": "p.84"
+      }
+    },
+    {
+      "key": "fujian",
+      "name": "Fujian coast",
+      "historical_names": [
+        "Fukien"
+      ],
+      "modern_location": "Fujian, China",
+      "type": "region",
+      "lat": 25.5,
+      "lon": 118.8,
+      "coord_confidence": "region",
+      "role": "Home province of the large majority of the Chinese (Sangleys) resident in Manila; stands here for the 'different ports along the southern coasts' of China from which 978 of the 1,055 recorded vessels came.",
+      "spices": [],
+      "pages": [
+        "p.80-81",
+        "p.83-84"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "Guangzhou (Canton)",
+      "historical_names": [
+        "Canton"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "exact",
+      "role": "Site of the Canton Fair, where the Portuguese of Macao bought silk and complete batches of goods in advance for resale at Manila.",
+      "spices": [],
+      "pages": [
+        "p.84-85"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [
+        "Maluco",
+        "Maluku",
+        "Spice Islands"
+      ],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "Maluco: source of the cloves the Portuguese carried to Manila on the south-west monsoon; took back rice, wine and crockery.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.85"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [
+        "Malacca",
+        "Melaka"
+      ],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Portuguese Malacca: ships came to Manila with the south-west monsoon bringing spices, slaves and Indian textiles, and returned in January with gold or money.",
+      "spices": [],
+      "pages": [
+        "p.84-85"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "callao",
+      "name": "Callao",
+      "historical_names": [
+        "El Callao"
+      ],
+      "modern_location": "Peru",
+      "type": "port",
+      "lat": -12.06,
+      "lon": -77.15,
+      "coord_confidence": "exact",
+      "role": "Port of Lima, reached by the galleon Nuestra Senora de Cinta from Manila in December 1581; destination of the San Juan Bautista after Acapulco in 1585.",
+      "spices": [],
+      "pages": [
+        "p.86",
+        "p.88",
+        "p.88-89"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lima",
+      "name": "Lima",
+      "historical_names": [],
+      "modern_location": "Peru",
+      "type": "inland_city",
+      "lat": -12.05,
+      "lon": -77.04,
+      "coord_confidence": "exact",
+      "role": "Capital of the viceroyalty of Peru, whose merchants and the Ronquillo governors tried to open a direct trade with Manila against crown policy.",
+      "spices": [],
+      "pages": [
+        "p.86",
+        "p.88-89"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "New Spain terminus of the only Pacific route the crown allowed to the Philippines; the San Juan Bautista reached it at the beginning of 1585.",
+      "spices": [],
+      "pages": [
+        "p.88"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch05_macau_manila_bilateral",
+      "name": "Macao-Manila bilateral trade (forbidden but flourishing)",
+      "route_kind": "trade",
+      "waypoints": [
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silk",
+          "goods bought at the Canton Fair",
+          "gilt furniture made in Macao",
+          "silver (return)"
+        ]
+      },
+      "carriers": [
+        "Portuguese merchants of Macao"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Technically prohibited direct trade, tolerated through exceptions and special permits; port duties (almojarifazgo) recorded arrivals",
+      "period_label": "1580-1642",
+      "period_start": 1580,
+      "period_end": 1642,
+      "summary": "Only 77 of the 1,055 vessels recorded from China at Manila in 1580-1642 came directly from Macao, yet the formally forbidden trade continued: a preliminary phase 1580-1600, expansion in the next two decades and an apex in 1622-42 before the separation of Portugal and Spain. The alderman Navada put the usual value of imports from Macao at about 1,500,000 gold pesos. The book's figures do not quite agree with each other: 69 arrivals are assigned to the first three decades of the 17th century out of a 1580-1642 total of 77, while the peak is placed in 1622-42 with a ship nearly every year from 1619 to 1644.",
+      "evidence": "explicit",
+      "pages": [
+        "p.83-84"
+      ],
+      "quotes": [
+        {
+          "text": "Technically, bilateral trade between Macao and Manila was forbidden, but it continued, and even flourished during the first three decades of the seventeenth century with 69 arrivals from Macao alone.",
+          "page": "p.84"
+        },
+        {
+          "text": "Navada estimated the usual value of the imports from Macao to be about 1,500,000 gold pesos.",
+          "page": "p.84"
+        }
+      ]
+    },
+    {
+      "key": "ch05_china_junks_manila",
+      "name": "Chinese junk trade from the southern coasts to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "fujian",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "fujian",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese goods (unspecified)",
+          "silver (return)"
+        ]
+      },
+      "carriers": [
+        "Chinese merchants (Sangleys)"
+      ],
+      "vessels": [
+        "merchant vessels"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private Chinese shipping paying almojarifazgo at Manila; smuggling not captured in the figures",
+      "period_label": "1580-1642",
+      "period_start": 1580,
+      "period_end": 1642,
+      "summary": "The Contaduria records 1,055 merchant vessels between China and Manila in 1580-1642, of which 978 came from 'different ports along the southern coasts' rather than Macao. Villamar reads this as the overwhelming weight of Chinese trade in Manila's economy. The text does not name the ports; Fujian is used as the waypoint because the chapter says most Chinese in Manila came from that province.",
+      "evidence": "explicit",
+      "pages": [
+        "p.80-81",
+        "p.83-84"
+      ],
+      "quotes": [
+        {
+          "text": "The statistics of the Contaduria (accounting records) shows a total of 1,055 merchant vessels connected China and Manila between 1580 and 1642.",
+          "page": "p.83"
+        }
+      ]
+    },
+    {
+      "key": "ch05_canton_fair_macau_manila",
+      "name": "Canton Fair silk via Macao to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "macau",
+          "mode": "river",
+          "note": "Pearl River between Canton and Macao"
+        },
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "complete batches of Chinese goods"
+        ]
+      },
+      "carriers": [
+        "Portuguese merchants of Macao acting as brokers"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Advance bulk purchase at the Canton Fair and resale at Manila as intermediaries, pushing up prices",
+      "period_label": "c. 1580-1620",
+      "period_start": 1580,
+      "period_end": 1620,
+      "summary": "The Portuguese bought whole batches of goods in advance at the Canton Fair, harassed Chinese (Sangley) merchants at sea and acted as intermediaries who raised prices at Manila, as the alderman Jose de Navada complained to the Council of Indies. The most prestigious Chinese silk, produced in central China, was acquired by them at the fair.",
+      "evidence": "explicit",
+      "pages": [
+        "p.84-85"
+      ],
+      "quotes": [
+        {
+          "text": "The most prestigious silk of China was produced in the centre of China and was acquired by the Portuguese at the Canton Fair (Guangzhou).",
+          "page": "p.85"
+        },
+        {
+          "text": "underscored the point that the Portuguese bought complete batches of goods in advance at the Canton Fair",
+          "page": "p.84"
+        }
+      ]
+    },
+    {
+      "key": "ch05_maluku_manila_morga",
+      "name": "Portuguese ships from Maluku to Manila (Morga)",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "cinnamon",
+          "pepper"
+        ],
+        "other": [
+          "slaves",
+          "rice, wine, crockery (return cargo to Maluku)"
+        ]
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [
+        "ships"
+      ],
+      "seasonality": "Arrive with the south-west monsoon; return in January with the north-east winds",
+      "duration": "",
+      "method": "Sale at Manila for reals and gold; no royal duties levied on these ships",
+      "period_label": "c. 1600",
+      "period_start": 1595,
+      "period_end": 1609,
+      "summary": "Quoting Antonio de Morga, the chapter says Portuguese ships came to Manila from Maluco and Malacca with the south-west monsoon, bringing cloves, cinnamon, pepper and slaves among much else. They sailed back in January, those for Maluku loading provisions of rice, wine and crockery. Morga lists the cargoes of the Maluku and Malacca ships together, so the spices are not separated by origin.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85"
+      ],
+      "quotes": [
+        {
+          "text": "[The Portuguese trade] from Maluco and from Malacca with the south-​ west monsoon; the goods they bring are cloves, cinnamon, pepper, black and Caffre slaves, cotton cloths of all sorts",
+          "page": "p.85"
+        },
+        {
+          "text": "and for Maluco they take away provisions of rice, wine, crockery, and other baubles which are in request there",
+          "page": "p.85"
+        }
+      ]
+    },
+    {
+      "key": "ch05_melaka_manila_morga",
+      "name": "Portuguese ships from Malacca to Manila (Morga)",
+      "route_kind": "trade",
+      "waypoints": [
+        "melaka",
+        "singapore_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "cinnamon",
+          "pepper"
+        ],
+        "other": [
+          "black and Caffre slaves",
+          "cotton cloths and fine muslins",
+          "coverlets of Bengal and Cochin",
+          "amber and ivory",
+          "jewels and rarities from India",
+          "wine, raisins, almonds and preserves from Portugal prepared in Goa",
+          "carpets from Persia and Turkey",
+          "gilt furniture made in Macao",
+          "gold and silver money (return)",
+          "emeralds and rarities from Spain (return)"
+        ]
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [
+        "ships"
+      ],
+      "seasonality": "Arrive with the south-west monsoon; return in January with the north-east winds",
+      "duration": "",
+      "method": "Sale at Manila for reals and gold; ships return to Malacca with only gold or money; no royal duties levied",
+      "period_label": "c. 1600",
+      "period_start": 1595,
+      "period_end": 1609,
+      "summary": "Morga's list shows the regional Asian trade that fed the galleon: Portuguese ships from Malacca brought spices, slaves, Indian cottons, Bengal and Cochin coverlets, Persian carpets, Goa preserves and Macao furniture. Everything was paid for in silver and gold, and the ships went back in January carrying only bullion and a few Spanish rarities. A note adds Jacques de Coutre's report that two or three carracks a year carried textiles and many slaves from Melaka to Manila.",
+      "evidence": "explicit",
+      "pages": [
+        "p.84-85"
+      ],
+      "quotes": [
+        {
+          "text": "these ships return in January with the north-​east winds, which are their fixed monsoon",
+          "page": "p.85"
+        },
+        {
+          "text": "to Malacca only gold or money, excepting a few particular gewgaws and rarities from Spain, and emeralds: the king’s duties are not levied on these ships.",
+          "page": "p.85"
+        }
+      ]
+    },
+    {
+      "key": "ch05_macau_saltpetre_mercury",
+      "name": "Strategic saltpetre and mercury from Macao to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "saltpetre",
+          "mercury",
+          "gunpowder",
+          "iron and nails",
+          "copper"
+        ]
+      },
+      "carriers": [
+        "Portuguese",
+        "Spanish officials of Manila"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Special permits exempting strategic supplies from the ban on Macao-Manila trade",
+      "period_label": "1584-1600",
+      "period_start": 1584,
+      "period_end": 1600,
+      "summary": "Manila needed basic and military supplies as well as luxuries, and administrators allowed exceptions to the ban on trade with Macao, often to their own benefit. Saltpetre and mercury were treated as strategic and moved under special permits; in 1584 governor Santiago de Vera wrote of buying saltpetre in Macao and Siam to make gunpowder. Mercury was wanted for silver mining in Peru and New Spain.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85-86"
+      ],
+      "quotes": [
+        {
+          "text": "Two items were treated as strategic by the crown and the administrators in Macao and Manila: saltpetre and mercury.",
+          "page": "p.85"
+        },
+        {
+          "text": "Special permits allowed transporting these supplies, thus circumventing limits to the bilateral trade.",
+          "page": "p.85"
+        }
+      ]
+    },
+    {
+      "key": "ch05_cinta_manila_callao_1581",
+      "name": "Nuestra Senora de Cinta, Manila to Callao (1581)",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "callao",
+        "lima"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "callao",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "callao",
+          "to": "lima",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese and other Asian goods",
+          "artillery (the official pretext)"
+        ]
+      },
+      "carriers": [
+        "Governor Gonzalo Ronquillo de Penalosa (sender)"
+      ],
+      "vessels": [
+        "galleon Nuestra Senora de Cinta"
+      ],
+      "seasonality": "Sailed June, arrived December",
+      "duration": "about six months (June-December 1581)",
+      "method": "Unauthorised private venture under cover of sending artillery for the defence of Peru",
+      "period_label": "1580-1581",
+      "period_start": 1580,
+      "period_end": 1581,
+      "summary": "Governor Ronquillo de Penalosa, who planned a trans-Pacific trade with Peru against crown policy, sent two ships from Manila in 1580 that turned back in bad weather. In June 1581 the Nuestra Senora de Cinta sailed and reached Callao in December; the supposed artillery shipment proved a trick to sell Asian goods and set off a royal enquiry in Mexico and Peru. The Chinese goods opened a Peruvian appetite for more voyages.",
+      "evidence": "explicit",
+      "pages": [
+        "p.86"
+      ],
+      "quotes": [
+        {
+          "text": "In a third attempt in June 1581, the galleon, Nuestra Señora de Cinta, arrived in December at the port of Lima (El Callao).",
+          "page": "p.86"
+        },
+        {
+          "text": "the journey turned out to be a trick to supply Asian goods",
+          "page": "p.86"
+        }
+      ]
+    },
+    {
+      "key": "ch05_cinta_return_1583",
+      "name": "Nuestra Senora de Cinta, return from Peru to Manila with Peruvian merchants (1583)",
+      "route_kind": "trade",
+      "waypoints": [
+        "callao",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "callao",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Peruvian silver"
+        ]
+      },
+      "carriers": [
+        "Peruvian merchants"
+      ],
+      "vessels": [
+        "galleon Nuestra Senora de Cinta"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Peruvian merchants travelling with silver to buy in Asia, despite a royal reprimand",
+      "period_label": "1583",
+      "period_start": 1582,
+      "period_end": 1583,
+      "summary": "With the investigation still open, the Cinta returned to the Philippines around April 1583, presumably carrying Peruvian merchants with South American silver. These merchants were the ones who rebelled on the San Juan Bautista later that year.",
+      "evidence": "explicit",
+      "pages": [
+        "p.86",
+        "p.88"
+      ],
+      "quotes": [
+        {
+          "text": "the Nuestra Señora de Cinta returned to the Philippines around April 1583, presumably with Peruvian merchants holding silver from the rich mines of South America",
+          "page": "p.86"
+        }
+      ]
+    },
+    {
+      "key": "ch05_peru_manila_ban",
+      "name": "Crown restriction of Philippine trade to New Spain; the rejected Lima-Manila route",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "lima",
+        "callao",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "lima",
+          "to": "callao",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "callao",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver",
+          "Asian goods"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "eighty days, with sixteen days of calm, as claimed by Diego Ronquillo",
+      "method": "Royal policy confining Philippine trade to Acapulco, to stop silver flowing to Asia and to bar links between New Spain and Peru",
+      "period_label": "1580-1593",
+      "period_start": 1579,
+      "period_end": 1593,
+      "summary": "The crown restricted the Philippines' ties to New Spain only, both to prevent the flight of silver to Asia and to block connections between the two American viceroyalties. Governor Diego Ronquillo nevertheless proposed in 1583 to replace the Acapulco-Manila route with a Lima-Manila one, claiming an eighty-day voyage (the book prints 'sixteenth days of calm'). The Peruvian incursions ended in fiascos and reinforced the decision to regulate the trade, done in 1593, though South American silver kept reaching Asia indirectly.",
+      "evidence": "explicit",
+      "pages": [
+        "p.86",
+        "p.88-89"
+      ],
+      "quotes": [
+        {
+          "text": "bluntly challenging the stand of the crown that restricted the ties of the Philippines with New Spain only",
+          "page": "p.86"
+        },
+        {
+          "text": "proposing to replace it with a Lima–​Manila connection",
+          "page": "p.88"
+        }
+      ]
+    },
+    {
+      "key": "ch05_san_juan_bautista_1583",
+      "name": "Galleon San Juan Bautista: Manila, forced into Macao, then Acapulco and Peru (1583-85)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "macau",
+        "acapulco",
+        "callao"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": "diverted to Macao by weather and mutiny"
+        },
+        {
+          "from": "macau",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "callao",
+          "mode": "sea_open",
+          "note": "onward to Peru; port not named, Callao assumed"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "merchandise for New Spain",
+          "Peruvian merchants' silver"
+        ]
+      },
+      "carriers": [
+        "Captain Francisco de Mercado",
+        "Peruvian merchants (mutineers)"
+      ],
+      "vessels": [
+        "galleon San Juan Bautista"
+      ],
+      "seasonality": "Left Manila in June 1583",
+      "duration": "Manila June 1583; Acapulco at the beginning of 1585",
+      "method": "Manila galleon diverted by a mutiny of Peruvian merchants; jurisdiction over the ship litigated for five months at Macao",
+      "period_label": "1583-1585",
+      "period_start": 1583,
+      "period_end": 1585,
+      "summary": "The San Juan Bautista left Manila for Acapulco in June 1583 under Francisco de Mercado but ended up in Macao: the chapter gives both rough weather and a revolt of the Peruvian merchants on board, who forced the ship to the Portuguese port. After the 1584 mission of Roman and Sanchez settled Castilian jurisdiction, the ship reached Acapulco at the beginning of 1585 and sailed on to Peru, amid rumours that Bishop Moya de Contreras had been bribed. Chapter 6 adds that the ship ran aground on the Chinese coast and was partly looted.",
+      "evidence": "explicit",
+      "pages": [
+        "p.88"
+      ],
+      "quotes": [
+        {
+          "text": "In this context, the galleon San Juan Bautista, set sail from Manila in June 1583 bound for Acapulco, under the command of Francisco de Mercado.",
+          "page": "p.88"
+        },
+        {
+          "text": "The ship arrived in Acapulco at the beginning of 1585 but sailed again to Peru",
+          "page": "p.88"
+        }
+      ]
+    },
+    {
+      "key": "ch05_landeiro_macau_manila",
+      "name": "Vaz Landeiro's rescue voyages from Macao to Manila (1583-84)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Bartolomeu Vaz Landeiro (Bartolome Baez Landero)"
+      ],
+      "vessels": [
+        "boat (1583)",
+        "two vessels (1584)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private ships of a Macao merchant-shipowner carrying Castilian envoys and stranded crew, opening the way for trade",
+      "period_label": "1583-1584",
+      "period_start": 1583,
+      "period_end": 1584,
+      "summary": "The wealthy Macao merchant Bartolomeu Vaz Landeiro prepared a boat that took the Jesuit Alonso Sanchez back to Manila in 1583, and in 1584 himself brought Captain Mercado and the loyal crew of the San Juan Bautista to Manila, apparently his first visit there. Valignano asked the governor to reward him and hoped the Portuguese merchants could return 'with larger ships'. Villamar treats the episode as the beginning of the relationship between Portuguese traders and the Spaniards of Manila.",
+      "evidence": "explicit",
+      "pages": [
+        "p.87-88"
+      ],
+      "quotes": [
+        {
+          "text": "Once again, the merchant Bartolomeu Vaz Landeiro rescued the Castilians, bringing to Manila captain Mercado and members of the crew that did not join the revolt.",
+          "page": "p.88"
+        },
+        {
+          "text": "This episode is important because it reveals the beginning of the relationship between Portuguese traders and the Spanish in Manila.",
+          "page": "p.88"
+        }
+      ]
+    },
+    {
+      "key": "ch05_manila_macau_embassies",
+      "name": "Manila's embassies to Macao (Alonso Sanchez, 1582 and 1584)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Father Alonso Sanchez SJ",
+        "Juan Bautista Roman (1584)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "second mission: five months of litigation at Macao",
+      "method": "Official missions from the governor of the Philippines",
+      "period_label": "1582-1584",
+      "period_start": 1582,
+      "period_end": 1584,
+      "summary": "Governor Gonzalo Ronquillo sent the Jesuit Alonso Sanchez to Macao to proclaim the Union of Crowns and obtain the city's loyalty to Philip II; he spent a year in southern China and returned in 1583. In May 1584 Sanchez went again with the royal factor Juan Bautista Roman to recover the detained San Juan Bautista and to seek a commercial footing with the Chinese like that of the Portuguese.",
+      "evidence": "explicit",
+      "pages": [
+        "p.86-88"
+      ],
+      "quotes": [
+        {
+          "text": "He sent father Alonso Sanchez to Macao, igniting unexpected consequences.",
+          "page": "p.86"
+        },
+        {
+          "text": "Another task was to negotiate a commercial treatment with the Chinese similar to the Portuguese in Macao.",
+          "page": "p.88"
+        }
+      ]
+    }
+  ]
+}

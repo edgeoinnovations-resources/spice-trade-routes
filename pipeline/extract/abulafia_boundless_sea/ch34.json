@@ -1,0 +1,2462 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 34,
+  "label": "Chapter 34",
+  "title": "The Great Galleons of Manila",
+  "pdf_pages": [
+   592,
+   612
+  ],
+  "printed_pages": "611-633",
+  "summary": "Abulafia traces Spain's slow approach to the western Pacific after ceding the Moluccas (1529): the failed voyages of Grijalva and Villalobos, then the Legazpi-Urdaneta expedition from Navidad (1564) and the discovery of the eastward return via the latitude of Japan to California and Acapulco (1565), which opened the Manila galleon trade of 1565-1815. Manila, founded as capital in 1571, became the hub of a staged circumnavigation: American silver went west from Acapulco, Chinese junks brought silk, porcelain and much else each spring, goods crossed Mexico to Veracruz, Havana and Seville, and others filtered through Macau, Melaka and Goa to Lisbon and Antwerp. The Philippines themselves offered only cinnamon bark and ginger, not cloves or nutmeg. The chapter follows Carletti's journey of 1594-97, the Chinese (Sangley) and Japanese communities of Manila, the Macau-Manila link, and Japan's attempts at a Japan-Acapulco route (William Adams's ship, the Hasekura embassy) before the vermilion-seal trade was cut back and Japan closed.",
+  "period_label": "1529-1815 (with Song/Ming background)",
+  "period_start": 960,
+  "period_end": 1815
+ },
+ "places": [
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Spice Islands)",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "exact",
+   "role": "Urdaneta told Charles V that over 6,000 quintales of cloves a year, plus nutmeg, mace and gold, could be had; Spain had sold its claim to Portugal for 350,000 ducats; their spices also reached the Philippines and China.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "mace"
+   ],
+   "pages": [
+    "p.611",
+    "p.614",
+    "p.622"
+   ],
+   "quote": {
+    "text": "there might be brought from there every year over 6,000 quintales of cloves",
+    "page": "p.611"
+   }
+  },
+  {
+   "key": "new_spain_pacific_coast",
+   "name": "Mexico (Pacific coast)",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "region",
+   "lat": 17.6,
+   "lon": -101.6,
+   "coord_confidence": "region",
+   "role": "Pacific shore of New Spain, where ships for the Philippines had to be built from scratch; after the monopoly ended, smaller ships plied between Manila and various ports along it.",
+   "spices": [],
+   "pages": [
+    "p.614",
+    "p.615",
+    "p.633"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "navidad",
+   "name": "Navidad",
+   "historical_names": [],
+   "modern_location": "Barra de Navidad, Jalisco, Mexico",
+   "type": "port",
+   "lat": 19.2,
+   "lon": -104.68,
+   "coord_confidence": "exact",
+   "role": "Pacific port of Mexico from which the Legazpi fleet sailed late in 1564 and to which Arellano returned.",
+   "spices": [],
+   "pages": [
+    "p.615",
+    "p.616"
+   ],
+   "quote": {
+    "text": "It set out from Navidad, a port on the Pacific coast of Mexico, late in 1564.",
+    "page": "p.615"
+   }
+  },
+  {
+   "key": "acapulco",
+   "name": "Acapulco",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "port",
+   "lat": 16.85,
+   "lon": -99.89,
+   "coord_confidence": "exact",
+   "role": "American terminus of the Manila galleon from 1565; silver of Peru and Mexico was shipped out from here.",
+   "spices": [],
+   "pages": [
+    "p.616",
+    "p.619",
+    "p.623",
+    "p.624",
+    "p.630",
+    "p.631"
+   ],
+   "quote": {
+    "text": "It rapidly became clear that Manila could not live without China, just as it could not live without Acapulco.",
+    "page": "p.623"
+   }
+  },
+  {
+   "key": "callao",
+   "name": "Peru (Callao/Lima)",
+   "historical_names": [],
+   "modern_location": "Peru",
+   "type": "port",
+   "lat": -12.06,
+   "lon": -77.15,
+   "coord_confidence": "region",
+   "role": "Peru: source of most of the silver sent to Manila, linked to Mexico by a Spanish-created coastal sea route; the Carlettis meant to take goods back to Lima. Also used as the representative South American starting point of Grijalva's 1536 voyage.",
+   "spices": [],
+   "pages": [
+    "p.611",
+    "p.614",
+    "p.619",
+    "p.624"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kiribati",
+   "name": "Kiribati Islands",
+   "historical_names": [],
+   "modern_location": "Kiribati",
+   "type": "island",
+   "lat": 1.4,
+   "lon": 173.0,
+   "coord_confidence": "region",
+   "role": "Sighted by Grijalva's expedition of 1536 in the south Pacific.",
+   "spices": [],
+   "pages": [
+    "p.614"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "philippines",
+   "name": "Philippines",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 122.5,
+   "coord_confidence": "region",
+   "role": "Named by Villalobos; valued not for their own resources (gold ornaments, cinnamon bark, ginger) but as a base for trade with China, Borneo and Melaka; long visited by Chinese junks; treated as part of New Spain.",
+   "spices": [
+    "cinnamon",
+    "ginger"
+   ],
+   "pages": [
+    "p.614",
+    "p.615",
+    "p.616",
+    "p.617",
+    "p.622"
+   ],
+   "quote": {
+    "text": "there was cinnamon bark; and ginger, long the second most popular eastern spice, grew in the islands",
+    "page": "p.615"
+   }
+  },
+  {
+   "key": "sarangani",
+   "name": "Sarangani",
+   "historical_names": [],
+   "modern_location": "off southern Mindanao, Philippines",
+   "type": "island",
+   "lat": 5.42,
+   "lon": 125.42,
+   "coord_confidence": "exact",
+   "role": "Island where Villalobos's crew spent seven hungry months and found a market with silk, porcelain and gold.",
+   "spices": [],
+   "pages": [
+    "p.614"
+   ],
+   "quote": {
+    "text": "here, silk, porcelain and gold were to be had",
+    "page": "p.614"
+   }
+  },
+  {
+   "key": "mindanao",
+   "name": "Mindanao",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "island",
+   "lat": 7.0,
+   "lon": 126.4,
+   "coord_confidence": "region",
+   "role": "Reached independently by Arellano's patache in 1565 before his return to Mexico.",
+   "spices": [],
+   "pages": [
+    "p.615"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ambon",
+   "name": "Amboyna (Ambon)",
+   "historical_names": [
+    "Amboyna"
+   ],
+   "modern_location": "Maluku, Indonesia",
+   "type": "island",
+   "lat": -3.7,
+   "lon": 128.18,
+   "coord_confidence": "exact",
+   "role": "Where Villalobos died in 1544 after failing to find a way back to Mexico.",
+   "spices": [],
+   "pages": [
+    "p.615"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "north_pacific_japan_latitude",
+   "name": "North Pacific in the latitude of Japan",
+   "historical_names": [],
+   "modern_location": "North Pacific Ocean",
+   "type": "region",
+   "lat": 40.0,
+   "lon": 152.0,
+   "coord_confidence": "region",
+   "role": "Where the south-west monsoon carried Urdaneta's galleon before the North Pacific winds drove it east in a great arc.",
+   "spices": [],
+   "pages": [
+    "p.616"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "santa_barbara",
+   "name": "Santa Barbara Channel",
+   "historical_names": [],
+   "modern_location": "California, USA",
+   "type": "region",
+   "lat": 34.4,
+   "lon": -119.7,
+   "coord_confidence": "region",
+   "role": "Landfall of Urdaneta's galleon off California in 1565.",
+   "spices": [],
+   "pages": [
+    "p.616"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guam",
+   "name": "Marianas (Ladrones)",
+   "historical_names": [
+    "Islands of Thieves"
+   ],
+   "modern_location": "Guam / Mariana Islands",
+   "type": "island",
+   "lat": 13.44,
+   "lon": 144.79,
+   "coord_confidence": "exact",
+   "role": "Watering stop of the westbound galleons; islanders traded water in bamboo for iron and sailed outrigger boats.",
+   "spices": [],
+   "pages": [
+    "p.619",
+    "p.620"
+   ],
+   "quote": {
+    "text": "The ships took on fresh water in the Marianas, the islands Magellan had called the ‘Islands of Thieves’",
+    "page": "p.619"
+   }
+  },
+  {
+   "key": "luzon_strait",
+   "name": "Luzon Strait",
+   "historical_names": [],
+   "modern_location": "between Taiwan and Luzon",
+   "type": "strait",
+   "lat": 20.5,
+   "lon": 121.5,
+   "coord_confidence": "region",
+   "role": "According to Abulafia, the passage ships had to take to reach Manila; Carletti's galleon was caught by a typhoon before passing Taiwan.",
+   "spices": [],
+   "pages": [
+    "p.620"
+   ],
+   "quote": {
+    "text": "to reach it ships had to pass through the Luzon Strait between Taiwan and Luzon",
+    "page": "p.620"
+   }
+  },
+  {
+   "key": "manila",
+   "name": "Manila",
+   "historical_names": [
+    "Maynila"
+   ],
+   "modern_location": "Philippines",
+   "type": "emporium",
+   "lat": 14.59,
+   "lon": 120.97,
+   "coord_confidence": "exact",
+   "role": "Spanish capital from 1571 and hub of Pacific trade: silver from Acapulco, silk and porcelain from China, provisions and silk from Japan, goods from Macau; Chinese Parian and Japanese Dilao quarters outside Intramuros.",
+   "spices": [],
+   "pages": [
+    "p.617",
+    "p.618",
+    "p.620",
+    "p.621",
+    "p.622",
+    "p.623",
+    "p.625",
+    "p.628",
+    "p.629",
+    "p.633"
+   ],
+   "quote": {
+    "text": "As a centre of exchange, Manila was connected to the maritime trading centres of the entire known world.",
+    "page": "p.622"
+   }
+  },
+  {
+   "key": "cavite",
+   "name": "Cavite",
+   "historical_names": [
+    "Cabit"
+   ],
+   "modern_location": "Philippines",
+   "type": "port",
+   "lat": 14.48,
+   "lon": 120.9,
+   "coord_confidence": "exact",
+   "role": "Port and naval shipyard serving as gateway to Manila, inspected by three mandarins in 1603 as the supposed gold island of 'Cabit'.",
+   "spices": [],
+   "pages": [
+    "p.626"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_china_coast",
+   "name": "Chinese ports (south coast)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 22.5,
+   "lon": 113.5,
+   "coord_confidence": "region",
+   "role": "Unnamed home ports of the Sangley junks that sailed to Manila (the name Sangley comes from the Amoy dialect).",
+   "spices": [],
+   "pages": [
+    "p.620",
+    "p.621",
+    "p.622",
+    "p.623"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "fujian",
+   "name": "Chinese coast opposite Taiwan (Fujian)",
+   "historical_names": [],
+   "modern_location": "Fujian, China",
+   "type": "region",
+   "lat": 25.5,
+   "lon": 118.8,
+   "coord_confidence": "region",
+   "role": "Coast where the 1575 embassy from Manila discussed a Spanish trading base.",
+   "spices": [],
+   "pages": [
+    "p.627"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "el_pinal",
+   "name": "El Piñal",
+   "historical_names": [],
+   "modern_location": "probably in the territory of modern Hong Kong, China",
+   "type": "port",
+   "lat": 22.3,
+   "lon": 114.1,
+   "coord_confidence": "region",
+   "role": "Short-lived Spanish base near the Pearl River, set up in the late 1590s in imitation of Macau.",
+   "spices": [],
+   "pages": [
+    "p.627",
+    "p.628"
+   ],
+   "quote": {
+    "text": "setting up their own base at a place they called El Piñal, which also lay close to the Pearl River",
+    "page": "p.627"
+   }
+  },
+  {
+   "key": "macau",
+   "name": "Macau",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "port",
+   "lat": 22.19,
+   "lon": 113.54,
+   "coord_confidence": "exact",
+   "role": "Portuguese outpost at the mouth of the Pearl River; Spanish visits banned in 1593, but goods worth 1,500,000 pesos went from Macau to Manila by 1630.",
+   "spices": [],
+   "pages": [
+    "p.617",
+    "p.621",
+    "p.627",
+    "p.628"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "emporium",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Stage on the Portuguese route by which Manila goods filtered westwards.",
+   "spices": [],
+   "pages": [
+    "p.617",
+    "p.625"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Stage on the Portuguese route from Manila and Macau to Lisbon.",
+   "spices": [],
+   "pages": [
+    "p.617",
+    "p.621"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "emporium",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "European end of the Portuguese spice network that Manila goods entered.",
+   "spices": [],
+   "pages": [
+    "p.617",
+    "p.621"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "emporium",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "Spice market where cloves and nutmeg fetched startling prices; speculation there may explain the 1558-63 price rise.",
+   "spices": [
+    "cloves",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.614",
+    "p.615",
+    "p.617"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mexico_city",
+   "name": "Mexico City",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "inland_city",
+   "lat": 19.43,
+   "lon": -99.13,
+   "coord_confidence": "exact",
+   "role": "Capital of New Spain, to which the Carlettis trekked from Acapulco with silver; market for Chinese silk and porcelain.",
+   "spices": [],
+   "pages": [
+    "p.617",
+    "p.619",
+    "p.620"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "veracruz",
+   "name": "Veracruz",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "port",
+   "lat": 19.2,
+   "lon": -96.13,
+   "coord_confidence": "exact",
+   "role": "Gulf of Mexico port reached by goods carried across from the Pacific.",
+   "spices": [],
+   "pages": [
+    "p.617"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "havana",
+   "name": "Havana",
+   "historical_names": [],
+   "modern_location": "Cuba",
+   "type": "port",
+   "lat": 23.14,
+   "lon": -82.36,
+   "coord_confidence": "exact",
+   "role": "Staging port between Veracruz and Spain.",
+   "spices": [],
+   "pages": [
+    "p.617"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "emporium",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Atlantic terminus with Cadiz; its merchants resented Chinese silk in Mexico; the Carlettis' starting point; visited by the Hasekura embassy.",
+   "spices": [],
+   "pages": [
+    "p.617",
+    "p.618",
+    "p.623",
+    "p.632"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cadiz",
+   "name": "Cádiz",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 36.53,
+   "lon": -6.29,
+   "coord_confidence": "exact",
+   "role": "Atlantic terminus named with Seville.",
+   "spices": [],
+   "pages": [
+    "p.617"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_verde_islands",
+   "name": "Cape Verde Islands (Santiago)",
+   "historical_names": [],
+   "modern_location": "Cape Verde",
+   "type": "island",
+   "lat": 14.915,
+   "lon": -23.605,
+   "coord_confidence": "exact",
+   "role": "Where the Carlettis loaded slaves in 1594, and where De Liefde's crew occupied Praia on Santiago in 1598.",
+   "spices": [],
+   "pages": [
+    "p.618",
+    "p.631"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "caribbean",
+   "name": "West Indies (Caribbean)",
+   "historical_names": [],
+   "modern_location": "Caribbean",
+   "type": "region",
+   "lat": 21.0,
+   "lon": -74.0,
+   "coord_confidence": "region",
+   "role": "Destination of the Carlettis' cargo of slaves.",
+   "spices": [],
+   "pages": [
+    "p.618",
+    "p.619"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "panama_city",
+   "name": "Panama",
+   "historical_names": [],
+   "modern_location": "Panama",
+   "type": "port",
+   "lat": 8.95,
+   "lon": -79.53,
+   "coord_confidence": "exact",
+   "role": "Reached by the Carlettis on their way from the Caribbean to Peru.",
+   "spices": [],
+   "pages": [
+    "p.619"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nagasaki",
+   "name": "Nagasaki",
+   "historical_names": [],
+   "modern_location": "Japan",
+   "type": "port",
+   "lat": 32.74,
+   "lon": 129.87,
+   "coord_confidence": "exact",
+   "role": "Port to which Portuguese ships came each year from Macau; Japan's foreign trade was concentrated here and at Hirado; used here as the Japanese end of the Manila trade (the chapter names no port for it).",
+   "spices": [],
+   "pages": [
+    "p.621",
+    "p.628",
+    "p.630",
+    "p.632"
+   ],
+   "quote": {
+    "text": "Portuguese ships arrived each year at Nagasaki, sailing in from Macau on the coast of China",
+    "page": "p.621"
+   }
+  },
+  {
+   "key": "hirado",
+   "name": "Hirado",
+   "historical_names": [],
+   "modern_location": "Japan",
+   "type": "port",
+   "lat": 33.37,
+   "lon": 129.55,
+   "coord_confidence": "exact",
+   "role": "With Nagasaki, where Japan's remaining foreign trade was concentrated after 1624.",
+   "spices": [],
+   "pages": [
+    "p.632"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "japan_pacific_shore",
+   "name": "Japan (unnamed shore/port)",
+   "historical_names": [],
+   "modern_location": "Japan",
+   "type": "region",
+   "lat": 33.5,
+   "lon": 135.8,
+   "coord_confidence": "region",
+   "role": "Representative coastal point for events the chapter locates only in 'Japan': the wreck of the San Francisco (1609), the arrival of De Liefde, and the sailings of Ieyasu's and Hasekura's ships for Acapulco.",
+   "spices": [],
+   "pages": [
+    "p.630",
+    "p.631",
+    "p.632"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vietnam",
+   "name": "Vietnam",
+   "historical_names": [],
+   "modern_location": "Vietnam",
+   "type": "region",
+   "lat": 16.0,
+   "lon": 107.5,
+   "coord_confidence": "region",
+   "role": "Preferred destination of the vermilion-seal ships.",
+   "spices": [],
+   "pages": [
+    "p.632"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rotterdam",
+   "name": "Rotterdam",
+   "historical_names": [],
+   "modern_location": "Netherlands",
+   "type": "port",
+   "lat": 51.92,
+   "lon": 4.48,
+   "coord_confidence": "exact",
+   "role": "Home port of De Liefde, which sailed in 1598.",
+   "spices": [],
+   "pages": [
+    "p.631"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guinea_coast",
+   "name": "West Africa",
+   "historical_names": [],
+   "modern_location": "West Africa",
+   "type": "region",
+   "lat": 6.0,
+   "lon": -9.5,
+   "coord_confidence": "region",
+   "role": "Touched by De Liefde after the Cape Verde Islands.",
+   "spices": [],
+   "pages": [
+    "p.631"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "patagonia",
+   "name": "Patagonia",
+   "historical_names": [],
+   "modern_location": "Argentina",
+   "type": "region",
+   "lat": -49.3,
+   "lon": -67.7,
+   "coord_confidence": "region",
+   "role": "Reached by De Liefde before the Strait of Magellan.",
+   "spices": [],
+   "pages": [
+    "p.631"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_magellan",
+   "name": "Strait of Magellan",
+   "historical_names": [],
+   "modern_location": "Chile",
+   "type": "strait",
+   "lat": -53.5,
+   "lon": -70.5,
+   "coord_confidence": "exact",
+   "role": "Passage taken by De Liefde into the Pacific.",
+   "spices": [],
+   "pages": [
+    "p.631"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madrid",
+   "name": "Madrid",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "inland_city",
+   "lat": 40.42,
+   "lon": -3.7,
+   "coord_confidence": "exact",
+   "role": "Royal court visited by the Hasekura embassy.",
+   "spices": [],
+   "pages": [
+    "p.632"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rome",
+   "name": "Rome",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "inland_city",
+   "lat": 41.75,
+   "lon": 12.29,
+   "coord_confidence": "exact",
+   "role": "Where Hasekura was made patrician and received by the pope.",
+   "spices": [],
+   "pages": [
+    "p.632"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "taiwan",
+   "name": "Taiwan",
+   "historical_names": [],
+   "modern_location": "Taiwan",
+   "type": "island",
+   "lat": 23.7,
+   "lon": 121.0,
+   "coord_confidence": "region",
+   "role": "Passed by galleons approaching Manila; the friar Cobo was later wrecked there.",
+   "spices": [],
+   "pages": [
+    "p.620",
+    "p.627"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch34_urdaneta_moluccas_proposal",
+   "name": "Urdaneta's proposed western clove commerce with the Moluccas",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "new_spain_pacific_coast"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "new_spain_pacific_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "nutmeg",
+     "mace"
+    ],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Spanish (proposed)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Proposal to Charles V for a western route across the Pacific via America",
+   "period_label": "1536",
+   "period_start": 1536,
+   "period_end": 1536,
+   "summary": "Reporting at Valladolid in 1536, Urdaneta argued that a western route to the Spice Islands was still feasible and that over 6,000 quintales of cloves a year, with nutmeg, mace and gold, could be brought, with access to China beyond. Charles had already sold the Spanish claim in 1529, and nothing came of it; the trans-Pacific line is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.611"
+   ],
+   "quotes": [
+    {
+     "text": "there might be brought from there every year over 6,000 quintales of cloves",
+     "page": "p.611"
+    }
+   ]
+  },
+  {
+   "key": "ch34_grijalva_1536",
+   "name": "Grijalva's Pacific expedition, 1536",
+   "route_kind": "voyage",
+   "waypoints": [
+    "callao",
+    "kiribati",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "callao",
+     "to": "kiribati",
+     "mode": "sea_open",
+     "note": "starting point not named"
+    },
+    {
+     "from": "kiribati",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exploration; mutiny",
+   "period_label": "1536",
+   "period_start": 1536,
+   "period_end": 1537,
+   "summary": "An expedition of 1536 headed into the south Pacific and saw the Kiribati Islands; Grijalva wished to return to South America rather than enter the Portuguese Moluccas, was killed by his mutinous crew, and the sailors who reached the Moluccas were mostly massacred. The South American starting point is not named (Callao/Peru is representative).",
+   "evidence": "explicit",
+   "pages": [
+    "p.614"
+   ],
+   "quotes": [
+    {
+     "text": "an expedition in 1536 headed into the south Pacific and saw the Kiribati Islands",
+     "page": "p.614"
+    }
+   ]
+  },
+  {
+   "key": "ch34_villalobos_1542",
+   "name": "Villalobos expedition to the Philippines, 1542-44",
+   "route_kind": "voyage",
+   "waypoints": [
+    "new_spain_pacific_coast",
+    "sarangani",
+    "ambon"
+   ],
+   "legs": [
+    {
+     "from": "new_spain_pacific_coast",
+     "to": "sarangani",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sarangani",
+     "to": "ambon",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk, porcelain and gold seen in the Sarangani market"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Expedition from New Spain; no return route found",
+   "period_label": "1542-1544",
+   "period_start": 1542,
+   "period_end": 1544,
+   "summary": "Sent by the viceroy of New Spain, Villalobos reached the Philippines (which he named), spent seven hungry months on Sarangani, could make no headway back to Mexico for ignorance of the winds, and died on Amboyna in 1544.",
+   "evidence": "explicit",
+   "pages": [
+    "p.614-615"
+   ],
+   "quotes": [
+    {
+     "text": "In 1542 the viceroy of New Spain (that is, Mexico) despatched his brother-in-law, Villalobos, to the Philippines",
+     "page": "p.614"
+    },
+    {
+     "text": "Villalobos died on Amboyna, an island west of New Guinea, in 1544",
+     "page": "p.615"
+    }
+   ]
+  },
+  {
+   "key": "ch34_legazpi_outward_1564",
+   "name": "Legazpi-Urdaneta fleet from Navidad to the Philippines, 1564-65",
+   "route_kind": "voyage",
+   "waypoints": [
+    "navidad",
+    "philippines"
+   ],
+   "legs": [
+    {
+     "from": "navidad",
+     "to": "philippines",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "American silver"
+    ]
+   },
+   "carriers": [
+    "Spanish (multinational crew)"
+   ],
+   "vessels": [
+    "two galleons",
+    "three smaller vessels"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal expedition of conquest and trade",
+   "period_label": "1564-1565",
+   "period_start": 1564,
+   "period_end": 1565,
+   "summary": "Two galleons and three smaller vessels, built from scratch on Mexico's Pacific shore at a stated cost of 7,000,000 pesos, left Navidad late in 1564 with Urdaneta as senior pilot. Legazpi extended Spanish dominion in the Philippines, where local rulers were drawn by American silver and Chinese and Japanese merchants came yearly to Luzon and Mindoro.",
+   "evidence": "explicit",
+   "pages": [
+    "p.615",
+    "p.616"
+   ],
+   "quotes": [
+    {
+     "text": "It set out from Navidad, a port on the Pacific coast of Mexico, late in 1564.",
+     "page": "p.615"
+    }
+   ]
+  },
+  {
+   "key": "ch34_arellano_return_1565",
+   "name": "Arellano's round trip Navidad - Mindanao - Mexico",
+   "route_kind": "voyage",
+   "waypoints": [
+    "navidad",
+    "mindanao",
+    "navidad"
+   ],
+   "legs": [
+    {
+     "from": "navidad",
+     "to": "mindanao",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mindanao",
+     "to": "navidad",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [
+    "patache (pinnace)"
+   ],
+   "seasonality": "",
+   "duration": "eight and a half months out and back",
+   "method": "Detached vessel; first successful return crossing",
+   "period_label": "1564-1565",
+   "period_start": 1564,
+   "period_end": 1565,
+   "summary": "Arellano's pinnace lost the fleet, reached Mindanao alone, and returned to Mexico after eight and a half months away, the first really successful return, by seeking out what the book calls 'the east winds' that blew him back to the Americas.",
+   "evidence": "explicit",
+   "pages": [
+    "p.615",
+    "p.616"
+   ],
+   "quotes": [
+    {
+     "text": "became detached from the rest of the flotilla but reached Mindanao in the Philippines on its own",
+     "page": "p.615"
+    },
+    {
+     "text": "Arellano had the good sense to seek out the east winds that would blow his ship back to the Americas",
+     "page": "p.616"
+    }
+   ]
+  },
+  {
+   "key": "ch34_urdaneta_return_1565",
+   "name": "Urdaneta's return route, Philippines to Acapulco, 1565",
+   "route_kind": "navigation",
+   "waypoints": [
+    "philippines",
+    "north_pacific_japan_latitude",
+    "santa_barbara",
+    "acapulco"
+   ],
+   "legs": [
+    {
+     "from": "philippines",
+     "to": "north_pacific_japan_latitude",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "north_pacific_japan_latitude",
+     "to": "santa_barbara",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "santa_barbara",
+     "to": "acapulco",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [
+    "galleon San Pedro"
+   ],
+   "seasonality": "south-west monsoon",
+   "duration": "a little over four months",
+   "method": "Pilotage: north with the south-west monsoon, then east with the North Pacific wind system",
+   "period_label": "1565",
+   "period_start": 1565,
+   "period_end": 1565,
+   "summary": "Urdaneta found a better return than Arellano: the south-west monsoon carried the San Pedro to the latitude of Japan, then the North Pacific winds drove it east in a great arc to the Santa Barbara Channel off California and down to Acapulco in October 1565. Sixteen of over 200 men died, mostly of scurvy. His maps were copied for generations.",
+   "evidence": "explicit",
+   "pages": [
+    "p.616"
+   ],
+   "quotes": [
+    {
+     "text": "the south-west monsoon took the galleon San Pedro (sometimes referred to as the San Pablo) up to the latitude of Japan",
+     "page": "p.616"
+    },
+    {
+     "text": "It took a little over four months for the galleon to reach Acapulco, in October 1565.",
+     "page": "p.616"
+    }
+   ]
+  },
+  {
+   "key": "ch34_manila_galleon_westbound",
+   "name": "Manila galleon, Acapulco to Manila (silver)",
+   "route_kind": "trade",
+   "waypoints": [
+    "acapulco",
+    "guam",
+    "luzon_strait",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "acapulco",
+     "to": "guam",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guam",
+     "to": "luzon_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "luzon_strait",
+     "to": "manila",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Peruvian and Mexican silver"
+    ]
+   },
+   "carriers": [
+    "Spanish; crews of Filipinos, Chinese and Africans"
+   ],
+   "vessels": [
+    "galleon (often 1,000 tons)"
+   ],
+   "seasonality": "Carletti left in March",
+   "duration": "sixty-six days",
+   "method": "Royal monopoly with an official limit of half a million escudos of silver, widely evaded by smuggling",
+   "period_label": "1565-1815",
+   "period_start": 1565,
+   "period_end": 1815,
+   "summary": "The annual galleon, often a single very large ship, carried Peruvian and Mexican silver west with a following wind (sixty-six days for Carletti in 1596), watering in the Marianas. Perhaps 5,000,000 pesos went in most years and 12,000,000 in 1597. As printed, the book says ships reached Manila through the Luzon Strait between Taiwan and Luzon; this is kept here although the galleons' usual entry was further south.",
+   "evidence": "explicit",
+   "pages": [
+    "p.616-617",
+    "p.619",
+    "p.620",
+    "p.624"
+   ],
+   "quotes": [
+    {
+     "text": "All this was paid for with enormous quantities of Peruvian, and to a lesser extent Mexican, silver shipped out from Acapulco on the annual galleon voyage.",
+     "page": "p.624"
+    },
+    {
+     "text": "to reach it ships had to pass through the Luzon Strait between Taiwan and Luzon",
+     "page": "p.620"
+    }
+   ]
+  },
+  {
+   "key": "ch34_manila_galleon_eastbound",
+   "name": "Manila galleon, Manila to Acapulco (Chinese goods)",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "north_pacific_japan_latitude",
+    "acapulco"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "north_pacific_japan_latitude",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "north_pacific_japan_latitude",
+     "to": "acapulco",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese silk",
+     "porcelain"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [
+    "galleon"
+   ],
+   "seasonality": "",
+   "duration": "up to six months",
+   "method": "Annual sailing; Spanish settlers of Manila earned 150-200 per cent on Chinese goods",
+   "period_label": "1565-1815",
+   "period_start": 1565,
+   "period_end": 1815,
+   "summary": "Chinese silk and porcelain bought at Manila went once a year to Mexico, the main income of Manila's Spaniards. The return could take six months. The northern track is that of Urdaneta's return, implied for later galleons.",
+   "evidence": "explicit",
+   "pages": [
+    "p.617",
+    "p.618",
+    "p.619",
+    "p.620",
+    "p.633"
+   ],
+   "quotes": [
+    {
+     "text": "from the merchandise brought there by the Chinese and then transported to Mexico, they still earn 150 and 200 per cent.",
+     "page": "p.620"
+    }
+   ]
+  },
+  {
+   "key": "ch34_acapulco_veracruz_seville",
+   "name": "Across Mexico and the Atlantic: Acapulco - Veracruz - Havana - Seville/Cadiz",
+   "route_kind": "trade",
+   "waypoints": [
+    "acapulco",
+    "mexico_city",
+    "veracruz",
+    "havana",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "acapulco",
+     "to": "mexico_city",
+     "mode": "land",
+     "note": "inferred"
+    },
+    {
+     "from": "mexico_city",
+     "to": "veracruz",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "veracruz",
+     "to": "havana",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "havana",
+     "to": "seville",
+     "mode": "sea_open",
+     "note": "to Seville and Cadiz"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese silk",
+     "ceramics",
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Overland transit across New Spain, then Atlantic shipping",
+   "period_label": "late 16th-18th c.",
+   "period_start": 1565,
+   "period_end": 1815,
+   "summary": "Abulafia's 'really important circumnavigation, conducted in stages': goods from the Manila galleon crossed to Veracruz, were ferried to Havana and carried across the Atlantic to Seville and Cadiz. The text says 'across Central America'; the leg through Mexico City is inferred.",
+   "evidence": "explicit",
+   "pages": [
+    "p.617"
+   ],
+   "quotes": [
+    {
+     "text": "goods transported across Central America reached Veracruz on the Gulf of Mexico, were ferried to Havana and were then carried across the Atlantic to Seville and Cádiz",
+     "page": "p.617"
+    }
+   ]
+  },
+  {
+   "key": "ch34_manila_macau_lisbon",
+   "name": "Manila - Macau - Melaka - Goa - Lisbon - Antwerp",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "macau",
+    "strait_of_malacca",
+    "melaka",
+    "cape_comorin",
+    "goa",
+    "cape_of_good_hope",
+    "lisbon",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "macau",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "macau",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "goa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "goa",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "lisbon",
+     "to": "antwerp",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese silk",
+     "ceramics"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Goods filtering from the Spanish into the Portuguese network despite official hostility",
+   "period_label": "late 16th-17th c.",
+   "period_start": 1571,
+   "period_end": 1640,
+   "summary": "In the opposite direction goods filtered from Manila to Macau, Melaka and Goa and on through the Portuguese spice trading network to Lisbon and Antwerp, so that Chinese silk and ceramics might reach Spain either by Mexico or by the Cape of Good Hope. The Carlettis planned this way home.",
+   "evidence": "explicit",
+   "pages": [
+    "p.617",
+    "p.621"
+   ],
+   "quotes": [
+    {
+     "text": "goods filtered from Manila to Macau, Melaka, Goa and then into the Portuguese spice trading network all the way to Lisbon and Antwerp",
+     "page": "p.617"
+    }
+   ]
+  },
+  {
+   "key": "ch34_sangley_junks_manila",
+   "name": "Chinese (Sangley) junk trade to Manila",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_china_coast",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "south_china_coast",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "musk"
+    ],
+    "other": [
+     "raw and woven silk (velvet, satin, damask, taffeta)",
+     "porcelain",
+     "cotton and linen cloth",
+     "sugar",
+     "metal goods",
+     "gunpowder",
+     "wheat flour",
+     "fruit",
+     "furniture",
+     "live animals",
+     "American silver (return)"
+    ]
+   },
+   "carriers": [
+    "Chinese (Sangleys)"
+   ],
+   "vessels": [
+    "junk (up to 400 passengers, partitioned hold)"
+   ],
+   "seasonality": "out from China in March, leaving Manila by early June",
+   "duration": "",
+   "method": "Private junk trade after the Ming opening of 1567; space rented in the hold; sale through Chinese brokers and wholesale bargaining; paid in American silver",
+   "period_label": "1570s-17th c.",
+   "period_start": 1567,
+   "period_end": 1700,
+   "summary": "Recorded junk arrivals rose from six in 1574 to forty or more a year by 1580 (Carletti says some fifty; only a dozen the year he came), so long as the galleon had brought silver. The junks also brought settlers for the Parian. Trade survived the massacre of 1603.",
+   "evidence": "explicit",
+   "pages": [
+    "p.617",
+    "p.620-621",
+    "p.623",
+    "p.624",
+    "p.626"
+   ],
+   "quotes": [
+    {
+     "text": "come there each year with some fifty ships laden with raw silk",
+     "page": "p.621"
+    },
+    {
+     "text": "out from China in March, and leaving Manila by early June",
+     "page": "p.623"
+    }
+   ]
+  },
+  {
+   "key": "ch34_pre_spanish_spices_philippines_china",
+   "name": "Pre-Spanish Chinese trade: Java and Moluccas spices via the Philippines to China",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "philippines",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "philippines",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "philippines",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "spices (unspecified)",
+     "Chinese porcelain and silk (to the Philippines)"
+    ]
+   },
+   "carriers": [
+    "Chinese",
+    "Filipino"
+   ],
+   "vessels": [
+    "junk"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Private trade evading the early Ming ban",
+   "period_label": "Song - 15th c.",
+   "period_start": 960,
+   "period_end": 1565,
+   "summary": "Chinese junks regularly visited the Philippines in Song times, and under the early Ming private merchants evading the ban collected spices from Java and the Moluccas there, while Filipino boats still came to China. Porcelain found even in the uplands attests the contact.",
+   "evidence": "explicit",
+   "pages": [
+    "p.622"
+   ],
+   "quotes": [
+    {
+     "text": "spices from Java and the Moluccas were collected in the Philippines by Chinese merchants who evaded the official ban on private trade",
+     "page": "p.622"
+    }
+   ]
+  },
+  {
+   "key": "ch34_philippine_tribute_china",
+   "name": "Philippine tribute to Ming China",
+   "route_kind": "tribute",
+   "waypoints": [
+    "philippines",
+    "south_china_coast"
+   ],
+   "legs": [
+    {
+     "from": "philippines",
+     "to": "south_china_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "precious stones",
+     "pearls"
+    ]
+   },
+   "carriers": [
+    "Filipino envoys",
+    "Zheng He's fleet"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tribute missions after Chinese officials and Zheng He's fleet visited",
+   "period_label": "1405-1410",
+   "period_start": 1405,
+   "period_end": 1410,
+   "summary": "The Yongle emperor sent an official to Luzon in 1405; two years later, the book says, Zheng He's fleet arrived, and tribute of gold, precious stones and pearls reached China, with an embassy bringing gold in 1410. The Chinese port of entry is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.622",
+    "p.624"
+   ],
+   "quotes": [
+    {
+     "text": "tribute reached China from the islands, including gold, precious stones and pearls",
+     "page": "p.622"
+    }
+   ]
+  },
+  {
+   "key": "ch34_japan_to_manila",
+   "name": "Japanese trade to Manila",
+   "route_kind": "trade",
+   "waypoints": [
+    "nagasaki",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "nagasaki",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": "Japanese port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "wheat flour",
+     "grain",
+     "salted meat",
+     "fish",
+     "fruit",
+     "horses",
+     "armaments",
+     "lacquered boxes",
+     "painted screens",
+     "silks"
+    ]
+   },
+   "carriers": [
+    "Japanese"
+   ],
+   "vessels": [
+    "Japanese junk",
+    "vermilion-seal ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Provisioning and luxury trade by licensed ships; Japanese settlement in the Dilao quarter",
+   "period_label": "c. 1590-1630s",
+   "period_start": 1590,
+   "period_end": 1635,
+   "summary": "Japanese ships brought Manila vital supplies and fine craft goods; silk alone was valued at 111,300 pesos in 1606 and over 3,000 Japanese lived in the Dilao. Japanese were ordered to stop trading in Manila in 1624 and direct trade declined in the 1630s. No Japanese port is named for this trade; Nagasaki is representative.",
+   "evidence": "explicit",
+   "pages": [
+    "p.620",
+    "p.628",
+    "p.629",
+    "p.632",
+    "p.633"
+   ],
+   "quotes": [
+    {
+     "text": "From Japan comes the wheat flour from which they make bread to serve to the Spaniards",
+     "page": "p.620"
+    },
+    {
+     "text": "Ships carried grain, salted meat, fish and fruit to Manila, all vital supplies",
+     "page": "p.633"
+    }
+   ]
+  },
+  {
+   "key": "ch34_manila_to_japan",
+   "name": "Manila goods north to Japan",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "nagasaki"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "nagasaki",
+     "mode": "sea_open",
+     "note": "Japanese port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "spices brought from the East Indies (unspecified)",
+     "Chinese silk",
+     "tea jars",
+     "glass",
+     "Spanish wines",
+     "Luzon ceramics"
+    ]
+   },
+   "carriers": [
+    "Japanese",
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Japanese buying Chinese and other goods at the Manila hub",
+   "period_label": "c. 1590-1630s",
+   "period_start": 1590,
+   "period_end": 1635,
+   "summary": "In return Chinese silk, tea jars, glass, Spanish wines and East Indies spices passed north to Japan; Hideyoshi bought up a Spanish shipload of ceramics from the Philippines. That the Japanese came to Manila for Chinese products shows its role as a hub.",
+   "evidence": "explicit",
+   "pages": [
+    "p.630",
+    "p.633"
+   ],
+   "quotes": [
+    {
+     "text": "Chinese silk, tea jars, glass, even Spanish wines, as well as spices brought from the East Indies, passed north to Japan",
+     "page": "p.633"
+    }
+   ]
+  },
+  {
+   "key": "ch34_carletti_seville_to_mexico",
+   "name": "Carletti's journey, stage 1: Seville - Cape Verde - West Indies - Panama - Peru - Mexico",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "cape_verde_islands",
+    "caribbean",
+    "panama_city",
+    "callao",
+    "acapulco",
+    "mexico_city"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "caribbean",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "caribbean",
+     "to": "panama_city",
+     "mode": "unknown",
+     "note": "crossing to Panama not described"
+    },
+    {
+     "from": "panama_city",
+     "to": "callao",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "callao",
+     "to": "acapulco",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "acapulco",
+     "to": "mexico_city",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "African slaves",
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Florentine merchants under a Spanish front"
+   ],
+   "vessels": [
+    "small ship of about 400 tons"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slave voyage, then opportunistic trading",
+   "period_label": "1594-1596",
+   "period_start": 1594,
+   "period_end": 1596,
+   "summary": "The Carlettis, Florentines barred from these routes, sailed under a Sevillian woman's name to the Cape Verde Islands, carried slaves to the West Indies, then went on by Panama and Peru to Acapulco and Mexico City with a load of silver. The coastal route from Peru to Mexico was by then fully functioning.",
+   "evidence": "explicit",
+   "pages": [
+    "p.618",
+    "p.619"
+   ],
+   "quotes": [
+    {
+     "text": "sail to the Cape Verde Islands, load the ship with black slaves, and transport them to the West Indies",
+     "page": "p.618"
+    },
+    {
+     "text": "reaching Panama and Peru, and then up to Mexico, visiting Acapulco and next trekking up to Mexico City with a load of silver",
+     "page": "p.619"
+    }
+   ]
+  },
+  {
+   "key": "ch34_peru_mexico_coastal",
+   "name": "Peru - Mexico Pacific coastal route",
+   "route_kind": "trade",
+   "waypoints": [
+    "callao",
+    "acapulco"
+   ],
+   "legs": [
+    {
+     "from": "callao",
+     "to": "acapulco",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver",
+     "goods bought in Mexico for Lima"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal shipping; a Spanish creation",
+   "period_label": "late 16th c.",
+   "period_start": 1560,
+   "period_end": 1600,
+   "summary": "The sea route along the coast between Peru and Mexico, unknown to Aztecs and Incas, was fully functioning by the 1590s; Peruvian silver for Manila left from Acapulco, and the Carlettis meant to carry Mexican purchases back to Lima.",
+   "evidence": "explicit",
+   "pages": [
+    "p.619",
+    "p.624"
+   ],
+   "quotes": [
+    {
+     "text": "The maritime route along the coast from Peru to Mexico was now fully functioning",
+     "page": "p.619"
+    }
+   ]
+  },
+  {
+   "key": "ch34_carletti_acapulco_manila",
+   "name": "Carletti's journey, stage 2: Acapulco to Manila by galleon, 1596",
+   "route_kind": "voyage",
+   "waypoints": [
+    "acapulco",
+    "guam",
+    "luzon_strait",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "acapulco",
+     "to": "guam",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guam",
+     "to": "luzon_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "luzon_strait",
+     "to": "manila",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver bullion worth 1,000,000 escudos (twice the legal limit)"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [
+    "galleons"
+   ],
+   "seasonality": "set out March 1596",
+   "duration": "sixty-six days",
+   "method": "Passage as nominal ship's officers; smuggled silver",
+   "period_label": "1596",
+   "period_start": 1596,
+   "period_end": 1596,
+   "summary": "Leaving in March 1596, the Carlettis crossed in sixty-six days with a following wind, watered in the Marianas, then lay immobilised eighteen days by a typhoon before passing Taiwan, and anchored off Luzon before reaching Manila.",
+   "evidence": "explicit",
+   "pages": [
+    "p.619",
+    "p.620"
+   ],
+   "quotes": [
+    {
+     "text": "there was always a following wind, so that the journey lasted sixty-six days, compared to the six months that a return trip might take",
+     "page": "p.619"
+    }
+   ]
+  },
+  {
+   "key": "ch34_carletti_manila_japan",
+   "name": "Carletti's journey, stage 3: Manila to Japan on a Japanese ship",
+   "route_kind": "voyage",
+   "waypoints": [
+    "manila",
+    "nagasaki"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "nagasaki",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "bars of silver"
+    ]
+   },
+   "carriers": [
+    "Japanese"
+   ],
+   "vessels": [
+    "Japanese ship similar to a junk"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Clandestine departure to evade the ban on Castilians entering the Portuguese sphere",
+   "period_label": "1597",
+   "period_start": 1597,
+   "period_end": 1597,
+   "summary": "Unable to trade freely from Manila, the Carlettis slipped out at night with their silver on a Japanese ship, meaning to continue by Japan to China, the East Indies, Goa and Lisbon. The chapter says only 'Japan'; Nagasaki is where chapter 35 has him land.",
+   "evidence": "explicit",
+   "pages": [
+    "p.621"
+   ],
+   "quotes": [
+    {
+     "text": "steal out of Manila at night carrying their bars of silver on board a Japanese ship",
+     "page": "p.621"
+    }
+   ]
+  },
+  {
+   "key": "ch34_macau_manila",
+   "name": "Macau - Manila trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "macau",
+    "manila"
+   ],
+   "legs": [
+    {
+     "from": "macau",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "goods worth 1,500,000 pesos by 1630"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Officially restricted trade between the Portuguese and Spanish spheres",
+   "period_label": "c. 1580-1630",
+   "period_start": 1580,
+   "period_end": 1640,
+   "summary": "Though Philip banned Spanish visits to Macau in 1593, contact grew and Manila learned to look west as well as east; Portuguese ships joined the Chinese and Japanese junks in its harbour.",
+   "evidence": "explicit",
+   "pages": [
+    "p.627",
+    "p.628"
+   ],
+   "quotes": [
+    {
+     "text": "the value of goods sent from Macau to Manila reached 1,500,000 pesos by 1630",
+     "page": "p.628"
+    }
+   ]
+  },
+  {
+   "key": "ch34_manila_el_pinal",
+   "name": "Spanish base at El Piñal near the Pearl River",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "el_pinal"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "el_pinal",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Attempted trading base in imitation of Macau",
+   "period_label": "c. 1598",
+   "period_start": 1597,
+   "period_end": 1599,
+   "summary": "A few years after 1593 Philip let Spaniards visit the China coast, and they set up El Piñal close to the Pearl River, probably in modern Hong Kong territory; the Portuguese protested and it did not last long.",
+   "evidence": "explicit",
+   "pages": [
+    "p.627",
+    "p.628"
+   ],
+   "quotes": [
+    {
+     "text": "setting up their own base at a place they called El Piñal, which also lay close to the Pearl River",
+     "page": "p.627"
+    }
+   ]
+  },
+  {
+   "key": "ch34_manila_china_embassy_1575",
+   "name": "Spanish expedition from Manila to China, 1575",
+   "route_kind": "voyage",
+   "waypoints": [
+    "manila",
+    "fujian"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "fujian",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (friars and would-be conquistadores)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Embassy seeking leave to preach and a trading base",
+   "period_label": "1575",
+   "period_start": 1575,
+   "period_end": 1575,
+   "summary": "An expedition left Manila in June 1575 to ask that friars might preach in China and to discuss a Spanish trading base on the coast opposite Taiwan, which the Chinese would allow if the Spaniards helped clear the seas of pirates such as Limahon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.627"
+   ],
+   "quotes": [
+    {
+     "text": "An expedition set out from Manila in June 1575",
+     "page": "p.627"
+    }
+   ]
+  },
+  {
+   "key": "ch34_japan_acapulco_route",
+   "name": "Japan - Acapulco voyages, 1610-1616",
+   "route_kind": "trade",
+   "waypoints": [
+    "japan_pacific_shore",
+    "north_pacific_japan_latitude",
+    "acapulco"
+   ],
+   "legs": [
+    {
+     "from": "japan_pacific_shore",
+     "to": "north_pacific_japan_latitude",
+     "mode": "sea_open",
+     "note": "Japanese port not named"
+    },
+    {
+     "from": "north_pacific_japan_latitude",
+     "to": "acapulco",
+     "mode": "sea_open",
+     "note": "track not described"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Japanese merchants",
+    "Spanish officials"
+   ],
+   "vessels": [
+    "Japanese-built ship of European design (William Adams)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Ieyasu's bid for a share of the Mexico trade; he also wanted the Manila galleons to call at a Japanese port",
+   "period_label": "1610-1616",
+   "period_start": 1610,
+   "period_end": 1616,
+   "summary": "After the San Francisco was wrecked in Japan in 1609, Ieyasu sent the ex-governor of the Philippines back to Mexico in 1610 in a ship built under William Adams, with an ambassador and merchants; it returned in 1611. A few further Japan-Acapulco voyages followed until a last in 1616. Port and track are not given in the text.",
+   "evidence": "explicit",
+   "pages": [
+    "p.630",
+    "p.631"
+   ],
+   "quotes": [
+    {
+     "text": "a few attempts were then made to set up a Japan–Acapulco route, manned by Japanese ships",
+     "page": "p.631"
+    },
+    {
+     "text": "he wanted the Manila galleons to make a short detour and put in at a Japanese port en route to Acapulco",
+     "page": "p.630"
+    }
+   ]
+  },
+  {
+   "key": "ch34_hasekura_embassy",
+   "name": "Hasekura embassy from Japan to Seville, Madrid and Rome, 1613-20",
+   "route_kind": "voyage",
+   "waypoints": [
+    "japan_pacific_shore",
+    "acapulco",
+    "veracruz",
+    "seville",
+    "madrid",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "japan_pacific_shore",
+     "to": "acapulco",
+     "mode": "sea_open",
+     "note": "port not named"
+    },
+    {
+     "from": "acapulco",
+     "to": "veracruz",
+     "mode": "land",
+     "note": "Mexican crossing inferred"
+    },
+    {
+     "from": "veracruz",
+     "to": "seville",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "seville",
+     "to": "madrid",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "madrid",
+     "to": "rome",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Japanese embassy"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Embassy proposing a Japan-Seville trade route",
+   "period_label": "1613-1620",
+   "period_start": 1613,
+   "period_end": 1620,
+   "summary": "An official Japanese party travelled to Europe by way of Mexico, bringing to Seville a letter proposing a Japan-Seville trade route, then went to Madrid and Rome, where Hasekura met the pope. It achieved little. The Mexican ports of the crossing are not named in the text (Acapulco and Veracruz inferred).",
+   "evidence": "explicit",
+   "pages": [
+    "p.632"
+   ],
+   "quotes": [
+    {
+     "text": "travelled all the way to Europe, by way of Mexico, setting out from Japan in 1613 and only returning home in 1620",
+     "page": "p.632"
+    },
+    {
+     "text": "The travellers reached Seville, where they brought a letter proposing a Japan–Seville trade route",
+     "page": "p.632"
+    }
+   ]
+  },
+  {
+   "key": "ch34_de_liefde_1598",
+   "name": "Voyage of De Liefde from Rotterdam to Japan, 1598-1600",
+   "route_kind": "voyage",
+   "waypoints": [
+    "rotterdam",
+    "cape_verde_islands",
+    "guinea_coast",
+    "patagonia",
+    "strait_of_magellan",
+    "japan_pacific_shore"
+   ],
+   "legs": [
+    {
+     "from": "rotterdam",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "guinea_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "guinea_coast",
+     "to": "patagonia",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "patagonia",
+     "to": "strait_of_magellan",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "japan_pacific_shore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "heavy Dutch broadcloth"
+    ]
+   },
+   "carriers": [
+    "Dutch (with the Englishman William Adams)"
+   ],
+   "vessels": [
+    "De Liefde"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Marauding and trading voyage",
+   "period_label": "1598-1600",
+   "period_start": 1598,
+   "period_end": 1600,
+   "summary": "De Liefde left Rotterdam in 1598, occupied Praia in the Cape Verde Islands, touched west Africa and Patagonia, passed the Strait of Magellan and, carrying broadcloth unsuited to the tropics, made for Japan, where it was washed ashore. Adams then served Ieyasu as shipwright.",
+   "evidence": "explicit",
+   "pages": [
+    "p.631"
+   ],
+   "quotes": [
+    {
+     "text": "taking an elaborate route by way of the Cape Verde Islands, west Africa and the Strait of Magellan before the ship was washed up on the shore of Japan",
+     "page": "p.631"
+    }
+   ]
+  },
+  {
+   "key": "ch34_vermilion_seal_vietnam",
+   "name": "Vermilion-seal ships from Japan to Vietnam and the south",
+   "route_kind": "trade",
+   "waypoints": [
+    "nagasaki",
+    "vietnam"
+   ],
+   "legs": [
+    {
+     "from": "nagasaki",
+     "to": "vietnam",
+     "mode": "sea_open",
+     "note": "departure port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Japanese"
+   ],
+   "vessels": [
+    "vermilion-seal ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Shogunal passports (vermilion seals) for ships trading southwards",
+   "period_label": "c. 1600-1630s",
+   "period_start": 1592,
+   "period_end": 1635,
+   "summary": "Roughly fourteen licensed ships a year visited eighteen countries, preferring Vietnam; one was seized off Siam by a Spanish captain in 1629. Seals went to an ever smaller elite and the trade was shut down in the 1630s. The departure port is not named; trade was concentrated at Nagasaki and Hirado.",
+   "evidence": "explicit",
+   "pages": [
+    "p.629",
+    "p.632"
+   ],
+   "quotes": [
+    {
+     "text": "Roughly fourteen ships set out year after year, visiting eighteen countries, with a preference for Vietnam.",
+     "page": "p.632"
+    }
+   ]
+  },
+  {
+   "key": "ch34_manila_mexico_after_monopoly",
+   "name": "Manila - Mexican coast trade after the galleon monopoly",
+   "route_kind": "trade",
+   "waypoints": [
+    "manila",
+    "new_spain_pacific_coast"
+   ],
+   "legs": [
+    {
+     "from": "manila",
+     "to": "new_spain_pacific_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish",
+    "other nations including the United States"
+   ],
+   "vessels": [
+    "smaller ships than the galleons"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Liberalised trade replacing the galleon",
+   "period_label": "c. 1815",
+   "period_start": 1800,
+   "period_end": 1820,
+   "summary": "Once Spain relaxed restrictions, smaller ships, some under other flags, plied between the western Pacific including Manila and various Mexican ports; the last galleon return was in 1815.",
+   "evidence": "explicit",
+   "pages": [
+    "p.633"
+   ],
+   "quotes": [
+    {
+     "text": "were now plying between the western Pacific, including Manila, and various ports along the Mexican coast",
+     "page": "p.633"
+    }
+   ]
+  }
+ ]
+}

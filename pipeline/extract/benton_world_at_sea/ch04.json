@@ -1,0 +1,440 @@
+{
+  "book_id": "benton_world_at_sea",
+  "chapter": {
+    "number": 4,
+    "label": "Chapter 4",
+    "title": "Reading Cargoes: Letters and the Problem of Nationality in the Age of Privateering (Nathan Perl-Rosenthal)",
+    "pdf_pages": [
+      78,
+      91
+    ],
+    "printed_pages": "75-88",
+    "summary": "Perl-Rosenthal shows how eighteenth-century privateersmen and admiralty judges used letters found on captured ships to decide the 'national character' of vessels and cargoes under prize law. The routes are the declared voyages of the prizes he cites: the Vertumne from Saint Domingue to Le Havre (1778), the brig Richmond from Nevis to Massachusetts (1776), American neutrals trading to the French West Indies and to British Trinidad and Tobago in the 1790s, and the Conqueror's iron and saltpetre meant for New York but landed in France. Other cases (Ravens, Minerva, Eagle, Maryland, Harmony, a ship taken off India in 1757) are given without voyages. Cargoes are rarely named and no spices appear.",
+    "period_label": "1757-1800 (mainly 1776-1800)",
+    "period_start": 1757,
+    "period_end": 1800
+  },
+  "places": [
+    {
+      "key": "saint_domingue",
+      "name": "Saint Domingue",
+      "historical_names": [
+        "Saint-Domingue"
+      ],
+      "modern_location": "Haiti (representative point at Cap-Haitien)",
+      "type": "region",
+      "lat": 19.77,
+      "lon": -72.2,
+      "coord_confidence": "region",
+      "role": "French colony from which the Vertumne sailed for Le Havre in 1778, carrying ten bundles of letters; home of Josephine du Bourg, passenger on the American ship Molly seized in 1793.",
+      "spices": [],
+      "pages": [
+        "p.75",
+        "p.80"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "le_havre",
+      "name": "Le Havre",
+      "historical_names": [],
+      "modern_location": "Normandy, France",
+      "type": "port",
+      "lat": 49.49,
+      "lon": 0.11,
+      "coord_confidence": "exact",
+      "role": "Destination of the Vertumne, captured off the French coast in August 1778 before she arrived.",
+      "spices": [],
+      "pages": [
+        "p.75"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nevis",
+      "name": "Nevis",
+      "historical_names": [],
+      "modern_location": "Saint Kitts and Nevis",
+      "type": "island",
+      "lat": 17.15,
+      "lon": -62.58,
+      "coord_confidence": "exact",
+      "role": "British island whose customs agents George Folger passed with false papers for the brig Richmond in 1776.",
+      "spices": [],
+      "pages": [
+        "p.80"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "massachusetts",
+      "name": "Massachusetts",
+      "historical_names": [],
+      "modern_location": "Massachusetts, USA (representative point at Boston harbour)",
+      "type": "region",
+      "lat": 42.35,
+      "lon": -70.95,
+      "coord_confidence": "region",
+      "role": "Rebel-held destination of the brig Richmond in 1776; her captain was Nantucket-born.",
+      "spices": [],
+      "pages": [
+        "p.79-80"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "united_states_atlantic",
+      "name": "United States (Atlantic seaboard)",
+      "historical_names": [],
+      "modern_location": "USA (representative point off New York; home ports are not named)",
+      "type": "region",
+      "lat": 40.5,
+      "lon": -73.9,
+      "coord_confidence": "region",
+      "role": "Home of the neutral American ships (Molly, Nancy, Eagle, Maryland, Harmony, Hannah) stopped by British privateers in the 1790s on suspicion of covering French trade.",
+      "spices": [],
+      "pages": [
+        "p.80-82",
+        "p.85-87"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "french_west_indies",
+      "name": "French West Indies",
+      "historical_names": [],
+      "modern_location": "French Caribbean colonies (representative point at Guadeloupe)",
+      "type": "region",
+      "lat": 16.2,
+      "lon": -61.55,
+      "coord_confidence": "region",
+      "role": "Destination of American ships such as the Nancy in the 1790s; letters in French addressed to a French colony were enough to get a ship seized.",
+      "spices": [],
+      "pages": [
+        "p.80-81"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "copenhagen",
+      "name": "Copenhagen",
+      "historical_names": [],
+      "modern_location": "Denmark",
+      "type": "port",
+      "lat": 55.68,
+      "lon": 12.59,
+      "coord_confidence": "exact",
+      "role": "Seat of the Danish merchant Peschier, shipper of the Conqueror's cargo, who said his letters were lost in the Copenhagen fire of 1795.",
+      "spices": [],
+      "pages": [
+        "p.86"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "new_york",
+      "name": "New York",
+      "historical_names": [],
+      "modern_location": "New York, USA",
+      "type": "port",
+      "lat": 40.7,
+      "lon": -74.02,
+      "coord_confidence": "exact",
+      "role": "Declared destination of the Conqueror's iron and saltpetre, on the account of the American merchant St. John; also home of the firm Greg & Cunningham, part-owners of the Ravens' cargo condemned in the Seven Years' War.",
+      "spices": [],
+      "pages": [
+        "p.79",
+        "p.86"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "trinidad_and_tobago",
+      "name": "Trinidad and Tobago",
+      "historical_names": [],
+      "modern_location": "Trinidad and Tobago (point at Port of Spain)",
+      "type": "island",
+      "lat": 10.65,
+      "lon": -61.52,
+      "coord_confidence": "approximate",
+      "role": "British islands to which letters showed the American schooner Hannah was trading, which won her release on appeal.",
+      "spices": [],
+      "pages": [
+        "p.87"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch04_vertumne_saint_domingue_le_havre",
+      "name": "Voyage of the Vertumne from Saint Domingue to Le Havre",
+      "route_kind": "voyage",
+      "waypoints": [
+        "saint_domingue",
+        "le_havre"
+      ],
+      "legs": [
+        {
+          "from": "saint_domingue",
+          "to": "le_havre",
+          "mode": "sea_open",
+          "note": "captured off the coast of France by the British privateer Molly and taken to England"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "ten bundles of letters",
+          "unspecified cargo"
+        ]
+      },
+      "carriers": [
+        "French merchant ship Vertumne"
+      ],
+      "vessels": [
+        "merchant ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Colonial homeward voyage in wartime, cut short by capture and prize proceedings.",
+      "period_label": "August 1778",
+      "period_start": 1778,
+      "period_end": 1778,
+      "summary": "The Vertumne, bound from Saint Domingue to Le Havre, was captured off the French coast in August 1778 by the British privateer Molly, whose officers took her letters to England as evidence in the admiralty trial of ship and cargo. The cargo itself is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "p.75"
+      ],
+      "quotes": [
+        {
+          "text": "the captured ship, bound from Saint Domingue to Le Havre",
+          "page": "p.75"
+        },
+        {
+          "text": "a vessel they captured off the coast of France in August 1778",
+          "page": "p.75"
+        }
+      ]
+    },
+    {
+      "key": "ch04_richmond_nevis_massachusetts",
+      "name": "Voyage of the brig Richmond from Nevis to Massachusetts",
+      "route_kind": "voyage",
+      "waypoints": [
+        "nevis",
+        "massachusetts"
+      ],
+      "legs": [
+        {
+          "from": "nevis",
+          "to": "massachusetts",
+          "mode": "sea_open",
+          "note": "no port in Massachusetts is named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "unspecified cargo under false papers",
+          "letters and dispatches for the U.S. Congress"
+        ]
+      },
+      "carriers": [
+        "Captain George Folger of Nantucket"
+      ],
+      "vessels": [
+        "brig"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Covert voyage with false official papers past British customs.",
+      "period_label": "1776",
+      "period_start": 1776,
+      "period_end": 1776,
+      "summary": "In 1776 George Folger, secretly loyal to Congress, tried to take the brig Richmond from British Nevis to rebel-held Massachusetts with false papers, fearing that concealed letters from 'the Friends of America in England' would mark her as a rebel ship if she was searched.",
+      "evidence": "explicit",
+      "pages": [
+        "p.79-80"
+      ],
+      "quotes": [
+        {
+          "text": "trying to navigate safely in 1776 from the British island of Nevis to rebel-held Massachusetts",
+          "page": "p.80"
+        }
+      ]
+    },
+    {
+      "key": "ch04_american_ships_french_west_indies",
+      "name": "American neutral ships trading to the French West Indies",
+      "route_kind": "trade",
+      "waypoints": [
+        "united_states_atlantic",
+        "french_west_indies"
+      ],
+      "legs": [
+        {
+          "from": "united_states_atlantic",
+          "to": "french_west_indies",
+          "mode": "sea_open",
+          "note": "home ports and colonial ports are not named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "cargoes alleged to be French property",
+          "French-language letters"
+        ]
+      },
+      "carriers": [
+        "American merchant ships (Nancy, Molly)"
+      ],
+      "vessels": [
+        "merchant ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Neutral carrying trade suspected by British privateers of 'covering' French property.",
+      "period_label": "1790s",
+      "period_start": 1793,
+      "period_end": 1799,
+      "summary": "In the 1790s British privateers treated French letters on American ships bound for French colonies as grounds for seizure. The Molly, taken in 1793 with a passenger from Saint Domingue aboard, proved to carry a second set of papers showing a French cargo; the master of the Nancy, trading to the French West Indies, threw French letters overboard for fear of being carried into port.",
+      "evidence": "explicit",
+      "pages": [
+        "p.80-81"
+      ],
+      "quotes": [
+        {
+          "text": "The Nancy, another American ship trading to the French West Indies during the 1790s, also ran afoul of a British privateer for carrying French letters.",
+          "page": "p.81"
+        }
+      ]
+    },
+    {
+      "key": "ch04_conqueror_copenhagen_new_york",
+      "name": "Declared voyage of the Conqueror's cargo from Denmark to New York",
+      "route_kind": "trade",
+      "waypoints": [
+        "copenhagen",
+        "new_york"
+      ],
+      "legs": [
+        {
+          "from": "copenhagen",
+          "to": "new_york",
+          "mode": "sea_open",
+          "note": "port of lading not stated; the shipper was a Danish merchant whose papers were in Copenhagen. The ship put into France instead"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "iron",
+          "saltpeter"
+        ]
+      },
+      "carriers": [
+        "Danish merchant Peschier",
+        "American merchant St. John (consignee)"
+      ],
+      "vessels": [
+        "merchant ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Neutral consignment on an American merchant's account; cargo sold in France, ship seized in England and the cargo condemned for want of correspondence.",
+      "period_label": "c. 1795-1800",
+      "period_start": 1795,
+      "period_end": 1800,
+      "summary": "A Danish merchant, Peschier, claimed he had sent a cargo including iron and saltpeter to New York for an American, St. John; the ship had difficulties, landed in France where the cargo was sold, and was then seized in England for illicit trade. Sir William Scott condemned the cargo because the letters that such an order must have generated were not produced. Departure from Copenhagen is inferred from the merchant's residence.",
+      "evidence": "implied",
+      "pages": [
+        "p.86"
+      ],
+      "quotes": [
+        {
+          "text": "he had tried to send a valuable cargo including iron and saltpeter to New York, on the account of an American merchant",
+          "page": "p.86"
+        },
+        {
+          "text": "The ship had difficulties and landed in France instead, where the cargo had been sold; the ship was subsequently seized in England on suspicion of engaging in illicit trade.",
+          "page": "p.86"
+        }
+      ]
+    },
+    {
+      "key": "ch04_hannah_trinidad_tobago",
+      "name": "The American schooner Hannah trading to Trinidad and Tobago",
+      "route_kind": "trade",
+      "waypoints": [
+        "united_states_atlantic",
+        "trinidad_and_tobago"
+      ],
+      "legs": [
+        {
+          "from": "united_states_atlantic",
+          "to": "trinidad_and_tobago",
+          "mode": "sea_open",
+          "note": "home port not named; seized in the Caribbean"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "unspecified cargo"
+        ]
+      },
+      "carriers": [
+        "American owners; master Benjamin Rice"
+      ],
+      "vessels": [
+        "schooner"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Neutral trade to British islands, proved by letters found on board.",
+      "period_label": "1790s",
+      "period_start": 1793,
+      "period_end": 1799,
+      "summary": "The American schooner Hannah was seized in the Caribbean and condemned there on questionable papers, but letters on board showed she was trading to British Trinidad and Tobago, and the High Court of Appeals for Prizes restored ship and cargo to her American owners. Her port of origin is not given.",
+      "evidence": "implied",
+      "pages": [
+        "p.86-87"
+      ],
+      "quotes": [
+        {
+          "text": "correspondence found on board the ship that had indicated that the ship was trading to British Trinidad and Tobago",
+          "page": "p.87"
+        }
+      ]
+    }
+  ]
+}

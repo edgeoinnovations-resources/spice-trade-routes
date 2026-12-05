@@ -1,0 +1,1932 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 8,
+  "label": "Chapter 8",
+  "title": "A Maritime Empire?",
+  "pdf_pages": [
+   159,
+   174
+  ],
+  "printed_pages": "148-165",
+  "summary": "Abulafia weighs the Chinese, Arabic and archaeological evidence for Sri Vijaya (Shili foshi, Sanfoqi, Zabaj) centred on Palembang, at its peak in the 7th-9th centuries. He concludes it was not a centralized empire but a commercial hub and loose network reaching Kedah, Jambi and Barus, an entrepot where Arab, Persian, Indian, Malay and Chinese traders exchanged the goods of the Indian Ocean and China and bought Indonesian camphor, cloves, sandalwood, cardamom, benzoin and aloeswood. The chapter records the monsoon timetable between China, Sumatra and India, monks' voyages (Yijing, Vajrabodhi), tribute embassies from Sri Vijaya and Java to the Tang and Song courts, Zabaj's trade with Oman and voyages to Sofala for iron. Shipwrecks (Belitung, Intan, Cirebon, Nanhai I) show bulk cargoes of Chinese ceramics, tin and metalwork moving around the South China Sea and on towards the Persian Gulf.",
+  "period_label": "5th - 13th c. AD (focus 7th - 10th c.)",
+  "period_start": 430,
+  "period_end": 1279
+ },
+ "places": [
+  {
+   "key": "palembang",
+   "name": "Palembang (Sri Vijaya)",
+   "historical_names": [
+    "Shili foshi",
+    "Foqi",
+    "Fo-chi",
+    "Sanfoqi",
+    "San-fo-chi",
+    "Sribuza"
+   ],
+   "modern_location": "South Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "exact",
+   "role": "Capital of Sri Vijaya on the River Musi, 80 km from the coast: a 12 km strip of wharves and warehouses, with houses on stilts and rafts; entrepot where the produce of other countries was 'intercepted and kept in store', selling camphor, cloves, sandalwood, cardamom, civet, myrrh, aloes, ivory and coral; at its peak in the 7th-9th centuries. Ships that tried to pass without calling were attacked.",
+   "spices": [
+    "camphor",
+    "cloves",
+    "sandalwood",
+    "cardamom",
+    "civet",
+    "myrrh",
+    "aloeswood",
+    "benzoin",
+    "frankincense"
+   ],
+   "pages": [
+    "p.148-149",
+    "p.152-155",
+    "p.158-161"
+   ],
+   "quote": {
+    "text": "Camphor, cloves, sandalwood, cardamom, civet perfume, myrrh, aloes, ivory, coral and many other spices and luxuries were for sale on the island.",
+    "page": "p.153"
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra (Sribuza / Zabaj)",
+   "historical_names": [
+    "Sribuza",
+    "Zabaj"
+   ],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -0.5,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Main island of Zabaj, wholly fertile, with brazilwood plantations, massive camphor trees and benzoin; its north-west is called camphor-laden in a Tamil inscription of 1088.",
+   "spices": [
+    "camphor",
+    "benzoin",
+    "cloves",
+    "sandalwood",
+    "cardamom"
+   ],
+   "pages": [
+    "p.149",
+    "p.156-157"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (Canton)",
+   "historical_names": [],
+   "modern_location": "Guangdong, China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "exact",
+   "role": "Chief Chinese port for Sri Vijayan ships and envoys; shipping officials valued incoming perfumes; agents here placed merchants' orders with the Changsha kilns; northern ceramics came down to it by river and canal.",
+   "spices": [],
+   "pages": [
+    "p.149",
+    "p.153",
+    "p.163-165"
+   ],
+   "quote": {
+    "text": "Each year great ships leave San-fo-chi for Guangzhou or Quanzhou.",
+    "page": "p.153"
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Quanzhou",
+   "historical_names": [],
+   "modern_location": "Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "With Guangzhou, the port to which great ships sailed each year from San-fo-chi and where officials valued the perfume cargoes.",
+   "spices": [],
+   "pages": [
+    "p.153"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "vietnam",
+   "name": "Annam (coast of Vietnam)",
+   "historical_names": [
+    "Annam"
+   ],
+   "modern_location": "Vietnam",
+   "type": "region",
+   "lat": 16.0,
+   "lon": 107.5,
+   "coord_confidence": "region",
+   "role": "Shores along which Yijing's merchant vessel coasted from Guangzhou towards Sri Vijaya.",
+   "spices": [],
+   "pages": [
+    "p.149"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hanoi",
+   "name": "Hanoi",
+   "historical_names": [],
+   "modern_location": "Vietnam",
+   "type": "inland_city",
+   "lat": 21.03,
+   "lon": 105.85,
+   "coord_confidence": "approximate",
+   "role": "Alternative starting point (with Guangzhou) of a monk's voyage to Sumatra that ended in shipwreck.",
+   "spices": [],
+   "pages": [
+    "p.152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka (Xilan)",
+   "historical_names": [
+    "Xilan",
+    "Ceylon"
+   ],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Starting point of Vajrabodhi's voyage of 717; Zhao Rugua listed Xilan among Sri Vijaya's dependencies, proof that Malay and Indonesian mariners sailed back and forth to India and Sri Lanka.",
+   "spices": [],
+   "pages": [
+    "p.149",
+    "p.152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kedah",
+   "name": "Kedah (Kalahbar)",
+   "historical_names": [
+    "Kalahbar"
+   ],
+   "modern_location": "Kedah, Malaysia",
+   "type": "port",
+   "lat": 5.85,
+   "lon": 100.36,
+   "coord_confidence": "exact",
+   "role": "Prosperous link on the route tying India to the Strait of Malacca, within Sri Vijaya's reach according to Yijing; the Arabs' emporium of Kalahbar on the western flank of the Malay peninsula is placed here.",
+   "spices": [],
+   "pages": [
+    "p.152",
+    "p.156",
+    "p.161"
+   ],
+   "quote": {
+    "text": "Kedah was by now an important and prosperous link on the trade route tying India to the Strait of Malacca",
+    "page": "p.152"
+   }
+  },
+  {
+   "key": "india_east_coast",
+   "name": "India (coast)",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "region",
+   "lat": 13.0,
+   "lon": 80.2,
+   "coord_confidence": "region",
+   "role": "India as the western end of the monks' and merchants' route through Kedah and Sri Vijaya; no Indian port is named.",
+   "spices": [],
+   "pages": [
+    "p.149",
+    "p.152"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -7.5,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Rival of Sri Vijaya: sent embassies to China (430, 813-839, 992), invaded Sumatra in 992, was made a 'first-class trading state' in 1016; likely destination of the Belitung and Intan ships; golden age under the Sailendras in the 9th century.",
+   "spices": [],
+   "pages": [
+    "p.154",
+    "p.160",
+    "p.162-164"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jambi",
+   "name": "Malayu (Jambi)",
+   "historical_names": [
+    "Malayu"
+   ],
+   "modern_location": "Sumatra, Indonesia",
+   "type": "port",
+   "lat": -1.6,
+   "lon": 103.61,
+   "coord_confidence": "exact",
+   "role": "Malayu, later Jambi, sent its own embassies to the Tang court before falling under Sri Vijaya.",
+   "spices": [],
+   "pages": [
+    "p.160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barus",
+   "name": "Barus",
+   "historical_names": [],
+   "modern_location": "North Sumatra, Indonesia",
+   "type": "port",
+   "lat": 2.01,
+   "lon": 98.4,
+   "coord_confidence": "exact",
+   "role": "Port on Sumatra's Indian Ocean side with finds from Egypt, Arabia, Persia and India and 17,000 fragments of Chinese porcelain (late 10th c. - c. 1150), its ceramics matching those of Fustat; a link in the chain from southern China to Fatimid Cairo; made bronze from Sumatran copper and tin.",
+   "spices": [],
+   "pages": [
+    "p.160",
+    "p.164"
+   ],
+   "quote": {
+    "text": "Barus stood on the opposite side of the island from Palembang, facing the Indian Ocean.",
+    "page": "p.160"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Fustat (Old Cairo)",
+   "historical_names": [
+    "Fustat"
+   ],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Fatimid capital on the Nile whose ceramic assemblage matches that of Barus.",
+   "spices": [],
+   "pages": [
+    "p.160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "persian_gulf",
+   "name": "Persian Gulf (Persia and Arab lands)",
+   "historical_names": [],
+   "modern_location": "Iran/Iraq",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 51.5,
+   "coord_confidence": "region",
+   "role": "Home waters of the Dashi and Bosi merchants who carried cotton goods, lustre-ware and turquoise pottery to Sri Vijaya.",
+   "spices": [],
+   "pages": [
+    "p.153",
+    "p.156",
+    "p.159",
+    "p.161"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "siraf",
+   "name": "Siraf",
+   "historical_names": [],
+   "modern_location": "Bushehr, Iran",
+   "type": "port",
+   "lat": 27.66,
+   "lon": 52.34,
+   "coord_confidence": "exact",
+   "role": "Lively Gulf port, home of Abu Zayd Hassan; possible ultimate destination of the Belitung ship; its turquoise glazed ware is found at Barus and Guangzhou.",
+   "spices": [],
+   "pages": [
+    "p.156",
+    "p.164"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "oman",
+   "name": "Oman",
+   "historical_names": [],
+   "modern_location": "Oman",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 57.0,
+   "coord_confidence": "region",
+   "role": "Partner in the extensive trade with Zabaj that flourished from the early 10th century.",
+   "spices": [],
+   "pages": [
+    "p.156"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sofala",
+   "name": "Sofala",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -20.16,
+   "lon": 34.72,
+   "coord_confidence": "exact",
+   "role": "South-east African market where navigators from Zabaj, with people of Komr, bought iron.",
+   "spices": [],
+   "pages": [
+    "p.157-158"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Komr (Madagascar)",
+   "historical_names": [
+    "Komr"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "exact",
+   "role": "Its people accompanied the navigators of Zabaj to the African markets.",
+   "spices": [],
+   "pages": [
+    "p.158"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "eastern_indonesian_islands",
+   "name": "Smaller Indonesian islands",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "region",
+   "lat": -5.5,
+   "lon": 120.0,
+   "coord_confidence": "region",
+   "role": "Unnamed smaller islands from which resins and spices must have flowed to south-eastern Sumatra.",
+   "spices": [],
+   "pages": [
+    "p.153"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Among the lesser rulers who paid tribute to Javanese kings.",
+   "spices": [],
+   "pages": [
+    "p.160"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "changsha",
+   "name": "Changsha",
+   "historical_names": [],
+   "modern_location": "Hunan, China",
+   "type": "inland_city",
+   "lat": 28.2,
+   "lon": 112.94,
+   "coord_confidence": "exact",
+   "role": "Inland city with a massive industrial output of pottery, ordered by merchants through agents in Guangzhou; a Changsha bowl dated 826 was in the Belitung wreck.",
+   "spices": [],
+   "pages": [
+    "p.162-164"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "north_china",
+   "name": "Northern China (kilns)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 36.0,
+   "lon": 116.0,
+   "coord_confidence": "region",
+   "role": "Source of white ceramics ferried by river and canal to southern ports.",
+   "spices": [],
+   "pages": [
+    "p.163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "belitung",
+   "name": "Belitung (wreck site)",
+   "historical_names": [],
+   "modern_location": "Bangka Belitung, Indonesia",
+   "type": "island",
+   "lat": -2.75,
+   "lon": 107.6,
+   "coord_confidence": "exact",
+   "role": "Island midway between Sumatra, Borneo and Java off which a 9th-century sewn-plank ship sank with some 70,000 Chinese pots, gold and silver vessels and bronze mirrors.",
+   "spices": [],
+   "pages": [
+    "p.162-164"
+   ],
+   "quote": {
+    "text": "55,000 ceramic objects were recovered from the Belitung shipwreck out of an estimated cargo of 70,000 pots",
+    "page": "p.162"
+   }
+  },
+  {
+   "key": "intan_wreck",
+   "name": "Intan wreck site",
+   "historical_names": [],
+   "modern_location": "Java Sea off south-eastern Sumatra, Indonesia",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 106.9,
+   "coord_confidence": "approximate",
+   "role": "Wreck of an Indonesian ship of about 300 tons (917-942) carrying Chinese pottery, Malayan tin ingots, iron bars, silver ingots, bronzes and resin.",
+   "spices": [],
+   "pages": [
+    "p.164-165"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cirebon_wreck",
+   "name": "Cirebon wreck site",
+   "historical_names": [],
+   "modern_location": "Java Sea off Cirebon, Indonesia",
+   "type": "region",
+   "lat": -6.3,
+   "lon": 108.7,
+   "coord_confidence": "approximate",
+   "role": "Wreck 'off the north-west coast of Java' from which roughly half a million pots were raised; cargo estimated at 300 metric tons.",
+   "spices": [],
+   "pages": [
+    "p.162"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nanhai_wreck",
+   "name": "Nanhai I wreck site",
+   "historical_names": [],
+   "modern_location": "Off Guangdong, China",
+   "type": "region",
+   "lat": 21.5,
+   "lon": 111.9,
+   "coord_confidence": "approximate",
+   "role": "Very large Chinese ship found in Chinese waters with 60,000-80,000 pieces of mainly Song porcelain and 6,000 coins.",
+   "spices": [],
+   "pages": [
+    "p.165"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tambralinga",
+   "name": "Nakhom Si Thammarat",
+   "historical_names": [],
+   "modern_location": "Thailand",
+   "type": "port",
+   "lat": 8.43,
+   "lon": 99.96,
+   "coord_confidence": "exact",
+   "role": "Ancient city on the South China Sea shore of Thailand, under Sri Vijayan influence, whose monastery inscription mentions banners of Chinese silk.",
+   "spices": [],
+   "pages": [
+    "p.163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore",
+   "name": "Singapore",
+   "historical_names": [],
+   "modern_location": "Singapore",
+   "type": "port",
+   "lat": 1.29,
+   "lon": 103.85,
+   "coord_confidence": "exact",
+   "role": "Cited as the kind of site at the entrance of the straits that would seem better placed than Palembang to control trade.",
+   "spices": [],
+   "pages": [
+    "p.155"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch08_yijing_voyage",
+   "name": "Yijing's voyage from Guangzhou to Sri Vijaya",
+   "route_kind": "voyage",
+   "waypoints": [
+    "guangzhou",
+    "vietnam",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "vietnam",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "vietnam",
+     "to": "palembang",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Sanskrit books"
+    ]
+   },
+   "carriers": [
+    "Chinese Buddhist monks"
+   ],
+   "vessels": [
+    "merchant vessel"
+   ],
+   "seasonality": "Winter winds used to sail south from China",
+   "duration": "",
+   "method": "passage on a merchant ship",
+   "period_label": "AD 683-689 (as printed)",
+   "period_start": 683,
+   "period_end": 689,
+   "summary": "The monk Yijing left Guangzhou on a merchant vessel, coasted the shores of Annam and reached Foqi (Sri Vijaya), going on to spend eighteen years in India; he noted a thousand monks there and Sri Vijaya's reach to Kedah, and told of another monk whose overloaded ship from Hanoi or Guangzhou sank off Sumatra. Da Qin had gone to Shili foshi in the wake of a Chinese ambassador of 683. The book dates Yijing's departure 'only six years later' than 683, i.e. 689 (kept as printed).",
+   "evidence": "explicit",
+   "pages": [
+    "p.148-149",
+    "p.152"
+   ],
+   "quotes": [
+    {
+     "text": "set out from Guangzhou on a merchant vessel, and coasted along the shores of Annam, eventually reaching Foqi",
+     "page": "p.149"
+    }
+   ]
+  },
+  {
+   "key": "ch08_arab_goods_sanfoqi",
+   "name": "Arab and Persian (Dashi) merchants to Sri Vijaya",
+   "route_kind": "trade",
+   "waypoints": [
+    "persian_gulf",
+    "strait_of_hormuz",
+    "cape_comorin",
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "persian_gulf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "myrrh"
+    ],
+    "other": [
+     "cotton goods",
+     "lustre-ware",
+     "turquoise glazed pottery",
+     "glass"
+    ]
+   },
+   "carriers": [
+    "Arabs",
+    "Persians (Dashi / Bosi)",
+    "Malays and Indonesians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "exchange at the Sri Vijayan entrepot; goods forwarded to China by other merchants",
+   "period_label": "8th - 13th c.",
+   "period_start": 750,
+   "period_end": 1225,
+   "summary": "Zhao Rugua says the products of the Arab lands were mostly brought to Sanfoqi and sold there to merchants who forwarded them to China; Dashi merchants from Persia and Arabia carried cotton goods across the Indian Ocean, Arabs exchanged frankincense there, and Arab lustre-wares and Persian turquoise pottery arrived in the 9th-10th centuries. 'Bosi' goods meant those of the Muslim world generally; a late 8th-century Persian merchant, Yazd-bozed, is named on a jar from a wreck off Thailand.",
+   "evidence": "explicit",
+   "pages": [
+    "p.149",
+    "p.153",
+    "p.159",
+    "p.161-162"
+   ],
+   "quotes": [
+    {
+     "text": "the products of this country are for the most part brought to Sanfoqi, where they are sold to merchants who forward them to China",
+     "page": "p.149"
+    },
+    {
+     "text": "The Arabs bring their goods by ship to San-fo-chi and exchange them for goods.",
+     "page": "p.153"
+    }
+   ]
+  },
+  {
+   "key": "ch08_sanfoqi_china_ships",
+   "name": "Annual great ships from San-fo-chi to Guangzhou and Quanzhou",
+   "route_kind": "trade",
+   "waypoints": [
+    "palembang",
+    "guangzhou",
+    "quanzhou"
+   ],
+   "legs": [
+    {
+     "from": "palembang",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guangzhou",
+     "to": "quanzhou",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "benzoin",
+     "pine resin (frankincense substitute)",
+     "camphor",
+     "cloves",
+     "sandalwood",
+     "cardamom",
+     "aloeswood",
+     "perfumes"
+    ],
+    "other": [
+     "rhinoceros horns",
+     "copper"
+    ]
+   },
+   "carriers": [
+    "Sri Vijayan merchants",
+    "Arabs"
+   ],
+   "vessels": [
+    "great ships"
+   ],
+   "seasonality": "South-west monsoon in summer makes the passage to China swift and direct; the winter north-east monsoon prevents it for several months",
+   "duration": "Normally a month or even three weeks; sixty days in 980",
+   "method": "annual sailings; cargoes registered and valued by Chinese port superintendents",
+   "period_label": "8th - 13th c.",
+   "period_start": 700,
+   "period_end": 1225,
+   "summary": "Each year great ships left San-fo-chi for Guangzhou or Quanzhou, where shipping officials assessed the perfume (frankincense, genuine or substituted with pine resin; benzoin valued above myrrh by c. 500). The passage normally took a month or even three weeks with the summer south-west monsoon; a Sri Vijayan merchant in 980 took sixty days with rhinoceros horns, perfumes and spices. Sri Vijayan merchants also took copper to China to have temple bronzes cast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.149",
+    "p.153-156",
+    "p.164"
+   ],
+   "quotes": [
+    {
+     "text": "Each year great ships leave San-fo-chi for Guangzhou or Quanzhou.",
+     "page": "p.153"
+    },
+    {
+     "text": "in 980 a Śri Vijayan merchant reached the south coast of China after a sixty-day voyage, carrying rhinoceros horns, perfumes and spices",
+     "page": "p.154"
+    }
+   ]
+  },
+  {
+   "key": "ch08_srivijaya_tribute",
+   "name": "Sri Vijayan embassies to the Tang and Song courts",
+   "route_kind": "tribute",
+   "waypoints": [
+    "palembang",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "palembang",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "perfumes",
+     "spices (unspecified)"
+    ],
+    "other": [
+     "dwarves",
+     "African slave",
+     "parakeet",
+     "sugar",
+     "silk (return)",
+     "yaks' tails (return)",
+     "white porcelain (return)",
+     "temple bells (return)"
+    ]
+   },
+   "carriers": [
+    "Sri Vijayan ambassadors"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "tribute and return gifts",
+   "period_label": "c. 700 - 1016",
+   "period_start": 700,
+   "period_end": 1016,
+   "summary": "Embassies from Sri Vijaya came laden with gifts: in 724 two dwarves, a black African slave, musicians and a five-coloured parakeet, repaid with a hundred bolts of silk and a title; around 700 missions complained of seizures by Guangzhou officials; a series around 960 brought sugar and received yaks' tails and white porcelain; in 1003 and 1016 further honours followed. The emperors' motive was to channel perfumes, spices and exotic goods from Sumatra to court.",
+   "evidence": "explicit",
+   "pages": [
+    "p.149",
+    "p.154"
+   ],
+   "quotes": [
+    {
+     "text": "In 724 the Śri Vijayan ambassador brought two dwarves, a black African slave, a troupe of musicians and a parakeet with feathers of five different colours.",
+     "page": "p.149"
+    }
+   ]
+  },
+  {
+   "key": "ch08_vajrabodhi_voyage",
+   "name": "Vajrabodhi's voyage from Sri Lanka to Fo-chi",
+   "route_kind": "voyage",
+   "waypoints": [
+    "sri_lanka",
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "sri_lanka",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Vajrabodhi"
+   ],
+   "vessels": [
+    "fleet of thirty-five ships"
+   ],
+   "seasonality": "Five months' wait in Sri Vijaya for favourable winds",
+   "duration": "",
+   "method": "",
+   "period_label": "AD 717",
+   "period_start": 717,
+   "period_end": 717,
+   "summary": "In 717 the monk Vajrabodhi came from Sri Lanka with a fleet of thirty-five ships and stayed five months in Fo-chi awaiting favourable winds (for China), evidence that traffic across the Indian Ocean to Sri Vijaya was regular.",
+   "evidence": "explicit",
+   "pages": [
+    "p.149"
+   ],
+   "quotes": [
+    {
+     "text": "The monk Vajrabodhi arrived aboard a fleet of thirty-five ships, and then stayed in Fo-chi for five months, while awaiting favourable winds.",
+     "page": "p.149"
+    }
+   ]
+  },
+  {
+   "key": "ch08_china_india_monsoon_route",
+   "name": "Monsoon route China - Sri Vijaya - Kedah - India",
+   "route_kind": "navigation",
+   "waypoints": [
+    "guangzhou",
+    "palembang",
+    "strait_of_malacca",
+    "kedah",
+    "india_east_coast"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "palembang",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "kedah",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kedah",
+     "to": "india_east_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Buddhist monks",
+    "merchants",
+    "Malay and Indonesian mariners"
+   ],
+   "vessels": [],
+   "seasonality": "Winter north-east monsoon to sail south and west from China; summer south-west monsoon to return to China",
+   "duration": "India to China and back: three years",
+   "method": "seasonal monsoon sailing with long stopovers",
+   "period_label": "7th - 9th c.",
+   "period_start": 650,
+   "period_end": 900,
+   "summary": "From China one used the winter winds to head south and then west; the north-east monsoon blocked the return from Sri Vijaya to China for months while the summer south-west monsoon made it swift. Journeys towards Malaya and India were slow, with no return within a year, and India to China and back took three years, so monks made long stopovers in Sri Vijaya. Kedah in western Malaya was a prosperous link between India and the Strait of Malacca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.149",
+    "p.152"
+   ],
+   "quotes": [
+    {
+     "text": "a trip from India to China and back was a three-year affair",
+     "page": "p.149"
+    }
+   ]
+  },
+  {
+   "key": "ch08_islands_resins_to_sumatra",
+   "name": "Resins and spices from the smaller Indonesian islands to south-eastern Sumatra",
+   "route_kind": "trade",
+   "waypoints": [
+    "eastern_indonesian_islands",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "eastern_indonesian_islands",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "sandalwood",
+     "cardamom",
+     "benzoin",
+     "resins"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Indonesians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 500 - 13th c.",
+   "period_start": 500,
+   "period_end": 1225,
+   "summary": "Abulafia infers a lively feeder traffic from the smaller Indonesian islands to south-eastern Sumatra, bringing the resins and spices that Chinese and Arabs sought; Sri Vijaya's markets sold cloves, sandalwood, cardamom and other aromatics alongside local aloeswood.",
+   "evidence": "implied",
+   "pages": [
+    "p.153"
+   ],
+   "quotes": [
+    {
+     "text": "There must have been a lively traffic from the smaller Indonesian islands towards south-eastern Sumatra, bringing the resins and spices that the Chinese and Arabs keenly sought.",
+     "page": "p.153"
+    }
+   ]
+  },
+  {
+   "key": "ch08_china_exports_srivijaya",
+   "name": "Chinese porcelain, silk, rice and rhubarb to Sri Vijaya",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "porcelain",
+     "glazed greenware",
+     "embroidered silk",
+     "rice",
+     "rhubarb",
+     "silver",
+     "gold"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Winter winds for the passage south from China",
+   "duration": "",
+   "method": "",
+   "period_label": "9th - 13th c.",
+   "period_start": 800,
+   "period_end": 1225,
+   "summary": "The Sri Vijayans imported silver and gold and acquired from China porcelain, embroidered silk, rice and rhubarb; finds at Palembang include Tang pottery and green and white Chinese ceramics from about 800, above all Guangdong greenware.",
+   "evidence": "explicit",
+   "pages": [
+    "p.153",
+    "p.158-159"
+   ],
+   "quotes": [
+    {
+     "text": "the Śri Vijayans particularly liked the glazed greenware fired in Guangdong, in southern China",
+     "page": "p.159"
+    }
+   ]
+  },
+  {
+   "key": "ch08_zabaj_oman",
+   "name": "Trade between Zabaj and Oman",
+   "route_kind": "trade",
+   "waypoints": [
+    "oman",
+    "cape_comorin",
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "camphor",
+     "benzoin",
+     "cloves",
+     "sandalwood",
+     "cardamom"
+    ],
+    "other": [
+     "brazilwood",
+     "rhinoceros horns",
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Arab merchants",
+    "Omanis"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "10th c.",
+   "period_start": 900,
+   "period_end": 1000,
+   "summary": "The maharajah of Zabaj was reputed the richest king in the Indies partly through the extensive trade between Zabaj and Oman, which began to flourish in the early 10th century; Zabaj lay midway between China and Arabia and offered brazilwood, camphor, benzoin, cloves, sandalwood and cardamom. Abu Zayd Hassan of Siraf gave one month as the sailing time from Zabaj to China.",
+   "evidence": "explicit",
+   "pages": [
+    "p.156-157"
+   ],
+   "quotes": [
+    {
+     "text": "derived in part from the extensive trade between Zabaj and Oman, which had begun to flourish in the early tenth century",
+     "page": "p.156"
+    }
+   ]
+  },
+  {
+   "key": "ch08_chinese_trade_shift_zabaj",
+   "name": "Chinese business transferred to Zabaj (al-Idrisi)",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "guangzhou",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Chinese merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "relocation of trade away from disturbed China and India",
+   "period_label": "9th - 12th c. (reported mid-12th c.)",
+   "period_start": 850,
+   "period_end": 1150,
+   "summary": "Al-Idrisi explains Zabaj's rise as a market: when rebellions troubled China and tyranny and disorder grew in India, the Chinese moved their business to Zabaj and its dependent islands, admiring its people's equity and business acumen.",
+   "evidence": "explicit",
+   "pages": [
+    "p.157"
+   ],
+   "quotes": [
+    {
+     "text": "the Chinese transferred their business to Zabaj and the other islands dependent on it",
+     "page": "p.157"
+    }
+   ]
+  },
+  {
+   "key": "ch08_zabaj_sofala_iron",
+   "name": "Voyages from Zabaj to Sofala for iron",
+   "route_kind": "trade",
+   "waypoints": [
+    "palembang",
+    "madagascar",
+    "sofala",
+    "cape_comorin",
+    "india_east_coast"
+   ],
+   "legs": [
+    {
+     "from": "palembang",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": "outward via Madagascar (Komr)"
+    },
+    {
+     "from": "madagascar",
+     "to": "sofala",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sofala",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": "iron carried back to India and on to Zabaj"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "india_east_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "iron",
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "people of Zabaj (Malays/Indonesians)",
+    "people of Komr (Malagasy)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "8th - 12th c.",
+   "period_start": 700,
+   "period_end": 1150,
+   "summary": "According to al-Idrisi the people of Zabaj were busy navigators whose voyages reached Sofala in south-east Africa, where, accompanied by people of Komr (Madagascar), they bought iron that they carried back to India and to their homeland. Slaves from Kunlun, the coast of Africa, were also on sale in Sri Vijaya, and Belitung-ship timbers came from east Africa.",
+   "evidence": "explicit",
+   "pages": [
+    "p.153",
+    "p.157-158",
+    "p.163"
+   ],
+   "quotes": [
+    {
+     "text": "where they bought iron that they carried back to India and to their homeland",
+     "page": "p.158"
+    },
+    {
+     "text": "one could also find slaves brought all the way from Kunlun, the coast of Africa",
+     "page": "p.153"
+    }
+   ]
+  },
+  {
+   "key": "ch08_indonesian_embassy_430",
+   "name": "Indonesian (Javanese) embassy to China, AD 430",
+   "route_kind": "tribute",
+   "waypoints": [
+    "java",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cloth from India and Gandhara"
+    ]
+   },
+   "carriers": [
+    "Javanese envoys"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "tribute embassy",
+   "period_label": "AD 430",
+   "period_start": 430,
+   "period_end": 430,
+   "summary": "In 430 an Indonesian embassy sailed for China with gifts of cloth from as far as India and Gandhara; the king of Java wanted the emperor's promise not to interfere with his ships and merchants. The Chinese port is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.162"
+   ],
+   "quotes": [
+    {
+     "text": "in AD 430 an Indonesian embassy took ship for China with gifts of cloth from as far away as India and Gandhara",
+     "page": "p.162"
+    }
+   ]
+  },
+  {
+   "key": "ch08_java_embassies_china",
+   "name": "Javanese embassies to the Tang and Song courts",
+   "route_kind": "tribute",
+   "waypoints": [
+    "java",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese gold and silver vessels, mirrors and ceramics (return gifts)"
+    ]
+   },
+   "carriers": [
+    "Javanese envoys"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "tribute embassies and return gifts",
+   "period_label": "813 - 1016",
+   "period_start": 813,
+   "period_end": 1016,
+   "summary": "Java sent at least six embassies to China between 813 and 839 and a particularly magnificent one in 992, urging that Java rather than Sri Vijaya was the place to do business; in 1016 Java too became a 'first-class trading state'. Rival Indonesian states also sent embassies in 853 and 871, so Sri Vijaya had no monopoly; part of the Belitung cargo may be return gifts.",
+   "evidence": "explicit",
+   "pages": [
+    "p.154",
+    "p.160",
+    "p.163"
+   ],
+   "quotes": [
+    {
+     "text": "there were at least six embassies to China from Java between 813 and 839",
+     "page": "p.163"
+    }
+   ]
+  },
+  {
+   "key": "ch08_malayu_embassies_china",
+   "name": "Embassies of Malayu (Jambi) to the Tang court",
+   "route_kind": "tribute",
+   "waypoints": [
+    "jambi",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "jambi",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "envoys of Malayu"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "tribute embassies",
+   "period_label": "7th c.",
+   "period_start": 618,
+   "period_end": 690,
+   "summary": "Malayu, later Jambi, had sent its own embassies to the Tang court before it fell under Sri Vijaya's control, as Yijing reports.",
+   "evidence": "explicit",
+   "pages": [
+    "p.160"
+   ],
+   "quotes": [
+    {
+     "text": "Malayu, later known as Jambi, fell under the control of Śri Vijaya, according to the monk Yijing; and yet it had earlier sent its own embassies to the Tang court.",
+     "page": "p.160"
+    }
+   ]
+  },
+  {
+   "key": "ch08_javanese_invasion_992",
+   "name": "Javanese invasion of Sumatra, 992",
+   "route_kind": "military",
+   "waypoints": [
+    "java",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "java",
+     "to": "palembang",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Javanese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "AD 992",
+   "period_start": 992,
+   "period_end": 992,
+   "summary": "The Javans, with ambitions for their own commercial network, invaded Sumatra in 992, the year of their grand embassy to China; Sri Vijaya answered with its embassy of 1003.",
+   "evidence": "explicit",
+   "pages": [
+    "p.154"
+   ],
+   "quotes": [
+    {
+     "text": "the Javans, who invaded Sumatra in 992",
+     "page": "p.154"
+    }
+   ]
+  },
+  {
+   "key": "ch08_moluccas_tribute_java",
+   "name": "Tribute of lesser rulers to Java",
+   "route_kind": "tribute",
+   "waypoints": [
+    "moluccas",
+    "java"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "java",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "rulers of Borneo, the Moluccas, Malaya and northern Sumatra"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "tribute",
+   "period_label": "9th c. onwards (undated in text)",
+   "period_start": 800,
+   "period_end": 1300,
+   "summary": "Javanese rulers received tribute from lesser rulers in Borneo, the Moluccas and eventually Malaya and northern Sumatra, while themselves sending embassies to China.",
+   "evidence": "implied",
+   "pages": [
+    "p.160"
+   ],
+   "quotes": [
+    {
+     "text": "The Javanese rulers also received tribute from lesser rulers in Borneo, the Moluccas and eventually Malaya and northern Sumatra",
+     "page": "p.160"
+    }
+   ]
+  },
+  {
+   "key": "ch08_fustat_barus_china_chain",
+   "name": "Chain from Fatimid Cairo through Barus to southern China",
+   "route_kind": "trade",
+   "waypoints": [
+    "cairo",
+    "bab_el_mandeb",
+    "barus",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "bab_el_mandeb",
+     "mode": "unknown",
+     "note": "route from Cairo to the sea not described"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "barus",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "barus",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": "path between Barus and China not described"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese porcelain",
+     "glass",
+     "precious stones and beads",
+     "coins",
+     "ceramics",
+     "bronze caskets and statuettes"
+    ]
+   },
+   "carriers": [
+    "Arabs",
+    "Persian Nestorians",
+    "Tamils",
+    "Sumatrans"
+   ],
+   "vessels": [],
+   "seasonality": "Merchants waited at Barus for favourable winds",
+   "duration": "",
+   "method": "relay through intermediate ports",
+   "period_label": "late 10th c. - c. 1150",
+   "period_start": 970,
+   "period_end": 1150,
+   "summary": "Finds at Barus from Egypt, Arabia, Persia and India (glass, beads, coins) and 17,000 sherds of Chinese porcelain, with a ceramic profile like that of Fustat, make Barus one of the links in the chain between southern China and the Fatimid capital. Its residents included Arabs, Persian Nestorians and Tamils waiting for the winds. The intermediate stages are not described.",
+   "evidence": "implied",
+   "pages": [
+    "p.160"
+   ],
+   "quotes": [
+    {
+     "text": "So we could think of Barus as one of the links in the chain connecting southern China to the capital of the Fatimid Empire on the River Nile.",
+     "page": "p.160"
+    }
+   ]
+  },
+  {
+   "key": "ch08_north_china_ceramics_guangzhou",
+   "name": "Northern Chinese ceramics by river and canal to Guangzhou",
+   "route_kind": "trade",
+   "waypoints": [
+    "north_china",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "north_china",
+     "to": "guangzhou",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "white glazed ceramics"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "river and canal transport to export ports",
+   "period_label": "early 9th c.",
+   "period_start": 800,
+   "period_end": 850,
+   "summary": "In the early 9th century the trade in glazed ceramics expanded vigorously; wares from northern China were ferried by river and canal down to the southern ports, especially Guangzhou, for export.",
+   "evidence": "explicit",
+   "pages": [
+    "p.163"
+   ],
+   "quotes": [
+    {
+     "text": "whence they were ferried by river and canal down to ports in the south, especially Guangzhou",
+     "page": "p.163"
+    }
+   ]
+  },
+  {
+   "key": "ch08_belitung_ship",
+   "name": "The Belitung ship: Changsha pottery from Guangzhou into the Java Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "changsha",
+    "guangzhou",
+    "belitung",
+    "java"
+   ],
+   "legs": [
+    {
+     "from": "changsha",
+     "to": "guangzhou",
+     "mode": "unknown",
+     "note": "carriage from the inland kilns to Guangzhou; mode not specified"
+    },
+    {
+     "from": "guangzhou",
+     "to": "belitung",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "belitung",
+     "to": "java",
+     "mode": "sea_open",
+     "note": "intended destination; ship wrecked off Belitung"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Changsha ceramics",
+     "white ware",
+     "green ware",
+     "gold and silver vessels",
+     "bronze mirrors",
+     "silk (presumed)"
+    ]
+   },
+   "carriers": [
+    "Malay, Indian, Persian or Arab merchants",
+    "crew probably from the Indian Ocean"
+   ],
+   "vessels": [
+    "sewn-plank Indian Ocean ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "bulk cargo packed in storage jars; court return gifts plus private consignments",
+   "period_label": "c. 826-845",
+   "period_start": 826,
+   "period_end": 845,
+   "summary": "A sewn-plank, non-Chinese ship (dated by objects of 759-845) sank off Belitung with about 70,000 Chinese pots (Changsha bowls, northern white ware, southern green ware), gold and silver vessels and mirrors, part perhaps court return gifts and part merchants' consignments ordered from Changsha through Guangzhou agents. Abulafia thinks it more likely Java-bound, yet also raises Siraf as the ultimate destination and later says it had come 'all the way from Arabia or Persia' (the inconsistency is the book's). Silk was probably aboard but has not survived.",
+   "evidence": "explicit",
+   "pages": [
+    "p.162-165"
+   ],
+   "quotes": [
+    {
+     "text": "who sent their orders for fine pottery to the kilns of distant Changsha by way of agents in Guangzhou",
+     "page": "p.164"
+    },
+    {
+     "text": "it is more likely, as will be seen, that the ship was Java-bound",
+     "page": "p.162"
+    }
+   ]
+  },
+  {
+   "key": "ch08_siraf_china_sea_route",
+   "name": "Sea route between Siraf and Guangzhou via Sumatra",
+   "route_kind": "trade",
+   "waypoints": [
+    "siraf",
+    "strait_of_hormuz",
+    "cape_comorin",
+    "barus",
+    "strait_of_malacca",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "barus",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "barus",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "turquoise glazed ware",
+     "Chinese ceramics",
+     "silk"
+    ]
+   },
+   "carriers": [
+    "Persians",
+    "Arabs"
+   ],
+   "vessels": [
+    "sewn-plank ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "9th - 10th c.",
+   "period_start": 800,
+   "period_end": 950,
+   "summary": "Turquoise glazed ware of Iraq and Iran, used on the Belitung ship, has been found at Siraf, at Barus and at Guangzhou, so it travelled along the entire sea route; demand for Chinese ceramics in the Abbasid lands was such that Iraqi potters imitated them, which may suggest Siraf as the Belitung ship's ultimate destination.",
+   "evidence": "explicit",
+   "pages": [
+    "p.164-165"
+   ],
+   "quotes": [
+    {
+     "text": "Examples of this pottery have been found not just at Siraf but at Barus in Sumatra and at Guangzhou, so it certainly travelled along the entire sea route.",
+     "page": "p.164"
+    },
+    {
+     "text": "which might suggest that the ultimate destination was Siraf deep within the Persian Gulf",
+     "page": "p.164"
+    }
+   ]
+  },
+  {
+   "key": "ch08_intan_ship",
+   "name": "The Intan ship's circuit of the South China Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "intan_wreck",
+    "java"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "intan_wreck",
+     "mode": "sea_open",
+     "note": "with calls in Malaya (tin) and a Sumatran port (resin) inferred from the cargo"
+    },
+    {
+     "from": "intan_wreck",
+     "to": "java",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "resin"
+    ],
+    "other": [
+     "Chinese pottery",
+     "tin ingots",
+     "iron bars",
+     "silver ingots",
+     "bronze ritual objects",
+     "gold jewellery",
+     "tiger teeth and bones"
+    ]
+   },
+   "carriers": [
+    "Indonesians"
+   ],
+   "vessels": [
+    "Indonesian ship of c. 300 tons, about thirty metres long"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "emporium loading or tramping",
+   "period_label": "917-942",
+   "period_start": 917,
+   "period_end": 942,
+   "summary": "The Intan ship (917-942), Indonesian-built, about thirty metres and 300 tons, was probably heading for Java with some 20,000 pots mostly from southern China, tin ingots likely from Malaya, iron bars, silver ingots, Buddhist bronzes and gold jewellery; resin shows a call at a Sumatran port. The cargo was either loaded at a great emporium or gathered by tramping round the South China Sea. The loading ports are not named (Guangzhou stands for 'southern China').",
+   "evidence": "implied",
+   "pages": [
+    "p.164-165"
+   ],
+   "quotes": [
+    {
+     "text": "The Intan wreck, found off south-eastern Sumatra, was probably heading to Java, laden with pottery and metal goods",
+     "page": "p.164"
+    }
+   ]
+  },
+  {
+   "key": "ch08_nanhai_ship",
+   "name": "Nanhai I: Song porcelain outbound from southern China",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "nanhai_wreck"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "nanhai_wreck",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Song porcelain",
+     "coins"
+    ]
+   },
+   "carriers": [
+    "Chinese"
+   ],
+   "vessels": [
+    "very large Chinese ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "12th c.",
+   "period_start": 1100,
+   "period_end": 1200,
+   "summary": "The Nanhai I, a very large Chinese ship wrecked in Chinese waters with 60,000-80,000 pieces of mainly Song porcelain and 6,000 coins (latest early 12th century), was apparently bound from Guangzhou or another southern port for a destination in the South China Sea.",
+   "evidence": "explicit",
+   "pages": [
+    "p.165"
+   ],
+   "quotes": [
+    {
+     "text": "it was bound from Guangzhou or another port in southern China for a destination in the South China Sea",
+     "page": "p.165"
+    }
+   ]
+  },
+  {
+   "key": "ch08_chinese_silk_tambralinga",
+   "name": "Chinese silk to Nakhom Si Thammarat and beyond",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "tambralinga"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "tambralinga",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk cloth"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "8th - 10th c.",
+   "period_start": 700,
+   "period_end": 1000,
+   "summary": "Silk cloth was a favourite import from China into the Indian Ocean: a monastery inscription at Nakhom Si Thammarat, under Sri Vijayan influence, mentions banners of Chinese silk, and Chinese silk travelled as far as Mecca, where it sometimes covered the Ka'aba. The route is not described.",
+   "evidence": "implied",
+   "pages": [
+    "p.163"
+   ],
+   "quotes": [
+    {
+     "text": "but Chinese silk travelled much farther afield, and on occasion the covering of the Ka‘aba in Mecca was made from Chinese silk",
+     "page": "p.163"
+    }
+   ]
+  },
+  {
+   "key": "ch08_srivijaya_forced_call",
+   "name": "Sri Vijaya's interception of passing ships",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Sri Vijayan navy"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "compulsory port call enforced by attack; strait chained against pirates",
+   "period_label": "7th - 13th c.",
+   "period_start": 700,
+   "period_end": 1225,
+   "summary": "Zhao Rugua calls Sri Vijaya a thoroughfare where the produce of all countries was intercepted and stored for foreign ships: its rulers checked ships and cargoes, once blocked a strait with an iron chain against pirates, and attacked any ship that tried to pass without entering port. The Strait of Malacca fell for a time under Sri Vijaya's sway, although Palembang itself lies well away from it.",
+   "evidence": "explicit",
+   "pages": [
+    "p.155",
+    "p.162"
+   ],
+   "quotes": [
+    {
+     "text": "the produce of all other countries is intercepted and kept in store there for the trade of foreign ships",
+     "page": "p.155"
+    }
+   ]
+  }
+ ]
+}

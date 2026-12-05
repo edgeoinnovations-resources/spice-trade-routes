@@ -1,0 +1,761 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 8,
+    "label": "Chapter 8",
+    "title": "The Operations at Manila",
+    "pdf_pages": [
+      241,
+      376
+    ],
+    "printed_pages": "scan 241-376",
+    "summary": "A long administrative chapter on what happened at Manila between the pancada and the galleon's clearance. The junta de repartimiento (later the Consulado, 1769) divided the measured lading space into piezas and issued a boleta for each, nominally 4,000 worth 125 pesos against permitted returns of 500,000 pesos; widows, clergy, officials, soldiers and seamen all received them, and a speculative market in boletas let a few real merchants, the Obras pías and intruding Mexican capital dominate the trade. The Obras pías lent at 20 to 50 per cent as the trade's banks and insurers. Schurz then follows the goods through valuation, the register, Chinese compression packing (silks and cottons in half-chests, cinnamon in bags, porcelain in round cases) and the lading at Cavite, where chronic overloading beyond the permiso caused wrecks. The real flows are Chinese goods into Manila, the cargo to Acapulco and on by mule to Mexico, and Mexican silver back.",
+    "period_label": "1593-1815",
+    "period_start": 1586,
+    "period_end": 1815
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Seat of the whole lading process: the junta de repartimiento allotted boletas (one per pieza, nominally 4,000 worth 125 pesos each), goods were bought after the pancada, valued by the junta de avalúos, registered in the Contaduría and shipped; the Obras pías financed the ventures.",
+      "spices": [],
+      "pages": [
+        "scan 243",
+        "scan 257",
+        "scan 273",
+        "scan 349"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cavite",
+      "name": "Cavite",
+      "historical_names": [],
+      "modern_location": "Cavite, Philippines",
+      "type": "port",
+      "lat": 14.48,
+      "lon": 120.9,
+      "coord_confidence": "exact",
+      "role": "Beach and arsenal about ten miles across the bay from Manila where the galleons were built, refitted and usually laden, sheltered from typhoons and surprise attack; the galleons drew too much water to enter the Pasig.",
+      "spices": [],
+      "pages": [
+        "scan 365",
+        "scan 371"
+      ],
+      "quote": {
+        "text": "but more often at the ribera or beach of Cavite which is situated at",
+        "page": "scan 365"
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "Terminus of the galleon: cargoes were inspected and sold at its feria, the returns (nominally 500,000 pesos) came back from here in silver; its officials were habitually lenient about excess cargo.",
+      "spices": [],
+      "pages": [
+        "scan 257",
+        "scan 313",
+        "scan 353",
+        "scan 361"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "Interior market to which galleon goods went by mule from the coast; home of merchants who invaded the Manila trade with their silver and of lenders at 25 per cent.",
+      "spices": [],
+      "pages": [
+        "scan 275",
+        "scan 317",
+        "scan 361",
+        "scan 363"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "veracruz",
+      "name": "Veracruz",
+      "historical_names": [
+        "Vera Cruz"
+      ],
+      "modern_location": "Veracruz, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Port of the flota from Spain, whose earlier arrival with a duplicate of the galleon's cargo spoiled the Acapulco fair.",
+      "spices": [],
+      "pages": [
+        "scan 313"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cadiz",
+      "name": "Cádiz",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.53,
+      "lon": -6.29,
+      "coord_confidence": "exact",
+      "role": "Spanish flota port (not named in this chapter; added as the origin of the flota that reached Vera Cruz).",
+      "spices": [],
+      "pages": [
+        "scan 313"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "Guangzhou (Canton)",
+      "historical_names": [
+        "Canton"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "exact",
+      "role": "Source of taffeta in a 1774 galleon chest; foreign competition here and at Amoy raised prices of Chinese goods between 1730 and 1770.",
+      "spices": [],
+      "pages": [
+        "scan 353",
+        "scan 361"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "amoy",
+      "name": "Amoy (Xiamen)",
+      "historical_names": [],
+      "modern_location": "Fujian, China",
+      "type": "port",
+      "lat": 24.45,
+      "lon": 118.08,
+      "coord_confidence": "exact",
+      "role": "With Canton, a Chinese market where foreign competition complicated the trade in the 18th century.",
+      "spices": [],
+      "pages": [
+        "scan 353"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cebu",
+      "name": "Cebu",
+      "historical_names": [],
+      "modern_location": "Cebu, Philippines",
+      "type": "port",
+      "lat": 10.32,
+      "lon": 123.89,
+      "coord_confidence": "exact",
+      "role": "City that petitioned for 400 of the galleon's 4,000 piezas; a 1740 cédula ruled that all parts of the islands must share in the trade.",
+      "spices": [],
+      "pages": [
+        "scan 335"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "san_bernardino_strait",
+      "name": "San Bernardino Strait (Embocadero)",
+      "historical_names": [],
+      "modern_location": "between Luzon and Samar, Philippines",
+      "type": "strait",
+      "lat": 12.55,
+      "lon": 124.2,
+      "coord_confidence": "exact",
+      "role": "Galleon exit from the Philippines to the Pacific (added for routing; not named in this chapter).",
+      "spices": [],
+      "pages": [
+        "scan 369"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch08_canton_manila_silks",
+      "name": "Chinese silks from Canton to Manila for the galleon",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese taffeta",
+          "gauze",
+          "silks",
+          "combs",
+          "raw silk"
+        ]
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Goods brought by the Chinese and bought by the Manila shippers after the pancada; the quantity brought governed the price of boletas.",
+      "period_label": "1590s-1770s",
+      "period_start": 1590,
+      "period_end": 1774,
+      "summary": "The chapter begins where the pancada ends: the shipper obtained from the pancada commissioners a supply of Chinese goods matching his lading space. Chinese taffeta sold in Manila at much the same price in 1590-1600 as in 1640-50, but rose steeply between 1730 and 1770 as foreign competition at Canton and Amoy complicated the Chinese market; a 1774 chest held 250 pieces of taffeta from Canton.",
+      "evidence": "implied",
+      "pages": [
+        "scan 273",
+        "scan 349",
+        "scan 353",
+        "scan 355",
+        "scan 361"
+      ],
+      "quotes": [
+        {
+          "text": "sold in Manila at about the same price for the decade of 1590-1600 as in the years 1640-50 but between 1730 and 1770 there was a very great rise in the",
+          "page": "scan 353"
+        },
+        {
+          "text": "colored taffeta from Canton, 72 pieces of scarlet gauze",
+          "page": "scan 361"
+        }
+      ]
+    },
+    {
+      "key": "ch08_amoy_manila_silks",
+      "name": "Chinese goods from Amoy to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "amoy",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "amoy",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks and other merchandise"
+        ]
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "As for Canton: Chinese imports sold at Manila for the galleon investment.",
+      "period_label": "18th c.",
+      "period_start": 1730,
+      "period_end": 1770,
+      "summary": "Amoy is named with Canton as a Chinese market where foreign competition drove up the prices of the merchandise the Manila galleon carried, a threefold rise between 1736 and 1770 by Anda's reckoning.",
+      "evidence": "implied",
+      "pages": [
+        "scan 353",
+        "scan 355"
+      ],
+      "quotes": [
+        {
+          "text": "Foreign competition at Canton and Amoy had",
+          "page": "scan 353"
+        }
+      ]
+    },
+    {
+      "key": "ch08_galleon_cargo_manila_acapulco",
+      "name": "Lading of the galleon: Manila and Cavite to Acapulco",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "cavite",
+        "san_bernardino_strait",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "cavite",
+          "mode": "sea_coastal",
+          "note": "about ten miles across Manila Bay; galleons could not enter the Pasig"
+        },
+        {
+          "from": "cavite",
+          "to": "san_bernardino_strait",
+          "mode": "sea_coastal",
+          "note": "galleon track out of the islands; officials could not prevent goods being loaded on the way out"
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon",
+          "pepper"
+        ],
+        "other": [
+          "Chinese silks and taffetas",
+          "raw silk",
+          "fine and coarse cottons",
+          "gauze",
+          "stockings",
+          "combs",
+          "porcelain",
+          "cabinets and fancy manufactures",
+          "wax"
+        ]
+      },
+      "carriers": [
+        "Spanish citizens of Manila holding boletas",
+        "Obras pías (as lenders and shippers)",
+        "galleon officers and seamen (private chests)"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "A voyage that 'so often passed into a fatal seventh month'.",
+      "method": "Lading space measured and divided into piezas, one boleta each; goods packed by Chinese packers into half-chests and half-bales, valued on the shipper's declaration, registered, and checked aboard by the fiscal and treasury officials.",
+      "period_label": "1593-1815 (rules of 1593, 1604, 1734, 1769)",
+      "period_start": 1593,
+      "period_end": 1815,
+      "summary": "The galleons were sometimes laden in the roadstead off Manila but more often at Cavite, some ten miles across the bay. Silks and finer cottons went in half-chests, coarser cloth in half-bales, cinnamon in 150-pound bags (churlas), porcelain in circular cases, wax in huge cakes. Every inch of the hold was crammed and bales were piled on deck, in cabins, even in the powder magazine or towed on rafts. In 1589 a Manila hospital asked leave to ship four toneladas of pepper a year to Mexico (the word is garbled in the OCR).",
+      "evidence": "explicit",
+      "pages": [
+        "scan 255",
+        "scan 257",
+        "scan 307",
+        "scan 361",
+        "scan 363",
+        "scan 365",
+        "scan 369",
+        "scan 371",
+        "scan 373"
+      ],
+      "quotes": [
+        {
+          "text": "The galleons were sometimes laden in the open roadstead of the city but more often at the ribera or beach of Cavite which is situated at",
+          "page": "scan 365"
+        },
+        {
+          "text": "The cinnamon was carried in bags ( churlas ) of about 150 pounds (libras ) gross weight; the porcelain in circular",
+          "page": "scan 363"
+        }
+      ]
+    },
+    {
+      "key": "ch08_permiso_limit",
+      "name": "The permiso: legal limit on the galleon's cargo and its evasion",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "manila",
+        "cavite",
+        "san_bernardino_strait",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "cavite",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cavite",
+          "to": "san_bernardino_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "all galleon cargo (limited to 4,000 piezas and returns of 500,000 pesos)"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Restrictive laws (1593, 1604, 1608, 1734) fixing the cargo's volume and value, the stowage in the main hold only, and seamen's chests of 30 (later 50) pesos; evaded by low sworn valuations, Chinese compression packing, extra chests and goods taken aboard after the hatches were closed.",
+      "period_label": "1593-1770s",
+      "period_start": 1593,
+      "period_end": 1776,
+      "summary": "The cargo was meant to be held to 4,000 piezas and to returns of 500,000 pesos, so that a boleta stood for 125 pesos, though Anda said each pieza really held goods worth 1,500 to 2,000. The limit was habitually exceeded: of thirty-five galleons between 1736 and 1770 only five carried the regulation number of piezas, most between two and three thousand, and the Santa Rosa of 1764 only 389½. Overloading caused wrecks (Santa Margarita and San Gerónimo, 1600) and forced captains back to Manila to unload.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 255",
+        "scan 257",
+        "scan 343",
+        "scan 351",
+        "scan 369",
+        "scan 371"
+      ],
+      "quotes": [
+        {
+          "text": "the usual overloading of the galleon and the exceeding of the permise, can only be explained by the laxness, or downright",
+          "page": "scan 369"
+        },
+        {
+          "text": "Of thirty five galleons that made the eastern passage between 1736 and 1770,",
+          "page": "scan 255"
+        }
+      ]
+    },
+    {
+      "key": "ch08_silver_returns_acapulco_manila",
+      "name": "Return of silver from Acapulco to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "san_bernardino_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "san_bernardino_strait",
+          "mode": "sea_open",
+          "note": "return track not described in this chapter"
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "manila",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Mexican silver (the 'returns', nominally 500,000 pesos a voyage)"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Proceeds of the Acapulco sale brought back as treasure, out of which shippers repaid Obras pías loans at 20 to 50 per cent.",
+      "period_label": "1593-1815",
+      "period_start": 1593,
+      "period_end": 1815,
+      "summary": "The proceeds came back as silver: the permitted returns were 500,000 pesos a voyage, officials traded 'until their coffers were gorged with Mexican silver', and a Manila merchant needed only to sign the invoices and receive the treasure when the vessel returned. The returns paid the Obras pías, the charitable foundations that acted as banks and marine insurers of the trade; small or missing returns from Acapulco left debtors hard pressed.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 257",
+        "scan 313",
+        "scan 317",
+        "scan 319",
+        "scan 321"
+      ],
+      "quotes": [
+        {
+          "text": "assuming the original permitted returns of 500,000 pesos from each voyage, a boleta should have been",
+          "page": "scan 257"
+        },
+        {
+          "text": "than signing the invoices and letters, and receiving the treasure in the return of the vessel",
+          "page": "scan 319"
+        }
+      ]
+    },
+    {
+      "key": "ch08_acapulco_mexico_mules",
+      "name": "Galleon goods by mule from Acapulco into the interior",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silks",
+          "cottons",
+          "other galleon goods in half-chests and half-bales"
+        ]
+      },
+      "carriers": [
+        "muleteers"
+      ],
+      "vessels": [
+        "mule train"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Package sizes were fixed to suit mule transport and sale in Mexico: half-units of about 41¾ x 22¼ x 11⅛ inches.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1800,
+      "summary": "Packing was designed for the rough carriage by mule from the coast into the interior, and the smaller half-chest and half-bale were adopted after the first years for convenience in the Mexican transactions; a note has the goods passing 'as they came' to the city of Mexico.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 361",
+        "scan 363"
+      ],
+      "quotes": [
+        {
+          "text": "The rough transportation by mule back from the coast into the interior also",
+          "page": "scan 361"
+        },
+        {
+          "text": "These smaller units were adopted after the first years of the trade for greater convenience in the transactions in Mexico, as being more easily",
+          "page": "scan 363"
+        }
+      ]
+    },
+    {
+      "key": "ch08_mexican_capital_excluded",
+      "name": "Mexican and Peruvian capital barred from the Manila trade",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "mexico_city",
+        "acapulco",
+        "san_bernardino_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "mexico_city",
+          "to": "acapulco",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "san_bernardino_strait",
+          "mode": "sea_open",
+          "note": "silver carried on the returning galleon; track not described"
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "manila",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver sent to buy boletas and cargoes"
+        ]
+      },
+      "carriers": [
+        "merchants of Mexico and Peru and their agents"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Laws reserving the galleon trade to citizens of the Philippines; evaded through Manila citizens acting as commission agents and by registers drawn in their names.",
+      "period_label": "1593-1698",
+      "period_start": 1593,
+      "period_end": 1698,
+      "summary": "Dealing in boletas let merchants from Mexico or Peru, or their Manila agents, enter the trade; flush with silver, they drove prices beyond the islanders' reach. New laws laid severe penalties on any invasion of the islanders' monopoly, but they were evaded through Spanish citizens of the islands who fronted for American investors for a commission. Clergy were also reported going to the Philippines with large sums to invest.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 275",
+        "scan 293"
+      ],
+      "quotes": [
+        {
+          "text": "the opportunity it gave to merchants from Mexico or Peru, or their agents in",
+          "page": "scan 275"
+        },
+        {
+          "text": "of the latter new laws were issued providing for severe penalties against any invasion of the islanders monopoly of the galleon trade",
+          "page": "scan 275"
+        }
+      ]
+    },
+    {
+      "key": "ch08_flota_veracruz_competition",
+      "name": "The flota to Vera Cruz as competitor of the galleon",
+      "route_kind": "trade",
+      "waypoints": [
+        "cadiz",
+        "veracruz",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "cadiz",
+          "to": "veracruz",
+          "mode": "sea_open",
+          "note": "Spanish port of departure not named in this chapter"
+        },
+        {
+          "from": "veracruz",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": "implied"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "goods duplicating the galleon's cargo"
+        ]
+      },
+      "carriers": [
+        "Spanish (flota merchants)"
+      ],
+      "vessels": [
+        "flota"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Atlantic fleet from Spain; its timing was one of the risks the Obras pías weighed in setting loan rates.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1778,
+      "summary": "If a flota reached Vera Cruz first with a duplicate of the galleon's cargo, the Acapulco fair suffered; a good silver year at Zacatecas or a good harvest around Puebla and Cuernavaca raised Mexican demand for Oriental luxuries. The Spanish port of the flota is not named here.",
+      "evidence": "implied",
+      "pages": [
+        "scan 313"
+      ],
+      "quotes": [
+        {
+          "text": "The earlier arrival of a flota at Vera Cruz with a",
+          "page": "scan 313"
+        }
+      ]
+    },
+    {
+      "key": "ch08_cebu_share",
+      "name": "Cebu's claim to a share of the galleon lading",
+      "route_kind": "trade",
+      "waypoints": [
+        "cebu",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "cebu",
+          "to": "manila",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "consignments for 400 of the galleon's 4,000 piezas (requested)"
+        ]
+      },
+      "carriers": [
+        "Spanish citizens of Cebu"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Petition answered by the cédula of 22 December 1740: all parts of the islands to share in proportion to the wealth and numbers of their Spanish inhabitants.",
+      "period_label": "1740-1753",
+      "period_start": 1740,
+      "period_end": 1753,
+      "summary": "Cebu asked that its citizens be granted 400 of the 4,000 piezas; the 1740 cédula ruled that every part of the islands must share in the trade, and Cebu and Zamboanga were included in Obando's allotment of 1753. Goods from Cebu would have had to come to Manila or Cavite for lading.",
+      "evidence": "implied",
+      "pages": [
+        "scan 335"
+      ],
+      "quotes": [
+        {
+          "text": "granted 400 of the 4000 piezas in the galleon.",
+          "page": "scan 335"
+        }
+      ]
+    }
+  ]
+}

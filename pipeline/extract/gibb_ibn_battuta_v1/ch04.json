@@ -1,0 +1,942 @@
+{
+  "book_id": "gibb_ibn_battuta_v1",
+  "chapter": {
+    "number": 4,
+    "label": "Chapter IV",
+    "title": "Mecca",
+    "pdf_pages": [
+      214,
+      276
+    ],
+    "printed_pages": "188-248",
+    "summary": "A description of Mecca, its sanctuary, people and ceremonies, largely adapted from Ibn Jubair, with Ibn Battuta's own anecdotes. For trade the chapter shows Mecca, 'in a valley bare of corn', living on what is brought to it: fruit and vegetables from al-Ta'if, Wadi Nakhla and the Bottom of Marr, and grain, butter, honey, raisins, oil and almonds brought by the Sarw tribes at the 'Umra of Rajab; its one organised market lies between al-Safa and al-Marwa, with cloth-merchants and druggists at the Gate of the Banu Shaiba. The Egyptian caravan brings the Ka'ba curtain and the Mamluk sultan's yearly stipends, candles and oil (a privilege formerly exercised by the Rasulid sultan of Yemen), and the 'Iraqi caravan's alms in 1327-8 lowered the price of gold. The long story of Shaikh Sa'id and the envoys between Delhi and the Cairo caliph gives sea routes: India to Aden past pirate-haunted Socotra, Yemen to Cambay, and al-Ubulla down the Persian Gulf to Hormuz and on to Cambay.",
+    "period_label": "1326-1328 (anecdotes to c. 1348)",
+    "period_start": 1326,
+    "period_end": 1348
+  },
+  "places": [
+    {
+      "key": "mecca",
+      "name": "Mecca",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "inland_city",
+      "lat": 21.42,
+      "lon": 39.83,
+      "coord_confidence": "exact",
+      "role": "City 'in a valley bare of corn' to which every delicacy and commodity is brought. Its only organised market is the bazaar in the torrent-bed between al-Safa and al-Marwa (grain, meat, dates, clarified butter, fruits), plus the cloth-merchants and druggists at the Gate of the Banu Shaiba. Roads leave by the Shubaika gate for Medina, Cairo, Syria and Judda, by the Ma'la cemetery for 'Arafat, al-Ta'if and al-'Iraq, and past Jabal Thawr for Yemen. The poor come to it from Yemen, Zaila', al-'Iraq, Persia, Egypt and Syria. Meccans use perfume freely.",
+      "spices": [],
+      "pages": [
+        "p.190",
+        "p.191",
+        "p.206",
+        "p.208",
+        "p.212",
+        "p.216",
+        "p.218"
+      ],
+      "quote": {
+        "text": "There is at Mecca no organized market beyond this, except the cloth-merchants and druggists at the Gate of the Banu Shaiba.",
+        "page": "p.206"
+      }
+    },
+    {
+      "key": "taif",
+      "name": "al-Ta'if",
+      "historical_names": [],
+      "modern_location": "Ta'if, Saudi Arabia",
+      "type": "production_region",
+      "lat": 21.27,
+      "lon": 40.42,
+      "coord_confidence": "exact",
+      "role": "Highland town two days' journey from Mecca (seventy miles south by east, Gibb), noted for fruit gardens; sends fruits and vegetables to Mecca, and its garden owners carry a tithe of dates, grapes, peaches and figs on their own camels to the convent of Rabi'.",
+      "spices": [],
+      "pages": [
+        "p.191",
+        "p.208",
+        "p.222",
+        "p.223"
+      ],
+      "quote": {
+        "text": "pay the tithe from its produce to this convent and convey it there on their own camels.",
+        "page": "p.223"
+      }
+    },
+    {
+      "key": "wadi_nakhla",
+      "name": "Wadi Nakhla",
+      "historical_names": [],
+      "modern_location": "valleys north-east of Mecca, Saudi Arabia",
+      "type": "production_region",
+      "lat": 21.62,
+      "lon": 40.08,
+      "coord_confidence": "approximate",
+      "role": "Valleys north-east of Mecca draining into Wadi Fatima (Gibb); with al-Ta'if and the Bottom of Marr a source of the fruits and vegetables carried to Mecca.",
+      "spices": [],
+      "pages": [
+        "p.191",
+        "p.214"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "marr_al_zahran",
+      "name": "Bottom of Marr (Marr al-Zuhran)",
+      "historical_names": [
+        "Batn Marr",
+        "Wadi Fatima"
+      ],
+      "modern_location": "Wadi Fatimah, Saudi Arabia",
+      "type": "production_region",
+      "lat": 21.6,
+      "lon": 39.7,
+      "coord_confidence": "approximate",
+      "role": "The Bottom of Marr (Wadi Fatima), named with al-Ta'if and Wadi Nakhla as a source of Mecca's fruits and vegetables.",
+      "spices": [],
+      "pages": [
+        "p.191"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sarat",
+      "name": "al-Sarw (al-Sarat highlands)",
+      "historical_names": [
+        "al-Sarat"
+      ],
+      "modern_location": "al-Baha / 'Asir highlands, Saudi Arabia",
+      "type": "production_region",
+      "lat": 20.0,
+      "lon": 41.45,
+      "coord_confidence": "region",
+      "role": "The territories of al-Sarw, fertile highlands south-east and south of Mecca inhabited by Bajila, Zahran, Ghamid and other tribes, producing grapes and abundant crops; the tribes bring provisions to Mecca for the 'Umra of Rajab.",
+      "spices": [],
+      "pages": [
+        "p.236",
+        "p.237"
+      ],
+      "quote": {
+        "text": "city quantities of grain, melted butter, honey, raisins, oil and almonds",
+        "page": "p.237"
+      }
+    },
+    {
+      "key": "cairo",
+      "name": "Cairo",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04,
+      "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "Seat of the Mamluk sultan al-Malik al-Nasir, who provides the Ka'ba curtain and the yearly stipends, candles and oil of the sanctuary, and of the 'Abbasid caliph to whom Shaikh Sa'id and the Indian envoy Rajab went.",
+      "spices": [],
+      "pages": [
+        "p.217",
+        "p.225",
+        "p.227",
+        "p.247"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aila",
+      "name": "Aila (Aqaba)",
+      "historical_names": [
+        "'Aqabat Aila",
+        "Pass of 'Aila"
+      ],
+      "modern_location": "Aqaba, Jordan",
+      "type": "port",
+      "lat": 29.53,
+      "lon": 35.0,
+      "coord_confidence": "exact",
+      "role": "The Pass of 'Aila ('Aqaba), reached by al-Malik al-Nasir when he set out from Egypt as if on pilgrimage (ch. III, p.159); used here only to draw the Egyptian caravan's road.",
+      "spices": [],
+      "pages": [
+        "p.159"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "rabigh",
+      "name": "Rabigh",
+      "historical_names": [
+        "al-Juhfa (nearby)"
+      ],
+      "modern_location": "Rabigh, Saudi Arabia",
+      "type": "inland_city",
+      "lat": 22.8,
+      "lon": 39.03,
+      "coord_confidence": "exact",
+      "role": "Point just before al-Juhfa where the pilgrims from Egypt and the Maghrib enter the pilgrim state (ch. III, p.186); used here to draw the Egyptian caravan's road.",
+      "spices": [],
+      "pages": [
+        "p.186"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "yemen",
+      "name": "Yemen",
+      "historical_names": [
+        "al-Yaman"
+      ],
+      "modern_location": "Yemen",
+      "type": "region",
+      "lat": 15.0,
+      "lon": 44.5,
+      "coord_confidence": "region",
+      "role": "Realm of the Rasulid sultans, who controlled south-west Arabia as far north as Mecca (Gibb); al-Malik al-Muzaffar Yusuf founded a college at Mecca and furnished the Ka'ba curtain until Qala'un deprived him of the privilege. Shaikh Sa'id bought three black robes there before sailing to India.",
+      "spices": [],
+      "pages": [
+        "p.203",
+        "p.225",
+        "p.233"
+      ],
+      "quote": {
+        "text": "He used also to furnish the curtain of the Ka‘ba",
+        "page": "p.203"
+      }
+    },
+    {
+      "key": "baghdad",
+      "name": "Baghdad",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "inland_city",
+      "lat": 33.31,
+      "lon": 44.36,
+      "coord_confidence": "exact",
+      "role": "Capital of al-'Iraq, whence robes of honour once went to the sultans of Delhi; origin of the 'Iraqi pilgrim caravan and of the alms sent in the days of Sultan Abu Sa'id.",
+      "spices": [],
+      "pages": [
+        "p.204",
+        "p.225",
+        "p.247"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kufa",
+      "name": "Kufa",
+      "historical_names": [
+        "al-Kufa"
+      ],
+      "modern_location": "Kufa, Iraq",
+      "type": "inland_city",
+      "lat": 32.03,
+      "lon": 44.4,
+      "coord_confidence": "exact",
+      "role": "Northern end of the Pilgrim Road (Darb Zubaida) furnished with cisterns by Zubaida (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.243"
+      ],
+      "quote": {
+        "text": "cisterns on the Pilgrim Road from Kufa to Faid, which is still called by her name, the Darb Zubaida",
+        "page": "p.243"
+      }
+    },
+    {
+      "key": "faid",
+      "name": "Faid",
+      "historical_names": [
+        "Fayd"
+      ],
+      "modern_location": "Fayd, Ha'il province, Saudi Arabia",
+      "type": "emporium",
+      "lat": 27.13,
+      "lon": 42.47,
+      "coord_confidence": "exact",
+      "role": "Station on the Darb Zubaida from Kufa (Gibb's note on Zubaida's works).",
+      "spices": [],
+      "pages": [
+        "p.243"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "delhi",
+      "name": "Delhi",
+      "historical_names": [
+        "Dihli"
+      ],
+      "modern_location": "India",
+      "type": "inland_city",
+      "lat": 28.65,
+      "lon": 77.23,
+      "coord_confidence": "exact",
+      "role": "Capital of the 'king of India' (Muhammad b. Tughluq), forty days' journey from Kinbayat; here betel leaves with areca nut and chalk were handed out at the state entry of Shaikh Sa'id.",
+      "spices": [],
+      "pages": [
+        "p.223-228"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cambay",
+      "name": "Cambay (Khambhat)",
+      "historical_names": [
+        "Kinbayat"
+      ],
+      "modern_location": "Gujarat, India",
+      "type": "port",
+      "lat": 22.31,
+      "lon": 72.62,
+      "coord_confidence": "exact",
+      "role": "Kinbayat, the port where Shaikh Sa'id landed from Yemen and where travellers wait for favourable conditions to sail; forty days' journey from Delhi. The Cairo embassy also arrived here from Hormuz.",
+      "spices": [],
+      "pages": [
+        "p.225",
+        "p.227",
+        "p.228"
+      ],
+      "quote": {
+        "text": "he reached Kinbayat and stayed there until the conditions should become favourable for his journey by sea",
+        "page": "p.227"
+      }
+    },
+    {
+      "key": "socotra",
+      "name": "Socotra",
+      "historical_names": [
+        "Suqutra"
+      ],
+      "modern_location": "Yemen",
+      "type": "island",
+      "lat": 12.5,
+      "lon": 53.9,
+      "coord_confidence": "exact",
+      "role": "Island 'from which the Socotrine aloes take their name', where Indian pirates with many vessels attacked Shaikh Sa'id's ship. Gibb: notorious for Indian pirates but still visited by traders for its red aloes or 'dragon's blood' and tortoise shells.",
+      "spices": [
+        "Socotrine aloes",
+        "dragon's blood"
+      ],
+      "pages": [
+        "p.224"
+      ],
+      "quote": {
+        "text": "continued to be visited by traders on account of its highly prized red aloes or ‘dragon’s blood’ (the exudation of Dracaena cinnabari) and tortoise shells.",
+        "page": "p.224"
+      }
+    },
+    {
+      "key": "aden",
+      "name": "Aden",
+      "historical_names": [
+        "'Adan"
+      ],
+      "modern_location": "Yemen",
+      "type": "port",
+      "lat": 12.79,
+      "lon": 45.03,
+      "coord_confidence": "exact",
+      "role": "'Adan, the port the plundered ship made for after Socotra; Rajab claimed the 'Abbasid robes were merely bought here.",
+      "spices": [],
+      "pages": [
+        "p.224",
+        "p.228"
+      ],
+      "quote": {
+        "text": "with which they made their way to ‘Adan, and there Washl died.",
+        "page": "p.224"
+      }
+    },
+    {
+      "key": "ubulla",
+      "name": "al-Ubulla (al-Obolla)",
+      "historical_names": [],
+      "modern_location": "near Basra, Iraq",
+      "type": "port",
+      "lat": 30.48,
+      "lon": 47.84,
+      "coord_confidence": "approximate",
+      "role": "Port at the head of the Persian Gulf from which the Cairo embassy to India sailed for Hormuz.",
+      "spices": [],
+      "pages": [
+        "p.228"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hormuz",
+      "name": "Hormuz",
+      "historical_names": [
+        "Hurmuz"
+      ],
+      "modern_location": "Iran",
+      "type": "port",
+      "lat": 27.1,
+      "lon": 56.45,
+      "coord_confidence": "exact",
+      "role": "Hurmuz, whose sultan Qutb al-Din Tahamtan received the Cairo embassy honourably and equipped a vessel to take it to India.",
+      "spices": [],
+      "pages": [
+        "p.228"
+      ],
+      "quote": {
+        "text": "They sailed down the Persian Gulf from al-Ubulla to Hurmuz,",
+        "page": "p.228"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch04_taif_mecca_fruit",
+      "name": "Fruit from al-Ta'if to Mecca",
+      "route_kind": "trade",
+      "waypoints": [
+        "taif",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "taif",
+          "to": "mecca",
+          "mode": "land",
+          "note": "two days' journey"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "dates",
+          "grapes",
+          "peaches",
+          "figs",
+          "vegetables"
+        ]
+      },
+      "carriers": [
+        "people of al-Ta'if"
+      ],
+      "vessels": [
+        "camels"
+      ],
+      "seasonality": "",
+      "duration": "Two days",
+      "method": "Supply of the Meccan market; garden owners also carry a tithe of their fruit on their own camels to the convent of Rabi'",
+      "period_label": "1326-1328",
+      "period_start": 1326,
+      "period_end": 1328,
+      "summary": "Fruits and vegetables are carried to Mecca from al-Ta'if (with Wadi Nakhla and the Bottom of Marr). Every owner of a garden of date-palms, grapes, peaches or figs at al-Ta'if pays a tithe of its produce to the convent of Rabi' in Mecca and conveys it there on his own camels.",
+      "evidence": "explicit",
+      "pages": [
+        "p.191",
+        "p.222-223"
+      ],
+      "quotes": [
+        {
+          "text": "pay the tithe from its produce to this convent and convey it there on their own camels.",
+          "page": "p.223"
+        }
+      ]
+    },
+    {
+      "key": "ch04_nakhla_mecca_produce",
+      "name": "Fruit and vegetables from Wadi Nakhla to Mecca",
+      "route_kind": "trade",
+      "waypoints": [
+        "wadi_nakhla",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "wadi_nakhla",
+          "to": "mecca",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "fruits",
+          "vegetables",
+          "melons"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Supply of a city with no agriculture of its own",
+      "period_label": "1326-1328",
+      "period_start": 1326,
+      "period_end": 1328,
+      "summary": "Because Mecca lies 'in a valley bare of corn', fruits and vegetables are carried to it from al-Ta'if, Wadi Nakhla and the Bottom of Marr; Ibn Battuta praises the grapes, figs, peaches, fresh dates and melons he ate there. (The passage is on printed p.191, which the text file marks as an unnumbered plate page, PDF 219.)",
+      "evidence": "explicit",
+      "pages": [
+        "p.191"
+      ],
+      "quotes": [
+        {
+          "text": "so that every delicacy is brought to her, and the fruits of every kind are gathered for her.",
+          "page": "p.191"
+        }
+      ]
+    },
+    {
+      "key": "ch04_sarw_mecca_provisions",
+      "name": "Provisions of the Sarw tribes to Mecca for the 'Umra of Rajab",
+      "route_kind": "trade",
+      "waypoints": [
+        "sarat",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "sarat",
+          "to": "mecca",
+          "mode": "land",
+          "note": "bedouin on the route keep out of the tribesmen's way"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "grain",
+          "melted butter",
+          "honey",
+          "raisins",
+          "oil",
+          "almonds"
+        ]
+      },
+      "carriers": [
+        "Bajila, Zahran and Ghamid tribesmen"
+      ],
+      "vessels": [],
+      "seasonality": "Month of Rajab each year",
+      "duration": "",
+      "method": "Annual provisioning journey tied to the Lesser Pilgrimage; it lowers prices in Mecca",
+      "period_label": "1326-1328 (customary)",
+      "period_start": 1326,
+      "period_end": 1328,
+      "summary": "The tribes of the Sarw highlands come up for the 'Umra of Rajab bringing grain, melted butter, honey, raisins, oil and almonds, so that prices fall in Mecca; without them the lot of the Meccans would be hard. Belief holds that drought and murrain strike them if they fail to bring the provisions.",
+      "evidence": "explicit",
+      "pages": [
+        "p.236-238"
+      ],
+      "quotes": [
+        {
+          "text": "city quantities of grain, melted butter, honey, raisins, oil and almonds, with the result that the prices are lowered in Mecca",
+          "page": "p.237"
+        }
+      ]
+    },
+    {
+      "key": "ch04_egypt_caravan_kiswa",
+      "name": "Egyptian caravan bringing the Ka'ba curtain and the sultan's stipends",
+      "route_kind": "tribute",
+      "waypoints": [
+        "cairo",
+        "aila",
+        "rabigh",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "aila",
+          "mode": "land",
+          "note": "road not described in this chapter; al-Nasir's pilgrimage route reached the Pass of 'Aila (p.159)"
+        },
+        {
+          "from": "aila",
+          "to": "rabigh",
+          "mode": "land",
+          "note": "Egyptian pilgrims enter the pilgrim state at Rabigh (p.186)"
+        },
+        {
+          "from": "rabigh",
+          "to": "mecca",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Ka'ba curtain of black silk lined with linen",
+          "stipends of the qadi, preacher, imams, muezzins and servitors",
+          "candles",
+          "oil",
+          "alms"
+        ]
+      },
+      "carriers": [
+        "Egyptian pilgrim caravan (commander in 1326: Arghun the dawadar)"
+      ],
+      "vessels": [
+        "camel caravan"
+      ],
+      "seasonality": "Annual, for the Pilgrimage in Dhu'l-Hijja; curtain delivered on the Day of Sacrifice",
+      "duration": "",
+      "method": "State patronage as a mark of suzerainty over Mecca",
+      "period_label": "1326 (annual under al-Malik al-Nasir)",
+      "period_start": 1326,
+      "period_end": 1341,
+      "summary": "On the Day of Sacrifice the new curtain of the Ka'ba is brought from the Egyptian caravan and laid on its roof. Al-Malik al-Nasir provides it and sends every year the emoluments of the sanctuary's officers and its candles and oil. The chapter does not describe the Egyptian road; the intermediate waypoints are taken from ch. III.",
+      "evidence": "explicit",
+      "pages": [
+        "p.217",
+        "p.245",
+        "p.247"
+      ],
+      "quotes": [
+        {
+          "text": "he also sends the emoluments of the qadl, preacher, imams, muezzins, mosque-servitors and overseers, and all the requirements of the illustrious Sanctuary in candles and oil every year.",
+          "page": "p.247"
+        }
+      ]
+    },
+    {
+      "key": "ch04_yemen_kiswa",
+      "name": "Rasulid Yemen furnishing the Ka'ba curtain",
+      "route_kind": "tribute",
+      "waypoints": [
+        "yemen",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "yemen",
+          "to": "mecca",
+          "mode": "unknown",
+          "note": "road not described"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Ka'ba curtain"
+        ]
+      },
+      "carriers": [
+        "Rasulid sultan al-Malik al-Muzaffar Yusuf"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Furnishing the kiswa as a symbol of political suzerainty over Mecca (Gibb), ended by the Mamluk sultan Qala'un",
+      "period_label": "c. 1249-1290",
+      "period_start": 1249,
+      "period_end": 1290,
+      "summary": "The Rasulid sultan of Yemen al-Malik al-Muzaffar (r. 1249-95), who founded a college by the Gate of the 'Umra, used to furnish the curtain of the Ka'ba until al-Malik al-Mansur Qala'un deprived him of the privilege. Gibb notes that the Rasulids controlled south-west Arabia as far north as Mecca.",
+      "evidence": "explicit",
+      "pages": [
+        "p.203"
+      ],
+      "quotes": [
+        {
+          "text": "He used also to furnish the curtain of the Ka‘ba",
+          "page": "p.203"
+        }
+      ]
+    },
+    {
+      "key": "ch04_iraq_caravan_alms",
+      "name": "The 'Iraqi pilgrim caravan and its alms at Mecca",
+      "route_kind": "trade",
+      "waypoints": [
+        "baghdad",
+        "kufa",
+        "faid",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "baghdad",
+          "to": "kufa",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "kufa",
+          "to": "faid",
+          "mode": "land",
+          "note": "Darb Zubaida, with Zubaida's cisterns (Gibb)"
+        },
+        {
+          "from": "faid",
+          "to": "mecca",
+          "mode": "land",
+          "note": "stations given in ch. V"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "gold",
+          "silver",
+          "cloth",
+          "alms from al-'Iraq"
+        ]
+      },
+      "carriers": [
+        "'Iraqis, Khurasanis and others of the 'Iraqi caravan"
+      ],
+      "vessels": [
+        "camel caravan"
+      ],
+      "seasonality": "Annual; leaves Mecca four days after the Syrian and Egyptian caravans",
+      "duration": "",
+      "method": "Pilgrim caravan distributing alms; so much gold was given in 728 that the mithqal fell from the normal 20 to 18 dirhams nuqra",
+      "period_label": "1326-1328, in the days of Sultan Abu Sa'id (1316-35)",
+      "period_start": 1316,
+      "period_end": 1335,
+      "summary": "The 'Iraqi caravan, with Khurasanis and others, stays four days after the Syrian and Egyptian caravans leave and distributes silver, gold and cloth. When Ibn Battuta came with it from al-'Iraq 'in the year twenty-eight' its alms were so lavish that the price of gold fell in Mecca. Alms from al-'Iraq also came through Shaikh Daniyal the Persian.",
+      "evidence": "explicit",
+      "pages": [
+        "p.204",
+        "p.243",
+        "p.247-248"
+      ],
+      "quotes": [
+        {
+          "text": "who come with the ‘Iraqi caravan, while they continue to stay at Mecca for four days after the departure of the Syrian and Egyptian caravans.",
+          "page": "p.247"
+        },
+        {
+          "text": "were so lavish with their alms that the price of gold depreciated in Mecca",
+          "page": "p.248"
+        }
+      ]
+    },
+    {
+      "key": "ch04_said_india_aden",
+      "name": "Shaikh Sa'id and Washl: India to Aden, plundered by pirates at Socotra",
+      "route_kind": "voyage",
+      "waypoints": [
+        "delhi",
+        "cambay",
+        "socotra",
+        "aden"
+      ],
+      "legs": [
+        {
+          "from": "delhi",
+          "to": "cambay",
+          "mode": "land",
+          "note": "port of embarkation not named; Cambay is the port Sa'id used on his return (p.225)"
+        },
+        {
+          "from": "cambay",
+          "to": "socotra",
+          "mode": "sea_open",
+          "note": "attacked by Indian pirates at Socotra"
+        },
+        {
+          "from": "socotra",
+          "to": "aden",
+          "mode": "sea_open",
+          "note": "left with ship, tackle and provisions"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "merchandise bought in India",
+          "money (50,000 dirhams to buy thoroughbred horses)",
+          "jewelled silk robe of honour"
+        ]
+      },
+      "carriers": [
+        "Shaikh Sa'id al-Hindi",
+        "the pilgrim Washl, agent of the amir Ghada"
+      ],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private voyage carrying money and trade goods; pirates rob but neither kill nor enslave except in the fighting",
+      "period_label": "c. 1340-1341",
+      "period_start": 1340,
+      "period_end": 1341,
+      "summary": "Shaikh Sa'id left India with Washl, who carried money to buy thoroughbred horses for the amir Ghada; they bought merchandise with their funds. At Socotra Indian pirates with many vessels overpowered the ship and took everything, leaving ship and provisions, and they reached Aden, where Washl died. Sa'id then went on to the 'Abbasid caliph at Cairo.",
+      "evidence": "explicit",
+      "pages": [
+        "p.223-225"
+      ],
+      "quotes": [
+        {
+          "text": "they were attacked by Indian pirates with a large number of vessels",
+          "page": "p.224"
+        },
+        {
+          "text": "with which they made their way to ‘Adan, and there Washl died.",
+          "page": "p.224"
+        }
+      ]
+    },
+    {
+      "key": "ch04_said_cairo_cambay_delhi",
+      "name": "Shaikh Sa'id with the caliph's diploma: Cairo, Yemen, Cambay, Delhi",
+      "route_kind": "tribute",
+      "waypoints": [
+        "cairo",
+        "aden",
+        "cambay",
+        "delhi"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "aden",
+          "mode": "unknown",
+          "note": "text says only that he 'went to the Yaman'; Aden is where Rajab says the robes were bought"
+        },
+        {
+          "from": "aden",
+          "to": "cambay",
+          "mode": "sea_open",
+          "note": "sailed to India"
+        },
+        {
+          "from": "cambay",
+          "to": "delhi",
+          "mode": "land",
+          "note": "forty days' journey"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "caliph's letter of investiture",
+          "three black ('Abbasid) robes",
+          "presents for the Caliph (return)"
+        ]
+      },
+      "carriers": [
+        "Shaikh Sa'id al-Hindi"
+      ],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "On the return he waited at Cambay for conditions favourable for the sea journey",
+      "duration": "Cambay to Delhi forty days",
+      "method": "Diplomatic errand: caliphal diploma and robes of honour for the sultan of Delhi",
+      "period_label": "c. 1341-1343",
+      "period_start": 1341,
+      "period_end": 1343,
+      "summary": "With the Cairo caliph's letter appointing the sultan of Delhi his delegate, Shaikh Sa'id went to Yemen, bought three black robes and sailed to India, landing at Kinbayat, forty days from Delhi, where he was received in state. After a month the king sent him back with presents for the Caliph and he waited at Kinbayat for sailing conditions.",
+      "evidence": "explicit",
+      "pages": [
+        "p.225-227"
+      ],
+      "quotes": [
+        {
+          "text": "Shaikh Sa‘Id, taking this letter with him, went to the Yaman, where he purchased three black robes, and sailed to India.",
+          "page": "p.225"
+        }
+      ]
+    },
+    {
+      "key": "ch04_cairo_embassy_gulf_cambay",
+      "name": "Cairo embassy to India by the Persian Gulf",
+      "route_kind": "tribute",
+      "waypoints": [
+        "cairo",
+        "ubulla",
+        "hormuz",
+        "strait_of_hormuz",
+        "cambay",
+        "delhi"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "ubulla",
+          "mode": "unknown",
+          "note": "road from Cairo to al-Ubulla not described"
+        },
+        {
+          "from": "ubulla",
+          "to": "hormuz",
+          "mode": "sea_coastal",
+          "note": "sailed down the Persian Gulf"
+        },
+        {
+          "from": "hormuz",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": "in a vessel equipped by the sultan of Hormuz"
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "cambay",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cambay",
+          "to": "delhi",
+          "mode": "land",
+          "note": "the Grand Shaikh was received by the Sultan"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "caliph's letter of delegation",
+          "return for the sultan's gifts (a ruby worth 50,000 dinars)"
+        ]
+      },
+      "carriers": [
+        "Grand Shaikh Rukn al-Din al-'Ajami",
+        "Shaikh Rajab al-Burqu'i",
+        "a troop of Sufis"
+      ],
+      "vessels": [
+        "vessel equipped by the sultan of Hormuz"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic mission; ship provided by the ruler of Hormuz",
+      "period_label": "c. 1342-1345 (reign of al-Malik al-Salih Isma'il)",
+      "period_start": 1342,
+      "period_end": 1345,
+      "summary": "The king of India's envoy Rajab brought the Cairo caliph a ruby and a letter; al-Malik al-Salih then sent the Grand Shaikh of Cairo to India with Rajab. They sailed down the Persian Gulf from al-Ubulla to Hormuz, whose sultan equipped a vessel that took them to Kinbayat, and the Grand Shaikh went on to the Sultan. Rajab's outward route from India to Cairo is not given.",
+      "evidence": "explicit",
+      "pages": [
+        "p.227-228"
+      ],
+      "quotes": [
+        {
+          "text": "They sailed down the Persian Gulf from al-Ubulla to Hurmuz,",
+          "page": "p.228"
+        }
+      ]
+    }
+  ]
+}

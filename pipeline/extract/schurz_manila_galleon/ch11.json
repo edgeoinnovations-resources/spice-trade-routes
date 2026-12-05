@@ -1,0 +1,1441 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 11,
+    "label": "Chapter 11",
+    "title": "Acapulco and Mexico",
+    "pdf_pages": [
+      447,
+      488
+    ],
+    "printed_pages": "scan 447-488",
+    "summary": "Schurz describes the American terminal of the galleon line: why Acapulco replaced Navidad (its harbour and its nearness to Mexico City), the repeated proposals to move the terminal to Panama, San Blas or the Val de Banderas, the port's unhealthy climate and its officials, and the procedure for receiving, inspecting and unloading the galleon. He then follows the cargo through the Acapulco fair and over 'the China road' by mule train to Mexico City and Puebla, and the leakage of Chinese silks to Peru and the rest of Spanish America despite the prohibitions of 1587-1636. The chapter ends with the return cargo: registered silver under the maestre de plata, plus cacao, cochineal, wine, oil, military stores and church goods. No spice is named in this chapter.",
+    "period_label": "1572-c. 1800",
+    "period_start": 1567,
+    "period_end": 1840
+  },
+  "places": [
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [
+        "la Ciudad de San Juan de Acapulco"
+      ],
+      "modern_location": "Guerrero, Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "American terminal of the Manila galleon line, chosen for its deep, enclosed harbour and its nearness to Mexico City; a poor, unhealthy village except during the few weeks of the fair, when the cargo was landed, inspected, stored and sold.",
+      "spices": [],
+      "pages": [
+        "scan 447",
+        "scan 449",
+        "scan 453",
+        "scan 457",
+        "scan 467",
+        "scan 473"
+      ],
+      "quote": {
+        "text": "Acapulco itself was of no importance except as the terminal of the Asiatic galleon line and of coastwise traffic of much less consequence.",
+        "page": "scan 453"
+      }
+    },
+    {
+      "key": "navidad",
+      "name": "Navidad (Barra de Navidad)",
+      "historical_names": [],
+      "modern_location": "Jalisco, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -104.68,
+      "coord_confidence": "exact",
+      "role": "Port from which the first expedition (Legazpi's) sailed; soon replaced by Acapulco as the Philippine terminal.",
+      "spices": [],
+      "pages": [
+        "scan 447"
+      ],
+      "quote": {
+        "text": "The first expedition sailed from Navidad, but Acapulco very soon took the place of the more northerly port.",
+        "page": "scan 447"
+      }
+    },
+    {
+      "key": "cebu",
+      "name": "Cebu",
+      "historical_names": [],
+      "modern_location": "Cebu, Philippines",
+      "type": "port",
+      "lat": 10.32,
+      "lon": 123.89,
+      "coord_confidence": "exact",
+      "role": "Used here only as the Philippine end of Legazpi's expedition from Navidad; this chapter does not name the destination in the islands.",
+      "spices": [],
+      "pages": [
+        "scan 447"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Asiatic terminal of the line; its merchants' representatives sold the cargo at the Acapulco fair and the silver proceeds were returned to its shippers.",
+      "spices": [],
+      "pages": [
+        "scan 449",
+        "scan 463",
+        "scan 473",
+        "scan 475",
+        "scan 485"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "san_bernardino_strait",
+      "name": "San Bernardino Strait (Embocadero)",
+      "historical_names": [],
+      "modern_location": "between Luzon and Samar, Philippines",
+      "type": "strait",
+      "lat": 12.55,
+      "lon": 124.2,
+      "coord_confidence": "exact",
+      "role": "Chokepoint added for drawing the eastbound galleon track; not named in this chapter.",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [
+        "City of Mexico",
+        "Mexico"
+      ],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "The capital: ultimate destination of most of the galleon's cargo, seat of the trading houses that combined to dictate prices at the fair, and the place where duties were assessed from the ship's book of invoices.",
+      "spices": [],
+      "pages": [
+        "scan 447",
+        "scan 467",
+        "scan 473",
+        "scan 475",
+        "scan 479"
+      ],
+      "quote": {
+        "text": "Before the day appointed for the opening of the fair the merchants and those who followed in their train in one capacity or another were riding southward over \"the China road\" to Acapulco.",
+        "page": "scan 473"
+      }
+    },
+    {
+      "key": "puebla",
+      "name": "Puebla",
+      "historical_names": [],
+      "modern_location": "Puebla, Mexico",
+      "type": "inland_city",
+      "lat": 19.04,
+      "lon": -98.2,
+      "coord_confidence": "exact",
+      "role": "With Mexico City and Antequera, a place where the galleon's raw silk was made up; Grau y Monfalcon (1636) put 14,000 persons in this work in the three cities.",
+      "spices": [],
+      "pages": [
+        "scan 479"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "oaxaca",
+      "name": "Oaxaca (Antequera)",
+      "historical_names": [
+        "Antequera"
+      ],
+      "modern_location": "Oaxaca, Mexico",
+      "type": "inland_city",
+      "lat": 17.06,
+      "lon": -96.72,
+      "coord_confidence": "exact",
+      "role": "As 'Antequera', one of the three silk-working cities of New Spain; as Oaxaca, source of cochineal carried back to Manila.",
+      "spices": [],
+      "pages": [
+        "scan 479",
+        "scan 485"
+      ],
+      "quote": {
+        "text": "generally cacao, cochineal from Oaxaca or from South America, wine",
+        "page": "scan 485"
+      }
+    },
+    {
+      "key": "panama_city",
+      "name": "Panama City",
+      "historical_names": [],
+      "modern_location": "Panama",
+      "type": "port",
+      "lat": 8.95,
+      "lon": -79.53,
+      "coord_confidence": "exact",
+      "role": "Governor Fajardo proposed in 1620 that at least one galleon go on to Panama to connect with the Portobello galleons across the isthmus and with the Peruvian silver ships.",
+      "spices": [],
+      "pages": [
+        "scan 447"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "portobelo",
+      "name": "Portobelo",
+      "historical_names": [
+        "Portobello"
+      ],
+      "modern_location": "Colon, Panama",
+      "type": "port",
+      "lat": 9.55,
+      "lon": -79.65,
+      "coord_confidence": "exact",
+      "role": "Atlantic terminal of the isthmus portage and seat of a fair comparable to Acapulco's.",
+      "spices": [],
+      "pages": [
+        "scan 447",
+        "scan 457",
+        "scan 473"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "san_blas",
+      "name": "San Blas",
+      "historical_names": [],
+      "modern_location": "Nayarit, Mexico",
+      "type": "port",
+      "lat": 21.54,
+      "lon": -105.29,
+      "coord_confidence": "exact",
+      "role": "Proposed alternative terminal; grew in importance after the Departamento of San Blas was established as the starting point for activity along the California coast. Favoured by Viceroy Branciforte (1796), rejected by Malaspina and Revillagigedo.",
+      "spices": [],
+      "pages": [
+        "scan 447",
+        "scan 449",
+        "scan 451"
+      ],
+      "quote": {
+        "text": "port had become increasingly important because of her position as the starting point for all the new activities along the coast of California and farther to the northward.",
+        "page": "scan 449"
+      }
+    },
+    {
+      "key": "banderas_bay",
+      "name": "Val de Banderas (Bahia de Banderas)",
+      "historical_names": [
+        "Val de Vanderas",
+        "Valle de Banderas"
+      ],
+      "modern_location": "Jalisco/Nayarit, Mexico",
+      "type": "port",
+      "lat": 20.65,
+      "lon": -105.4,
+      "coord_confidence": "approximate",
+      "role": "Proposed alternative terminal 'on the Guadalajara coast', claimed to offer a better climate, a shorter voyage from Manila and a cheaper carriage road of 150 leagues to Mexico; Anda also named Chacala.",
+      "spices": [],
+      "pages": [
+        "scan 447",
+        "scan 449",
+        "scan 455"
+      ],
+      "quote": {
+        "text": "serious schemes, however were for the transfer to San Blas or to Val de Banderas on the Guadalajara coast.",
+        "page": "scan 447"
+      }
+    },
+    {
+      "key": "tepic",
+      "name": "Tepic",
+      "historical_names": [],
+      "modern_location": "Nayarit, Mexico",
+      "type": "inland_city",
+      "lat": 21.5,
+      "lon": -104.89,
+      "coord_confidence": "exact",
+      "role": "Branciforte proposed in 1796 that the fair be held here if the galleon terminal moved to San Blas.",
+      "spices": [],
+      "pages": [
+        "scan 449"
+      ],
+      "quote": {
+        "text": "that the fair be held at Tepic.",
+        "page": "scan 449"
+      }
+    },
+    {
+      "key": "huatulco",
+      "name": "Guatulco (Huatulco)",
+      "historical_names": [
+        "Guatulco"
+      ],
+      "modern_location": "Oaxaca, Mexico",
+      "type": "port",
+      "lat": 15.75,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Pacific port to which Viceroy Enriquez declared Acapulco superior in 1572.",
+      "spices": [],
+      "pages": [
+        "scan 447"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "tehuantepec",
+      "name": "Tehuantepec",
+      "historical_names": [],
+      "modern_location": "Oaxaca, Mexico",
+      "type": "port",
+      "lat": 16.17,
+      "lon": -95.2,
+      "coord_confidence": "approximate",
+      "role": "Pacific port to which Viceroy Enriquez declared Acapulco superior in 1572.",
+      "spices": [],
+      "pages": [
+        "scan 447"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "new_spain_northwest_coast",
+      "name": "Northwest coast of New Spain (courier's landing place, not named)",
+      "historical_names": [],
+      "modern_location": "coast of Jalisco/Nayarit, Mexico",
+      "type": "region",
+      "lat": 20.4,
+      "lon": -105.65,
+      "coord_confidence": "region",
+      "role": "Where the inbound galleon put a courier ashore with the ship's papers, and along which Mexican merchants' agents went out to buy cargo before she reached port.",
+      "spices": [],
+      "pages": [
+        "scan 473"
+      ],
+      "quote": {
+        "text": "the courier, who had been put ashore on the northwest coast with the ship's papers, reached the capital",
+        "page": "scan 473"
+      }
+    },
+    {
+      "key": "jalapa",
+      "name": "Jalapa (Xalapa)",
+      "historical_names": [],
+      "modern_location": "Veracruz, Mexico",
+      "type": "inland_city",
+      "lat": 19.53,
+      "lon": -96.92,
+      "coord_confidence": "exact",
+      "role": "Seat of the fair of the Atlantic fleets 'on the other side of Mexico, near Vera Cruz', to which the Acapulco fair is compared.",
+      "spices": [],
+      "pages": [
+        "scan 457",
+        "scan 473"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "veracruz",
+      "name": "Veracruz",
+      "historical_names": [
+        "Vera Cruz"
+      ],
+      "modern_location": "Veracruz, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Atlantic port of New Spain, named for comparison of climate and as neighbour of the Jalapa fair.",
+      "spices": [],
+      "pages": [
+        "scan 455",
+        "scan 473"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "callao",
+      "name": "Callao",
+      "historical_names": [],
+      "modern_location": "Peru",
+      "type": "port",
+      "lat": -12.06,
+      "lon": -77.15,
+      "coord_confidence": "exact",
+      "role": "Port of Lima; yearly ships between Callao and Acapulco smuggled Chinese silks into Peru, and officials transferred to Peru gave cover for contraband cargoes.",
+      "spices": [],
+      "pages": [
+        "scan 483"
+      ],
+      "quote": {
+        "text": "Chinese silks were smuggled in by the yearly ships between Callao and Acapulco.",
+        "page": "scan 483"
+      }
+    },
+    {
+      "key": "lima",
+      "name": "Lima",
+      "historical_names": [],
+      "modern_location": "Peru",
+      "type": "inland_city",
+      "lat": -12.05,
+      "lon": -77.04,
+      "coord_confidence": "exact",
+      "role": "Peruvian buyers 'from Lima' with Potosi silver raised prices at the Acapulco fair.",
+      "spices": [],
+      "pages": [
+        "scan 475"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "potosi",
+      "name": "Potosi",
+      "historical_names": [
+        "Potosí"
+      ],
+      "modern_location": "Bolivia",
+      "type": "production_region",
+      "lat": -19.58,
+      "lon": -65.75,
+      "coord_confidence": "exact",
+      "role": "Source of the silver that Peruvians brought to the Acapulco fair.",
+      "spices": [],
+      "pages": [
+        "scan 475"
+      ],
+      "quote": {
+        "text": "the presence at Acapulco of Peruvians with large quantities of silver from Potosí.",
+        "page": "scan 475"
+      }
+    },
+    {
+      "key": "guayaquil",
+      "name": "Guayaquil",
+      "historical_names": [],
+      "modern_location": "Ecuador",
+      "type": "port",
+      "lat": -2.19,
+      "lon": -79.89,
+      "coord_confidence": "exact",
+      "role": "With Callao, home port of ships trading to Nicaragua and Guatemala that went on to the neighbourhood of Acapulco for silks.",
+      "spices": [],
+      "pages": [
+        "scan 483"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nicaragua_pacific",
+      "name": "Nicaragua (Pacific coast)",
+      "historical_names": [],
+      "modern_location": "Nicaragua",
+      "type": "region",
+      "lat": 12.48,
+      "lon": -87.17,
+      "coord_confidence": "region",
+      "role": "Legitimate destination of ships from Callao and Guayaquil that then went on towards Acapulco.",
+      "spices": [],
+      "pages": [
+        "scan 483"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "guatemala_pacific",
+      "name": "Guatemala (Pacific coast)",
+      "historical_names": [],
+      "modern_location": "Guatemala",
+      "type": "region",
+      "lat": 13.93,
+      "lon": -90.8,
+      "coord_confidence": "region",
+      "role": "Destination of Peruvian coasting ships; also one of the parts of Spanish America that galleon goods reached despite prohibition.",
+      "spices": [],
+      "pages": [
+        "scan 483"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mozambique_island",
+      "name": "Mozambique ('the Mozambique country')",
+      "historical_names": [],
+      "modern_location": "Mozambique",
+      "type": "port",
+      "lat": -15.03,
+      "lon": 40.73,
+      "coord_confidence": "region",
+      "role": "Origin of the 'Kaffirs' brought to Manila by way of Goa, a few of whom reached Acapulco on the galleon.",
+      "spices": [],
+      "pages": [
+        "scan 457"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "goa",
+      "name": "Goa",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "port",
+      "lat": 15.5,
+      "lon": 73.83,
+      "coord_confidence": "exact",
+      "role": "Way-station through which East Africans were brought from Mozambique to Manila.",
+      "spices": [],
+      "pages": [
+        "scan 457"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch11_legazpi_from_navidad",
+      "name": "First expedition to the Philippines sails from Navidad",
+      "route_kind": "voyage",
+      "waypoints": [
+        "navidad",
+        "cebu"
+      ],
+      "legs": [
+        {
+          "from": "navidad",
+          "to": "cebu",
+          "mode": "sea_open",
+          "note": "destination in the Philippines not named in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (Legazpi)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1567 as implied by the text ('five years' before 1572)",
+      "period_start": 1567,
+      "period_end": 1567,
+      "summary": "The first (Legazpi's) expedition sailed from Navidad, the more northerly port that Acapulco soon displaced. The text dates Viceroy Enriquez's letter to 1572, 'five years after' the expedition sailed, which implies 1567 for the sailing; the destination in the islands is not named here (Cebu is used as the endpoint for mapping).",
+      "evidence": "explicit",
+      "pages": [
+        "scan 447"
+      ],
+      "quotes": [
+        {
+          "text": "The first expedition sailed from Navidad, but Acapulco very soon took the place of the more northerly port.",
+          "page": "scan 447"
+        }
+      ]
+    },
+    {
+      "key": "ch11_galleon_manila_acapulco",
+      "name": "Manila galleon to its Acapulco terminal",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "san_bernardino_strait",
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "san_bernardino_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": "mule train after the fair"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks",
+          "cheaper Chinese fabrics",
+          "raw silk",
+          "Chinese merchandise"
+        ]
+      },
+      "carriers": [
+        "Spanish (Manila merchants)",
+        "Filipino and Lascar seamen"
+      ],
+      "vessels": [
+        "Manila galleon (nao)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Registered cargo landed bale by bale against the libro de sobordo, warehoused, then sold at the Acapulco fair; royal cedulas of 1593 and 1635 required Chinese goods to be consumed only in New Spain or Spain.",
+      "period_label": "1572-c. 1800",
+      "period_start": 1572,
+      "period_end": 1800,
+      "summary": "Acapulco, selected by Urdaneta, became the American terminal of the Asiatic galleon line because of its harbour and its nearness to Mexico City, and held the position for over two centuries. The cargo was landed under the eyes of the castellan and treasury officials, stored, sold at the fair and mostly consumed in New Spain: cheaper fabrics by Indians, poor creoles and mestizos, silks by the higher classes.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 447",
+        "scan 449",
+        "scan 453",
+        "scan 467",
+        "scan 469",
+        "scan 475",
+        "scan 479"
+      ],
+      "quotes": [
+        {
+          "text": "When Andres de Urdaneta selected Acapulco as the American terminal of the line, he chose the best harbor on the western coast of America,",
+          "page": "scan 447"
+        },
+        {
+          "text": "cheaper fabrics were sold to the Indians and the poor creoles, or the mestizos. The silks usually found a ready sale among the higher classes",
+          "page": "scan 479"
+        }
+      ]
+    },
+    {
+      "key": "ch11_galleon_coasting_contraband",
+      "name": "Inbound galleon coasting the west coast: forestalling and contraband",
+      "route_kind": "trade",
+      "waypoints": [
+        "new_spain_northwest_coast",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "new_spain_northwest_coast",
+          "to": "acapulco",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon cargo bought at sea",
+          "contraband goods"
+        ]
+      },
+      "carriers": [
+        "Mexican merchants' agents",
+        "Indian boatmen"
+      ],
+      "vessels": [
+        "Manila galleon (nao)",
+        "Indian boats",
+        "launch"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Forestalling of the fair and clandestine landing before the official visit of inspection.",
+      "period_label": "17th-18th c. (regulated by the Adiciones of 1769)",
+      "period_start": 1600,
+      "period_end": 1769,
+      "summary": "As the galleon coasted down the west coast, rich Mexico City houses sent agents out to buy the mass of the cargo before she was in port; if she lay to off Acapulco at night, contraband was lowered into Indian boats and hidden ashore. A launch was sent out to escort her in and keep craft away.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 467",
+        "scan 473"
+      ],
+      "quotes": [
+        {
+          "text": "by sending out their agent to the galleon as she coasted along the west coast.",
+          "page": "scan 473"
+        },
+        {
+          "text": "of contraband goods was sometimes lowered over the sides into Indian boats under cover of the darkness, and concealed on shore.",
+          "page": "scan 467"
+        }
+      ]
+    },
+    {
+      "key": "ch11_courier_to_capital",
+      "name": "Courier with the ship's papers from the northwest coast to Mexico City",
+      "route_kind": "trade",
+      "waypoints": [
+        "new_spain_northwest_coast",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "new_spain_northwest_coast",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "ship's papers (news of the galleon)"
+        ]
+      },
+      "carriers": [
+        "courier"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland express ahead of the ship; route and landing place not specified.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1800,
+      "summary": "The approach of the galleon was known in the capital as soon as the courier, put ashore on the northwest coast with the ship's papers, arrived; the fair was not proclaimed until the ship had reached Acapulco.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 473"
+      ],
+      "quotes": [
+        {
+          "text": "the courier, who had been put ashore on the northwest coast with the ship's papers, reached the capital",
+          "page": "scan 473"
+        }
+      ]
+    },
+    {
+      "key": "ch11_china_road_to_fair",
+      "name": "Merchants and silver down 'the China road' to the Acapulco fair",
+      "route_kind": "trade",
+      "waypoints": [
+        "mexico_city",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "mexico_city",
+          "to": "acapulco",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver (pesos) for purchases"
+        ]
+      },
+      "carriers": [
+        "Mexican merchants",
+        "mule drivers"
+      ],
+      "vessels": [
+        "mule train"
+      ],
+      "seasonality": "For the few weeks between the galleon's arrival and departure",
+      "duration": "",
+      "method": "Fair (feria) with registered sales.",
+      "period_label": "1572-c. 1800",
+      "period_start": 1572,
+      "period_end": 1800,
+      "summary": "Once the fair was proclaimed in Mexico and the other cities, merchants, soldiers, officials, mule drivers and Indian hawkers rode south over 'the China road' to Acapulco. All silver entering Acapulco needed a licence from its place of origin; Mexican houses often combined to force prices down on the Manila sellers.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 457",
+        "scan 473",
+        "scan 475"
+      ],
+      "quotes": [
+        {
+          "text": "Before the day appointed for the opening of the fair the merchants and those who followed in their train in one capacity or another were riding southward over \"the China road\" to Acapulco.",
+          "page": "scan 473"
+        },
+        {
+          "text": "silver entering Acapulco was required to have a license issued at the place from which it had come.",
+          "page": "scan 475"
+        }
+      ]
+    },
+    {
+      "key": "ch11_mule_train_inland",
+      "name": "Galleon goods by mule train from Acapulco to Mexico City and the silk towns",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "mexico_city",
+        "puebla"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": "'the China road'"
+        },
+        {
+          "from": "mexico_city",
+          "to": "puebla",
+          "mode": "land",
+          "note": "raw silk to be made up; Antequera (Oaxaca) also named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks",
+          "raw silk",
+          "cheaper fabrics"
+        ]
+      },
+      "carriers": [
+        "Mexican merchants",
+        "Manila merchants' agents"
+      ],
+      "vessels": [
+        "mule train"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "No goods could leave before the fair was declared closed; every consignment needed a licence (guia).",
+      "period_label": "1593-c. 1800",
+      "period_start": 1593,
+      "period_end": 1800,
+      "summary": "After the fair closed, purchases left Acapulco under licences issued by the Comisario de Guias, travelling with the regular mule train to Mexico, the destination of most of the cargo. Raw silk went on to the capital or Puebla to be made up; Grau y Monfalcon (1636) said 14,000 people worked it in Mexico City, Puebla and Antequera.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 463",
+        "scan 475",
+        "scan 479"
+      ],
+      "quotes": [
+        {
+          "text": "nor could one of the Manileños anticipate the arrival at Mexico of the regular mule train",
+          "page": "scan 475"
+        }
+      ]
+    },
+    {
+      "key": "ch11_return_cargo_acapulco_manila",
+      "name": "Return cargo of silver and American products to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver (bullion and pesos)",
+          "cacao",
+          "cochineal",
+          "wine",
+          "oil",
+          "military and naval supplies",
+          "church goods",
+          "European millinery"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "Manila galleon (nao)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Silver consigned to the maestre de plata with papers showing the amount due each Manila shipper.",
+      "period_label": "1586-c. 1800",
+      "period_start": 1586,
+      "period_end": 1800,
+      "summary": "The chief element of the return cargo was the silver from the sales, in the keeping of the maestre de plata. Other lading was generally cacao, cochineal from Oaxaca or South America, wine and oil, with military and naval supplies and goods for the church; early luxuries such as preserved fruits and European clothing were later supplied from China, India or Manila itself.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 485",
+        "scan 487"
+      ],
+      "quotes": [
+        {
+          "text": "The most important element in the return cargo of the galleon was the silver the proceeds of the sales at Acapulco.",
+          "page": "scan 485"
+        },
+        {
+          "text": "generally cacao, cochineal from Oaxaca or from South America, wine",
+          "page": "scan 485"
+        }
+      ]
+    },
+    {
+      "key": "ch11_fajardo_panama_proposal",
+      "name": "Fajardo's proposal to send a galleon on to Panama (1620)",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "panama_city",
+        "portobelo"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "panama_city",
+          "mode": "sea_coastal",
+          "note": "proposed extension"
+        },
+        {
+          "from": "panama_city",
+          "to": "portobelo",
+          "mode": "land",
+          "note": "portage of the isthmus"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "Manila galleon (nao)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Proposal only; not carried out.",
+      "period_label": "1620 (proposal)",
+      "period_start": 1620,
+      "period_end": 1620,
+      "summary": "In 1620 Governor Fajardo proposed that at least one galleon continue to Panama, to connect across the isthmus portage with the Portobello galleons and with the Peruvian silver ships. One of many unadopted proposals to shift the terminal.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 447"
+      ],
+      "quotes": [
+        {
+          "text": "Governor Fajardo proposed that at least one of the galleons go on to Panama, there to make connections with the Portobello galleons over the",
+          "page": "scan 447"
+        }
+      ]
+    },
+    {
+      "key": "ch11_banderas_terminal_proposal",
+      "name": "Proposed transfer of the terminal to the Val de Banderas",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "manila",
+        "banderas_bay",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "banderas_bay",
+          "mode": "sea_open",
+          "note": "proposed"
+        },
+        {
+          "from": "banderas_bay",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": "carriage road of 150 leagues (Anda)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "Manila galleon (nao)"
+      ],
+      "seasonality": "",
+      "duration": "Road of 150 leagues to Mexico",
+      "method": "Proposal only; Acapulco kept the terminal.",
+      "period_label": "1674-1768 (proposals)",
+      "period_start": 1674,
+      "period_end": 1768,
+      "summary": "The Audiencia of Guadalajara and the Philippine procurador-general petitioned to move the terminal to the Val de Banderas, claiming a better climate, a shorter voyage from Manila and cheaper transport to the capital; Anda (1768) said the 150-league road could be travelled by carriage through the most populous part of New Spain. The text places the petitions in 'the latter eighteenth century' but its footnote cites orders of 1674 and 1688.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 447",
+        "scan 449",
+        "scan 455"
+      ],
+      "quotes": [
+        {
+          "text": "the advantages claimed for the latter were a better climate, a shorter voyage from Manila, and better and cheaper transport from the coast to the capital.",
+          "page": "scan 449"
+        }
+      ]
+    },
+    {
+      "key": "ch11_san_blas_tepic_proposal",
+      "name": "Proposed terminal at San Blas with the fair at Tepic",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "manila",
+        "san_blas",
+        "tepic"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "san_blas",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "san_blas",
+          "to": "tepic",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "Manila galleon (nao)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Proposal only.",
+      "period_label": "1794-1796 (proposal)",
+      "period_start": 1794,
+      "period_end": 1796,
+      "summary": "As the north-west provinces were settled, pressure grew to bring the galleons into San Blas, base for the new activity on the California coast. Revillagigedo (1794) defended Acapulco; Branciforte (1796) favoured San Blas with the fair at Tepic; Malaspina thought Acapulco far superior. The declining commerce stayed at Acapulco.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 449",
+        "scan 451"
+      ],
+      "quotes": [
+        {
+          "text": "port had become increasingly important because of her position as the starting point for all the new activities along the coast of California and farther to the northward.",
+          "page": "scan 449"
+        },
+        {
+          "text": "that the fair be held at Tepic.",
+          "page": "scan 449"
+        }
+      ]
+    },
+    {
+      "key": "ch11_callao_acapulco_silk_smuggling",
+      "name": "Yearly Callao-Acapulco ships and the smuggling of Chinese silks to Peru",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "callao"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "callao",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks",
+          "Chinese cloths",
+          "Oriental stuffs"
+        ]
+      },
+      "carriers": [
+        "Peruvian merchants",
+        "Spanish officials"
+      ],
+      "vessels": [
+        "yearly ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Contraband under official connivance; officials' right to carry personal property (1626) used as cover.",
+      "period_label": "1587-1636 and after",
+      "period_start": 1587,
+      "period_end": 1636,
+      "summary": "Peru was a profitable market from the start but was closed by the decree of 1587 and later laws (1591, 1604, 1636). With the connivance of high officials, silks still went south in the yearly ships between Callao and Acapulco, and in the ships carrying officials transferred to Peru. The market stayed legally closed until the war of American independence.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 479",
+        "scan 483"
+      ],
+      "quotes": [
+        {
+          "text": "Chinese silks were smuggled in by the yearly ships between Callao and Acapulco.",
+          "page": "scan 483"
+        },
+        {
+          "text": "the sailing of the ship which carried them offered a convenient occasion for shipping a cargo of contraband goods to Callao.",
+          "page": "scan 483"
+        }
+      ]
+    },
+    {
+      "key": "ch11_peruvians_silver_to_fair",
+      "name": "Peruvians with Potosi silver at the Acapulco fair",
+      "route_kind": "trade",
+      "waypoints": [
+        "callao",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "callao",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "port of departure not named; Callao named elsewhere in the chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver from Potosi"
+        ]
+      },
+      "carriers": [
+        "Peruvian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchases at the fair; sea passage from Peru is implied, not described.",
+      "period_label": "late 16th-17th c.",
+      "period_start": 1587,
+      "period_end": 1636,
+      "summary": "Peruvians 'from Lima' sometimes appeared at Acapulco with large quantities of Potosi silver; Mexican buyers complained of the effect on prices, while the Manila sellers gained a better market.",
+      "evidence": "implied",
+      "pages": [
+        "scan 475"
+      ],
+      "quotes": [
+        {
+          "text": "the presence at Acapulco of Peruvians with large quantities of silver from Potosí.",
+          "page": "scan 475"
+        }
+      ]
+    },
+    {
+      "key": "ch11_callao_guayaquil_coasters",
+      "name": "Callao and Guayaquil ships via Nicaragua and Guatemala to the Acapulco coast",
+      "route_kind": "trade",
+      "waypoints": [
+        "callao",
+        "guayaquil",
+        "nicaragua_pacific",
+        "guatemala_pacific",
+        "acapulco",
+        "callao"
+      ],
+      "legs": [
+        {
+          "from": "callao",
+          "to": "guayaquil",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "guayaquil",
+          "to": "nicaragua_pacific",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "nicaragua_pacific",
+          "to": "guatemala_pacific",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "guatemala_pacific",
+          "to": "acapulco",
+          "mode": "sea_coastal",
+          "note": "to 'the neighborhood of Acapulco'"
+        },
+        {
+          "from": "acapulco",
+          "to": "callao",
+          "mode": "sea_open",
+          "note": "return with silks"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks"
+        ]
+      },
+      "carriers": [
+        "Peruvian merchants"
+      ],
+      "vessels": [
+        "coasting ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Contraband loaded near, not in, Acapulco.",
+      "period_label": "to 1621 and after",
+      "period_start": 1587,
+      "period_end": 1621,
+      "summary": "Ships from Callao and Guayaquil licensed to trade with Nicaragua and Guatemala customarily went on up the coast to the neighbourhood of Acapulco and loaded large cargoes of silks for the South American Spaniards. A law of 1621 was aimed at this traffic.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 483"
+      ],
+      "quotes": [
+        {
+          "text": "It was customary for ships from Callao and Guayaquil, trading with Nicaragua and Guatemala, to proceed up the coast to the neighborhood of Acapulco where they took in large cargoes of silks to the South American Spaniards.",
+          "page": "scan 483"
+        }
+      ]
+    },
+    {
+      "key": "ch11_direct_peru_philippines_ban",
+      "name": "Direct Peru-Philippines trade and its prohibition (1591)",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "callao",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "callao",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "Peruvian port not named for this trade"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese cloths"
+        ]
+      },
+      "carriers": [
+        "Peruvian merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal prohibition.",
+      "period_label": "before 1591",
+      "period_start": 1580,
+      "period_end": 1591,
+      "summary": "A direct trade between Peru and the Philippines had begun very early; in 1591 all commerce between the Orient and every part of Spanish America other than Mexico was forbidden.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 479"
+      ],
+      "quotes": [
+        {
+          "text": "Peru was almost from the beginning a profitable market, but this promising field was legally closed by a decree of 1587 which prohibited the importation of Chinese cloths into Peru and other districts of Spanish-America.",
+          "page": "scan 479"
+        },
+        {
+          "text": "for a direct trade between Peru and Philippines had begun",
+          "page": "scan 479"
+        }
+      ]
+    },
+    {
+      "key": "ch11_reexport_spanish_america",
+      "name": "Galleon goods re-exported to the rest of Spanish America",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "guatemala_pacific"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "guatemala_pacific",
+          "mode": "unknown",
+          "note": "path not described; Tierra Firme, Cuba, Puerto Rico and the Windward Islands also named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "goods from the galleon"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Prohibited intercolonial re-export.",
+      "period_label": "1591-1774",
+      "period_start": 1591,
+      "period_end": 1774,
+      "summary": "Some galleon goods reached almost every part of Spanish America: Guatemala, Tierra Firme, Cuba, Puerto Rico and the Windward Islands, under the same prohibitions as the Peru trade. Free trade among the colonies was restored only in 1774. No routes are given; only the Guatemala destination is mapped.",
+      "evidence": "implied",
+      "pages": [
+        "scan 483"
+      ],
+      "quotes": [
+        {
+          "text": "Some of the goods from the galleon also found their way into almost every part of Spanish America - Guatemala, Tierra Firme, Cuba, Puerto Rico and the Windward Islands.",
+          "page": "scan 483"
+        }
+      ]
+    },
+    {
+      "key": "ch11_mozambique_goa_manila_acapulco",
+      "name": "East Africans from Mozambique via Goa to Manila and on to Acapulco",
+      "route_kind": "trade",
+      "waypoints": [
+        "mozambique_island",
+        "goa",
+        "cape_comorin",
+        "strait_of_malacca",
+        "singapore_strait",
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "mozambique_island",
+          "to": "goa",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "goa",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": "chokepoint added for drawing"
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "chokepoint added for drawing"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": "chokepoint added for drawing"
+        },
+        {
+          "from": "singapore_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "on the galleon"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "'Kaffirs' (East Africans; status not stated)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "Manila galleon (nao)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Passage via the Portuguese Indian Ocean network, then the galleon; only Mozambique, Goa, Manila and Acapulco are named.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1800,
+      "summary": "Among the crowd the galleon brought to the fair were 'now and then a few Kaffirs', brought to Manila from the Mozambique country by way of Goa, alongside Filipino and Lascar seamen and a few Chinese. The text does not say in what status they travelled.",
+      "evidence": "implied",
+      "pages": [
+        "scan 457"
+      ],
+      "quotes": [
+        {
+          "text": "Filipino or Lascar seamen, and now and then a few Kaffirs, brought to Manila from the Mozambique country by way of Goa, and a few Chinamen.",
+          "page": "scan 457"
+        }
+      ]
+    }
+  ]
+}

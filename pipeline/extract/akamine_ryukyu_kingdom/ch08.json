@@ -1,0 +1,936 @@
+{
+  "book_id": "akamine_ryukyu_kingdom",
+  "chapter": {
+    "number": 8,
+    "label": "Chapter 8",
+    "title": "The End of the Kingdom",
+    "pdf_pages": [
+      157,
+      177
+    ],
+    "printed_pages": "142-162",
+    "summary": "The chapter narrates the kingdom's end: redesignation as Ryukyu han in 1872, the wreck of a Miyako ship on Taiwan in 1871 and the 1874 Taiwan expedition from Nagasaki, the directive banning tribute and closing the Ryukyu House in Fuzhou, and the annexation of 1879 (the Disposition of Ryukyu) with the king's removal to Tokyo. The tribute route to Fuzhou ends with the last legation of 1874 and survives only as the path of secret envoys and exiles who petitioned China from Fuzhou and Tianjin until 1895. It also covers the Sino-Japanese negotiations, the 1880 proposal to cede Miyako and Yaeyama to China, and the rumoured Southern Fleet attack in 1894-95. No commodities or trade cargoes are described, and the chapter contains nothing on Western ships calling at Ryukyu.",
+    "period_label": "1867-1899",
+    "period_start": 1867,
+    "period_end": 1899
+  },
+  "places": [
+    {
+      "key": "naha",
+      "name": "Naha",
+      "historical_names": [],
+      "modern_location": "Okinawa, Japan",
+      "type": "port",
+      "lat": 26.21,
+      "lon": 127.68,
+      "coord_confidence": "exact",
+      "role": "Port of the kingdom and seat of the Satsuma magistrate's office, replaced by a branch office of the Foreign Ministry and then of the Interior (Home) Ministry; Matsuda landed here in 1879.",
+      "spices": [],
+      "pages": [
+        "p.144-147",
+        "p.151",
+        "p.161"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "shuri",
+      "name": "Shuri",
+      "historical_names": [],
+      "modern_location": "Naha, Okinawa, Japan",
+      "type": "inland_city",
+      "lat": 26.217,
+      "lon": 127.719,
+      "coord_confidence": "exact",
+      "role": "Royal castle, surrendered on Matsuda's orders in March 1879 and turned into barracks for the Kumamoto garrison.",
+      "spices": [],
+      "pages": [
+        "p.151-152",
+        "p.160"
+      ],
+      "quote": {
+        "text": "March 31 saw the first stage of King Shō Tai’s departure from Shuri; that night the king and his wife and consorts left the castle.",
+        "page": "p.151"
+      }
+    },
+    {
+      "key": "okinawa",
+      "name": "Okinawa Island",
+      "historical_names": [
+        "Ryukyu",
+        "Chūzan"
+      ],
+      "modern_location": "Okinawa, Japan",
+      "type": "island",
+      "lat": 26.45,
+      "lon": 127.95,
+      "coord_confidence": "exact",
+      "role": "The Ryukyu Kingdom, renamed Ryukyu han in 1872 and annexed as Okinawa Prefecture on April 4, 1879; rumoured target of the Chinese Southern Fleet in 1894-95.",
+      "spices": [],
+      "pages": [
+        "p.143-144",
+        "p.152",
+        "p.160-162"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kagoshima",
+      "name": "Kagoshima (Satsuma)",
+      "historical_names": [
+        "Satsuma"
+      ],
+      "modern_location": "Kagoshima, Japan",
+      "type": "port",
+      "lat": 31.6,
+      "lon": 130.56,
+      "coord_confidence": "exact",
+      "role": "Former Satsuma; Kagoshima Prefecture kept charge of Ryukyu until 1872, when the Ryukyuan officials at the Ryukyu House there were recalled.",
+      "spices": [],
+      "pages": [
+        "p.142-144"
+      ],
+      "quote": {
+        "text": "in November the Ryukyuan officials residing at the Ryukyu House in Kagoshima were recalled home.",
+        "page": "p.144"
+      }
+    },
+    {
+      "key": "edo",
+      "name": "Edo (Tokyo)",
+      "historical_names": [
+        "Edo",
+        "Tokyo"
+      ],
+      "modern_location": "Tokyo, Japan",
+      "type": "port",
+      "lat": 35.68,
+      "lon": 139.77,
+      "coord_confidence": "exact",
+      "role": "Tokyo: the 1872 embassy received the 'Ryukyu han' decree here; a Ryukyu residence stood at Mochinokizaka (Iidamachi) from 1873 until its abolition; King Shō Tai was removed here in 1879.",
+      "spices": [],
+      "pages": [
+        "p.144",
+        "p.150-152"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "miyako",
+      "name": "Miyako Island",
+      "historical_names": [],
+      "modern_location": "Okinawa Prefecture, Japan",
+      "type": "island",
+      "lat": 24.8,
+      "lon": 125.28,
+      "coord_confidence": "exact",
+      "role": "Home island of the ship wrecked on Taiwan in 1871; with Yaeyama, offered to China in the 1880 proposal to divide the islands.",
+      "spices": [],
+      "pages": [
+        "p.145",
+        "p.155-157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "yaeyama",
+      "name": "Yaeyama Islands",
+      "historical_names": [],
+      "modern_location": "Okinawa Prefecture, Japan",
+      "type": "island",
+      "lat": 24.4,
+      "lon": 124.0,
+      "coord_confidence": "exact",
+      "role": "Southern island group that Japan proposed in 1880 to cede to China together with Miyako.",
+      "spices": [],
+      "pages": [
+        "p.155-157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bayaowan",
+      "name": "Bayaowan",
+      "historical_names": [
+        "Bayao Bay"
+      ],
+      "modern_location": "south-east coast of Taiwan (the book glosses it as modern Taidong; Bayao Bay lies in Pingtung County)",
+      "type": "port",
+      "lat": 22.13,
+      "lon": 120.88,
+      "coord_confidence": "approximate",
+      "role": "Bay on the south-east coast of Taiwan (the book: 'modern Taidong') where the Miyako ship was wrecked in 1871 and fifty-four survivors were killed.",
+      "spices": [],
+      "pages": [
+        "p.145"
+      ],
+      "quote": {
+        "text": "The ship was wrecked off Bayaowan [modern Taidong] on the southeastern coast of Taiwan",
+        "page": "p.145"
+      }
+    },
+    {
+      "key": "nagasaki",
+      "name": "Nagasaki",
+      "historical_names": [],
+      "modern_location": "Japan",
+      "type": "port",
+      "lat": 32.74,
+      "lon": 129.87,
+      "coord_confidence": "exact",
+      "role": "Port of departure of Saigō Tsugumichi's Taiwan expeditionary force, May 17, 1874.",
+      "spices": [],
+      "pages": [
+        "p.147"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sheliao",
+      "name": "Sheliao",
+      "historical_names": [],
+      "modern_location": "Checheng, Pingtung County, Taiwan",
+      "type": "port",
+      "lat": 22.07,
+      "lon": 120.71,
+      "coord_confidence": "approximate",
+      "role": "Landing place of the Japanese expedition in southern Taiwan, May 22, 1874.",
+      "spices": [],
+      "pages": [
+        "p.147"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "fuzhou",
+      "name": "Fuzhou",
+      "historical_names": [
+        "Rongcheng",
+        "Min"
+      ],
+      "modern_location": "Fujian, China",
+      "type": "port",
+      "lat": 26.07,
+      "lon": 119.3,
+      "coord_confidence": "exact",
+      "role": "Its Ryukyu House, ordered closed by the 1875 directive, became the base of the Ryukyuan exiles (Shō Tokukō, Sai Taitei, Rin Seikō, Mō Seichō) who petitioned China to restore the kingdom, until the movement dissolved after 1895.",
+      "spices": [],
+      "pages": [
+        "p.148-149",
+        "p.153",
+        "p.161"
+      ],
+      "quote": {
+        "text": "The Ryukyu House in Fuzhou will cease operations.",
+        "page": "p.148"
+      }
+    },
+    {
+      "key": "tianjin",
+      "name": "Tianjin",
+      "historical_names": [
+        "Tienjin"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 39.13,
+      "lon": 117.2,
+      "coord_confidence": "exact",
+      "role": "Seat of Lǐ Hóngzhāng, to whom Shō Tokukō carried his petition in July 1879.",
+      "spices": [],
+      "pages": [
+        "p.154",
+        "p.157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "beijing",
+      "name": "Beijing",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "inland_city",
+      "lat": 39.9,
+      "lon": 116.4,
+      "coord_confidence": "exact",
+      "role": "Qing capital: destination of Ryukyuan appeals and site of the Sino-Japanese negotiations of 1873-1881.",
+      "spices": [],
+      "pages": [
+        "p.146-147",
+        "p.153-157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "shanghai",
+      "name": "Shanghai",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 31.23,
+      "lon": 121.47,
+      "coord_confidence": "exact",
+      "role": "Port from which the first Chinese ambassador sailed for Japan in 1877 and from which the Japanese ambassador Shishido left China in 1881.",
+      "spices": [],
+      "pages": [
+        "p.150",
+        "p.157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mawei",
+      "name": "Mawei",
+      "historical_names": [
+        "Mawai"
+      ],
+      "modern_location": "Fuzhou, Fujian, China",
+      "type": "port",
+      "lat": 25.99,
+      "lon": 119.45,
+      "coord_confidence": "exact",
+      "role": "Fujian naval port (printed 'Mawai'), base of the Chinese Southern or 'Yellow' Fleet rumoured in 1894-95 to be about to retake Ryukyu.",
+      "spices": [],
+      "pages": [
+        "p.160"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kyushu",
+      "name": "Kyushu",
+      "historical_names": [],
+      "modern_location": "Kyushu, Japan (point on the south-west coast)",
+      "type": "region",
+      "lat": 32.0,
+      "lon": 130.15,
+      "coord_confidence": "region",
+      "role": "Rumoured second target of the Chinese Southern Fleet after Ryukyu.",
+      "spices": [],
+      "pages": [
+        "p.160"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch08_embassy_to_meiji_emperor_1872",
+      "name": "Ryukyuan congratulatory embassy to the Meiji emperor, 1872",
+      "route_kind": "tribute",
+      "waypoints": [
+        "naha",
+        "kagoshima",
+        "edo"
+      ],
+      "legs": [
+        {
+          "from": "naha",
+          "to": "kagoshima",
+          "mode": "sea_open",
+          "note": "via Kagoshima, where the king's letter was inspected and altered"
+        },
+        {
+          "from": "kagoshima",
+          "to": "edo",
+          "mode": "unknown",
+          "note": "to the capital; route not described"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Shō Ken (Prince Ie)",
+        "Shō Yūkō (Giwan Uēkata Chōho)"
+      ],
+      "vessels": [],
+      "seasonality": "ordered in the Seventh Month of 1872; ceremony on September 14",
+      "duration": "",
+      "method": "Congratulatory mission treated by Ryukyu as the old envoy-to-the-shogun custom, used by Tokyo to redesignate the kingdom as Ryukyu han.",
+      "period_label": "1872",
+      "period_start": 1872,
+      "period_end": 1872,
+      "summary": "Ordered by Kagoshima's vice governor to congratulate the emperor on the restoration, the royal government sent Prince Ie and Giwan Uēkata. They travelled via Kagoshima to Tokyo, where on September 14 an imperial decree made Ryukyu the 'Ryukyu han' and Shō Tai its 'king of the feudal domain'. That November the Ryukyuan officials at the Ryukyu House in Kagoshima were recalled, and from 1873 officials were posted to a Ryukyu residence in Tokyo.",
+      "evidence": "explicit",
+      "pages": [
+        "p.143-144"
+      ],
+      "quotes": [
+        {
+          "text": "The embassy traveled to the capital via Kagoshima, attending a ceremony in the Foreign Ministry’s reception rooms at the Imperial Palace on September 14.",
+          "page": "p.144"
+        }
+      ]
+    },
+    {
+      "key": "ch08_miyako_ship_wreck_1871",
+      "name": "The Miyako tribute ship: Miyako to Naha and wreck on Taiwan, 1871",
+      "route_kind": "voyage",
+      "waypoints": [
+        "miyako",
+        "naha",
+        "bayaowan"
+      ],
+      "legs": [
+        {
+          "from": "miyako",
+          "to": "naha",
+          "mode": "sea_open",
+          "note": "tribute ship from Miyako with a cargo for Naha in the spring (direction as read from the text)"
+        },
+        {
+          "from": "naha",
+          "to": "bayaowan",
+          "mode": "sea_open",
+          "note": "caught by a storm on the return trip and wrecked on the south-east coast of Taiwan"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "tribute cargo (not specified)"
+        ]
+      },
+      "carriers": [
+        "Miyako islanders under Nakasone Gen’an"
+      ],
+      "vessels": [
+        "tribute ship"
+      ],
+      "seasonality": "outward in spring; wrecked on the 18th of the Tenth Month, 1871",
+      "duration": "",
+      "method": "Inter-island tribute shipping within the kingdom; storm drift.",
+      "period_label": "1871",
+      "period_start": 1871,
+      "period_end": 1871,
+      "summary": "A tribute ship from Miyako, returning after carrying a cargo to or from Naha in the spring (the sentence is ambiguous), was driven by a storm onto Bayaowan in south-eastern Taiwan. Fifty-four of the sixty-six survivors were killed by Taiwanese aborigines; twelve were rescued and sent home. The book glosses Bayaowan as 'modern Taidong'. The incident became Japan's pretext for the Taiwan expedition and for claiming Ryukyu.",
+      "evidence": "explicit",
+      "pages": [
+        "p.145-146"
+      ],
+      "quotes": [
+        {
+          "text": "The ship was wrecked off Bayaowan [modern Taidong] on the southeastern coast of Taiwan",
+          "page": "p.145"
+        }
+      ]
+    },
+    {
+      "key": "ch08_taiwan_expedition_1874",
+      "name": "Saigō Tsugumichi's Taiwan expedition, 1874",
+      "route_kind": "military",
+      "waypoints": [
+        "nagasaki",
+        "sheliao"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "sheliao",
+          "mode": "sea_open",
+          "note": "3,650 men; landed May 22"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Japanese army (Kumamoto garrison troops and about 300 Kagoshima samurai recruits)"
+      ],
+      "vessels": [],
+      "seasonality": "departed May 17, 1874; operations over by early June",
+      "duration": "five days from Nagasaki to the landing",
+      "method": "Punitive expedition and occupation of 'aboriginal territory', used to assert Japanese jurisdiction over Ryukyu.",
+      "period_label": "1874",
+      "period_start": 1874,
+      "period_end": 1874,
+      "summary": "A force of 3,650 men sailed from Nagasaki on May 17, 1874, landed at Sheliao on the 22nd and subdued several dozen villages by early June, then stayed in place against Chinese demands. The settlement of October 31, 1874, in which China called the expedition justified for the protection of Japan's 'citizens', was read by Japan as recognition of its jurisdiction over Ryukyu.",
+      "evidence": "explicit",
+      "pages": [
+        "p.145-148"
+      ],
+      "quotes": [
+        {
+          "text": "a force totaling 3,650 men departed from Nagasaki on May 17, 1874. They landed at Sheliao (in modern Pingtung County) on the twenty-second",
+          "page": "p.147"
+        }
+      ]
+    },
+    {
+      "key": "ch08_tribute_ban_1875",
+      "name": "End of the tribute route: Japan forbids tribute to China and closes the Ryukyu House",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "naha",
+        "fuzhou"
+      ],
+      "legs": [
+        {
+          "from": "naha",
+          "to": "fuzhou",
+          "mode": "sea_open",
+          "note": "tribute and retrieval sailings stopped; a rescued drift ship brought the Fujian authorities' queries back to Ryukyu"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Meiji government",
+        "Ryukyu royal government"
+      ],
+      "vessels": [
+        "tribute ship",
+        "mission retrieval ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Government directive (delivered by Matsuda Michiyuki on July 14; the book gives no year, the context being 1875) banning tribute, congratulatory missions and investiture and ordering the Ryukyu House in Fuzhou closed.",
+      "period_label": "1874-1876",
+      "period_start": 1874,
+      "period_end": 1876,
+      "summary": "The last tribute legation went to China in 1874. The directive then forbade tribute and investiture, imposed the Meiji calendar and a garrison, and ordered the Ryukyu House in Fuzhou to cease operations. The ship due to bring the 1874 legation home was not allowed to sail and the 1876 mission was cancelled; Fujian sent back by a rescued drift ship a query about the missing ship and a demand to know why no envoy had congratulated the Guangxu emperor.",
+      "evidence": "explicit",
+      "pages": [
+        "p.148-149",
+        "p.153"
+      ],
+      "quotes": [
+        {
+          "text": "Offering tribute to China or sending congratulations on the ascension of a new emperor is forbidden.",
+          "page": "p.148"
+        },
+        {
+          "text": "The ship that should have departed to bring home the most recent tribute legation from 1874 was not allowed to sail",
+          "page": "p.149"
+        }
+      ]
+    },
+    {
+      "key": "ch08_sho_tokuko_secret_mission",
+      "name": "Shō Tokukō's secret mission: Ryukyu to Fuzhou (1876) and on to Tianjin (1879)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "naha",
+        "fuzhou",
+        "tianjin"
+      ],
+      "legs": [
+        {
+          "from": "naha",
+          "to": "fuzhou",
+          "mode": "sea_open",
+          "note": "slipped into China in December 1876 with Sai Taitei and Rin Seikō; stayed at the Ryukyu House"
+        },
+        {
+          "from": "fuzhou",
+          "to": "tianjin",
+          "mode": "unknown",
+          "note": "left Fuzhou disguised as a Chinese after June 6, 1879; petition handed to Lǐ Hóngzhāng on July 3"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Shō Tokukō (Kōchi Uēkata Chōjō)",
+        "Sai Taitei",
+        "Rin Seikō"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Clandestine diplomatic mission carrying the king's secret appeal against the ban on tribute.",
+      "period_label": "1876-1879",
+      "period_start": 1876,
+      "period_end": 1879,
+      "summary": "King Shō Tai secretly sent his brother-in-law Shō Tokukō to China in December 1876 to explain Japan's ban on tribute. Refused leave to petition Beijing directly, the party stayed on at the Ryukyu House in Fuzhou. On June 6, 1879, Fujianese merchants delivered a message from Crown Prince Shō Ten in Tokyo reporting the annexation, and Shō Tokukō went north in disguise to Tianjin to ask Lǐ Hóngzhāng for armed intervention.",
+      "evidence": "explicit",
+      "pages": [
+        "p.149-150",
+        "p.153-154"
+      ],
+      "quotes": [
+        {
+          "text": "disguised himself as a Chinese by shaving his head and arranging his hair in a pigtail and traveled to Tianjin.",
+          "page": "p.154"
+        }
+      ]
+    },
+    {
+      "key": "ch08_fujianese_merchants_tokyo_fuzhou",
+      "name": "Fujianese merchants carrying the crown prince's message from Tokyo to Fuzhou, 1879",
+      "route_kind": "trade",
+      "waypoints": [
+        "edo",
+        "fuzhou"
+      ],
+      "legs": [
+        {
+          "from": "edo",
+          "to": "fuzhou",
+          "mode": "unknown",
+          "note": "route and ports not stated"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "letters (goods traded are not named)"
+        ]
+      },
+      "carriers": [
+        "Fujianese merchants"
+      ],
+      "vessels": [],
+      "seasonality": "delivered June 6, 1879",
+      "duration": "",
+      "method": "Merchant network between Japan and Fujian used as a private courier after Matsuda banned private communications.",
+      "period_label": "1879",
+      "period_start": 1879,
+      "period_end": 1879,
+      "summary": "Crown Prince Shō Ten, sent to Tokyo in April 1879, entrusted Fujianese merchants with a detailed account of the annexation, which they delivered to Shō Tokukō's party in Fuzhou on June 6. The existence of Fujianese merchants moving between Japan and Fuzhou is all the text gives; the trade itself is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.152-153"
+      ],
+      "quotes": [
+        {
+          "text": "On June 6, Fujianese merchants delivered a message entrusted to them by Crown Prince Shō Ten, then in Tokyo",
+          "page": "p.153"
+        }
+      ]
+    },
+    {
+      "key": "ch08_he_ruzhang_to_tokyo_1877",
+      "name": "The first Chinese ambassador to Japan: Shanghai to Tokyo, 1877",
+      "route_kind": "voyage",
+      "waypoints": [
+        "shanghai",
+        "edo"
+      ],
+      "legs": [
+        {
+          "from": "shanghai",
+          "to": "edo",
+          "mode": "sea_open",
+          "note": "sea passage; no stops named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Hé Rúzhāng"
+      ],
+      "vessels": [],
+      "seasonality": "departed November 1877",
+      "duration": "",
+      "method": "Diplomatic journey; the ambassador was instructed to raise the tribute ban with the Japanese Foreign Ministry.",
+      "period_label": "1877",
+      "period_start": 1877,
+      "period_end": 1877,
+      "summary": "Hé Rúzhāng left Shanghai in November 1877. In Tokyo, officials of the Ryukyuan residence showed him the correspondence and revealed the concealment policy, and from September 1878 he protested the cessation of tribute at more than ten sessions with Foreign Minister Terashima.",
+      "evidence": "explicit",
+      "pages": [
+        "p.150"
+      ],
+      "quotes": [
+        {
+          "text": "Hé Rúzhāng departed from Shanghai in November of 1877.",
+          "page": "p.150"
+        }
+      ]
+    },
+    {
+      "key": "ch08_matsuda_disposition_1879",
+      "name": "Matsuda Michiyuki's missions from Tokyo to Naha and Shuri: the Disposition of Ryukyu, 1879",
+      "route_kind": "military",
+      "waypoints": [
+        "edo",
+        "naha",
+        "shuri"
+      ],
+      "legs": [
+        {
+          "from": "edo",
+          "to": "naha",
+          "mode": "sea_open",
+          "note": "arrived at Naha in January 1879 with the recalled han officials; returned to Tokyo and came back as head of the disciplinary action"
+        },
+        {
+          "from": "naha",
+          "to": "shuri",
+          "mode": "land",
+          "note": "to Shuri Castle on March 27 with a police force and half a battalion of infantry"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Matsuda Michiyuki",
+        "police and half a battalion of infantry (Kumamoto garrison)"
+      ],
+      "vessels": [],
+      "seasonality": "January and March 1879",
+      "duration": "",
+      "method": "Enforcement of annexation: surrender of Shuri Castle, removal of the king, handover of registers; private communications banned.",
+      "period_label": "1879",
+      "period_start": 1879,
+      "period_end": 1879,
+      "summary": "Ordered back to Ryukyu on December 27 (1878), Matsuda reached Naha in January 1879 and pressed the directive; after reporting in Tokyo on February 13 he returned with police and troops and on March 27 delivered the orders at Shuri Castle. The Ryukyu han was abolished on April 4 and became Okinawa Prefecture. The book's sea route is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "p.151-152"
+      ],
+      "quotes": [
+        {
+          "text": "Matsuda arrived in Naha in January of the following year, along with the han officials who had been stationed at the capital.",
+          "page": "p.151"
+        }
+      ]
+    },
+    {
+      "key": "ch08_king_sho_tai_to_tokyo_1879",
+      "name": "Removal of King Shō Tai from Shuri to Tokyo, 1879",
+      "route_kind": "voyage",
+      "waypoints": [
+        "shuri",
+        "naha",
+        "edo"
+      ],
+      "legs": [
+        {
+          "from": "shuri",
+          "to": "naha",
+          "mode": "land",
+          "note": "left the castle on the night of March 31"
+        },
+        {
+          "from": "naha",
+          "to": "edo",
+          "mode": "sea_open",
+          "note": "compelled to the capital by orders of May 27; Crown Prince Shō Ten had been sent ahead on April 27"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "King Shō Tai",
+        "Crown Prince Shō Ten"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Forced relocation of the former ruler, as with the mainland han lords.",
+      "period_label": "1879",
+      "period_start": 1879,
+      "period_end": 1879,
+      "summary": "The king left Shuri Castle on March 31, 1879. His retainers pleaded illness to delay his removal and the crown prince was sent ahead to Tokyo on April 27, but on May 27 orders compelled the king to the capital, to settle on a property in Kōjimachi.",
+      "evidence": "explicit",
+      "pages": [
+        "p.151-152"
+      ],
+      "quotes": [
+        {
+          "text": "On May 27 orders came compelling the king to the capital",
+          "page": "p.152"
+        }
+      ]
+    },
+    {
+      "key": "ch08_qing_exiles",
+      "name": "The 'Qing deserters': Ryukyuan royalists slipping away to Fuzhou",
+      "route_kind": "migration",
+      "waypoints": [
+        "okinawa",
+        "fuzhou"
+      ],
+      "legs": [
+        {
+          "from": "okinawa",
+          "to": "fuzhou",
+          "mode": "sea_open",
+          "note": "secret crossings to the Ryukyu House; the exiles went home after 1895"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "former royal-government officials and Kumemura gentry"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Clandestine political emigration to petition China for armed intervention (the 'Ryukyu Restoration Movement').",
+      "period_label": "1879-1895",
+      "period_start": 1879,
+      "period_end": 1895,
+      "summary": "After the annexation the resistance sent secret missions to beg China to restore the kingdom; the Okinawa police called those who slipped away 'Qing deserters'. The exiles lobbied from the Ryukyu House in Fuzhou against the 1880 plan to cede Miyako and Yaeyama to China. Their leaders died in exile after 1887, and after China's defeat in 1895 the remainder abandoned the cause and went home.",
+      "evidence": "explicit",
+      "pages": [
+        "p.153-161"
+      ],
+      "quotes": [
+        {
+          "text": "referred to those who slipped away to China in order to generate support for a restoration as “Qing deserters” (dasshinjin).",
+          "page": "p.154"
+        },
+        {
+          "text": "As the Qing exiles abandoned their cause and made their way home",
+          "page": "p.161"
+        }
+      ]
+    },
+    {
+      "key": "ch08_shishido_leaves_china_1881",
+      "name": "Ambassador Shishido's withdrawal: Beijing to Shanghai and Japan, 1881",
+      "route_kind": "voyage",
+      "waypoints": [
+        "beijing",
+        "shanghai",
+        "edo"
+      ],
+      "legs": [
+        {
+          "from": "beijing",
+          "to": "shanghai",
+          "mode": "unknown",
+          "note": "left Beijing on January 20, 1881"
+        },
+        {
+          "from": "shanghai",
+          "to": "edo",
+          "mode": "sea_open",
+          "note": "returned to Japan on the warship Kongo (port of arrival not stated)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Shishido Tamaki"
+      ],
+      "vessels": [
+        "warship Kongo"
+      ],
+      "seasonality": "January 1881",
+      "duration": "",
+      "method": "Diplomatic withdrawal marking the collapse of the treaty to divide the Ryukyu islands.",
+      "period_label": "1881",
+      "period_start": 1881,
+      "period_end": 1881,
+      "summary": "China signed but did not ratify the October 1880 treaty that would have ceded Miyako and Yaeyama in return for trading rights in China. After a final communiqué on January 17, 1881, Shishido left Beijing on the 20th and sailed from Shanghai on the warship Kongo. The book says only that he returned to Japan; Tokyo is used here as the end point.",
+      "evidence": "explicit",
+      "pages": [
+        "p.155-157"
+      ],
+      "quotes": [
+        {
+          "text": "He left Beijing on the twentieth and returned to Japan from Shanghai on the warship Kongo.",
+          "page": "p.157"
+        }
+      ]
+    },
+    {
+      "key": "ch08_southern_fleet_rumour_1894",
+      "name": "Rumoured Chinese Southern Fleet attack: Mawei to Ryukyu and Kyushu, 1894-95",
+      "route_kind": "military",
+      "waypoints": [
+        "mawei",
+        "okinawa",
+        "kyushu"
+      ],
+      "legs": [
+        {
+          "from": "mawei",
+          "to": "okinawa",
+          "mode": "sea_open",
+          "note": "to recapture Ryukyu (never carried out)"
+        },
+        {
+          "from": "okinawa",
+          "to": "kyushu",
+          "mode": "sea_open",
+          "note": "and from there to attack Kyushu (never carried out)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Chinese Southern ('Yellow') Fleet"
+      ],
+      "vessels": [
+        "warships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Rumoured invasion plan during the First Sino-Japanese War; proposed by bellicose Chinese factions but never executed.",
+      "period_label": "1894-1895",
+      "period_start": 1894,
+      "period_end": 1895,
+      "summary": "After the war began a rumour spread that the Southern Fleet based at 'Mawai' (Mawei) in Fujian would retake Ryukyu and then attack Kyushu. Royalists prayed for a Chinese victory, while a student 'Patriots Brigade' and a mainlanders' association drilled and Naha residents fled to the countryside. No fleet came; Japan's victory in 1895 ended the restoration movement.",
+      "evidence": "explicit",
+      "pages": [
+        "p.160-161"
+      ],
+      "quotes": [
+        {
+          "text": "the Chinese Southern Fleet, based in Fujian’s port of Mawai, was going to recapture Ryukyu, and from there to attack Kyushu.",
+          "page": "p.160"
+        }
+      ]
+    }
+  ]
+}

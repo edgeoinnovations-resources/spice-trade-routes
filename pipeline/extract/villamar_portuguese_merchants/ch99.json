@@ -1,0 +1,170 @@
+{
+  "book_id": "villamar_portuguese_merchants",
+  "chapter": {
+    "number": null,
+    "label": "Epilogue",
+    "title": "Epilogue (with Appendix: Visualisation of the Portuguese merchant network)",
+    "pdf_pages": [
+      184,
+      188
+    ],
+    "printed_pages": "167-171",
+    "summary": "The epilogue argues that the Portuguese New Christian network was persecuted in the 1590s not only for its religious identity but because competitors in New Spain and the Atlantic trade wanted to remove a rival and reorganise the trans-Pacific system, at the moment (Consulado de México 1593, Governor Tello de Guzmán 1596) when the Manila Galleon was being centralised and regulated. Manila secured its place in a system linking Asia, the Americas and the Atlantic, at a high human cost to Filipino sailors, American miners, Asian slaves trafficked to the Americas and the merchants themselves; the Pacific connections nevertheless persisted until the new attacks on Portuguese merchants in the 1640s. The appendix explains the social-network graph of 83 persons, places, ships and institutions (central nodes Hernández Victoria in Manila and Vaz Landeiro in Macao). No itineraries, ports of call or commodities beyond this are given, and no spices are named.",
+    "period_label": "1590s (to the 1640s)",
+    "period_start": 1593,
+    "period_end": 1640
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Strategic hub of the regulated system linking Asia, the Americas and the Atlantic trade; base of Diego Hernández Victoria, a central node of the network graph.",
+      "spices": [],
+      "pages": [
+        "p.167",
+        "p.169"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Guerrero, Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "American terminus of the galleon (not named in the epilogue; used to draw the trans-Pacific link it describes).",
+      "spices": [],
+      "pages": [
+        "p.167-168"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "macau",
+      "name": "Macau",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 22.19,
+      "lon": 113.54,
+      "coord_confidence": "exact",
+      "role": "Base of Bartolomeu Vaz Landeiro, the other central node of the network graph.",
+      "spices": [],
+      "pages": [
+        "p.169"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "Seat of the Consulado de México (1593) and of the Inquisition; Díaz de Cáceres appears in the graph as a lesser central node linking Mexico, Manila and Macao.",
+      "spices": [],
+      "pages": [
+        "p.167",
+        "p.169"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "seville",
+      "name": "Seville",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 37.39,
+      "lon": -5.99,
+      "coord_confidence": "exact",
+      "role": "Seat of the Casa de Contratación; the Atlantic-trade interests that wanted to be rid of Pacific competition.",
+      "spices": [],
+      "pages": [
+        "p.167"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch99_transpacific_system",
+      "name": "The regulated trans-Pacific trade system centred on Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "American port not named in the epilogue"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Asian slaves trafficked into the Americas",
+          "merchandise (unspecified)"
+        ]
+      },
+      "carriers": [
+        "Portuguese New Christian merchant network",
+        "later generations of merchants of Portuguese origin"
+      ],
+      "vessels": [
+        "Manila galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "A regulated system (Consulado de México 1593) meant to ensure legality of transactions, predictability of transport and security of trade.",
+      "period_label": "1593-1640",
+      "period_start": 1593,
+      "period_end": 1640,
+      "summary": "The epilogue describes no itinerary, only the system: the Manila Galleon mechanism was centralised in the 1590s, with Manila as the hinge between Asia, the Americas and the Atlantic trade, and its human cost included Asian slaves trafficked into the Americas. The connections forged across the Pacific continued under new generations until the persecutions of the 1640s.",
+      "evidence": "implied",
+      "pages": [
+        "p.167-168"
+      ],
+      "quotes": [
+        {
+          "text": "Manila secured its strategic position in the system that linked Asia, the Americas, and the Atlantic trade.",
+          "page": "p.167"
+        },
+        {
+          "text": "the connections forged in that period across the Pacific Ocean continued in the hands of new generations of business people",
+          "page": "p.168"
+        }
+      ]
+    }
+  ]
+}

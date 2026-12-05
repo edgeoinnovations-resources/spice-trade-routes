@@ -1,0 +1,849 @@
+{
+  "book_id": "benton_world_at_sea",
+  "chapter": {
+    "number": 7,
+    "label": "Chapter 7",
+    "title": "Maritime Marronage in Colonial Borderlands (Jeppe Mulich)",
+    "pdf_pages": [
+      134,
+      149
+    ],
+    "printed_pages": "133-148",
+    "summary": "Mulich studies the flight of enslaved people by sea across colonial borders in the Leeward Islands around 1800 and the countermeasures of colonial elites. Short boat passages linked jurisdictions: Tortola to St. Thomas and to Spanish Puerto Rico, and after British emancipation in 1834 the reverse flow from Danish St. John and St. Thomas to Tortola. Port hubs such as Charlotte Amalie and Oranjestad let fugitives join crews, especially of privateers, while marginal islets like Salt Island sheltered maroon communities. Runaway notices, restitution (1825), treaties with Spain, patrol vessels and the Amelioration Act of 1798 were the uneven responses. He ends with parallel borderlands: Curaçao and the Spanish Main, the Guianas, and Mauritius and Seychelles. No spice trade is described.",
+    "period_label": "c. 1750-1848 (with earlier background)",
+    "period_start": 1570,
+    "period_end": 1848
+  },
+  "places": [
+    {
+      "key": "st_johns_antigua",
+      "name": "St. John's, Antigua",
+      "historical_names": [],
+      "modern_location": "Antigua and Barbuda",
+      "type": "port",
+      "lat": 17.12,
+      "lon": -61.85,
+      "coord_confidence": "exact",
+      "role": "Harbour through which many vessels passed; the enslaved man Alexis probably left the island here in 1798 as crew of an American privateer.",
+      "spices": [],
+      "pages": [
+        "p.133"
+      ],
+      "quote": {
+        "text": "it is likely that he was successful in leaving the island as a crew member on one of the many vessels passing through the harbor of St. John’s",
+        "page": "p.133"
+      }
+    },
+    {
+      "key": "tortola",
+      "name": "Tortola (Road Town)",
+      "historical_names": [
+        "Road Town"
+      ],
+      "modern_location": "British Virgin Islands",
+      "type": "island",
+      "lat": 18.43,
+      "lon": -64.62,
+      "coord_confidence": "exact",
+      "role": "British colony from which the enslaved fled by boat to St. Thomas and Puerto Rico; after British emancipation in 1834 it became a destination for maroons from the Danish islands, sixteen nautical miles away.",
+      "spices": [],
+      "pages": [
+        "p.137",
+        "p.139-141",
+        "p.144-145"
+      ],
+      "quote": {
+        "text": "Tortola, just sixteen nautical miles from the Danish West Indies",
+        "page": "p.145"
+      }
+    },
+    {
+      "key": "st_thomas",
+      "name": "St. Thomas (Charlotte Amalie)",
+      "historical_names": [
+        "Charlotte Amalie",
+        "Danish West Indies"
+      ],
+      "modern_location": "US Virgin Islands",
+      "type": "port",
+      "lat": 18.34,
+      "lon": -64.93,
+      "coord_confidence": "exact",
+      "role": "Danish maritime hub whose transient population and small-craft traffic made it an attractive destination for maroons seeking onward passage.",
+      "spices": [],
+      "pages": [
+        "p.138",
+        "p.140",
+        "p.145"
+      ],
+      "quote": {
+        "text": "Maritime hubs such as Charlotte Amalie on St. Thomas and Oranjestad on St. Eustatius were particularly attractive destinations for maroons",
+        "page": "p.138"
+      }
+    },
+    {
+      "key": "st_john",
+      "name": "St. John",
+      "historical_names": [],
+      "modern_location": "US Virgin Islands",
+      "type": "island",
+      "lat": 18.33,
+      "lon": -64.79,
+      "coord_confidence": "exact",
+      "role": "Danish island from which the enslaved fled frequently to free-soil Tortola in the 1840s.",
+      "spices": [],
+      "pages": [
+        "p.145"
+      ],
+      "quote": {
+        "text": "the frequent flight of Negroes to Tortola",
+        "page": "p.145"
+      }
+    },
+    {
+      "key": "st_croix",
+      "name": "St. Croix (Christiansted)",
+      "historical_names": [
+        "Christiansted"
+      ],
+      "modern_location": "US Virgin Islands",
+      "type": "port",
+      "lat": 17.75,
+      "lon": -64.7,
+      "coord_confidence": "exact",
+      "role": "Danish colony where marronage was the commonest breach of the slave law; the free sailor Jan Simons of Curaçao was held at Christiansted in 1805 as a suspected maroon.",
+      "spices": [],
+      "pages": [
+        "p.138-139"
+      ],
+      "quote": {
+        "text": "marronage was the single most common violation of the slave law in the Danish colony",
+        "page": "p.138"
+      }
+    },
+    {
+      "key": "puerto_rico",
+      "name": "Puerto Rico",
+      "historical_names": [],
+      "modern_location": "Puerto Rico (San Juan used as the point)",
+      "type": "island",
+      "lat": 18.47,
+      "lon": -66.12,
+      "coord_confidence": "region",
+      "role": "Spanish colony and frequent destination of escaped slaves, whose authorities were reluctant to return them and put them to work as labourers.",
+      "spices": [],
+      "pages": [
+        "p.137",
+        "p.144",
+        "p.146"
+      ],
+      "quote": {
+        "text": "a frequent destination for escaped slaves as local Spanish authorities proved reluctant to return maroons to neighboring colonies",
+        "page": "p.144"
+      }
+    },
+    {
+      "key": "salt_island",
+      "name": "Salt Island",
+      "historical_names": [],
+      "modern_location": "British Virgin Islands",
+      "type": "island",
+      "lat": 18.37,
+      "lon": -64.53,
+      "coord_confidence": "exact",
+      "role": "Small island five miles off Tortola, home from the later 18th century to a community of former slaves, and in 1814 to poor fishers and salt and cotton producers who fetched their water from Tortola.",
+      "spices": [],
+      "pages": [
+        "p.141-143"
+      ],
+      "quote": {
+        "text": "Salt Island, just five miles off the coast of Tortola, was one example of this type of maroon society",
+        "page": "p.141"
+      }
+    },
+    {
+      "key": "thatch_island",
+      "name": "Thatch Island",
+      "historical_names": [],
+      "modern_location": "Great Thatch, British Virgin Islands",
+      "type": "island",
+      "lat": 18.38,
+      "lon": -64.74,
+      "coord_confidence": "exact",
+      "role": "Islet where the Danish brig Mercurius fired on suspected maroons from St. Thomas in 1840.",
+      "spices": [],
+      "pages": [
+        "p.145"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "st_eustatius",
+      "name": "St. Eustatius (Oranjestad)",
+      "historical_names": [
+        "Oranjestad"
+      ],
+      "modern_location": "Sint Eustatius, Caribbean Netherlands",
+      "type": "port",
+      "lat": 17.48,
+      "lon": -62.98,
+      "coord_confidence": "exact",
+      "role": "Dutch maritime hub attractive to maroons; slaves who escaped its plantations were handed back by the British Leeward Islands in 1825.",
+      "spices": [],
+      "pages": [
+        "p.138",
+        "p.143"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "st_barthelemy",
+      "name": "St. Barthélemy",
+      "historical_names": [],
+      "modern_location": "Saint-Barthélemy (Gustavia)",
+      "type": "island",
+      "lat": 17.9,
+      "lon": -62.85,
+      "coord_confidence": "exact",
+      "role": "Swedish colony whose escaped slaves were restituted by the British Leeward Islands in 1825.",
+      "spices": [],
+      "pages": [
+        "p.143"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "british_leeward_islands",
+      "name": "British Leeward Islands",
+      "historical_names": [],
+      "modern_location": "St Kitts used as a representative point (the text names no island)",
+      "type": "region",
+      "lat": 17.3,
+      "lon": -62.72,
+      "coord_confidence": "region",
+      "role": "British colonies to which slaves from St. Eustatius and St. Barthélemy escaped, and whose authorities returned them in 1825 under pressure from the neighbouring islands.",
+      "spices": [],
+      "pages": [
+        "p.143"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "curacao",
+      "name": "Curaçao",
+      "historical_names": [],
+      "modern_location": "Curaçao (Willemstad)",
+      "type": "island",
+      "lat": 12.11,
+      "lon": -68.93,
+      "coord_confidence": "exact",
+      "role": "Dutch island linked to the Spanish Main by intercolonial commerce and by marronage in both directions; home of the free sailor Jan Simons.",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.147"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "spanish_main",
+      "name": "Spanish Main (Venezuelan coast)",
+      "historical_names": [],
+      "modern_location": "Coast of Falcón, Venezuela (representative point opposite Curaçao)",
+      "type": "region",
+      "lat": 11.42,
+      "lon": -69.6,
+      "coord_confidence": "region",
+      "role": "Spanish continental territories facing Curaçao, exchanging fugitives with the island in both directions.",
+      "spices": [],
+      "pages": [
+        "p.147"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mauritius",
+      "name": "Mauritius",
+      "historical_names": [],
+      "modern_location": "Mauritius",
+      "type": "island",
+      "lat": -20.2,
+      "lon": 57.5,
+      "coord_confidence": "exact",
+      "role": "Indian Ocean slave colony linked to Seychelles by frequent crossings and maritime marronage.",
+      "spices": [],
+      "pages": [
+        "p.148"
+      ],
+      "quote": {
+        "text": "Mauritius and Seychelles are a prime example of an Indian Ocean slave economy that witnessed its own portion of maritime marronage and colonial countermeasures",
+        "page": "p.148"
+      }
+    },
+    {
+      "key": "seychelles",
+      "name": "Seychelles",
+      "historical_names": [],
+      "modern_location": "Seychelles",
+      "type": "island",
+      "lat": -4.33,
+      "lon": 55.73,
+      "coord_confidence": "exact",
+      "role": "Paired with Mauritius as a maritime colonial borderland with porous borders.",
+      "spices": [],
+      "pages": [
+        "p.148"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "st_vincent",
+      "name": "St. Vincent",
+      "historical_names": [],
+      "modern_location": "Saint Vincent and the Grenadines",
+      "type": "island",
+      "lat": 13.16,
+      "lon": -61.23,
+      "coord_confidence": "exact",
+      "role": "Where in 1819 eight slaves originally from St. Thomas reportedly seized the schooner Waterloo to make for freedom (destination not given).",
+      "spices": [],
+      "pages": [
+        "p.137"
+      ],
+      "quote": {
+        "text": "a group of eight slaves originally from St. Thomas reportedly took control of the schooner Waterloo in order to make their way to freedom",
+        "page": "p.137"
+      }
+    },
+    {
+      "key": "castries",
+      "name": "Castries, Saint Lucia",
+      "historical_names": [],
+      "modern_location": "Saint Lucia",
+      "type": "port",
+      "lat": 14.01,
+      "lon": -60.99,
+      "coord_confidence": "exact",
+      "role": "Where a 'runaway apprenticed laborer', Charlerie, was arrested in 1835 and his apprenticeship offered at auction.",
+      "spices": [],
+      "pages": [
+        "p.146"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch07_tortola_st_thomas",
+      "name": "Escape by boat from Tortola to St. Thomas",
+      "route_kind": "migration",
+      "waypoints": [
+        "tortola",
+        "st_thomas"
+      ],
+      "legs": [
+        {
+          "from": "tortola",
+          "to": "st_thomas",
+          "mode": "sea_coastal",
+          "note": "small boat"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people fleeing Tortola"
+      ],
+      "vessels": [
+        "small boat"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage across an imperial border, then onward passage from a port hub",
+      "period_label": "c. 1800-1834 (case of 1810)",
+      "period_start": 1798,
+      "period_end": 1834,
+      "summary": "Mulich calls the boat passage from British Tortola to Danish St. Thomas an exceedingly common maroon route. In 1810 three men, Jack Spot, London and Atrix, took it in a small boat; with their English, Spanish, Creole and French they could move on from the busy Danish port to almost any colony.",
+      "evidence": "explicit",
+      "pages": [
+        "p.139-140"
+      ],
+      "quotes": [
+        {
+          "text": "The escape by boat from Tortola to St. Thomas was an exceedingly common route taken by maroons",
+          "page": "p.140"
+        }
+      ]
+    },
+    {
+      "key": "ch07_tortola_puerto_rico",
+      "name": "Flight from Tortola to Spanish Puerto Rico",
+      "route_kind": "migration",
+      "waypoints": [
+        "tortola",
+        "puerto_rico"
+      ],
+      "legs": [
+        {
+          "from": "tortola",
+          "to": "puerto_rico",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people fleeing Tortola and neighbouring colonies"
+      ],
+      "vessels": [
+        "small vessel"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage to a jurisdiction offering sanctuary",
+      "period_label": "mid-18th c.-early 19th c. (case of 1785)",
+      "period_start": 1750,
+      "period_end": 1834,
+      "summary": "Puerto Rico drew fugitives from neighbouring colonies because Spanish authorities, citing old sanctuary decrees, rarely returned them and used them as labour; Tortola magistrates complained of it. In 1785 a family of five from Tortola was seized there aboard a small vessel run by two white men who had promised to carry them to Spanish territory.",
+      "evidence": "explicit",
+      "pages": [
+        "p.137",
+        "p.144",
+        "p.146"
+      ],
+      "quotes": [
+        {
+          "text": "The family alleged that the white men had promised to help them escape bondage on the British colony by transporting them to Spanish territory",
+          "page": "p.137"
+        },
+        {
+          "text": "the maroons who fled to Puerto Rico were increasingly put to use as laborers there",
+          "page": "p.144"
+        }
+      ]
+    },
+    {
+      "key": "ch07_st_john_tortola",
+      "name": "Flight from Danish St. John to free-soil Tortola",
+      "route_kind": "migration",
+      "waypoints": [
+        "st_john",
+        "tortola"
+      ],
+      "legs": [
+        {
+          "from": "st_john",
+          "to": "tortola",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people fleeing the Danish West Indies"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage to British free soil",
+      "period_label": "1834-48",
+      "period_start": 1834,
+      "period_end": 1848,
+      "summary": "After British emancipation in 1834 the direction reversed: the enslaved of the Danish West Indies crossed to Tortola. Governor von Scholten reported the frequent flight from St. John in 1841 and seven more escapes in 1843, before Danish emancipation in 1848.",
+      "evidence": "explicit",
+      "pages": [
+        "p.145"
+      ],
+      "quotes": [
+        {
+          "text": "yet another seven negroes are escaped from St. John to Tortola",
+          "page": "p.145"
+        }
+      ]
+    },
+    {
+      "key": "ch07_st_thomas_thatch_island",
+      "name": "Maroons from St. Thomas toward the British Virgin Islands via Thatch Island",
+      "route_kind": "migration",
+      "waypoints": [
+        "st_thomas",
+        "thatch_island"
+      ],
+      "legs": [
+        {
+          "from": "st_thomas",
+          "to": "thatch_island",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people fleeing St. Thomas"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage toward British free soil",
+      "period_label": "1840",
+      "period_start": 1840,
+      "period_end": 1840,
+      "summary": "In 1840 a group of suspected maroons from St. Thomas was sighted on small Thatch Island, on the way into British waters. The Danish patrol brig Mercurius fired on them, killing a young woman, and some of the others gave themselves up.",
+      "evidence": "explicit",
+      "pages": [
+        "p.145"
+      ],
+      "quotes": [
+        {
+          "text": "In 1840 sailors aboard the brig spotted a group of suspected maroons from St. Thomas on small Thatch Island and decided to open fire on them, killing a young woman",
+          "page": "p.145"
+        }
+      ]
+    },
+    {
+      "key": "ch07_mercurius_patrol",
+      "name": "Patrols of the Danish brig Mercurius",
+      "route_kind": "military",
+      "waypoints": [
+        "st_thomas",
+        "thatch_island",
+        "tortola"
+      ],
+      "legs": [
+        {
+          "from": "st_thomas",
+          "to": "thatch_island",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "thatch_island",
+          "to": "tortola",
+          "mode": "sea_coastal",
+          "note": "maritime border with the British Virgin Islands"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Danish colonial navy"
+      ],
+      "vessels": [
+        "brig Mercurius"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime border patrol against marronage",
+      "period_label": "c. 1840",
+      "period_start": 1834,
+      "period_end": 1848,
+      "summary": "Colonies bordering British islands sent vessels to patrol the maritime borders and catch maroons crossing to British territory, a nearly impossible task among the hidden coves of the Leewards. The Danish brig Mercurius cruised between the Danish West Indies and the British Virgin Islands with only rare success.",
+      "evidence": "explicit",
+      "pages": [
+        "p.145"
+      ],
+      "quotes": [
+        {
+          "text": "One such patrolling vessel was the Danish brig Mercurius, which spent considerable time cruising the waters between the Danish West Indies and the British Virgin Islands",
+          "page": "p.145"
+        }
+      ]
+    },
+    {
+      "key": "ch07_st_eustatius_british_leewards",
+      "name": "Escapes from Dutch St. Eustatius to the British Leeward Islands",
+      "route_kind": "migration",
+      "waypoints": [
+        "st_eustatius",
+        "british_leeward_islands"
+      ],
+      "legs": [
+        {
+          "from": "st_eustatius",
+          "to": "british_leeward_islands",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people fleeing St. Eustatius"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage, followed by restitution in 1825",
+      "period_label": "to 1825",
+      "period_start": 1815,
+      "period_end": 1825,
+      "summary": "A large number of slaves escaped plantations on Dutch St. Eustatius to the British Leeward Islands; in 1825 the British authorities there handed them back under pressure from the neighbouring islands, after which London ordered an end to such returns. The text does not say which British island they reached.",
+      "evidence": "explicit",
+      "pages": [
+        "p.143"
+      ],
+      "quotes": [
+        {
+          "text": "restituted a large number of slaves who had escaped plantations on Dutch St. Eustatius and Swedish St. Barthélemy",
+          "page": "p.143"
+        }
+      ]
+    },
+    {
+      "key": "ch07_st_barthelemy_british_leewards",
+      "name": "Escapes from Swedish St. Barthélemy to the British Leeward Islands",
+      "route_kind": "migration",
+      "waypoints": [
+        "st_barthelemy",
+        "british_leeward_islands"
+      ],
+      "legs": [
+        {
+          "from": "st_barthelemy",
+          "to": "british_leeward_islands",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people fleeing St. Barthélemy"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage, followed by restitution in 1825",
+      "period_label": "to 1825",
+      "period_start": 1815,
+      "period_end": 1825,
+      "summary": "Slaves from Swedish St. Barthélemy likewise escaped to the British Leeward Islands and were among those returned by the British authorities in 1825. The receiving island is not named.",
+      "evidence": "explicit",
+      "pages": [
+        "p.143"
+      ],
+      "quotes": [
+        {
+          "text": "restituted a large number of slaves who had escaped plantations on Dutch St. Eustatius and Swedish St. Barthélemy",
+          "page": "p.143"
+        }
+      ]
+    },
+    {
+      "key": "ch07_curacao_spanish_main",
+      "name": "Marronage between Curaçao and the Spanish Main",
+      "route_kind": "migration",
+      "waypoints": [
+        "curacao",
+        "spanish_main"
+      ],
+      "legs": [
+        {
+          "from": "curacao",
+          "to": "spanish_main",
+          "mode": "sea_open",
+          "note": "crossings in both directions"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people of Curaçao and the Spanish Main"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage along routes of intercolonial commerce and smuggling",
+      "period_label": "17th-19th c. (undated in the text)",
+      "period_start": 1650,
+      "period_end": 1850,
+      "summary": "Around Dutch Curaçao and the Spanish Main, a borderland of 'extra-official exchanges' and intercolonial commerce, maroons crossed in both directions between the island and the Spanish continental territories, despite official attempts to stem the flow.",
+      "evidence": "explicit",
+      "pages": [
+        "p.147"
+      ],
+      "quotes": [
+        {
+          "text": "widespread practices of maritime marronage, in both directions, between the Dutch island and the Spanish continental territories",
+          "page": "p.147"
+        }
+      ]
+    },
+    {
+      "key": "ch07_mauritius_seychelles",
+      "name": "Marronage between Mauritius and Seychelles",
+      "route_kind": "migration",
+      "waypoints": [
+        "mauritius",
+        "seychelles"
+      ],
+      "legs": [
+        {
+          "from": "mauritius",
+          "to": "seychelles",
+          "mode": "sea_open",
+          "note": "crossings in both directions"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "enslaved people of Mauritius and Seychelles"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime marronage across an imperial border",
+      "period_label": "turn of the 19th c.",
+      "period_start": 1790,
+      "period_end": 1815,
+      "summary": "Mulich cites Mauritius and Seychelles as an Indian Ocean borderland with frequent crossings and maritime marronage, especially at the turn of the century. He states, as printed, that the French then held Mauritius and the British Seychelles.",
+      "evidence": "explicit",
+      "pages": [
+        "p.148"
+      ],
+      "quotes": [
+        {
+          "text": "frequent crossings between Mauritius and Seychelles, especially at the turn of the century when the French held the former colony and the British the latter",
+          "page": "p.148"
+        }
+      ]
+    },
+    {
+      "key": "ch07_tortola_salt_island_water",
+      "name": "Water supply from Tortola to Salt Island",
+      "route_kind": "trade",
+      "waypoints": [
+        "tortola",
+        "salt_island"
+      ],
+      "legs": [
+        {
+          "from": "tortola",
+          "to": "salt_island",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "fresh water",
+          "salt",
+          "cotton",
+          "fish"
+        ]
+      },
+      "carriers": [
+        "Salt Island inhabitants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Provisioning of a marginal island community",
+      "period_label": "later 18th c.-1814",
+      "period_start": 1750,
+      "period_end": 1814,
+      "summary": "The poor white and free coloured inhabitants of Salt Island, heirs or successors of a maroon community, lived by fishing and planting and fetched their water from Tortola five miles away; the island also produced salt and cotton, which the British taxed after 1814.",
+      "evidence": "explicit",
+      "pages": [
+        "p.141"
+      ],
+      "quotes": [
+        {
+          "text": "they get their water from Tortola",
+          "page": "p.141"
+        }
+      ]
+    },
+    {
+      "key": "ch07_simons_curacao_st_croix",
+      "name": "Jan Simons, free sailor of Curaçao, at Christiansted",
+      "route_kind": "voyage",
+      "waypoints": [
+        "curacao",
+        "st_croix"
+      ],
+      "legs": [
+        {
+          "from": "curacao",
+          "to": "st_croix",
+          "mode": "sea_open",
+          "note": "track of Captain Groth's brig not given"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "free sailors of colour"
+      ],
+      "vessels": [
+        "brig"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Inter-island shipping crewed by free people of colour",
+      "period_label": "1805",
+      "period_start": 1805,
+      "period_end": 1805,
+      "summary": "Jan Simons, a free man of Curaçao serving on Captain Groth's brig, was arrested in a Christiansted tavern in September 1805 as a suspected maroon and held two days until his captain appeared. The brig's passage from Curaçao is inferred from his origin, not stated.",
+      "evidence": "implied",
+      "pages": [
+        "p.139"
+      ],
+      "quotes": [
+        {
+          "text": "Jan Simons, a free man from Curaçao, was thus apprehended in Christiansted on St. Croix in September 1805 while visiting a local tavern",
+          "page": "p.139"
+        }
+      ]
+    }
+  ]
+}

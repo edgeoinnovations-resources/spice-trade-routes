@@ -1,0 +1,1312 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 9,
+    "label": "Chapter 9",
+    "title": "The Galleons",
+    "pdf_pages": [
+      377,
+      410
+    ],
+    "printed_pages": "scan 377-410",
+    "summary": "Describes the ships of the Manila-Acapulco line: the legal limits on their number and tonnage (1593, 1720) and how these were ignored, the named great galleons (Rosario, Santisima Trinidad, Filipino, San Carlos, Santa Rosa, Covadonga), and the shortages caused by sale, wreck and capture (Cavendish, Woodes Rogers, the English in 1762). Most galleons were built at Cavite, others at Bagatao, on the Camarines and Pangasinan coasts, Marinduque, Mindoro and Masbate, and a few abroad in Siam and Japan; the timber was local hardwood cut by forced native labour, cordage was abaca, sail cloth came from Ilocos and metal from China, Japan, Macao and India. The chapter closes with the enormous cost of building and refitting (Le Gentil on Cavite, the refit by de Caseins of the Buen Consejo) and the failed attempts to turn the state galleons over to private owners.",
+    "period_label": "1565-1815, mainly 1587-1801",
+    "period_start": 1565,
+    "period_end": 1815
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Home port of the Acapulco line; its citizens (the Manilenos) preferred to risk the whole annual venture in one large galleon rather than pay for two, and ignored the legal limits on tonnage.",
+      "spices": [],
+      "pages": [
+        "scan 377-379",
+        "scan 385",
+        "scan 405"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cavite",
+      "name": "Cavite",
+      "historical_names": [],
+      "modern_location": "Cavite, Philippines",
+      "type": "port",
+      "lat": 14.48,
+      "lon": 120.9,
+      "coord_confidence": "exact",
+      "role": "Yards on the Bay of Manila where most galleons of the line were built, careened and refitted by Spanish, Chinese and Malay workmen; criticised by Obando (1753) and Le Gentil (1766) for cost and bad management.",
+      "spices": [],
+      "pages": [
+        "scan 389",
+        "scan 399-405"
+      ],
+      "quote": {
+        "text": "Most of the galleons of the line were built in the yards at Cavite on the Bay of Manila where a great force of workmen - Spanish",
+        "page": "scan 389"
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "American terminal of the line; by the decree of 1593 a third, reserve ship was to be kept there. Vessels were sometimes bought there from Peruvian traders to freight for the line.",
+      "spices": [],
+      "pages": [
+        "scan 377",
+        "scan 385"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "camarines_coast",
+      "name": "Camarines coast",
+      "historical_names": [
+        "Camarines"
+      ],
+      "modern_location": "Camarines Norte/Sur, Luzon, Philippines",
+      "type": "region",
+      "lat": 14.1,
+      "lon": 123.0,
+      "coord_confidence": "region",
+      "role": "Two naos were built here in Governor Silva's time, one of the places in the northern islands combining a safe port, good timber and native labour.",
+      "spices": [],
+      "pages": [
+        "scan 389"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bagatao",
+      "name": "Bagatao (Albay)",
+      "historical_names": [
+        "Bogatao",
+        "Bagatao in the province of Albay"
+      ],
+      "modern_location": "Bagatao Island, Sorsogon Bay entrance, Philippines",
+      "type": "island",
+      "lat": 12.83,
+      "lon": 123.8,
+      "coord_confidence": "approximate",
+      "role": "Shipyard in the province of Albay: two naos built here in Silva's time and many later galleons.",
+      "spices": [],
+      "pages": [
+        "scan 389-391"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "marinduque",
+      "name": "Marinduque",
+      "historical_names": [
+        "Marina que (OCR)"
+      ],
+      "modern_location": "Marinduque, Philippines",
+      "type": "island",
+      "lat": 13.4,
+      "lon": 121.97,
+      "coord_confidence": "approximate",
+      "role": "One nao built here in Governor Silva's time (name garbled in the OCR as 'Marina que').",
+      "spices": [],
+      "pages": [
+        "scan 389"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mindoro",
+      "name": "Mindoro",
+      "historical_names": [
+        "Mindore"
+      ],
+      "modern_location": "Mindoro (north coast), Philippines",
+      "type": "island",
+      "lat": 13.4,
+      "lon": 121.2,
+      "coord_confidence": "region",
+      "role": "Naos built here in Governor Silva's time.",
+      "spices": [],
+      "pages": [
+        "scan 389"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "masbate",
+      "name": "Masbate",
+      "historical_names": [
+        "Nasbate (OCR)"
+      ],
+      "modern_location": "Masbate, Philippines",
+      "type": "island",
+      "lat": 12.37,
+      "lon": 123.62,
+      "coord_confidence": "approximate",
+      "role": "Naos built here in Governor Silva's time.",
+      "spices": [],
+      "pages": [
+        "scan 389"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pangasinan_coast",
+      "name": "Pangasinan coast",
+      "historical_names": [],
+      "modern_location": "Lingayen Gulf, Pangasinan, Luzon, Philippines",
+      "type": "region",
+      "lat": 16.05,
+      "lon": 120.25,
+      "coord_confidence": "region",
+      "role": "Coast north of Manila where many galleons were built (royal officials' letter of 1766).",
+      "spices": [],
+      "pages": [
+        "scan 391"
+      ],
+      "quote": {
+        "text": "and on the Pangasinan coast, to the north of Manila.",
+        "page": "scan 391"
+      }
+    },
+    {
+      "key": "ilocos",
+      "name": "Ilocos",
+      "historical_names": [
+        "locos (OCR)",
+        "Ilocos blankets"
+      ],
+      "modern_location": "Ilocos coast (Vigan), Luzon, Philippines",
+      "type": "production_region",
+      "lat": 17.57,
+      "lon": 120.38,
+      "coord_confidence": "region",
+      "role": "Province that produced the sail cloth for the galleons.",
+      "spices": [],
+      "pages": [
+        "scan 393"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "siam_coast",
+      "name": "Siamese coast",
+      "historical_names": [
+        "Sian",
+        "Siam"
+      ],
+      "modern_location": "head of the Gulf of Thailand, Thailand",
+      "type": "region",
+      "lat": 13.5,
+      "lon": 100.6,
+      "coord_confidence": "region",
+      "role": "The great galleon Guadalupe was built here in Governor Obando's time (documents of 1752) but proved unfit for the trans-Pacific service.",
+      "spices": [],
+      "pages": [
+        "scan 391"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kagoshima",
+      "name": "Kagoshima",
+      "historical_names": [
+        "Sasima (as printed; Satsuma)"
+      ],
+      "modern_location": "Kagoshima, Japan",
+      "type": "port",
+      "lat": 31.6,
+      "lon": 130.56,
+      "coord_confidence": "region",
+      "role": "Stands for the 'Sasima coast of Japan' (apparently Satsuma), where Governor Fajardo had a galleon built about 1620.",
+      "spices": [],
+      "pages": [
+        "scan 391"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cochin",
+      "name": "Cochin (Kochi)",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 9.96,
+      "lon": 76.24,
+      "coord_confidence": "exact",
+      "role": "Rios Coronel proposed in 1620 that the galleons be built in 'India or Cochin', where timber was better, costs lower and Lascar sailors available.",
+      "spices": [],
+      "pages": [
+        "scan 391"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "macau",
+      "name": "Macau",
+      "historical_names": [
+        "Macao"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 22.19,
+      "lon": 113.54,
+      "coord_confidence": "exact",
+      "role": "One of the sources (with China, Japan and India) from which the metal needed for the galleons was bought.",
+      "spices": [],
+      "pages": [
+        "scan 393"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [
+        "Malacca"
+      ],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Target of Governor Silva's squadron of great galleons (2000, 1600, 1300, 800 and 700 tons).",
+      "spices": [],
+      "pages": [
+        "scan 385"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "plymouth",
+      "name": "Plymouth",
+      "historical_names": [],
+      "modern_location": "Devon, England",
+      "type": "port",
+      "lat": 50.37,
+      "lon": -4.14,
+      "coord_confidence": "exact",
+      "role": "The captured Santisima Trinidad (over 2000 tons) was taken here by the English after 1762.",
+      "spices": [],
+      "pages": [
+        "scan 387"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cadiz",
+      "name": "Cádiz",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.53,
+      "lon": -6.29,
+      "coord_confidence": "region",
+      "role": "Stands here for 'Spain', from which the Buen Consejo came direct to Manila in the 1760s; the chapter does not name the Spanish port.",
+      "spices": [],
+      "pages": [
+        "scan 405"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch09_galleon_line_regulated",
+      "name": "The Manila-Acapulco galleon line: legal number and size of ships",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "san_bernardino_strait",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "san_bernardino_strait",
+          "mode": "sea_coastal",
+          "note": "the strait is not named in this chapter; added for the drawing of the line"
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "annual cargo of the colony (not itemised in this chapter)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon",
+        "nao",
+        "patache"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "State-owned galleons run at royal expense under a tonnage and number limit that was habitually exceeded.",
+      "period_label": "c. 1565-1815 (regulations of 1593, 1720, 1726, 1734)",
+      "period_start": 1565,
+      "period_end": 1815,
+      "summary": "From one to four ships of varying size crossed yearly until Philip II's decree of 1593 limited the line to two ships of 300 toneladas with a reserve ship at Acapulco. The cedula of 27 October 1720 required two galleons (of 500 toneladas), but one usually sailed, the Manilenos preferring one large hold; the reglamentos of 1726 and 1734 did not insist on two. The size limits were never observed: ships of 700 tons by 1589, 1000 tons before 1614, 612, 900 and 1000 tons in 1718, the Rosario (1746-61) of 1710 tons, the Santisima Trinidad over 2000.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 377-379",
+        "scan 385-387"
+      ],
+      "quotes": [
+        {
+          "text": "faire era ended in 1593 with a decree of Philip II which restricted the number of ships that might cross yearly to two and the tonnage",
+          "page": "scan 377"
+        },
+        {
+          "text": "The restrictions on the size of the galleons were never regarded.",
+          "page": "scan 385"
+        }
+      ]
+    },
+    {
+      "key": "ch09_santa_ana_cavendish_1587",
+      "name": "Capture of the galleon Santa Ana by Cavendish",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "place of capture not stated in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon cargo"
+        ]
+      },
+      "carriers": [
+        "Spanish",
+        "English (Cavendish)"
+      ],
+      "vessels": [
+        "galleon Santa Ana"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Capture of an eastbound galleon by an English raider.",
+      "period_label": "1587-1589",
+      "period_start": 1587,
+      "period_end": 1589,
+      "summary": "Explaining the shortage of ships in 1589, Schurz notes that of five ships the colony had two years before, the viceroy had sold the San Martin, Cavendish had taken the Santa Ana, one was wrecked at Cavite and one was unseaworthy, so only a small patache could go to Acapulco. The place of the capture is not given in this chapter.",
+      "evidence": "implied",
+      "pages": [
+        "scan 379"
+      ],
+      "quotes": [
+        {
+          "text": "The viceroy had sold the San Martín, Cavendish had then the Santa Ana",
+          "page": "scan 379"
+        }
+      ]
+    },
+    {
+      "key": "ch09_emergency_pataches",
+      "name": "Emergency despatch vessels Manila to Acapulco (1589, 1608, 1637)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "despatches; little or no cargo"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "patache"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1589, 1608, 1637",
+      "period_start": 1589,
+      "period_end": 1637,
+      "summary": "When no galleon was available the colony sent small craft: one small patache in 1589, a 50-ton vessel sent by Governor Vivero in 1608, and in 1637 a patache of a hundred toneladas to advise the viceroy of the colony's straits. Lack of a galleon for the annual cargo disrupted the whole economic life of the colony.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 379"
+      ],
+      "quotes": [
+        {
+          "text": "be risked away from her moorings. In 1637 there were no galleons in the islands to make the voyage, and a patache of a hundred toneladas was sent to",
+          "page": "scan 379"
+        }
+      ]
+    },
+    {
+      "key": "ch09_woodes_rogers_1709",
+      "name": "Woodes Rogers's fight with two Manila galleons",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "place of the action not stated in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon cargo"
+        ]
+      },
+      "carriers": [
+        "Spanish",
+        "English (Woodes Rogers)"
+      ],
+      "vessels": [
+        "galleon Begona"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "English privateering attack on the eastbound galleons.",
+      "period_label": "c. 1709-1711 ('nine years before' 1720)",
+      "period_start": 1709,
+      "period_end": 1711,
+      "summary": "Rogers fought two galleons from Manila 'only nine years before' the cedula of 1720; the smallest of the three galleons then in the Acapulco service, the Begona (612 tons), beat off his attack. Rogers himself praised the thick sides and excellent timber of the Manila-built ships. The scene of the action is not stated in this chapter.",
+      "evidence": "implied",
+      "pages": [
+        "scan 377",
+        "scan 385-387",
+        "scan 393"
+      ],
+      "quotes": [
+        {
+          "text": "the Begona,which beat off Woodes Roggers'attack The legal increase in the size of the galleons to 500 toneladas in 1720 had no more effect on the history",
+          "page": "scan 387"
+        }
+      ]
+    },
+    {
+      "key": "ch09_covadonga_san_cristobal_1731",
+      "name": "Two galleons reach Acapulco: Covadonga and San Cristobal, 1731",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "annual cargo"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleons Covadonga, San Cristobal"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1731, 1733, 1736",
+      "period_start": 1731,
+      "period_end": 1736,
+      "summary": "In spite of the reglamento of 1720 only one galleon crossed yearly until 1731, when the Covadonga and the San Cristobal reached Acapulco from Manila; there were again two in 1733 and 1736, but only a few times afterwards.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 377"
+      ],
+      "quotes": [
+        {
+          "text": "of 1720 until 1731 when the Covadonga and the San Cristóbal reached Acapulco from Manila . In 1733 and again in 1736 there were two",
+          "page": "scan 377"
+        }
+      ]
+    },
+    {
+      "key": "ch09_santisima_trinidad_to_plymouth",
+      "name": "The captured Santisima Trinidad taken to Plymouth",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "cape_of_good_hope",
+        "plymouth"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "route to England not described; Cape passage assumed"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "plymouth",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "prize galleon"
+        ]
+      },
+      "carriers": [
+        "English"
+      ],
+      "vessels": [
+        "galleon Santisima Trinidad"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Capture of the galleon by the English during the attack on Manila; prize sailed to England.",
+      "period_label": "1762-1764",
+      "period_start": 1762,
+      "period_end": 1764,
+      "summary": "The Santisima Trinidad, of over 2000 tons and drawing thirty-three feet laden, was captured by the English in 1762 and taken to Plymouth, where the Scots Magazine called her one of the largest ships ever seen in Britain. The English had put 1,080 eighteen- and twenty-four-pound balls into her without causing a leak. The route home is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 387-389",
+        "scan 397"
+      ],
+      "quotes": [
+        {
+          "text": "Santísima Trinidad captured by the English in 1762 and taken to",
+          "page": "scan 387"
+        },
+        {
+          "text": "Plymouth was of over 2000 tons. She drew thirty three feet of water when",
+          "page": "scan 387"
+        }
+      ]
+    },
+    {
+      "key": "ch09_filipino_1762",
+      "name": "The Filipino escapes the English with the Acapulco returns",
+      "route_kind": "voyage",
+      "waypoints": [
+        "acapulco",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "landing place in the islands not stated"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver (the 'sinews of war')"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon Filipino"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1762",
+      "period_start": 1762,
+      "period_end": 1763,
+      "summary": "The galleon Filipino, built at an initial cost of 95,857 pesos, escaped the English in 1762 and furnished Simon de Anda with the money to carry on the war. Where she landed her silver is not stated in this chapter.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 401"
+      ],
+      "quotes": [
+        {
+          "text": "Philipino which escaped the English in 1762 and furnished Simon de Anda",
+          "page": "scan 401"
+        }
+      ]
+    },
+    {
+      "key": "ch09_southern_yards_to_cavite",
+      "name": "Galleons built in the provincial yards of southern Luzon and the islands",
+      "route_kind": "trade",
+      "waypoints": [
+        "bagatao",
+        "masbate",
+        "marinduque",
+        "mindoro",
+        "cavite"
+      ],
+      "legs": [
+        {
+          "from": "bagatao",
+          "to": "masbate",
+          "mode": "sea_coastal",
+          "note": "order of the yards is geographic, not from the text"
+        },
+        {
+          "from": "masbate",
+          "to": "marinduque",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "marinduque",
+          "to": "mindoro",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "mindoro",
+          "to": "cavite",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "newly built naos and galleons",
+          "ship timber"
+        ]
+      },
+      "carriers": [
+        "Spanish",
+        "Filipino forced labour",
+        "Chinese carpenters"
+      ],
+      "vessels": [
+        "nao",
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Timber cut in the mountains and hauled to the coast by gangs of impressed natives (repartimiento); hulls built on the spot.",
+      "period_label": "17th-18th c. (Silva's time, c. 1609-16; cedula of 1679; still c. 1780)",
+      "period_start": 1609,
+      "period_end": 1780,
+      "summary": "Many galleons were built away from Cavite wherever a safe port, plentiful good timber and native labour were found together. Of the naos built in Governor Silva's time two were constructed on the Camarines coast, two at Bagatao in Albay, one on Marinduque and others on Mindoro, Masbate and at Cavite; many more were later built at Bagatao. A cedula of 1679 ordered building to be done near the timber supply. The passage of the new hulls to the Cavite terminal is implied, not described.",
+      "evidence": "implied",
+      "pages": [
+        "scan 389-391"
+      ],
+      "quotes": [
+        {
+          "text": "were found together the three requisites of a safe port and a plentiful supply",
+          "page": "scan 389"
+        },
+        {
+          "text": "A cedula of 1679 ordered the building of the galleons to be carried on in the neighborhood of the timber supply.",
+          "page": "scan 389"
+        }
+      ]
+    },
+    {
+      "key": "ch09_pangasinan_yards_to_cavite",
+      "name": "Galleons built on the Pangasinan coast",
+      "route_kind": "trade",
+      "waypoints": [
+        "pangasinan_coast",
+        "cavite"
+      ],
+      "legs": [
+        {
+          "from": "pangasinan_coast",
+          "to": "cavite",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "newly built galleons",
+          "ship timber"
+        ]
+      },
+      "carriers": [
+        "Filipino forced labour"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Forced timber-cutting and yard labour; hulls sailed round to Cavite (implied).",
+      "period_label": "17th-18th c.",
+      "period_start": 1660,
+      "period_end": 1766,
+      "summary": "Many galleons were built on the Pangasinan coast north of Manila (royal officials, 1766). The timber-cutting corvee was the harshest burden of Spanish rule: part of Pampanga rose against it in 1660, and the San Diego, which cost the king 60,000 pesos, cost the natives 150,000 pesos in unpaid labour.",
+      "evidence": "implied",
+      "pages": [
+        "scan 391",
+        "scan 397"
+      ],
+      "quotes": [
+        {
+          "text": "and on the Pangasinan coast, to the north of Manila.",
+          "page": "scan 391"
+        },
+        {
+          "text": "by great gangs of natives. While the more skilled work of construction was performed by Chinese or by Spanish carpenters",
+          "page": "scan 397"
+        }
+      ]
+    },
+    {
+      "key": "ch09_guadalupe_built_in_siam",
+      "name": "The galleon Guadalupe built on the Siamese coast",
+      "route_kind": "voyage",
+      "waypoints": [
+        "siam_coast",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "siam_coast",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "a newly built galleon"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon Guadalupe"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "c. 1750-1754 (Obando's governorship; documents of 1752)",
+      "period_start": 1750,
+      "period_end": 1754,
+      "summary": "Some galleons were built outside the islands: the great Guadalupe was constructed on the Siamese coast in Governor Obando's time, under a trade agreement with the King of Siam that never received royal approval (documents of 1752), and proved unfit for the trans-oceanic service. A cedula of 1679 had already prohibited building Acapulco ships outside the Philippines.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 391"
+      ],
+      "quotes": [
+        {
+          "text": "Some were made outside of the islands One great galleon the Guadalupe was constructed in Obando's time in the Siamese coast only to prove",
+          "page": "scan 391"
+        }
+      ]
+    },
+    {
+      "key": "ch09_galleon_built_in_japan",
+      "name": "A galleon built for Governor Fajardo on the coast of Japan",
+      "route_kind": "voyage",
+      "waypoints": [
+        "kagoshima",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "kagoshima",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "exact yard not given; drawn from the Satsuma coast"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "a newly built galleon"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "c. 1620",
+      "period_start": 1618,
+      "period_end": 1620,
+      "summary": "Schurz says 'Diego Fajardo' had a galleon built on the 'Sasima' (apparently Satsuma) coast of Japan, citing a letter of Fajardo to the king of 1620 and placing Rios Coronel's proposal 'about the same time (1620)'. The governor of 1620 was Alonso Fajardo de Tenza (named so in note 183), so the forename in the text looks like a slip.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 391"
+      ],
+      "quotes": [
+        {
+          "text": "on the Sasima coast of Japan The procurador general Rios Coronel proposed",
+          "page": "scan 391"
+        }
+      ]
+    },
+    {
+      "key": "ch09_rios_coronel_india_proposal",
+      "name": "Rios Coronel's proposal to build the galleons in India or Cochin",
+      "route_kind": "trade",
+      "waypoints": [
+        "cochin",
+        "cape_comorin",
+        "strait_of_malacca",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "cochin",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "ships built of Indian timber",
+          "Lascar crews"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Proposal only.",
+      "period_label": "proposed 1620; prohibited 1679",
+      "period_start": 1620,
+      "period_end": 1679,
+      "summary": "In 1620 the procurador-general Rios Coronel proposed that the galleons be built in India or Cochin, whose woods he thought superior and cheaper to work, and where Lascar sailors could be had to man them. The cedula of 29 May 1679 prohibited building vessels for the Acapulco line outside the Philippines. A proposal, not a route actually worked.",
+      "evidence": "implied",
+      "pages": [
+        "scan 391"
+      ],
+      "quotes": [
+        {
+          "text": "about the same time (1620) that the galleons should be constructed in India or Cochin",
+          "page": "scan 391"
+        }
+      ]
+    },
+    {
+      "key": "ch09_metal_from_china_macao",
+      "name": "Metal for the galleons bought from China, Japan, Macao and India",
+      "route_kind": "trade",
+      "waypoints": [
+        "macau",
+        "manila",
+        "cavite"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "cavite",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "iron and other metal for shipbuilding"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchase of metal abroad; timber and cordage local.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1800,
+      "summary": "A footnote on materials: the hard woods of the islands (teak often for the frame) made the hulls, abaca or Manila hemp gave excellent cordage, sail cloth came from Ilocos, and the metal needed was mostly bought from China, Japan, Macao or even India. Only the Macao-Manila line is drawn; the other sources are not located more closely.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 393"
+      ],
+      "quotes": [
+        {
+          "text": "the metal necessary was m mostly bought from China, Japan, Macao or even from India.",
+          "page": "scan 393"
+        }
+      ]
+    },
+    {
+      "key": "ch09_sailcloth_from_ilocos",
+      "name": "Sail cloth from Ilocos to the Cavite yards",
+      "route_kind": "trade",
+      "waypoints": [
+        "ilocos",
+        "cavite"
+      ],
+      "legs": [
+        {
+          "from": "ilocos",
+          "to": "cavite",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "sail cloth",
+          "abaca (Manila hemp) cordage"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1800,
+      "summary": "Sail cloth for the galleons was produced in the province of Ilocos, and rigging was made of abaca. Carriage to Cavite is implied.",
+      "evidence": "implied",
+      "pages": [
+        "scan 393"
+      ],
+      "quotes": [
+        {
+          "text": "length .Excellent cordage for rigging was obtained from the abacá, or",
+          "page": "scan 393"
+        }
+      ]
+    },
+    {
+      "key": "ch09_silva_squadron_malacca",
+      "name": "Governor Silva's squadron of great galleons sent against Malacca",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "singapore_strait",
+        "melaka"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "singapore_strait",
+          "mode": "sea_open",
+          "note": "course not described"
+        },
+        {
+          "from": "singapore_strait",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleons of 700-2000 tons"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "Governor Silva's time (c. 1609-1616; no date in the text)",
+      "period_start": 1609,
+      "period_end": 1616,
+      "summary": "Trading naos were sometimes pressed into service for the Dutch wars. Silva's squadron 'sent against Malacca' had one galleon of 2000 tons, one of 1600, two of 1300, two of 800 and two of 700; such ships most probably plied to New Spain in peacetime.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 379",
+        "scan 385"
+      ],
+      "quotes": [
+        {
+          "text": "In Silva's squadron, sent against Malacca was one galleon of 2000 tons one of 1600 two of 1300",
+          "page": "scan 385"
+        }
+      ]
+    },
+    {
+      "key": "ch09_rey_carlos_1801",
+      "name": "The Royal Philippine Company's Rey Carlos sent to Acapulco, 1801",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "annual cargo"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "Rey Carlos (Royal Philippine Company)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1801",
+      "period_start": 1801,
+      "period_end": 1801,
+      "summary": "When there was no regular galleon of the line at Manila, Governor Aguilar sent the Rey Carlos of the Royal Philippine Company to Acapulco (letter of 24 July 1801). In other emergencies vessels were bought from the Dutch or Portuguese, or at Acapulco from Peruvian traders.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 385"
+      ],
+      "quotes": [
+        {
+          "text": "Governor Águilar sent the Rey Carlos of the Royal Philippine Company to Acapulee, when there was no regular galleon of the line at Manila.",
+          "page": "scan 385"
+        }
+      ]
+    },
+    {
+      "key": "ch09_buen_consejo_from_spain",
+      "name": "The Buen Consejo, first vessel direct from Spain for over a hundred years",
+      "route_kind": "voyage",
+      "waypoints": [
+        "cadiz",
+        "cape_of_good_hope",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "cadiz",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "port of departure and course not given in this chapter"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "Buen Consejo"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "c. 1765-1767",
+      "period_start": 1765,
+      "period_end": 1767,
+      "summary": "De Caseins, commander of the Buen Consejo, 'the first vessel direct from Spain for over a hundred years', was at Manila in 1766, where he refitted the Santa Rosa for eight or nine thousand pesos against the yard's estimate of 40,000 and rebuilt the San Carlos on frigate lines, before leaving again for Spain. The chapter gives neither the Spanish port nor the course; the Cape route is implied.",
+      "evidence": "implied",
+      "pages": [
+        "scan 405"
+      ],
+      "quotes": [
+        {
+          "text": "of the Buen Consejo the first vessel direct from Spain for over a hundred",
+          "page": "scan 405"
+        }
+      ]
+    },
+    {
+      "key": "ch09_san_carlos_1766",
+      "name": "The San Carlos puts back and sails again, 1766",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "annual cargo"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon San Carlos"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Arribada (return to port), refit, second departure.",
+      "period_label": "1766",
+      "period_start": 1766,
+      "period_end": 1767,
+      "summary": "The new San Carlos (cost about 100,000-130,000 pesos) put back to port in 1766 in imminent danger of foundering. Cavite blamed the stowage; de Caseins blamed her top-heaviness, cut down the high forecastle and poop, and so rebuilt she made her voyage to New Spain safely.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 401-405"
+      ],
+      "quotes": [
+        {
+          "text": "It was this same de Caseins who put the new San Carlos",
+          "page": "scan 405"
+        },
+        {
+          "text": "Thus reconstructed she was able to make her voyage in safety.",
+          "page": "scan 405"
+        }
+      ]
+    },
+    {
+      "key": "ch09_gali_eastern_route",
+      "name": "Gali's voyage to examine the eastern route to New Spain",
+      "route_kind": "navigation",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "course not described"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1580s (reported 1588)",
+      "period_start": 1584,
+      "period_end": 1588,
+      "summary": "The governors obstructed private shipowners: when Esteban Rodriguez brought a new ship to Manila to freight it for New Spain the governor made him sell it for 'a certain exploring expedition', Gali's voyage to examine the eastern route to New Spain (Roman's letter of 1588). Private enterprise could not compete with the subsidised royal galleons.",
+      "evidence": "implied",
+      "pages": [
+        "scan 407-409"
+      ],
+      "quotes": [
+        {
+          "text": "voyage to examine the eastern route to New Spain.",
+          "page": "scan 407"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3408 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 9,
+  "label": "Chapter 9",
+  "title": "‘I am about to cross the Great Ocean’",
+  "pdf_pages": [
+   175,
+   195
+  ],
+  "printed_pages": "166-188",
+  "summary": "Abulafia follows the western half of the sea route from Alexandria to the Spice Islands and China between the 6th and 13th centuries, as primacy swung between the Persian Gulf (Abbasid Baghdad, Siraf, then Kish) and the Red Sea (revived under the Fatimids from the 10th century). Using the Cairo Genizah and the Qusayr al-Qadim letters he traces the stages: Nile to Qus, desert caravan to Aydhab or Qusayr, the customs port of Aden with its autumn sailings, and the monsoon crossing to Malabar ports such as Mangalore and Kollam, where guilds traded on to Sumatra and Malaya. Goods include pepper, cinnamon, camphor, cloves, cardamom, Chinese porcelain and silk, with grain and other staples within the Red Sea. He ends with the closure of the Red Sea to non-Muslims after Reynaud de Chatillon's raid, the rise of the karimi merchants, and the flow of western silver through Alexandria to India.",
+  "period_label": "6th - 13th c. AD",
+  "period_start": 525,
+  "period_end": 1230
+ },
+ "places": [
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Mediterranean end of the line of communication to China; its customs house was familiar to the Genizah merchants; Venetians, Genoese and Pisans paid silver here for pepper and ginger.",
+   "spices": [
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "p.166",
+    "p.177",
+    "p.181",
+    "p.187-188"
+   ],
+   "quote": {
+    "text": "this looks more like a single line of communication linking Alexandria in the Mediterranean to China",
+    "page": "p.187"
+   }
+  },
+  {
+   "key": "cairo",
+   "name": "Cairo / Fustat",
+   "historical_names": [
+    "Fustat"
+   ],
+   "modern_location": "Egypt",
+   "type": "inland_city",
+   "lat": 30.04,
+   "lon": 31.24,
+   "coord_confidence": "exact",
+   "role": "Fatimid capital and its older nucleus Fustat, home of the Genizah merchants; some 700,000 sherds of Chinese pottery found at Fustat; seat of the government that favoured the karimi.",
+   "spices": [],
+   "pages": [
+    "p.173-175",
+    "p.179",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "qus",
+   "name": "Qus",
+   "historical_names": [],
+   "modern_location": "Upper Egypt",
+   "type": "inland_city",
+   "lat": 25.92,
+   "lon": 32.76,
+   "coord_confidence": "exact",
+   "role": "Egyptian trading station on the Nile reached across the desert from Qusayr ('the gateway of Qus') and Aydhab; ships were carried there in pieces by camel and refloated on the Nile.",
+   "spices": [],
+   "pages": [
+    "p.177"
+   ],
+   "quote": {
+    "text": "Qusayr lay at the closest point to the Nile of any of the Red Sea ports.",
+    "page": "p.177"
+   }
+  },
+  {
+   "key": "myos_hormos",
+   "name": "Qusayr al-Qadim",
+   "historical_names": [
+    "Myos Hormos",
+    "Qusayr furda al-Qus"
+   ],
+   "modern_location": "Red Sea coast, Egypt",
+   "type": "port",
+   "lat": 26.15,
+   "lon": 34.25,
+   "coord_confidence": "exact",
+   "role": "Small Red Sea port on the site of Myos Hormos, 'the gateway of Qus', a customs checkpoint and service station for the routes to the East; Sheikh Abu Mufarrij's letters (early 13th c.) show trade in grain, flour, oil, flax, coral, perfumes and pepper; finds of Chinese celadon, black pepper, cardamom, taro and coconut.",
+   "spices": [
+    "pepper",
+    "cardamom",
+    "perfumes"
+   ],
+   "pages": [
+    "p.176-179"
+   ],
+   "quote": {
+    "text": "Dates, almonds, watermelons, pistachios, cardamom, black pepper and aubergine all appear among the finds from Islamic Qusayr.",
+    "page": "p.178"
+   }
+  },
+  {
+   "key": "aydhab",
+   "name": "Aydhab",
+   "historical_names": [],
+   "modern_location": "Red Sea coast, Egypt/Sudan",
+   "type": "port",
+   "lat": 22.33,
+   "lon": 36.49,
+   "coord_confidence": "exact",
+   "role": "Red Sea port reached by caravan from the Nile, where David ben Maimon embarked in 1169; with Qusayr linked by 'grand trade routes' to the Far East.",
+   "spices": [],
+   "pages": [
+    "p.175-176",
+    "p.179-180"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aila",
+   "name": "Ayla",
+   "historical_names": [
+    "Aila",
+    "Aqaba"
+   ],
+   "modern_location": "Aqaba, Jordan",
+   "type": "port",
+   "lat": 29.53,
+   "lon": 35.0,
+   "coord_confidence": "exact",
+   "role": "Port at the top of the Red Sea: embarkation point in 525, terminus of traffic from Ethiopia and Yemen, promoted by Caliph 'Umar, in full flow by the mid-8th century; Chinese celadon and Jingdezhen porcelain appear from the late 9th century.",
+   "spices": [],
+   "pages": [
+    "p.167",
+    "p.174"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "petra",
+   "name": "Petra",
+   "historical_names": [],
+   "modern_location": "Jordan",
+   "type": "inland_city",
+   "lat": 30.33,
+   "lon": 35.44,
+   "coord_confidence": "exact",
+   "role": "City on the land routes into which the Red Sea traffic reaching Ayla fed.",
+   "spices": [],
+   "pages": [
+    "p.167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gaza",
+   "name": "Gaza",
+   "historical_names": [],
+   "modern_location": "Palestine",
+   "type": "port",
+   "lat": 31.5,
+   "lon": 34.47,
+   "coord_confidence": "exact",
+   "role": "Major port joined to Ayla by an overland route, intermediary between the Mediterranean and the Indian Ocean.",
+   "spices": [],
+   "pages": [
+    "p.167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "yemen",
+   "name": "Himyar / Yemen",
+   "historical_names": [
+    "Himyar"
+   ],
+   "modern_location": "Yemen",
+   "type": "region",
+   "lat": 15.0,
+   "lon": 44.5,
+   "coord_confidence": "region",
+   "role": "Jewish kingdom of Himyar invaded from Ethiopia in 525; later the especially important trading partner of Qusayr, perhaps a source of its grain.",
+   "spices": [],
+   "pages": [
+    "p.166-167",
+    "p.177"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "somalia_north_coast",
+   "name": "Somalia",
+   "historical_names": [],
+   "modern_location": "Somalia",
+   "type": "region",
+   "lat": 10.44,
+   "lon": 45.02,
+   "coord_confidence": "region",
+   "role": "One of the embarkation points of the Ethiopian invasion of 525; ships from Somalia converged on Aden.",
+   "spices": [],
+   "pages": [
+    "p.167",
+    "p.182"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "axum",
+   "name": "Axum (Ethiopia)",
+   "historical_names": [],
+   "modern_location": "Ethiopia",
+   "type": "inland_city",
+   "lat": 14.13,
+   "lon": 38.72,
+   "coord_confidence": "exact",
+   "role": "Christian kingdom opposing Himyar; Axumite coins and pottery found at Ayla.",
+   "spices": [],
+   "pages": [
+    "p.166-167"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Major centre of exchange just beyond the Bab al-Mandeb, in a volcanic crater with cisterns; a strict customs house (furda); lively from end of August to May, with ships for India leaving at the start of autumn; market for the produce of Africa, Asia and the Mediterranean; base of the Cairo merchants' correspondence on the pepper market; attacked by Kish in 1135.",
+   "spices": [
+    "pepper",
+    "ambergris"
+   ],
+   "pages": [
+    "p.166",
+    "p.180-182",
+    "p.184-185"
+   ],
+   "quote": {
+    "text": "Aden was very well placed to supervise the traffic heading out of the Red Sea towards India, as well as down the coast of east Africa",
+    "page": "p.180"
+   }
+  },
+  {
+   "key": "hejaz_coast",
+   "name": "Arabian Red Sea ports opposite Qusayr",
+   "historical_names": [],
+   "modern_location": "Hejaz, Saudi Arabia",
+   "type": "region",
+   "lat": 24.1,
+   "lon": 38.05,
+   "coord_confidence": "region",
+   "role": "Unnamed ports on the Arabian shore that led into the desert towards Mecca and Medina.",
+   "spices": [],
+   "pages": [
+    "p.177",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mecca",
+   "name": "Mecca",
+   "historical_names": [],
+   "modern_location": "Saudi Arabia",
+   "type": "inland_city",
+   "lat": 21.42,
+   "lon": 39.83,
+   "coord_confidence": "exact",
+   "role": "Holy city in a barren setting, drawing wheat and necessities from Qusayr and similar ports and grain from the Aden region; Ramisht covered the Ka'aba with Chinese cloth.",
+   "spices": [],
+   "pages": [
+    "p.171",
+    "p.177",
+    "p.180",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "medina",
+   "name": "Medina",
+   "historical_names": [],
+   "modern_location": "Saudi Arabia",
+   "type": "inland_city",
+   "lat": 24.47,
+   "lon": 39.61,
+   "coord_confidence": "exact",
+   "role": "Target of Reynaud de Chatillon's Red Sea pirates in the 1180s.",
+   "spices": [],
+   "pages": [
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "red_sea",
+   "name": "Red Sea",
+   "historical_names": [],
+   "modern_location": "",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 38.5,
+   "coord_confidence": "region",
+   "role": "Passageway that lost and regained primacy against the Persian Gulf; closed to non-Muslims after the 1180s.",
+   "spices": [],
+   "pages": [
+    "p.166",
+    "p.173-174",
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "baghdad",
+   "name": "Baghdad",
+   "historical_names": [],
+   "modern_location": "Iraq",
+   "type": "inland_city",
+   "lat": 33.31,
+   "lon": 44.36,
+   "coord_confidence": "exact",
+   "role": "Abbasid capital from the mid-8th century, receiving silk, perfumes, precious stones and spices overland through Persia and by the Gulf; Iranian silver drained towards it.",
+   "spices": [],
+   "pages": [
+    "p.170",
+    "p.172",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "basra",
+   "name": "Basra",
+   "historical_names": [],
+   "modern_location": "Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "exact",
+   "role": "Home city of the 9th-century merchant Sulayman, who claimed few Chinese goods reached it.",
+   "spices": [],
+   "pages": [
+    "p.171-172"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "persian_gulf",
+   "name": "Persian Gulf",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "region",
+   "lat": 27.0,
+   "lon": 51.5,
+   "coord_confidence": "region",
+   "role": "Rival passageway to the Red Sea, lively under the Abbasids, withered by the mid-12th century; origin of Persian goods shipped to Qusayr.",
+   "spices": [],
+   "pages": [
+    "p.166",
+    "p.170",
+    "p.173",
+    "p.178",
+    "p.180"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "siraf",
+   "name": "Siraf",
+   "historical_names": [],
+   "modern_location": "Bushehr, Iran",
+   "type": "port",
+   "lat": 27.66,
+   "lon": 52.34,
+   "coord_confidence": "exact",
+   "role": "Rich port on the Iranian shore of the Gulf, departure point of ships for China, peak in the 9th-10th centuries, with Tang pottery and Chinese cash; damaged by earthquake in 977 and gone by the end of the 12th century; home of the shipowner Ramisht.",
+   "spices": [],
+   "pages": [
+    "p.171-173",
+    "p.184"
+   ],
+   "quote": {
+    "text": "Its high point was in the ninth to the tenth centuries, but it was already a lively centre of business soon after AD 700.",
+    "page": "p.172"
+   }
+  },
+  {
+   "key": "qays",
+   "name": "Kish (Qays)",
+   "historical_names": [
+    "Kish",
+    "Qays"
+   ],
+   "modern_location": "Kish Island, Iran",
+   "type": "island",
+   "lat": 26.53,
+   "lon": 53.98,
+   "coord_confidence": "exact",
+   "role": "Island seat of a pirate kingdom to which Gulf merchants turned after 977; its rulers attacked Aden in 1135.",
+   "spices": [],
+   "pages": [
+    "p.173",
+    "p.180"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "muscat",
+   "name": "Muscat",
+   "historical_names": [],
+   "modern_location": "Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "In south-east Arabia; Kollam lay a month's sailing beyond it according to Sulayman.",
+   "spices": [],
+   "pages": [
+    "p.184"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "oman",
+   "name": "Oman",
+   "historical_names": [],
+   "modern_location": "Oman",
+   "type": "region",
+   "lat": 21.0,
+   "lon": 57.0,
+   "coord_confidence": "region",
+   "role": "Base of staged trading voyages as far as Kalah; where Isaac the Jew returned from China in 912-13 and paid a tax of a million dirhams.",
+   "spices": [],
+   "pages": [
+    "p.171",
+    "p.186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kedah",
+   "name": "Kalah (Kedah)",
+   "historical_names": [
+    "Kalah"
+   ],
+   "modern_location": "Kedah, Malaysia",
+   "type": "port",
+   "lat": 5.85,
+   "lon": 100.36,
+   "coord_confidence": "exact",
+   "role": "Kalah, the eastern limit of the staged voyages from Oman in the manuscript continued by Abu Zayd.",
+   "spices": [],
+   "pages": [
+    "p.171"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Destination of some Sirafi traders; gold probably came up the coast from Kilwa and Zanzibar to the Red Sea.",
+   "spices": [],
+   "pages": [
+    "p.171",
+    "p.176"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "With Zanzibar, probable source of gold reaching the Red Sea.",
+   "spices": [],
+   "pages": [
+    "p.176"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanj_coast",
+   "name": "Zanj (east Africa)",
+   "historical_names": [],
+   "modern_location": "Kenya/Tanzania",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 39.5,
+   "coord_confidence": "region",
+   "role": "East African coast whose ships converged on Aden; one direction of Kollam's Ancuvannam guild.",
+   "spices": [],
+   "pages": [
+    "p.182-183"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chaul",
+   "name": "Saimur",
+   "historical_names": [
+    "Saimur"
+   ],
+   "modern_location": "Maharashtra, India",
+   "type": "port",
+   "lat": 18.55,
+   "lon": 72.93,
+   "coord_confidence": "approximate",
+   "role": "Saimur 'near Bombay', whose Muslim community was headed by a man from Siraf (plotted at Chaul).",
+   "spices": [],
+   "pages": [
+    "p.171"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "India (west coast, unspecified)",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 73.0,
+   "coord_confidence": "region",
+   "role": "Unnamed Indian destination of Isaac the Jew and of Abu'l-Faraj Nissim's camphor-buying trip.",
+   "spices": [],
+   "pages": [
+    "p.184",
+    "p.186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "malabar",
+   "name": "Malabar Coast",
+   "historical_names": [],
+   "modern_location": "Kerala/Karnataka, India",
+   "type": "production_region",
+   "lat": 10.8,
+   "lon": 76.1,
+   "coord_confidence": "exact",
+   "role": "Coast reached from Aden with the monsoon, looking both west and east 'as in Roman times'; interchange point between the Egypt-Aden-India network and that to Malaya, Indonesia and China.",
+   "spices": [
+    "pepper",
+    "ginger"
+   ],
+   "pages": [
+    "p.182",
+    "p.186-187"
+   ],
+   "quote": {
+    "text": "The Malabar coast looked in two directions, as it had in Roman times.",
+    "page": "p.186"
+   }
+  },
+  {
+   "key": "mangalore",
+   "name": "Mangalore",
+   "historical_names": [],
+   "modern_location": "Karnataka, India",
+   "type": "port",
+   "lat": 12.87,
+   "lon": 74.84,
+   "coord_confidence": "exact",
+   "role": "Malabar port where Abraham ben Yiju lived 1132-49 and ran a bronze factory; according to Zhao Rugua its people sold pearls and cotton cloth and bought silk, porcelain, camphor, cloves and rhubarb from further east.",
+   "spices": [
+    "camphor",
+    "cloves"
+   ],
+   "pages": [
+    "p.184-186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quilon",
+   "name": "Kollam (Quilon)",
+   "historical_names": [
+    "Kûlam of Malaya",
+    "Kollam"
+   ],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 8.89,
+   "lon": 76.59,
+   "coord_confidence": "exact",
+   "role": "Port city where copper plates of 849 name two merchant guilds, Manigraman (Sumatra and Malaya) and Ancuvannam (Arabia and east Africa); Sulayman's 'Kulam of Malaya', the interchange between the eastern and western Indian Ocean, visited by ships from China.",
+   "spices": [],
+   "pages": [
+    "p.183-184"
+   ],
+   "quote": {
+    "text": "He saw Kollam as the major interchange point between the trade of the eastern and the western Indian Ocean",
+    "page": "p.184"
+   }
+  },
+  {
+   "key": "barygaza",
+   "name": "Barygaza",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 21.7,
+   "lon": 72.98,
+   "coord_confidence": "exact",
+   "role": "Ancient north-west Indian trade centre where there seems to have been a Jewish court in ben Yiju's day.",
+   "spices": [],
+   "pages": [
+    "p.185-186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Ceylon",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "Considered a good source of cinnamon; destination of a mid-12th-century partnership from Aden; market for arsenic.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.184-185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "coromandel",
+   "name": "Chola Tamil country",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu, India",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 79.9,
+   "coord_confidence": "region",
+   "role": "Chola Tamils traded Egyptian emeralds on from India towards Sumatra.",
+   "spices": [],
+   "pages": [
+    "p.174"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sumatra",
+   "name": "Sumatra",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -0.5,
+   "lon": 101.5,
+   "coord_confidence": "region",
+   "role": "Destination of Chola emerald traders and of Kollam's Manigraman guild.",
+   "spices": [],
+   "pages": [
+    "p.174",
+    "p.183"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palembang",
+   "name": "Sri Vijaya (Serboza)",
+   "historical_names": [
+    "Serboza"
+   ],
+   "modern_location": "South Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "exact",
+   "role": "Eastern end of the route from Alexandria; a month from Malabar; its rajah killed Isaac the Jew for refusing a 20,000-dinar passage fee.",
+   "spices": [],
+   "pages": [
+    "p.166",
+    "p.186-187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (China)",
+   "historical_names": [],
+   "modern_location": "Guangdong, China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "exact",
+   "role": "Chinese terminus of the Siraf ships until the rebel Huang Chao seized it in 878 and massacred its foreign merchants.",
+   "spices": [],
+   "pages": [
+    "p.172"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Quanzhou",
+   "historical_names": [],
+   "modern_location": "Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "Named with 'other Chinese ports' as the further extension of the route from Malabar through Malaya and Indonesia.",
+   "spices": [],
+   "pages": [
+    "p.187"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jingdezhen",
+   "name": "Jingdezhen",
+   "historical_names": [],
+   "modern_location": "Jiangxi, China",
+   "type": "inland_city",
+   "lat": 29.27,
+   "lon": 117.18,
+   "coord_confidence": "exact",
+   "role": "Distant source of white porcelain found along the Red Sea from the late 9th century.",
+   "spices": [],
+   "pages": [
+    "p.174"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chang_an",
+   "name": "Tang China (Chang'an)",
+   "historical_names": [],
+   "modern_location": "Shaanxi, China",
+   "type": "inland_city",
+   "lat": 34.27,
+   "lon": 108.94,
+   "coord_confidence": "approximate",
+   "role": "Tang China as the eastern end of the Silk Road; the capital is not named in the text.",
+   "spices": [],
+   "pages": [
+    "p.170"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bukhara",
+   "name": "Bukhara",
+   "historical_names": [],
+   "modern_location": "Uzbekistan",
+   "type": "inland_city",
+   "lat": 39.77,
+   "lon": 64.42,
+   "coord_confidence": "exact",
+   "role": "Where silver from the mines of Transoxiana was minted as coin, on the overland route.",
+   "spices": [],
+   "pages": [
+    "p.170"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "iran",
+   "name": "Persia",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "region",
+   "lat": 32.5,
+   "lon": 54.0,
+   "coord_confidence": "region",
+   "role": "Land through which much silk, perfume and spice reached Baghdad overland.",
+   "spices": [],
+   "pages": [
+    "p.170"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "northern_iran",
+   "name": "Northern Iran",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "region",
+   "lat": 36.3,
+   "lon": 52.5,
+   "coord_confidence": "region",
+   "role": "Source of silver that tended to drain towards Baghdad.",
+   "spices": [],
+   "pages": [
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "itil",
+   "name": "Khazar empire",
+   "historical_names": [],
+   "modern_location": "Lower Volga, Russia",
+   "type": "region",
+   "lat": 46.37,
+   "lon": 48.06,
+   "coord_confidence": "region",
+   "role": "Empire of the Jewish Khazars crossed by silver and silk bound for Scandinavia.",
+   "spices": [],
+   "pages": [
+    "p.171"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "volga_bulgars",
+   "name": "Empire of the White Bulgars",
+   "historical_names": [],
+   "modern_location": "Tatarstan, Russia",
+   "type": "region",
+   "lat": 54.98,
+   "lon": 49.03,
+   "coord_confidence": "region",
+   "role": "Crossed by silver and Chinese silk on the way to the Swedes.",
+   "spices": [],
+   "pages": [
+    "p.171"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "central_sweden",
+   "name": "Lands of the Swedes",
+   "historical_names": [],
+   "modern_location": "Sweden",
+   "type": "region",
+   "lat": 59.35,
+   "lon": 18.4,
+   "coord_confidence": "region",
+   "role": "Destination of vast amounts of silver and swatches of Chinese silk.",
+   "spices": [],
+   "pages": [
+    "p.171"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cordoba",
+   "name": "Córdoba (al-Andalus)",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "inland_city",
+   "lat": 37.88,
+   "lon": -4.78,
+   "coord_confidence": "approximate",
+   "role": "Umayyad emirate in Muslim Spain to which Ziryab brought Abbasid Persian fashions.",
+   "spices": [],
+   "pages": [
+    "p.170"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mahdia",
+   "name": "Mahdia",
+   "historical_names": [],
+   "modern_location": "Tunisia",
+   "type": "port",
+   "lat": 35.5,
+   "lon": 11.06,
+   "coord_confidence": "exact",
+   "role": "Flourishing centre of exchange on the coast of Tunisia, a destination of Indian spices and the home ben Yiju hoped to return to.",
+   "spices": [],
+   "pages": [
+    "p.184",
+    "p.186"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palermo",
+   "name": "Palermo",
+   "historical_names": [],
+   "modern_location": "Sicily, Italy",
+   "type": "port",
+   "lat": 38.12,
+   "lon": 13.36,
+   "coord_confidence": "exact",
+   "role": "Major Mediterranean city reached by spices from India through the ben Yiju network.",
+   "spices": [],
+   "pages": [
+    "p.184-185"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "With Amalfi, Pisa and Genoa, a Christian trading republic buying eastern spices in the Levant and paying in silver.",
+   "spices": [],
+   "pages": [
+    "p.173",
+    "p.175",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "genoa",
+   "name": "Genoa",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 44.41,
+   "lon": 8.93,
+   "coord_confidence": "exact",
+   "role": "Trading republic increasingly dominant in the spice trade between the Levant and Europe.",
+   "spices": [],
+   "pages": [
+    "p.173",
+    "p.175",
+    "p.188"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bruges",
+   "name": "Flanders",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "inland_city",
+   "lat": 51.21,
+   "lon": 3.22,
+   "coord_confidence": "approximate",
+   "role": "Flanders, with Germany and England, the far end of the land and river routes carrying spices from the Italian republics (Bruges plotted as representative).",
+   "spices": [],
+   "pages": [
+    "p.173"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch09_alexandria_china_line",
+   "name": "The single line of communication from Alexandria to China",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "cairo",
+    "qus",
+    "aydhab",
+    "bab_el_mandeb",
+    "aden",
+    "malabar",
+    "cape_comorin",
+    "strait_of_malacca",
+    "palembang",
+    "quanzhou"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "cairo",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "qus",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "qus",
+     "to": "aydhab",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "aydhab",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "malabar",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "palembang",
+     "to": "quanzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (unspecified)",
+     "pepper"
+    ],
+    "other": [
+     "silk",
+     "porcelain",
+     "metalwork",
+     "wheat",
+     "rice",
+     "dates"
+    ]
+   },
+   "carriers": [
+    "Genizah Jewish merchants",
+    "Muslim merchants",
+    "Indian shippers",
+    "Malays"
+   ],
+   "vessels": [
+    "dhows"
+   ],
+   "seasonality": "Monsoon sailing",
+   "duration": "",
+   "method": "relay through Aden and the Malabar ports",
+   "period_label": "10th - 13th c.",
+   "period_start": 950,
+   "period_end": 1230,
+   "summary": "Abulafia frames the chapter with one route: from Alexandria through the Red Sea, round Arabia and India to Sri Vijaya and the Spice Islands. What look like three networks (Egypt via Aden to Malabar; Malabar to Malaya and Indonesia; an extension to Quanzhou and other Chinese ports) were a single line along which silk, spices, porcelain, metalwork and religious ideas travelled together with wheat, rice and dates. The Egyptian stages are those described later in the chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166",
+    "p.173",
+    "p.187"
+   ],
+   "quotes": [
+    {
+     "text": "Śri Vijaya lay at one end of a route that stretched from Alexandria through the Red Sea and around Arabia and India to the Spice Islands.",
+     "page": "p.166"
+    },
+    {
+     "text": "from Egypt via Aden to the Malabar Coast, and from the Malabar Coast to Malaya and Indonesia, with a further extension to Quanzhou and other Chinese ports",
+     "page": "p.187"
+    }
+   ]
+  },
+  {
+   "key": "ch09_ethiopian_invasion_525",
+   "name": "Ethiopian invasion of Himyar, 525",
+   "route_kind": "military",
+   "waypoints": [
+    "aila",
+    "bab_el_mandeb",
+    "yemen"
+   ],
+   "legs": [
+    {
+     "from": "aila",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "yemen",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ethiopians (Axum)"
+   ],
+   "vessels": [
+    "great navy"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "AD 525",
+   "period_start": 525,
+   "period_end": 525,
+   "summary": "In 525 the Ethiopian ruler, encouraged by Byzantium, invaded Jewish Himyar with a reputed 120,000 men; a great navy was built and troops set out from Somalia as well as from Ayla. King Yusuf stretched a chain across the water in vain. The war disrupted Red Sea traffic and made the region a Byzantine-Sasanian battleground. (Only the Ayla contingent is plotted.)",
+   "evidence": "explicit",
+   "pages": [
+    "p.166-167"
+   ],
+   "quotes": [
+    {
+     "text": "a great navy was constructed and the troops set out from Somalia as well as Ayla at the top of the Red Sea",
+     "page": "p.167"
+    }
+   ]
+  },
+  {
+   "key": "ch09_yemen_ayla_petra",
+   "name": "Traffic from Ethiopia and Yemen to Ayla and the Petra land routes",
+   "route_kind": "trade",
+   "waypoints": [
+    "yemen",
+    "aila",
+    "petra"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "aila",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aila",
+     "to": "petra",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Axumites",
+    "Himyarites"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "6th - early 7th c.",
+   "period_start": 500,
+   "period_end": 650,
+   "summary": "Despite the wars, Mediterranean writers mention traffic from Ethiopia and Yemen reaching Ayla, confirmed by Axumite coins and pottery there; it would have fed the land routes through Petra. The 6th-8th centuries were a quieter but not dead period for Red Sea trade.",
+   "evidence": "explicit",
+   "pages": [
+    "p.167"
+   ],
+   "quotes": [
+    {
+     "text": "This trade route would have fed into the land routes that passed through the famous city of Petra.",
+     "page": "p.167"
+    }
+   ]
+  },
+  {
+   "key": "ch09_ayla_gaza",
+   "name": "Overland route from Ayla to Gaza",
+   "route_kind": "trade",
+   "waypoints": [
+    "aila",
+    "gaza"
+   ],
+   "legs": [
+    {
+     "from": "aila",
+     "to": "gaza",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "textiles (cotton, linen, goat's hair, silk)",
+     "copper",
+     "gold"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "overland link between Red Sea and Mediterranean ports",
+   "period_label": "7th - 8th c.",
+   "period_start": 640,
+   "period_end": 800,
+   "summary": "Caliph 'Umar promoted Ayla as a centre of maritime trade and by the mid-8th century its trade was in full flow, with copper (and gold) mined in the Negev; cotton, linen, goat-hair and silk textiles testify to trade reaching Yemen and the Indian Ocean. An overland route joined Ayla to Gaza, intermediary between the Mediterranean and the Indian Ocean.",
+   "evidence": "explicit",
+   "pages": [
+    "p.167"
+   ],
+   "quotes": [
+    {
+     "text": "An overland route joined Ayla to Gaza, at this time a major port which functioned as an intermediary between the Mediterranean and the Indian Ocean.",
+     "page": "p.167"
+    }
+   ]
+  },
+  {
+   "key": "ch09_silk_road_baghdad",
+   "name": "Overland route from Tang China through Persia to Baghdad",
+   "route_kind": "trade",
+   "waypoints": [
+    "chang_an",
+    "bukhara",
+    "iran",
+    "baghdad"
+   ],
+   "legs": [
+    {
+     "from": "chang_an",
+     "to": "bukhara",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "bukhara",
+     "to": "iran",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "iran",
+     "to": "baghdad",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "perfumes",
+     "spices (unspecified)"
+    ],
+    "other": [
+     "silk",
+     "precious stones",
+     "silver"
+    ]
+   },
+   "carriers": [],
+   "vessels": [
+    "caravans"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "8th - 9th c.",
+   "period_start": 750,
+   "period_end": 900,
+   "summary": "Much of the silk and many of the perfumes, precious stones and spices that reached Abbasid Baghdad came overland through Persia; beyond lay the silver mines of Transoxiana, whose ore was minted at Bukhara, on the still-flourishing Silk Road network across central Asia to Tang China.",
+   "evidence": "explicit",
+   "pages": [
+    "p.170"
+   ],
+   "quotes": [
+    {
+     "text": "much of the silk and many of the perfumes, precious stones and spices that reached Baghdad came overland through Persia",
+     "page": "p.170"
+    }
+   ]
+  },
+  {
+   "key": "ch09_silver_silk_to_sweden",
+   "name": "Silver and silk across western Asia to Scandinavia",
+   "route_kind": "trade",
+   "waypoints": [
+    "bukhara",
+    "itil",
+    "volga_bulgars",
+    "central_sweden"
+   ],
+   "legs": [
+    {
+     "from": "bukhara",
+     "to": "itil",
+     "mode": "land",
+     "note": "starting point not named in text"
+    },
+    {
+     "from": "itil",
+     "to": "volga_bulgars",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "volga_bulgars",
+     "to": "central_sweden",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver",
+     "Chinese silk"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "8th - 10th c.",
+   "period_start": 750,
+   "period_end": 1000,
+   "summary": "Other routes led across western Asia towards Scandinavia, carrying vast amounts of silver and swatches of Chinese silk through the empires of the White Bulgars and the Jewish Khazars to the Swedes and their neighbours. The starting point is not named (Bukhara, the mint named just before, is plotted); the text lists the Bulgars before the Khazars.",
+   "evidence": "explicit",
+   "pages": [
+    "p.170-171"
+   ],
+   "quotes": [
+    {
+     "text": "amounts of silver and swatches of Chinese silk through the empire of the White Bulgars and that of the Jewish Khazars",
+     "page": "p.171"
+    }
+   ]
+  },
+  {
+   "key": "ch09_gulf_passage_baghdad",
+   "name": "The Persian Gulf passage to Iraq",
+   "route_kind": "trade",
+   "waypoints": [
+    "strait_of_hormuz",
+    "siraf",
+    "basra",
+    "baghdad"
+   ],
+   "legs": [
+    {
+     "from": "strait_of_hormuz",
+     "to": "siraf",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "siraf",
+     "to": "basra",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "basra",
+     "to": "baghdad",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "perfumes",
+     "spices (unspecified)"
+    ],
+    "other": [
+     "silk",
+     "Chinese goods",
+     "Tang pottery"
+    ]
+   },
+   "carriers": [
+    "'Persian' (Bosi) merchants: Persians, Arabs, Jews, Indians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "mid-8th - 10th c.",
+   "period_start": 750,
+   "period_end": 1000,
+   "summary": "With the rise of the Abbasids the Persian Gulf re-emerged as a lively passageway bringing Far Eastern goods through the Strait of Hormuz towards Iraq and Iran; Sulayman of Basra nevertheless claimed that few Chinese goods reached Basra or Baghdad because of warehouse fires in China, shipwreck and piracy. By 1000 Persia and Mesopotamia had lost their primacy.",
+   "evidence": "explicit",
+   "pages": [
+    "p.166",
+    "p.170-173"
+   ],
+   "quotes": [
+    {
+     "text": "The Persian Gulf re-emerged as a lively passageway bringing goods from the Far East",
+     "page": "p.170"
+    }
+   ]
+  },
+  {
+   "key": "ch09_siraf_china",
+   "name": "Ships from Siraf to China by way of Muscat and Kollam",
+   "route_kind": "trade",
+   "waypoints": [
+    "siraf",
+    "strait_of_hormuz",
+    "muscat",
+    "quilon",
+    "cape_comorin",
+    "strait_of_malacca",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "muscat",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "muscat",
+     "to": "quilon",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "quilon",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk",
+     "Chinese ceramics",
+     "Chinese copper cash"
+    ]
+   },
+   "carriers": [
+    "Sirafi merchants",
+    "Arabs and Persians"
+   ],
+   "vessels": [
+    "dhows"
+   ],
+   "seasonality": "Voyages involved waiting out the monsoons",
+   "duration": "Muscat to Kollam: a month's sailing",
+   "method": "long voyages usually conducted in stages",
+   "period_label": "9th c. (to 878)",
+   "period_start": 800,
+   "period_end": 878,
+   "summary": "The 9th-century merchant Sulayman reported that Siraf was the departure point of ships carrying goods all the way to China, with Kollam ('Kulam of Malaya') a month's sailing beyond Muscat and the interchange between the western and eastern Indian Ocean, visited by ships from China. Abulafia doubts the ships were Chinese or often went the whole way; such voyages were best done in stages. Chinese copper cash and Tang pottery turned up at Siraf.",
+   "evidence": "explicit",
+   "pages": [
+    "p.171-172",
+    "p.183-184"
+   ],
+   "quotes": [
+    {
+     "text": "he reported that Siraf was the departure point for the ships carrying goods all the way to China",
+     "page": "p.171"
+    },
+    {
+     "text": "he placed it a month’s sailing beyond Muscat in south-east Arabia",
+     "page": "p.184"
+    }
+   ]
+  },
+  {
+   "key": "ch09_oman_kalah",
+   "name": "Staged trading voyages from Oman to Kalah",
+   "route_kind": "trade",
+   "waypoints": [
+    "oman",
+    "cape_comorin",
+    "kedah"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "kedah",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Omani and Gulf merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "staged voyages turning back at Kalah",
+   "period_label": "late 9th - 10th c.",
+   "period_start": 880,
+   "period_end": 950,
+   "summary": "The manuscript continued by Abu Zayd notes that trading voyages from Oman 'these days' go only as far as Kalah and return from there to Oman, illustrating how very long voyages were broken into stages.",
+   "evidence": "explicit",
+   "pages": [
+    "p.171-172"
+   ],
+   "quotes": [
+    {
+     "text": "the trading voyages from Oman go, these days, as far as Kalah, then",
+     "page": "p.171"
+    }
+   ]
+  },
+  {
+   "key": "ch09_huang_chao_break",
+   "name": "Siraf-China voyages abandoned after Huang Chao took Guangzhou",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "guangzhou",
+    "siraf"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "siraf",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "trade route abandoned after rebellion and massacre",
+   "period_label": "from 878",
+   "period_start": 878,
+   "period_end": 900,
+   "summary": "Abu Zayd Hassan of Siraf complained that all maritime ties between Siraf and China were sundered after the rebel Huang Chao seized Guangzhou in 878, massacring a reported 120,000 Muslims, Jews, Christians and Zoroastrians and felling the mulberry trees, so that silk disappeared from Arab lands.",
+   "evidence": "explicit",
+   "pages": [
+    "p.172"
+   ],
+   "quotes": [
+    {
+     "text": "because of events that occurred there, the trading voyages to China were abandoned and the country itself ruined",
+     "page": "p.172"
+    }
+   ]
+  },
+  {
+   "key": "ch09_sirafi_zanzibar_saimur",
+   "name": "Sirafi merchants to Zanzibar and Saimur",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanzibar",
+    "siraf",
+    "chaul"
+   ],
+   "legs": [
+    {
+     "from": "zanzibar",
+     "to": "siraf",
+     "mode": "sea_open",
+     "note": "branch Siraf - Zanzibar"
+    },
+    {
+     "from": "siraf",
+     "to": "chaul",
+     "mode": "sea_open",
+     "note": "branch Siraf - Saimur"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Sirafi merchants"
+   ],
+   "vessels": [
+    "dhows"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "9th - 10th c.",
+   "period_start": 850,
+   "period_end": 1000,
+   "summary": "Sirafi merchants implanted themselves in many corners of the Indian Ocean: some traded to Zanzibar, and the head of the Muslim community at Saimur near Bombay was from Siraf. (Two separate branches from Siraf.)",
+   "evidence": "explicit",
+   "pages": [
+    "p.171"
+   ],
+   "quotes": [
+    {
+     "text": "some traded to Zanzibar, while the head of the Muslim community at Saimur, near Bombay (Mumbai), was from Siraf",
+     "page": "p.171"
+    }
+   ]
+  },
+  {
+   "key": "ch09_siraf_to_kish_shift",
+   "name": "Gulf trade shifts from Siraf to Kish",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "siraf",
+    "qays"
+   ],
+   "legs": [
+    {
+     "from": "siraf",
+     "to": "qays",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "relocation of trade after earthquake",
+   "period_label": "977 - late 12th c.",
+   "period_start": 977,
+   "period_end": 1200,
+   "summary": "After an earthquake damaged Siraf in 977 merchants trading up the Gulf concentrated on the island of Kish (Qays), seat of a small pirate kingdom; by the end of the 12th century Siraf had vanished, a decline also driven by the rival spice route up the Red Sea.",
+   "evidence": "explicit",
+   "pages": [
+    "p.172-173"
+   ],
+   "quotes": [
+    {
+     "text": "concentrated their attention on the island of Kish (or Qays), which became the seat of a small but successful pirate kingdom",
+     "page": "p.173"
+    }
+   ]
+  },
+  {
+   "key": "ch09_kish_attack_aden",
+   "name": "Kish's attack on Aden, 1135",
+   "route_kind": "military",
+   "waypoints": [
+    "qays",
+    "strait_of_hormuz",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "qays",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "rulers of Kish (Qays)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "AD 1135",
+   "period_start": 1135,
+   "period_end": 1135,
+   "summary": "Hoping to control the routes along Arabia's southern flank past Oman and Yemen, the rulers of Kish attacked Aden in 1135 and besieged it for about two months, until two large ships of Ramisht of Siraf arrived, were manned with Adeni troops and broke the attack.",
+   "evidence": "explicit",
+   "pages": [
+    "p.180-181"
+   ],
+   "quotes": [
+    {
+     "text": "So in 1135 they attacked Aden, hoping at the very least to seize the port installations and customs house",
+     "page": "p.180"
+    }
+   ]
+  },
+  {
+   "key": "ch09_chinese_ceramics_red_sea",
+   "name": "Chinese ceramics to the Red Sea and Cairo",
+   "route_kind": "trade",
+   "waypoints": [
+    "quanzhou",
+    "strait_of_malacca",
+    "cape_comorin",
+    "aden",
+    "bab_el_mandeb",
+    "myos_hormos",
+    "qus",
+    "cairo"
+   ],
+   "legs": [
+    {
+     "from": "quanzhou",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "myos_hormos",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "myos_hormos",
+     "to": "qus",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "qus",
+     "to": "cairo",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "celadon",
+     "white porcelain",
+     "block-printed amulets (possibly)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "relay through India and Aden",
+   "period_label": "late 9th - 13th c.",
+   "period_start": 880,
+   "period_end": 1250,
+   "summary": "From the late 9th century sherds of Chinese celadon and Jingdezhen white porcelain appear along the Red Sea as far north as Ayla, and hundreds of thousands of sherds lie in Cairo/Fustat, prompting Egyptian imitations and a rabbinic query about a porcelain cup's purity. At Qusayr most porcelain merely passed through on its way to the great cities; the Genizah merchants waited in India or Aden for Chinese goods to reach them. The Chinese port and the sea path are not specified (Quanzhou is named only on p.187).",
+   "evidence": "implied",
+   "pages": [
+    "p.174",
+    "p.176",
+    "p.179",
+    "p.187"
+   ],
+   "quotes": [
+    {
+     "text": "sherds of Chinese celadons and of white porcelain from distant Jingdezhen appear in excavations as far north as Ayla",
+     "page": "p.174"
+    },
+    {
+     "text": "most of the porcelain passed through the port en route to the great cities",
+     "page": "p.179"
+    }
+   ]
+  },
+  {
+   "key": "ch09_egyptian_emeralds_sumatra",
+   "name": "Egyptian emeralds to India and on to Sumatra",
+   "route_kind": "trade",
+   "waypoints": [
+    "aydhab",
+    "bab_el_mandeb",
+    "aden",
+    "cape_comorin",
+    "coromandel",
+    "strait_of_malacca",
+    "sumatra"
+   ],
+   "legs": [
+    {
+     "from": "aydhab",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": "Egyptian port not named"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "coromandel",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "coromandel",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "sumatra",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "emeralds"
+    ]
+   },
+   "carriers": [
+    "Chola Tamils"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "10th - 12th c.",
+   "period_start": 900,
+   "period_end": 1200,
+   "summary": "As the Red Sea revived, Egyptian emeralds were exported towards India and traded on by Chola Tamils towards Sumatra and beyond. The ports are not named.",
+   "evidence": "implied",
+   "pages": [
+    "p.174"
+   ],
+   "quotes": [
+    {
+     "text": "Egyptian emeralds were exported in the direction of India, and were traded by Chola Tamils from there towards Sumatra and beyond.",
+     "page": "p.174"
+    }
+   ]
+  },
+  {
+   "key": "ch09_italian_spice_trade",
+   "name": "Italian republics: silver to Alexandria, spices to Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "venice",
+    "bruges"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": "Venice plotted for the Italian republics"
+    },
+    {
+     "from": "venice",
+     "to": "bruges",
+     "mode": "land",
+     "note": "land and river routes to Flanders, Germany and England"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "ginger"
+    ],
+    "other": [
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Venetians",
+    "Genoese",
+    "Pisans",
+    "Amalfitans"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "spices bought for silver in the Levant",
+   "period_label": "11th - 13th c.",
+   "period_start": 1000,
+   "period_end": 1230,
+   "summary": "Amalfi and Venice, then Pisa and Genoa, eagerly bought eastern spices in Alexandria and other Levantine cities, paying in silver ('white money') for prodigious amounts of pepper, ginger and other Indian or Indonesian goods, and passed them across the sea and then by land and river as far as Flanders, Germany and England. Their naval dominance pushed the Genizah merchants towards the Red Sea and India trade; western silver flowed on to India, leaving Egypt, Syria and north Africa short.",
+   "evidence": "explicit",
+   "pages": [
+    "p.173",
+    "p.175",
+    "p.188"
+   ],
+   "quotes": [
+    {
+     "text": "that eagerly bought the spices of the East and passed them across the sea to Europe, and then along land and river routes that reached as far as Flanders, Germany and England",
+     "page": "p.173"
+    },
+    {
+     "text": "to pay in white money for prodigious amounts of pepper, ginger and other Indian or Indonesian goods",
+     "page": "p.188"
+    }
+   ]
+  },
+  {
+   "key": "ch09_genizah_mediterranean",
+   "name": "Genizah merchants' trade from Egypt to Tunisia and Sicily",
+   "route_kind": "trade",
+   "waypoints": [
+    "alexandria",
+    "mahdia",
+    "palermo"
+   ],
+   "legs": [
+    {
+     "from": "alexandria",
+     "to": "mahdia",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mahdia",
+     "to": "palermo",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "flax",
+     "silk"
+    ]
+   },
+   "carriers": [
+    "Genizah Jewish merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "10th - 12th c.",
+   "period_start": 950,
+   "period_end": 1180,
+   "summary": "The Egyptian Jewish merchants of the Genizah traded westwards into the Mediterranean, especially to Tunisia and Sicily, dealing in flax and silk rather than grain, before turning increasingly to the Red Sea and India in the 12th century.",
+   "evidence": "explicit",
+   "pages": [
+    "p.174-176"
+   ],
+   "quotes": [
+    {
+     "text": "who traded westwards into the Mediterranean, particularly towards Tunisia and Sicily",
+     "page": "p.174"
+    }
+   ]
+  },
+  {
+   "key": "ch09_david_maimonides",
+   "name": "David ben Maimon's journey from Fustat to Aydhab and the ocean",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cairo",
+    "qus",
+    "aydhab",
+    "bab_el_mandeb"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "qus",
+     "mode": "river",
+     "note": "Nile; Qus not named in this passage"
+    },
+    {
+     "from": "qus",
+     "to": "aydhab",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "aydhab",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "David ben Maimon"
+   ],
+   "vessels": [
+    "Nile boat",
+    "camel caravan",
+    "sewn-plank dhow"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "AD 1169",
+   "period_start": 1169,
+   "period_end": 1169,
+   "summary": "In 1169 David, brother of Maimonides, travelled by the Nile and then across the desert towards Aydhab; separated from the caravan, he arrived safely while the caravan's passengers were robbed. He sailed in a sewn dhow 'with not a single nail of iron' to cross the great ocean for India and was drowned with all hands. The text says he sailed 'down the Nile' and does not name the place where the desert crossing began (Qus plotted).",
+   "evidence": "explicit",
+   "pages": [
+    "p.175-176"
+   ],
+   "quotes": [
+    {
+     "text": "David had set out on his journey by sailing down the Nile and then crossing the desert in the company of a caravan to reach Aydhab.",
+     "page": "p.175"
+    },
+    {
+     "text": "we set sail in a ship with not a single nail of iron in it, but held together by ropes",
+     "page": "p.176"
+    }
+   ]
+  },
+  {
+   "key": "ch09_qusayr_qus_nile",
+   "name": "Qusayr - Qus - Nile route to Cairo and Alexandria",
+   "route_kind": "trade",
+   "waypoints": [
+    "myos_hormos",
+    "qus",
+    "cairo",
+    "alexandria"
+   ],
+   "legs": [
+    {
+     "from": "myos_hormos",
+     "to": "qus",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "qus",
+     "to": "cairo",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cardamom",
+     "perfumes"
+    ],
+    "other": [
+     "grain and flour",
+     "oil",
+     "chickpeas",
+     "beans",
+     "dates",
+     "rice",
+     "flax",
+     "coral",
+     "Chinese porcelain",
+     "clothing",
+     "cordage"
+    ]
+   },
+   "carriers": [
+    "Sheikh Abu Mufarrij and his agents",
+    "porters"
+   ],
+   "vessels": [
+    "camels",
+    "Nile boats",
+    "sewn-plank and nailed-plank ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "desert portage between Red Sea and Nile; customs checkpoint (furda)",
+   "period_label": "early 13th c.",
+   "period_start": 1200,
+   "period_end": 1250,
+   "summary": "Qusayr, the Red Sea port nearest the Nile and 'gateway of Qus', gave access across the desert to Qus and thence down the Nile to Cairo and Alexandria; ships were sometimes dismantled, carried to Qus by camel and refloated. Through it passed Chinese porcelain, pepper, cardamom, perfumes and Indian Ocean foods, while grain, flour, oil and other staples came in (wheat cost four times the Alexandria price).",
+   "evidence": "explicit",
+   "pages": [
+    "p.176-179"
+   ],
+   "quotes": [
+    {
+     "text": "a port that gave access to the Egyptian trading station at Qus on the Nile, and thence by way of the River Nile to Cairo and Alexandria",
+     "page": "p.177"
+    },
+    {
+     "text": "carried on the backs of camels across the desert to Qus, where they would be reassembled and refloated, this time on the Nile",
+     "page": "p.177"
+    }
+   ]
+  },
+  {
+   "key": "ch09_yemen_qusayr",
+   "name": "Shipping between Yemen and Qusayr",
+   "route_kind": "trade",
+   "waypoints": [
+    "yemen",
+    "bab_el_mandeb",
+    "myos_hormos"
+   ],
+   "legs": [
+    {
+     "from": "yemen",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "myos_hormos",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "grain",
+     "oil"
+    ]
+   },
+   "carriers": [],
+   "vessels": [
+    "the vessel Good Tidings"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early 13th c.",
+   "period_start": 1200,
+   "period_end": 1230,
+   "summary": "Yemen was an especially important trading partner of Qusayr, which Yaqut (d. 1229) described as having a harbour for ships from Yemen; the sheikh's grain 'from the south' may have been grown in monsoon-watered Yemen or in the Nile valley. It is often unclear whether goods were coming or going.",
+   "evidence": "explicit",
+   "pages": [
+    "p.176-177"
+   ],
+   "quotes": [
+    {
+     "text": "there is a harbour for ships coming from Yemen",
+     "page": "p.177"
+    }
+   ]
+  },
+  {
+   "key": "ch09_qusayr_mecca_provisions",
+   "name": "Provisions from Qusayr to Mecca",
+   "route_kind": "trade",
+   "waypoints": [
+    "myos_hormos",
+    "hejaz_coast",
+    "mecca"
+   ],
+   "legs": [
+    {
+     "from": "myos_hormos",
+     "to": "hejaz_coast",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hejaz_coast",
+     "to": "mecca",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "wheat",
+     "basic necessities"
+    ]
+   },
+   "carriers": [
+    "pilgrims",
+    "provisioners"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early 13th c.",
+   "period_start": 1200,
+   "period_end": 1250,
+   "summary": "Some of Qusayr's business went to ports directly opposite on the Arabian shore that led into the desert towards Mecca, which drew wheat and other necessities from Qusayr and similar small ports; an inscribed ostrich egg perhaps commemorates a pilgrim.",
+   "evidence": "explicit",
+   "pages": [
+    "p.177",
+    "p.179"
+   ],
+   "quotes": [
+    {
+     "text": "drew in supplies of wheat and other basic necessities from Qusayr and similar small ports",
+     "page": "p.177"
+    }
+   ]
+  },
+  {
+   "key": "ch09_persian_goods_qusayr",
+   "name": "Persian goods arriving by sea at Qusayr",
+   "route_kind": "trade",
+   "waypoints": [
+    "persian_gulf",
+    "strait_of_hormuz",
+    "bab_el_mandeb",
+    "myos_hormos"
+   ],
+   "legs": [
+    {
+     "from": "persian_gulf",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "myos_hormos",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "semi-precious stones",
+     "pearls",
+     "beads"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early 13th c.",
+   "period_start": 1200,
+   "period_end": 1250,
+   "summary": "A letter to Sheikh Abu Mufarrij announced that valuable Persian goods (semi-precious stones, pearls and beads) would soon arrive by sea on a couple of ships. Their route is not described.",
+   "evidence": "implied",
+   "pages": [
+    "p.178"
+   ],
+   "quotes": [
+    {
+     "text": "some valuable Persian goods would soon arrive by sea on a couple of ships",
+     "page": "p.178"
+    }
+   ]
+  },
+  {
+   "key": "ch09_east_african_gold_red_sea",
+   "name": "Gold up the African coast from Kilwa and Zanzibar to the Red Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "kilwa",
+    "zanzibar",
+    "cape_guardafui",
+    "bab_el_mandeb",
+    "myos_hormos"
+   ],
+   "legs": [
+    {
+     "from": "kilwa",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "zanzibar",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "myos_hormos",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "early 13th c.",
+   "period_start": 1200,
+   "period_end": 1250,
+   "summary": "The archaeological record around Qusayr suggests that gold probably came up the African coast from Kilwa and Zanzibar into the Red Sea.",
+   "evidence": "implied",
+   "pages": [
+    "p.176"
+   ],
+   "quotes": [
+    {
+     "text": "gold probably came up the African coast from Kilwa and Zanzibar",
+     "page": "p.176"
+    }
+   ]
+  },
+  {
+   "key": "ch09_aden_india_monsoon",
+   "name": "Monsoon crossing from Aden to the Malabar Coast",
+   "route_kind": "trade",
+   "waypoints": [
+    "aden",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Genizah Jewish merchants",
+    "Muslim, Jewish and Indian shipowners (Pidyar, Ramisht)"
+   ],
+   "vessels": [
+    "ships sailing in pairs"
+   ],
+   "seasonality": "Ships leave Aden for India at the start of autumn; Aden lively from end of August to May",
+   "duration": "",
+   "method": "monsoon crossing; market intelligence by letter",
+   "period_label": "11th - 12th c.",
+   "period_start": 1000,
+   "period_end": 1200,
+   "summary": "Egyptian merchants who had called at Aden used the monsoon to cross the open sea to India, ships leaving at the start of autumn; Indian, Persian, Jewish and Muslim shipowners worked the run, with losses such as the Kulami, sunk five days out of Aden beside her sister ship the Baribatani, and ibn al-Muqaddam's two ships. Letters from Aden carried pepper-market news eastwards.",
+   "evidence": "explicit",
+   "pages": [
+    "p.181-183"
+   ],
+   "quotes": [
+    {
+     "text": "with ships setting out for India at the start of autumn",
+     "page": "p.182"
+    },
+    {
+     "text": "after several voyages from Aden to the Malabar Coast he lost his ship at sea",
+     "page": "p.182"
+    }
+   ]
+  },
+  {
+   "key": "ch09_africa_to_aden",
+   "name": "Ships from Somalia, Eritrea and Zanj to Aden",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanj_coast",
+    "cape_guardafui",
+    "somalia_north_coast",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "zanj_coast",
+     "to": "cape_guardafui",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "somalia_north_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "somalia_north_coast",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "produce of Africa"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "Port lively from end of August to May",
+   "duration": "",
+   "method": "",
+   "period_label": "11th - 12th c.",
+   "period_start": 1000,
+   "period_end": 1200,
+   "summary": "Ships converged on Aden from India, Somalia, Eritrea and Zanj (east Africa), making it a market where the produce of Africa, Asia and the Mediterranean was exchanged; Aden also supervised traffic down the east African coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.180",
+    "p.182"
+   ],
+   "quotes": [
+    {
+     "text": "Ships converged on Aden from India, Somalia, Eritrea and Zanj (east Africa), so that Aden became a market where the produce of Africa, Asia and the Mediterranean was exchanged.",
+     "page": "p.182"
+    }
+   ]
+  },
+  {
+   "key": "ch09_india_spices_mediterranean",
+   "name": "Spices from India through Aden and Egypt to Palermo and Mahdia",
+   "route_kind": "trade",
+   "waypoints": [
+    "mangalore",
+    "aden",
+    "bab_el_mandeb",
+    "aydhab",
+    "qus",
+    "cairo",
+    "alexandria",
+    "palermo",
+    "mahdia"
+   ],
+   "legs": [
+    {
+     "from": "mangalore",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aydhab",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aydhab",
+     "to": "qus",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "qus",
+     "to": "cairo",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "cairo",
+     "to": "alexandria",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "palermo",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "palermo",
+     "to": "mahdia",
+     "mode": "sea_open",
+     "note": "Palermo and Mahdia as alternative destinations"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "spices (unspecified)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Genizah Jewish merchants (ben Yiju family)"
+   ],
+   "vessels": [],
+   "seasonality": "Aden season co-ordinated with Mediterranean sailings",
+   "duration": "",
+   "method": "relay with customs duties at each government checkpoint",
+   "period_label": "12th c.",
+   "period_start": 1100,
+   "period_end": 1180,
+   "summary": "The ben Yiju family shows how spices passed all the way from India to Mediterranean cities such as Palermo and Mahdia; Aden's sailing season meshed with the Mediterranean's so that goods carried along the Red Sea reached destinations as far as Sicily, Tunisia and Spain. High spice prices reflected successive customs payments at Aden, Alexandria and elsewhere rather than rarity. The Egyptian stages are taken from the Genizah journeys described in the chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.181-182",
+    "p.184-186"
+   ],
+   "quotes": [
+    {
+     "text": "how spices were transmitted all the way from India to major Mediterranean cities such as Palermo and Mahdia",
+     "page": "p.184"
+    },
+    {
+     "text": "which gave time for goods that were being carried down the Red Sea to reach their eastern Mediterranean destinations from as far away as Sicily, Tunisia and Spain",
+     "page": "p.182"
+    }
+   ]
+  },
+  {
+   "key": "ch09_kollam_manigraman_east",
+   "name": "Kollam's Manigraman guild to Sumatra and the Malay peninsula",
+   "route_kind": "trade",
+   "waypoints": [
+    "quilon",
+    "cape_comorin",
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "quilon",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "south Indian Tamil merchants (Manigraman guild)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "guild trade under royal supervision",
+   "period_label": "9th c.",
+   "period_start": 849,
+   "period_end": 900,
+   "summary": "The Kollam copper plates of 849 name the Manigraman guild of south Indian Tamil merchants, which specialized in Sumatra and the Malay peninsula and collected port taxes for the rajah. Indian merchants, with the Malays, kept up the connections to Malaya, Indonesia and China.",
+   "evidence": "explicit",
+   "pages": [
+    "p.183",
+    "p.186"
+   ],
+   "quotes": [
+    {
+     "text": "one, called ‘Manigraman’, specialized in Sumatra and the Malay peninsula",
+     "page": "p.183"
+    }
+   ]
+  },
+  {
+   "key": "ch09_kollam_ancuvannam_west",
+   "name": "Kollam's Ancuvannam guild to Arabia and east Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "quilon",
+    "muscat"
+   ],
+   "legs": [
+    {
+     "from": "quilon",
+     "to": "muscat",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Arabs",
+    "Persians",
+    "Jews (Ancuvannam guild)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Muscat to Kollam: a month's sailing",
+   "method": "guild trade under royal supervision",
+   "period_label": "9th c.",
+   "period_start": 849,
+   "period_end": 900,
+   "summary": "The second Kollam guild, Ancuvannam, looked towards Arabia and east Africa and was made up of Arabs, Persians and Jews, the people who signed the copper plates of 849 (the text says they traded 'towards Asia', evidently a slip for the west). In Sulayman's time the Siraf-Gulf route to India was the active one. No western port is named; Muscat, named by Sulayman as a month from Kollam, is plotted, and the east African branch is not drawn.",
+   "evidence": "explicit",
+   "pages": [
+    "p.183-184"
+   ],
+   "quotes": [
+    {
+     "text": "the other, ‘Ancuvannam’, looked in the other direction entirely, towards Arabia and east Africa",
+     "page": "p.183"
+    }
+   ]
+  },
+  {
+   "key": "ch09_aden_ceylon_cinnamon",
+   "name": "Partnership voyage from Aden to Ceylon",
+   "route_kind": "trade",
+   "waypoints": [
+    "aden",
+    "sri_lanka"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": [
+     "arsenic"
+    ]
+   },
+   "carriers": [
+    "Jewish merchants and goldsmiths",
+    "Bilal (Muslim merchant)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "interfaith partnership",
+   "period_label": "mid-12th c.",
+   "period_start": 1140,
+   "period_end": 1160,
+   "summary": "In the mid-12th century a group of Jews including Salim 'the son of the cantor' and several goldsmiths sailed from Aden to Ceylon in partnership with the wealthy Muslim merchant Bilal; Ceylon was thought a good source of cinnamon and a market for arsenic.",
+   "evidence": "explicit",
+   "pages": [
+    "p.184-185"
+   ],
+   "quotes": [
+    {
+     "text": "set out from Aden to Ceylon in partnership with a very wealthy Muslim merchant named Bilal. Ceylon was considered a good source of cinnamon.",
+     "page": "p.184"
+    }
+   ]
+  },
+  {
+   "key": "ch09_india_camphor_aden",
+   "name": "Camphor from India to Aden (Abu'l-Faraj Nissim)",
+   "route_kind": "trade",
+   "waypoints": [
+    "india_west_coast",
+    "aden"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "aden",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "camphor"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Abu'l-Faraj Nissim"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "12th c.",
+   "period_start": 1100,
+   "period_end": 1180,
+   "summary": "Abu'l-Faraj Nissim, a north African living in Fustat, went to India to buy camphor; after a terrible voyage he bought at least 100 dinars' worth and shipped it safely to Aden, then was not heard of for two years. The Indian port is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.184"
+   ],
+   "quotes": [
+    {
+     "text": "he managed to buy plenty of camphor, worth at least 100 dinars, and sent it to Aden, where it arrived safely",
+     "page": "p.184"
+    }
+   ]
+  },
+  {
+   "key": "ch09_ben_yiju_mangalore_aden",
+   "name": "Abraham ben Yiju's trade between Mangalore and Aden",
+   "route_kind": "trade",
+   "waypoints": [
+    "aden",
+    "mangalore"
+   ],
+   "legs": [
+    {
+     "from": "aden",
+     "to": "mangalore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Egyptian cotton",
+     "arsenic",
+     "paper",
+     "iron",
+     "mangoes",
+     "coconuts",
+     "bronze trays, bowls and candlesticks"
+    ]
+   },
+   "carriers": [
+    "Abraham ben Yiju",
+    "Ramisht of Siraf's ships"
+   ],
+   "vessels": [
+    "Ramisht's large ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "resident merchant with partners of several faiths",
+   "period_label": "1131-1149",
+   "period_start": 1131,
+   "period_end": 1149,
+   "summary": "Abraham ben Yiju left for India about 1131, was at Mangalore in 1132 and stayed until 1149 (visiting Aden about 1140), running a bronze factory and sending goods along the west Indian coast. He imported arsenic, Egyptian cotton and paper and sent out iron, mangoes, coconuts and custom metalwork, with Muslim, Jewish and Hindu partners including Ramisht of Siraf, two of whose ships were lost with his cargo.",
+   "evidence": "explicit",
+   "pages": [
+    "p.184-186"
+   ],
+   "quotes": [
+    {
+     "text": "He brought in Egyptian cotton, and sent out iron, mangoes and coconuts, working with Muslim, Jewish and Banyan, or Hindu, partners.",
+     "page": "p.185"
+    },
+    {
+     "text": "In 1132 Abraham found himself at Mangalore on the Malabar Coast.",
+     "page": "p.184"
+    }
+   ]
+  },
+  {
+   "key": "ch09_east_to_mangalore",
+   "name": "Silk, porcelain, camphor and cloves from the east to Malabar",
+   "route_kind": "trade",
+   "waypoints": [
+    "quanzhou",
+    "palembang",
+    "strait_of_malacca",
+    "cape_comorin",
+    "mangalore"
+   ],
+   "legs": [
+    {
+     "from": "quanzhou",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "palembang",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "mangalore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "camphor",
+     "cloves",
+     "spices (unspecified)"
+    ],
+    "other": [
+     "silk",
+     "porcelain",
+     "rhubarb",
+     "pearls (Malabar)",
+     "cotton cloth (Malabar)"
+    ]
+   },
+   "carriers": [
+    "Indian merchants",
+    "Malays"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Sri Vijaya to Malabar: little more than a month",
+   "method": "",
+   "period_label": "12th - early 13th c.",
+   "period_start": 1100,
+   "period_end": 1230,
+   "summary": "Zhao Rugua (early 13th c.) says the people of the Mangalore region sold pearls and cotton cloth and bought silk, porcelain, camphor, cloves, rhubarb and other spices arriving from further east, though few ships then made the long journey from China (a pessimism Abulafia rejects); Malabar could be reached from Sri Vijaya in little more than a month.",
+   "evidence": "explicit",
+   "pages": [
+    "p.184-186"
+   ],
+   "quotes": [
+    {
+     "text": "one could reach that part of India from Śri Vijaya ‘in little more than a month’",
+     "page": "p.186"
+    }
+   ]
+  },
+  {
+   "key": "ch09_isaac_oman_china",
+   "name": "Isaac the Jew: Oman to India and China and back",
+   "route_kind": "voyage",
+   "waypoints": [
+    "oman",
+    "india_west_coast",
+    "cape_comorin",
+    "strait_of_malacca",
+    "guangzhou"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "india_west_coast",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": "returned by sea to Oman in 912-13"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "musk"
+    ],
+    "other": [
+     "silks",
+     "Chinese ceramics",
+     "jewels"
+    ]
+   },
+   "carriers": [
+    "Isaac the Jew"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Thirty years away",
+   "method": "",
+   "period_label": "c. 882 - 913",
+   "period_start": 882,
+   "period_end": 913,
+   "summary": "Buzurg's Wonders of India tells of Isaac the Jew, who fled Oman for India about 882, made a fortune in China over thirty years, and in 912-13 returned to Oman in his own ship with silks, Chinese ceramics, jewels and musk valued at a million dinars, paying a million dirhams in tax. The Indian and Chinese ports are not named (Guangzhou plotted).",
+   "evidence": "explicit",
+   "pages": [
+    "p.186"
+   ],
+   "quotes": [
+    {
+     "text": "In 912–13 he turned up in Oman once again, this time aboard his own ship, whose cargo was estimated to be worth 1,000,000 gold dinars",
+     "page": "p.186"
+    }
+   ]
+  },
+  {
+   "key": "ch09_isaac_serboza",
+   "name": "Isaac's last voyage from Oman towards China, stopped at Serboza",
+   "route_kind": "voyage",
+   "waypoints": [
+    "oman",
+    "cape_comorin",
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "oman",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "merchandise"
+    ]
+   },
+   "carriers": [
+    "Isaac the Jew"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "passage toll exacted by the ruler of Sri Vijaya",
+   "period_label": "c. 915-916",
+   "period_start": 915,
+   "period_end": 916,
+   "summary": "After three years Isaac fitted out a new ship and sailed east for China; passing 'Serboza' (Sri Vijaya) he was asked for a 20,000-dinar fee to proceed, refused, and was put to death, the rajah seizing ship and cargo.",
+   "evidence": "explicit",
+   "pages": [
+    "p.186-187"
+   ],
+   "quotes": [
+    {
+     "text": "demanded a fee of 20,000 dinars before he would let him leave for China",
+     "page": "p.187"
+    }
+   ]
+  },
+  {
+   "key": "ch09_reynaud_red_sea_raid",
+   "name": "Reynaud de Chatillon's Red Sea fleet",
+   "route_kind": "military",
+   "waypoints": [
+    "red_sea",
+    "hejaz_coast",
+    "medina"
+   ],
+   "legs": [
+    {
+     "from": "red_sea",
+     "to": "hejaz_coast",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hejaz_coast",
+     "to": "medina",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Reynaud de Châtillon's crusader pirates"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1180s",
+   "period_start": 1182,
+   "period_end": 1183,
+   "summary": "In the 1180s the crusader lord Reynaud de Chatillon tried to launch a fleet on the Red Sea to attack Mecca and Medina and prey on shipping; his pirates were suppressed but came dangerously close to Medina. The launching point is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.187"
+   ],
+   "quotes": [
+    {
+     "text": "to launch a fleet on the Red Sea during the 1180s, with the aim of attacking Mecca and Medina",
+     "page": "p.187"
+    }
+   ]
+  },
+  {
+   "key": "ch09_karimi_red_sea_closure",
+   "name": "Closure of the Red Sea to non-Muslims and the karimi India trade",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "cairo",
+    "qus",
+    "aydhab",
+    "bab_el_mandeb",
+    "aden",
+    "malabar"
+   ],
+   "legs": [
+    {
+     "from": "cairo",
+     "to": "qus",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "qus",
+     "to": "aydhab",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "aydhab",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "aden",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aden",
+     "to": "malabar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (unspecified)",
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "karimi merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "exclusion of non-Muslims; state-favoured merchant corporation",
+   "period_label": "from the 1180s",
+   "period_start": 1183,
+   "period_end": 1250,
+   "summary": "Reynaud's raid led to the closure of the Red Sea to non-Muslims; a corporation of Muslim merchants in Egypt, the karimi, excluded the Genizah merchants from the India trade with the favour of a Cairo government alive to the profits of taxing spices. The goods carried changed little except in volume.",
+   "evidence": "explicit",
+   "pages": [
+    "p.187"
+   ],
+   "quotes": [
+    {
+     "text": "this resulted in the closure of the Red Sea to non-Muslims",
+     "page": "p.187"
+    },
+    {
+     "text": "A corporation of Muslim merchants was created in Egypt who excluded the old generation of Genizah merchants from the India trade.",
+     "page": "p.187"
+    }
+   ]
+  },
+  {
+   "key": "ch09_iranian_silver_baghdad",
+   "name": "Iranian silver draining to Baghdad",
+   "route_kind": "trade",
+   "waypoints": [
+    "northern_iran",
+    "baghdad"
+   ],
+   "legs": [
+    {
+     "from": "northern_iran",
+     "to": "baghdad",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "11th - 13th c.",
+   "period_start": 1000,
+   "period_end": 1230,
+   "summary": "Egypt, Syria and north Africa, short of silver because bullion paid for Indian luxuries was hoarded by Indian princes, could get some from northern Iran, but Iranian silver tended to drain towards Baghdad.",
+   "evidence": "explicit",
+   "pages": [
+    "p.188"
+   ],
+   "quotes": [
+    {
+     "text": "They could obtain silver from northern Iran, to some extent; but Iranian silver tended to drain towards Baghdad.",
+     "page": "p.188"
+    }
+   ]
+  },
+  {
+   "key": "ch09_ziryab_fashions_spain",
+   "name": "Ziryab carries Abbasid Persian fashions and artichokes to Spain",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "baghdad",
+    "cordoba"
+   ],
+   "legs": [
+    {
+     "from": "baghdad",
+     "to": "cordoba",
+     "mode": "unknown",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "artichokes",
+     "deodorant"
+    ]
+   },
+   "carriers": [
+    "Ziryab"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "8th c. (as printed)",
+   "period_start": 750,
+   "period_end": 850,
+   "summary": "Ziryab brought the Persian fashions of the Abbasid court to Muslim Spain, introducing underarm deodorant, bouffant hairstyles and artichokes; the text dates this to the eighth century. No route is given.",
+   "evidence": "implied",
+   "pages": [
+    "p.170"
+   ],
+   "quotes": [
+    {
+     "text": "brought the Persian fashions of the Abbasids all the way to Spain in the eighth century, introducing underarm deodorant, bouffant hairstyles and artichokes",
+     "page": "p.170"
+    }
+   ]
+  }
+ ]
+}

@@ -6,7 +6,7 @@ Project folder: `/Users/paulstrootman/Desktop/Spice Trade Museums/Spice Trade Ro
 
 ## What the owner wants
 
-The owner is studying the spice trade in depth. They have 12 books and want to see, book by book and chapter by chapter, the trade routes each one discusses: where spice moved, through which ports, and by what methods.
+The owner is studying the spice trade in depth. They have 24 books (12 at first, 12 more added on 5 December 2026) and want to see, book by book and chapter by chapter, the trade routes each one discusses: where spice moved, through which ports, and by what methods.
 
 Their requirements, in their own priority order:
 
@@ -23,7 +23,7 @@ The owner writes informally and reads results on the map. Describe changes by wh
 
 ## The books
 
-All data comes from these 12 PDFs, which sit in the project folder under their titles. Nothing was taken from outside sources except coordinates and modern place names.
+All data comes from these 24 books (21 PDFs, two EPUBs and one zip of OCR pages), which sit in the project folder under their titles. Nothing was taken from outside sources except coordinates and modern place names.
 
 | Book id | Author | Title | Publisher, year | Routes |
 |---|---|---|---|---|
@@ -39,14 +39,33 @@ All data comes from these 12 PDFs, which sit in the project folder under their t
 | `beaujard_worlds_v1` | Philippe Beaujard | The Worlds of the Indian Ocean, Vol. 1: From the Fourth Millennium BCE to the Sixth Century CE | Cambridge University Press, 2019 | 882 |
 | `beaujard_worlds_v2` | Philippe Beaujard | The Worlds of the Indian Ocean, Vol. 2: From the Seventh Century to the Fifteenth Century CE | Cambridge University Press, 2019 | 1,081 |
 | `anderson_history_spices` | Ian Anderson | The History and Natural History of Spices | The History Press, 2023 | 362 |
+| `asher_benjamin_tudela` | Benjamin of Tudela, trans. and ed. A. Asher | The Itinerary of Rabbi Benjamin of Tudela, Vol. I | A. Asher & Co., 1840 | 53 |
+| `schurz_manila_galleon` | William Lytle Schurz | The Manila Galleon (PhD thesis typescript) | University of California, 1915 | 173 |
+| `gibb_ibn_battuta_v1` | Ibn Battuta, trans. H. A. R. Gibb | The Travels of Ibn Battuta, A.D. 1325–1354, Vol. I | Cambridge University Press for the Hakluyt Society, 1958 | 55 |
+| `dunn_ibn_battuta` | Ross E. Dunn | The Adventures of Ibn Battuta: A Muslim Traveler of the 14th Century | Croom Helm, 1986 | 234 |
+| `reid_age_of_commerce_v1` | Anthony Reid | Southeast Asia in the Age of Commerce, 1450–1680, Vol. 1: The Lands below the Winds | Yale University Press, 1988 | 154 |
+| `konstam_spanish_galleon` | Angus Konstam | Spanish Galleon 1530–1690 | Osprey, 2004 | 21 |
+| `suryadinata_zheng_he` | Leo Suryadinata (ed.) | Admiral Zheng He and Southeast Asia | ISEAS / International Zheng He Society, 2005 | 109 |
+| `akamine_ryukyu_kingdom` | Mamoru Akamine, trans. Lina Terrell | The Ryukyu Kingdom: Cornerstone of East Asia | University of Hawai‘i Press, 2017 | 115 |
+| `abulafia_boundless_sea` | David Abulafia | The Boundless Sea: A Human History of the Oceans | Allen Lane, 2019 | 1,080 |
+| `benton_world_at_sea` | Lauren Benton and Nathan Perl-Rosenthal (eds) | A World at Sea: Maritime Practices and Global History | University of Pennsylvania Press, 2020 | 67 |
+| `villamar_portuguese_merchants` | Cuauhtémoc Villamar | Portuguese Merchants in the Manila Galleon System, 1565–1600 | Routledge, 2021 | 148 |
+| `smits_early_ryukyuan` | Gregory Smits | Early Ryukyuan History: A New Model | University of Hawai‘i Press, 2024 | 173 |
 
-Total: 4,658 routes, 12,890 route legs, 8,816 place records.
+Total: 7,040 routes, 18,866 route legs, 13,123 place records, 312 chapters.
+
+The table lists the first 12 books (added by 4 December 2026) and then the 12 added on 5 December 2026; the website sorts all 24 by year. `NEW_BOOKS_2026-12-05.md` in the project folder is the report on the second 12: full citations, which edition or copy was used, page-reference schemes and every judgment call. Read it before touching those books. In short:
+
+- Two of the new books are EPUBs (Abulafia, Benton); both cite printed pages taken from the e-book's page-break marks. The Abulafia PDF is in `_superseded/` and is not used.
+- Schurz is the 1915 thesis typescript as OCR page files in a zip; it cites scan leaves (`scan 139`) because its page numbers restart in every chapter. Benjamin of Tudela was OCR'd from a scan (`pipeline/ocr/tudela_ocr.pdf`).
+- `pipeline/scripts/prep_new_books.py` rebuilds the text files for the new 12, `make_new_manifests.py` their book and chapter lists, `verify_quotes.py` checks any extract file's structure and quotes against the page text (add `--ocr` for Tudela, Schurz, Gibb and Dunn), and `check_keys.py <book_id>` audits place codes within a book.
+- The site is also published at https://edgeoinnovations-resources.github.io/spice-trade-routes/ from the public repository `edgeoinnovations-resources/spice-trade-routes` (GitHub Pages deploys the `atlas` folder on every push to `main`). The repository holds the site, scripts and extracts but no book files or book text. Publish only when the owner asks.
 
 The years are those of the editions in the folder. Pires wrote around 1512–15; Beaujard's French original appeared in 2012. The owner was told this and has not asked for a change.
 
 ## What is in the folder
 
-- **The 12 PDFs.** Renamed to their titles at the owner's request. Do not rename or move them; `pipeline/books.json` refers to them by file name.
+- **The 24 book files.** Renamed to their titles at the owner's request. Do not rename or move them; `pipeline/books.json` refers to them by file name.
 - **`atlas/`** is the website.
   - `index.html`, `style.css`, `app.js`: the whole app, no build step.
   - `serve.py`: local server. Run `python3 atlas/serve.py` and open `http://127.0.0.1:8817`. Port 8765 is used by another app on this machine.
@@ -58,7 +77,7 @@ The years are those of the editions in the folder. Pires wrote around 1512–15;
   - `text/`: text extracted from each PDF, with a marker line at the start of every page. Chaudhuri was OCR'd.
   - `EXTRACTION_GUIDE.md`: the rules every extraction followed and the JSON format. Read this before touching the extracts.
   - `extract/<book_id>/<stem>.json`: one file per chapter with its places and routes. **This is the source of truth.** Everything in `atlas/data` is rebuilt from it.
-  - `gazetteer_seed.csv`: 109 shared places with trusted coordinates.
+  - `gazetteer_seed.csv`: 167 shared places with trusted coordinates.
   - `scripts/build_dataset.py`: rebuilds all of `atlas/data` from the extracts and writes `qa_report.txt`.
   - `scripts/router.py`: draws sea legs around land.
   - `scripts/merge_keys.py`: merges duplicate place codes within one book.

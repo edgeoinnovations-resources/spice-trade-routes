@@ -1,0 +1,2337 @@
+{
+  "book_id": "gibb_ibn_battuta_v1",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter I",
+    "title": "North-West Africa and Egypt",
+    "pdf_pages": [
+      32,
+      94
+    ],
+    "printed_pages": "8-70",
+    "summary": "Ibn Battuta leaves Tangier in June 1325 and travels overland by Tlemcen, Algiers, Bougie and Constantine to Tunis, then with the Hijaz pilgrim caravan along the coast road through Tripoli to Alexandria (April 1326). After the Delta towns and Cairo he goes up the Nile valley to Edfu and by camel across the desert to the Red Sea port of 'Aidhab, where war prevents the crossing to Jedda, and returns by Qus and the Nile to Cairo. Along the way the text records the insecurity of the Maghrib roads, Alexandria's port and its resident Christian traders, the Nile's shipping and riverside bazaars, and local export goods: Abyar cloth, Damietta bananas and buri fish, Ashmun pomegranates, Bush and Dalas linen, Bahnasa woollens, Mallawi sugar and Manfalut naida. Gibb's notes add that 'Aidhab was the terminal port of the Yemen and India trade until 1426 and show that the Delta tour was probably made on a later visit. No spices are named in this chapter.",
+    "period_label": "1325-26 (with notes back to the 11th c. and forward to 1426)",
+    "period_start": 1325,
+    "period_end": 1326
+  },
+  "places": [
+    {
+      "key": "tangier",
+      "name": "Tangier",
+      "historical_names": [
+        "Tanja"
+      ],
+      "modern_location": "Morocco",
+      "type": "port",
+      "lat": 35.77,
+      "lon": -5.8,
+      "coord_confidence": "exact",
+      "role": "Ibn Battuta's birthplace and the starting point of his journey; he left it alone on 2 Rajab 725 (June 1325) to make the Pilgrimage.",
+      "spices": [],
+      "pages": [
+        "p.8"
+      ],
+      "quote": {
+        "text": "My departure from Tangier, my birthplace, took place on Thursday the second of the month of God, Rajab the Unique",
+        "page": "p.8"
+      }
+    },
+    {
+      "key": "tlemcen",
+      "name": "Tlemcen",
+      "historical_names": [
+        "Tilimsan",
+        "Tlemsen"
+      ],
+      "modern_location": "Algeria",
+      "type": "inland_city",
+      "lat": 34.88,
+      "lon": -1.32,
+      "coord_confidence": "exact",
+      "role": "Zayyanid capital and first stop; here he fell in with two envoys of the sultan of Tunis returning east. Gibb notes it was noted for very fine woollen mantles.",
+      "spices": [],
+      "pages": [
+        "p.9-10",
+        "p.12"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "miliana",
+      "name": "Miliana",
+      "historical_names": [
+        "Milyana"
+      ],
+      "modern_location": "Algeria",
+      "type": "inland_city",
+      "lat": 36.305,
+      "lon": 2.227,
+      "coord_confidence": "exact",
+      "role": "Town in the Chelif valley where he overtook the Tunisian envoys and, after one of them died, joined a company of merchants from Tunis.",
+      "spices": [],
+      "pages": [
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "algiers",
+      "name": "Algiers",
+      "historical_names": [
+        "al-Jaza'ir"
+      ],
+      "modern_location": "Algeria",
+      "type": "port",
+      "lat": 36.775,
+      "lon": 3.06,
+      "coord_confidence": "exact",
+      "role": "The party camped outside it for some days; Gibb calls it then a place of minor importance. From here the road ran through the Mitija and the Mountain of Oaks.",
+      "spices": [],
+      "pages": [
+        "p.9-10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bougie",
+      "name": "Bougie (Bejaia)",
+      "historical_names": [
+        "Bijaya"
+      ],
+      "modern_location": "Bejaia, Algeria",
+      "type": "port",
+      "lat": 36.75,
+      "lon": 5.08,
+      "coord_confidence": "exact",
+      "role": "Frontier city of the Hafsid sultanate; its governor seized 3,000 gold dinars left by a Tunisian merchant who had died on the road.",
+      "spices": [],
+      "pages": [
+        "p.10-11"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "constantine",
+      "name": "Constantine",
+      "historical_names": [
+        "Qusantina"
+      ],
+      "modern_location": "Algeria",
+      "type": "inland_city",
+      "lat": 36.365,
+      "lon": 6.615,
+      "coord_confidence": "exact",
+      "role": "Halt on the road to Tunis, where the governor gave him a mantle of Ba'albek cloth with two gold dinars tied in it.",
+      "spices": [],
+      "pages": [
+        "p.12"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bone",
+      "name": "Bone (Annaba)",
+      "historical_names": [
+        "Buna"
+      ],
+      "modern_location": "Annaba, Algeria",
+      "type": "port",
+      "lat": 36.9,
+      "lon": 7.77,
+      "coord_confidence": "exact",
+      "role": "The Tunisian merchants were left here because of the dangers of the road; the rest pushed on night and day to Tunis (about 150 miles, per Gibb).",
+      "spices": [],
+      "pages": [
+        "p.12"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "tunis",
+      "name": "Tunis",
+      "historical_names": [],
+      "modern_location": "Tunisia",
+      "type": "port",
+      "lat": 36.81,
+      "lon": 10.18,
+      "coord_confidence": "exact",
+      "role": "Hafsid capital, where the Hijaz pilgrim caravan was organized and left in early November 1325 with Ibn Battuta as its qadi. Gibb calls it the chief cultural and commercial centre of north-west Africa.",
+      "spices": [],
+      "pages": [
+        "p.12-15"
+      ],
+      "quote": {
+        "text": "Tunis was under their rule the chief cultural and commercial centre of north-west Africa",
+        "page": "p.14"
+      }
+    },
+    {
+      "key": "sousse",
+      "name": "Sousse",
+      "historical_names": [
+        "Susa",
+        "Hadrumetum"
+      ],
+      "modern_location": "Tunisia",
+      "type": "port",
+      "lat": 35.825,
+      "lon": 10.64,
+      "coord_confidence": "exact",
+      "role": "Small pretty town on the seashore, first stage of the coast road from Tunis; chief city of the fertile Sahil plain (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.15"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sfax",
+      "name": "Sfax",
+      "historical_names": [
+        "Safaqus"
+      ],
+      "modern_location": "Tunisia",
+      "type": "port",
+      "lat": 34.74,
+      "lon": 10.76,
+      "coord_confidence": "exact",
+      "role": "Stage on the coast road; Gibb describes its tidal harbour channel with a wooden quay, and the verses quoted speak of travellers despoiled by 'the Christian and the Arab'.",
+      "spices": [],
+      "pages": [
+        "p.15-16"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "gabes",
+      "name": "Gabes",
+      "historical_names": [
+        "Qabis"
+      ],
+      "modern_location": "Tunisia",
+      "type": "port",
+      "lat": 33.88,
+      "lon": 10.1,
+      "coord_confidence": "exact",
+      "role": "The caravan stopped here over ten nights because of incessant rain.",
+      "spices": [],
+      "pages": [
+        "p.16-17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "tripoli_libya",
+      "name": "Tripoli (Libya)",
+      "historical_names": [
+        "Atrabulus"
+      ],
+      "modern_location": "Libya",
+      "type": "port",
+      "lat": 32.89,
+      "lon": 13.19,
+      "coord_confidence": "exact",
+      "role": "Reached under escort of a hundred horsemen and a troop of archers; the main caravan wintered here while Ibn Battuta went ahead with a party of Masmuda in January 1326.",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mislata",
+      "name": "Mislata",
+      "historical_names": [
+        "Rassamixar (per Gibb)"
+      ],
+      "modern_location": "Msallata area, Libya",
+      "type": "inland_city",
+      "lat": 32.58,
+      "lon": 14.04,
+      "coord_confidence": "approx",
+      "role": "First stage named east of Tripoli; Gibb identifies it with the Rassamixar (Porto Ligata) of the portolans.",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "misrata",
+      "name": "Misrata",
+      "historical_names": [
+        "Misurata"
+      ],
+      "modern_location": "Libya",
+      "type": "port",
+      "lat": 32.375,
+      "lon": 15.09,
+      "coord_confidence": "exact",
+      "role": "Stage on the Tripolitanian coast road.",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "surt",
+      "name": "Surt",
+      "historical_names": [
+        "Qusur Surt",
+        "Cavo di Sorta"
+      ],
+      "modern_location": "near Sirte, Libya",
+      "type": "port",
+      "lat": 31.21,
+      "lon": 16.6,
+      "coord_confidence": "approx",
+      "role": "Stage where camel-riding nomad Arabs tried to attack the party; already decayed in Idrisi's time (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.17"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [
+        "al-Iskandariya"
+      ],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Reached 5 April 1326. Its four gates include the Lote-tree gate, where the Maghrib road arrives, and the Rosetta gate; Ibn Battuta ranks its port with Quilon, Calicut, Sudaq and Zaitun. Christian (European) traders were resident: a quarrel between them and the Muslims in 1327 led to a riot, and Gibb links the authorities' protection of the merchants to Papal efforts to stop trade with Egypt.",
+      "spices": [],
+      "pages": [
+        "p.18-19",
+        "p.27-28"
+      ],
+      "quote": {
+        "text": "among all the ports in the world I have seen none to equal it, except the ports of Kawlam [Quilon] and Qallqut [Calicut] in India",
+        "page": "p.19"
+      }
+    },
+    {
+      "key": "tarawja",
+      "name": "Tarawja (Kom Torouga)",
+      "historical_names": [],
+      "modern_location": "Beheira, Egypt",
+      "type": "inland_city",
+      "lat": 30.93,
+      "lon": 30.17,
+      "coord_confidence": "approx",
+      "role": "Large village half a day from Alexandria whose taxation yielded 72,000 gold dinars.",
+      "spices": [],
+      "pages": [
+        "p.29"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "damanhur",
+      "name": "Damanhur",
+      "historical_names": [],
+      "modern_location": "Beheira, Egypt",
+      "type": "inland_city",
+      "lat": 31.04,
+      "lon": 30.47,
+      "coord_confidence": "exact",
+      "role": "Metropolis of the Buhaira district, yielding large revenues.",
+      "spices": [],
+      "pages": [
+        "p.30"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "fuwwa",
+      "name": "Fuwwa",
+      "historical_names": [
+        "Fawwa"
+      ],
+      "modern_location": "Kafr el-Sheikh, Egypt",
+      "type": "inland_city",
+      "lat": 31.2,
+      "lon": 30.55,
+      "coord_confidence": "exact",
+      "role": "Town on the Rosetta branch with many orchards and valuable products; at one time a commercial rival of Rosetta (Gibb). Shaikh al-Murshidi's retreat lay across a canal from it.",
+      "spices": [],
+      "pages": [
+        "p.30"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nahrariya",
+      "name": "al-Nahrariya",
+      "historical_names": [
+        "al-Nahririyah"
+      ],
+      "modern_location": "Gharbia, Egypt",
+      "type": "inland_city",
+      "lat": 30.88,
+      "lon": 30.8,
+      "coord_confidence": "approx",
+      "role": "Recently built town with fine bazaars; Ibn Duqmaq (cited by Gibb) mentions its markets, hostelries and wealthy merchants.",
+      "spices": [],
+      "pages": [
+        "p.32"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "abyar",
+      "name": "Abyar (Ibyar)",
+      "historical_names": [
+        "Ebyar"
+      ],
+      "modern_location": "Gharbia, Egypt",
+      "type": "inland_city",
+      "lat": 30.86,
+      "lon": 30.84,
+      "coord_confidence": "approx",
+      "role": "Town across the Nile from al-Nahrariya, manufacturing fine cloths that fetch a high price in Syria, Iraq and Cairo; Ibn Duqmaq prices its linen cloaks at over 100 dirhams.",
+      "spices": [],
+      "pages": [
+        "p.32-33"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mahalla_kubra",
+      "name": "al-Mahalla al-Kubra",
+      "historical_names": [
+        "al-Mahalla al-Kabira"
+      ],
+      "modern_location": "Gharbia, Egypt",
+      "type": "inland_city",
+      "lat": 30.97,
+      "lon": 31.17,
+      "coord_confidence": "exact",
+      "role": "Important Delta town with a chief qadi and governor-general; Gibb calls it one of the chief centres of the textile trade.",
+      "spices": [],
+      "pages": [
+        "p.34",
+        "p.40"
+      ],
+      "quote": {
+        "text": "at this time one of the chief centres of the textile trade",
+        "page": "p.34"
+      }
+    },
+    {
+      "key": "burullus",
+      "name": "al-Burullus (Baltim)",
+      "historical_names": [
+        "al-Burlus",
+        "Maltin"
+      ],
+      "modern_location": "Kafr el-Sheikh, Egypt",
+      "type": "region",
+      "lat": 31.55,
+      "lon": 31.09,
+      "coord_confidence": "approx",
+      "role": "Coastal 'land of the ascetics' a day from al-Mahalla, abounding in date palms, fruit, sea fowl and the buri mullet. Ibn Battuta confuses its lake with the Lake of Tinnis (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.34-35"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "tinnis",
+      "name": "Tinnis",
+      "historical_names": [
+        "Tanis"
+      ],
+      "modern_location": "Lake Manzala, Egypt",
+      "type": "island",
+      "lat": 31.2,
+      "lon": 32.23,
+      "coord_confidence": "exact",
+      "role": "Formerly a great town, now in ruins; Gibb notes it was the chief seat of Egyptian weaving in the 10th-11th centuries and was destroyed in 1227.",
+      "spices": [],
+      "pages": [
+        "p.35"
+      ],
+      "quote": {
+        "text": "was in the tenth and eleventh centuries the chief seat of the weaving industry in Egypt",
+        "page": "p.35"
+      }
+    },
+    {
+      "key": "damietta",
+      "name": "Damietta",
+      "historical_names": [
+        "Dimyat"
+      ],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.42,
+      "lon": 31.81,
+      "coord_confidence": "exact",
+      "role": "Nile-mouth city rebuilt inland after the Crusade of St Louis and kept as a guarded naval base: no one could leave without the governor's seal. It sent bananas to Cairo by boat and exported the buri fish to Syria, Anatolia and Cairo; sea-fowl and buffalo-milk products were sold there.",
+      "spices": [],
+      "pages": [
+        "p.36-39"
+      ],
+      "quote": {
+        "text": "which is exported from there to Syria, Anatolia, and Cairo",
+        "page": "p.37"
+      }
+    },
+    {
+      "key": "fariskur",
+      "name": "Fariskur",
+      "historical_names": [],
+      "modern_location": "Damietta governorate, Egypt",
+      "type": "inland_city",
+      "lat": 31.33,
+      "lon": 31.71,
+      "coord_confidence": "exact",
+      "role": "Town on the Nile bank, first stage south of Damietta.",
+      "spices": [],
+      "pages": [
+        "p.40"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ashmun_rumman",
+      "name": "Ashmun al-Rumman",
+      "historical_names": [
+        "Ushmum Tanah"
+      ],
+      "modern_location": "Dakahlia, Egypt",
+      "type": "inland_city",
+      "lat": 31.09,
+      "lon": 31.6,
+      "coord_confidence": "approx",
+      "role": "Large old town on a Nile canal with a wooden bridge by which all vessels anchor; its pomegranates are exported to Cairo.",
+      "spices": [],
+      "pages": [
+        "p.40"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "samannud",
+      "name": "Samannud",
+      "historical_names": [],
+      "modern_location": "Gharbia, Egypt",
+      "type": "inland_city",
+      "lat": 30.96,
+      "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "Nile-bank town with much shipping and fine markets, where Ibn Battuta took ship upstream for Cairo.",
+      "spices": [],
+      "pages": [
+        "p.40"
+      ],
+      "quote": {
+        "text": "which is on the bank of the Nile, and has much shipping and fine markets",
+        "page": "p.40"
+      }
+    },
+    {
+      "key": "cairo",
+      "name": "Cairo",
+      "historical_names": [
+        "Misr",
+        "al-Qahira",
+        "al-Fustat"
+      ],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04,
+      "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "Mamluk capital and hub of Nile traffic: said to have 12,000 water-carriers, 30,000 hirers of mules and donkeys and 36,000 Nile vessels. Produce of the Delta and Upper Egypt (bananas, pomegranates, fish, naida, cloth) is sent to its bazaars, and the Mahmil procession here starts preparations for the annual pilgrim caravan.",
+      "spices": [],
+      "pages": [
+        "p.41-42",
+        "p.58-59"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bush",
+      "name": "Bush",
+      "historical_names": [],
+      "modern_location": "Beni Suef, Egypt",
+      "type": "inland_city",
+      "lat": 29.15,
+      "lon": 31.13,
+      "coord_confidence": "exact",
+      "role": "Chief centre of the Egyptian linen industry, exporting to all Egypt and to Ifriqiya; it lies at the outlet of the flax-growing Fayyum (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.60"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "dalas",
+      "name": "Dalas",
+      "historical_names": [],
+      "modern_location": "Beni Suef, Egypt",
+      "type": "inland_city",
+      "lat": 29.19,
+      "lon": 31.13,
+      "coord_confidence": "approx",
+      "role": "Linen centre like Bush, exporting to Egypt and Ifriqiya; Gibb notes it actually lies north of Bush and that Idrisi knew it for iron manufactures.",
+      "spices": [],
+      "pages": [
+        "p.60-61"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "biba",
+      "name": "Biba",
+      "historical_names": [
+        "Bibba al-Kubra"
+      ],
+      "modern_location": "Beni Suef, Egypt",
+      "type": "inland_city",
+      "lat": 28.92,
+      "lon": 30.98,
+      "coord_confidence": "exact",
+      "role": "Stage on the west-bank road, 15 miles south of Beni Suef.",
+      "spices": [],
+      "pages": [
+        "p.61"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bahnasa",
+      "name": "al-Bahnasa",
+      "historical_names": [
+        "Oxyrhynchus"
+      ],
+      "modern_location": "Minya, Egypt",
+      "type": "inland_city",
+      "lat": 28.535,
+      "lon": 30.66,
+      "coord_confidence": "exact",
+      "role": "Large town with extensive gardens where excellent woollen fabrics are manufactured.",
+      "spices": [],
+      "pages": [
+        "p.61"
+      ],
+      "quote": {
+        "text": "in which are manufactured excellent woollen fabrics",
+        "page": "p.61"
+      }
+    },
+    {
+      "key": "minya",
+      "name": "Minya (Munyat Ibn Khasib)",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 28.1,
+      "lon": 30.75,
+      "coord_confidence": "exact",
+      "role": "Nile-bank town said to excel all others of the Sa'id; Ibn Duqmaq (via Gibb) credits it with markets and textiles yielding 1,000 dirhams a day in taxes.",
+      "spices": [],
+      "pages": [
+        "p.61-63"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mallawi",
+      "name": "Mallawi (Manlawi)",
+      "historical_names": [],
+      "modern_location": "Minya, Egypt",
+      "type": "inland_city",
+      "lat": 27.73,
+      "lon": 30.84,
+      "coord_confidence": "exact",
+      "role": "Small town two miles from the Nile with eleven sugar presses.",
+      "spices": [],
+      "pages": [
+        "p.63-64"
+      ],
+      "quote": {
+        "text": "In this town there are eleven sugar presses",
+        "page": "p.63"
+      }
+    },
+    {
+      "key": "manfalut",
+      "name": "Manfalut",
+      "historical_names": [],
+      "modern_location": "Asyut, Egypt",
+      "type": "inland_city",
+      "lat": 27.31,
+      "lon": 30.97,
+      "coord_confidence": "exact",
+      "role": "Nile-bank town making the wheat 'honey' called naida, sold in the bazaars of Cairo; a pulpit being shipped up the Nile for Mecca stopped here.",
+      "spices": [],
+      "pages": [
+        "p.64"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "asyut",
+      "name": "Asyut",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 27.18,
+      "lon": 31.18,
+      "coord_confidence": "exact",
+      "role": "Handsome town with choice bazaars.",
+      "spices": [],
+      "pages": [
+        "p.64-65"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "akhmim",
+      "name": "Akhmim",
+      "historical_names": [
+        "Ikhmim"
+      ],
+      "modern_location": "Sohag, Egypt",
+      "type": "inland_city",
+      "lat": 26.56,
+      "lon": 31.75,
+      "coord_confidence": "exact",
+      "role": "Solidly built town known for its ancient temple (berba).",
+      "spices": [],
+      "pages": [
+        "p.65-66"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hu",
+      "name": "Hu",
+      "historical_names": [
+        "Diospolis Parva"
+      ],
+      "modern_location": "Qena, Egypt",
+      "type": "inland_city",
+      "lat": 26.02,
+      "lon": 32.28,
+      "coord_confidence": "exact",
+      "role": "Large Nile-bank town where a sharif foretold that Ibn Battuta would not reach Mecca by way of Jedda on this attempt.",
+      "spices": [],
+      "pages": [
+        "p.66"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "qina",
+      "name": "Qina",
+      "historical_names": [
+        "Qena"
+      ],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 26.16,
+      "lon": 32.72,
+      "coord_confidence": "exact",
+      "role": "Small place with agreeable bazaars.",
+      "spices": [],
+      "pages": [
+        "p.66"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "qus",
+      "name": "Qus",
+      "historical_names": [],
+      "modern_location": "Qena, Egypt",
+      "type": "inland_city",
+      "lat": 25.915,
+      "lon": 32.76,
+      "coord_confidence": "exact",
+      "role": "Large town, seat of the governors of the Sa'id, with elegant bazaars; the Nile terminus of the desert road from 'Aidhab, from which Ibn Battuta sailed to Cairo in eight nights.",
+      "spices": [],
+      "pages": [
+        "p.66-67",
+        "p.69"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "luxor",
+      "name": "Luxor",
+      "historical_names": [
+        "al-Aqsur"
+      ],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 25.69,
+      "lon": 32.64,
+      "coord_confidence": "exact",
+      "role": "Pretty little place with the tomb of Abu'l-Hajjaj.",
+      "spices": [],
+      "pages": [
+        "p.67"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "armant",
+      "name": "Armant",
+      "historical_names": [],
+      "modern_location": "Luxor governorate, Egypt",
+      "type": "inland_city",
+      "lat": 25.62,
+      "lon": 32.54,
+      "coord_confidence": "exact",
+      "role": "Small Nile-bank town with fruit gardens.",
+      "spices": [],
+      "pages": [
+        "p.67"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "esna",
+      "name": "Esna",
+      "historical_names": [
+        "Asna",
+        "Isna"
+      ],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 25.29,
+      "lon": 32.55,
+      "coord_confidence": "exact",
+      "role": "Large town with good bazaars; its district was noted for dates and raisins (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.67-68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "edfu",
+      "name": "Edfu",
+      "historical_names": [
+        "Adfu"
+      ],
+      "modern_location": "Aswan governorate, Egypt",
+      "type": "inland_city",
+      "lat": 24.98,
+      "lon": 32.87,
+      "coord_confidence": "exact",
+      "role": "Town where he crossed the Nile to al-'Atwani and hired camels from the Daghim Arabs for the desert crossing to 'Aidhab.",
+      "spices": [],
+      "pages": [
+        "p.68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "humaithira",
+      "name": "Humaithira",
+      "historical_names": [],
+      "modern_location": "Eastern Desert, Egypt",
+      "type": "inland_city",
+      "lat": 24.2,
+      "lon": 34.63,
+      "coord_confidence": "exact",
+      "role": "Brackish well in the desert of 'Aidhab, infested with hyenas, where the saint al-Shadhili died on his way to the Pilgrimage and where Ibn Battuta's party camped.",
+      "spices": [],
+      "pages": [
+        "p.24-25",
+        "p.68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aidhab",
+      "name": "'Aidhab",
+      "historical_names": [
+        "Aydhab"
+      ],
+      "modern_location": "Halaib area, Red Sea coast (Egypt/Sudan)",
+      "type": "port",
+      "lat": 22.33,
+      "lon": 36.49,
+      "coord_confidence": "exact",
+      "role": "Red Sea port of the Bujah, reached in fifteen days from Edfu; one-third belonged to the Mamluk sultan and two-thirds to the Bujah king al-Hadrabi. Fish and milk were local, dates and grain came from Upper Egypt. Gibb: terminal port for the sea trade with Yemen and India from the 11th to the 14th century, destroyed in 1426 and replaced by Suakin. In 1326 the Bujah king had sunk the ships, so the crossing was impossible.",
+      "spices": [],
+      "pages": [
+        "p.25",
+        "p.66",
+        "p.68-69"
+      ],
+      "quote": {
+        "text": "One-third of the city belongs to [the Sultan of Egypt] al-Malik al-Nasir",
+        "page": "p.69"
+      }
+    },
+    {
+      "key": "suakin",
+      "name": "Suakin",
+      "historical_names": [
+        "Sawakin"
+      ],
+      "modern_location": "Sudan",
+      "type": "port",
+      "lat": 19.11,
+      "lon": 37.33,
+      "coord_confidence": "exact",
+      "role": "Rival Red Sea port that took the place of 'Aidhab after its destruction in 1426 (Gibb's note).",
+      "spices": [],
+      "pages": [
+        "p.68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "first_cataract",
+      "name": "Aswan",
+      "historical_names": [
+        "Uswan",
+        "Assuan"
+      ],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 24.09,
+      "lon": 32.89,
+      "coord_confidence": "exact",
+      "role": "Named as the upper end of the continuous series of Nile-side bazaars running from Alexandria through Cairo.",
+      "spices": [],
+      "pages": [
+        "p.40"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "jeddah",
+      "name": "Jeddah",
+      "historical_names": [
+        "Judda"
+      ],
+      "modern_location": "Saudi Arabia",
+      "type": "port",
+      "lat": 21.49,
+      "lon": 39.19,
+      "coord_confidence": "exact",
+      "role": "Port of Mecca on the 'sea of Judda' (Red Sea), the intended landing of pilgrims crossing from 'Aidhab.",
+      "spices": [],
+      "pages": [
+        "p.25",
+        "p.64",
+        "p.66"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mecca",
+      "name": "Mecca",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "inland_city",
+      "lat": 21.42,
+      "lon": 39.83,
+      "coord_confidence": "exact",
+      "role": "Goal of the Pilgrimage and of the Egyptian pilgrim caravan with its Mahmil.",
+      "spices": [],
+      "pages": [
+        "p.8",
+        "p.53",
+        "p.58-59",
+        "p.64"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "india_west_coast",
+      "name": "India (west coast, generic)",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 73.0,
+      "coord_confidence": "region",
+      "role": "India is named by Gibb as the far end of the maritime trade that terminated at 'Aidhab; no Indian port is named in that note.",
+      "spices": [],
+      "pages": [
+        "p.68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "yemen",
+      "name": "Yemen",
+      "historical_names": [
+        "al-Yaman"
+      ],
+      "modern_location": "Yemen",
+      "type": "region",
+      "lat": 15.0,
+      "lon": 44.5,
+      "coord_confidence": "region",
+      "role": "Named with India as the partner of 'Aidhab's maritime trade (Gibb's note).",
+      "spices": [],
+      "pages": [
+        "p.68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "levant",
+      "name": "Syria (Levant coast)",
+      "historical_names": [
+        "al-Sham"
+      ],
+      "modern_location": "Syria / Lebanon",
+      "type": "region",
+      "lat": 34.5,
+      "lon": 35.9,
+      "coord_confidence": "region",
+      "role": "Destination of Damietta's exported buri fish and a market for the fine cloths of Abyar.",
+      "spices": [],
+      "pages": [
+        "p.33",
+        "p.37"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ifriqiya",
+      "name": "Ifriqiya ('Africa')",
+      "historical_names": [],
+      "modern_location": "Tunisia and eastern Algeria",
+      "type": "region",
+      "lat": 35.7,
+      "lon": 10.1,
+      "coord_confidence": "region",
+      "role": "Gibb glosses Ibn Battuta's 'Africa' as Ifriqiya; the linens of Bush and Dalas were exported there.",
+      "spices": [],
+      "pages": [
+        "p.10",
+        "p.60-61"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_ib_tangier_tunis",
+      "name": "Ibn Battuta: Tangier to Tunis overland",
+      "route_kind": "voyage",
+      "waypoints": [
+        "tangier",
+        "tlemcen",
+        "miliana",
+        "algiers",
+        "bougie",
+        "constantine",
+        "bone",
+        "tunis"
+      ],
+      "legs": [
+        {
+          "from": "tangier",
+          "to": "tlemcen",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "tlemcen",
+          "to": "miliana",
+          "mode": "land",
+          "note": "rode fast to overtake the Tunisian envoys"
+        },
+        {
+          "from": "miliana",
+          "to": "algiers",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "algiers",
+          "to": "bougie",
+          "mode": "land",
+          "note": "through the Mitija and the Mountain of Oaks"
+        },
+        {
+          "from": "bougie",
+          "to": "constantine",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "constantine",
+          "to": "bone",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "bone",
+          "to": "tunis",
+          "mode": "land",
+          "note": "pushed on night and day, about 150 miles (Gibb)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta",
+        "envoys of the sultan of Tunis",
+        "merchants from Tunis"
+      ],
+      "vessels": [],
+      "seasonality": "Left Tangier in June 1325, in the summer heats; in Tunis by the feast ending Ramadan",
+      "duration": "",
+      "method": "Overland travel on an ass, first alone, then with returning Hafsid envoys and a company of Tunisian merchants; travelling light and fast east of Bougie for fear of roving Arabs.",
+      "period_label": "June-September 1325",
+      "period_start": 1325,
+      "period_end": 1325,
+      "summary": "Ibn Battuta left Tangier alone on 2 Rajab 725 to make the Pilgrimage. From Tlemcen he rode after two envoys of the sultan of Tunis, overtook them at Miliana, and went on with a company of Tunisian merchants by Algiers, Bougie, Constantine and Bone to Tunis. The merchants were left at Bone because of the dangers of the road.",
+      "evidence": "explicit",
+      "pages": [
+        "p.8-12"
+      ],
+      "quotes": [
+        {
+          "text": "My departure from Tangier, my birthplace, took place on Thursday the second of the month of God, Rajab the Unique",
+          "page": "p.8"
+        },
+        {
+          "text": "I left them at this point and pursued my journey with a company of merchants from Tunis",
+          "page": "p.10"
+        }
+      ]
+    },
+    {
+      "key": "ch01_ib_tunis_alexandria",
+      "name": "Ibn Battuta: Tunis to Alexandria with the pilgrim caravan",
+      "route_kind": "voyage",
+      "waypoints": [
+        "tunis",
+        "sousse",
+        "sfax",
+        "gabes",
+        "tripoli_libya",
+        "mislata",
+        "misrata",
+        "surt",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "tunis",
+          "to": "sousse",
+          "mode": "land",
+          "note": "the coast road"
+        },
+        {
+          "from": "sousse",
+          "to": "sfax",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sfax",
+          "to": "gabes",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "gabes",
+          "to": "tripoli_libya",
+          "mode": "land",
+          "note": "escorted by a hundred or more horsemen"
+        },
+        {
+          "from": "tripoli_libya",
+          "to": "mislata",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "mislata",
+          "to": "misrata",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "misrata",
+          "to": "surt",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "surt",
+          "to": "alexandria",
+          "mode": "land",
+          "note": "through the ghaba, the fort of Barsis, Qubbat Sallam and Qasr al-Za'afiya (unidentified)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta",
+        "Maghribi pilgrim caravan (men of Masmuda)"
+      ],
+      "vessels": [],
+      "seasonality": "Left Tunis early November 1325; left Tripoli early January 1326 while the main caravan waited there for fear of cold and rain; Alexandria 5 April 1326",
+      "duration": "about five months",
+      "method": "Travel with the organized Hijaz pilgrim caravan along the coast road, Ibn Battuta acting as its qadi and later leading an advance party under a flag.",
+      "period_label": "November 1325 - April 1326",
+      "period_start": 1325,
+      "period_end": 1326,
+      "summary": "The Hijaz caravan left Tunis by the coast road through Sousse, Sfax and Gabes to Tripoli. Ibn Battuta went ahead from Tripoli with a party of Masmuda through Mislata, Misrata and Qusur Surt, was rejoined by the main caravan at Qubbat Sallam, and reached Alexandria on 1 First Jumada 726. Gibb notes the text understates the Tunis-Sousse distance (40 miles for about 85).",
+      "evidence": "explicit",
+      "pages": [
+        "p.15-18"
+      ],
+      "quotes": [
+        {
+          "text": "following the coast road, and came to the township of Susa, which is small but pretty and built on the seashore",
+          "page": "p.15"
+        },
+        {
+          "text": "We passed through Mislata, Misrata, and Qusur Surt",
+          "page": "p.17"
+        }
+      ]
+    },
+    {
+      "key": "ch01_ib_alexandria_cairo",
+      "name": "Ibn Battuta: Alexandria through the Delta to Cairo",
+      "route_kind": "voyage",
+      "waypoints": [
+        "alexandria",
+        "tarawja",
+        "damanhur",
+        "fuwwa",
+        "nahrariya",
+        "abyar",
+        "mahalla_kubra",
+        "burullus",
+        "damietta",
+        "fariskur",
+        "ashmun_rumman",
+        "samannud",
+        "cairo"
+      ],
+      "legs": [
+        {
+          "from": "alexandria",
+          "to": "tarawja",
+          "mode": "land",
+          "note": "half a day's journey"
+        },
+        {
+          "from": "tarawja",
+          "to": "damanhur",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "damanhur",
+          "to": "fuwwa",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "fuwwa",
+          "to": "nahrariya",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "nahrariya",
+          "to": "abyar",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "abyar",
+          "to": "mahalla_kubra",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "mahalla_kubra",
+          "to": "burullus",
+          "mode": "land",
+          "note": "a day's journey from al-Mahalla"
+        },
+        {
+          "from": "burullus",
+          "to": "damietta",
+          "mode": "land",
+          "note": "through a sandy region"
+        },
+        {
+          "from": "damietta",
+          "to": "fariskur",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "fariskur",
+          "to": "ashmun_rumman",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "ashmun_rumman",
+          "to": "samannud",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "samannud",
+          "to": "cairo",
+          "mode": "river",
+          "note": "by ship up the Nile"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [
+        "Nile boat"
+      ],
+      "seasonality": "Presented as spring 1326; al-Murshidi visited 'during the summer heats'",
+      "duration": "",
+      "method": "Overland from town to town visiting scholars and saints, then by Nile boat from Samannud.",
+      "period_label": "1326 as narrated (Delta circuit probably on a later visit)",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "As narrated, Ibn Battuta went from Alexandria to visit Shaikh al-Murshidi near Fuwwa and then toured the Delta towns to Damietta before sailing up the Nile from Samannud to Cairo. Gibb shows this is an artificial compilation: the dates leave no room for it in 1326, so Abyar and most of the following towns were visited on one of his later journeys between Alexandria and Cairo.",
+      "evidence": "explicit",
+      "pages": [
+        "p.29-41"
+      ],
+      "quotes": [
+        {
+          "text": "I set out then from the city of Alexandria to seek this shaikh (God profit us by him), and came to the village of Tarawja",
+          "page": "p.29"
+        },
+        {
+          "text": "Altogether he travelled between Alexandria and Cairo some three or four times, and it must have been on one of these later occasions that he visited Abyar and most, if not all, of the following towns.",
+          "page": "p.33"
+        }
+      ]
+    },
+    {
+      "key": "ch01_ib_cairo_aidhab",
+      "name": "Ibn Battuta: Cairo through Upper Egypt to 'Aidhab",
+      "route_kind": "voyage",
+      "waypoints": [
+        "cairo",
+        "bush",
+        "dalas",
+        "biba",
+        "bahnasa",
+        "minya",
+        "mallawi",
+        "manfalut",
+        "asyut",
+        "akhmim",
+        "hu",
+        "qina",
+        "qus",
+        "luxor",
+        "armant",
+        "esna",
+        "edfu",
+        "humaithira",
+        "aidhab"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "bush",
+          "mode": "land",
+          "note": "by Dair al-Tin and Munyat al-Qa'id"
+        },
+        {
+          "from": "bush",
+          "to": "dalas",
+          "mode": "land",
+          "note": "order as printed; Gibb notes Dalas lies north of Bush"
+        },
+        {
+          "from": "dalas",
+          "to": "biba",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "biba",
+          "to": "bahnasa",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "bahnasa",
+          "to": "minya",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "minya",
+          "to": "mallawi",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "mallawi",
+          "to": "manfalut",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "manfalut",
+          "to": "asyut",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "asyut",
+          "to": "akhmim",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "akhmim",
+          "to": "hu",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "hu",
+          "to": "qina",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "qina",
+          "to": "qus",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "qus",
+          "to": "luxor",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "luxor",
+          "to": "armant",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "armant",
+          "to": "esna",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "esna",
+          "to": "edfu",
+          "mode": "land",
+          "note": "a day and a night through desert country"
+        },
+        {
+          "from": "edfu",
+          "to": "humaithira",
+          "mode": "land",
+          "note": "Nile crossed to al-'Atwani; camels hired from the Daghim Arabs"
+        },
+        {
+          "from": "humaithira",
+          "to": "aidhab",
+          "mode": "land",
+          "note": "fifteen days from Edfu in all"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta",
+        "Daghim Arabs (hired camels)"
+      ],
+      "vessels": [],
+      "seasonality": "Left Cairo about 20 May 1326 (Gibb)",
+      "duration": "about 18 days Cairo-Edfu (Gibb's estimate), then 15 days Edfu-'Aidhab",
+      "method": "By land along the west bank of the Nile (Gibb), then by hired camels across the Eastern Desert, intending to cross the Red Sea to Jedda.",
+      "period_label": "May-June 1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "Ibn Battuta set out 'by the route of the Sa'id' to cross to the Hijaz, passing the linen towns of Bush and Dalas and the Nile towns as far as Edfu. There he crossed the river, hired camels from Daghim Arabs and in fifteen days, camping at Humaithira, reached 'Aidhab. The Bujah king was at war with the sultan's troops and had sunk the ships, so he could not cross.",
+      "evidence": "explicit",
+      "pages": [
+        "p.59-69"
+      ],
+      "quotes": [
+        {
+          "text": "we hired camels from there and set out with a party of Arabs, known as Daghim (or Dughaim), through a desert totally devoid of settlements but quite safe for travelling",
+          "page": "p.68"
+        },
+        {
+          "text": "At length, after travelling for fifteen days [through the desert], we reached the town of ‘Aidhab",
+          "page": "p.68"
+        }
+      ]
+    },
+    {
+      "key": "ch01_ib_aidhab_cairo",
+      "name": "Ibn Battuta: return from 'Aidhab to Qus and down the Nile to Cairo",
+      "route_kind": "voyage",
+      "waypoints": [
+        "aidhab",
+        "qus",
+        "cairo"
+      ],
+      "legs": [
+        {
+          "from": "aidhab",
+          "to": "qus",
+          "mode": "land",
+          "note": "back across the desert with the same Arabs and camels"
+        },
+        {
+          "from": "qus",
+          "to": "cairo",
+          "mode": "river",
+          "note": "down the Nile in the flood season, eight nights"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "provisions sold off at 'Aidhab"
+        ]
+      },
+      "carriers": [
+        "Ibn Battuta",
+        "Daghim Arabs"
+      ],
+      "vessels": [
+        "Nile boat"
+      ],
+      "seasonality": "Nile flood season; Cairo about 15 July 1326 (Gibb)",
+      "duration": "at least fifteen days 'Aidhab-Qus (Gibb); eight nights Qus-Cairo",
+      "method": "Camel caravan to the Nile at Qus, then river passage downstream.",
+      "period_label": "June-July 1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "Unable to make the sea crossing, the party sold its provisions, returned to Upper Egypt with the Arabs from whom they had hired camels, and from Qus sailed down the Nile in flood, reaching Cairo after eight nights.",
+      "evidence": "explicit",
+      "pages": [
+        "p.69"
+      ],
+      "quotes": [
+        {
+          "text": "We sailed thence down the Nile (it was the flood season), and after a passage of eight nights from Qus arrived at Cairo.",
+          "page": "p.69"
+        }
+      ]
+    },
+    {
+      "key": "ch01_maghrib_hajj_caravan",
+      "name": "Maghrib pilgrim caravan road, Tunis to Alexandria",
+      "route_kind": "trade",
+      "waypoints": [
+        "tunis",
+        "sousse",
+        "sfax",
+        "gabes",
+        "tripoli_libya",
+        "misrata",
+        "surt",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "tunis",
+          "to": "sousse",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sousse",
+          "to": "sfax",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sfax",
+          "to": "gabes",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "gabes",
+          "to": "tripoli_libya",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "tripoli_libya",
+          "to": "misrata",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "misrata",
+          "to": "surt",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "surt",
+          "to": "alexandria",
+          "mode": "land",
+          "note": "the Maghrib road enters Alexandria by the gate of the Lote-tree"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Maghribi pilgrims",
+        "caravan shaikh Abu Ya'qub al-Susi",
+        "merchants of Tunis"
+      ],
+      "vessels": [],
+      "seasonality": "Caravan organized after the feast ending Ramadan; left Tunis in the last days of Dhu'l-Qa'da; main body waited at Tripoli through the cold and rain",
+      "duration": "",
+      "method": "Annual organized pilgrim caravan under a shaikh with its own qadi, escorted by horsemen and archers against nomad Arabs; merchants used the same road west of Tunis but were left behind where it was dangerous.",
+      "period_label": "1325-26",
+      "period_start": 1325,
+      "period_end": 1326,
+      "summary": "The chapter describes the road itself as well as Ibn Battuta's use of it: a caravan 'for the noble Hijaz' was organized at Tunis with a shaikh and a qadi and followed the coast road to Tripoli and on to Alexandria, where the Maghrib road ends at the Lote-tree gate. Security was the dominant concern, with roving Arabs on land and Christian corsairs on the coast (Gibb).",
+      "evidence": "explicit",
+      "pages": [
+        "p.11-12",
+        "p.15-18"
+      ],
+      "quotes": [
+        {
+          "text": "Some time later the caravan [of pilgrims] for the noble Hijaz was organized",
+          "page": "p.15"
+        },
+        {
+          "text": "There was also in the caravan a troop of archers, with the result that the roving Arabs, in fear of them, avoided their vicinity",
+          "page": "p.17"
+        }
+      ]
+    },
+    {
+      "key": "ch01_upper_egypt_hajj_route",
+      "name": "Upper Egypt pilgrim route: up the Nile, across the desert of 'Aidhab and over the sea of Judda",
+      "route_kind": "trade",
+      "waypoints": [
+        "cairo",
+        "edfu",
+        "humaithira",
+        "aidhab",
+        "jeddah",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "edfu",
+          "mode": "river",
+          "note": "up the Nile (the pulpit for Mecca was sent by boat)"
+        },
+        {
+          "from": "edfu",
+          "to": "humaithira",
+          "mode": "land",
+          "note": "desert of 'Aidhab"
+        },
+        {
+          "from": "humaithira",
+          "to": "aidhab",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "aidhab",
+          "to": "jeddah",
+          "mode": "sea_open",
+          "note": "across the sea of Judda (Red Sea)"
+        },
+        {
+          "from": "jeddah",
+          "to": "mecca",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "pulpit (mimbar) for the Sacred Mosque",
+          "pilgrims' provisions"
+        ]
+      },
+      "carriers": [
+        "pilgrims",
+        "Sultan al-Malik al-Nasir's vessel"
+      ],
+      "vessels": [
+        "Nile vessel",
+        "Red Sea ship"
+      ],
+      "seasonality": "al-Shadhili travelled so as to be at Mecca from Rajab until the Pilgrimage",
+      "duration": "",
+      "method": "Pilgrim and freight route: Nile boat to Upper Egypt, camel across the Eastern Desert, ship across the Red Sea to Jedda.",
+      "period_label": "13th-14th c.",
+      "period_start": 1250,
+      "period_end": 1326,
+      "summary": "The saint al-Shadhili (d. 1258) went on pilgrimage every year through Upper Egypt and across the sea of Judda, returning by the main pilgrim road; he died at Humaithira in the desert of 'Aidhab. Al-Malik al-Nasir likewise ordered a pulpit for Mecca to be taken up the Nile for shipment across the sea of Judda. This is the route Ibn Battuta himself attempted in 1326. The Nile landing is not fixed by the text; Edfu is where Ibn Battuta left the river.",
+      "evidence": "explicit",
+      "pages": [
+        "p.24-25",
+        "p.59",
+        "p.64",
+        "p.66"
+      ],
+      "quotes": [
+        {
+          "text": "He made a journey every year, as we have just said, through Upper Egypt and across the sea of Judda [Red Sea]",
+          "page": "p.25"
+        },
+        {
+          "text": "he gave orders that it should be taken up the Nile, in order to be transported to the sea of Judda, and then on to Mecca",
+          "page": "p.64"
+        }
+      ]
+    },
+    {
+      "key": "ch01_aidhab_india_trade",
+      "name": "'Aidhab as terminal port of the Yemen and India trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "india_west_coast",
+        "bab_el_mandeb",
+        "aidhab"
+      ],
+      "legs": [
+        {
+          "from": "india_west_coast",
+          "to": "bab_el_mandeb",
+          "mode": "sea_open",
+          "note": "India and 'the Yemen' are named without ports; drawn through the strait"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "aidhab",
+          "mode": "sea_coastal",
+          "note": "up the Red Sea"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime trade terminating at 'Aidhab (Gibb's note); goods are not specified.",
+      "period_label": "11th-14th c. (port destroyed 1426)",
+      "period_start": 1000,
+      "period_end": 1426,
+      "summary": "Gibb's note on 'Aidhab states that from the eleventh to the fourteenth century it was the terminal port for the maritime trade with the Yemen and India, that the Sultan of Egypt destroyed it in 1426 and that Suakin took its place. Ibn Battuta himself records only that the Bujah king held two-thirds of the town and had sunk the ships in 1326. No commodities are named.",
+      "evidence": "explicit",
+      "pages": [
+        "p.68"
+      ],
+      "quotes": [
+        {
+          "text": "From the eleventh to the fourteenth century ‘Aidhab was the terminal port for the maritime trade with the Yemen and India and a place of great importance.",
+          "page": "p.68"
+        }
+      ]
+    },
+    {
+      "key": "ch01_upper_egypt_aidhab_supply",
+      "name": "Dates and grain from Upper Egypt to 'Aidhab",
+      "route_kind": "trade",
+      "waypoints": [
+        "qus",
+        "aidhab"
+      ],
+      "legs": [
+        {
+          "from": "qus",
+          "to": "aidhab",
+          "mode": "land",
+          "note": "the text says only 'from Upper Egypt'; Qus is the Nile town to which Ibn Battuta's camels returned"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "dates",
+          "grain"
+        ]
+      },
+      "carriers": [
+        "Arab camel-men",
+        "Bujah"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "at least fifteen days by camel",
+      "method": "Desert camel transport of foodstuffs to a port with only fish and milk of its own.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "'Aidhab is well supplied with fish and milk, but its dates and grain are imported from Upper Egypt across the desert Ibn Battuta crossed with hired camels.",
+      "evidence": "explicit",
+      "pages": [
+        "p.68-69"
+      ],
+      "quotes": [
+        {
+          "text": "dates and grain are imported",
+          "page": "p.68"
+        }
+      ]
+    },
+    {
+      "key": "ch01_nile_shipping",
+      "name": "Nile shipping between Upper Egypt, Cairo and Alexandria",
+      "route_kind": "trade",
+      "waypoints": [
+        "first_cataract",
+        "qus",
+        "cairo",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "first_cataract",
+          "to": "qus",
+          "mode": "river",
+          "note": ""
+        },
+        {
+          "from": "qus",
+          "to": "cairo",
+          "mode": "river",
+          "note": "downstream; Qus-Cairo took eight nights in flood"
+        },
+        {
+          "from": "cairo",
+          "to": "alexandria",
+          "mode": "river",
+          "note": "downstream to Alexandria"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "goods and commodities of all kinds"
+        ]
+      },
+      "carriers": [
+        "the Sultan and his subjects"
+      ],
+      "vessels": [
+        "Nile vessels (36,000 reported)"
+      ],
+      "seasonality": "The Nile begins to rise in June",
+      "duration": "eight nights Qus-Cairo in the flood season",
+      "method": "River carriage, with a continuous chain of riverside bazaars so that travellers need carry no provisions.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "Ibn Battuta reports that 36,000 vessels belonging to the Sultan and his subjects sail the Nile upstream to Upper Egypt and downstream to Alexandria and Damietta laden with goods of all kinds, and that there is a continuous series of bazaars from Alexandria to Cairo and from Cairo to Aswan.",
+      "evidence": "explicit",
+      "pages": [
+        "p.40",
+        "p.42",
+        "p.69"
+      ],
+      "quotes": [
+        {
+          "text": "on its Nile there are thirty-six thousand vessels belonging to the Sultan and his subjects, which sail upstream to Upper Egypt and downstream to Alexandria and Damietta",
+          "page": "p.42"
+        },
+        {
+          "text": "There is a continuous series of bazaars from the city of Alexandria to Cairo, and from Cairo to the city of Uswan [Assuan] in Upper Egypt.",
+          "page": "p.40"
+        }
+      ]
+    },
+    {
+      "key": "ch01_damietta_cairo_produce",
+      "name": "Damietta branch produce to Cairo",
+      "route_kind": "trade",
+      "waypoints": [
+        "damietta",
+        "ashmun_rumman",
+        "samannud",
+        "cairo"
+      ],
+      "legs": [
+        {
+          "from": "damietta",
+          "to": "ashmun_rumman",
+          "mode": "river",
+          "note": "pomegranates join here (on a canal off the Nile)"
+        },
+        {
+          "from": "ashmun_rumman",
+          "to": "samannud",
+          "mode": "river",
+          "note": "up the Damietta branch"
+        },
+        {
+          "from": "samannud",
+          "to": "cairo",
+          "mode": "river",
+          "note": "upstream"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "bananas",
+          "pomegranates",
+          "buri fish (mullet)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "boats"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Fruit and fish carried upriver by boat to the Cairo market.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "Damietta's bananas are carried to Cairo in boats and its buri fish is sent there too; the pomegranates of Ashmun al-Rumman are likewise exported to Cairo. Vessels pass the wooden bridge at Ashmun when its baulks are lifted in mid-afternoon, and Samannud has much shipping.",
+      "evidence": "explicit",
+      "pages": [
+        "p.36-37",
+        "p.40"
+      ],
+      "quotes": [
+        {
+          "text": "Banana trees are especially abundant there, and their fruit is carried to Cairo in boats.",
+          "page": "p.36"
+        },
+        {
+          "text": "abundance of pomegranates (rumman) which grow there and are exported thence to Cairo",
+          "page": "p.40"
+        }
+      ]
+    },
+    {
+      "key": "ch01_damietta_buri_export",
+      "name": "Damietta buri fish exported to Syria and Anatolia",
+      "route_kind": "trade",
+      "waypoints": [
+        "damietta",
+        "levant"
+      ],
+      "legs": [
+        {
+          "from": "damietta",
+          "to": "levant",
+          "mode": "sea_coastal",
+          "note": "destinations given only as Syria and Anatolia; sea carriage is assumed"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "buri fish (mullet; source of bottargo roe, per Gibb)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Export of preserved fish from the Nile mouth; the means of carriage is not stated.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "The fish called al-buri is exported from Damietta to Syria, Anatolia and Cairo. Gibb adds that it is the mullet of Lake Menzalah whose salted roe (boutargue) was sold through all Egypt.",
+      "evidence": "explicit",
+      "pages": [
+        "p.35",
+        "p.37"
+      ],
+      "quotes": [
+        {
+          "text": "which is exported from there to Syria, Anatolia, and Cairo",
+          "page": "p.37"
+        }
+      ]
+    },
+    {
+      "key": "ch01_abyar_cloth",
+      "name": "Fine cloths of Abyar to Cairo, Syria and Iraq",
+      "route_kind": "trade",
+      "waypoints": [
+        "abyar",
+        "cairo",
+        "levant"
+      ],
+      "legs": [
+        {
+          "from": "abyar",
+          "to": "cairo",
+          "mode": "river",
+          "note": "markets are named, not the road"
+        },
+        {
+          "from": "cairo",
+          "to": "levant",
+          "mode": "land",
+          "note": "Syria; Iraq is named as a further market"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "fine cloths",
+          "linen cloaks"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Sale of Delta textiles in distant markets; route not described.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "At Abyar fine cloths are manufactured which fetch a high price in Syria, Iraq, Cairo and elsewhere, though the neighbouring people of al-Nahrariya think nothing of them. The text names the markets only; the line of travel is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.32-33"
+      ],
+      "quotes": [
+        {
+          "text": "fine cloths, which fetch a high price in Syria",
+          "page": "p.33"
+        }
+      ]
+    },
+    {
+      "key": "ch01_bush_linen",
+      "name": "Linen of Bush and Dalas to all Egypt and Ifriqiya",
+      "route_kind": "trade",
+      "waypoints": [
+        "bush",
+        "cairo",
+        "alexandria",
+        "ifriqiya"
+      ],
+      "legs": [
+        {
+          "from": "bush",
+          "to": "cairo",
+          "mode": "river",
+          "note": "down the Nile (implied)"
+        },
+        {
+          "from": "cairo",
+          "to": "alexandria",
+          "mode": "river",
+          "note": "implied"
+        },
+        {
+          "from": "alexandria",
+          "to": "ifriqiya",
+          "mode": "unknown",
+          "note": "'Africa' = Ifriqiya (Gibb); how the linen travelled west is not stated"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "linen"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Export of linen from the flax district at the outlet of the Fayyum.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "Bush is the chief centre of the Egyptian linen industry and its linen is exported to all parts of Egypt and to 'Africa' (Ifriqiya); the same is said of Dalas. Only origin and markets are given, so the legs drawn are implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.60-61"
+      ],
+      "quotes": [
+        {
+          "text": "This town is the chief centre of the Egyptian linen industry, and it is exported thence to all parts of Egypt and to Africa.",
+          "page": "p.60"
+        }
+      ]
+    },
+    {
+      "key": "ch01_manfalut_naida",
+      "name": "Naida of Manfalut to the bazaars of Cairo",
+      "route_kind": "trade",
+      "waypoints": [
+        "manfalut",
+        "cairo"
+      ],
+      "legs": [
+        {
+          "from": "manfalut",
+          "to": "cairo",
+          "mode": "river",
+          "note": "carriage by river is implied"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "naida (wheat 'honey' confection)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Upper Egyptian foodstuff sold in the Cairo bazaars.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "At Manfalut a kind of honey extracted from wheat, called naida, is manufactured and sold in the bazaars of Cairo.",
+      "evidence": "explicit",
+      "pages": [
+        "p.64"
+      ],
+      "quotes": [
+        {
+          "text": "In this town there is manufactured a kind of honey, which they extract from wheat and call naida",
+          "page": "p.64"
+        }
+      ]
+    },
+    {
+      "key": "ch01_egyptian_pilgrim_road",
+      "name": "Egyptian pilgrim caravan with the Mahmil, Cairo to Mecca",
+      "route_kind": "trade",
+      "waypoints": [
+        "cairo",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "mecca",
+          "mode": "land",
+          "note": "the 'Egyptian pilgrim-road'; its stages are not given in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "provisions and water for poor pilgrims"
+        ]
+      },
+      "carriers": [
+        "Amir al-Hajj and his troops",
+        "pilgrims",
+        "water-carriers on camels"
+      ],
+      "vessels": [],
+      "seasonality": "Mahmil procession in Rajab; the caravan left in Shawwal (Gibb)",
+      "duration": "",
+      "method": "Annual state-organized pilgrim caravan led by the Amir al-Hajj, accompanied by the Mahmil litter; the sultan supplied camels with provisions and water for the destitute on both the Egyptian and Damascus roads.",
+      "period_label": "reign of al-Malik al-Nasir (1293-1341)",
+      "period_start": 1293,
+      "period_end": 1341,
+      "summary": "The chapter describes the Mahmil procession at Cairo that opened preparations for the Pilgrimage, and praises al-Malik al-Nasir for furnishing camels, provisions and water each year on the Egyptian pilgrim-road and on that from Damascus. Gibb doubts Ibn Battuta saw the procession himself in 1326.",
+      "evidence": "explicit",
+      "pages": [
+        "p.53",
+        "p.58-59"
+      ],
+      "quotes": [
+        {
+          "text": "both on the Egyptian pilgrim-road and on that from Damascus",
+          "page": "p.53"
+        },
+        {
+          "text": "which was sent annually from Cairo, to accompany the pilgrim caravan to Mecca and back",
+          "page": "p.58"
+        }
+      ]
+    }
+  ]
+}

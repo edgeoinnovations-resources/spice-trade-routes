@@ -1,0 +1,587 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 6,
+    "label": "Chapter 6",
+    "title": "Farther India and the Trade",
+    "pdf_pages": [
+      221,
+      228
+    ],
+    "printed_pages": "scan 221-228",
+    "summary": "A short chapter on the minor feeder routes from mainland Southeast Asia: Siam, Cambodia, Cochin-China and Tonkin. On Viana's testimony commerce opened with Cambodia in 1594, Cochin-China in 1596 and Siam in 1599, after the Dasmariñas governors and the adventurers Belloso and Blas Ruiz had pushed for conquest; the 1598-9 expedition failed and later governors used embassies. The trade was very irregular, banned to private Manila ships in 1622 as a war measure, flowing again about 1630, and revived in turn by Salcedo, Bustamante and Obando, whose Siam company of the 1750s failed. Morga's 1609 list gives the cargo: gems, some benzoin and pepper, ivory, cotton cloth and rhinoceros products.",
+    "period_label": "1594-1765",
+    "period_start": 1594,
+    "period_end": 1765
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Destination of the irregular junk trade from Siam, Cambodia, Cochin-China and Tonkin, 'lesser feeders for the Acapulco line'; base of the expeditions and embassies sent to the mainland, and of Obando's Siam company.",
+      "spices": [],
+      "pages": [
+        "scan 221",
+        "scan 223",
+        "scan 225",
+        "scan 227"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ayutthaya",
+      "name": "Ayutthaya ('Odia')",
+      "historical_names": [
+        "Odia",
+        "Siam"
+      ],
+      "modern_location": "Thailand",
+      "type": "inland_city",
+      "lat": 14.36,
+      "lon": 100.57,
+      "coord_confidence": "exact",
+      "role": "Siam: trade with Manila opened in 1599, when its ruler offered the Spaniards the port of 'Odia' and Governor Tello sent a ship; scene of Obando's company and galleon-building venture of the 1750s.",
+      "spices": [
+        "benzoin",
+        "pepper"
+      ],
+      "pages": [
+        "scan 221",
+        "scan 223",
+        "scan 225"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "chao_phraya_mouth",
+      "name": "Mouth of the Chao Phraya (bar of Siam)",
+      "historical_names": [],
+      "modern_location": "Samut Prakan, Thailand",
+      "type": "port",
+      "lat": 13.53,
+      "lon": 100.59,
+      "coord_confidence": "region",
+      "role": "Sea approach to Ayutthaya (added for routing; the text speaks only of Siam, 'Odia' and the Siamese coast).",
+      "spices": [],
+      "pages": [
+        "scan 223"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cambodia",
+      "name": "Cambodia",
+      "historical_names": [
+        "Camboja"
+      ],
+      "modern_location": "Cambodia",
+      "type": "region",
+      "lat": 12.5,
+      "lon": 104.9,
+      "coord_confidence": "region",
+      "role": "Kingdom whose king made overtures for trade to Governor Luis Pérez Dasmariñas, sending two elephants; commerce opened in 1594; a few vessels sailed to Manila with gems, benzoin, pepper, ivory and cotton cloth.",
+      "spices": [
+        "benzoin",
+        "pepper"
+      ],
+      "pages": [
+        "scan 221",
+        "scan 227"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mekong_delta",
+      "name": "Mekong delta",
+      "historical_names": [],
+      "modern_location": "Vietnam",
+      "type": "region",
+      "lat": 9.8,
+      "lon": 106.3,
+      "coord_confidence": "region",
+      "role": "Sea entrance to Cambodia (added for routing; not named in the text).",
+      "spices": [],
+      "pages": [
+        "scan 221"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cochinchina",
+      "name": "Cochin-China",
+      "historical_names": [
+        "Cochin",
+        "Cochin China"
+      ],
+      "modern_location": "central Vietnam (Hoi An / Da Nang coast)",
+      "type": "region",
+      "lat": 15.9,
+      "lon": 108.35,
+      "coord_confidence": "region",
+      "role": "Kingdom with which, according to Viana, commerce was opened in 1596.",
+      "spices": [],
+      "pages": [
+        "scan 221"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "tonkin",
+      "name": "Tonkin ('Toquin')",
+      "historical_names": [
+        "Toquin"
+      ],
+      "modern_location": "northern Vietnam (Red River delta coast)",
+      "type": "region",
+      "lat": 20.65,
+      "lon": 106.85,
+      "coord_confidence": "region",
+      "role": "Named among the lesser feeders of the Acapulco line.",
+      "spices": [],
+      "pages": [
+        "scan 221"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "macau",
+      "name": "Macau",
+      "historical_names": [
+        "Macao"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 22.19,
+      "lon": 113.54,
+      "coord_confidence": "exact",
+      "role": "Portuguese attacks near here helped wreck Dasmariñas's expedition of 1598-9; private voyages from Manila to Macao were banned in 1622.",
+      "spices": [],
+      "pages": [
+        "scan 223"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch06_cambodia_manila",
+      "name": "Cambodia to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "cambodia",
+        "mekong_delta",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "cambodia",
+          "to": "mekong_delta",
+          "mode": "river",
+          "note": "down the Mekong; river and port not named in the text"
+        },
+        {
+          "from": "mekong_delta",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "benzoin",
+          "pepper"
+        ],
+        "other": [
+          "rubies and sapphires (badly cut and set)",
+          "ivory",
+          "cotton cloth",
+          "rhinoceros horns, hides, hoofs and teeth"
+        ]
+      },
+      "carriers": [
+        "Cambodian",
+        "Indo-Chinese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Irregular junk trade opened by royal overtures and embassies; frequently interrupted by wars or by ill-treatment of the traders at Manila.",
+      "period_label": "1594 onward, with long interruptions (described by Morga in 1609)",
+      "period_start": 1594,
+      "period_end": 1765,
+      "summary": "Viana (1765) dated the opening of commerce with Cambodia to 1594, when its king made overtures to Governor Luis Pérez Dasmariñas. Morga in 1609 called the traffic never very important: very seldom a few vessels came from Siam and Cambodia with gems, some benzoin and pepper, ivory, cotton cloth and rhinoceros products. Schurz counts these routes among the lesser feeders of the Acapulco line.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 221",
+        "scan 227"
+      ],
+      "quotes": [
+        {
+          "text": "said that commerce was opened with Cambodia in 1594",
+          "page": "scan 221"
+        },
+        {
+          "text": "Very seldom a few vessels sail to Manila from Siam and Cambodia. They carry rubies and sapphires some benzoin, pepper, ivory and cotton cloth",
+          "page": "scan 227"
+        }
+      ]
+    },
+    {
+      "key": "ch06_siam_manila",
+      "name": "Siam to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "ayutthaya",
+        "chao_phraya_mouth",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "ayutthaya",
+          "to": "chao_phraya_mouth",
+          "mode": "river",
+          "note": "down the Chao Phraya from 'Odia'"
+        },
+        {
+          "from": "chao_phraya_mouth",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "benzoin",
+          "pepper"
+        ],
+        "other": [
+          "rubies and sapphires",
+          "ivory",
+          "cotton cloth",
+          "rhinoceros horns, hides, hoofs and teeth"
+        ]
+      },
+      "carriers": [
+        "Siamese",
+        "Spanish (Tello's ship of 1599)"
+      ],
+      "vessels": [
+        "junk",
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Opened by invitation of the king of Siam, who offered the port of 'Odia'; kept alive by embassies and presents; revived under Salcedo (1663-68), Bustamante (1717-19) and Obando (1750-54).",
+      "period_label": "1599 onward, with long interruptions",
+      "period_start": 1599,
+      "period_end": 1765,
+      "summary": "Commerce with Siam opened in 1599 when Governor Tello sent a Spanish ship in answer to the Siamese ruler's invitation and offer of the port of Odia. The trade was repeatedly broken by wars or by the Siamese traders' ill-treatment at Manila and revived by later governors; about 1630 Indo-Chinese junks were coming with some regularity. By 1765 there had been no trade for several years.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 221",
+        "scan 223",
+        "scan 225",
+        "scan 227"
+      ],
+      "quotes": [
+        {
+          "text": "Gov. Tello sent a Spanish ship to Siam 1599 in reply to the invitation of the ruler of that country, who offered the Spaniards the port of Odia",
+          "page": "scan 223"
+        },
+        {
+          "text": "Very seldom a few vessels sail to Manila from Siam and Cambodia. They carry rubies and sapphires some benzoin, pepper, ivory and cotton cloth",
+          "page": "scan 227"
+        }
+      ]
+    },
+    {
+      "key": "ch06_cochinchina_manila",
+      "name": "Cochin-China to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "cochinchina",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "cochinchina",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Indo-Chinese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Irregular junk trade.",
+      "period_label": "1596 onward, with long interruptions",
+      "period_start": 1596,
+      "period_end": 1765,
+      "summary": "Viana gave 1596 as the year commerce was opened with 'Cochin'. Like the other mainland routes it was very irregular; around 1630, under Niño de Tavora, Indo-Chinese junks were coming to Manila with considerable regularity. No cargo is specified for this route.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 221",
+        "scan 225"
+      ],
+      "quotes": [
+        {
+          "text": "with Cochin in 1596, and with Siam in 1599",
+          "page": "scan 221"
+        },
+        {
+          "text": "Indo-Chinese junks were coming to Manila with considerable",
+          "page": "scan 225"
+        }
+      ]
+    },
+    {
+      "key": "ch06_tonkin_manila",
+      "name": "Tonkin to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "tonkin",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "tonkin",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Named only as one of the tributary routes of the galleon trade.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1765,
+      "summary": "Tonkin ('Toquin') is listed with Siam, Cambodia and Cochin-China among the lesser feeders of the Acapulco line; the text gives no dates, cargo or carriers for it.",
+      "evidence": "implied",
+      "pages": [
+        "scan 221"
+      ],
+      "quotes": [
+        {
+          "text": "Toquin and other minor and now extinct kingdoms of the great southeastern peninsula of the Asiatic mainland.",
+          "page": "scan 221"
+        }
+      ]
+    },
+    {
+      "key": "ch06_dasmarinas_expedition_1598",
+      "name": "Luis Pérez Dasmariñas's expedition against the mainland coast, 1598-9",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "macau",
+        "mekong_delta"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "macau",
+          "to": "mekong_delta",
+          "mode": "sea_coastal",
+          "note": "intended destination, the 'coast countries'; not reached as planned"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private expedition of conquest by the former governor.",
+      "period_label": "1598-1599",
+      "period_start": 1598,
+      "period_end": 1599,
+      "summary": "Urged on by the adventurers Belloso and Blas Ruiz, Dasmariñas (no longer governor) led an expedition against the 'coast countries' in 1598-9. It largely failed through Portuguese attacks near Macao and the loss of a ship on the Siamese coast, and the Spaniards lacked the men to pursue conquest; later governors relied on embassies and presents. The destination is given only as the coast countries (Cambodia and Siam).",
+      "evidence": "explicit",
+      "pages": [
+        "scan 221",
+        "scan 223"
+      ],
+      "quotes": [
+        {
+          "text": "because of Portuguese attacks near Macao and the loss of a ship",
+          "page": "scan 223"
+        }
+      ]
+    },
+    {
+      "key": "ch06_ban_private_ships_1622",
+      "name": "Cédula of 1622 against private voyages to Macao, the Moluccas, Siam and Cambodia",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "manila",
+        "macau",
+        "mekong_delta",
+        "chao_phraya_mouth"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "macau",
+          "to": "mekong_delta",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "mekong_delta",
+          "to": "chao_phraya_mouth",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish private shipowners of Manila (forbidden)"
+      ],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal cédula of 31 December 1622, a war measure to keep the colony's small force from being scattered during the Dutch war.",
+      "period_label": "1622",
+      "period_start": 1622,
+      "period_end": 1622,
+      "summary": "A royal cédula of 1622 ordered the governor to forbid private persons to send ships to Macao, the Moluccas, Siam, Cambodia and other parts. Schurz calls it a war measure: Manila was a garrison first, the coast was pirate-infested, and the returns did not justify the risk.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 223",
+        "scan 225"
+      ],
+      "quotes": [
+        {
+          "text": "In 1622 a royal cédula ordered the governor to prohibit private persons from sending ships to Macao Molucca",
+          "page": "scan 223"
+        }
+      ]
+    },
+    {
+      "key": "ch06_obando_siam_company",
+      "name": "Obando's Manila company for trade and galleon-building in Siam",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "chao_phraya_mouth",
+        "ayutthaya"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "chao_phraya_mouth",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "chao_phraya_mouth",
+          "to": "ayutthaya",
+          "mode": "river",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "a galleon built in Siam for the Acapulco line"
+        ]
+      },
+      "carriers": [
+        "Spanish (company headed by Governor Obando)"
+      ],
+      "vessels": [
+        "ship",
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Chartered company under an agreement with the king of Siam that never received royal approval.",
+      "period_label": "1750-1754",
+      "period_start": 1750,
+      "period_end": 1754,
+      "summary": "In Governor Obando's time a company was formed at Manila, with him at its head, to trade with Siam and to build a galleon there for the Acapulco line. The galleon proved unfit for the Pacific crossing and was an expensive failure, the trading side was dropped, and Madrid held the arrangement with Siam illegal.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 225",
+        "scan 227"
+      ],
+      "quotes": [
+        {
+          "text": "Manila of which he was the head, with the object of trading with Siam and constructing a galleon there for the Acapulco line",
+          "page": "scan 225"
+        }
+      ]
+    }
+  ]
+}

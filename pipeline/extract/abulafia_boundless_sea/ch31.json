@@ -1,0 +1,2443 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 31,
+  "label": "Chapter 31",
+  "title": "The Binding of the Oceans",
+  "pdf_pages": [
+   548,
+   564
+  ],
+  "printed_pages": "565-581",
+  "summary": "The chapter is the story of Spain's attempt to reach the Spice Islands by sailing west. After Balboa saw the Pacific (1513) and Solís found the River Plate (1516), Magellan, who knew the Indian Ocean, Melaka and his friend Francisco Serrão's letters from Ternate, persuaded Charles V that the Moluccas lay in the Spanish hemisphere. Abulafia follows the Armada de Molucca from Seville (1519) through the strait, across the Pacific to Guam, Cebu and Mactan, on to Brunei and Tidore, and then the two homeward attempts: Elcano's Victoria with cloves through the Indian Ocean and round Africa to Seville (1522), and the Trinidad's failed attempt to reach Panama. The sequels (Loaísa and Elcano 1525, Saavedra from Mexico, Cabrillo on the American Pacific coast) showed that the Magellan route 'was proved not really to work' and that the future lay in a link between Mexico and the Far East, while the Portuguese, working out of Melaka, were drawn deeper into the Moluccas.",
+  "period_label": "1505-1542",
+  "period_start": 1505,
+  "period_end": 1542
+ },
+ "places": [
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Port from which Magellan's five ships set out in 1519 and where Elcano tied up the worm-eaten Victoria on 8 September 1522.",
+   "spices": [],
+   "pages": [
+    "p.569-570",
+    "p.577-578"
+   ],
+   "quote": {
+    "text": "by 8 September the worm-eaten hulk of the Victoria was tied up on the quayside at Seville",
+    "page": "p.578"
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku)",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "'Maluco': the most desirable and remote of the Spice Islands, at their eastern end, target of Ferdinand's schemes and of Magellan's Armada de Molucca; claimed by both Spain and Portugal. Varthema claimed to have seen cloves growing at 'Monoch'.",
+   "spices": [
+    "cloves",
+    "nutmeg",
+    "cinnamon",
+    "camphor"
+   ],
+   "pages": [
+    "p.567-570",
+    "p.576-577"
+   ],
+   "quote": {
+    "text": "The Moluccas lie at the eastern end of the Spice Islands, to the west of New Guinea, north-east of the eastern tip of Java and south of the Philippines",
+    "page": "p.568"
+   }
+  },
+  {
+   "key": "ternate",
+   "name": "Ternate",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.79,
+   "lon": 127.37,
+   "coord_confidence": "exact",
+   "role": "Moluccan sultanate whose ruler made Francisco Serrão his vizier; home of the Portuguese Lorosa; the Portuguese set up their own station here after closing the Spanish one on Tidore.",
+   "spices": [
+    "cloves",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.568",
+    "p.576-577",
+    "p.580"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tidore",
+   "name": "Tidore",
+   "historical_names": [],
+   "modern_location": "North Maluku, Indonesia",
+   "type": "production_region",
+   "lat": 0.68,
+   "lon": 127.4,
+   "coord_confidence": "exact",
+   "role": "Rival sultanate (Rajah Sultan Mansur) that welcomed the Spaniards in November 1521; here the Victoria and Trinidad loaded cloves, a Spanish station was left, and Loaísa's and Saavedra's survivors later languished. Serrão was poisoned here when he came to buy cloves.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.576-577",
+    "p.580"
+   ],
+   "quote": {
+    "text": "They set sail for the marvellous Moluccas, and reached the islands in November 1521.",
+    "page": "p.576"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Seized by Portugal in 1511; the main point of trans-shipment for spices from further east, where the Portuguese still bought through middlemen; base from which Portuguese probed the Moluccas.",
+   "spices": [
+    "cloves",
+    "nutmeg"
+   ],
+   "pages": [
+    "p.568-569",
+    "p.576-577"
+   ],
+   "quote": {
+    "text": "Melaka was itself the main point of trans-shipment for the spices that came from still further to the east",
+    "page": "p.569"
+   }
+  },
+  {
+   "key": "cochin",
+   "name": "Cochin (Kochi)",
+   "historical_names": [],
+   "modern_location": "Kerala, India",
+   "type": "port",
+   "lat": 9.96,
+   "lon": 76.24,
+   "coord_confidence": "exact",
+   "role": "Indian port where Magellan, with Almeida's fleet of 1505, saw the spices of the East being loaded.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.568"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Mombasa",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "Visited by Almeida's fleet in 1505, 'where the local ruler was summarily deposed'.",
+   "spices": [],
+   "pages": [
+    "p.568"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kilwa",
+   "name": "Kilwa",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -8.96,
+   "lon": 39.51,
+   "coord_confidence": "exact",
+   "role": "Sacked by Almeida's fleet in 1505.",
+   "spices": [],
+   "pages": [
+    "p.568"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Portuguese court that rejected Magellan, sent ships to block him, and to which captured Spaniards from the Moluccas were sent in 1534.",
+   "spices": [],
+   "pages": [
+    "p.569",
+    "p.577",
+    "p.580"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "exact",
+   "role": "Eastern Mediterranean spice market made riskier by the Ottoman conquest of Egypt and Syria.",
+   "spices": [],
+   "pages": [
+    "p.567"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "beirut",
+   "name": "Beirut",
+   "historical_names": [],
+   "modern_location": "Lebanon",
+   "type": "port",
+   "lat": 33.9,
+   "lon": 35.5,
+   "coord_confidence": "exact",
+   "role": "Eastern Mediterranean spice market, with Alexandria.",
+   "spices": [],
+   "pages": [
+    "p.567"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barcelona",
+   "name": "Barcelona",
+   "historical_names": [],
+   "modern_location": "Catalonia, Spain",
+   "type": "port",
+   "lat": 41.38,
+   "lon": 2.17,
+   "coord_confidence": "exact",
+   "role": "Not named in the text: stands for the western Mediterranean buyers of King Ferdinand of Aragon's realms who went to Alexandria and Beirut for spices.",
+   "spices": [],
+   "pages": [
+    "p.567"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rio_de_la_plata",
+   "name": "River Plate (Río de la Plata)",
+   "historical_names": [],
+   "modern_location": "Argentina / Uruguay",
+   "type": "region",
+   "lat": -35.0,
+   "lon": -56.3,
+   "coord_confidence": "approximate",
+   "role": "The River Plate, discovered by Solís in 1516 and taken for a freshwater sea leading to the Spice Islands; shown by Magellan not to be a passage; Portuguese ships were sent there to block him.",
+   "spices": [],
+   "pages": [
+    "p.568",
+    "p.571",
+    "p.577"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guinea_coast",
+   "name": "Guinea coast",
+   "historical_names": [],
+   "modern_location": "West Africa",
+   "type": "region",
+   "lat": 6.0,
+   "lon": -9.5,
+   "coord_confidence": "region",
+   "role": "Shore along which Magellan kept, to his officers' irritation, before crossing to South America; also part of Portugal's supply line to India.",
+   "spices": [],
+   "pages": [
+    "p.569",
+    "p.571"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rio_de_janeiro",
+   "name": "Rio de Janeiro",
+   "historical_names": [],
+   "modern_location": "Brazil",
+   "type": "port",
+   "lat": -22.9,
+   "lon": -43.17,
+   "coord_confidence": "exact",
+   "role": "Where the fleet arrived safely in December 1519.",
+   "spices": [],
+   "pages": [
+    "p.571"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "patagonia",
+   "name": "Patagonia (Atlantic coast)",
+   "historical_names": [],
+   "modern_location": "Santa Cruz province, Argentina",
+   "type": "region",
+   "lat": -49.3,
+   "lon": -67.7,
+   "coord_confidence": "region",
+   "role": "Coast south of the Plate where the fleet met storms from February 1520, the crew mutinied and the 'giants' were met; one ship was wrecked exploring it.",
+   "spices": [],
+   "pages": [
+    "p.571-572"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guam",
+   "name": "Guam (Ladrones/Marianas)",
+   "historical_names": [
+    "Island of Thieves"
+   ],
+   "modern_location": "Guam",
+   "type": "island",
+   "lat": 13.44,
+   "lon": 144.79,
+   "coord_confidence": "exact",
+   "role": "The 'Island of Thieves', first proper landfall after the Pacific crossing, reached on 6 March 1521.",
+   "spices": [],
+   "pages": [
+    "p.573-574"
+   ],
+   "quote": {
+    "text": "leaving Tierra del Fuego on 28 November 1520, Magellan only reached Guam on 6 March 1521",
+    "page": "p.573"
+   }
+  },
+  {
+   "key": "philippines",
+   "name": "Philippines",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 122.5,
+   "coord_confidence": "region",
+   "role": "Island chain entered in March-April 1521, with chickens, palm wine, sweet oranges, some gold, ginger and Chinese porcelain; Magellan was killed here.",
+   "spices": [
+    "ginger"
+   ],
+   "pages": [
+    "p.569",
+    "p.574"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cebu",
+   "name": "Cebu",
+   "historical_names": [],
+   "modern_location": "Cebu, Philippines",
+   "type": "port",
+   "lat": 10.32,
+   "lon": 123.89,
+   "coord_confidence": "exact",
+   "role": "Island whose rajah levied dues on every boat that called; a junk from 'Ciama' with a Muslim merchant had arrived four days before Magellan; scene of the mass baptism and the massacre of twenty-seven Spaniards.",
+   "spices": [],
+   "pages": [
+    "p.575-576"
+   ],
+   "quote": {
+    "text": "The rajah of Cebu expected to receive tribute or taxes, which he levied on all boats that called at his shores.",
+    "page": "p.575"
+   }
+  },
+  {
+   "key": "mactan",
+   "name": "Mactan",
+   "historical_names": [],
+   "modern_location": "Cebu province, Philippines",
+   "type": "island",
+   "lat": 10.3,
+   "lon": 123.97,
+   "coord_confidence": "exact",
+   "role": "Outlying island that refused the authority of the rajah of Cebu; Magellan was killed attacking it in April 1521.",
+   "spices": [],
+   "pages": [
+    "p.576"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brunei",
+   "name": "Brunei",
+   "historical_names": [],
+   "modern_location": "Brunei",
+   "type": "port",
+   "lat": 4.94,
+   "lon": 114.95,
+   "coord_confidence": "exact",
+   "role": "Wealthy court in Borneo visited by the ships in July 1521, where Elcano rode an elephant.",
+   "spices": [],
+   "pages": [
+    "p.576"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "champa",
+   "name": "Champa (Hoi An area)",
+   "historical_names": [
+    "Ciama"
+   ],
+   "modern_location": "Vietnam",
+   "type": "region",
+   "lat": 15.88,
+   "lon": 108.33,
+   "coord_confidence": "region",
+   "role": "'Ciama', from which a junk had reached Cebu: 'either Vietnam or Java' according to Abulafia. Placed here on the Vietnamese coast.",
+   "spices": [],
+   "pages": [
+    "p.575"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "south_china_coast",
+   "name": "Chinese ports (south coast)",
+   "historical_names": [],
+   "modern_location": "Guangdong / Fujian, China",
+   "type": "region",
+   "lat": 22.5,
+   "lon": 113.5,
+   "coord_confidence": "region",
+   "role": "The 'Chinese ports' whose porcelain, seen in the Philippines, was evidence of trade with the Spice Islands.",
+   "spices": [],
+   "pages": [
+    "p.574"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "timor",
+   "name": "Timor",
+   "historical_names": [],
+   "modern_location": "Timor island",
+   "type": "production_region",
+   "lat": -9.3,
+   "lon": 124.5,
+   "coord_confidence": "exact",
+   "role": "First call of the Victoria on the way home, 'where excellent sandalwood was to be had'.",
+   "spices": [
+    "sandalwood"
+   ],
+   "pages": [
+    "p.578"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_verde_islands",
+   "name": "Ribeira Grande, Cape Verde Islands",
+   "historical_names": [],
+   "modern_location": "Cidade Velha, Santiago, Cape Verde",
+   "type": "port",
+   "lat": 14.915,
+   "lon": -23.605,
+   "coord_confidence": "exact",
+   "role": "Ribeira Grande, capital of the Portuguese Cape Verde Islands, where the Victoria put in for supplies and betrayed herself by trying to pay in cloves.",
+   "spices": [],
+   "pages": [
+    "p.578"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "azores",
+   "name": "Azores",
+   "historical_names": [],
+   "modern_location": "Azores, Portugal",
+   "type": "island",
+   "lat": 38.5,
+   "lon": -28.0,
+   "coord_confidence": "region",
+   "role": "Islands past which the prevailing winds forced the Victoria on her way to Iberia.",
+   "spices": [],
+   "pages": [
+    "p.578"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_st_vincent",
+   "name": "Cape St Vincent",
+   "historical_names": [],
+   "modern_location": "Algarve, Portugal",
+   "type": "cape",
+   "lat": 37.02,
+   "lon": -8.99,
+   "coord_confidence": "exact",
+   "role": "Sighted by the Victoria's lookout on 4 September 1522.",
+   "spices": [],
+   "pages": [
+    "p.578"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "north_pacific_japan_latitude",
+   "name": "North Pacific in the latitude of Japan",
+   "historical_names": [],
+   "modern_location": "North Pacific Ocean (representative point)",
+   "type": "region",
+   "lat": 40.0,
+   "lon": 152.0,
+   "coord_confidence": "region",
+   "role": "The Trinidad, seeking a way east to Panama, ended up 'in the latitude of Japan' before turning back to Tidore.",
+   "spices": [],
+   "pages": [
+    "p.577"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "panama_city",
+   "name": "Panama City",
+   "historical_names": [],
+   "modern_location": "Panama",
+   "type": "port",
+   "lat": 8.95,
+   "lon": -79.53,
+   "coord_confidence": "exact",
+   "role": "Panama: intended destination of the Trinidad, whose cloves were to be trans-shipped across Central America into the Caribbean; Balboa first saw the Pacific from this coast in 1513.",
+   "spices": [],
+   "pages": [
+    "p.565",
+    "p.577"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "a_coruna",
+   "name": "A Coruña",
+   "historical_names": [
+    "Corunna"
+   ],
+   "modern_location": "Galicia, Spain",
+   "type": "port",
+   "lat": 43.37,
+   "lon": -8.4,
+   "coord_confidence": "exact",
+   "role": "Galician port that Spain dreamed of making 'the new Lisbon', the base from which East Indian spices would be shipped to Antwerp.",
+   "spices": [],
+   "pages": [
+    "p.579"
+   ],
+   "quote": {
+    "text": "The Spanish dream was to make A Coruña in Galicia the new Lisbon",
+    "page": "p.579"
+   }
+  },
+  {
+   "key": "antwerp",
+   "name": "Antwerp",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "port",
+   "lat": 51.22,
+   "lon": 4.4,
+   "coord_confidence": "exact",
+   "role": "Market to which the spices landed at A Coruña were to be shipped, and from there into the wider European market.",
+   "spices": [],
+   "pages": [
+    "p.579"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "new_spain_pacific_coast",
+   "name": "Mexico (Pacific coast)",
+   "historical_names": [],
+   "modern_location": "Guerrero / Michoacán coast, Mexico",
+   "type": "region",
+   "lat": 17.6,
+   "lon": -101.6,
+   "coord_confidence": "region",
+   "role": "Pacific coast of Mexico: reached by one of Loaísa's ships, and where Cortés launched Saavedra's three ships for Tidore; no port is named.",
+   "spices": [],
+   "pages": [
+    "p.580"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hawaii",
+   "name": "Hawai‘i (vicinity)",
+   "historical_names": [],
+   "modern_location": "Hawaii, USA",
+   "type": "island",
+   "lat": 20.0,
+   "lon": -156.0,
+   "coord_confidence": "region",
+   "role": "Two of Saavedra's ships 'went down near Hawai’i'.",
+   "spices": [],
+   "pages": [
+    "p.580"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guatemala_shipyard",
+   "name": "Cabrillo's shipyard, Pacific coast of Guatemala",
+   "historical_names": [],
+   "modern_location": "Pacific coast of Guatemala (Iztapa area)",
+   "type": "port",
+   "lat": 13.93,
+   "lon": -90.72,
+   "coord_confidence": "approximate",
+   "role": "Shipyard in 'an inhospitable river mouth' on the Pacific coast of Guatemala where Cabrillo built the San Salvador and other ships with Spanish artisans, native labour and African slaves.",
+   "spices": [],
+   "pages": [
+    "p.581"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "central_america_atlantic_coast",
+   "name": "Atlantic coast of Central America",
+   "historical_names": [],
+   "modern_location": "Gulf of Honduras coast",
+   "type": "region",
+   "lat": 15.8,
+   "lon": -88.0,
+   "coord_confidence": "region",
+   "role": "The Atlantic coast from which anchors and other heavy gear were hauled overland to the Guatemala shipyard; no port is named.",
+   "spices": [],
+   "pages": [
+    "p.581"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "callao",
+   "name": "Peru (Callao)",
+   "historical_names": [],
+   "modern_location": "Peru",
+   "type": "port",
+   "lat": -12.06,
+   "lon": -77.15,
+   "coord_confidence": "exact",
+   "role": "Stands for 'Peru', where Cabrillo sold horses at inflated prices; the text names no port.",
+   "spices": [],
+   "pages": [
+    "p.581"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_san_lucas",
+   "name": "Cape San Lucas",
+   "historical_names": [],
+   "modern_location": "Baja California Sur, Mexico",
+   "type": "cape",
+   "lat": 22.88,
+   "lon": -109.9,
+   "coord_confidence": "exact",
+   "role": "Stands for Lower California, mapped between 1539 and 1542.",
+   "spices": [],
+   "pages": [
+    "p.580"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "santa_barbara",
+   "name": "Santa Barbara",
+   "historical_names": [],
+   "modern_location": "California, USA",
+   "type": "port",
+   "lat": 34.4,
+   "lon": -119.7,
+   "coord_confidence": "exact",
+   "role": "Chumash country on the coast of Upper California opened to Spanish shipping by Cabrillo.",
+   "spices": [],
+   "pages": [
+    "p.580"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "san_francisco",
+   "name": "San Francisco Bay",
+   "historical_names": [],
+   "modern_location": "California, USA",
+   "type": "port",
+   "lat": 37.78,
+   "lon": -122.42,
+   "coord_confidence": "exact",
+   "role": "San Francisco Bay, the furthest north reached by Cabrillo's voyage.",
+   "spices": [],
+   "pages": [
+    "p.581"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "java",
+   "name": "Java",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -7.5,
+   "lon": 110.0,
+   "coord_confidence": "region",
+   "role": "Avoided, with Sumatra, by the Victoria because the Portuguese were known to trade there.",
+   "spices": [],
+   "pages": [
+    "p.578"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch31_solis_cape_plan",
+   "name": "Ferdinand's plan to send Solís round the Cape to Maluco (never sailed)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "cape_of_good_hope",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Juan de Solís"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Planned royal expedition in the wake of Portuguese ships; abandoned",
+   "period_label": "1512",
+   "period_start": 1512,
+   "period_end": 1512,
+   "summary": "In 1512 Ferdinand backed a plan to send ships round the Cape of Good Hope to the Moluccas, 'which lie within our demarcation', and ultimately China, but the challenge to Portugal was too obvious and the scheme never materialized. No port is named; Seville is a stand-in.",
+   "evidence": "explicit",
+   "pages": [
+    "p.567"
+   ],
+   "quotes": [
+    {
+     "text": "the target was to be Maluco, the Moluccas, ‘which lie within our demarcation’, and ultimately China, but the challenge to the Portuguese in the Indian Ocean was too obvious, and the scheme never materialized",
+     "page": "p.567"
+    }
+   ]
+  },
+  {
+   "key": "ch31_solis_1516",
+   "name": "Solís to the River Plate",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "rio_de_la_plata",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "rio_de_la_plata",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "rio_de_la_plata",
+     "to": "seville",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Juan de Solís"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal expedition seeking a way round or through South America",
+   "period_label": "1515-1516",
+   "period_start": 1515,
+   "period_end": 1516,
+   "summary": "Commissioned in 1515 to find a way to the Spice Islands round or through South America, Solís discovered the River Plate in 1516 and took it for a freshwater sea leading there; he was killed by Indians and the survivors returned to Spain. The Spanish port is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.567-568"
+   ],
+   "quotes": [
+    {
+     "text": "Solís discovered the River Plate in 1516, and thought it was a freshwater sea that would take him to the Spice Islands.",
+     "page": "p.568"
+    }
+   ]
+  },
+  {
+   "key": "ch31_levant_spices",
+   "name": "Mediterranean spice purchases at Alexandria and Beirut",
+   "route_kind": "trade",
+   "waypoints": [
+    "beirut",
+    "alexandria",
+    "barcelona"
+   ],
+   "legs": [
+    {
+     "from": "beirut",
+     "to": "alexandria",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "barcelona",
+     "mode": "sea_open",
+     "note": "western destination not named in the text"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "western Mediterranean merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase from Levantine markets under Ottoman rule",
+   "period_label": "c. 1512-1517",
+   "period_start": 1512,
+   "period_end": 1517,
+   "summary": "Abulafia stresses that Portugal dominated only the 'oceanic' trade: spices could still be bought in the eastern Mediterranean, though the Ottoman conquest of Egypt and Syria raised the risks of going to Alexandria and Beirut. The western end of the route is not named; Barcelona stands for Ferdinand of Aragon's realms.",
+   "evidence": "implied",
+   "pages": [
+    "p.567"
+   ],
+   "quotes": [
+    {
+     "text": "there were still spices to be had in the eastern Mediterranean, though the conquest of Egypt and Syria by the Ottoman Turks had only increased the risks of going to Alexandria and Beirut to buy them",
+     "page": "p.567"
+    }
+   ]
+  },
+  {
+   "key": "ch31_almeida_1505",
+   "name": "Almeida's fleet to India, with Magellan aboard",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope",
+    "kilwa",
+    "mombasa",
+    "cochin"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "kilwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "kilwa",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "mombasa",
+     "to": "cochin",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices (unspecified, loaded at Cochin)"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "Francisco de Almeida",
+    "Fernão de Magalhães"
+   ],
+   "vessels": [
+    "fleet"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Armed royal fleet; sack of Swahili ports; spice lading in India",
+   "period_label": "1505",
+   "period_start": 1505,
+   "period_end": 1505,
+   "summary": "Magellan first went east in 1505 under Almeida, visiting Mombasa (ruler deposed), Kilwa (sacked) and Cochin, where he saw spices loaded. The text lists Mombasa before Kilwa; the waypoints follow the geography of the coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.568"
+   ],
+   "quotes": [
+    {
+     "text": "visiting Mombasa, where the local ruler was summarily deposed; Kilwa, which was sacked; and Cochin, where he saw the spices of the East being loaded on board",
+     "page": "p.568"
+    }
+   ]
+  },
+  {
+   "key": "ch31_portuguese_melaka",
+   "name": "Portuguese fleets from India to Melaka",
+   "route_kind": "military",
+   "waypoints": [
+    "cochin",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "cochin",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "Magellan",
+    "Francisco Serrão"
+   ],
+   "vessels": [
+    "fleet"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Naval expedition; seizure of the entrepot",
+   "period_label": "1507-1511",
+   "period_start": 1507,
+   "period_end": 1511,
+   "summary": "Magellan went out again in 1507; the fleet on which he served visited Melaka, which Portugal seized in 1511, apparently guaranteeing access to the Spice Islands by the traditional routes. The Indian port of departure is not named.",
+   "evidence": "implied",
+   "pages": [
+    "p.568-569"
+   ],
+   "quotes": [
+    {
+     "text": "The fleet on which he was serving visited Melaka, which Portugal seized in 1511.",
+     "page": "p.568"
+    },
+    {
+     "text": "The Portuguese capture of Melaka in 1511 seemed to guarantee access to the Spice Islands through the traditional routes followed by Indian Ocean navigators over many centuries.",
+     "page": "p.569"
+    }
+   ]
+  },
+  {
+   "key": "ch31_carreira_supply_line",
+   "name": "Portuguese supply line through Guinea and south Africa to the Indian factories",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "guinea_coast",
+    "cape_of_good_hope",
+    "cochin"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "guinea_coast",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guinea_coast",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "cochin",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal fleets supplying coastal factories",
+   "period_label": "c. 1500-1520",
+   "period_start": 1500,
+   "period_end": 1520,
+   "summary": "King Manuel saw no reason for a westward route that would drain resources needed to keep open the supply lines through Guinea, south Africa and the Indian ports with Portuguese factories; the pepper of south India was the great prize. Cochin stands for 'the Indian ports'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.566",
+    "p.569"
+   ],
+   "quotes": [
+    {
+     "text": "keeping open the supply lines through Guinea, south Africa and the Indian ports where Portuguese factories had been established",
+     "page": "p.569"
+    }
+   ]
+  },
+  {
+   "key": "ch31_serrao_moluccas",
+   "name": "Francisco Serrão from Melaka to the Moluccas",
+   "route_kind": "voyage",
+   "waypoints": [
+    "melaka",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "ternate",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "nutmeg",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Francisco Serrão (Portuguese)"
+   ],
+   "vessels": [
+    "his own ship (lost)",
+    "a captured pirate vessel"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Unofficial venture; Serrão became vizier of Ternate and wrote to Magellan in Melaka",
+   "period_label": "c. 1511-1521",
+   "period_start": 1511,
+   "period_end": 1521,
+   "summary": "Lured east from Melaka, Serrão lost his ship, took over a pirate vessel and reached the Moluccas, 'islands almost unbelievably rich in nutmeg', settling a dispute between Ternate and Tidore and becoming the sultan of Ternate's vizier. His letters to Magellan in Melaka inspired the westward project. He was very possibly the first European there.",
+   "evidence": "explicit",
+   "pages": [
+    "p.568-569",
+    "p.576"
+   ],
+   "quotes": [
+    {
+     "text": "Lured eastwards by his wish to penetrate deep into the Spice Islands, Serrão reached the Molucca chain, finding islands almost unbelievably rich in nutmeg.",
+     "page": "p.568"
+    },
+    {
+     "text": "I have found here a New World richer and greater than that of Vasco da Gama.",
+     "page": "p.568"
+    }
+   ]
+  },
+  {
+   "key": "ch31_moluccas_melaka_relay",
+   "name": "Spice relay from the Spice Islands to Melaka",
+   "route_kind": "trade",
+   "waypoints": [
+    "moluccas",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "melaka",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "cinnamon",
+     "camphor",
+     "nutmeg"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Asian middlemen"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relay by middlemen; trans-shipment at Melaka, where the Portuguese bought",
+   "period_label": "c. 1511-1521",
+   "period_start": 1511,
+   "period_end": 1521,
+   "summary": "Melaka was the main trans-shipment point for spices from further east, and the Portuguese there still depended on middlemen. Serrão's example showed that 'the cloves, cinnamon and camphor of the Spice Islands' might be reached at source. (Abulafia lists cinnamon and camphor among Spice Islands products.)",
+   "evidence": "explicit",
+   "pages": [
+    "p.569"
+   ],
+   "quotes": [
+    {
+     "text": "the cloves, cinnamon and camphor of the Spice Islands might be accessible at their point of origin",
+     "page": "p.569"
+    },
+    {
+     "text": "for the Portuguese still relied on middlemen to obtain the spices they bought in Melaka",
+     "page": "p.569"
+    }
+   ]
+  },
+  {
+   "key": "ch31_magellan_atlantic",
+   "name": "Magellan's Armada de Molucca: Seville to the strait",
+   "route_kind": "voyage",
+   "waypoints": [
+    "seville",
+    "guinea_coast",
+    "rio_de_janeiro",
+    "rio_de_la_plata",
+    "patagonia",
+    "strait_of_magellan"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "guinea_coast",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guinea_coast",
+     "to": "rio_de_janeiro",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "rio_de_janeiro",
+     "to": "rio_de_la_plata",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "rio_de_la_plata",
+     "to": "patagonia",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "patagonia",
+     "to": "strait_of_magellan",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Ferdinand Magellan (Portuguese)",
+    "crew of 260 of many nations"
+   ],
+   "vessels": [
+    "five ships, including the Victoria, San Antonio and Trinidad"
+   ],
+   "seasonality": "November storms in the Atlantic; off Rio in December 1519; south from the Plate in February 1520",
+   "duration": "",
+   "method": "Royal expedition with a ten-year monopoly, meant to load spices and return the same way",
+   "period_label": "1519-November 1520",
+   "period_start": 1519,
+   "period_end": 1520,
+   "summary": "Five ships and 260 men left Seville in 1519. Magellan kept close to the Guinea shore instead of striking out from Tenerife, reached Rio de Janeiro in December 1519, found the Plate was no passage, and went south from February 1520 through storms and mutiny. One ship was wrecked and the San Antonio deserted before he passed the strait at the end of November 1520.",
+   "evidence": "explicit",
+   "pages": [
+    "p.570-572"
+   ],
+   "quotes": [
+    {
+     "text": "The journey across the Atlantic followed a peculiar route, staying close to the Guinea shore in worryingly calm waters before the ships were tossed about in November storms as they attempted to reach South America.",
+     "page": "p.571"
+    },
+    {
+     "text": "The purpose of his expedition was to reach the East Indies, to load his ships with spices, and to return the way he had come",
+     "page": "p.569"
+    }
+   ]
+  },
+  {
+   "key": "ch31_magellan_pacific",
+   "name": "Magellan's Pacific crossing to Guam and Cebu",
+   "route_kind": "voyage",
+   "waypoints": [
+    "strait_of_magellan",
+    "guam",
+    "philippines",
+    "cebu",
+    "mactan"
+   ],
+   "legs": [
+    {
+     "from": "strait_of_magellan",
+     "to": "guam",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guam",
+     "to": "philippines",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "philippines",
+     "to": "cebu",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cebu",
+     "to": "mactan",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger (gift of a rajah)"
+    ],
+    "other": [
+     "gold",
+     "porcelain jars of rice",
+     "a robe 'made in the Turkish fashion' (gift)"
+    ]
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Magellan",
+    "Enrique of Sumatra (interpreter)",
+    "Antonio Pigafetta (chronicler)"
+   ],
+   "vessels": [
+    "three ships"
+   ],
+   "seasonality": "",
+   "duration": "Three months and twenty days across the Pacific",
+   "method": "Exploration; gift exchange, alliance and baptism of local rajahs",
+   "period_label": "28 November 1520-April 1521",
+   "period_start": 1520,
+   "period_end": 1521,
+   "summary": "Leaving Tierra del Fuego on 28 November 1520 the three ships met no islands until Guam on 6 March 1521; thirty-one men died of scurvy and other illness. In March and April they worked through the Philippines to Cebu, where the rajah was baptised; Magellan was killed on Mactan in April 1521.",
+   "evidence": "explicit",
+   "pages": [
+    "p.572-576"
+   ],
+   "quotes": [
+    {
+     "text": "during these three months and twenty days, we sailed in a gulf where we made a good four thousand leagues across the Pacific sea, which was rightly so named",
+     "page": "p.572"
+    },
+    {
+     "text": "In April 1521 Magellan, against the advice of João Serrão, insisted on joining an armed attack on one of these islands, Mactan.",
+     "page": "p.576"
+    }
+   ]
+  },
+  {
+   "key": "ch31_cebu_brunei_tidore",
+   "name": "The armada from Cebu to Brunei and the Moluccas",
+   "route_kind": "voyage",
+   "waypoints": [
+    "cebu",
+    "brunei",
+    "tidore"
+   ],
+   "legs": [
+    {
+     "from": "cebu",
+     "to": "brunei",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "brunei",
+     "to": "tidore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": [
+     "sago"
+    ]
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Juan Sebastian Elcano"
+   ],
+   "vessels": [
+    "Victoria",
+    "Trinidad"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Search for the Moluccas after Magellan's death; alliance with the sultan of Tidore",
+   "period_label": "May-November 1521",
+   "period_start": 1521,
+   "period_end": 1521,
+   "summary": "After the massacre at Cebu the ships visited the wealthy court of Brunei in July 1521 and reached the Moluccas in November, where Sultan Mansur of Tidore welcomed them and Pigafetta studied the clove harvest. They learned that Francisco Serrão had been poisoned eight months earlier.",
+   "evidence": "explicit",
+   "pages": [
+    "p.576"
+   ],
+   "quotes": [
+    {
+     "text": "in July 1521 the ships visited Brunei in Borneo, with their captains still determined to find a route to the Moluccas",
+     "page": "p.576"
+    },
+    {
+     "text": "They set sail for the marvellous Moluccas, and reached the islands in November 1521.",
+     "page": "p.576"
+    }
+   ]
+  },
+  {
+   "key": "ch31_ciama_junk_cebu",
+   "name": "Junk trade from 'Ciama' to Cebu",
+   "route_kind": "trade",
+   "waypoints": [
+    "champa",
+    "cebu"
+   ],
+   "legs": [
+    {
+     "from": "champa",
+     "to": "cebu",
+     "mode": "sea_open",
+     "note": "identification of 'Ciama' uncertain in the text"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Muslim merchant aboard a junk"
+   ],
+   "vessels": [
+    "junk (iunco)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Calling junks paid dues to the rajah",
+   "period_label": "1521",
+   "period_start": 1521,
+   "period_end": 1521,
+   "summary": "A junk from 'Ciama' had come in to Cebu four days before Magellan, carrying a Muslim merchant who warned the rajah that these were the men who had conquered Calicut and Malacca. Abulafia glosses Ciama as 'either Vietnam or Java'; it is placed here on the Vietnamese coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.575"
+   ],
+   "quotes": [
+    {
+     "text": "A iunco, or junk, had come in from ‘Ciama’, either Vietnam or Java, four days before Magellan arrived",
+     "page": "p.575"
+    }
+   ]
+  },
+  {
+   "key": "ch31_china_porcelain_islands",
+   "name": "Chinese porcelain to the Philippines and Spice Islands",
+   "route_kind": "trade",
+   "waypoints": [
+    "south_china_coast",
+    "cebu",
+    "moluccas"
+   ],
+   "legs": [
+    {
+     "from": "south_china_coast",
+     "to": "cebu",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cebu",
+     "to": "moluccas",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese porcelain"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inferred from porcelain seen in island courts",
+   "period_label": "c. 1521",
+   "period_start": 1500,
+   "period_end": 1521,
+   "summary": "The Chinese porcelain seen in the Philippines and on islands visited later was, for Abulafia, 'evidence for trade between the Chinese ports and the Spice Islands' and a sign that the fleet was near China.",
+   "evidence": "implied",
+   "pages": [
+    "p.574"
+   ],
+   "quotes": [
+    {
+     "text": "This was evidence for trade between the Chinese ports and the Spice Islands, but Magellan preferred to find a route to the clove-scented Moluccas",
+     "page": "p.574"
+    }
+   ]
+  },
+  {
+   "key": "ch31_meneses_melaka_moluccas",
+   "name": "Portuguese 'great ship of Malacca' to the Moluccas",
+   "route_kind": "trade",
+   "waypoints": [
+    "melaka",
+    "ternate",
+    "tidore"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "ternate",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "ternate",
+     "to": "tidore",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "Tristão de Meneses",
+    "Pedro Afonso de Lorosa (resident of Ternate)"
+   ],
+   "vessels": [
+    "great ship of Malacca",
+    "prao (local boat)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Spasmodic, unofficial Portuguese ventures from Melaka; resident Portuguese buying cloves",
+   "period_label": "c. 1511-1521",
+   "period_start": 1511,
+   "period_end": 1521,
+   "summary": "The armada had reached waters also probed by Portuguese from Melaka. Lorosa, who came over from Ternate in a prao, told of a 'great ship of Malacca' under Tristão de Meneses that had come just under a year before. Serrão himself had crossed from Ternate to Tidore to buy cloves when he was poisoned.",
+   "evidence": "explicit",
+   "pages": [
+    "p.576-577"
+   ],
+   "quotes": [
+    {
+     "text": "He knew of a ‘great ship of Malacca’ that had reached the Moluccas just under a year ago, commanded by a Portuguese captain, Tristão de Meneses",
+     "page": "p.577"
+    },
+    {
+     "text": "After peace was made, he visited Tidore to buy cloves.",
+     "page": "p.576"
+    }
+   ]
+  },
+  {
+   "key": "ch31_portuguese_block_plate",
+   "name": "Portuguese ships sent to the River Plate to block Magellan",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "rio_de_la_plata"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "rio_de_la_plata",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Blocking squadron",
+   "period_label": "1519-1520",
+   "period_start": 1519,
+   "period_end": 1520,
+   "summary": "According to Lorosa, the king of Portugal reacted furiously to Magellan's voyage and sent ships to the River Plate and to the Cape of Good Hope, not knowing which way the armada would go.",
+   "evidence": "explicit",
+   "pages": [
+    "p.577"
+   ],
+   "quotes": [
+    {
+     "text": "He sent ships to the River Plate and to the Cape of Good Hope to block Magellan’s armada, since he did not know which route it would actually take.",
+     "page": "p.577"
+    }
+   ]
+  },
+  {
+   "key": "ch31_portuguese_block_cape",
+   "name": "Portuguese ships sent to the Cape of Good Hope to block Magellan",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_of_good_hope"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Blocking squadron",
+   "period_label": "1519-1520",
+   "period_start": 1519,
+   "period_end": 1520,
+   "summary": "The second of the two blocking squadrons reported by Lorosa. A captain in the Indian Ocean was also told to sail to the Moluccas with six heavily armed ships, but turned west towards Arabia on news of an Ottoman expedition against Melaka; a smaller convoy was forced back by contrary winds.",
+   "evidence": "explicit",
+   "pages": [
+    "p.577"
+   ],
+   "quotes": [
+    {
+     "text": "when this commander heard that the Ottoman Turks were planning an expedition against Melaka he headed westwards instead, towards the coast of Arabia, sending a smaller convoy, which was forced back by contrary winds",
+     "page": "p.577"
+    }
+   ]
+  },
+  {
+   "key": "ch31_victoria_return",
+   "name": "The Victoria's return with cloves by the Indian Ocean",
+   "route_kind": "voyage",
+   "waypoints": [
+    "tidore",
+    "timor",
+    "cape_of_good_hope",
+    "cape_verde_islands",
+    "azores",
+    "cape_st_vincent",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "tidore",
+     "to": "timor",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "timor",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "far to the south, avoiding Java and Sumatra"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": "past Portuguese bases in west Africa"
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "azores",
+     "mode": "sea_open",
+     "note": "convoluted route forced by the prevailing winds"
+    },
+    {
+     "from": "azores",
+     "to": "cape_st_vincent",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_st_vincent",
+     "to": "seville",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves",
+     "sandalwood",
+     "pepper",
+     "cinnamon",
+     "ginger",
+     "nutmeg"
+    ],
+    "other": [
+     "specimens of crops",
+     "slaves (sought at Cape Verde)"
+    ]
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Juan Sebastian Elcano (Basque)"
+   ],
+   "vessels": [
+    "Victoria"
+   ],
+   "seasonality": "At sea between Timor and southern Africa from early February to early May; Seville 8 September",
+   "duration": "Five months on corn, rice and water after the last island",
+   "method": "Single ship avoiding all Portuguese stations; cargo sold for the Crown and investors",
+   "period_label": "December 1521-8 September 1522",
+   "period_start": 1521,
+   "period_end": 1522,
+   "summary": "Elcano loaded the Victoria with cloves at Tidore, called at Timor for sandalwood, and between February and May sailed far to the south to avoid Java and Sumatra. Starving, he put in at Ribeira Grande in the Cape Verde Islands, where an attempt to pay in cloves gave him away; the winds then took him past the Azores to Cape St Vincent (4 September) and Seville (8 September), with eighteen Europeans alive. About 20,800 kg of cargo covered the costs with a 5-6 per cent return.",
+   "evidence": "explicit",
+   "pages": [
+    "p.577-579"
+   ],
+   "quotes": [
+    {
+     "text": "He loaded one ship, the Victoria, with cloves and set out for Spain by way of the Indian Ocean",
+     "page": "p.577"
+    },
+    {
+     "text": "one of our ships has returned laden with cloves and with specimens of all the other spices, such as pepper, cinnamon, ginger, nutmeg, and also sandalwood",
+     "page": "p.578"
+    }
+   ]
+  },
+  {
+   "key": "ch31_trinidad_attempt",
+   "name": "The Trinidad's failed Pacific return",
+   "route_kind": "voyage",
+   "waypoints": [
+    "tidore",
+    "north_pacific_japan_latitude",
+    "tidore"
+   ],
+   "legs": [
+    {
+     "from": "tidore",
+     "to": "north_pacific_japan_latitude",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "north_pacific_japan_latitude",
+     "to": "tidore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)"
+   ],
+   "vessels": [
+    "Trinidad"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Attempted eastward crossing; cargo and charts seized by the Portuguese",
+   "period_label": "1522",
+   "period_start": 1522,
+   "period_end": 1522,
+   "summary": "The Trinidad, with fifty-three men and nearly fifty tons of cloves, tried to cross the Pacific eastwards, got as far as the latitude of Japan and turned back to Tidore, where a Portuguese squadron had closed the Spanish station; cargo and charts were seized.",
+   "evidence": "explicit",
+   "pages": [
+    "p.577"
+   ],
+   "quotes": [
+    {
+     "text": "The Trinidad struggled to find a route, ending up in the latitude of Japan and then turning back to Tidore.",
+     "page": "p.577"
+    }
+   ]
+  },
+  {
+   "key": "ch31_trinidad_panama_plan",
+   "name": "Planned clove route from Tidore to Panama and the Caribbean",
+   "route_kind": "trade",
+   "waypoints": [
+    "tidore",
+    "panama_city"
+   ],
+   "legs": [
+    {
+     "from": "tidore",
+     "to": "panama_city",
+     "mode": "sea_open",
+     "note": "planned only; onward portage across the isthmus to the Caribbean"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)"
+   ],
+   "vessels": [
+    "Trinidad"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Planned trans-Pacific voyage with portage across Central America",
+   "period_label": "1522 (plan)",
+   "period_start": 1522,
+   "period_end": 1522,
+   "summary": "The Trinidad was to go home not by the Strait of Magellan but to Panama, its cloves trans-shipped across Central America into the Caribbean. The voyage failed, but Abulafia calls the idea of linking Spain to the East Indies by way of Central America 'a sound one, as later events would show'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.577-578"
+   ],
+   "quotes": [
+    {
+     "text": "the idea was to send it to Panama and then trans-ship its cargo across Central America and into the Caribbean",
+     "page": "p.577"
+    }
+   ]
+  },
+  {
+   "key": "ch31_portuguese_squadron_ternate",
+   "name": "Portuguese squadron from Melaka to Tidore and Ternate",
+   "route_kind": "military",
+   "waypoints": [
+    "melaka",
+    "tidore",
+    "ternate"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "tidore",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tidore",
+     "to": "ternate",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves (seized)"
+    ],
+    "other": [
+     "Spanish charts (seized)"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "squadron"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Naval sweep; closing of the Spanish station and founding of a Portuguese one",
+   "period_label": "1522",
+   "period_start": 1522,
+   "period_end": 1522,
+   "summary": "A Portuguese squadron searching for the Spanish flotilla closed the Spanish station on Tidore, set up its own on Ternate and seized the Trinidad's cargo and charts. The expedition had 'drawn the Portuguese deeper into the Spice Islands'. Its base is not named; Melaka, from which the Portuguese probed these waters, is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.576-577"
+   ],
+   "quotes": [
+    {
+     "text": "the Portuguese closed down the Spanish station, set up their own on Ternate, and found the Trinidad, from which they seized the cargo",
+     "page": "p.577"
+    }
+   ]
+  },
+  {
+   "key": "ch31_loaisa_1525",
+   "name": "Loaísa and Elcano's expedition to the Moluccas",
+   "route_kind": "voyage",
+   "waypoints": [
+    "a_coruna",
+    "strait_of_magellan",
+    "tidore"
+   ],
+   "legs": [
+    {
+     "from": "a_coruna",
+     "to": "strait_of_magellan",
+     "mode": "sea_open",
+     "note": "port of departure not stated in the text"
+    },
+    {
+     "from": "strait_of_magellan",
+     "to": "tidore",
+     "mode": "sea_open",
+     "note": "across the Pacific"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Garcia Jofre de Loaísa",
+    "Elcano (pilot-major)",
+    "Andrés de Urdaneta",
+    "investors: the Fuggers of Augsburg (10,000 ducats)"
+   ],
+   "vessels": [
+    "seven ships, 450 men"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal expedition with banking investment, following Magellan's route",
+   "period_label": "July 1525-1526",
+   "period_start": 1525,
+   "period_end": 1526,
+   "summary": "Seven ships left in July 1525; only four reached the strait, and Loaísa and then Elcano died in the Pacific. The plan was to head for Japan and then turn south to the Moluccas. The flagship's crew reached Tidore to find the Portuguese installed on Ternate. The port of departure is not stated; A Coruña, the intended spice base, is used.",
+   "evidence": "explicit",
+   "pages": [
+    "p.579-580"
+   ],
+   "quotes": [
+    {
+     "text": "A new expedition set out in July 1525 under the leadership of Garcia Jofre de Loaísa",
+     "page": "p.579"
+    },
+    {
+     "text": "The plan was to head for Japan and then to turn southwards towards the Moluccas.",
+     "page": "p.579"
+    }
+   ]
+  },
+  {
+   "key": "ch31_loaisa_ship_mexico",
+   "name": "A ship of Loaísa's fleet to Mexico",
+   "route_kind": "voyage",
+   "waypoints": [
+    "strait_of_magellan",
+    "new_spain_pacific_coast"
+   ],
+   "legs": [
+    {
+     "from": "strait_of_magellan",
+     "to": "new_spain_pacific_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)"
+   ],
+   "vessels": [
+    "one ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Stray ship making contact with Cortés",
+   "period_label": "1526",
+   "period_start": 1526,
+   "period_end": 1526,
+   "summary": "Another of Loaísa's ships struggled to reach Mexico and made contact with Cortés, which proved the salvation of the castaways and of the men stranded on Tidore.",
+   "evidence": "explicit",
+   "pages": [
+    "p.580"
+   ],
+   "quotes": [
+    {
+     "text": "Disaster struck another ship, which struggled to reach Mexico and made contact with the conquistador Hernán Cortés.",
+     "page": "p.580"
+    }
+   ]
+  },
+  {
+   "key": "ch31_coruna_antwerp_plan",
+   "name": "Spain's planned spice staple at A Coruña for Antwerp",
+   "route_kind": "trade",
+   "waypoints": [
+    "a_coruna",
+    "antwerp"
+   ],
+   "legs": [
+    {
+     "from": "a_coruna",
+     "to": "antwerp",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "spices"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Planned royal spice staple and re-export",
+   "period_label": "1520s (plan)",
+   "period_start": 1522,
+   "period_end": 1529,
+   "summary": "The Spanish dream was to make A Coruña the new Lisbon, from which East Indian spices would be shipped on to Antwerp and the wider European market.",
+   "evidence": "explicit",
+   "pages": [
+    "p.579"
+   ],
+   "quotes": [
+    {
+     "text": "the base from which the spices of the East Indies would be shipped on to Antwerp and from there into the wider European market",
+     "page": "p.579"
+    }
+   ]
+  },
+  {
+   "key": "ch31_saavedra_florida",
+   "name": "Saavedra from Mexico to Tidore",
+   "route_kind": "voyage",
+   "waypoints": [
+    "new_spain_pacific_coast",
+    "hawaii",
+    "tidore"
+   ],
+   "legs": [
+    {
+     "from": "new_spain_pacific_coast",
+     "to": "hawaii",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hawaii",
+     "to": "tidore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Saavedra (cousin of Cortés)"
+   ],
+   "vessels": [
+    "three ships; the Florida alone arrived"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Relief expedition turned clove venture; return against the winds failed",
+   "period_label": "c. 1527-1534",
+   "period_start": 1527,
+   "period_end": 1534,
+   "summary": "Cortés launched three ships under his cousin Saavedra to fetch Loaísa's survivors. Two went down near Hawai'i; the Florida reached Tidore and loaded cloves instead of people, but could make no progress back to Mexico and had to return. Abulafia gives no dates for the sailing.",
+   "evidence": "explicit",
+   "pages": [
+    "p.580"
+   ],
+   "quotes": [
+    {
+     "text": "Trying to beat its way back to Mexico, the Florida made no progress and was forced to return to Tidore.",
+     "page": "p.580"
+    },
+    {
+     "text": "filled its empty spaces with a cargo of cloves instead",
+     "page": "p.580"
+    }
+   ]
+  },
+  {
+   "key": "ch31_clove_transplant_plan",
+   "name": "Cortés's Mexico-Spice Islands route and the plan to transplant cloves",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "moluccas",
+    "new_spain_pacific_coast"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "new_spain_pacific_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": [
+     "silks, spices and porcelain (envisaged)"
+    ]
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Hernán Cortés"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Proposed direct Pacific route and transplanting of clove bushes to Mexico",
+   "period_label": "c. 1527-1530s (plan)",
+   "period_start": 1527,
+   "period_end": 1536,
+   "summary": "Cortés saw that a route from Mexico to the Spice Islands made more sense than the long way round South America. What the Spaniards really wanted was to carry clove bushes to Mexico and make the Portuguese route round Africa redundant; nothing came of it in this chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.580-581"
+   ],
+   "quotes": [
+    {
+     "text": "What the Spaniards really wanted was to carry off some clove bushes and replant them in Mexico, which would render the Portuguese spice route around Africa redundant.",
+     "page": "p.580"
+    }
+   ]
+  },
+  {
+   "key": "ch31_survivors_to_lisbon",
+   "name": "Spanish survivors sent home from the Moluccas by the Portuguese",
+   "route_kind": "voyage",
+   "waypoints": [
+    "ternate",
+    "strait_of_malacca",
+    "cape_of_good_hope",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "ternate",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "Spanish captives, among them Andrés de Urdaneta"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Repatriation by the Portuguese route",
+   "period_label": "1534-1536",
+   "period_start": 1534,
+   "period_end": 1536,
+   "summary": "After years as unwilling guests of the Portuguese, most of the Spaniards were sent back to Lisbon in 1534; Urdaneta did not reach Spain until 1536. The route is not described; the Portuguese route by Melaka and the Cape is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.580"
+   ],
+   "quotes": [
+    {
+     "text": "eventually, in 1534, most of them were sent back to Lisbon",
+     "page": "p.580"
+    }
+   ]
+  },
+  {
+   "key": "ch31_cabrillo_anchor_haul",
+   "name": "Overland haul of ship's gear to Cabrillo's Guatemala shipyard",
+   "route_kind": "trade",
+   "waypoints": [
+    "central_america_atlantic_coast",
+    "guatemala_shipyard"
+   ],
+   "legs": [
+    {
+     "from": "central_america_atlantic_coast",
+     "to": "guatemala_shipyard",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "anchors and heavy ship's gear"
+    ]
+   },
+   "carriers": [
+    "African slaves",
+    "native labour"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Porterage by slaves across Central America",
+   "period_label": "c. 1536-1542",
+   "period_start": 1536,
+   "period_end": 1542,
+   "summary": "Cabrillo built his ships in a river mouth on the Pacific coast of Guatemala, where hard wood was plentiful; African slaves hauled objects as heavy as anchors across from the Atlantic coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.581"
+   ],
+   "quotes": [
+    {
+     "text": "hauling objects as heavy as anchors from the Atlantic coast across to the shipyard in Guatemala",
+     "page": "p.581"
+    }
+   ]
+  },
+  {
+   "key": "ch31_cabrillo_peru",
+   "name": "Cabrillo's horse-trading voyage and the Central America-Peru coastal traffic",
+   "route_kind": "trade",
+   "waypoints": [
+    "guatemala_shipyard",
+    "panama_city",
+    "callao"
+   ],
+   "legs": [
+    {
+     "from": "guatemala_shipyard",
+     "to": "panama_city",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "panama_city",
+     "to": "callao",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "horses"
+    ]
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Juan Rodríguez Cabrillo"
+   ],
+   "vessels": [
+    "San Salvador (small galleon, about 200 tons)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal trade along the eastern Pacific",
+   "period_label": "c. 1540-1542",
+   "period_start": 1540,
+   "period_end": 1542,
+   "summary": "Cabrillo tested the San Salvador on a trading voyage to Peru, selling horses at inflated prices. Traffic kept growing along the coast linking Central America to Peru before the Spaniards could cross the Pacific. Panama is added as the coastal midpoint; the text names only 'Central America' and 'Peru'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.581"
+   ],
+   "quotes": [
+    {
+     "text": "Traffic continued to grow along the stretch of coast linking Central America to Peru",
+     "page": "p.581"
+    }
+   ]
+  },
+  {
+   "key": "ch31_cabrillo_california",
+   "name": "Cabrillo's voyage up the Californian coast",
+   "route_kind": "voyage",
+   "waypoints": [
+    "guatemala_shipyard",
+    "cape_san_lucas",
+    "santa_barbara",
+    "san_francisco"
+   ],
+   "legs": [
+    {
+     "from": "guatemala_shipyard",
+     "to": "cape_san_lucas",
+     "mode": "sea_coastal",
+     "note": "starting port not named in the text"
+    },
+    {
+     "from": "cape_san_lucas",
+     "to": "santa_barbara",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "santa_barbara",
+     "to": "san_francisco",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Spanish (Castilian crown)",
+    "Juan Rodríguez Cabrillo"
+   ],
+   "vessels": [
+    "three ships, the largest the San Salvador"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal exploration for the Strait of Anían",
+   "period_label": "1539-1542",
+   "period_start": 1539,
+   "period_end": 1542,
+   "summary": "Under Cortés and Viceroy Mendoza the coasts of Lower and part of Upper California were mapped between 1539 and 1542. Cabrillo's three ships reached as far as San Francisco Bay without finding the hoped-for Strait of Anían. The starting port is not named; his Guatemala shipyard is used.",
+   "evidence": "explicit",
+   "pages": [
+    "p.580-581"
+   ],
+   "quotes": [
+    {
+     "text": "Cabrillo’s Californian voyage reached as far north as San Francisco Bay, without discovering what they had hoped to find",
+     "page": "p.581"
+    }
+   ]
+  }
+ ]
+}

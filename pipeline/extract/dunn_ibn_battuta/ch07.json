@@ -1,0 +1,1886 @@
+{
+  "book_id": "dunn_ibn_battuta",
+  "chapter": {
+    "number": 7,
+    "label": "Chapter 7",
+    "title": "Anatolia",
+    "pdf_pages": [
+      152,
+      173
+    ],
+    "printed_pages": "137-158",
+    "summary": "Failing to find a guide-companion at Jidda for the monsoon passage by Aden to India, Ibn Battuta went back by 'Aydhab, the Nile and Cairo to the Levant coast and at the end of 1330 (or 1332; Dunn carries both chronologies) sailed from Latakia on a Genoese ship round Cyprus to Alanya and Antalya. Dunn explains the Genoese network centred on Famagusta, the roads from Ayas, Alanya and Antalya over the Taurus to the trans-Anatolian trunk road Konya-Sivas-Erzurum-Tabriz ('the route of the spice merchants', lined with Seljuk and Mongol khans), and the Turkish migrations that made Anatolia Muslim. Ibn Battuta's own, partly conjectural, itinerary runs Antalya-Egridir-Konya-Sivas-Erzurum and back, then through the Aegean amirates to Bursa and Iznik, and in winter over the mountains by Mudurnu to Kastamonu and the Black Sea, lodged throughout by the akhi (fityan) brotherhoods. No individual spices are named.",
+    "period_label": "1330-31 (or 1332-33), with background from 1071 to 1360",
+    "period_start": 1071,
+    "period_end": 1360
+  },
+  "places": [
+    {
+      "key": "jeddah",
+      "name": "Jidda",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "port",
+      "lat": 21.49,
+      "lon": 39.19,
+      "coord_confidence": "exact",
+      "role": "Port where returning South Asian pilgrims bought passage for Aden and India on the winter monsoon; Ibn Battuta waited here some weeks without finding a rafiq, then sailed for the Egyptian coast.",
+      "spices": [],
+      "pages": [
+        "p.137"
+      ],
+      "quote": {
+        "text": "on a ship for Aden, and continue from there to India on the winter",
+        "page": "p.137"
+      }
+    },
+    {
+      "key": "aden",
+      "name": "Aden",
+      "historical_names": [],
+      "modern_location": "Yemen",
+      "type": "port",
+      "lat": 12.79,
+      "lon": 45.03,
+      "coord_confidence": "exact",
+      "role": "Port of transshipment between Jidda and India on the winter-monsoon passage.",
+      "spices": [],
+      "pages": [
+        "p.137"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "india_west_coast",
+      "name": "India",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 73.0,
+      "coord_confidence": "region",
+      "role": "Destination of returning South Asian pilgrims and of Ibn Battuta's deferred plans.",
+      "spices": [],
+      "pages": [
+        "p.137",
+        "p.139"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aydhab",
+      "name": "'Aydhab",
+      "historical_names": [],
+      "modern_location": "Halaib Triangle, Red Sea coast (Egypt/Sudan)",
+      "type": "port",
+      "lat": 22.33,
+      "lon": 36.49,
+      "coord_confidence": "exact",
+      "role": "Ibn Battuta reached it from the Egyptian coast after crossing from Jidda in a sambuq and retraced his earlier road to the Nile.",
+      "spices": [],
+      "pages": [
+        "p.137"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cairo",
+      "name": "Cairo",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04,
+      "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "Rest stop on the way back to Syria; here Ibn Battuta met his long-term companion al-Tuzari.",
+      "spices": [],
+      "pages": [
+        "p.137",
+        "p.139"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ashkelon",
+      "name": "Ashqelon",
+      "historical_names": [
+        "Asqalon",
+        "Ascalon"
+      ],
+      "modern_location": "Israel",
+      "type": "port",
+      "lat": 31.67,
+      "lon": 34.57,
+      "coord_confidence": "exact",
+      "role": "First of the Levantine coast towns on Ibn Battuta's probable way north.",
+      "spices": [],
+      "pages": [
+        "p.139"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "jerusalem",
+      "name": "Jerusalem",
+      "historical_names": [],
+      "modern_location": "Israel/Palestine",
+      "type": "inland_city",
+      "lat": 31.78,
+      "lon": 35.23,
+      "coord_confidence": "exact",
+      "role": "Quick inland detour on the way up the coast (Hrbek doubts it, n.3).",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.156"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acre",
+      "name": "Acre (Akko)",
+      "historical_names": [],
+      "modern_location": "Israel",
+      "type": "port",
+      "lat": 32.92,
+      "lon": 35.07,
+      "coord_confidence": "exact",
+      "role": "Levantine coast town on Ibn Battuta's probable route.",
+      "spices": [],
+      "pages": [
+        "p.139"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "beirut",
+      "name": "Beirut",
+      "historical_names": [],
+      "modern_location": "Lebanon",
+      "type": "port",
+      "lat": 33.9,
+      "lon": 35.5,
+      "coord_confidence": "exact",
+      "role": "Levantine coast town on Ibn Battuta's probable route.",
+      "spices": [],
+      "pages": [
+        "p.139"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "latakia",
+      "name": "Latakia (Ladiqiya)",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "port",
+      "lat": 35.52,
+      "lon": 35.78,
+      "coord_confidence": "exact",
+      "role": "Syrian port where Ibn Battuta boarded a Genoese merchant ship for Anatolia; the Genoese were probably just returning to Levantine ports in the 1330s.",
+      "spices": [],
+      "pages": [
+        "p.137",
+        "p.139",
+        "p.156"
+      ],
+      "quote": {
+        "text": "Genoese merchant ship at the Syrian port of Latakia (Ladiqiya)",
+        "page": "p.137"
+      }
+    },
+    {
+      "key": "famagusta",
+      "name": "Famagusta",
+      "historical_names": [],
+      "modern_location": "Cyprus",
+      "type": "port",
+      "lat": 35.12,
+      "lon": 33.94,
+      "coord_confidence": "exact",
+      "role": "Chief port of Cyprus and hub of Genoese operations in the eastern Mediterranean, from which they called at Levantine and south Anatolian ports.",
+      "spices": [],
+      "pages": [
+        "p.139"
+      ],
+      "quote": {
+        "text": "the chief port of Cyprus, as the hub of their operations in the",
+        "page": "p.139"
+      }
+    },
+    {
+      "key": "alanya",
+      "name": "Alanya ('Alaya)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "port",
+      "lat": 36.54,
+      "lon": 32.0,
+      "coord_confidence": "exact",
+      "role": "One of the chief south-coast ports linking the interior beyond the Taurus with the lands of the Arabs and Latins; harbour and shipyards under a fortified promontory, held by the amir of Karaman. Ibn Battuta landed here in early winter 1330 (1332).",
+      "spices": [],
+      "pages": [
+        "p.139-140",
+        "p.144-145"
+      ],
+      "quote": {
+        "text": "coast ports linking the interior beyond the coastal ridges of the western Taurus with the lands of the Arabs and Latins",
+        "page": "p.145"
+      }
+    },
+    {
+      "key": "antalya",
+      "name": "Antalya",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "port",
+      "lat": 36.88,
+      "lon": 30.7,
+      "coord_confidence": "exact",
+      "role": "Next major port west of Alanya, under the Teke dynasty; here Ibn Battuta first met the akhi (fityan) brotherhoods, in a lodge carpeted with Rumi rugs and lit with Iraqi glass.",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.145-146"
+      ],
+      "quote": {
+        "text": "We found it to be a fine building, carpeted with beautiful Rumi rugs, and with a large number of lustres of Iraqi glass",
+        "page": "p.145"
+      }
+    },
+    {
+      "key": "ayas",
+      "name": "Ayas (Lajazzo)",
+      "historical_names": [],
+      "modern_location": "Yumurtalik, Adana, Turkey",
+      "type": "port",
+      "lat": 36.77,
+      "lon": 35.79,
+      "coord_confidence": "exact",
+      "role": "Port of Little Armenia from which a trade route ran over the Taurus; Marco Polo landed here in 1271.",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.148"
+      ],
+      "quote": {
+        "text": "Polo and his father had disembarked at Ayas in Little Armenia",
+        "page": "p.148"
+      }
+    },
+    {
+      "key": "burdur",
+      "name": "Burdur",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 37.72,
+      "lon": 30.29,
+      "coord_confidence": "exact",
+      "role": "Lake-district town of the amirate of Hamid; the fityan entertained Ibn Battuta without a common language.",
+      "spices": [],
+      "pages": [
+        "p.147"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "egridir",
+      "name": "Egridir (Akridur)",
+      "historical_names": [],
+      "modern_location": "Isparta, Turkey",
+      "type": "inland_city",
+      "lat": 37.87,
+      "lon": 30.85,
+      "coord_confidence": "exact",
+      "role": "Capital of the Hamid dynasty on a mountain lake; Ibn Battuta was probably here twice, the second time for the start of Ramadan (8 June 1331 or 16 May 1333).",
+      "spices": [],
+      "pages": [
+        "p.147",
+        "p.149-150",
+        "p.157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "konya",
+      "name": "Konya",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 37.87,
+      "lon": 32.48,
+      "coord_confidence": "exact",
+      "role": "Former Seljukid capital at the south-western edge of the plateau, the most Persianised Anatolian city and still an important trade centre; western end of the khan-lined road to Sivas.",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.141",
+        "p.144",
+        "p.147-148"
+      ],
+      "quote": {
+        "text": "But it was an important trade center. and it glowed with",
+        "page": "p.147"
+      }
+    },
+    {
+      "key": "karaman",
+      "name": "Karaman (Laranda)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 37.18,
+      "lon": 33.22,
+      "coord_confidence": "exact",
+      "role": "Capital of the Karamanid dynasty, where the sultan himself entertained Ibn Battuta.",
+      "spices": [],
+      "pages": [
+        "p.148"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sivas",
+      "name": "Sivas",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 39.75,
+      "lon": 37.02,
+      "coord_confidence": "exact",
+      "role": "Principal long-distance emporium of the eastern interior on the trans-Anatolian road, under an Ilkhanid governor; two akhi clubs competed to host Ibn Battuta.",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.148-149"
+      ],
+      "quote": {
+        "text": "followed the trans-Anatolian road by way of Sivas, the principal long-distance emporium of the eastern interior",
+        "page": "p.148"
+      }
+    },
+    {
+      "key": "erzincan",
+      "name": "Erzincan (Arzanjan)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 39.75,
+      "lon": 39.49,
+      "coord_confidence": "exact",
+      "role": "Large Armenian city on the high road from Sivas to Tabriz.",
+      "spices": [],
+      "pages": [
+        "p.149"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "erzurum",
+      "name": "Erzurum (Arz al-Rum)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 39.91,
+      "lon": 41.28,
+      "coord_confidence": "exact",
+      "role": "Last important town west of the passes into Azerbaijan, on the high road to Tabriz and at the head of the main road to the Black Sea; the easternmost point of Ibn Battuta's Anatolian journey.",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.147-149"
+      ],
+      "quote": {
+        "text": "Erzurum, the last important town west of the passes leading into",
+        "page": "p.149"
+      }
+    },
+    {
+      "key": "tabriz",
+      "name": "Tabriz",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "inland_city",
+      "lat": 38.08,
+      "lon": 46.29,
+      "coord_confidence": "exact",
+      "role": "Ilkhanid junction to which the Anatolian trunk roads led and beyond which lay the main spice and silk routes to Central Asia and the Gulf.",
+      "spices": [],
+      "pages": [
+        "p.139",
+        "p.148-149"
+      ],
+      "quote": {
+        "text": "eastern Mediterranean and the Black Sea with Tabriz and the main spice and silk routes beyond it",
+        "page": "p.148"
+      }
+    },
+    {
+      "key": "amasya",
+      "name": "Amasya (Amasiya)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 40.65,
+      "lon": 35.83,
+      "coord_confidence": "exact",
+      "role": "Ilkhanid town in the Pontic Mountains reached on one of Ibn Battuta's side trips from the Sivas road.",
+      "spices": [],
+      "pages": [
+        "p.149"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sunisa",
+      "name": "Sunisa (Sunusa)",
+      "historical_names": [],
+      "modern_location": "Ulukoy, Tasova, Amasya province, Turkey",
+      "type": "inland_city",
+      "lat": 40.74,
+      "lon": 36.5,
+      "coord_confidence": "exact",
+      "role": "Ilkhanid town in the Pontic Mountains on the same side trip.",
+      "spices": [],
+      "pages": [
+        "p.149",
+        "p.157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "gumushane",
+      "name": "Gumushane (Kumish)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 40.46,
+      "lon": 39.48,
+      "coord_confidence": "exact",
+      "role": "Town high in the forests on the main road between Erzurum and the Black Sea; Ibn Battuta's second side trip.",
+      "spices": [],
+      "pages": [
+        "p.149",
+        "p.157"
+      ],
+      "quote": {
+        "text": "The other was to Gumushane (Kumish). high up in the forests on the main road between Erzurum and the sea.",
+        "page": "p.149"
+      }
+    },
+    {
+      "key": "trebizond",
+      "name": "Trebizond",
+      "historical_names": [],
+      "modern_location": "Trabzon, Turkey",
+      "type": "port",
+      "lat": 41.0,
+      "lon": 39.72,
+      "coord_confidence": "exact",
+      "role": "Seat of the Greek Empire of Trebizond on the Black Sea, which survived under the Mongol shadow; used here as the Black Sea end of the Erzurum road, whose port the text does not name.",
+      "spices": [],
+      "pages": [
+        "p.141",
+        "p.149"
+      ],
+      "quote": {
+        "text": "Trebizond and Little Armenia continued to endure under the Mongol shadow.",
+        "page": "p.141"
+      }
+    },
+    {
+      "key": "ladhiq",
+      "name": "Ladhiq (Denizli)",
+      "historical_names": [],
+      "modern_location": "Denizli, Turkey",
+      "type": "inland_city",
+      "lat": 37.78,
+      "lon": 29.09,
+      "coord_confidence": "exact",
+      "role": "Prosperous capital of the amirate of Denizli with a large Greek population producing fine cotton fabrics, mostly woven by Greek women; Ibn Battuta kept the 'Id al-Fitr here and left with a west-bound caravan.",
+      "spices": [],
+      "pages": [
+        "p.150"
+      ],
+      "quote": {
+        "text": "economically vigorous population of Greeks engaged in the production of fine cotton fabrics",
+        "page": "p.150"
+      }
+    },
+    {
+      "key": "milas",
+      "name": "Milas",
+      "historical_names": [],
+      "modern_location": "Mugla, Turkey",
+      "type": "inland_city",
+      "lat": 37.32,
+      "lon": 27.78,
+      "coord_confidence": "exact",
+      "role": "Court of the amirate of Menteshe, where Ibn Battuta interceded for a jurist.",
+      "spices": [],
+      "pages": [
+        "p.151",
+        "p.153",
+        "p.157"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "birgi",
+      "name": "Birgi",
+      "historical_names": [],
+      "modern_location": "Odemis, Izmir province, Turkey",
+      "type": "inland_city",
+      "lat": 38.26,
+      "lon": 28.06,
+      "coord_confidence": "exact",
+      "role": "Capital of Amir Mehmed of Aydin, reached about July; the amir gave Ibn Battuta his first slave, a Greek captive.",
+      "spices": [],
+      "pages": [
+        "p.149",
+        "p.151",
+        "p.153-154"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "aya_soluk",
+      "name": "Aya Soluk (Ephesus)",
+      "historical_names": [],
+      "modern_location": "Selcuk, Turkey",
+      "type": "inland_city",
+      "lat": 37.95,
+      "lon": 27.37,
+      "coord_confidence": "exact",
+      "role": "Ancient city under a son of the amir of Aydin; Ibn Battuta bought a Greek slave girl here for forty gold dinars.",
+      "spices": [],
+      "pages": [
+        "p.151",
+        "p.154"
+      ],
+      "quote": {
+        "text": "Ephesus he purchased for himself a young Greek girl for forty gold",
+        "page": "p.154"
+      }
+    },
+    {
+      "key": "izmir",
+      "name": "Izmir (Smyrna)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "port",
+      "lat": 38.42,
+      "lon": 27.14,
+      "coord_confidence": "exact",
+      "role": "Aegean city where the sultan's son gave Ibn Battuta a slave boy.",
+      "spices": [],
+      "pages": [
+        "p.151",
+        "p.154"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "manisa",
+      "name": "Manisa",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 38.61,
+      "lon": 27.43,
+      "coord_confidence": "exact",
+      "role": "Seat of the amirate of Sarukhan on Ibn Battuta's northward route.",
+      "spices": [],
+      "pages": [
+        "p.151"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bergama",
+      "name": "Bergama (Pergamom)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 39.12,
+      "lon": 27.18,
+      "coord_confidence": "exact",
+      "role": "Ancient city on the route north through the Aegean hinterland.",
+      "spices": [],
+      "pages": [
+        "p.151"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "balikesir",
+      "name": "Balikesir",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 39.65,
+      "lon": 27.89,
+      "coord_confidence": "exact",
+      "role": "Mini-amirate (Karasi region) whose sultan and people Ibn Battuta disliked; he bought a second slave girl here.",
+      "spices": [],
+      "pages": [
+        "p.151",
+        "p.154"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bursa",
+      "name": "Bursa",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 40.19,
+      "lon": 29.06,
+      "coord_confidence": "exact",
+      "role": "Greek city taken by the Ottomans in 1326 and for a time their capital; Ibn Battuta was here for Ashura (13 October 1331) and met Orkhan.",
+      "spices": [],
+      "pages": [
+        "p.151-153"
+      ],
+      "quote": {
+        "text": "Greek city of Bursa was taken and became for a time the Ottoman",
+        "page": "p.152"
+      }
+    },
+    {
+      "key": "iznik",
+      "name": "Iznik (Nicaea)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 40.43,
+      "lon": 29.72,
+      "coord_confidence": "exact",
+      "role": "Captured by Orkhan in early 1331; Ibn Battuta stayed some weeks before setting out east in November.",
+      "spices": [],
+      "pages": [
+        "p.143",
+        "p.151-154",
+        "p.158"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "gallipoli",
+      "name": "Gallipoli",
+      "historical_names": [],
+      "modern_location": "Gelibolu, Turkey",
+      "type": "port",
+      "lat": 40.41,
+      "lon": 26.67,
+      "coord_confidence": "exact",
+      "role": "Byzantine fortress on the European shore of the Dardanelles, taken by the Ottomans in 1354.",
+      "spices": [],
+      "pages": [
+        "p.152"
+      ],
+      "quote": {
+        "text": "Dardanelles into Thrace. The Byzantine fortress of Gallipoli fell in",
+        "page": "p.152"
+      }
+    },
+    {
+      "key": "goynuk",
+      "name": "Goynuk (Kainuk)",
+      "historical_names": [],
+      "modern_location": "Bolu, Turkey",
+      "type": "inland_city",
+      "lat": 40.4,
+      "lon": 30.79,
+      "coord_confidence": "exact",
+      "role": "Village east of the Sakarya where the party lodged with a Greek woman and met heavy snow.",
+      "spices": [],
+      "pages": [
+        "p.154"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mudurnu",
+      "name": "Mudurnu (Muturni)",
+      "historical_names": [],
+      "modern_location": "Bolu, Turkey",
+      "type": "inland_city",
+      "lat": 40.47,
+      "lon": 31.21,
+      "coord_confidence": "exact",
+      "role": "Town beyond a wooded mountain pass, reached after the party was abandoned by its guide in the snow.",
+      "spices": [],
+      "pages": [
+        "p.154-155"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kastamonu",
+      "name": "Kastamonu",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "inland_city",
+      "lat": 41.38,
+      "lon": 33.78,
+      "coord_confidence": "exact",
+      "role": "Capital of the Jandarid principality and largest town of the region, ten days north-east of Mudurnu; Ibn Battuta's last Anatolian court before crossing the Pontic range to the Black Sea.",
+      "spices": [],
+      "pages": [
+        "p.155-156"
+      ],
+      "quote": {
+        "text": "take them to Kastamonu, the largest town in the region. which lay ten days to the northeast",
+        "page": "p.155"
+      }
+    },
+    {
+      "key": "khurasan",
+      "name": "Khurasan",
+      "historical_names": [],
+      "modern_location": "north-east Iran",
+      "type": "region",
+      "lat": 36.3,
+      "lon": 59.6,
+      "coord_confidence": "region",
+      "role": "Starting region of the 11th-century Turkish pastoral migration westward.",
+      "spices": [],
+      "pages": [
+        "p.140"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "azerbaijan",
+      "name": "Azerbaijan",
+      "historical_names": [],
+      "modern_location": "north-west Iran",
+      "type": "region",
+      "lat": 37.6,
+      "lon": 47.0,
+      "coord_confidence": "region",
+      "role": "Corridor of the Turkish migrations into Anatolia; reached from Erzurum by the passes on the Tabriz road.",
+      "spices": [],
+      "pages": [
+        "p.140",
+        "p.142",
+        "p.149"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "anatolia",
+      "name": "Anatolia (Bilad al-Rum)",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "region",
+      "lat": 39.0,
+      "lon": 32.0,
+      "coord_confidence": "region",
+      "role": "Destination of successive Turcoman migrations after Manzikert (1071) and the Mongol invasions (1243, 1256); a land of about twelve principalities in the early 14th century.",
+      "spices": [],
+      "pages": [
+        "p.137",
+        "p.140-144"
+      ],
+      "quote": {
+        "text": "migration was westward from Khurasan to Azerbaijan, then on to",
+        "page": "p.140"
+      }
+    },
+    {
+      "key": "persia",
+      "name": "Persia",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "region",
+      "lat": 32.5,
+      "lon": 53.7,
+      "coord_confidence": "region",
+      "role": "Source of the scholars, secretaries, artisans and refugees who Persianised Konya and other Anatolian towns.",
+      "spices": [],
+      "pages": [
+        "p.144"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch07_jidda_aden_india_monsoon",
+      "name": "Jidda - Aden - India on the winter monsoon",
+      "route_kind": "navigation",
+      "waypoints": [
+        "jeddah",
+        "bab_el_mandeb",
+        "aden",
+        "india_west_coast"
+      ],
+      "legs": [
+        {
+          "from": "jeddah",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": "down the Red Sea"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "aden",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "aden",
+          "to": "india_west_coast",
+          "mode": "sea_open",
+          "note": "open-sea monsoon crossing"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "returning South Asian pilgrims"
+      ],
+      "vessels": [],
+      "seasonality": "winter monsoon",
+      "duration": "",
+      "method": "Pilgrim and merchant passage by ship, changing at Aden",
+      "period_label": "1330 (or 1332)",
+      "period_start": 1330,
+      "period_end": 1332,
+      "summary": "Ibn Battuta's plan on leaving Arabia was to buy passage at Jidda for Aden and continue to India on the winter monsoon, as hundreds of returning South Asian pilgrims were doing. He abandoned it after some weeks at Jidda because he could not find a rafiq who knew India and Persian.",
+      "evidence": "explicit",
+      "pages": [
+        "p.137"
+      ],
+      "quotes": [
+        {
+          "text": "He would go to Jidda, buy passage on a ship for Aden, and continue from there to India on the winter monsoon, just as hundreds of returning South Asian pilgrims were doing at the same time.",
+          "page": "p.137"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ib_jidda_latakia",
+      "name": "Ibn Battuta: Jidda to Latakia by 'Aydhab, Cairo and the Levant coast",
+      "route_kind": "voyage",
+      "waypoints": [
+        "jeddah",
+        "aydhab",
+        "cairo",
+        "ashkelon",
+        "jerusalem",
+        "acre",
+        "beirut",
+        "latakia"
+      ],
+      "legs": [
+        {
+          "from": "jeddah",
+          "to": "aydhab",
+          "mode": "sea_open",
+          "note": "by sambuq to the Egyptian coast, then to 'Aydhab"
+        },
+        {
+          "from": "aydhab",
+          "to": "cairo",
+          "mode": "land",
+          "note": "across the desert and down the Nile"
+        },
+        {
+          "from": "cairo",
+          "to": "ashkelon",
+          "mode": "land",
+          "note": "across Sinai to Palestine"
+        },
+        {
+          "from": "ashkelon",
+          "to": "jerusalem",
+          "mode": "land",
+          "note": "quick inland detour (doubted by Hrbek)"
+        },
+        {
+          "from": "jerusalem",
+          "to": "acre",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "acre",
+          "to": "beirut",
+          "mode": "land",
+          "note": "north through the coast towns"
+        },
+        {
+          "from": "beirut",
+          "to": "latakia",
+          "mode": "land",
+          "note": "north through the coast towns"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "sambuq"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Sea crossing, desert caravan, Nile boat and coast road",
+      "period_label": "1330 (or 1332)",
+      "period_start": 1330,
+      "period_end": 1332,
+      "summary": "Ibn Battuta crossed from Jidda in a sambuq to the Egyptian coast, made his way to 'Aydhab, retraced his earlier journey across the desert and down the Nile to Cairo, crossed Sinai for the second time and went north through the Levantine coast towns to Latakia with his new companion al-Tuzari. Dunn calls the itinerary beyond Palestine uncertain; Hrbek doubts the inland detour to Jerusalem (n.3).",
+      "evidence": "explicit",
+      "pages": [
+        "p.137",
+        "p.139",
+        "p.156"
+      ],
+      "quotes": [
+        {
+          "text": "sambuq he sailed directly to the Egyptian coast. made his way to 'Aydhab, and from there retraced his journey of a few years earlier across the desert and down the Nile to Cairo.",
+          "page": "p.137"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ib_latakia_antalya",
+      "name": "Ibn Battuta: Latakia to Alanya and Antalya on a Genoese ship",
+      "route_kind": "voyage",
+      "waypoints": [
+        "latakia",
+        "alanya",
+        "antalya"
+      ],
+      "legs": [
+        {
+          "from": "latakia",
+          "to": "alanya",
+          "mode": "sea_open",
+          "note": "north-west round the tip of Cyprus"
+        },
+        {
+          "from": "alanya",
+          "to": "antalya",
+          "mode": "sea_coastal",
+          "note": "west along the coast, probably the same ship"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Syrian cotton or sugar (Dunn's guess at the cargo)"
+        ]
+      },
+      "carriers": [
+        "Genoese"
+      ],
+      "vessels": [
+        "qurqura (Genoese round ship)"
+      ],
+      "seasonality": "last weeks of the year / early winter",
+      "duration": "ten nights by Ibn Battuta's account; two or three days possible",
+      "method": "Passage on a European merchant ship",
+      "period_label": "late 1330 (or 1332)",
+      "period_start": 1330,
+      "period_end": 1332,
+      "summary": "Near the end of 1330 (1332) Ibn Battuta and al-Tuzari sailed from Latakia on a Genoese qurqura, a large two-masted round ship, north-west round the tip of Cyprus to Alanya; the captain carried his Muslim passengers free. They went on along the coast, probably in the same ship, to Antalya. Ibn Battuta says ten nights to Alanya, though with a fair wind two or three days would do (n.6).",
+      "evidence": "explicit",
+      "pages": [
+        "p.137",
+        "p.139-140",
+        "p.145",
+        "p.157"
+      ],
+      "quotes": [
+        {
+          "text": "Sometime near the end of 1330 (1332) Ibn Battuta boarded a Genoese merchant ship at the Syrian port of Latakia (Ladiqiya) and sailed westward into the Mediterranean, bound for the south coast of Anatolia.",
+          "page": "p.137"
+        },
+        {
+          "text": "Making a course northwestward around the tip of Cyprus, the ship approached Alanya",
+          "page": "p.140"
+        }
+      ]
+    },
+    {
+      "key": "ch07_genoese_famagusta_network",
+      "name": "Genoese shipping: Famagusta hub, Levant and south Anatolian ports",
+      "route_kind": "trade",
+      "waypoints": [
+        "latakia",
+        "famagusta",
+        "alanya",
+        "antalya"
+      ],
+      "legs": [
+        {
+          "from": "latakia",
+          "to": "famagusta",
+          "mode": "sea_open",
+          "note": "Levantine ports to Cyprus"
+        },
+        {
+          "from": "famagusta",
+          "to": "alanya",
+          "mode": "sea_open",
+          "note": "Cyprus to the south Anatolian coast"
+        },
+        {
+          "from": "alanya",
+          "to": "antalya",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Syrian cotton or sugar (Dunn's guess)"
+        ]
+      },
+      "carriers": [
+        "Genoese",
+        "Italians, Catalans and Provencals"
+      ],
+      "vessels": [
+        "round ships of up to 600 tons"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "European merchant shipping hubbed on Cyprus",
+      "period_label": "1330s",
+      "period_start": 1330,
+      "period_end": 1340,
+      "summary": "Italians, Catalans and Provencals had driven Muslim shipping from the eastern Mediterranean except for coasting and the short run between the Levant and Cyprus. Using Famagusta as their hub, the Genoese called at both Levantine ports and those of the south Anatolian coast; a note adds that in the 1330s they were probably only just returning to Levantine ports after decades of Mamluk-Crusader conflict.",
+      "evidence": "explicit",
+      "pages": [
+        "p.139",
+        "p.156"
+      ],
+      "quotes": [
+        {
+          "text": "Using Famagusta, the chief port of Cyprus, as the hub of their operations in the eastern sea, the Genoese called at both Levantine ports and those along the south Anatolian coast.",
+          "page": "p.139"
+        }
+      ]
+    },
+    {
+      "key": "ch07_south_coast_tabriz_trunk_road",
+      "name": "South Anatolian ports to the trans-Anatolian trunk road and Tabriz",
+      "route_kind": "trade",
+      "waypoints": [
+        "antalya",
+        "konya",
+        "sivas",
+        "erzincan",
+        "erzurum",
+        "tabriz"
+      ],
+      "legs": [
+        {
+          "from": "antalya",
+          "to": "konya",
+          "mode": "land",
+          "note": "over the Taurus (also from Alanya and Ayas)"
+        },
+        {
+          "from": "konya",
+          "to": "sivas",
+          "mode": "land",
+          "note": "main route with Seljuk khans"
+        },
+        {
+          "from": "sivas",
+          "to": "erzincan",
+          "mode": "land",
+          "note": "across the hills of the eastern plateau"
+        },
+        {
+          "from": "erzincan",
+          "to": "erzurum",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "erzurum",
+          "to": "tabriz",
+          "mode": "land",
+          "note": "through the passes into Azerbaijan"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "spices (unspecified)",
+          "silk"
+        ]
+      },
+      "carriers": [
+        "spice merchants",
+        "merchants bound for Persia"
+      ],
+      "vessels": [
+        "caravans"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Caravan trunk road with khans; Mongol mounted police collected tolls and guarded merchants",
+      "period_label": "13th-early 14th c.",
+      "period_start": 1243,
+      "period_end": 1335,
+      "summary": "From the south-coast ports of Ayas, Alanya and Antalya trade routes ran north over the Taurus to the plateau, joining the Mongol-controlled trunk road that linked Konya, Sivas and Erzurum with Tabriz and so with Central Asia or the Gulf. Dunn calls the Sivas-Erzincan-Erzurum stretch 'the high road to Tabriz, the route of the spice merchants'; no particular spice is named.",
+      "evidence": "explicit",
+      "pages": [
+        "p.139",
+        "p.148-149"
+      ],
+      "quotes": [
+        {
+          "text": "road linking Konya, Sivas, and Erzurum (Arz al-Rum) with Tabriz and thence with Central Asia or the gulf",
+          "page": "p.139"
+        },
+        {
+          "text": "The high road to Tabriz, the route of the spice merchants, ran from Sivas across the hills of the eastern plateau to Erzincan (Arzanjan), a large Armenian city, and thence to Erzurum",
+          "page": "p.149"
+        }
+      ]
+    },
+    {
+      "key": "ch07_konya_sivas_khan_road",
+      "name": "Konya - Sivas caravansary road",
+      "route_kind": "trade",
+      "waypoints": [
+        "konya",
+        "sivas"
+      ],
+      "legs": [
+        {
+          "from": "konya",
+          "to": "sivas",
+          "mode": "land",
+          "note": "23 khans survive along the old road"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "merchants bound for Persia"
+      ],
+      "vessels": [
+        "caravans"
+      ],
+      "seasonality": "khans designed for the long cold Anatolian winters",
+      "duration": "",
+      "method": "State-built caravansaries, tolls and road police",
+      "period_label": "later 12th c.-early 14th c.",
+      "period_start": 1150,
+      "period_end": 1335,
+      "summary": "In the later 12th and 13th centuries the Seljukids built numerous khans along the main routes east of Konya, the grandest road accommodation in the Muslim world for merchants bound for Persia; the Mongols added more and posted mounted police to collect tolls and protect merchants. Ruins of 23 khans still stand between Konya and Sivas.",
+      "evidence": "explicit",
+      "pages": [
+        "p.148"
+      ],
+      "quotes": [
+        {
+          "text": "Even today the ruins of 23 khans still stand along the old road between Konya and Sivas.",
+          "page": "p.148"
+        },
+        {
+          "text": "hostelries and placed contingents of mounted police along the roads to collect tolls and ensure the safety of the merchants",
+          "page": "p.148"
+        }
+      ]
+    },
+    {
+      "key": "ch07_black_sea_erzurum_tabriz",
+      "name": "Black Sea - Erzurum - Tabriz road",
+      "route_kind": "trade",
+      "waypoints": [
+        "trebizond",
+        "gumushane",
+        "erzurum",
+        "tabriz"
+      ],
+      "legs": [
+        {
+          "from": "trebizond",
+          "to": "gumushane",
+          "mode": "land",
+          "note": "port not named in the text"
+        },
+        {
+          "from": "gumushane",
+          "to": "erzurum",
+          "mode": "land",
+          "note": "main road between Erzurum and the sea"
+        },
+        {
+          "from": "erzurum",
+          "to": "tabriz",
+          "mode": "land",
+          "note": "through the passes into Azerbaijan"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "spices and silk (routes beyond Tabriz)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "caravans"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Mongol-policed caravan road",
+      "period_label": "early 14th c.",
+      "period_start": 1260,
+      "period_end": 1335,
+      "summary": "The Mongol-controlled trunk roads connected the Black Sea as well as the eastern Mediterranean with Tabriz; Gumushane lay on the main road between Erzurum and the sea. The Black Sea port is not named (Trebizond, mentioned earlier as a surviving Greek empire on that coast, is used as the endpoint).",
+      "evidence": "implied",
+      "pages": [
+        "p.148-149"
+      ],
+      "quotes": [
+        {
+          "text": "kept to the Mongol-controlled trunk roads connecting both the eastern Mediterranean and the Black Sea with Tabriz and the",
+          "page": "p.148"
+        }
+      ]
+    },
+    {
+      "key": "ch07_marco_polo_ayas_sivas",
+      "name": "Marco Polo's road from Ayas by Sivas (1271)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "ayas",
+        "sivas"
+      ],
+      "legs": [
+        {
+          "from": "ayas",
+          "to": "sivas",
+          "mode": "land",
+          "note": "continued to the upper Tigris and on to China (not mapped)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Marco Polo and his father"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Merchant travel on the trans-Anatolian road",
+      "period_label": "1271",
+      "period_start": 1271,
+      "period_end": 1271,
+      "summary": "Marco Polo and his father landed at Ayas in Little Armenia in 1271 and followed the trans-Anatolian road by Sivas to the upper Tigris and thence to China. Dunn is inconsistent about where this led: on p.139 Polo sailed from Syria to Anatolia 'on his way to the Persian Gulf', on p.148 the road goes 'thence to China'.",
+      "evidence": "explicit",
+      "pages": [
+        "p.139",
+        "p.148"
+      ],
+      "quotes": [
+        {
+          "text": "Polo and his father had disembarked at Ayas in Little Armenia and followed the trans-Anatolian road by way of Sivas, the principal long-distance emporium of the eastern interior. to the upper Tigris and thence to China.",
+          "page": "p.148"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ib_antalya_konya",
+      "name": "Ibn Battuta: Antalya to Egridir and Konya",
+      "route_kind": "voyage",
+      "waypoints": [
+        "antalya",
+        "burdur",
+        "egridir",
+        "konya"
+      ],
+      "legs": [
+        {
+          "from": "antalya",
+          "to": "burdur",
+          "mode": "land",
+          "note": "north through the coastal hills"
+        },
+        {
+          "from": "burdur",
+          "to": "egridir",
+          "mode": "land",
+          "note": "north-east next day"
+        },
+        {
+          "from": "egridir",
+          "to": "konya",
+          "mode": "land",
+          "note": "over the Sultan Daghlari (conjectural)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Travel between towns as guest of the akhi (fityan) brotherhoods",
+      "period_label": "winter 1330-31 (or 1332-33)",
+      "period_start": 1330,
+      "period_end": 1333,
+      "summary": "From Antalya Ibn Battuta went north through the coastal hills to the lake district of the amirate of Hamid, staying at Burdur and Egridir. From there the Rihla's itinerary is implausible; Dunn follows Hrbek in supposing he crossed the Sultan Daghlari east to Konya, arriving early January 1331 (1333).",
+      "evidence": "explicit",
+      "pages": [
+        "p.147",
+        "p.157"
+      ],
+      "quotes": [
+        {
+          "text": "continued eastward over the Sultan Daghlari mountains to Konya at the southwestern edge of the central plateau",
+          "page": "p.147"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ib_konya_erzurum",
+      "name": "Ibn Battuta: Konya across the plateau to Erzurum and back",
+      "route_kind": "voyage",
+      "waypoints": [
+        "konya",
+        "karaman",
+        "sivas",
+        "amasya",
+        "sunisa",
+        "gumushane",
+        "erzurum",
+        "egridir"
+      ],
+      "legs": [
+        {
+          "from": "konya",
+          "to": "karaman",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "karaman",
+          "to": "sivas",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sivas",
+          "to": "amasya",
+          "mode": "land",
+          "note": "side trip into the Pontic Mountains"
+        },
+        {
+          "from": "amasya",
+          "to": "sunisa",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sunisa",
+          "to": "gumushane",
+          "mode": "land",
+          "note": "no direct road existed (n.16)"
+        },
+        {
+          "from": "gumushane",
+          "to": "erzurum",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "erzurum",
+          "to": "egridir",
+          "mode": "land",
+          "note": "return route not described; back at Egridir for Ramadan"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Travel on the trunk roads, lodged by akhi brotherhoods and princes",
+      "period_label": "late winter-spring 1331 (or 1333)",
+      "period_start": 1331,
+      "period_end": 1333,
+      "summary": "In late winter and spring 1331 (1333), if Dunn's reconstruction is right, Ibn Battuta followed the Mongol trunk roads from Konya by Karaman to Sivas (nine nights with two akhi clubs, an interview with the Ilkhanid governor), made side trips to Amasya and Sunisa and to Gumushane, and reached Erzurum, staying three nights. The Rihla then jumps 700 miles west to Birgi; he was probably back at Egridir for the start of Ramadan. Dunn notes that no direct Sunisa-Gumushane road existed and that Wittek thinks the whole eastern trip was hearsay (n.13, n.16).",
+      "evidence": "explicit",
+      "pages": [
+        "p.147-150",
+        "p.157"
+      ],
+      "quotes": [
+        {
+          "text": "Ibn Battuta traveled from Konya across the central plateau to as far east as Erzurum in the",
+          "page": "p.147"
+        },
+        {
+          "text": "were suddenly and inexplicably transported as if by jet aircraft from Erzurum to the city of Birgi, which lay almost 700 miles to the west",
+          "page": "p.149"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ib_egridir_iznik",
+      "name": "Ibn Battuta: Egridir through the Aegean amirates to Bursa and Iznik",
+      "route_kind": "voyage",
+      "waypoints": [
+        "egridir",
+        "ladhiq",
+        "milas",
+        "birgi",
+        "aya_soluk",
+        "izmir",
+        "manisa",
+        "bergama",
+        "balikesir",
+        "bursa",
+        "iznik"
+      ],
+      "legs": [
+        {
+          "from": "egridir",
+          "to": "ladhiq",
+          "mode": "land",
+          "note": "rode west"
+        },
+        {
+          "from": "ladhiq",
+          "to": "milas",
+          "mode": "land",
+          "note": "with a caravan down the valleys of Phrygia and Caria"
+        },
+        {
+          "from": "milas",
+          "to": "birgi",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "birgi",
+          "to": "aya_soluk",
+          "mode": "land",
+          "note": "down from the highlands to the Aegean coast"
+        },
+        {
+          "from": "aya_soluk",
+          "to": "izmir",
+          "mode": "land",
+          "note": "north"
+        },
+        {
+          "from": "izmir",
+          "to": "manisa",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "manisa",
+          "to": "bergama",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "bergama",
+          "to": "balikesir",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "balikesir",
+          "to": "bursa",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "bursa",
+          "to": "iznik",
+          "mode": "land",
+          "note": "two days"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "slaves (acquired by Ibn Battuta)"
+        ]
+      },
+      "carriers": [
+        "west-bound caravan from Ladhiq"
+      ],
+      "vessels": [],
+      "seasonality": "summer travel through the Aegean valleys",
+      "duration": "two days Bursa to Iznik (n.20)",
+      "method": "Caravan and private travel between princely courts and akhi lodges",
+      "period_label": "June-November 1331 (or 1333)",
+      "period_start": 1331,
+      "period_end": 1333,
+      "summary": "After Ramadan at Egridir and the 'Id at Ladhiq, Ibn Battuta joined a west-bound caravan down the valleys of Phrygia and Caria and through 1331 (1333) toured the courts of Menteshe, Aydin, Sarukhan, Karasi, Balikesir and Osman: Milas, Birgi (about July), then by the coast to Aya Soluk, Izmir, Manisa, Bergama, Balikesir, Bursa (Ashura, 13 October 1331) and Iznik, where he stayed some weeks. Along the way he acquired slaves by gift and purchase.",
+      "evidence": "explicit",
+      "pages": [
+        "p.150-154",
+        "p.157-158"
+      ],
+      "quotes": [
+        {
+          "text": "north again, visiting in succession the ancient cities of Aya Soluk (Ephesus), Izmir (Smyrna), Manisa, Bergama (Pergamom), Balikesir, and finally Bursa and Iznik (Yaznik, Nicaea).",
+          "page": "p.151"
+        },
+        {
+          "text": "After resting in Ladhiq for some days following the festivities of 'Id al-Fitr, the little party joined a caravan going west.",
+          "page": "p.150"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ib_iznik_kastamonu",
+      "name": "Ibn Battuta: Iznik over the mountains to Kastamonu and the Black Sea",
+      "route_kind": "voyage",
+      "waypoints": [
+        "iznik",
+        "goynuk",
+        "mudurnu",
+        "kastamonu"
+      ],
+      "legs": [
+        {
+          "from": "iznik",
+          "to": "goynuk",
+          "mode": "land",
+          "note": "across the Sakarya river by raft"
+        },
+        {
+          "from": "goynuk",
+          "to": "mudurnu",
+          "mode": "land",
+          "note": "over a wooded mountain pass in snow"
+        },
+        {
+          "from": "mudurnu",
+          "to": "kastamonu",
+          "mode": "land",
+          "note": "ten days north-east"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "dead of winter; deep snow",
+      "duration": "ten days Mudurnu to Kastamonu",
+      "method": "Mounted party with hired local guides and an interpreter",
+      "period_label": "November 1331 - early 1332 (or 1333-34)",
+      "period_start": 1331,
+      "period_end": 1334,
+      "summary": "Setting out in November with three friends, two slave boys and a slave girl, Ibn Battuta crossed the Sakarya by raft, met heavy snow at Goynuk, was robbed and abandoned by a guide before Mudurnu and hired a dishonest interpreter for the ten-day ride to Kastamonu. After some weeks at the Jandarid court he crossed the Pontic range and descended to the Black Sea (the port is named only in the next chapter).",
+      "evidence": "explicit",
+      "pages": [
+        "p.153-156"
+      ],
+      "quotes": [
+        {
+          "text": "Then, riding northeastward into the Pontic, now apparently with an entourage of nine, he crossed one of the high passes and descended through the dense forests of the northern slopes",
+          "page": "p.156"
+        }
+      ]
+    },
+    {
+      "key": "ch07_turkish_migration_anatolia",
+      "name": "Turkish pastoral migration from Khurasan into Anatolia",
+      "route_kind": "migration",
+      "waypoints": [
+        "khurasan",
+        "azerbaijan",
+        "anatolia"
+      ],
+      "legs": [
+        {
+          "from": "khurasan",
+          "to": "azerbaijan",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "azerbaijan",
+          "to": "anatolia",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "sheep and horses (herds)"
+        ]
+      },
+      "carriers": [
+        "Turkish (Turcoman) pastoral clans"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Nomadic migration with flocks and herds",
+      "period_label": "11th-early 14th c.",
+      "period_start": 1071,
+      "period_end": 1335,
+      "summary": "The Turkish herdsmen who entered the Middle East with the Great Seljuks in the 11th century moved their sheep and horses west from Khurasan to Azerbaijan and on to Anatolia, flooding the plateau after Manzikert (1071). New waves of Turcomans came fleeing the Mongols and then in their ranks after 1243, raising the Turkish population dramatically.",
+      "evidence": "explicit",
+      "pages": [
+        "p.140-142"
+      ],
+      "quotes": [
+        {
+          "text": "The natural route of this vast sheep and horse migration was westward from Khurasan to Azerbaijan, then on to Anatolia.",
+          "page": "p.140"
+        }
+      ]
+    },
+    {
+      "key": "ch07_turcoman_push_to_aegean",
+      "name": "Turcoman push from the central plateau to the Aegean marches",
+      "route_kind": "migration",
+      "waypoints": [
+        "konya",
+        "ladhiq",
+        "izmir"
+      ],
+      "legs": [
+        {
+          "from": "konya",
+          "to": "ladhiq",
+          "mode": "land",
+          "note": "from the central plateau to the western marches"
+        },
+        {
+          "from": "ladhiq",
+          "to": "izmir",
+          "mode": "land",
+          "note": "down the valleys to the Aegean"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Turcoman warrior-herdsmen (ghazis)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Nomadic migration and frontier raiding",
+      "period_label": "later 13th-early 14th c.",
+      "period_start": 1243,
+      "period_end": 1331,
+      "summary": "Giving way to newcomers from Azerbaijan and avoiding Mongol tax collectors, Turcoman groups long settled in central Anatolia pushed west into the Byzantine marches and down the valleys to the Aegean, where by the early 14th century five amirates (Menteshe, Aydin, Sarukhan, Karasi and Osman) had partitioned the hinterland. The waypoints are representative; the text names regions, not a road.",
+      "evidence": "implied",
+      "pages": [
+        "p.142-143",
+        "p.150-151"
+      ],
+      "quotes": [
+        {
+          "text": "due westward, directed the surge of pastoral movement into the Byzantine marches and the upper reaches of the valleys that ran down to the Aegean",
+          "page": "p.142"
+        }
+      ]
+    },
+    {
+      "key": "ch07_persian_emigration_konya",
+      "name": "Persian scholars and refugees to Konya and Anatolian towns",
+      "route_kind": "migration",
+      "waypoints": [
+        "persia",
+        "konya"
+      ],
+      "legs": [
+        {
+          "from": "persia",
+          "to": "konya",
+          "mode": "land",
+          "note": "route not given"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Persian scholars, secretaries, artisans and refugees"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Elite immigration and refugee flight",
+      "period_label": "12th-13th c.",
+      "period_start": 1100,
+      "period_end": 1260,
+      "summary": "Turkish rulers encouraged Persian scholars, secretaries and artisans to settle in their towns, and in the Mongol panic of the 1220s and later many more educated and wealthy Persians arrived, so that Konya and other towns benefited from a flight of brains and money from greater Persia.",
+      "evidence": "explicit",
+      "pages": [
+        "p.144"
+      ],
+      "quotes": [
+        {
+          "text": "many more educated and affluent Persians arrived in Anatolia, attracted by the prosperous urban culture of the sultanate",
+          "page": "p.144"
+        }
+      ]
+    },
+    {
+      "key": "ch07_ottoman_expansion",
+      "name": "Ottoman conquests: Bursa, Iznik and across the Dardanelles",
+      "route_kind": "military",
+      "waypoints": [
+        "bursa",
+        "iznik",
+        "gallipoli"
+      ],
+      "legs": [
+        {
+          "from": "bursa",
+          "to": "iznik",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "iznik",
+          "to": "gallipoli",
+          "mode": "unknown",
+          "note": "through Karasi and across the Dardanelles into Thrace"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ottoman (Osmanli) cavalry"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Conquest",
+      "period_label": "1301-1360",
+      "period_start": 1301,
+      "period_end": 1360,
+      "summary": "Osman's war bands from the Sakarya region took Bursa in 1326; Orkhan captured Iznik in early 1331 and within six years had almost eliminated Byzantine power east of the Bosphorus. Less than fifteen years after Ibn Battuta's visit the Ottomans conquered Karasi, crossed the Dardanelles into Thrace and took Gallipoli in 1354.",
+      "evidence": "explicit",
+      "pages": [
+        "p.143",
+        "p.152"
+      ],
+      "quotes": [
+        {
+          "text": "In early 1331 Orkhan, his son and successor, captured Iznik and in the following six years virtually eliminated Byzantine power east of the Bosphorus.",
+          "page": "p.152"
+        }
+      ]
+    }
+  ]
+}

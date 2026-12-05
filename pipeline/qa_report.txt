@@ -72,3 +72,28 @@ COORD CONFLICT strait_of_malacca: pires_suma_oriental_v2:ch06 gives 5.3,98.8; us
 NO SENSIBLE SEA PATH tibbetts_arab_navigation:ch17_banadir_to_mombasa leg manda_kitau->lamu (sea_coastal): drawn as overland transfer
 NO SENSIBLE SEA PATH tibbetts_arab_navigation:ch19_diu_cambay_gulf leg diu->dilwara (sea_coastal): drawn as overland transfer
 BOOK PLACEMENT aru: tibbetts_arab_navigation:ch20 places it at 2.5,100.2, 220 km from beaujard_worlds_v2:ch14; kept as aru__tibbetts_arab_navigation
+NO SENSIBLE SEA PATH asher_benjamin_tudela:ch03_tibet_khazvin_khuzistan leg qazvin->khuzistan (unknown): drawn as overland transfer
+KEY CLASH tana: dunn_ibn_battuta:ch08 place at 47.11,39.42 kept separate as tana__dunn_ibn_battuta_ch08
+NO SENSIBLE SEA PATH konstam_spanish_galleon:ch02_peruvian_silver_to_portobelo leg peru->portobelo (unknown): drawn as overland transfer
+BOOK PLACEMENT vanuatu: abulafia_boundless_sea:ch01 places it at -17.74,168.31, 294 km from anderson_history_spices:ch04; kept as vanuatu__abulafia_boundless_sea
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch16_gadir_mogador leg mogador->morocco_mainland_mogador (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch21_audun_rome_and_home leg denmark->rome (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch21_audun_rome_and_home leg rome->denmark (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch21_norse_inuit_exchange leg northwest_greenland->ellesmere_island (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch21_inuit_migration leg alaska_arctic_coast->canadian_arctic (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch21_inuit_migration leg canadian_arctic->northwest_greenland (sea_coastal): drawn as overland transfer
+COORD CONFLICT strait_of_magellan: abulafia_boundless_sea:ch34 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch34_carletti_seville_to_mexico leg caribbean->panama_city (unknown): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch36_russian_coasting_ob leg kara_sea->ob_estuary (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch39_perez_slaves_africa_peru leg cartagena_de_indias->panama_city (unknown): drawn as overland transfer
+COORD CONFLICT solomon_islands: abulafia_boundless_sea:ch41 gives -8.1,159.1; using -9.6,160.2 (abulafia_boundless_sea:ch01), 205 km
+COORD CONFLICT marquesas: abulafia_boundless_sea:ch41 gives -9.8,-139.0; using -8.9,-140.1 (abulafia_boundless_sea:ch02), 157 km
+COORD CONFLICT strait_of_magellan: abulafia_boundless_sea:ch41 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+BOOK PLACEMENT north_america: abulafia_boundless_sea:ch42 places it at 42.36,-71.05, 436 km from anderson_history_spices:ch03; kept as north_america__abulafia_boundless_sea
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch45_saltykov_arctic_passage leg novaya_zemlya->ob_yenisei_mouths (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch45_saltykov_arctic_passage leg ob_yenisei_mouths->bering_strait (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch99_polar_silk_route_2017 leg norway->northeast_passage (sea_open): drawn as overland transfer
+NO SENSIBLE SEA PATH abulafia_boundless_sea:ch99_polar_silk_route_2017 leg northeast_passage->bering_strait (sea_open): drawn as overland transfer
+COORD CONFLICT strait_of_magellan: benton_world_at_sea:ch01 gives -53.5,-70.5; using -52.45,-69.0 (chokepoint), 154 km
+NO SENSIBLE SEA PATH benton_world_at_sea:ch06_cabrillo_california_new_spain leg alta_california->new_spain (sea_coastal): drawn as overland transfer
+NO SENSIBLE SEA PATH villamar_portuguese_merchants:ch07_ronquillo_voyage_panama leg tierra_firme->panama_city (unknown): drawn as overland transfer

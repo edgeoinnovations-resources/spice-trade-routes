@@ -1,0 +1,2023 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 47,
+  "label": "Chapter 47",
+  "title": "Muscateers and Mogadorians",
+  "pdf_pages": [
+   802,
+   812
+  ],
+  "printed_pages": "829-841",
+  "summary": "Two non-European rulers' trading ports are compared. The sultans of Oman, after expelling the Portuguese from Muscat and raiding their bases from Mombasa to Diu, became middlemen of the western Indian Ocean: carrying Mocha coffee up the Gulf to Basra, selling pearls, incense and dates in India as far as Mangalore and Calcutta in exchange for sugar and spices bought from the Dutch, and dealing in east African slaves and ivory. Sayyid Said moved his seat to Zanzibar (1832), where clove plantations on Zanzibar and Pemba created the first major source of cloves outside the Moluccas, alongside ivory for Europe and the United States. In Morocco, Mogador (Essaouira), founded in 1764 and run through the sultan's Jewish merchants, exchanged trans-Saharan gold dust, ivory and ostrich feathers, hides, almonds and gum arabic for Manchester cloth, re-exported China and India tea, West Indian sugar and porcelain; Moroccan Jews spread on to Lisbon, the Azores and the coaling port of Mindelo.",
+  "period_label": "1652-1890 (mainly 1760s-1880s)",
+  "period_start": 1652,
+  "period_end": 1914
+ },
+ "places": [
+  {
+   "key": "muscat",
+   "name": "Muscat",
+   "historical_names": [],
+   "modern_location": "Oman",
+   "type": "port",
+   "lat": 23.61,
+   "lon": 58.59,
+   "coord_confidence": "exact",
+   "role": "Old capital of Oman, recovered from the Portuguese by the mid-seventeenth century; base of the 'Muscateers' who carried Mocha coffee, Arabian produce and slaves, and a safe, convenient port with a community of Indian (Banyan) merchants. Its revenues were in steep decline by 1890.",
+   "spices": [],
+   "pages": [
+    "p.829",
+    "p.831",
+    "p.832",
+    "p.833",
+    "p.834"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_guardafui",
+   "name": "Cape Guardafui",
+   "historical_names": [],
+   "modern_location": "Somalia",
+   "type": "cape",
+   "lat": 11.83,
+   "lon": 51.28,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for sailings between Oman and the east African coast; not named in this chapter.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Mombasa",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "Portuguese base attacked by the Omanis in 1661 and captured in 1698; long under a different ruler and again attacked around 1828.",
+   "spices": [],
+   "pages": [
+    "p.829",
+    "p.831",
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "zanzibar",
+   "name": "Zanzibar",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "port",
+   "lat": -6.16,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Small island that became the most valuable 'pearl' of the Omani empire and its capital from 1832: meeting point of Europeans, Arabs, Indians and Africans, famous for ivory and slaves, and from Sayyid Said's time for clove plantations.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.829",
+    "p.831",
+    "p.832",
+    "p.833",
+    "p.834",
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mozambique_island",
+   "name": "Mozambique",
+   "historical_names": [],
+   "modern_location": "Mozambique",
+   "type": "port",
+   "lat": -15.03,
+   "lon": 40.73,
+   "coord_confidence": "region",
+   "role": "Mozambique, the southern limit of Omani raids on Portuguese bases along the east African coast.",
+   "spices": [],
+   "pages": [
+    "p.829"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "diu",
+   "name": "Diu",
+   "historical_names": [],
+   "modern_location": "Gujarat, India",
+   "type": "port",
+   "lat": 20.71,
+   "lon": 70.98,
+   "coord_confidence": "exact",
+   "role": "Portuguese trading station in India sacked by the Omanis in 1668.",
+   "spices": [],
+   "pages": [
+    "p.831"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mocha",
+   "name": "Mocha",
+   "historical_names": [
+    "Mocca"
+   ],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 13.32,
+   "lon": 43.25,
+   "coord_confidence": "exact",
+   "role": "Source of the 'Mocca' coffee of Yemen carried by Omani ships.",
+   "spices": [],
+   "pages": [
+    "p.831"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bab_el_mandeb",
+   "name": "Bab el-Mandeb",
+   "historical_names": [],
+   "modern_location": "Yemen / Djibouti",
+   "type": "strait",
+   "lat": 12.58,
+   "lon": 43.33,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for the coffee route out of Mocha; not named in this chapter.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "strait_of_hormuz",
+   "name": "Strait of Hormuz",
+   "historical_names": [],
+   "modern_location": "Oman / Iran",
+   "type": "strait",
+   "lat": 26.57,
+   "lon": 56.25,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for the passage from Muscat up the Persian Gulf; not named in this chapter.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "basra",
+   "name": "Basra",
+   "historical_names": [],
+   "modern_location": "Iraq",
+   "type": "port",
+   "lat": 30.51,
+   "lon": 47.81,
+   "coord_confidence": "exact",
+   "role": "Gulf port of Ottoman Iraq receiving Mocha coffee on Omani ships; a British resident there shared the coffee import duties.",
+   "spices": [],
+   "pages": [
+    "p.831"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mangalore",
+   "name": "Mangalore",
+   "historical_names": [],
+   "modern_location": "Karnataka, India",
+   "type": "port",
+   "lat": 12.87,
+   "lon": 74.84,
+   "coord_confidence": "exact",
+   "role": "Southern limit of the Indian markets the Muscateers penetrated around 1780.",
+   "spices": [],
+   "pages": [
+    "p.831"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_comorin",
+   "name": "Cape Comorin",
+   "historical_names": [],
+   "modern_location": "Tamil Nadu, India",
+   "type": "cape",
+   "lat": 8.08,
+   "lon": 77.55,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for Omani ships sailing 'right round the subcontinent'.",
+   "spices": [],
+   "pages": [
+    "p.832"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "calcutta",
+   "name": "Calcutta (Kolkata)",
+   "historical_names": [],
+   "modern_location": "West Bengal, India",
+   "type": "port",
+   "lat": 22.57,
+   "lon": 88.36,
+   "coord_confidence": "exact",
+   "role": "The new British base in India, reached by Omani ships sailing right round the subcontinent.",
+   "spices": [],
+   "pages": [
+    "p.832"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengkulu",
+   "name": "Bencoolen (Bengkulu)",
+   "historical_names": [
+    "Bencoolen"
+   ],
+   "modern_location": "Bengkulu, Sumatra, Indonesia",
+   "type": "port",
+   "lat": -3.8,
+   "lon": 102.27,
+   "coord_confidence": "exact",
+   "role": "Stands for the East India Company base 'being set up in Sumatra' in 1762, for which African slaves were bought at Muscat; the text does not name it (Bencoolen is the British Sumatran post named in ch. 46).",
+   "spices": [],
+   "pages": [
+    "p.831"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "swahili_coast",
+   "name": "Swahili coast",
+   "historical_names": [],
+   "modern_location": "coast of Tanzania / Kenya",
+   "type": "region",
+   "lat": -5.0,
+   "lon": 39.5,
+   "coord_confidence": "region",
+   "role": "East African coast brought under Omani control in the eighteenth century, with commercial links through Arab merchants into the interior; source of ivory and slaves.",
+   "spices": [],
+   "pages": [
+    "p.831",
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mauritius",
+   "name": "Mauritius",
+   "historical_names": [],
+   "modern_location": "Mauritius",
+   "type": "island",
+   "lat": -20.16,
+   "lon": 57.5,
+   "coord_confidence": "exact",
+   "role": "French sugar island worked by slaves obtained through the Omani-controlled Swahili coast; also a place where colonists dreamed of transplanting cloves.",
+   "spices": [],
+   "pages": [
+    "p.831",
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "reunion",
+   "name": "Réunion",
+   "historical_names": [],
+   "modern_location": "Réunion (France)",
+   "type": "island",
+   "lat": -21.1,
+   "lon": 55.5,
+   "coord_confidence": "exact",
+   "role": "French sugar island worked by slaves from east Africa.",
+   "spices": [],
+   "pages": [
+    "p.831"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lake_nyasa",
+   "name": "Lake Nyasa",
+   "historical_names": [],
+   "modern_location": "Lake Malawi (Malawi / Tanzania / Mozambique)",
+   "type": "region",
+   "lat": -12.0,
+   "lon": 34.5,
+   "coord_confidence": "region",
+   "role": "Deepest point in the African interior reached by Arab and Swahili merchants seeking ivory and other goods.",
+   "spices": [],
+   "pages": [
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_of_good_hope",
+   "name": "Cape of Good Hope",
+   "historical_names": [],
+   "modern_location": "South Africa",
+   "type": "cape",
+   "lat": -34.36,
+   "lon": 18.47,
+   "coord_confidence": "exact",
+   "role": "Chokepoint added for sea routes between the Indian Ocean and the Atlantic; not named in this chapter.",
+   "spices": [],
+   "pages": [],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "north_america",
+   "name": "United States (Atlantic coast)",
+   "historical_names": [],
+   "modern_location": "north-eastern USA",
+   "type": "region",
+   "lat": 42.36,
+   "lon": -71.05,
+   "coord_confidence": "region",
+   "role": "The United States: a very active market for Zanzibar ivory (piano keys, combs, billiard balls) and source of cotton cloths; reached by the Omani ship Sultanah in 1840. No American port is named.",
+   "spices": [],
+   "pages": [
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas (Maluku)",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "The original home of cloves, whose monopoly the Zanzibar and Pemba plantations broke.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pemba",
+   "name": "Pemba Island",
+   "historical_names": [],
+   "modern_location": "Tanzania",
+   "type": "island",
+   "lat": -5.1,
+   "lon": 39.75,
+   "coord_confidence": "exact",
+   "role": "Zanzibar's neighbour, acquired by the Omanis in the eighteenth century; a slave market and, with Zanzibar, site of the new clove plantations.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.831",
+    "p.832",
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sub_saharan_west_africa",
+   "name": "Sub-Saharan west Africa",
+   "historical_names": [],
+   "modern_location": "Niger bend region, Mali",
+   "type": "region",
+   "lat": 15.0,
+   "lon": -4.0,
+   "coord_confidence": "region",
+   "role": "Sub-Saharan (west) Africa, source of the gold dust, ivory and ostrich feathers brought by camel caravan, and market for Afriat's cloth; the text names no town.",
+   "spices": [],
+   "pages": [
+    "p.834",
+    "p.839",
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "marrakesh",
+   "name": "Marrakesh",
+   "historical_names": [],
+   "modern_location": "Morocco",
+   "type": "inland_city",
+   "lat": 31.63,
+   "lon": -8.0,
+   "coord_confidence": "exact",
+   "role": "Moroccan capital rivalling Fez and the gateway through which much of the trans-Sahara caravan traffic passed; home of several of the Jewish families settled in Mogador.",
+   "spices": [],
+   "pages": [
+    "p.834",
+    "p.836",
+    "p.837"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mogador",
+   "name": "Mogador (Essaouira)",
+   "historical_names": [
+    "Essaouira"
+   ],
+   "modern_location": "Essaouira, Morocco",
+   "type": "port",
+   "lat": 31.51,
+   "lon": -9.77,
+   "coord_confidence": "exact",
+   "role": "Mogador (Essaouira), founded by Sultan Sidi Muhammad in 1764 as Morocco's prime port for trade with Europe; run through the sultan's Jewish merchants (tujjār as-Sultān), with a straight run to Marrakesh. Gateway to the produce of large tracts of west Africa.",
+   "spices": [],
+   "pages": [
+    "p.834",
+    "p.836",
+    "p.837",
+    "p.838",
+    "p.839",
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Main European partner of Mogador: seat of the Spanish and Portuguese Synagogue and of Moroccan Jewish trading houses, destination of the Aurora in 1799, and re-export point for tea and oriental porcelain.",
+   "spices": [],
+   "pages": [
+    "p.836",
+    "p.838",
+    "p.839",
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "china_coast",
+   "name": "China (coast)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "region",
+   "lat": 23.1,
+   "lon": 113.3,
+   "coord_confidence": "region",
+   "role": "China, source (with India) of the tea re-exported from England to Morocco, and of porcelain.",
+   "spices": [],
+   "pages": [
+    "p.839"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "west_indies",
+   "name": "West Indies",
+   "historical_names": [],
+   "modern_location": "Caribbean",
+   "type": "region",
+   "lat": 18.5,
+   "lon": -72.0,
+   "coord_confidence": "region",
+   "role": "Source of the sugar that went with Moroccan tea, destination of Moroccan mules and of slaves held in the Cape Verde Islands.",
+   "spices": [],
+   "pages": [
+    "p.839",
+    "p.841"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tetuan",
+   "name": "Tetuan",
+   "historical_names": [],
+   "modern_location": "Tétouan (port at Martil), Morocco",
+   "type": "port",
+   "lat": 35.62,
+   "lon": -5.27,
+   "coord_confidence": "exact",
+   "role": "Northern Moroccan port from which most of the cattle trade to Gibraltar was conducted.",
+   "spices": [],
+   "pages": [
+    "p.839"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gibraltar",
+   "name": "Gibraltar",
+   "historical_names": [],
+   "modern_location": "Gibraltar",
+   "type": "port",
+   "lat": 36.14,
+   "lon": -5.35,
+   "coord_confidence": "exact",
+   "role": "British garrison fed with Moroccan cattle; the sultan had a consul there from 1796 or earlier and obtained gunpowder and naval stores through it. Its merchants reported gold dust, ivory and ostrich feathers arriving in 1784.",
+   "spices": [],
+   "pages": [
+    "p.838",
+    "p.839",
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Attracted Jewish settlers from Mogador and other Moroccan towns; openly practising Jews were readmitted in 1816.",
+   "spices": [],
+   "pages": [
+    "p.838",
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ponta_delgada",
+   "name": "Ponta Delgada (Azores)",
+   "historical_names": [],
+   "modern_location": "São Miguel, Azores, Portugal",
+   "type": "port",
+   "lat": 37.74,
+   "lon": -25.67,
+   "coord_confidence": "exact",
+   "role": "Capital of the Azores, turned into an Atlantic hub by the Bensaúde family (arrived 1818) and other Moroccan Jewish immigrants; oranges out, ironmongery in.",
+   "spices": [],
+   "pages": [
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_verde_islands",
+   "name": "Cape Verde Islands",
+   "historical_names": [],
+   "modern_location": "Cape Verde",
+   "type": "island",
+   "lat": 14.915,
+   "lon": -23.605,
+   "coord_confidence": "region",
+   "role": "Portugal's main holding station for African slaves despatched to the West Indies, under British scrutiny from 1818; later settled by Moroccan Jews.",
+   "spices": [],
+   "pages": [
+    "p.841"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mindelo",
+   "name": "Mindelo",
+   "historical_names": [],
+   "modern_location": "São Vicente, Cape Verde",
+   "type": "port",
+   "lat": 16.89,
+   "lon": -24.99,
+   "coord_confidence": "exact",
+   "role": "Coal depot on São Vicente established in 1838; 2,264 ships called in 1890. Attracted Jewish merchants from Tangier and coal merchants from England.",
+   "spices": [],
+   "pages": [
+    "p.841"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tangier",
+   "name": "Tangier",
+   "historical_names": [],
+   "modern_location": "Morocco",
+   "type": "port",
+   "lat": 35.77,
+   "lon": -5.8,
+   "coord_confidence": "exact",
+   "role": "Moroccan town whose Jewish merchants settled at Mindelo to service the steamship trade.",
+   "spices": [],
+   "pages": [
+    "p.841"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "gwadar",
+   "name": "Gwadar",
+   "historical_names": [],
+   "modern_location": "Balochistan, Pakistan",
+   "type": "port",
+   "lat": 25.12,
+   "lon": 62.33,
+   "coord_confidence": "exact",
+   "role": "Omani trading station on the coast of what is now Pakistan, ceded only in 1958.",
+   "spices": [],
+   "pages": [
+    "p.829"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bombay",
+   "name": "Bombay",
+   "historical_names": [],
+   "modern_location": "Mumbai, India",
+   "type": "port",
+   "lat": 18.95,
+   "lon": 72.83,
+   "coord_confidence": "exact",
+   "role": "Where the British decided in 1762 that they needed slaves for the East India Company base being set up in Sumatra.",
+   "spices": [],
+   "pages": [
+    "p.831"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "One of the places where colonists had dreamed of transplanting cloves closer to Europe.",
+   "spices": [],
+   "pages": [
+    "p.833"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "manchester",
+   "name": "Manchester",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "inland_city",
+   "lat": 53.48,
+   "lon": -2.24,
+   "coord_confidence": "exact",
+   "role": "Where the English cloth in demand in Morocco was woven and where Mogador's Jewish families had agents, relatives and investments; also a source of goods for the Azores.",
+   "spices": [],
+   "pages": [
+    "p.839",
+    "p.840"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "amsterdam",
+   "name": "Amsterdam",
+   "historical_names": [],
+   "modern_location": "Netherlands",
+   "type": "port",
+   "lat": 52.37,
+   "lon": 4.9,
+   "coord_confidence": "exact",
+   "role": "With London, a route by which Chinese and Japanese porcelain reached Morocco; a seat of Sephardic partners.",
+   "spices": [],
+   "pages": [
+    "p.838",
+    "p.839"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch47_omani_raids_east_africa",
+   "name": "Omani raids on Portuguese bases down the east African coast",
+   "route_kind": "military",
+   "waypoints": [
+    "muscat",
+    "cape_guardafui",
+    "mombasa",
+    "zanzibar",
+    "mozambique_island"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "mombasa",
+     "mode": "sea_coastal",
+     "note": "Mombasa attacked 1661, captured 1698"
+    },
+    {
+     "from": "mombasa",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": "Zanzibar attacked 1652"
+    },
+    {
+     "from": "zanzibar",
+     "to": "mozambique_island",
+     "mode": "sea_coastal",
+     "note": "raids 'as far south as Mozambique'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Omanis"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seaborne raiding and conquest after the recovery of Muscat from the Portuguese.",
+   "period_label": "1652-1698",
+   "period_start": 1652,
+   "period_end": 1698,
+   "summary": "Once free of the Portuguese the Omanis became feared pirates, raiding Portuguese bases along the east African coast as far south as Mozambique: Zanzibar in 1652, Mombasa in 1661, and the capture of Mombasa in 1698. Waypoints are in geographical, not chronological, order.",
+   "evidence": "explicit",
+   "pages": [
+    "p.829"
+   ],
+   "quotes": [
+    {
+     "text": "beginning with an attack on Zanzibar in 1652, on Mombasa in 1661 and culminating in the capture of Mombasa in 1698",
+     "page": "p.829"
+    }
+   ]
+  },
+  {
+   "key": "ch47_omani_sack_of_diu",
+   "name": "Omani sack of Portuguese Diu",
+   "route_kind": "military",
+   "waypoints": [
+    "muscat",
+    "diu"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "diu",
+     "mode": "sea_open",
+     "note": "Arabian Sea"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Omanis"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seaborne raid.",
+   "period_label": "1668",
+   "period_start": 1668,
+   "period_end": 1668,
+   "summary": "The Omanis also looked eastwards, sacking the Portuguese trading station at Diu in India in 1668.",
+   "evidence": "explicit",
+   "pages": [
+    "p.831"
+   ],
+   "quotes": [
+    {
+     "text": "sacking the Portuguese trading station at Diu in India in 1668",
+     "page": "p.831"
+    }
+   ]
+  },
+  {
+   "key": "ch47_mocha_coffee_basra",
+   "name": "Mocha coffee on Omani ships to Basra",
+   "route_kind": "trade",
+   "waypoints": [
+    "mocha",
+    "bab_el_mandeb",
+    "muscat",
+    "strait_of_hormuz",
+    "basra"
+   ],
+   "legs": [
+    {
+     "from": "mocha",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": "out of the Red Sea"
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "muscat",
+     "mode": "sea_coastal",
+     "note": "south Arabian coast to the ships' base at Muscat"
+    },
+    {
+     "from": "muscat",
+     "to": "strait_of_hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "basra",
+     "mode": "sea_coastal",
+     "note": "up the Persian Gulf"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "coffee"
+    ]
+   },
+   "carriers": [
+    "Omanis ('Muscateers')"
+   ],
+   "vessels": [
+    "dhows",
+    "square-rigged ships of European design (late 18th c.)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Carrying trade by Muscat-based ships; a British resident at Basra shared the import duties by agreement with the Ottoman government of Iraq.",
+   "period_label": "c. 1774-1800",
+   "period_start": 1774,
+   "period_end": 1800,
+   "summary": "Oman flourished as its ships entered the coffee trade out of Yemen: by 1774 most of the Mocha coffee carried up the Gulf to Basra arrived on Omani ships based in Muscat. The volume of coffee they handled doubled in the last quarter of the century, as did the sultan's fleet. A call at Muscat is inferred from the ships being based there.",
+   "evidence": "explicit",
+   "pages": [
+    "p.831-832"
+   ],
+   "quotes": [
+    {
+     "text": "most of the Mocca coffee carried up the Persian Gulf to Basra arrived on board Omani ships based in Muscat",
+     "page": "p.831"
+    }
+   ]
+  },
+  {
+   "key": "ch47_muscat_india_trade",
+   "name": "Muscat to western India as far as Mangalore",
+   "route_kind": "trade",
+   "waypoints": [
+    "muscat",
+    "mangalore"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "mangalore",
+     "mode": "sea_open",
+     "note": "Arabian Sea; Indian ports other than Mangalore not named"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "incense"
+    ],
+    "other": [
+     "pearls",
+     "dates",
+     "sugar (return)",
+     "spices and products of the East Indies bought from the Dutch (return; not specified)"
+    ]
+   },
+   "carriers": [
+    "Omanis ('Muscateers')",
+    "Indian (Banyan) merchants"
+   ],
+   "vessels": [
+    "dhows"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Exchange of Arabian produce for sugar and spices bought from the Dutch; Indian merchants settle at Muscat in return.",
+   "period_label": "c. 1780-1800",
+   "period_start": 1780,
+   "period_end": 1800,
+   "summary": "As their involvement with European networks deepened around 1780, the Muscateers entered Indian markets as far south as Mangalore, selling the produce of Arabia (pearls, incense, dates) in exchange for sugar and spices bought from the Dutch, including East Indies products. The spices are not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.831"
+   ],
+   "quotes": [
+    {
+     "text": "bringing the produce of Arabia – pearls, incense, dates, sold in exchange for sugar and spices which they bought from the Dutch, including products of the East Indies",
+     "page": "p.831"
+    }
+   ]
+  },
+  {
+   "key": "ch47_muscat_calcutta",
+   "name": "Omani ships round India to Calcutta",
+   "route_kind": "trade",
+   "waypoints": [
+    "muscat",
+    "cape_comorin",
+    "calcutta"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "calcutta",
+     "mode": "sea_coastal",
+     "note": "right round the subcontinent"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Omanis"
+   ],
+   "vessels": [
+    "dhows",
+    "square-rigged ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Middleman trade between the European colonies in India and Indonesia and Ottoman, Persian, African and Omani lands.",
+   "period_label": "before 1800",
+   "period_start": 1780,
+   "period_end": 1800,
+   "summary": "Before 1800 the Omanis' range extended as far as Calcutta, though that meant sailing right round the subcontinent; there they mixed with merchants of almost every maritime nation. No cargo is specified.",
+   "evidence": "explicit",
+   "pages": [
+    "p.832"
+   ],
+   "quotes": [
+    {
+     "text": "Their range extended as far as Calcutta, the new British base in India, even though this meant they had to sail their ships right round the subcontinent",
+     "page": "p.832"
+    }
+   ]
+  },
+  {
+   "key": "ch47_muscat_slaves_sumatra",
+   "name": "African slaves from Muscat for the East India Company in Sumatra",
+   "route_kind": "trade",
+   "waypoints": [
+    "muscat",
+    "cape_comorin",
+    "bengkulu"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "cape_comorin",
+     "mode": "sea_open",
+     "note": "route not described"
+    },
+    {
+     "from": "cape_comorin",
+     "to": "bengkulu",
+     "mode": "sea_open",
+     "note": "to the EIC base 'being set up in Sumatra' (not named)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "African slaves"
+    ]
+   },
+   "carriers": [
+    "East India Company",
+    "an Indian merchant of Muscat"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase of a batch of slaves for 10,000 rupees through an Indian merchant at Muscat, on the order of the British in Bombay.",
+   "period_label": "1762",
+   "period_start": 1762,
+   "period_end": 1762,
+   "summary": "In 1762 the British in Bombay wanted slaves for the new EIC base being set up in Sumatra and bought a batch of African slaves from an Indian merchant in Muscat. The text gives neither the Sumatran destination nor the route; Bencoolen is assumed.",
+   "evidence": "implied",
+   "pages": [
+    "p.831"
+   ],
+   "quotes": [
+    {
+     "text": "The EIC turned to an Indian merchant in Muscat, and he provided a batch of African slaves for 10,000 rupees.",
+     "page": "p.831"
+    }
+   ]
+  },
+  {
+   "key": "ch47_slaves_mauritius_reunion",
+   "name": "East African slaves to the French sugar islands",
+   "route_kind": "trade",
+   "waypoints": [
+    "swahili_coast",
+    "mauritius",
+    "reunion"
+   ],
+   "legs": [
+    {
+     "from": "swahili_coast",
+     "to": "mauritius",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "mauritius",
+     "to": "reunion",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Omanis and Arab merchants (suppliers)",
+    "French (buyers)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slaves obtained through Arab merchants' links into the interior and sold to French planters; forbidden by the Moresby Treaty of 1822.",
+   "period_label": "18th c.-1822",
+   "period_start": 1700,
+   "period_end": 1822,
+   "summary": "Controlling much of the Swahili coast, the Omanis obtained from the interior the slaves the French used on their sugar plantations on Mauritius and Réunion. In 1822 the sultan promised Britain to stop selling slaves to western Europeans or in India, which only stimulated the Omani slave trade within east Africa, Zanzibar and Pemba.",
+   "evidence": "explicit",
+   "pages": [
+    "p.831",
+    "p.832"
+   ],
+   "quotes": [
+    {
+     "text": "the slaves whom the French were using as a labour force in their sugar plantations on Mauritius and Réunion",
+     "page": "p.831"
+    }
+   ]
+  },
+  {
+   "key": "ch47_interior_ivory_zanzibar",
+   "name": "Ivory and slaves from the African interior to Zanzibar",
+   "route_kind": "trade",
+   "waypoints": [
+    "lake_nyasa",
+    "swahili_coast",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "lake_nyasa",
+     "to": "swahili_coast",
+     "mode": "land",
+     "note": "caravans of Arab and Swahili merchants"
+    },
+    {
+     "from": "swahili_coast",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": "short crossing to the island"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "slaves",
+     "African goods"
+    ]
+   },
+   "carriers": [
+    "Arab and Swahili merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Merchant expeditions deep inland; sale at Zanzibar, where the sultan levied customs (over MT$500,000 a year by 1856, with Oman).",
+   "period_label": "c. 1800-1890",
+   "period_start": 1800,
+   "period_end": 1890,
+   "summary": "Vast numbers of elephants were killed in the hinterland to meet European demand for high-quality ivory, Arab and Swahili merchants going as far as Lake Nyasa. Zanzibar, already famous for ivory around 1800, was 'the gateway to the produce of south-eastern Africa'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.831",
+    "p.832",
+    "p.833",
+    "p.840"
+   ],
+   "quotes": [
+    {
+     "text": "Arab and Swahili merchants penetrated deep into the interior, as far as Lake Nyasa, in their search for African goods",
+     "page": "p.833"
+    }
+   ]
+  },
+  {
+   "key": "ch47_zanzibar_united_states",
+   "name": "Zanzibar ivory to the United States; the voyage of the Sultanah",
+   "route_kind": "trade",
+   "waypoints": [
+    "zanzibar",
+    "cape_of_good_hope",
+    "north_america"
+   ],
+   "legs": [
+    {
+     "from": "zanzibar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "route not described"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "north_america",
+     "mode": "sea_open",
+     "note": "Atlantic; American port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ivory",
+     "American cotton cloths (return)",
+     "manufactured goods (return)"
+    ]
+   },
+   "carriers": [
+    "Americans",
+    "Omanis"
+   ],
+   "vessels": [
+    "Sultanah (Omani ship, 1840)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trade under a treaty sought through the American merchant Edmund Roberts (received 1828); rising ivory prices against falling prices of manufactures.",
+   "period_label": "1828-1856",
+   "period_start": 1828,
+   "period_end": 1856,
+   "summary": "A very active American market for ivory grew up while Zanzibaris wanted American cotton cloths. After the trade treaty, an Omani ship, the Sultanah, sailed all the way to America in 1840 with the sultan's ambassador. The route round the Cape is assumed, not stated.",
+   "evidence": "explicit",
+   "pages": [
+    "p.833"
+   ],
+   "quotes": [
+    {
+     "text": "in 1840 an Omani ship, the Sultanah, sailed all the way to America, with the sultan’s ambassador on board",
+     "page": "p.833"
+    }
+   ]
+  },
+  {
+   "key": "ch47_clove_transplant_zanzibar",
+   "name": "Transplanting of cloves from the Moluccas to Zanzibar and Pemba",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "moluccas",
+    "zanzibar",
+    "pemba"
+   ],
+   "legs": [
+    {
+     "from": "moluccas",
+     "to": "zanzibar",
+     "mode": "sea_open",
+     "note": "how the plants arrived is not described"
+    },
+    {
+     "from": "zanzibar",
+     "to": "pemba",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Omani sultan Sayyid Said and his subjects"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Plantation agriculture by decree: three clove trees to be planted for every coconut palm, on pain of confiscation.",
+   "period_label": "1830s-1856",
+   "period_start": 1828,
+   "period_end": 1856,
+   "summary": "As the Moresby Treaty bit into the slave export trade, Sayyid Said developed clove plantations on Zanzibar and Pemba, the most successful attempt so far to create a major source of cloves outside the Moluccas, realising what colonists in Madagascar, Mauritius and elsewhere had dreamed of. The text gives no account of how or by what route the trees came.",
+   "evidence": "implied",
+   "pages": [
+    "p.829",
+    "p.833"
+   ],
+   "quotes": [
+    {
+     "text": "the development of clove plantations in Zanzibar and Pemba, the most successful attempt so far to create a major source of this spice outside the Moluccas",
+     "page": "p.833"
+    }
+   ]
+  },
+  {
+   "key": "ch47_sayyid_said_muscat_zanzibar",
+   "name": "Sayyid Said's voyages between Muscat and Zanzibar",
+   "route_kind": "voyage",
+   "waypoints": [
+    "muscat",
+    "cape_guardafui",
+    "zanzibar"
+   ],
+   "legs": [
+    {
+     "from": "muscat",
+     "to": "cape_guardafui",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_guardafui",
+     "to": "zanzibar",
+     "mode": "sea_coastal",
+     "note": "down the east African coast"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Omani sultan",
+    "Banyan (Indian) shipowner"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal passages between the two halves of the realm; the 1832 move reportedly on a ship owned by a favourite Indian merchant.",
+   "period_label": "1802-1856",
+   "period_start": 1802,
+   "period_end": 1856,
+   "summary": "Said visited Zanzibar in 1802 aged eleven and again in 1828, moved his seat of government there in 1832, and kept travelling between his domains, dying at sea in 1856 on what would have been his ninth trip to Zanzibar.",
+   "evidence": "explicit",
+   "pages": [
+    "p.833"
+   ],
+   "quotes": [
+    {
+     "text": "dying while en route to Zanzibar on what would have been his ninth trip",
+     "page": "p.833"
+    }
+   ]
+  },
+  {
+   "key": "ch47_sahara_caravans_mogador",
+   "name": "Trans-Saharan caravans to Mogador and on to western Europe",
+   "route_kind": "trade",
+   "waypoints": [
+    "sub_saharan_west_africa",
+    "marrakesh",
+    "mogador",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "sub_saharan_west_africa",
+     "to": "marrakesh",
+     "mode": "land",
+     "note": "camel caravans across the Sahara"
+    },
+    {
+     "from": "marrakesh",
+     "to": "mogador",
+     "mode": "land",
+     "note": "'a straight run across country'"
+    },
+    {
+     "from": "mogador",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "to England, France and elsewhere"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold dust",
+     "ivory",
+     "ostrich feathers"
+    ]
+   },
+   "carriers": [
+    "caravan traders",
+    "Jewish merchants of Mogador",
+    "English and other European merchants"
+   ],
+   "vessels": [
+    "camel caravans"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Caravan goods trans-shipped at the sultan's port by his merchants, who traded on his account and shared profits with him.",
+   "period_label": "1784-early 20th c.",
+   "period_start": 1784,
+   "period_end": 1914,
+   "summary": "Gold dust, ivory and ostrich feathers, first reported by Gibraltar merchants in 1784, came from sub-Saharan Africa by camel caravan to the Atlantic coast for shipment to western Europe; the ostrich feather trade through Mogador boomed with European fashion. Marrakesh was the gateway for much of the trans-Sahara traffic. London stands for the European markets.",
+   "evidence": "explicit",
+   "pages": [
+    "p.834",
+    "p.839-840"
+   ],
+   "quotes": [
+    {
+     "text": "they were drawn from sub-Saharan Africa, carried on camel caravans all the way to the Atlantic coast for trans-shipment to western Europe",
+     "page": "p.840"
+    },
+    {
+     "text": "Mogador’s advantage was that there was a straight run across country to Marrakesh",
+     "page": "p.834"
+    }
+   ]
+  },
+  {
+   "key": "ch47_mogador_london_exports",
+   "name": "Moroccan produce from Mogador to London",
+   "route_kind": "trade",
+   "waypoints": [
+    "mogador",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "mogador",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "goatskins",
+     "calf hides",
+     "almonds",
+     "gum arabic",
+     "Morocco leather (on to Russia through English intermediaries)"
+    ]
+   },
+   "carriers": [
+    "Jewish merchants of Mogador (e.g. Meir Macnin)",
+    "English"
+   ],
+   "vessels": [
+    "Aurora (1799)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export by the sultan's merchants; the sultan sometimes banned exports of olive oil and honey.",
+   "period_label": "1799 and 19th c.",
+   "period_start": 1764,
+   "period_end": 1900,
+   "summary": "Morocco had much less to offer than it bought: when Meir Macnin sailed to London in July 1799 on the Aurora her cargo was goatskins, calf hides, almonds and gum arabic. Morocco leather, the best-known product, reached markets as far as Russia. Britain was Morocco's biggest trade partner by 1800.",
+   "evidence": "explicit",
+   "pages": [
+    "p.838",
+    "p.839"
+   ],
+   "quotes": [
+    {
+     "text": "there was nothing very exotic about its cargo of goatskins, calf hides, almonds and gum arabic",
+     "page": "p.839"
+    }
+   ]
+  },
+  {
+   "key": "ch47_tea_reexport_morocco",
+   "name": "China and India tea re-exported from England to Morocco",
+   "route_kind": "trade",
+   "waypoints": [
+    "china_coast",
+    "cape_of_good_hope",
+    "london",
+    "mogador"
+   ],
+   "legs": [
+    {
+     "from": "china_coast",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": "'from the Pacific, or at least the Indian Ocean'; route not described"
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "london",
+     "to": "mogador",
+     "mode": "sea_open",
+     "note": "re-export"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tea",
+     "Chinese and Japanese porcelain (by way of London or Amsterdam)",
+     "English (Manchester) cloth",
+     "Western manufactures"
+    ]
+   },
+   "carriers": [
+    "English",
+    "Jewish merchants of Mogador (e.g. Aaron Afriat)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Re-export through English trading houses with Moroccan Jewish partners; spurred by the Anglo-Moroccan treaty of 1856.",
+   "period_label": "c. 1800-1900",
+   "period_start": 1800,
+   "period_end": 1900,
+   "summary": "Tea, 'the greatest contribution of the Mogador Jewish traders to Morocco', was a product of India and China carried to England and re-exported to north Africa; Afriat Tea was sold all over Morocco by way of Mogador. With it came demand for oriental porcelain, brought in via London or Amsterdam, and Manchester cloth. The passage round the Cape is assumed.",
+   "evidence": "explicit",
+   "pages": [
+    "p.838-839"
+   ],
+   "quotes": [
+    {
+     "text": "Here was a product of India and China that had been carried from the Pacific, or at least the Indian Ocean, all the way to England, before being re-exported to north Africa.",
+     "page": "p.839"
+    }
+   ]
+  },
+  {
+   "key": "ch47_mogador_inland_distribution",
+   "name": "Imports from Mogador into Morocco and across the Sahara",
+   "route_kind": "trade",
+   "waypoints": [
+    "mogador",
+    "marrakesh",
+    "sub_saharan_west_africa"
+   ],
+   "legs": [
+    {
+     "from": "mogador",
+     "to": "marrakesh",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "marrakesh",
+     "to": "sub_saharan_west_africa",
+     "mode": "land",
+     "note": "across the Sahara"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tea",
+     "linen and cotton cloth",
+     "sugar",
+     "American linen cloth (for the sultan's army)"
+    ]
+   },
+   "carriers": [
+    "Jewish merchants of Mogador and their agents"
+   ],
+   "vessels": [
+    "caravans"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Distribution by merchants' travelling agents under written partnership contracts (sleeping and travelling partners).",
+   "period_label": "19th c.",
+   "period_start": 1800,
+   "period_end": 1900,
+   "summary": "The agents of families such as Corcos travelled between Mogador and their markets in the interior; Afriat's tea was available all over Morocco and his linen cloth was sold right across the Sahara. The growth of the port made the region increasingly dependent on foreign goods.",
+   "evidence": "explicit",
+   "pages": [
+    "p.834",
+    "p.837",
+    "p.839"
+   ],
+   "quotes": [
+    {
+     "text": "while Afriat’s linen cloth was sold right across the Sahara",
+     "page": "p.839"
+    }
+   ]
+  },
+  {
+   "key": "ch47_west_indies_sugar_morocco",
+   "name": "West Indian sugar for Moroccan tea",
+   "route_kind": "trade",
+   "waypoints": [
+    "west_indies",
+    "london",
+    "mogador"
+   ],
+   "legs": [
+    {
+     "from": "west_indies",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "Atlantic; routing through England not stated"
+    },
+    {
+     "from": "london",
+     "to": "mogador",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "sugar"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Imported alongside tea; the Moroccans took their tea very sweet.",
+   "period_label": "19th c.",
+   "period_start": 1800,
+   "period_end": 1900,
+   "summary": "Linked to the tea trade was the sugar trade out of the West Indies, sugar being among the goods whose trade through Mogador the 1856 treaty spurred. The text does not say how the sugar travelled; routing with the tea through England is an inference.",
+   "evidence": "implied",
+   "pages": [
+    "p.839"
+   ],
+   "quotes": [
+    {
+     "text": "Linked to the tea trade was the sugar trade out of the West Indies",
+     "page": "p.839"
+    }
+   ]
+  },
+  {
+   "key": "ch47_morocco_mules_west_indies",
+   "name": "Moroccan mules to the West Indies",
+   "route_kind": "trade",
+   "waypoints": [
+    "mogador",
+    "west_indies"
+   ],
+   "legs": [
+    {
+     "from": "mogador",
+     "to": "west_indies",
+     "mode": "sea_open",
+     "note": "Atlantic; Moroccan port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "mules"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Livestock export.",
+   "period_label": "late 18th-19th c.",
+   "period_start": 1764,
+   "period_end": 1900,
+   "summary": "Among Morocco's few exports, mules were sent to the West Indies. The port of shipment is not stated; Mogador is used as the chapter's Moroccan Atlantic port.",
+   "evidence": "explicit",
+   "pages": [
+    "p.839"
+   ],
+   "quotes": [
+    {
+     "text": "Mules were sent to the West Indies.",
+     "page": "p.839"
+    }
+   ]
+  },
+  {
+   "key": "ch47_tetuan_gibraltar_cattle",
+   "name": "Moroccan cattle from Tetuan to Gibraltar",
+   "route_kind": "trade",
+   "waypoints": [
+    "tetuan",
+    "gibraltar"
+   ],
+   "legs": [
+    {
+     "from": "tetuan",
+     "to": "gibraltar",
+     "mode": "sea_coastal",
+     "note": "across the Strait"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cattle",
+     "gunpowder (return)",
+     "naval stores (return)"
+    ]
+   },
+   "carriers": [
+    "Moroccans",
+    "British"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Provisioning of the British garrison under the sultan's consul; military supplies obtained in return.",
+   "period_label": "1784-19th c.",
+   "period_start": 1784,
+   "period_end": 1860,
+   "summary": "Active demand in Gibraltar for Moroccan cattle, mainly to feed the garrison, was met largely from Tetuan and gave the sultan a good income; through the Rock he also obtained gunpowder and naval stores.",
+   "evidence": "explicit",
+   "pages": [
+    "p.839"
+   ],
+   "quotes": [
+    {
+     "text": "This trade, largely out of Tetuan rather than Mogador, netted the sultan a nice income.",
+     "page": "p.839"
+    }
+   ]
+  },
+  {
+   "key": "ch47_moroccan_jews_lisbon_azores",
+   "name": "Moroccan Jewish merchants to Lisbon and the Azores",
+   "route_kind": "migration",
+   "waypoints": [
+    "mogador",
+    "lisbon",
+    "ponta_delgada"
+   ],
+   "legs": [
+    {
+     "from": "mogador",
+     "to": "lisbon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "lisbon",
+     "to": "ponta_delgada",
+     "mode": "sea_open",
+     "note": "the Bensaúdes arrived 1818"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Moroccan Jews (Sephardic merchants, e.g. the Bensaúde family)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Spread of a merchant diaspora carrying its trading connections.",
+   "period_label": "1816-1850s",
+   "period_start": 1816,
+   "period_end": 1860,
+   "summary": "Lisbon attracted settlers from Mogador and other Moroccan towns, and Jews from Portugal and Morocco struck out across the Atlantic: the Bensaúdes reached the Azores in 1818, and by mid-century 15 of 167 members of the Ponta Delgada Commercial Chamber were Jewish immigrants.",
+   "evidence": "explicit",
+   "pages": [
+    "p.840"
+   ],
+   "quotes": [
+    {
+     "text": "attracted settlers from Mogador and other Moroccan towns",
+     "page": "p.840"
+    }
+   ]
+  },
+  {
+   "key": "ch47_azores_oranges_england",
+   "name": "Azores oranges and the Bensaúde trade with England",
+   "route_kind": "trade",
+   "waypoints": [
+    "ponta_delgada",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "ponta_delgada",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "also Manchester; lines to Portugal, Morocco, Newfoundland and Brazil"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "oranges",
+     "tobacco",
+     "ironmongery and other essentials (return)"
+    ]
+   },
+   "carriers": [
+    "Bensaúde family",
+    "English partners"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Family firm using English business contacts and existing shipping lines.",
+   "period_label": "1818-mid 19th c.",
+   "period_start": 1818,
+   "period_end": 1870,
+   "summary": "The Bensaúdes used English contacts to tap the shipping lines linking the Azores to Portugal, Great Britain, Morocco, Newfoundland and Brazil. Elias Bensaúde sent oranges 'in all directions' through partners in London and Manchester, from whom he got ironmongery for sale in the islands.",
+   "evidence": "explicit",
+   "pages": [
+    "p.840"
+   ],
+   "quotes": [
+    {
+     "text": "to tap into the shipping lines linking the Azores not just to Portugal, Great Britain and Morocco, but to Newfoundland and Brazil",
+     "page": "p.840"
+    }
+   ]
+  },
+  {
+   "key": "ch47_cape_verde_slaves_west_indies",
+   "name": "Slaves from the Cape Verde holding station to the West Indies",
+   "route_kind": "trade",
+   "waypoints": [
+    "cape_verde_islands",
+    "west_indies"
+   ],
+   "legs": [
+    {
+     "from": "cape_verde_islands",
+     "to": "west_indies",
+     "mode": "sea_open",
+     "note": "Atlantic"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "African slaves"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Holding station for slaves awaiting shipment; under British abolitionist pressure from 1818.",
+   "period_label": "until c. 1838",
+   "period_start": 1700,
+   "period_end": 1838,
+   "summary": "The Cape Verde Islands were Portugal's main holding station for African slaves despatched to the West Indies, and came under growing scrutiny as Britain pressed Portugal to abolish the trade from 1818, prompting the search for another income in coal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.841"
+   ],
+   "quotes": [
+    {
+     "text": "as Portugal’s main holding station for African slaves despatched to the West Indies",
+     "page": "p.841"
+    }
+   ]
+  },
+  {
+   "key": "ch47_coal_to_mindelo",
+   "name": "Coal imports to the Mindelo bunkering station",
+   "route_kind": "trade",
+   "waypoints": [
+    "london",
+    "mindelo"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "mindelo",
+     "mode": "sea_open",
+     "note": "English port of origin not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "coal"
+    ]
+   },
+   "carriers": [
+    "English coal merchants"
+   ],
+   "vessels": [
+    "steamships (customers)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Imported coal stockpiled in depots (from 1838) for passing steamships.",
+   "period_label": "1838-1890",
+   "period_start": 1838,
+   "period_end": 1890,
+   "summary": "The volcanic Cape Verde Islands had no coal, so depots such as Mindelo depended on imports, handled by coal merchants from England. The book reports 156 ships unloading over 657,000,000 metric tons in 1890 and itself says the figure is hard to believe. London stands for the unnamed English source.",
+   "evidence": "implied",
+   "pages": [
+    "p.841"
+   ],
+   "quotes": [
+    {
+     "text": "Mindelo attracted Jewish merchants from Tangier anxious to service this trade alongside coal merchants from England",
+     "page": "p.841"
+    }
+   ]
+  },
+  {
+   "key": "ch47_tangier_jews_mindelo",
+   "name": "Jewish merchants from Tangier to Mindelo",
+   "route_kind": "migration",
+   "waypoints": [
+    "tangier",
+    "mindelo"
+   ],
+   "legs": [
+    {
+     "from": "tangier",
+     "to": "mindelo",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Moroccan Jews"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Merchant migration to service the steamship coaling trade.",
+   "period_label": "mid-late 19th c.",
+   "period_start": 1838,
+   "period_end": 1890,
+   "summary": "Moroccan Jews settled in the Cape Verde Islands, and Mindelo in particular attracted Jewish merchants from Tangier.",
+   "evidence": "explicit",
+   "pages": [
+    "p.841"
+   ],
+   "quotes": [
+    {
+     "text": "Looking even deeper into the Atlantic, Moroccan Jews settled in the Cape Verde Islands",
+     "page": "p.841"
+    }
+   ]
+  }
+ ]
+}

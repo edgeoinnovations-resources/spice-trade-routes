@@ -1,0 +1,2479 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 14,
+  "label": "Chapter 14",
+  "title": "Lions, Deer and Hunting Dogs",
+  "pdf_pages": [
+   276,
+   298
+  ],
+  "printed_pages": "272-296",
+  "summary": "Abulafia follows the succession of maritime powers that controlled the passage between the Indian Ocean and the South China Sea from the eleventh to the early sixteenth century. Śri Vijaya (Palembang, then Jambi) was weakened by Javanese rivalry and the Chola raid, while Semudera-Pasai rose as a pepper port and victualling station, Ayutthaya as a Chinese-crewed Siamese trading capital sending regular tribute embassies to China, and Majapahit Java as an integrated system moving rice from the interior down the Brantas to north-coast ports and out to the eastern islands in exchange for pepper and cloves. Archaeology and Wang Dayuan show fourteenth-century Temasek/Singapore as a pirate base turned emporium full of Yuan ceramics from Fujian, hit by the Ming ban on private trade. Its successor Melaka, founded by the fugitive Parameśvara of Palembang, grew under Ming protection (Yin Qing 1404, Zheng He's fleets), drew Muslim merchants from Pasai and Java after its rulers' conversion, paid intermittent tribute to Siam, and had become the emporium linking the Indian Ocean, the Spice Islands and China when the Portuguese arrived from Goa and took it in 1511.",
+  "period_label": "1016-1511 (with a 17th-century Dutch postscript on Ayutthaya)",
+  "period_start": 1016,
+  "period_end": 1511
+ },
+ "places": [
+  {
+   "key": "north_java_coast",
+   "name": "North coast of Java (ports)",
+   "historical_names": [],
+   "modern_location": "Java, Indonesia",
+   "type": "region",
+   "lat": -6.9,
+   "lon": 111.5,
+   "coord_confidence": "region",
+   "role": "Polo's 'Great Java' produced or sold pepper, nutmeg, spikenard, galingale, cubebs and cloves; under Majapahit the spices fetched from the eastern islands were 'put on sale in the ports along its north coast'.",
+   "spices": [
+    "pepper",
+    "nutmeg",
+    "spikenard",
+    "galingale",
+    "cubebs",
+    "cloves"
+   ],
+   "pages": [
+    "p.272",
+    "p.280"
+   ],
+   "quote": {
+    "text": "producing black pepper, nutmegs, spikenard, galingale, cubebs, cloves, and all other kinds of spices",
+    "page": "p.272"
+   }
+  },
+  {
+   "key": "east_java",
+   "name": "Eastern Java (Singhasari, then Majapahit heartland)",
+   "historical_names": [
+    "Singhasari",
+    "Majapahit"
+   ],
+   "modern_location": "East Java, Indonesia",
+   "type": "region",
+   "lat": -7.5,
+   "lon": 112.5,
+   "coord_confidence": "region",
+   "role": "Seat of Singhasari, which sacked Jambi in 1275, and of Majapahit, which sought to replicate Śri Vijaya's trading empire with vassals as far as Singapore, until civil war and the breakaway of coastal towns ended its ascendancy in the early fifteenth century.",
+   "spices": [],
+   "pages": [
+    "p.279",
+    "p.280",
+    "p.281"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "canggu",
+   "name": "Canggu",
+   "historical_names": [],
+   "modern_location": "near Mojokerto, East Java, Indonesia",
+   "type": "inland_city",
+   "lat": -7.43,
+   "lon": 112.45,
+   "coord_confidence": "approximate",
+   "role": "Ferry town up the River Brantas whose ferrymen were taken under royal protection by the 'Canggu Ferry Charter' of 1358; goods passed here between the coast and the king's palace.",
+   "spices": [],
+   "pages": [
+    "p.280"
+   ],
+   "quote": {
+    "text": "it offered protection to those carrying goods up the River Brantas to the town of Canggu",
+    "page": "p.280"
+   }
+  },
+  {
+   "key": "surabaya",
+   "name": "Surabaya",
+   "historical_names": [],
+   "modern_location": "East Java, Indonesia",
+   "type": "port",
+   "lat": -7.25,
+   "lon": 112.75,
+   "coord_confidence": "exact",
+   "role": "Not named in this chapter; used as the coastal end of the River Brantas route to Canggu.",
+   "spices": [],
+   "pages": [
+    "p.280"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bali",
+   "name": "Bali",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -8.4,
+   "lon": 115.2,
+   "coord_confidence": "exact",
+   "role": "One of the eastern islands to which Javanese boats carried rice in exchange for pepper, cloves and other exotic products.",
+   "spices": [],
+   "pages": [
+    "p.280"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sulawesi",
+   "name": "Sulawesi",
+   "historical_names": [],
+   "modern_location": "Indonesia",
+   "type": "island",
+   "lat": -2.0,
+   "lon": 120.5,
+   "coord_confidence": "region",
+   "role": "Named with Bali and Irian among 'the easternmost Spice Islands' supplied with Javanese rice.",
+   "spices": [],
+   "pages": [
+    "p.280"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "makassar",
+   "name": "Makassar (stand-in for Sulawesi)",
+   "historical_names": [],
+   "modern_location": "South Sulawesi, Indonesia",
+   "type": "port",
+   "lat": -5.13,
+   "lon": 119.41,
+   "coord_confidence": "approximate",
+   "role": "Not named in this chapter; coastal stand-in for 'Sulawesi' on the Majapahit rice-for-spice route.",
+   "spices": [],
+   "pages": [
+    "p.280"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "new_guinea",
+   "name": "Irian (western New Guinea)",
+   "historical_names": [
+    "Irian"
+   ],
+   "modern_location": "Papua, Indonesia",
+   "type": "region",
+   "lat": -4.0,
+   "lon": 138.0,
+   "coord_confidence": "region",
+   "role": "'Irian' is named with Sulawesi and Bali as a destination of Javanese rice boats.",
+   "spices": [],
+   "pages": [
+    "p.280"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "palembang",
+   "name": "Palembang (Srivijaya)",
+   "historical_names": [],
+   "modern_location": "South Sumatra, Indonesia",
+   "type": "port",
+   "lat": -2.99,
+   "lon": 104.76,
+   "coord_confidence": "exact",
+   "role": "Capital of Śri Vijaya in its heyday, 'mother city' of Singapore and Melaka in the Malay Annals; by c.1390 no longer a great emporium, held by Parameśvara for three years until the Majapahit navy drove him out.",
+   "spices": [],
+   "pages": [
+    "p.272-273",
+    "p.283",
+    "p.287",
+    "p.289-290"
+   ],
+   "quote": {
+    "text": "Palembang was the mother city of Singapore, which itself, as will be seen, was the mother city of Melaka",
+    "page": "p.285"
+   }
+  },
+  {
+   "key": "jambi",
+   "name": "Jambi",
+   "historical_names": [],
+   "modern_location": "Jambi, Sumatra, Indonesia",
+   "type": "port",
+   "lat": -1.6,
+   "lon": 103.61,
+   "coord_confidence": "exact",
+   "role": "Upriver city closer to the Strait of Malacca to which the Śri Vijayans moved their capital after the Chola raid; managed part of the aromatics flow to China; sacked by Singhasari in 1275 and by a Thai army; sent missions to the Mongols 1281-1301.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "p.273",
+    "p.279",
+    "p.287"
+   ],
+   "quote": {
+    "text": "Jambi, that took advantage of its position closer to the Strait of Malacca to become a new centre of trade",
+    "page": "p.273"
+   }
+  },
+  {
+   "key": "pasai",
+   "name": "Semudera-Pasai",
+   "historical_names": [
+    "Semudera",
+    "Samudra-Pasai"
+   ],
+   "modern_location": "Aceh, Sumatra, Indonesia",
+   "type": "port",
+   "lat": 5.15,
+   "lon": 97.25,
+   "coord_confidence": "exact",
+   "role": "Double town (port plus inland capital) founded in the late thirteenth century; staging post for ships bound deeper into the Spice Islands, supplier of hinterland pepper and of rice, grain and water to passing ships; a beacon of Islam with close ties to Arabia.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.273",
+    "p.276",
+    "p.279",
+    "p.292"
+   ],
+   "quote": {
+    "text": "Semudera was a staging post for ships on their way deeper into the Spice Islands, but it also provided pepper from its own hinterland",
+    "page": "p.276"
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (Canton)",
+   "historical_names": [],
+   "modern_location": "Guangdong, China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "exact",
+   "role": "Song customs port where Śri Vijaya asked for the frankincense duty to be cut from 40 to 10 per cent and where a Śri Vijayan headed the foreign merchant community in 1156; marketplace where Siamese embassy agents bought goods on the way home.",
+   "spices": [
+    "frankincense"
+   ],
+   "pages": [
+    "p.273",
+    "p.278"
+   ],
+   "quote": {
+    "text": "the Śri Vijayans also asked the customs administration at Guangzhou to reduce the duty payable on frankincense from 40 to 10 per cent",
+    "page": "p.273"
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Quanzhou (Zayton)",
+   "historical_names": [],
+   "modern_location": "Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "Home of many of the merchants trading to Java in Polo's time and of Wang Dayuan; celadon and Dehua white porcelain from its neighbourhood were exported to Singapore.",
+   "spices": [],
+   "pages": [
+    "p.272",
+    "p.285",
+    "p.289"
+   ],
+   "quote": {
+    "text": "including many from Quanzhou and other southern Chinese cities",
+    "page": "p.272"
+   }
+  },
+  {
+   "key": "dehua",
+   "name": "Dehua",
+   "historical_names": [],
+   "modern_location": "Fujian, China",
+   "type": "inland_city",
+   "lat": 25.49,
+   "lon": 118.24,
+   "coord_confidence": "exact",
+   "role": "Kiln centre 'not far from Quanzhou' producing white export porcelain in large quantities, found at fourteenth-century Singapore.",
+   "spices": [],
+   "pages": [
+    "p.289"
+   ],
+   "quote": {
+    "text": "white porcelain, very typical of the Chinese export trade and produced in large quantities at Dehua not far from Quanzhou",
+    "page": "p.289"
+   }
+  },
+  {
+   "key": "nagapattinam",
+   "name": "Chola kingdom (Nagapattinam as representative port)",
+   "historical_names": [
+    "Cōļa",
+    "Chola"
+   ],
+   "modern_location": "Tamil Nadu, India",
+   "type": "port",
+   "lat": 10.77,
+   "lon": 79.84,
+   "coord_confidence": "approximate",
+   "role": "The Tamil kingdom of Chola traded with Sumatra and in 1025 attacked Śri Vijaya; no Chola port is named in the chapter, so Nagapattinam stands for the kingdom's coast.",
+   "spices": [],
+   "pages": [
+    "p.273",
+    "p.283"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "isthmus_of_kra",
+   "name": "Isthmus of Kra",
+   "historical_names": [],
+   "modern_location": "Thailand",
+   "type": "region",
+   "lat": 10.4,
+   "lon": 99.0,
+   "coord_confidence": "region",
+   "role": "Chola-style objects of the tenth and eleventh centuries have been found here.",
+   "spices": [],
+   "pages": [
+    "p.273"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kedah",
+   "name": "Kedah (western Malay peninsula)",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 5.85,
+   "lon": 100.36,
+   "coord_confidence": "approximate",
+   "role": "Not named; stands for Śri Vijaya's dependencies 'in northern Sumatra and the western Malay peninsula' lost after the Chola invasion.",
+   "spices": [],
+   "pages": [
+    "p.273"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ayutthaya",
+   "name": "Ayutthaya",
+   "historical_names": [],
+   "modern_location": "Thailand",
+   "type": "inland_city",
+   "lat": 14.36,
+   "lon": 100.57,
+   "coord_confidence": "exact",
+   "role": "Capital of Siam from about 1350, set in a maze of waterways giving access to the sea; a great centre of trade under royal monopolies (pepper, sapanwood), served by Chinese merchants and sailors.",
+   "spices": [
+    "pepper",
+    "eaglewood (aloeswood)"
+   ],
+   "pages": [
+    "p.276-279",
+    "p.290"
+   ],
+   "quote": {
+    "text": "not just its political capital but also a great centre of trade",
+    "page": "p.276"
+   }
+  },
+  {
+   "key": "siam",
+   "name": "Siam (Chao Phraya mouth)",
+   "historical_names": [],
+   "modern_location": "Thailand",
+   "type": "region",
+   "lat": 13.5,
+   "lon": 100.6,
+   "coord_confidence": "region",
+   "role": "Sea approach to Ayutthaya; coastal waypoint for Siamese shipping.",
+   "spices": [],
+   "pages": [
+    "p.276"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "naha",
+   "name": "Naha (Ryukyu)",
+   "historical_names": [
+    "Ryukyu",
+    "Okinawa"
+   ],
+   "modern_location": "Okinawa, Japan",
+   "type": "port",
+   "lat": 26.21,
+   "lon": 127.68,
+   "coord_confidence": "exact",
+   "role": "The Ryukyu islanders came to trade at Ayutthaya, bringing gifts the Siamese kings regarded as tribute; Ayutthaya's network reached 'to Okinawa and Japan'.",
+   "spices": [],
+   "pages": [
+    "p.277",
+    "p.279"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nagasaki",
+   "name": "Nagasaki",
+   "historical_names": [],
+   "modern_location": "Japan",
+   "type": "port",
+   "lat": 32.74,
+   "lon": 129.87,
+   "coord_confidence": "approximate",
+   "role": "Not named; representative port for the Dutch sales of Siamese ivory 'to the Japanese' in the seventeenth century.",
+   "spices": [],
+   "pages": [
+    "p.278"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "taiwan_tayouan",
+   "name": "Taiwan (Tayouan / Tainan)",
+   "historical_names": [],
+   "modern_location": "Taiwan",
+   "type": "port",
+   "lat": 23.0,
+   "lon": 120.15,
+   "coord_confidence": "approximate",
+   "role": "Destination of a volume of Siamese ivory 'much the same' as that sent to Japan by the Dutch (point placed at the Dutch base at Tayouan/Tainan).",
+   "spices": [],
+   "pages": [
+    "p.278"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "indochina_coast",
+   "name": "Indo-China coast",
+   "historical_names": [],
+   "modern_location": "Vietnam",
+   "type": "region",
+   "lat": 12.0,
+   "lon": 109.2,
+   "coord_confidence": "region",
+   "role": "Thai rice boats sailed 'up and down the coasts of Malaya and Indo-China'.",
+   "spices": [],
+   "pages": [
+    "p.278"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "singapore",
+   "name": "Singapore (Temasek)",
+   "historical_names": [
+    "Temasek",
+    "Dan-ma-xi",
+    "Singapura"
+   ],
+   "modern_location": "Singapore",
+   "type": "port",
+   "lat": 1.29,
+   "lon": 103.85,
+   "coord_confidence": "exact",
+   "role": "Temasek/Dan-ma-xi, where the two oceans met: a pirate base that became a thriving fourteenth-century emporium trading gold, silk, metal vessels and ceramics, with a Chinese settlement, a palace on Fort Canning hill and links to China, Java and the Indian Ocean; subject to Majapahit and Thai pressure and damped by the Ming ban.",
+   "spices": [],
+   "pages": [
+    "p.279",
+    "p.282-289"
+   ],
+   "quote": {
+    "text": "fourteenth-century Singapore was an important trading emporium with links to China, Java and the lands around the South China Sea, and westwards to the Indian Ocean",
+    "page": "p.288"
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Founded by Parameśvara/Iskandar at a river mouth within the strait; protected by Ming China, converted to Islam in the early fifteenth century, and transformed from a pirate kingdom into the emporium linking the Indian Ocean, the Spice Islands and Ming China; taken by the Portuguese in 1511.",
+   "spices": [],
+   "pages": [
+    "p.290-296"
+   ],
+   "quote": {
+    "text": "had been transformed within a couple of generations into an emporium that linked the Indian Ocean to the Spice Islands and to Ming China",
+    "page": "p.295"
+   }
+  },
+  {
+   "key": "siak",
+   "name": "Siak",
+   "historical_names": [],
+   "modern_location": "Riau, Sumatra, Indonesia",
+   "type": "port",
+   "lat": 0.8,
+   "lon": 102.05,
+   "coord_confidence": "approximate",
+   "role": "Sumatran neighbour across the strait with whose rulers Melaka fought 'endless naval engagements'.",
+   "spices": [],
+   "pages": [
+    "p.291"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jeddah",
+   "name": "Jiddah (Jeddah)",
+   "historical_names": [
+    "Jiddah"
+   ],
+   "modern_location": "Saudi Arabia",
+   "type": "port",
+   "lat": 21.49,
+   "lon": 39.19,
+   "coord_confidence": "exact",
+   "role": "Port from which, in the Malay Annals, the ship carrying the Makhdum Sa'id 'Abdu'l-aziz came to Melaka.",
+   "spices": [],
+   "pages": [
+    "p.291"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "goa",
+   "name": "Goa",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "port",
+   "lat": 15.5,
+   "lon": 73.83,
+   "coord_confidence": "exact",
+   "role": "Portuguese base from which, in the Malay Annals, 'a ship of the Franks' came trading to Melaka.",
+   "spices": [],
+   "pages": [
+    "p.295"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nanjing",
+   "name": "Nanjing",
+   "historical_names": [],
+   "modern_location": "Jiangsu, China",
+   "type": "inland_city",
+   "lat": 32.06,
+   "lon": 118.78,
+   "coord_confidence": "approximate",
+   "role": "Not named here; stands for the Ming court to which Siam and Melaka sent tribute and which sent Yin Qing in 1404.",
+   "spices": [],
+   "pages": [
+    "p.278",
+    "p.293"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "liujiagang",
+   "name": "Liujiagang (Taicang)",
+   "historical_names": [],
+   "modern_location": "Taicang, Jiangsu, China",
+   "type": "port",
+   "lat": 31.45,
+   "lon": 121.1,
+   "coord_confidence": "approximate",
+   "role": "Not named here; Yangtze-mouth waypoint for missions to and from the Ming court.",
+   "spices": [],
+   "pages": [
+    "p.293"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hangzhou",
+   "name": "Hangzhou",
+   "historical_names": [],
+   "modern_location": "Zhejiang, China",
+   "type": "inland_city",
+   "lat": 30.27,
+   "lon": 120.15,
+   "coord_confidence": "approximate",
+   "role": "Named with Quanzhou and Guangzhou as a great Chinese port; stands here for the Song court that received Śri Vijaya's tribute.",
+   "spices": [],
+   "pages": [
+    "p.277"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "beijing",
+   "name": "Beijing (Yuan court)",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "inland_city",
+   "lat": 39.9,
+   "lon": 116.4,
+   "coord_confidence": "approximate",
+   "role": "Not named; stands for the Yuan (Mongol) emperor to whom Jambi and Semudera sent tribute.",
+   "spices": [],
+   "pages": [
+    "p.279"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "alexandria",
+   "name": "Alexandria",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 31.2,
+   "lon": 29.92,
+   "coord_confidence": "approximate",
+   "role": "Not named in this chapter; supplied as the Mediterranean outlet of the Red Sea route on the schematic spice line to Venice.",
+   "spices": [],
+   "pages": [
+    "p.272"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "suez",
+   "name": "Suez",
+   "historical_names": [],
+   "modern_location": "Egypt",
+   "type": "port",
+   "lat": 29.97,
+   "lon": 32.53,
+   "coord_confidence": "approximate",
+   "role": "Not named in this chapter; supplied as the head of the Red Sea on the schematic spice line.",
+   "spices": [],
+   "pages": [
+    "p.272"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "East Indian spices 'ended up on tables in Venice and Bruges'.",
+   "spices": [],
+   "pages": [
+    "p.272"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bruges",
+   "name": "Bruges",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "inland_city",
+   "lat": 51.21,
+   "lon": 3.22,
+   "coord_confidence": "exact",
+   "role": "With Venice, a named end-market for East Indian spices.",
+   "spices": [],
+   "pages": [
+    "p.272"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch14_quanzhou_java_spices",
+   "name": "South Chinese merchants to 'Great Java' for spices (Marco Polo)",
+   "route_kind": "trade",
+   "waypoints": [
+    "quanzhou",
+    "north_java_coast"
+   ],
+   "legs": [
+    {
+     "from": "quanzhou",
+     "to": "north_java_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "nutmeg",
+     "spikenard",
+     "galingale",
+     "cubebs",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "merchants from Quanzhou and other southern Chinese cities"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Private merchant voyages making 'an enormous profit'",
+   "period_label": "late 13th c.",
+   "period_start": 1270,
+   "period_end": 1300,
+   "summary": "Marco Polo described Java as visited by huge numbers of ships and by merchants from Quanzhou and other southern Chinese cities who profited enormously from its pepper, nutmeg, spikenard, galingale, cubebs and cloves. Abulafia notes that Polo confused the real Java with an imaginary 'Great Java'. Java fed its products into routes leading both to China and to the Indian Ocean, Red Sea and Mediterranean.",
+   "evidence": "explicit",
+   "pages": [
+    "p.272"
+   ],
+   "quotes": [
+    {
+     "text": "It was visited by huge numbers of ships, and the merchants who traded there, including many from Quanzhou and other southern Chinese cities, made an enormous profit.",
+     "page": "p.272"
+    }
+   ]
+  },
+  {
+   "key": "ch14_srivijaya_attack_java_1016",
+   "name": "Śri Vijayan fleet against Java (1016)",
+   "route_kind": "military",
+   "waypoints": [
+    "palembang",
+    "north_java_coast"
+   ],
+   "legs": [
+    {
+     "from": "palembang",
+     "to": "north_java_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Śri Vijayan fleet"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Naval war for command of trade routes and subordinate towns",
+   "period_label": "1016",
+   "period_start": 1016,
+   "period_end": 1016,
+   "summary": "In 1016 the Śri Vijayans sent their fleet against Java and won a notable victory; the contest was not for territory but for command of the trade routes across the South China Sea and of the dependent towns.",
+   "evidence": "explicit",
+   "pages": [
+    "p.272"
+   ],
+   "quotes": [
+    {
+     "text": "In 1016 the Śri Vijayans sent their fleet against Java, and scored a notable victory.",
+     "page": "p.272"
+    }
+   ]
+  },
+  {
+   "key": "ch14_chola_raid_1025",
+   "name": "Chola attack on Śri Vijaya (1025)",
+   "route_kind": "military",
+   "waypoints": [
+    "nagapattinam",
+    "kedah",
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "nagapattinam",
+     "to": "kedah",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "kedah",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "fleet of the king of Chola"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seaborne raid without permanent occupation",
+   "period_label": "1025",
+   "period_start": 1025,
+   "period_end": 1025,
+   "summary": "The Chola king, whose subjects knew Sumatra through a lively two-way trade, launched a violent attack on Śri Vijaya in 1025, also hitting its bases beyond the Strait of Malacca; afterwards Śri Vijaya could no longer count on its dependencies in northern Sumatra and the western Malay peninsula and moved its capital to Jambi. The book dates this attack to 1025 on p.273 but refers to 'the same Chola king who launched an attack on Śri Vijaya in 1126' on p.283 - an internal inconsistency, kept as printed. No Chola port or individual target is named; the waypoints are representative.",
+   "evidence": "explicit",
+   "pages": [
+    "p.273",
+    "p.283"
+   ],
+   "quotes": [
+    {
+     "text": "in 1025 the king of Chola launched a violent attack on Śri Vijaya that has been credited with permanently disrupting the kingdom’s trade",
+     "page": "p.273"
+    }
+   ]
+  },
+  {
+   "key": "ch14_chola_sumatra_trade",
+   "name": "Tamil (Chola) - Sumatra trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "nagapattinam",
+    "pasai",
+    "strait_of_malacca",
+    "palembang"
+   ],
+   "legs": [
+    {
+     "from": "nagapattinam",
+     "to": "pasai",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "pasai",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "palembang",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Tamil merchants",
+    "Indonesian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Two-way merchant trade",
+   "period_label": "10th-11th c.",
+   "period_start": 900,
+   "period_end": 1100,
+   "summary": "Before the raid, the subjects of the Chola king knew Sumatra through their lively trade there, and Indonesians traded in the Tamil kingdom; Chola-style objects of the tenth and eleventh centuries occur as far as the Kra Isthmus. Ports are not named (Nagapattinam and the north Sumatra landfall are representative).",
+   "evidence": "implied",
+   "pages": [
+    "p.273"
+   ],
+   "quotes": [
+    {
+     "text": "whose subjects knew Sumatra through their lively trade there, and the lively trade of the Indonesians in the Tamil-speaking kingdom of Cōļa, or Chola",
+     "page": "p.273"
+    }
+   ]
+  },
+  {
+   "key": "ch14_srivijaya_song_tribute",
+   "name": "Śri Vijaya (Jambi) tribute and aromatics to Song China",
+   "route_kind": "tribute",
+   "waypoints": [
+    "jambi",
+    "singapore_strait",
+    "guangzhou",
+    "hangzhou"
+   ],
+   "legs": [
+    {
+     "from": "jambi",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guangzhou",
+     "to": "hangzhou",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense"
+    ],
+    "other": [
+     "aromatics from south-east Asia"
+    ]
+   },
+   "carriers": [
+    "Śri Vijayan envoys and merchants",
+    "Chinese merchants visiting Jambi and Palembang"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tribute missions (1137, 1156, 1178) alongside dutiable trade through the Guangzhou customs",
+   "period_label": "1137-1178",
+   "period_start": 1137,
+   "period_end": 1178,
+   "summary": "From its new capital at Jambi Śri Vijaya sent tribute to the Song emperors in 1137, 1156 and 1178 and lobbied the Guangzhou customs to cut the frankincense duty from 40 to 10 per cent, which suggests the aromatics flow was still partly managed from Jambi; in 1156 a Śri Vijayan headed the foreign merchants of Guangzhou. The court's location is not stated (Hangzhou, the Southern Song capital, is supplied for the map).",
+   "evidence": "explicit",
+   "pages": [
+    "p.273"
+   ],
+   "quotes": [
+    {
+     "text": "sending tribute to the Song emperors in 1137, 1156 and 1178",
+     "page": "p.273"
+    },
+    {
+     "text": "suggesting that the flow of aromatics from south-east Asia continued to be managed in part from Jambi",
+     "page": "p.273"
+    }
+   ]
+  },
+  {
+   "key": "ch14_semudera_staging_post",
+   "name": "Semudera-Pasai as staging and victualling post at the entrance to the Strait",
+   "route_kind": "trade",
+   "waypoints": [
+    "pasai",
+    "strait_of_malacca",
+    "singapore_strait",
+    "north_java_coast"
+   ],
+   "legs": [
+    {
+     "from": "pasai",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "north_java_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "rice and grain",
+     "fresh water",
+     "other spices from around the South China Sea"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Port of call supplying ships; sale of local pepper and re-export of spices",
+   "period_label": "late 13th-15th c.",
+   "period_start": 1290,
+   "period_end": 1450,
+   "summary": "Semudera was a staging post for ships heading 'deeper into the Spice Islands', sold pepper from its hinterland and other spices acquired around the South China Sea, and provisioned ships bound through the Malacca Strait or around the southern shores of Sumatra with rice, grain and water. Because the Strait was pirate-ridden in the early fourteenth century, the sultans' authority helped get spices out into the Indian Ocean. The onward destination is not specified beyond 'the Spice Islands'; north Java is used as the line's end.",
+   "evidence": "explicit",
+   "pages": [
+    "p.276",
+    "p.279"
+   ],
+   "quotes": [
+    {
+     "text": "it lay in just the right position to provide basic supplies to ships bound through the Malacca Strait or around the southern shores of Sumatra",
+     "page": "p.276"
+    },
+    {
+     "text": "Getting spices out into the Indian Ocean was therefore not at all straightforward, and this was where the authority of the sultans of Semudera was of some help.",
+     "page": "p.279"
+    }
+   ]
+  },
+  {
+   "key": "ch14_semudera_sunda_alternative",
+   "name": "Alternative passage round the southern shores of Sumatra",
+   "route_kind": "navigation",
+   "waypoints": [
+    "pasai",
+    "sunda_strait",
+    "north_java_coast"
+   ],
+   "legs": [
+    {
+     "from": "pasai",
+     "to": "sunda_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sunda_strait",
+     "to": "north_java_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Alternative to the pirate-infested Malacca Strait",
+   "period_label": "late 13th-15th c.",
+   "period_start": 1290,
+   "period_end": 1450,
+   "summary": "The text notes that ships calling at Semudera might be bound either through the Malacca Strait or 'around the southern shores of Sumatra', i.e. down the island's Indian Ocean side; the Sunda Strait is not named and is supplied here as the geographically necessary entrance.",
+   "evidence": "implied",
+   "pages": [
+    "p.276"
+   ],
+   "quotes": [
+    {
+     "text": "ships bound through the Malacca Strait or around the southern shores of Sumatra",
+     "page": "p.276"
+    }
+   ]
+  },
+  {
+   "key": "ch14_pasai_arabia_link",
+   "name": "Pasai's links with Arabia",
+   "route_kind": "trade",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "pasai"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "pasai",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "'Arabian merchandise'"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Long-distance merchant contact that carried Islam and Arabic",
+   "period_label": "c.1300-15th c.",
+   "period_start": 1300,
+   "period_end": 1450,
+   "summary": "The Malay Annals tell of a Pasai minister who bought 'Arabian merchandise' and wore Arab dress, at a time when all the people of Pasai were said to know Arabic - evidence, for Abulafia, of the intensity of Pasai's relations with lands at the other end of the Indian Ocean. No Arabian port is named for Pasai; Jiddah (named later for Melaka) is used as a representative origin.",
+   "evidence": "implied",
+   "pages": [
+    "p.276"
+   ],
+   "quotes": [
+    {
+     "text": "this says something about the intensity of Pasai’s relations with lands at the other end of the Indian Ocean",
+     "page": "p.276"
+    }
+   ]
+  },
+  {
+   "key": "ch14_siam_ming_embassies",
+   "name": "Siamese tribute embassies to Ming China",
+   "route_kind": "tribute",
+   "waypoints": [
+    "ayutthaya",
+    "siam",
+    "guangzhou",
+    "nanjing"
+   ],
+   "legs": [
+    {
+     "from": "ayutthaya",
+     "to": "siam",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "siam",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guangzhou",
+     "to": "nanjing",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "six-legged turtles, elephants (gifts)",
+     "silk cloth and fine ceramics (imperial return gifts)",
+     "goods bought in the Guangzhou marketplace"
+    ]
+   },
+   "carriers": [
+    "Siamese royal agents on ships crewed by Chinese"
+   ],
+   "vessels": [
+    "'Siamese' ships with Chinese crews"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tribute exchanged for imperial gifts, with private purchases at Guangzhou resold at a profit",
+   "period_label": "1370s-c.1450",
+   "period_start": 1370,
+   "period_end": 1450,
+   "summary": "In the 1370s the king of Siam sent several embassies to China with remarkable gifts; he expected silk and ceramics in return, and his agents bought goods in the Guangzhou market on the way home, some being sold on to private traders. Embassies went almost every year in the late fourteenth and first half of the fifteenth century, on ships crewed by Chinese because the Siamese lacked a maritime tradition. The Ming court's location is not stated (Nanjing supplied).",
+   "evidence": "explicit",
+   "pages": [
+    "p.278"
+   ],
+   "quotes": [
+    {
+     "text": "his agents would be able to pick up plenty of desirable goods in the marketplace of Guangzhou as they made their way home",
+     "page": "p.278"
+    },
+    {
+     "text": "Lacking a maritime tradition of their own, the Siamese kings were happy to employ Chinese merchants and sailors, so that ‘Siamese’ ships were not actually crewed by Siamese sailors.",
+     "page": "p.278"
+    }
+   ]
+  },
+  {
+   "key": "ch14_ryukyu_ayutthaya",
+   "name": "Ryukyu traders to Ayutthaya",
+   "route_kind": "trade",
+   "waypoints": [
+    "naha",
+    "siam",
+    "ayutthaya"
+   ],
+   "legs": [
+    {
+     "from": "naha",
+     "to": "siam",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "siam",
+     "to": "ayutthaya",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "sapanwood",
+     "gifts treated as tribute"
+    ]
+   },
+   "carriers": [
+    "Ryukyu islanders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trade under royal monopoly; visitors' gifts treated as tribute",
+   "period_label": "14th-15th c.",
+   "period_start": 1350,
+   "period_end": 1500,
+   "summary": "The Siamese kings expected those who came to trade, 'such as the inhabitants of the Ryukyu islands south of Japan', to bring gifts they regarded as tribute, and kept monopolies on the most desirable goods such as pepper and sapanwood. Ayutthaya's sea routes reached up to southern China, Okinawa and Japan.",
+   "evidence": "explicit",
+   "pages": [
+    "p.277-279"
+   ],
+   "quotes": [
+    {
+     "text": "such as the inhabitants of the Ryukyu islands south of Japan, to bring gifts which they saw as tribute",
+     "page": "p.277"
+    },
+    {
+     "text": "upwards towards southern China and even beyond – to Okinawa and Japan",
+     "page": "p.279"
+    }
+   ]
+  },
+  {
+   "key": "ch14_siam_rice_coasting",
+   "name": "Thai rice boats along the coasts of Malaya and Indo-China",
+   "route_kind": "trade",
+   "waypoints": [
+    "indochina_coast",
+    "siam",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "indochina_coast",
+     "to": "siam",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "siam",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rice"
+    ]
+   },
+   "carriers": [
+    "Thai boatmen (not Chinese crews)"
+   ],
+   "vessels": [
+    "Thai boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Coastal carriage of a local staple",
+   "period_label": "14th-18th c.",
+   "period_start": 1350,
+   "period_end": 1767,
+   "summary": "Ayutthaya's strength lay also in its rice, which Thai boats - this time not manned by Chinese - carried up and down the coasts of Malaya and Indo-China, tying the city into routes towards the Strait of Malacca, the East Indies and southern China. Melaka is used only as a representative point on the Malayan coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.278-279"
+   ],
+   "quotes": [
+    {
+     "text": "notably its rice, which Thai boats (not this time manned by Chinese sailors) carried up and down the coasts of Malaya and Indo-China",
+     "page": "p.278"
+    }
+   ]
+  },
+  {
+   "key": "ch14_dutch_ayutthaya_exports",
+   "name": "Dutch exports from Ayutthaya to Japan and Taiwan (17th c.)",
+   "route_kind": "trade",
+   "waypoints": [
+    "ayutthaya",
+    "siam",
+    "taiwan_tayouan",
+    "nagasaki"
+   ],
+   "legs": [
+    {
+     "from": "ayutthaya",
+     "to": "siam",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "siam",
+     "to": "taiwan_tayouan",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "taiwan_tayouan",
+     "to": "nagasaki",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "eaglewood (aloeswood)"
+    ],
+    "other": [
+     "elephant ivory (53,000 pounds to Japan in sixty years)",
+     "deer hides (millions)",
+     "rhinoceros horn",
+     "tiger skins",
+     "shagreen (shark-skin)"
+    ]
+   },
+   "carriers": [
+    "Dutch"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Company trade in forest and animal products",
+   "period_label": "17th c.",
+   "period_start": 1600,
+   "period_end": 1700,
+   "summary": "By the seventeenth century the Dutch at Ayutthaya were shipping formidable quantities of Siamese ivory: 53,000 pounds sold to the Japanese in sixty years and about as much to Taiwan, together with millions of deer hides, rhinoceros horn, tiger skins, shagreen and Thai eaglewood. Abulafia uses this later evidence to illustrate Ayutthaya's export base. Japan and Taiwan were separate destinations (joined on one line for mapping; Nagasaki is not named).",
+   "evidence": "explicit",
+   "pages": [
+    "p.278"
+   ],
+   "quotes": [
+    {
+     "text": "in sixty years, the Dutch sold 53,000 pounds of ivory to the Japanese, and the volume sent to Taiwan was much the same",
+     "page": "p.278"
+    }
+   ]
+  },
+  {
+   "key": "ch14_singhasari_jambi_1275",
+   "name": "Singhasari's attack on Jambi (1275)",
+   "route_kind": "military",
+   "waypoints": [
+    "surabaya",
+    "north_java_coast",
+    "jambi"
+   ],
+   "legs": [
+    {
+     "from": "surabaya",
+     "to": "north_java_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "north_java_coast",
+     "to": "jambi",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "forces of the ruler of Singhasari (eastern Java)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seaborne assault; Jambi sacked",
+   "period_label": "1275",
+   "period_start": 1275,
+   "period_end": 1275,
+   "summary": "In 1275 the ruler of Singhasari in eastern Java sent his forces against Jambi, then Śri Vijaya's capital, which was sacked. The port of departure is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.279"
+   ],
+   "quotes": [
+    {
+     "text": "In 1275 the ruler of Singhasari, a kingdom in eastern Java, sent his forces against Jambi, which was sacked.",
+     "page": "p.279"
+    }
+   ]
+  },
+  {
+   "key": "ch14_jambi_yuan_tribute",
+   "name": "Jambi's missions to the Mongol (Yuan) emperor",
+   "route_kind": "tribute",
+   "waypoints": [
+    "jambi",
+    "singapore_strait",
+    "guangzhou",
+    "beijing"
+   ],
+   "legs": [
+    {
+     "from": "jambi",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "guangzhou",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "guangzhou",
+     "to": "beijing",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tribute"
+    ]
+   },
+   "carriers": [
+    "envoys of Jambi/Śri Vijaya"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Tribute sent in anticipation of Mongol demands",
+   "period_label": "1281-1301",
+   "period_start": 1281,
+   "period_end": 1301,
+   "summary": "Even before their naval expedition against Java in 1292 the Mongols were ordering states such as Semudera to send tribute; rebuilt Jambi sent three missions between 1281 and 1301 without waiting to be asked, but gained nothing, since the Mongols cared more for universal authority than trade. Ports of arrival and the court's seat are not named (Guangzhou and Beijing supplied).",
+   "evidence": "implied",
+   "pages": [
+    "p.279"
+   ],
+   "quotes": [
+    {
+     "text": "Jambi, rebuilt after its sacking, sent three missions to the Mongol emperor between 1281 and 1301",
+     "page": "p.279"
+    }
+   ]
+  },
+  {
+   "key": "ch14_mongol_java_1292",
+   "name": "Mongol naval expedition against Java (1292)",
+   "route_kind": "military",
+   "waypoints": [
+    "quanzhou",
+    "north_java_coast"
+   ],
+   "legs": [
+    {
+     "from": "quanzhou",
+     "to": "north_java_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Mongol (Yuan) fleet"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Naval expedition",
+   "period_label": "1292",
+   "period_start": 1292,
+   "period_end": 1292,
+   "summary": "The chapter mentions in passing that the Mongols launched a naval expedition against Java in 1292; no route or port is given here (Quanzhou is a representative departure point).",
+   "evidence": "implied",
+   "pages": [
+    "p.279"
+   ],
+   "quotes": [
+    {
+     "text": "Even before the Mongols launched their naval expedition against Java in 1292",
+     "page": "p.279"
+    }
+   ]
+  },
+  {
+   "key": "ch14_thai_expansion_temasek",
+   "name": "Thai expansion southward to Temasek and Jambi",
+   "route_kind": "military",
+   "waypoints": [
+    "siam",
+    "singapore",
+    "jambi"
+   ],
+   "legs": [
+    {
+     "from": "siam",
+     "to": "singapore",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore",
+     "to": "jambi",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Thai rulers' forces; a Thai army led by a renegade Śri Vijayan prince"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Extension of Siamese influence by land and sea; raids on Sumatran ports",
+   "period_label": "late 13th-14th c.",
+   "period_start": 1280,
+   "period_end": 1400,
+   "summary": "Siam's Thai rulers extended their influence by land and sea as far south as Temasek (Singapore); a Sumatran tradition has a Thai army sack Jambi, and Semudera-Pasai's ports were praised for repelling Thai attacks. The result was rampant piracy and the fragmentation of the Śri Vijayan network.",
+   "evidence": "explicit",
+   "pages": [
+    "p.279"
+   ],
+   "quotes": [
+    {
+     "text": "whose Thai rulers extended their influence by land and sea as far south as an island that will feature prominently later in this chapter: Temasek, soon to be known as Singapore",
+     "page": "p.279"
+    }
+   ]
+  },
+  {
+   "key": "ch14_brantas_canggu",
+   "name": "River Brantas ferry route to Canggu and the Majapahit court",
+   "route_kind": "trade",
+   "waypoints": [
+    "surabaya",
+    "canggu",
+    "east_java"
+   ],
+   "legs": [
+    {
+     "from": "surabaya",
+     "to": "canggu",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "canggu",
+     "to": "east_java",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "goods carried from the coast to the king's palace"
+    ]
+   },
+   "carriers": [
+    "ferrymen of Canggu under royal protection"
+   ],
+   "vessels": [
+    "river ferries/boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal charter (1358) protecting carriers and giving the court special access to goods",
+   "period_label": "1358",
+   "period_start": 1358,
+   "period_end": 1420,
+   "summary": "The Canggu Ferry Charter of 1358 protected those carrying goods up the River Brantas to Canggu and put the ferrymen directly under the crown, which wanted access to the goods they carried from the coast to the palace. Abulafia calls these road and river networks the key to Majapahit's success. The river-mouth port is not named (Surabaya supplied).",
+   "evidence": "explicit",
+   "pages": [
+    "p.280"
+   ],
+   "quotes": [
+    {
+     "text": "wanted to gain special access to the goods they carried from the coast to the king’s palace",
+     "page": "p.280"
+    },
+    {
+     "text": "These road and river networks within Java are the key to the success of the Majapahit kingdom.",
+     "page": "p.280"
+    }
+   ]
+  },
+  {
+   "key": "ch14_majapahit_rice_for_spices",
+   "name": "Majapahit rice-for-spices circuit to the eastern islands",
+   "route_kind": "trade",
+   "waypoints": [
+    "east_java",
+    "surabaya",
+    "bali",
+    "makassar",
+    "north_java_coast"
+   ],
+   "legs": [
+    {
+     "from": "east_java",
+     "to": "surabaya",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "surabaya",
+     "to": "bali",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bali",
+     "to": "makassar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "makassar",
+     "to": "north_java_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "cloves"
+    ],
+    "other": [
+     "rice (outward)",
+     "other exotic products"
+    ]
+   },
+   "carriers": [
+    "Javanese"
+   ],
+   "vessels": [
+    "boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rice carried from the interior to the coast and shipped east, bartered for spices sold in north-coast ports",
+   "period_label": "14th c.",
+   "period_start": 1300,
+   "period_end": 1420,
+   "summary": "Rice was 'humped down' from the Javanese interior to the coastal ports, shipped to other ports 'in the easternmost Spice Islands such as Sulawesi, Bali and Irian', exchanged for pepper, cloves and other exotic products, and these were brought back and sold in the ports of Java's north coast. The book's description of Sulawesi, Bali and Irian as the easternmost Spice Islands (and as sources of pepper and cloves) is loose and is kept as printed; Irian is not drawn on the line, and Makassar stands for Sulawesi.",
+   "evidence": "explicit",
+   "pages": [
+    "p.280"
+   ],
+   "quotes": [
+    {
+     "text": "From the interior, rice was humped down to the ports along the coast, loaded on boats and transported to other ports, often beyond Java itself, in the easternmost Spice Islands such as Sulawesi, Bali and Irian.",
+     "page": "p.280"
+    },
+    {
+     "text": "There, it was exchanged for pepper, cloves and other exotic products",
+     "page": "p.280"
+    }
+   ]
+  },
+  {
+   "key": "ch14_majapahit_attacks_singapore",
+   "name": "Majapahit fleets against Singapore",
+   "route_kind": "military",
+   "waypoints": [
+    "surabaya",
+    "north_java_coast",
+    "singapore"
+   ],
+   "legs": [
+    {
+     "from": "surabaya",
+     "to": "north_java_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "north_java_coast",
+     "to": "singapore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Majapahit navy"
+   ],
+   "vessels": [
+    "a hundred warships; later 300 large ships and countless smaller craft (Malay Annals)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Naval attacks to enforce overlordship",
+   "period_label": "14th c. (to c.1396)",
+   "period_start": 1300,
+   "period_end": 1397,
+   "summary": "In the Malay Annals the rajah of Majapahit, angry that Singapura did not acknowledge him, sent a hundred warships and was beaten off; a second fleet of 300 large ships took the city after the treasurer's betrayal, and Iskandar Shah fled. Wang Dayuan confirms Temasek lay under Javanese dominion in the early fourteenth century. Departure ports are not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.284-285"
+   ],
+   "quotes": [
+    {
+     "text": "So the Javans made ready 300 large ships and countless smaller craft, bearing (supposedly) 200,000 soldiers.",
+     "page": "p.285"
+    }
+   ]
+  },
+  {
+   "key": "ch14_temasek_passage_trade",
+   "name": "The sea lane past Temasek and Dragon's Tooth Strait (Wang Dayuan)",
+   "route_kind": "trade",
+   "waypoints": [
+    "quanzhou",
+    "singapore",
+    "strait_of_malacca",
+    "pasai"
+   ],
+   "legs": [
+    {
+     "from": "quanzhou",
+     "to": "singapore",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "silk",
+     "metal vessels",
+     "ordinary ceramics"
+    ]
+   },
+   "carriers": [
+    "Chinese merchants such as Wang Dayuan",
+    "pirates of Temasek"
+   ],
+   "vessels": [],
+   "seasonality": "With a fair wind ships could sail straight through and escape attack",
+   "duration": "",
+   "method": "Through traffic preyed on by pirates on the homeward leg; goods traded at Temasek 'obtained by piracy'",
+   "period_label": "1330s",
+   "period_start": 1330,
+   "period_end": 1349,
+   "summary": "Wang Dayuan of Quanzhou crossed the South China Sea twice in the 1330s and placed Dan-ma-xi (Temasek) where the eastern and western oceans met. Ships outward bound into the Indian Ocean were let pass, but on returning laden past Temasek, especially through Longya-men, crews had to mount arrow guards and screens against pirates. Gold, silk, metal vessels and ordinary ceramics were traded there, and a Chinese community lived on the island. The Indian Ocean end is not specified (Semudera-Pasai used as the exit of the Strait).",
+   "evidence": "explicit",
+   "pages": [
+    "p.285-286"
+   ],
+   "quotes": [
+    {
+     "text": "As these ships came back past Temasek ‘the sailors have to install arrow guards and special cloth screens and sharpen weapons to prepare for defence’.",
+     "page": "p.286"
+    },
+    {
+     "text": "this was a place where one could trade gold, silk, metal vessels and fairly ordinary ceramics",
+     "page": "p.286"
+    }
+   ]
+  },
+  {
+   "key": "ch14_fujian_ceramics_singapore",
+   "name": "Yuan-period Fujian ceramics to Singapore",
+   "route_kind": "trade",
+   "waypoints": [
+    "dehua",
+    "quanzhou",
+    "singapore"
+   ],
+   "legs": [
+    {
+     "from": "dehua",
+     "to": "quanzhou",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "quanzhou",
+     "to": "singapore",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "celadon",
+     "Dehua white porcelain",
+     "blue-and-white porcelain",
+     "glass beads",
+     "coins"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Export ceramics shipped along the sea lanes; trade dried up after the Ming ban of 1368",
+   "period_label": "14th c. (before 1368)",
+   "period_start": 1300,
+   "period_end": 1368,
+   "summary": "Excavations on Fort Canning hill show Chinese ceramics outnumbering even local wares, nearly all of Yuan date: celadon partly from Fujian near Quanzhou, white porcelain from Dehua, and blue-and-white. Very little early Ming porcelain is found, reflecting the new Ming hostility to foreign trade.",
+   "evidence": "explicit",
+   "pages": [
+    "p.288-289"
+   ],
+   "quotes": [
+    {
+     "text": "The most striking feature of the discoveries on the hill is the predominance of Chinese ceramics even over local ones",
+     "page": "p.288"
+    },
+    {
+     "text": "there is simply not much early Ming porcelain to show from the excavations",
+     "page": "p.288"
+    }
+   ]
+  },
+  {
+   "key": "ch14_ming_trade_ban",
+   "name": "Ming restrictions on overseas trade after 1368",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "quanzhou",
+    "singapore",
+    "north_java_coast"
+   ],
+   "legs": [
+    {
+     "from": "quanzhou",
+     "to": "singapore",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore",
+     "to": "north_java_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese goods",
+     "foreign incense (banned for Chinese worshippers)"
+    ]
+   },
+   "carriers": [
+    "Chinese private traders and overseas settlers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Imperial prohibition of private overseas trade; settlers ordered home",
+   "period_label": "1368-c.1400",
+   "period_start": 1368,
+   "period_end": 1405,
+   "summary": "After 1368 the first Ming emperor imposed ever tighter restrictions on foreign trade, ordered overseas Chinese home (they did not go) and required worshippers to burn Chinese rather than foreign incense. This undermined ties with Java and other South China Sea states, dampened Singapore's fortunes and pushed Chinese traders to live abroad, e.g. in Siam; hunger for Chinese goods fed piracy. The line simply marks the lanes affected.",
+   "evidence": "explicit",
+   "pages": [
+    "p.278",
+    "p.286-287",
+    "p.289",
+    "p.290"
+   ],
+   "quotes": [
+    {
+     "text": "The accession of the first Ming emperor in 1368 was followed by tighter and tighter restrictions on foreign trade",
+     "page": "p.286"
+    },
+    {
+     "text": "Hunger for Chinese and other goods only increased as the Ming emperors made it more difficult to obtain them legitimately.",
+     "page": "p.290"
+    }
+   ]
+  },
+  {
+   "key": "ch14_ming_envoys_jambi_1380",
+   "name": "Ming investiture embassy to Jambi intercepted by the Javanese (c.1380)",
+   "route_kind": "tribute",
+   "waypoints": [
+    "nanjing",
+    "liujiagang",
+    "singapore_strait",
+    "jambi"
+   ],
+   "legs": [
+    {
+     "from": "nanjing",
+     "to": "liujiagang",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "liujiagang",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "jambi",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Chinese ambassadors"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Investiture mission, intercepted and killed",
+   "period_label": "c.1380",
+   "period_start": 1377,
+   "period_end": 1380,
+   "summary": "Chinese ambassadors on their way to Jambi to invest the maharajah of Śri Vijaya as a vassal king were intercepted and put to death by the Javanese, whose ruler claimed the rajah as his own vassal; Java asserted control over Sumatra and the Ming emperor then shunned Indonesia. The envoys' route is not described.",
+   "evidence": "implied",
+   "pages": [
+    "p.287"
+   ],
+   "quotes": [
+    {
+     "text": "The Javans intercepted and put to death Chinese ambassadors who were on their way to Jambi to invest the maharajah of Śri Vijaya as a vassal king.",
+     "page": "p.287"
+    }
+   ]
+  },
+  {
+   "key": "ch14_paramesvara_flight",
+   "name": "Parameśvara's flight: Palembang - Singapore - Melaka",
+   "route_kind": "migration",
+   "waypoints": [
+    "palembang",
+    "singapore",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "palembang",
+     "to": "singapore",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Parameśvara (Iskandar Shah) and followers, supported by the Orang Laut"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "Three years at Palembang; at most six at Singapore",
+   "method": "Dynastic migration that transferred the Malay trading court and founded a new port",
+   "period_label": "c.1390-c.1400",
+   "period_start": 1390,
+   "period_end": 1402,
+   "summary": "After the Majapahit navy attacked Palembang, Parameśvara fled to Singapore, where he seized power and lived by the plunder of the Orang Laut; unseated about 1396-7, he 'edged up the coast of the Malay peninsula' to a promising river mouth and founded Melaka. The Malay Annals and Tomé Pires differ on details, and the book gives the end of his Singapore reign as 1397 (p.287) and 'somewhere around 1396' (p.290).",
+   "evidence": "explicit",
+   "pages": [
+    "p.287",
+    "p.289-291"
+   ],
+   "quotes": [
+    {
+     "text": "The Majapahit navy attacked Palembang; after only three years in charge there, Parameśvara fled westward, landing in Singapore.",
+     "page": "p.287"
+    },
+    {
+     "text": "He edged up the coast of the Malay peninsula until he came to a river mouth that looked promising.",
+     "page": "p.290"
+    }
+   ]
+  },
+  {
+   "key": "ch14_jiddah_melaka",
+   "name": "A ship from Jiddah to Melaka and the coming of Islam",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "jeddah",
+    "bab_el_mandeb",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "jeddah",
+     "to": "bab_el_mandeb",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "goods 'from the other end of the Indian Ocean'"
+    ]
+   },
+   "carriers": [
+    "ship from Jiddah carrying the Makhdum Sa'id 'Abdu'l-aziz"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Religious teaching arriving on a merchant ship",
+   "period_label": "early 15th c.",
+   "period_start": 1400,
+   "period_end": 1430,
+   "summary": "In the Malay Annals the Prophet foretells to Rajah Tengah the arrival of a ship from Jiddah; it comes, the Makhdum lands and prays on the quay, and the rajah (now Muhammad), his chiefs and people convert. Abulafia reads this as the legendary form of a gradual conversion in the early fifteenth century driven by years of contact; 'not just goods arrived from the other end of the Indian Ocean'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.291-292"
+   ],
+   "quotes": [
+    {
+     "text": "there will come hither a ship from Jiddah; and from that ship a man will land on this shore of Melaka",
+     "page": "p.291"
+    }
+   ]
+  },
+  {
+   "key": "ch14_java_muslims_pasai_to_melaka",
+   "name": "Javanese Muslim merchants: from Pasai to Melaka",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "north_java_coast",
+    "singapore_strait",
+    "melaka",
+    "strait_of_malacca",
+    "pasai"
+   ],
+   "legs": [
+    {
+     "from": "north_java_coast",
+     "to": "singapore_strait",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "pasai",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Javanese Muslim merchants",
+    "Muslim merchants of Pasai"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Diversion of merchant traffic and its tax revenue from Pasai to Melaka after the rajah's conversion",
+   "period_label": "early 15th c.",
+   "period_start": 1400,
+   "period_end": 1440,
+   "summary": "Javanese Muslim merchants traded regularly with Pasai; Tengah tried to attract them to Melaka but the sultan of Pasai would not let them trade there unless he converted, since Pasai would lose tax revenue. After the conversion Pasai merchants settled in Melaka and built its first mosques, Muslim merchants from Java came too, and Pasai acquiesced in losing its commanding position in the Strait to better-placed Melaka.",
+   "evidence": "explicit",
+   "pages": [
+    "p.292"
+   ],
+   "quotes": [
+    {
+     "text": "He tried to draw towards Melaka Javanese Muslim merchants who traded regularly with Pasai",
+     "page": "p.292"
+    },
+    {
+     "text": "where the upstart town of Melaka now seized the initiative",
+     "page": "p.292"
+    }
+   ]
+  },
+  {
+   "key": "ch14_melaka_ming_tribute",
+   "name": "Melaka - Ming court tribute relations",
+   "route_kind": "tribute",
+   "waypoints": [
+    "melaka",
+    "singapore_strait",
+    "liujiagang",
+    "nanjing"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "singapore_strait",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "singapore_strait",
+     "to": "liujiagang",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "liujiagang",
+     "to": "nanjing",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "a crown for Parameśvara (1404)",
+     "tribute",
+     "needles and sago (legendary exchange in the Malay Annals)"
+    ]
+   },
+   "carriers": [
+    "Ming envoy Yin Qing",
+    "Melakan rulers and envoys",
+    "Zheng He's fleets"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Recognition and protection in return for tribute; rulers visiting the court in person",
+   "period_label": "1404-c.1435",
+   "period_start": 1404,
+   "period_end": 1435,
+   "summary": "The eunuch Yin Qing came to Melaka in 1404 with a crown and Parameśvara sent tribute to the Ming court, swapping Siamese for distant Chinese overlordship; Zheng He's fleets passed repeatedly and made the Strait safer. Melakan rulers visited China three times, the third being stranded there when Xuan-de suspended the voyages. A Chinese settlement at Bukit China dates from these times. The court's seat and Chinese ports are not named in the chapter.",
+   "evidence": "explicit",
+   "pages": [
+    "p.293-294"
+   ],
+   "quotes": [
+    {
+     "text": "the imperial eunuch Yin Qing arrived in Melaka in 1404 on a friendly visit, offering Parameśvara a crown; and Parameśvara responded by sending tribute to the Ming court",
+     "page": "p.293"
+    }
+   ]
+  },
+  {
+   "key": "ch14_melaka_siam_tribute",
+   "name": "Melaka's tribute to Siam and the Siamese attacks",
+   "route_kind": "tribute",
+   "waypoints": [
+    "melaka",
+    "siam",
+    "ayutthaya"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "siam",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "siam",
+     "to": "ayutthaya",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold (forty Chinese ounces a year at one point)"
+    ]
+   },
+   "carriers": [
+    "Melakan envoys",
+    "Siamese fleets (attacks of 1445 and 1456)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Intermittent tribute to a nearer overlord; Siamese attacks when rivalry sharpened",
+   "period_label": "15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "Siam was a constant thorn in Melaka's flesh; attacks in 1445 and 1456 are presented as responses to Melaka's prosperity and commercial rivalry. In practice Melaka sometimes found it convenient to pay tribute to Siam - forty Chinese ounces of gold a year at one point. The route is not described; the line joins the two capitals by sea.",
+   "evidence": "implied",
+   "pages": [
+    "p.294-295"
+   ],
+   "quotes": [
+    {
+     "text": "Sometimes the Melakans found it convenient to pay tribute to Siam (forty Chinese ounces of gold each year, at one point)",
+     "page": "p.295"
+    }
+   ]
+  },
+  {
+   "key": "ch14_portuguese_goa_melaka",
+   "name": "The Portuguese from Goa to Melaka (to 1511)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "goa",
+    "cape_comorin",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "goa",
+     "to": "cape_comorin",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cape_comorin",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese ('Franks')"
+   ],
+   "vessels": [
+    "a trading ship, then an armada"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trading visit followed by armed conquest",
+   "period_label": "c.1509-1511",
+   "period_start": 1509,
+   "period_end": 1511,
+   "summary": "The Malay Annals record that 'a ship of the Franks from Goa' came trading to Melaka and saw how prosperous it was; before long the Portuguese returned with an armada and took the city after a hard fight in 1511. The annalist's mention of Goa is kept as printed.",
+   "evidence": "explicit",
+   "pages": [
+    "p.295-296"
+   ],
+   "quotes": [
+    {
+     "text": "there came a ship of the Franks from Goa trading to Melaka: and the Franks perceived how",
+     "page": "p.295"
+    },
+    {
+     "text": "Before long the Portuguese came back to Melaka with an armada and captured the city, after a tough fight, in 1511.",
+     "page": "p.296"
+    }
+   ]
+  },
+  {
+   "key": "ch14_east_indies_spices_to_europe",
+   "name": "East Indian spices westward to Venice and Bruges",
+   "route_kind": "trade",
+   "waypoints": [
+    "north_java_coast",
+    "strait_of_malacca",
+    "bab_el_mandeb",
+    "suez",
+    "alexandria",
+    "venice"
+   ],
+   "legs": [
+    {
+     "from": "north_java_coast",
+     "to": "strait_of_malacca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "bab_el_mandeb",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bab_el_mandeb",
+     "to": "suez",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "suez",
+     "to": "alexandria",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "alexandria",
+     "to": "venice",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper",
+     "nutmeg",
+     "cloves"
+    ],
+    "other": []
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Long relay through the Indian Ocean, Red Sea and Mediterranean",
+   "period_label": "13th-15th c.",
+   "period_start": 1250,
+   "period_end": 1500,
+   "summary": "The chapter opens by placing Java at the centre of webs of trade feeding products into routes towards China and towards the Indian Ocean, 'and beyond that to the Red Sea and the Mediterranean'; some East Indian spices 'ended up on tables in Venice and Bruges'. No intermediate ports are named, so the line is schematic (Suez and Alexandria are supplied to carry it from the Red Sea to the Mediterranean; Bruges is listed as a place but not drawn).",
+   "evidence": "implied",
+   "pages": [
+    "p.272"
+   ],
+   "quotes": [
+    {
+     "text": "some of which ended up on tables in Venice and Bruges",
+     "page": "p.272"
+    }
+   ]
+  }
+ ]
+}

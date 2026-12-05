@@ -1,0 +1,1374 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 43,
+  "label": "Chapter 43",
+  "title": "The Wickedest Place on Earth",
+  "pdf_pages": [
+   738,
+   754
+  ],
+  "printed_pages": "763-779",
+  "summary": "Abulafia uses English Jamaica and its harbour of Port Royal to show how the Caribbean was tied to the Pacific and to Europe by the Spanish silver routes: Potosí silver came up the Pacific to Panama, crossed to Porto Bello and sailed with the Veracruz fleet to Cádiz, while other silver went west to Manila and Macau. He traces English settlement (Virginia, Bermuda, Barbados), the Barbadian sugar boom copied from Dutch Brazil, Cromwell's failed attack on Santo Domingo and capture of Jamaica in 1655, and the licensed privateering of Myngs and Morgan between 1655 and 1671. After the peace with Spain Port Royal lived on contraband with the Spanish Main, the re-export of African slaves to Spanish America, and a dense small-ship traffic with North America, until the earthquake of 1692. No spices are discussed; the cargoes are silver, sugar, tobacco, slaves and provisions.",
+  "period_label": "1607-1692 (with outlook to the 18th c.)",
+  "period_start": 1607,
+  "period_end": 1730
+ },
+ "places": [
+  {
+   "key": "port_royal",
+   "name": "Port Royal (Jamaica)",
+   "historical_names": [
+    "Kingston Bay"
+   ],
+   "modern_location": "Kingston Harbour, Jamaica",
+   "type": "port",
+   "lat": 17.937,
+   "lon": -76.841,
+   "coord_confidence": "exact",
+   "role": "English base from 1655 at the tip of the spit closing Kingston Harbour: home of the privateers, market for prize ships, centre of contraband with the Spanish colonies and of the slave re-export trade; the most important harbour in the Caribbean until the earthquake of 7 June 1692.",
+   "spices": [],
+   "pages": [
+    "p.765",
+    "p.771-779"
+   ],
+   "quote": {
+    "text": "all this was sufficient to make Port Royal into the most important harbour in the English colonies, indeed the most important harbour in the Caribbean",
+    "page": "p.777"
+   }
+  },
+  {
+   "key": "potosi",
+   "name": "Potosí",
+   "historical_names": [],
+   "modern_location": "Bolivia",
+   "type": "inland_city",
+   "lat": -19.58,
+   "lon": -65.75,
+   "coord_confidence": "exact",
+   "role": "Silver mines whose bullion travelled by the Pacific to Panama and on through the Caribbean; production was declining in the seventeenth century.",
+   "spices": [],
+   "pages": [
+    "p.763"
+   ],
+   "quote": {
+    "text": "the Potosí silver mines in Peru (now in Bolivia)",
+    "page": "p.763"
+   }
+  },
+  {
+   "key": "callao",
+   "name": "Callao (port of Lima)",
+   "historical_names": [],
+   "modern_location": "Peru",
+   "type": "port",
+   "lat": -12.06,
+   "lon": -77.15,
+   "coord_confidence": "exact",
+   "role": "Not named in this chapter; used as the Pacific loading point for the Peruvian silver that went by sea to Panama.",
+   "spices": [],
+   "pages": [
+    "p.763"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "panama_city",
+   "name": "Panama City",
+   "historical_names": [],
+   "modern_location": "Panama",
+   "type": "port",
+   "lat": 8.95,
+   "lon": -79.53,
+   "coord_confidence": "exact",
+   "role": "Pacific end of the isthmus crossing for Peruvian silver; burned by Henry Morgan in 1671 after a march across the isthmus.",
+   "spices": [],
+   "pages": [
+    "p.763",
+    "p.775"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "portobelo",
+   "name": "Porto Bello",
+   "historical_names": [
+    "Porto Bello"
+   ],
+   "modern_location": "Colón, Panama",
+   "type": "port",
+   "lat": 9.55,
+   "lon": -79.65,
+   "coord_confidence": "exact",
+   "role": "Caribbean 'silver station' where the treasure ships loaded the silver of Peru; sacked by Morgan in 1668; later English smugglers used the small harbours nearby.",
+   "spices": [],
+   "pages": [
+    "p.764",
+    "p.774",
+    "p.777"
+   ],
+   "quote": {
+    "text": "Morgan led an attack on the surprisingly ill-defended silver station of Porto Bello",
+    "page": "p.774"
+   }
+  },
+  {
+   "key": "veracruz",
+   "name": "Veracruz",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "port",
+   "lat": 19.2,
+   "lon": -96.13,
+   "coord_confidence": "exact",
+   "role": "Mexican port of departure of the silver fleets for Cádiz.",
+   "spices": [],
+   "pages": [
+    "p.764"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "havana",
+   "name": "Havana",
+   "historical_names": [],
+   "modern_location": "Cuba",
+   "type": "port",
+   "lat": 23.14,
+   "lon": -82.36,
+   "coord_confidence": "exact",
+   "role": "Port for which the plate galleons made, passing Jamaica on the way.",
+   "spices": [],
+   "pages": [
+    "p.771"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cadiz",
+   "name": "Cádiz",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 36.53,
+   "lon": -6.29,
+   "coord_confidence": "exact",
+   "role": "Spanish terminus of the treasure fleets.",
+   "spices": [],
+   "pages": [
+    "p.765"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Source of the American silver bars the merchant Carvajal imported into England.",
+   "spices": [],
+   "pages": [
+    "p.769"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "acapulco",
+   "name": "Mexico (Acapulco)",
+   "historical_names": [],
+   "modern_location": "Mexico",
+   "type": "port",
+   "lat": 16.85,
+   "lon": -99.89,
+   "coord_confidence": "exact",
+   "role": "Not named in this chapter: stands for the Mexican Pacific end of the Manila route by which silver went west and Chinese porcelain came east.",
+   "spices": [],
+   "pages": [
+    "p.763",
+    "p.778"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "manila",
+   "name": "Manila",
+   "historical_names": [],
+   "modern_location": "Philippines",
+   "type": "port",
+   "lat": 14.59,
+   "lon": 120.97,
+   "coord_confidence": "exact",
+   "role": "Relay through which American silver reached Macau and Chinese porcelain reached Mexico.",
+   "spices": [],
+   "pages": [
+    "p.763",
+    "p.778"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "macau",
+   "name": "Macau",
+   "historical_names": [],
+   "modern_location": "China",
+   "type": "port",
+   "lat": 22.19,
+   "lon": 113.54,
+   "coord_confidence": "exact",
+   "role": "Destination of much American silver sent westwards, and source of the Chinese porcelain found at Port Royal.",
+   "spices": [],
+   "pages": [
+    "p.763",
+    "p.778"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Seat of government and of the Portuguese Jewish merchants who traded in American silver; representative port for 'England' in this chapter's routes.",
+   "spices": [],
+   "pages": [
+    "p.768-770",
+    "p.776"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "barbados",
+   "name": "Barbados (Bridgetown)",
+   "historical_names": [],
+   "modern_location": "Barbados",
+   "type": "island",
+   "lat": 13.1,
+   "lon": -59.62,
+   "coord_confidence": "exact",
+   "role": "English from 1625; after Drax introduced sugar it became 'England's sugar island', exporting 8,000 tons a year by the 1650s, worked first by indentured servants and then by slaves.",
+   "spices": [],
+   "pages": [
+    "p.767-769",
+    "p.774"
+   ],
+   "quote": {
+    "text": "Barbados became England’s sugar island, just as Madeira had once been Portugal’s.",
+    "page": "p.768"
+   }
+  },
+  {
+   "key": "brazil",
+   "name": "Brazil (Dutch and Portuguese sugar colonies)",
+   "historical_names": [],
+   "modern_location": "Brazil",
+   "type": "region",
+   "lat": -16.4,
+   "lon": -39.0,
+   "coord_confidence": "region",
+   "role": "Model for the Barbadian sugar industry; Drax brought Sephardic Jews from Dutch Brazil to set it up.",
+   "spices": [],
+   "pages": [
+    "p.768",
+    "p.772"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jamestown",
+   "name": "Jamestown (Virginia)",
+   "historical_names": [],
+   "modern_location": "Virginia, USA",
+   "type": "port",
+   "lat": 37.21,
+   "lon": -76.78,
+   "coord_confidence": "exact",
+   "role": "First permanent English foothold in North America (1607); tobacco made its fortune, grown at first by indentured servants.",
+   "spices": [],
+   "pages": [
+    "p.766-767"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bermuda",
+   "name": "Bermuda",
+   "historical_names": [],
+   "modern_location": "Bermuda",
+   "type": "island",
+   "lat": 32.3,
+   "lon": -64.78,
+   "coord_confidence": "exact",
+   "role": "Settled from 1612 after a Virginia-bound ship was wrecked there in 1609; by the early eighteenth century an exchange market between North America and the Caribbean, served by island-built sloops.",
+   "spices": [],
+   "pages": [
+    "p.766"
+   ],
+   "quote": {
+    "text": "with North American grain and timber passing through Bermuda to the Caribbean, and Caribbean sugar and rum passing the other way",
+    "page": "p.766"
+   }
+  },
+  {
+   "key": "north_america",
+   "name": "North American colonies (Boston as representative port)",
+   "historical_names": [],
+   "modern_location": "USA",
+   "type": "port",
+   "lat": 42.36,
+   "lon": -71.05,
+   "coord_confidence": "region",
+   "role": "English mainland colonies supplying grain and timber through Bermuda and trading with Jamaica in small ships, drawing silver from it.",
+   "spices": [],
+   "pages": [
+    "p.766",
+    "p.777"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "caribbean",
+   "name": "Caribbean",
+   "historical_names": [],
+   "modern_location": "Caribbean",
+   "type": "region",
+   "lat": 21.0,
+   "lon": -74.0,
+   "coord_confidence": "region",
+   "role": "Region through which the Spanish treasure ships passed and where the English, French and Dutch took the smaller islands for sugar and tobacco.",
+   "spices": [],
+   "pages": [
+    "p.763-766",
+    "p.772"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "curacao",
+   "name": "Curaçao",
+   "historical_names": [],
+   "modern_location": "Curaçao",
+   "type": "island",
+   "lat": 12.11,
+   "lon": -68.93,
+   "coord_confidence": "exact",
+   "role": "Dutch from 1634, settled partly by Portuguese Jews; Bermudian sloops traded there and around the Dutch Caribbean.",
+   "spices": [],
+   "pages": [
+    "p.766",
+    "p.772"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "santo_domingo",
+   "name": "Santo Domingo",
+   "historical_names": [],
+   "modern_location": "Dominican Republic",
+   "type": "port",
+   "lat": 18.47,
+   "lon": -69.88,
+   "coord_confidence": "exact",
+   "role": "Capital of Hispaniola, target of Cromwell's failed expedition of 1655.",
+   "spices": [],
+   "pages": [
+    "p.769-770"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "santiago_de_cuba",
+   "name": "Santiago de Cuba",
+   "historical_names": [],
+   "modern_location": "Cuba",
+   "type": "port",
+   "lat": 20.02,
+   "lon": -75.83,
+   "coord_confidence": "exact",
+   "role": "Second city of Cuba, just across the water from Jamaica; pillaged for five days by Myngs in 1662; Cuba was also the market for contraband from Port Royal.",
+   "spices": [],
+   "pages": [
+    "p.773-774"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "tortuga",
+   "name": "Tortuga",
+   "historical_names": [],
+   "modern_location": "Île de la Tortue, Haiti",
+   "type": "island",
+   "lat": 20.05,
+   "lon": -72.78,
+   "coord_confidence": "exact",
+   "role": "Pirate nest off Hispaniola from which the first buccaneers in Jamaican service were drawn.",
+   "spices": [],
+   "pages": [
+    "p.773"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cartagena_de_indias",
+   "name": "Cartagena de Indias",
+   "historical_names": [],
+   "modern_location": "Colombia",
+   "type": "port",
+   "lat": 10.42,
+   "lon": -75.55,
+   "coord_confidence": "exact",
+   "role": "Jamaican traders slipped into the smaller harbours on either side of it to do semi-secret business for silver.",
+   "spices": [],
+   "pages": [
+    "p.777"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guinea_coast",
+   "name": "West Africa",
+   "historical_names": [],
+   "modern_location": "West African coast",
+   "type": "region",
+   "lat": 6.0,
+   "lon": -9.5,
+   "coord_confidence": "region",
+   "role": "Source of the slaves brought across the Atlantic by the Royal African Company; the trading stations were held by Portuguese, Dutch and Danes, not Spaniards.",
+   "spices": [],
+   "pages": [
+    "p.777"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch43_potosi_silver_to_cadiz",
+   "name": "Peruvian silver: Potosí - Panama - Porto Bello - Cádiz",
+   "route_kind": "trade",
+   "waypoints": [
+    "potosi",
+    "callao",
+    "panama_city",
+    "portobelo",
+    "havana",
+    "cadiz"
+   ],
+   "legs": [
+    {
+     "from": "potosi",
+     "to": "callao",
+     "mode": "land",
+     "note": "Pacific loading port not named in the text (Callao supplied)"
+    },
+    {
+     "from": "callao",
+     "to": "panama_city",
+     "mode": "sea_coastal",
+     "note": "'hundreds of miles of Pacific water'"
+    },
+    {
+     "from": "panama_city",
+     "to": "portobelo",
+     "mode": "land",
+     "note": "across the isthmus"
+    },
+    {
+     "from": "portobelo",
+     "to": "havana",
+     "mode": "sea_open",
+     "note": "plate galleons to Havana"
+    },
+    {
+     "from": "havana",
+     "to": "cadiz",
+     "mode": "sea_open",
+     "note": "to Cádiz"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Spanish",
+    "hired Dutch ships (occasionally)"
+   ],
+   "vessels": [
+    "treasure ships",
+    "galleons"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crown treasure fleets; portage across the isthmus between the oceans",
+   "period_label": "16th-17th c.",
+   "period_start": 1550,
+   "period_end": 1700,
+   "summary": "Much of the bullion carried by the treasure ships came from Potosí, travelled hundreds of miles by the Pacific to the isthmus of Panama, crossed to Porto Bello and sailed with the fleets to Cádiz, the plate galleons making for Havana past Jamaica. In the seventeenth century output fell, sailings became intermittent and Spain sometimes had to hire Dutch ships.",
+   "evidence": "explicit",
+   "pages": [
+    "p.763-765",
+    "p.771",
+    "p.774"
+   ],
+   "quotes": [
+    {
+     "text": "the route the silver had already taken along hundreds of miles of Pacific water to reach the isthmus of Panama",
+     "page": "p.763"
+    },
+    {
+     "text": "the Spanish treasure fleets bringing silver from Veracruz in Mexico and Porto Bello in",
+     "page": "p.764"
+    }
+   ]
+  },
+  {
+   "key": "ch43_veracruz_silver_fleet",
+   "name": "Mexican silver fleet: Veracruz - Havana - Cádiz",
+   "route_kind": "trade",
+   "waypoints": [
+    "veracruz",
+    "havana",
+    "cadiz"
+   ],
+   "legs": [
+    {
+     "from": "veracruz",
+     "to": "havana",
+     "mode": "sea_open",
+     "note": "Havana as fleet rendezvous is taken from the priest's report quoted on p.771"
+    },
+    {
+     "from": "havana",
+     "to": "cadiz",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [
+    "treasure ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crown treasure fleet",
+   "period_label": "16th-17th c.",
+   "period_start": 1550,
+   "period_end": 1700,
+   "summary": "The other treasure fleet carried silver from Veracruz in Mexico to Cádiz; Jamaica lay in the way of the fleets sailing from Spain to New Spain and of the plate galleons bound for Havana. English policy under Cromwell and Charles II aimed at interrupting these fleets.",
+   "evidence": "explicit",
+   "pages": [
+    "p.764-765",
+    "p.771"
+   ],
+   "quotes": [
+    {
+     "text": "As it lies in the way of the fleets voyaging from these kingdoms to New Spain and the plate galleons to Havana",
+     "page": "p.771"
+    }
+   ]
+  },
+  {
+   "key": "ch43_silver_west_manila_macau",
+   "name": "American silver westwards to Manila and Macau; Chinese porcelain back to Port Royal",
+   "route_kind": "trade",
+   "waypoints": [
+    "acapulco",
+    "manila",
+    "macau"
+   ],
+   "legs": [
+    {
+     "from": "acapulco",
+     "to": "manila",
+     "mode": "sea_open",
+     "note": "Mexican Pacific port not named in the text"
+    },
+    {
+     "from": "manila",
+     "to": "macau",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver",
+     "Chinese porcelain (return)"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trans-Pacific galleon trade",
+   "period_label": "17th c.",
+   "period_start": 1600,
+   "period_end": 1692,
+   "summary": "Much American silver went west instead, reaching Macau by way of Manila. In return Chinese porcelain found by archaeologists at Port Royal 'must have arrived by way of Macau, Manila and Mexico'. The Mexican port is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.763",
+    "p.778"
+   ],
+   "quotes": [
+    {
+     "text": "Nor should it be forgotten that much of this silver was being sent westwards, reaching Macau by way of Manila.",
+     "page": "p.763"
+    },
+    {
+     "text": "archaeological finds at Port Royal include Chinese porcelain that must have arrived by way of Macau, Manila and Mexico",
+     "page": "p.778"
+    }
+   ]
+  },
+  {
+   "key": "ch43_virginia_settlement_tobacco",
+   "name": "English settlement of Virginia and the tobacco trade",
+   "route_kind": "migration",
+   "waypoints": [
+    "london",
+    "jamestown"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "jamestown",
+     "mode": "sea_open",
+     "note": "English port of departure not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "settlers and indentured servants",
+     "tobacco (return)"
+    ]
+   },
+   "carriers": [
+    "English",
+    "Virginia Company"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1607-c. 1650",
+   "period_start": 1607,
+   "period_end": 1660,
+   "summary": "Jamestown (1607) gave the English their first permanent foothold in North America. The fashion for tobacco created seemingly inexhaustible demand; the labour was at first that of indentured English servants, a third of the settlers in mid-century. The return shipment of tobacco to England is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.766-767"
+   ],
+   "quotes": [
+    {
+     "text": "More enduring was the Jacobean colony at Jamestown, founded in 1607 in Virginia, which gave the English their first permanent foothold in North America",
+     "page": "p.766"
+    }
+   ]
+  },
+  {
+   "key": "ch43_bermuda_settlement",
+   "name": "Settlement of Bermuda (1609-15)",
+   "route_kind": "migration",
+   "waypoints": [
+    "london",
+    "bermuda"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "bermuda",
+     "mode": "sea_open",
+     "note": "English port of departure not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "settlers",
+     "tobacco",
+     "ambergris"
+    ]
+   },
+   "carriers": [
+    "English",
+    "Virginia Company"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1609-1615",
+   "period_start": 1609,
+   "period_end": 1615,
+   "summary": "A ship bound for Virginia struck rocks off Bermuda in a hurricane in 1609; the Virginia Company then sent 600 settlers in nine vessels over three years from 1612. Tobacco and ambergris financed the colony, the first English one to use African slaves.",
+   "evidence": "explicit",
+   "pages": [
+    "p.766"
+   ],
+   "quotes": [
+    {
+     "text": "It took three years, starting in 1612, to despatch 600 settlers to Bermuda, aboard nine vessels.",
+     "page": "p.766"
+    }
+   ]
+  },
+  {
+   "key": "ch43_bermuda_exchange",
+   "name": "Bermuda's exchange trade between North America and the Caribbean",
+   "route_kind": "trade",
+   "waypoints": [
+    "north_america",
+    "bermuda",
+    "caribbean",
+    "curacao"
+   ],
+   "legs": [
+    {
+     "from": "north_america",
+     "to": "bermuda",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "bermuda",
+     "to": "caribbean",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "caribbean",
+     "to": "curacao",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "grain",
+     "timber",
+     "sugar",
+     "rum"
+    ]
+   },
+   "carriers": [
+    "Bermudians"
+   ],
+   "vessels": [
+    "sloops"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Carrying and exchange trade",
+   "period_label": "early 18th c.",
+   "period_start": 1700,
+   "period_end": 1730,
+   "summary": "By the early eighteenth century North American grain and timber passed through Bermuda to the Caribbean and Caribbean sugar and rum went the other way, in fast island-built sloops sailed by slaves and free men. The Bermudians also ran down to Dutch Curaçao and round the Dutch Caribbean; their ship movements compared well with New York and Jamaica.",
+   "evidence": "explicit",
+   "pages": [
+    "p.766"
+   ],
+   "quotes": [
+    {
+     "text": "These mainly small but fast sloops became a familiar sight in North American ports, which, rather than Great Britain, were before long the focus of the island’s trade",
+     "page": "p.766"
+    }
+   ]
+  },
+  {
+   "key": "ch43_english_migration_caribbean",
+   "name": "English migration and indentured servants to Barbados",
+   "route_kind": "migration",
+   "waypoints": [
+    "london",
+    "barbados"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "barbados",
+     "mode": "sea_open",
+     "note": "English port of departure not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "settlers",
+     "indentured servants"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1625-1700",
+   "period_start": 1625,
+   "period_end": 1700,
+   "summary": "Of almost 380,000 English who migrated to the Americas in the seventeenth century, 200,000 went to the Caribbean. About half of those reaching Barbados were indentured servants, 1,500 to 3,000 a year, costing up to £8 to bring over against about £35 for a slave.",
+   "evidence": "explicit",
+   "pages": [
+    "p.766-768"
+   ],
+   "quotes": [
+    {
+     "text": "It cost up to £8 to bring a servant across the Atlantic, which in mid-century was a cheaper option than buying slaves",
+     "page": "p.768"
+    }
+   ]
+  },
+  {
+   "key": "ch43_sugar_know_how_brazil_barbados",
+   "name": "Sugar-making from Dutch Brazil to Barbados",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "brazil",
+    "barbados",
+    "port_royal"
+   ],
+   "legs": [
+    {
+     "from": "brazil",
+     "to": "barbados",
+     "mode": "sea_open",
+     "note": "from Dutch Brazil"
+    },
+    {
+     "from": "barbados",
+     "to": "port_royal",
+     "mode": "sea_open",
+     "note": "Barbados as the model for Jamaica"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "sugar cane cultivation and milling know-how"
+    ]
+   },
+   "carriers": [
+    "Sephardic Jews",
+    "English planters"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transfer of plantation technique",
+   "period_label": "1640s-1670s",
+   "period_start": 1640,
+   "period_end": 1680,
+   "summary": "Sir James Drax, seeing the success of plantations in the Dutch and Portuguese colonies of South America, brought Sephardic Jews from Dutch Brazil to set up the sugar industry in Barbados. Barbados then became the model for English Jamaica and French Saint-Domingue.",
+   "evidence": "explicit",
+   "pages": [
+    "p.768-769"
+   ],
+   "quotes": [
+    {
+     "text": "Drax brought Sephardic Jews from Dutch Brazil to help him set up the industry.",
+     "page": "p.768"
+    }
+   ]
+  },
+  {
+   "key": "ch43_barbados_sugar_england",
+   "name": "Barbados sugar to England",
+   "route_kind": "trade",
+   "waypoints": [
+    "barbados",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "barbados",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "English port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "sugar"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Plantation export",
+   "period_label": "1650s-18th c.",
+   "period_start": 1650,
+   "period_end": 1800,
+   "summary": "By the 1650s Barbados exported 8,000 tons of sugar a year to England, and by the early eighteenth century the English islands out-produced Brazil. Demand was fed by the English taste for sweet tea, so that the China tea trade drove sugar production in the Atlantic.",
+   "evidence": "explicit",
+   "pages": [
+    "p.768"
+   ],
+   "quotes": [
+    {
+     "text": "In this period, Barbados was already able to export 8,000 tons of sugar to England each year",
+     "page": "p.768"
+    }
+   ]
+  },
+  {
+   "key": "ch43_western_design_1655",
+   "name": "Cromwell's expedition: Barbados - Santo Domingo - Jamaica (1655)",
+   "route_kind": "military",
+   "waypoints": [
+    "london",
+    "barbados",
+    "santo_domingo",
+    "port_royal"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "barbados",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "barbados",
+     "to": "santo_domingo",
+     "mode": "sea_open",
+     "note": "Cromwell's fleet 'arrived in Barbados bound for Santo Domingo'"
+    },
+    {
+     "from": "santo_domingo",
+     "to": "port_royal",
+     "mode": "sea_open",
+     "note": "landing in Kingston Bay"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "English navy"
+   ],
+   "vessels": [
+    "sixty ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1654-1655",
+   "period_start": 1654,
+   "period_end": 1655,
+   "summary": "Cromwell sent sixty ships and 8,000 men under Penn and Venables against Santo Domingo; the fleet called at Barbados, was driven out of Hispaniola, and turned instead on poorly defended Jamaica, landing in Kingston Bay and taking the Spanish forts.",
+   "evidence": "explicit",
+   "pages": [
+    "p.769-771",
+    "p.774"
+   ],
+   "quotes": [
+    {
+     "text": "They redirected their energies to Spanish-held Jamaica, a poorly defended and neglected island, whose strategic position south of Cuba and west of Hispaniola was, as the Spaniards would learn, much more valuable than they had ever suspected.",
+     "page": "p.770"
+    }
+   ]
+  },
+  {
+   "key": "ch43_carvajal_silver_seville_london",
+   "name": "Silver bars from Seville to London",
+   "route_kind": "trade",
+   "waypoints": [
+    "seville",
+    "strait_of_gibraltar",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "seville",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "london",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver bars"
+    ]
+   },
+   "carriers": [
+    "Portuguese New Christian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1650s",
+   "period_start": 1650,
+   "period_end": 1656,
+   "summary": "The Portuguese crypto-Jewish merchant Carvajal, a refugee in London, continued to trade in American silver, importing silver bars into England from Seville.",
+   "evidence": "explicit",
+   "pages": [
+    "p.769"
+   ],
+   "quotes": [
+    {
+     "text": "he continued to trade in American silver, importing silver bars into England from Seville",
+     "page": "p.769"
+    }
+   ]
+  },
+  {
+   "key": "ch43_myngs_santiago_1662",
+   "name": "Myngs's raid on Santiago de Cuba (1662)",
+   "route_kind": "military",
+   "waypoints": [
+    "port_royal",
+    "santiago_de_cuba"
+   ],
+   "legs": [
+    {
+     "from": "port_royal",
+     "to": "santiago_de_cuba",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "plunder (pieces of eight)"
+    ]
+   },
+   "carriers": [
+    "English privateers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1659-1662",
+   "period_start": 1659,
+   "period_end": 1662,
+   "summary": "Christopher Myngs, who had sacked four Spanish towns in 1659 and brought 1,500,000 pieces of eight back to Port Royal, attacked Santiago de Cuba in 1662 and left his men to pillage it for five days.",
+   "evidence": "explicit",
+   "pages": [
+    "p.774"
+   ],
+   "quotes": [
+    {
+     "text": "in 1662 he led what seemed an impossibly foolhardy attack on the second city of Cuba, Santiago, which lay just across the water from Jamaica",
+     "page": "p.774"
+    }
+   ]
+  },
+  {
+   "key": "ch43_morgan_portobelo_panama",
+   "name": "Morgan's raids on Porto Bello (1668) and Panama (1671)",
+   "route_kind": "military",
+   "waypoints": [
+    "port_royal",
+    "portobelo",
+    "panama_city"
+   ],
+   "legs": [
+    {
+     "from": "port_royal",
+     "to": "portobelo",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "portobelo",
+     "to": "panama_city",
+     "mode": "land",
+     "note": "march across the isthmus, 1671"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "plunder (pieces of eight)",
+     "merchandise",
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "English privateers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1666-1671",
+   "period_start": 1666,
+   "period_end": 1671,
+   "summary": "After Mansfield's fleet of fifteen ships turned away from Porto Bello in 1666, Morgan took the silver station in 1668 for about 250,000 pieces of eight; three years later he marched across the isthmus and burned Panama City, for smaller booty, just as Spain and England made peace.",
+   "evidence": "explicit",
+   "pages": [
+    "p.774-775"
+   ],
+   "quotes": [
+    {
+     "text": "This time he marched his men across the isthmus and burned Panama City, though the booty was smaller than Porto Bello had delivered.",
+     "page": "p.775"
+    }
+   ]
+  },
+  {
+   "key": "ch43_port_royal_contraband",
+   "name": "Port Royal's contraband trade with the Spanish Main and Cuba",
+   "route_kind": "trade",
+   "waypoints": [
+    "santiago_de_cuba",
+    "port_royal",
+    "portobelo",
+    "cartagena_de_indias"
+   ],
+   "legs": [
+    {
+     "from": "santiago_de_cuba",
+     "to": "port_royal",
+     "mode": "sea_open",
+     "note": "contraband across the straits to Cuba"
+    },
+    {
+     "from": "port_royal",
+     "to": "portobelo",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "portobelo",
+     "to": "cartagena_de_indias",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver coin",
+     "ammunition",
+     "contraband goods"
+    ]
+   },
+   "carriers": [
+    "English and Portuguese Jewish merchants of Jamaica"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Smuggling past the Spanish monopoly",
+   "period_label": "1663-1692",
+   "period_start": 1663,
+   "period_end": 1692,
+   "summary": "As privateering declined in the 1670s and 1680s Port Royal's merchants smuggled through the unsupervised inlets of the Spanish islands and slipped into small harbours near Porto Bello and on either side of Cartagena, bringing back silver coin; Bueno de Mesquita ran ammunition across to Cuba.",
+   "evidence": "explicit",
+   "pages": [
+    "p.773",
+    "p.776-777"
+   ],
+   "quotes": [
+    {
+     "text": "it was easy to sneak into the smaller harbours near Porto Bello or either side of Cartagena, on the coast of Colombia, and do semi-secret business there",
+     "page": "p.777"
+    }
+   ]
+  },
+  {
+   "key": "ch43_jamaica_north_america",
+   "name": "Jamaica - North American colonies small-ship trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "north_america",
+    "port_royal"
+   ],
+   "legs": [
+    {
+     "from": "north_america",
+     "to": "port_royal",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver",
+     "preserved meat, cheese and cereals",
+     "Madeira and Canary wines",
+     "naval stores",
+     "firearms",
+     "bricks and tiles"
+    ]
+   },
+   "carriers": [
+    "English colonial"
+   ],
+   "vessels": [
+    "small ships of about 25 tons"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1686-1691",
+   "period_start": 1686,
+   "period_end": 1692,
+   "summary": "Ships of about twenty-five tons plied between Jamaica and the American colonies, 363 arriving in five years from 1686, more than came from England and west Africa. They brought provisions, drink (including Madeira and Canary wines), naval stores and hardware, and Jamaica became a source of silver for England and the colonies.",
+   "evidence": "explicit",
+   "pages": [
+    "p.777"
+   ],
+   "quotes": [
+    {
+     "text": "ships plied back and forth between Jamaica and the American colonies – 363 arrived in five years (1686 onwards)",
+     "page": "p.777"
+    }
+   ]
+  },
+  {
+   "key": "ch43_slave_reexport_jamaica",
+   "name": "African slaves to Jamaica and re-export to Spanish America",
+   "route_kind": "trade",
+   "waypoints": [
+    "guinea_coast",
+    "port_royal",
+    "cartagena_de_indias"
+   ],
+   "legs": [
+    {
+     "from": "guinea_coast",
+     "to": "port_royal",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "port_royal",
+     "to": "cartagena_de_indias",
+     "mode": "sea_open",
+     "note": "to 'the Spanish colonies in central and South America'; Cartagena is a representative destination"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Royal African Company",
+    "Spanish slave-merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Asiento supply through an English entrepôt",
+   "period_label": "1670s-1692",
+   "period_start": 1670,
+   "period_end": 1692,
+   "summary": "Spain had no slave stations of its own and relied on asiento contractors; Spanish slave-merchants came to Jamaica to buy slaves brought over by the Royal African Company at a 35 per cent mark-up. Most slaves landed at Port Royal were re-exported to the Spanish colonies of central and South America.",
+   "evidence": "explicit",
+   "pages": [
+    "p.777"
+   ],
+   "quotes": [
+    {
+     "text": "Spanish slave-merchants were happy to come to Jamaica to buy slaves brought across the Atlantic by the African Company, at a mark-up of 35 per cent",
+     "page": "p.777"
+    }
+   ]
+  }
+ ]
+}

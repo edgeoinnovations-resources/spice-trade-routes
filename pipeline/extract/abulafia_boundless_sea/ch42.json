@@ -1,0 +1,1907 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 42,
+  "label": "Chapter 42",
+  "title": "Knots in the Network",
+  "pdf_pages": [
+   722,
+   737
+  ],
+  "printed_pages": "745-762",
+  "summary": "Abulafia treats the small Atlantic islands (Madeira, the Azores, the Cape Verde Islands, St Helena, Tristan da Cunha) and Madagascar as the 'knots' that held the oceanic networks together in the seventeenth century. Homeward East Indiamen leaked eastern spices into the Azores, Brazilian sugar was passed through Terceira and São Miguel to the Low Countries to dodge Lisbon customs, and Madeira and Azorean wine fed an English network reaching Barbados, Jamaica, Boston and New York. The Cape Verde Islands were a slave and goods entrepôt between Upper Guinea, Lisbon and Spanish America (and a relay for the transfer of crops between Africa and the New World), while St Helena became the East India Company's resupply island on the route to and from India. Madagascar supplied slaves to Barbados, New York, Bencoolen and the Mascarenes, partly through pirates on St Mary's Island provisioned from New York.",
+  "period_label": "16th-early 18th c. (mainly 17th c.)",
+  "period_start": 1500,
+  "period_end": 1722
+ },
+ "places": [
+  {
+   "key": "madeira",
+   "name": "Madeira (Funchal)",
+   "historical_names": [
+    "Funchal"
+   ],
+   "modern_location": "Madeira, Portugal",
+   "type": "island",
+   "lat": 32.75,
+   "lon": -16.95,
+   "coord_confidence": "exact",
+   "role": "After Brazilian sugar undercut its own, Madeira turned to wine, shipped by English merchants to the West Indies, North America, Brazil and the Indies; a meeting point for ships of many nations, dependent on imports for wheat, fish, cloth, timber and even sugar.",
+   "spices": [],
+   "pages": [
+    "p.748-750"
+   ],
+   "quote": {
+    "text": "Madeira, which became the meeting point for ships travelling to and from Portugal, the Netherlands, England, North America, the West Indies and Brazil",
+    "page": "p.750"
+   }
+  },
+  {
+   "key": "azores",
+   "name": "Azores",
+   "historical_names": [],
+   "modern_location": "Azores, Portugal",
+   "type": "island",
+   "lat": 38.5,
+   "lon": -28.0,
+   "coord_confidence": "region",
+   "role": "Resupply archipelago for fleets returning from the Indies and Brazil; an unlikely source of tropical spices sold by homeward sailors, and of wheat sent to Madeira and Newfoundland.",
+   "spices": [
+    "cinnamon"
+   ],
+   "pages": [
+    "p.745",
+    "p.750-752"
+   ],
+   "quote": {
+    "text": "In this way the Azores became an unlikely but useful source of tropical spices that the temperate islands themselves were incapable of producing",
+    "page": "p.745"
+   }
+  },
+  {
+   "key": "angra",
+   "name": "Angra (Terceira)",
+   "historical_names": [],
+   "modern_location": "Angra do Heroísmo, Terceira, Azores",
+   "type": "port",
+   "lat": 38.65,
+   "lon": -27.22,
+   "coord_confidence": "exact",
+   "role": "Spacious fortified harbour of Terceira able to take large merchantmen; East Indiamen resupplied here before the last leg to Lisbon, Brazil ships unloaded sugar, and merchants of many nations were based here.",
+   "spices": [],
+   "pages": [
+    "p.745",
+    "p.750-752"
+   ],
+   "quote": {
+    "text": "Seventeenth-century Angra has been described as ‘one of the nodal points of Atlantic maritime commerce’.",
+    "page": "p.752"
+   }
+  },
+  {
+   "key": "ponta_delgada",
+   "name": "São Miguel (Ponta Delgada)",
+   "historical_names": [
+    "São Miguel (Ponta Delgada)"
+   ],
+   "modern_location": "São Miguel, Azores",
+   "type": "island",
+   "lat": 37.74,
+   "lon": -25.67,
+   "coord_confidence": "exact",
+   "role": "Major Azorean island: 279 ships are known to have called between 1620 and 1694, well over half of them English, bringing south-west English cloth; Brazil ships also unloaded sugar here.",
+   "spices": [],
+   "pages": [
+    "p.745",
+    "p.750"
+   ],
+   "quote": {
+    "text": "Between 1620 and 1694, 279 ships are known to have put in at São Miguel, now the capital of the Azores.",
+    "page": "p.750"
+   }
+  },
+  {
+   "key": "horta",
+   "name": "Horta (Faial)",
+   "historical_names": [],
+   "modern_location": "Faial, Azores",
+   "type": "port",
+   "lat": 38.53,
+   "lon": -28.63,
+   "coord_confidence": "exact",
+   "role": "Port whose economy rested on shipping the wine of neighbouring Pico to New England, and a stopping point for ships bound from England to the West Indies.",
+   "spices": [],
+   "pages": [
+    "p.750-751"
+   ],
+   "quote": {
+    "text": "Horta was also a vital stopping point for shipping bound from England to the West Indies.",
+    "page": "p.751"
+   }
+  },
+  {
+   "key": "cape_verde_islands",
+   "name": "Cape Verde Islands (Ribeira Grande, Santiago)",
+   "historical_names": [
+    "Santiago",
+    "Ribeira Grande",
+    "Praia"
+   ],
+   "modern_location": "Cidade Velha, Santiago, Cabo Verde",
+   "type": "island",
+   "lat": 14.915,
+   "lon": -23.605,
+   "coord_confidence": "exact",
+   "role": "Barren archipelago that supplied goat meat, salt and fruit to East Indiamen and Atlantic shipping, relayed crops between Africa and the Americas, and above all served as a slave entrepôt between Upper Guinea and Spanish America.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.752-755"
+   ],
+   "quote": {
+    "text": "All these goods passed through the Cape Verde Islands, reinforcing their role as a key entrepôt between Africa and the rest of the world.",
+    "page": "p.754"
+   }
+  },
+  {
+   "key": "cacheu",
+   "name": "Cacheu",
+   "historical_names": [],
+   "modern_location": "Guinea-Bissau",
+   "type": "port",
+   "lat": 12.27,
+   "lon": -16.17,
+   "coord_confidence": "exact",
+   "role": "Portuguese trading base on the west African coast inhabited by lançados who dealt with African rulers and supplied slaves, millet and palm wine to the Cape Verde Islands.",
+   "spices": [],
+   "pages": [
+    "p.753-754"
+   ],
+   "quote": {
+    "text": "The Portuguese trading bases in west Africa such as Cacheu, inhabited by the so-called lançados",
+    "page": "p.753"
+   }
+  },
+  {
+   "key": "st_helena",
+   "name": "St Helena",
+   "historical_names": [],
+   "modern_location": "St Helena",
+   "type": "island",
+   "lat": -15.95,
+   "lon": -5.72,
+   "coord_confidence": "exact",
+   "role": "Uninhabited island found in 1502, used by Portuguese India fleets for fresh food and water, fought over by the Dutch, and taken by the English East India Company from the 1650s as 'The Company's Island' on the route to and from India; also a holding station for Malagasy slaves.",
+   "spices": [],
+   "pages": [
+    "p.755-758",
+    "p.761-762"
+   ],
+   "quote": {
+    "text": "what really mattered was its location on the sea routes to and from India",
+    "page": "p.755"
+   }
+  },
+  {
+   "key": "tristan_da_cunha",
+   "name": "Tristan da Cunha",
+   "historical_names": [],
+   "modern_location": "Tristan da Cunha",
+   "type": "island",
+   "lat": -37.07,
+   "lon": -12.31,
+   "coord_confidence": "exact",
+   "role": "Remote south Atlantic island the EIC hoped to control for the sake of the sea routes into the Indian Ocean and towards Brazil; surveyed by the Society in 1684, occupied by Britain only in 1816.",
+   "spices": [],
+   "pages": [
+    "p.758"
+   ],
+   "quote": {
+    "text": "The motive was control of the sea routes into the Indian Ocean, and also looking westwards towards Brazil",
+    "page": "p.758"
+   }
+  },
+  {
+   "key": "madagascar",
+   "name": "Madagascar",
+   "historical_names": [
+    "St Laurence"
+   ],
+   "modern_location": "Madagascar",
+   "type": "island",
+   "lat": -19.0,
+   "lon": 46.7,
+   "coord_confidence": "region",
+   "role": "Seen as a resupply point and a 'new Asia' reachable by the Cape; linked to east African ports before 1500; its main export of interest to Europeans was slaves, sent across both the Indian Ocean and the Atlantic.",
+   "spices": [],
+   "pages": [
+    "p.758-762"
+   ],
+   "quote": {
+    "text": "Slaves were the main ‘product’ of the island in which the Europeans took an interest.",
+    "page": "p.760"
+   }
+  },
+  {
+   "key": "st_marys_island",
+   "name": "St Mary's Island (Nosy Boraha)",
+   "historical_names": [
+    "Île Sainte-Marie"
+   ],
+   "modern_location": "Île Sainte-Marie, Madagascar",
+   "type": "island",
+   "lat": -17.0,
+   "lon": 49.85,
+   "coord_confidence": "exact",
+   "role": "Pirate base off north-east Madagascar set up by Adam Baldridge and supplied from New York by Frederick Philipse; all pirate vessels of the western Indian Ocean called here until the Malagasy revolt of 1697.",
+   "spices": [],
+   "pages": [
+    "p.760-761"
+   ],
+   "quote": {
+    "text": "all the pirate vessels active in the western Indian Ocean began to call in there for supplies",
+    "page": "p.761"
+   }
+  },
+  {
+   "key": "mombasa",
+   "name": "Mombasa",
+   "historical_names": [],
+   "modern_location": "Kenya",
+   "type": "port",
+   "lat": -4.06,
+   "lon": 39.67,
+   "coord_confidence": "exact",
+   "role": "East African port through which Madagascar was already connected to the outside world when the Portuguese arrived in 1500.",
+   "spices": [],
+   "pages": [
+    "p.759"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "mauritius",
+   "name": "Mauritius",
+   "historical_names": [],
+   "modern_location": "Mauritius",
+   "type": "island",
+   "lat": -20.2,
+   "lon": 57.5,
+   "coord_confidence": "exact",
+   "role": "Dutch-colonised Mascarene island to which Baldridge sold captive Malagasies.",
+   "spices": [],
+   "pages": [
+    "p.761"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "reunion",
+   "name": "Réunion (Île Bourbon)",
+   "historical_names": [
+    "Île Bourbon"
+   ],
+   "modern_location": "Réunion, France",
+   "type": "island",
+   "lat": -21.1,
+   "lon": 55.5,
+   "coord_confidence": "exact",
+   "role": "French-colonised Mascarene island to which Baldridge sold captive Malagasies.",
+   "spices": [],
+   "pages": [
+    "p.761"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bengkulu",
+   "name": "Bencoolen (Bengkulu)",
+   "historical_names": [
+    "Bencoolen"
+   ],
+   "modern_location": "Bengkulu, Sumatra, Indonesia",
+   "type": "port",
+   "lat": -3.8,
+   "lon": 102.27,
+   "coord_confidence": "exact",
+   "role": "EIC pepper factory in Sumatra whose fort was built with Malagasy slave labour towards the end of the seventeenth century.",
+   "spices": [
+    "pepper"
+   ],
+   "pages": [
+    "p.761"
+   ],
+   "quote": {
+    "text": "The English East India Company made use of Malagasy labour when it built a fort at its pepper factory in Sumatra, at Bencoolen",
+    "page": "p.761"
+   }
+  },
+  {
+   "key": "barbados",
+   "name": "Barbados",
+   "historical_names": [],
+   "modern_location": "Barbados",
+   "type": "island",
+   "lat": 13.1,
+   "lon": -59.62,
+   "coord_confidence": "exact",
+   "role": "Sugar island 'especially thirsty' for Madeira wine and a major destination for Malagasy slaves (700 delivered by three ships in 1678).",
+   "spices": [],
+   "pages": [
+    "p.748-749",
+    "p.757",
+    "p.760-762"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jamaica",
+   "name": "Jamaica",
+   "historical_names": [],
+   "modern_location": "Jamaica",
+   "type": "island",
+   "lat": 18.1,
+   "lon": -77.3,
+   "coord_confidence": "region",
+   "role": "English from 1655; its settlers became major consumers of Madeira wine and buyers of Malagasy slaves.",
+   "spices": [],
+   "pages": [
+    "p.748-749",
+    "p.761"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "brazil",
+   "name": "Brazil",
+   "historical_names": [],
+   "modern_location": "Brazil",
+   "type": "region",
+   "lat": -16.4,
+   "lon": -39.0,
+   "coord_confidence": "region",
+   "role": "Dominant source of high-quality sugar after 1600, shipped in caravels by Portuguese and Dutch; consumer of Madeira wine and recipient of African plants and slaves via the Cape Verde Islands.",
+   "spices": [],
+   "pages": [
+    "p.745",
+    "p.748",
+    "p.750",
+    "p.752"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "amsterdam",
+   "name": "Low Countries (Amsterdam as representative port)",
+   "historical_names": [],
+   "modern_location": "Netherlands",
+   "type": "port",
+   "lat": 52.37,
+   "lon": 4.9,
+   "coord_confidence": "region",
+   "role": "The text says only 'the Low Countries': destination of Brazilian sugar transshipped in the Azores, and a source of wheat for Madeira.",
+   "spices": [],
+   "pages": [
+    "p.745",
+    "p.749"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Legal terminus of the East Indiamen, where eastern spices were supposed to be landed and re-exported and where Brazil sugar should have paid customs; re-exporter of Indian goods to the Cape Verde Islands.",
+   "spices": [],
+   "pages": [
+    "p.745",
+    "p.751",
+    "p.754"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "galician_rias",
+   "name": "Rías of Galicia",
+   "historical_names": [],
+   "modern_location": "Galicia, Spain",
+   "type": "region",
+   "lat": 42.3,
+   "lon": -8.95,
+   "coord_confidence": "region",
+   "role": "Inlets on Spanish territory where the galleon Santo André took refuge in 1649 and was impounded with a third of the cinnamon cargo.",
+   "spices": [],
+   "pages": [
+    "p.751"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Seat of the East India Company and of Madeira merchants such as Robert Heysham; used here as the representative English port where the text says only 'England'.",
+   "spices": [],
+   "pages": [
+    "p.749-750",
+    "p.756-757"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bristol",
+   "name": "Bristol",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.45,
+   "lon": -2.6,
+   "coord_confidence": "exact",
+   "role": "Home port of a ship seen at Madeira in December 1695 loading wine for the West Indies.",
+   "spices": [],
+   "pages": [
+    "p.750"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "north_america",
+   "name": "Boston / New England (North America, Atlantic coast)",
+   "historical_names": [
+    "Boston"
+   ],
+   "modern_location": "Boston, Massachusetts, USA",
+   "type": "port",
+   "lat": 42.36,
+   "lon": -71.05,
+   "coord_confidence": "exact",
+   "role": "Boston merchants bought Madeira and still more Azorean wine and redistributed it through the English colonies; North America sent wheat and timber to Madeira.",
+   "spices": [],
+   "pages": [
+    "p.749",
+    "p.751"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "new_york",
+   "name": "New York",
+   "historical_names": [],
+   "modern_location": "USA",
+   "type": "port",
+   "lat": 40.7,
+   "lon": -74.01,
+   "coord_confidence": "exact",
+   "role": "Customer for Madeira wine; home of Frederick Philipse, who supplied the Madagascar pirates and imported Malagasy slaves.",
+   "spices": [],
+   "pages": [
+    "p.749-750",
+    "p.760-761"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "newfoundland",
+   "name": "Newfoundland",
+   "historical_names": [],
+   "modern_location": "Canada",
+   "type": "island",
+   "lat": 47.6,
+   "lon": -52.7,
+   "coord_confidence": "exact",
+   "role": "Settlers bought Azorean wheat and Caboverdean salt from English merchants and salted cod for Spain and Portugal; also a source of fish for Madeira.",
+   "spices": [],
+   "pages": [
+    "p.749",
+    "p.752"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "atlantic_iberia",
+   "name": "Spain and Portugal (Atlantic Iberia)",
+   "historical_names": [],
+   "modern_location": "Portugal / Spain",
+   "type": "region",
+   "lat": 41.1,
+   "lon": -8.8,
+   "coord_confidence": "region",
+   "role": "Market for Newfoundland salt cod (bacalao).",
+   "spices": [],
+   "pages": [
+    "p.752"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cartagena_de_indias",
+   "name": "Cartagena de Indias",
+   "historical_names": [],
+   "modern_location": "Colombia",
+   "type": "port",
+   "lat": 10.42,
+   "lon": -75.55,
+   "coord_confidence": "exact",
+   "role": "Favourite destination of the slaves shipped out of Ribeira Grande in 1609-10.",
+   "spices": [],
+   "pages": [
+    "p.753"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "havana",
+   "name": "Havana",
+   "historical_names": [],
+   "modern_location": "Cuba",
+   "type": "port",
+   "lat": 23.14,
+   "lon": -82.36,
+   "coord_confidence": "exact",
+   "role": "Spanish American port whose ships continued to buy slaves in the Cape Verde Islands with silver after 1640.",
+   "spices": [],
+   "pages": [
+    "p.754"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "india_west_coast",
+   "name": "India (west coast)",
+   "historical_names": [],
+   "modern_location": "India",
+   "type": "region",
+   "lat": 20.0,
+   "lon": 73.0,
+   "coord_confidence": "region",
+   "role": "Origin, with the Moluccas, of the homeward-bound Indiamen whose sailors sold spices in the Atlantic islands; destination of ships that loaded Madeira wine.",
+   "spices": [],
+   "pages": [
+    "p.745",
+    "p.749",
+    "p.755"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "moluccas",
+   "name": "Moluccas",
+   "historical_names": [],
+   "modern_location": "Maluku, Indonesia",
+   "type": "production_region",
+   "lat": -1.5,
+   "lon": 128.0,
+   "coord_confidence": "region",
+   "role": "Named as a starting point of homeward voyages carrying spices; the EIC saw St Helena as a base for recovering Run until 1667.",
+   "spices": [
+    "cloves"
+   ],
+   "pages": [
+    "p.745",
+    "p.756"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch42_indiamen_spices_azores",
+   "name": "Homeward Indiamen and the spice leak in the Azores",
+   "route_kind": "trade",
+   "waypoints": [
+    "india_west_coast",
+    "cape_of_good_hope",
+    "azores",
+    "lisbon"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "azores",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "azores",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "eastern spices (not specified)",
+     "eastern luxury goods"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [
+    "East Indiamen"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crown cargo to Lisbon; private trade and smuggling by sailors at the resupply islands",
+   "period_label": "16th-17th c.",
+   "period_start": 1500,
+   "period_end": 1700,
+   "summary": "Sailors returning from the Moluccas or India by the Cape and the Portuguese Atlantic islands bought and sold eastern spices on their own account, so that the Azores became a source of tropical spices. Portuguese law required the cargoes to go on to Lisbon for re-export, but smuggling, bribery and open defiance got round it.",
+   "evidence": "explicit",
+   "pages": [
+    "p.745",
+    "p.751"
+   ],
+   "quotes": [
+    {
+     "text": "Sailors expected to make a little money on the side by buying and selling the spices of the East as they travelled back home from the Moluccas or India by way of the Cape of Good Hope and the Portuguese islands of the Atlantic.",
+     "page": "p.745"
+    },
+    {
+     "text": "East Indiamen would arrive ready to be resupplied with food before making the final leg of their long journey to Lisbon.",
+     "page": "p.751"
+    }
+   ]
+  },
+  {
+   "key": "ch42_santo_andre_cinnamon_1649",
+   "name": "The Santo André cinnamon cargo, Angra to Lisbon and Galicia (1649)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "angra",
+    "lisbon",
+    "galician_rias"
+   ],
+   "legs": [
+    {
+     "from": "angra",
+     "to": "lisbon",
+     "mode": "sea_open",
+     "note": "cargo divided among three ships"
+    },
+    {
+     "from": "lisbon",
+     "to": "galician_rias",
+     "mode": "sea_coastal",
+     "note": "galleon driven north by contrary winds from the Tagus mouth"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cinnamon"
+    ],
+    "other": []
+   },
+   "carriers": [
+    "Portuguese",
+    "English (hired ships)"
+   ],
+   "vessels": [
+    "galleon",
+    "two English ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Crown spice cargo transshipped under special permission",
+   "period_label": "1649",
+   "period_start": 1649,
+   "period_end": 1649,
+   "summary": "In 1649 the 26-year-old galleon Santo André, back from the East Indies with cinnamon, was escorted into Angra by English and Dutch allies. The cargo was split between her and two hired English ships; the English ships got into Lisbon, but the galleon was driven by the wind from the Tagus mouth to the Galician rías, where the Spanish impounded her and a third of the cinnamon.",
+   "evidence": "explicit",
+   "pages": [
+    "p.751"
+   ],
+   "quotes": [
+    {
+     "text": "The Portuguese therefore hired two English ships, and the precious cargo was divided equally among all three boats.",
+     "page": "p.751"
+    },
+    {
+     "text": "As a result, the galleon and its cargo were impounded, meaning that a good third of the cinnamon was lost to the enemy.",
+     "page": "p.751"
+    }
+   ]
+  },
+  {
+   "key": "ch42_brazil_sugar_azores_low_countries",
+   "name": "Brazilian sugar through the Azores to the Low Countries",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "brazil",
+    "angra",
+    "amsterdam"
+   ],
+   "legs": [
+    {
+     "from": "brazil",
+     "to": "angra",
+     "mode": "sea_open",
+     "note": "also via São Miguel"
+    },
+    {
+     "from": "angra",
+     "to": "amsterdam",
+     "mode": "sea_open",
+     "note": "destination given only as 'the Low Countries'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Brazilian sugar"
+    ]
+   },
+   "carriers": [
+    "Portuguese",
+    "Dutch"
+   ],
+   "vessels": [
+    "caravels"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Feigned distress calls and transshipment to evade Lisbon customs",
+   "period_label": "after 1600",
+   "period_start": 1600,
+   "period_end": 1700,
+   "summary": "Portuguese ships from Brazil put into Terceira and São Miguel claiming storm damage or pursuit by pirates, unloaded their sugar and sent it on in other ships straight to the Low Countries, so avoiding the customs duties payable at Lisbon. Dutch and Portuguese merchants built these networks on the loopholes of the light Portuguese system of control.",
+   "evidence": "explicit",
+   "pages": [
+    "p.745",
+    "p.748"
+   ],
+   "quotes": [
+    {
+     "text": "Then they would unload their sugar and despatch it directly to the Low Countries on other ships, without being subject to the customs duties they would have had to pay in Lisbon.",
+     "page": "p.745"
+    }
+   ]
+  },
+  {
+   "key": "ch42_madeira_wine_west_indies",
+   "name": "Madeira wine to the West Indies and Brazil, English cloth to Madeira",
+   "route_kind": "trade",
+   "waypoints": [
+    "london",
+    "madeira",
+    "barbados",
+    "jamaica"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "madeira",
+     "mode": "sea_open",
+     "note": "London stands for England"
+    },
+    {
+     "from": "madeira",
+     "to": "barbados",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "barbados",
+     "to": "jamaica",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Madeira wine",
+     "English woollen cloth",
+     "silk and cotton goods"
+    ]
+   },
+   "carriers": [
+    "English",
+    "Portuguese (to Brazil)"
+   ],
+   "vessels": [],
+   "seasonality": "Bolton advised sending a ship to arrive at the end of December or beginning of January, after the vintage",
+   "duration": "",
+   "method": "Resident English agents consigning wine to partners in London and the West Indies",
+   "period_label": "late 16th c.-c. 1700",
+   "period_start": 1580,
+   "period_end": 1700,
+   "summary": "English merchants settled at Funchal exported Madeira wine to Barbados, Jamaica (after 1655) and Brazil, and loaded it on passing ships bound for India and the East Indies; English cloth from Devon and Essex paid for it. William Bolton's letters of 1695-1700 show Portuguese ships loading wine for Brazil and Bristol and West Indian ships for the Caribbean.",
+   "evidence": "explicit",
+   "pages": [
+    "p.748-750"
+   ],
+   "quotes": [
+    {
+     "text": "Barbados was especially thirsty for Madeira wines, while English settlers in Jamaica became major consumers after the island fell under English rule in 1655.",
+     "page": "p.748"
+    },
+    {
+     "text": "The bonds became closer as the English brought in cloth, which helped balance the cost of the wine they were taking out of the island.",
+     "page": "p.749"
+    }
+   ]
+  },
+  {
+   "key": "ch42_madeira_north_america",
+   "name": "Madeira wine to the North American colonies; wheat and timber back",
+   "route_kind": "trade",
+   "waypoints": [
+    "madeira",
+    "north_america",
+    "new_york"
+   ],
+   "legs": [
+    {
+     "from": "madeira",
+     "to": "north_america",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "north_america",
+     "to": "new_york",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Madeira wine",
+     "wheat",
+     "timber",
+     "fish"
+    ]
+   },
+   "carriers": [
+    "English",
+    "colonial American"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1695-1700",
+   "period_start": 1695,
+   "period_end": 1700,
+   "summary": "Bolton had customers in Boston, New York, Rhode Island and Bermuda; a New York ship was 'bound home with about 100 Pipes' in December 1695. In return Madeira, now a monoculture, drew wheat and timber from the English colonies in North America and fish from Newfoundland.",
+   "evidence": "explicit",
+   "pages": [
+    "p.749-750"
+   ],
+   "quotes": [
+    {
+     "text": "he found customers in Boston, New York, Rhode Island and Bermuda, and he loaded Madeira wines on to ships that passed the island bound for Brazil, India and the East Indies",
+     "page": "p.749"
+    }
+   ]
+  },
+  {
+   "key": "ch42_madeira_provisioning",
+   "name": "Provisioning Madeira: wheat from the Azores, sugar from the West Indies",
+   "route_kind": "trade",
+   "waypoints": [
+    "barbados",
+    "madeira"
+   ],
+   "legs": [
+    {
+     "from": "barbados",
+     "to": "madeira",
+     "mode": "sea_open",
+     "note": "'the West Indies'; Barbados is the island Bolton's partners dealt with"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "sugar",
+     "wheat",
+     "meat and dairy goods",
+     "fish"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1700",
+   "period_start": 1690,
+   "period_end": 1700,
+   "summary": "Madeira depended on outside supplies: wheat from Holland, England, North America and the Azores, meat and dairy goods from Scotland and Ireland, fish from Scotland and Newfoundland, cloth from England, and, astonishingly, sugar from the West Indies. Only the West Indies sugar leg is drawn here.",
+   "evidence": "explicit",
+   "pages": [
+    "p.749"
+   ],
+   "quotes": [
+    {
+     "text": "Particularly astonishing is the dependence of Madeira on the West Indies for supplies of the very product that had catapulted Madeira to fame in the fifteenth century, sugar",
+     "page": "p.749"
+    }
+   ]
+  },
+  {
+   "key": "ch42_azores_england_cloth",
+   "name": "England - São Miguel cloth trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "london",
+    "ponta_delgada"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "ponta_delgada",
+     "mode": "sea_open",
+     "note": "English port not named; London is representative"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "woollen cloth (Taunton cottons)"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1620-1694",
+   "period_start": 1620,
+   "period_end": 1694,
+   "summary": "Of 279 ships recorded at São Miguel between 1620 and 1694, well over half were English and under a tenth Portuguese. The Azores depended even more than Madeira on the cloths of south-west England, such as the woollen 'Taunton cottons'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.750"
+   ],
+   "quotes": [
+    {
+     "text": "the major routes pointed to and from England, for the Azores, even more than Madeira, depended on the cloths of south-west England",
+     "page": "p.750"
+    }
+   ]
+  },
+  {
+   "key": "ch42_horta_wine_new_england",
+   "name": "Pico wine from Horta to Boston and the English colonies",
+   "route_kind": "trade",
+   "waypoints": [
+    "horta",
+    "north_america",
+    "new_york"
+   ],
+   "legs": [
+    {
+     "from": "horta",
+     "to": "north_america",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "north_america",
+     "to": "new_york",
+     "mode": "sea_coastal",
+     "note": "redistribution along the colonial coast (Maine to the Carolinas)"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Pico wine"
+    ]
+   },
+   "carriers": [
+    "New Englanders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase at Horta and coastal redistribution from Boston",
+   "period_label": "17th c.",
+   "period_start": 1620,
+   "period_end": 1700,
+   "summary": "Horta on Faial grew on its American rather than European business: Bostonians often bought more Azorean than Madeiran wine (grown on Pico) and redistributed it at a profit along the coast from Maine to South Carolina. Horta was also a stopping point for ships sailing from England to the West Indies.",
+   "evidence": "explicit",
+   "pages": [
+    "p.750-751"
+   ],
+   "quotes": [
+    {
+     "text": "the Bostonians often bought more Azorean than Madeiran wine, and then made a handsome profit redistributing it across the English colonies",
+     "page": "p.751"
+    }
+   ]
+  },
+  {
+   "key": "ch42_salt_wheat_cod_triangle",
+   "name": "Azorean wheat and Cape Verde salt to Newfoundland, salt cod to Iberia",
+   "route_kind": "trade",
+   "waypoints": [
+    "cape_verde_islands",
+    "azores",
+    "newfoundland",
+    "atlantic_iberia"
+   ],
+   "legs": [
+    {
+     "from": "cape_verde_islands",
+     "to": "azores",
+     "mode": "sea_open",
+     "note": "order of calls at the two archipelagoes is not stated"
+    },
+    {
+     "from": "azores",
+     "to": "newfoundland",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "newfoundland",
+     "to": "atlantic_iberia",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "salt",
+     "wheat",
+     "salted cod (bacalao)"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1680s",
+   "period_start": 1680,
+   "period_end": 1690,
+   "summary": "By the 1680s English merchants sold Azorean wheat and Caboverdean salt to the Newfoundland settlers, who used the salt to cure cod; the salted cod then crossed the Atlantic to Spain and Portugal.",
+   "evidence": "explicit",
+   "pages": [
+    "p.752"
+   ],
+   "quotes": [
+    {
+     "text": "By the 1680s enterprising English merchants were selling Azorean wheat and Caboverdean salt to settlers in Newfoundland, who then used this salt to process the cod in which that part of the Atlantic was so rich",
+     "page": "p.752"
+    }
+   ]
+  },
+  {
+   "key": "ch42_indiamen_cape_verde_outbound",
+   "name": "East Indiamen provisioning at the Cape Verde Islands before the Cape",
+   "route_kind": "navigation",
+   "waypoints": [
+    "lisbon",
+    "cape_verde_islands",
+    "cape_of_good_hope",
+    "india_west_coast"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": "European port of departure not named; Lisbon assumed for the Portuguese fleets"
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "india_west_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "provisions: goat meat, salt, citrus fruit"
+    ]
+   },
+   "carriers": [
+    "Portuguese",
+    "other European East Indiamen"
+   ],
+   "vessels": [
+    "East Indiamen"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Resupply call",
+   "period_label": "16th-17th c.",
+   "period_start": 1500,
+   "period_end": 1700,
+   "summary": "The Cape Verde Islands offered goat meat, cheese, butter, citrus fruit and almost free salt; East Indiamen stocked up there before the long haul round the Cape of Good Hope to the Indies. This gave the islands strategic interest: Drake sacked Ribeira Grande in 1585 and the Dutch briefly occupied Praia.",
+   "evidence": "implied",
+   "pages": [
+    "p.752-753"
+   ],
+   "quotes": [
+    {
+     "text": "The Cape Verde Islands were also visited by East Indiamen, whose crews would stock up with supplies before making the long haul around the Cape of",
+     "page": "p.752"
+    }
+   ]
+  },
+  {
+   "key": "ch42_cape_verde_slave_trade",
+   "name": "Slaves from Upper Guinea through Santiago to Cartagena",
+   "route_kind": "trade",
+   "waypoints": [
+    "cacheu",
+    "cape_verde_islands",
+    "cartagena_de_indias"
+   ],
+   "legs": [
+    {
+     "from": "cacheu",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "cartagena_de_indias",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "Portuguese",
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Island entrepôt: slaves held on Santiago and re-exported",
+   "period_label": "late 16th-17th c.",
+   "period_start": 1580,
+   "period_end": 1700,
+   "summary": "African slaves, obtained through the lançados of coastal bases such as Cacheu, were held on Santiago until slave-merchants collected them. In 1609-10 thirteen ships officially took about 5,900 slaves from Ribeira Grande, Cartagena being the favourite destination; 28,000 are recorded for the whole seventeenth century, certainly an undercount.",
+   "evidence": "explicit",
+   "pages": [
+    "p.753-755"
+   ],
+   "quotes": [
+    {
+     "text": "In 1609–10 thirteen ships took something like 5,900 African slaves out of Ribeira Grande to a variety of destinations, Cartagena, in modern Colombia, being the favourite.",
+     "page": "p.753"
+    }
+   ]
+  },
+  {
+   "key": "ch42_spanish_silver_slaves_1640",
+   "name": "Spanish American ships buying slaves at the Cape Verde Islands for silver (after 1640)",
+   "route_kind": "trade",
+   "waypoints": [
+    "havana",
+    "cape_verde_islands"
+   ],
+   "legs": [
+    {
+     "from": "havana",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "American silver",
+     "slaves (return)"
+    ]
+   },
+   "carriers": [
+    "Spanish"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Licensed trade paid in silver",
+   "period_label": "from 1640",
+   "period_start": 1640,
+   "period_end": 1700,
+   "summary": "After the break with Spain in 1640 Portugal decreed that Spanish ships might still visit the Cape Verde Islands and Guinea provided they came from the New World, lodged a guarantee in Lisbon and paid for slaves in American silver, which led to a lucrative trade with places such as Havana.",
+   "evidence": "explicit",
+   "pages": [
+    "p.754"
+   ],
+   "quotes": [
+    {
+     "text": "This led to a lucrative trade with places such as Havana.",
+     "page": "p.754"
+    }
+   ]
+  },
+  {
+   "key": "ch42_cape_verde_guinea_goods",
+   "name": "World goods through the Cape Verde Islands to the Guinea coast",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "cape_verde_islands",
+    "cacheu"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "cacheu",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "cloves"
+    ],
+    "other": [
+     "red cloth",
+     "metal bracelets",
+     "Venetian glass beads",
+     "silver coins",
+     "coral",
+     "cotton",
+     "barafula cloths",
+     "millet and palm wine (return)",
+     "slaves (return)"
+    ]
+   },
+   "carriers": [
+    "Portuguese",
+    "lançados"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Entrepôt exchange; cloth used as currency",
+   "period_label": "16th-17th c.",
+   "period_start": 1550,
+   "period_end": 1700,
+   "summary": "The lançados took, in payment for millet, palm wine and slaves, manufactures prized by west African elites: red Portuguese cloth, bracelets, buttons and Venetian beads from Europe, silver coin from the New World, and coral, cloves and cotton from the Indies, often re-exported through Lisbon. Island-woven barafula cloths, dyed with local indigo, served as currency on the coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.754"
+   ],
+   "quotes": [
+    {
+     "text": "the Indies sent coral, cloves and cotton, though these were often re-exported through Lisbon",
+     "page": "p.754"
+    }
+   ]
+  },
+  {
+   "key": "ch42_crop_transfer_cape_verde",
+   "name": "Transfer of crops between Africa and the Americas via the Cape Verde Islands",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "cacheu",
+    "cape_verde_islands",
+    "brazil"
+   ],
+   "legs": [
+    {
+     "from": "cacheu",
+     "to": "cape_verde_islands",
+     "mode": "sea_open",
+     "note": "west African coast (Cacheu as representative point)"
+    },
+    {
+     "from": "cape_verde_islands",
+     "to": "brazil",
+     "mode": "sea_open",
+     "note": "both directions"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "yams",
+     "rice",
+     "maize",
+     "manioc"
+    ]
+   },
+   "carriers": [
+    "Portuguese"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Two-way transplanting of crops",
+   "period_label": "16th c.",
+   "period_start": 1500,
+   "period_end": 1600,
+   "summary": "The islands relayed African and European plants, including yams and rice, to the New World, the link with Brazil dating from the first half of the sixteenth century; in the other direction American maize and manioc reached west Africa by way of the islands within a few years.",
+   "evidence": "explicit",
+   "pages": [
+    "p.752"
+   ],
+   "quotes": [
+    {
+     "text": "arriving by way of the Cape Verde Islands, American maize became a favoured crop in west Africa, along with manioc",
+     "page": "p.752"
+    }
+   ]
+  },
+  {
+   "key": "ch42_st_helena_homeward_route",
+   "name": "Homeward route from the Cape via St Helena",
+   "route_kind": "navigation",
+   "waypoints": [
+    "india_west_coast",
+    "cape_of_good_hope",
+    "st_helena",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "india_west_coast",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": "constant wind, sixteen days"
+    },
+    {
+     "from": "st_helena",
+     "to": "london",
+     "mode": "sea_open",
+     "note": "to Europe; London for the EIC"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "provisions: fresh water, fruit, goats, pigs"
+    ]
+   },
+   "carriers": [
+    "Portuguese",
+    "Dutch",
+    "English East India Company"
+   ],
+   "vessels": [
+    "East Indiamen"
+   ],
+   "seasonality": "",
+   "duration": "16 days from the Cape of Good Hope to St Helena",
+   "method": "Resupply stop on the return from India",
+   "period_label": "1502-18th c.",
+   "period_start": 1502,
+   "period_end": 1722,
+   "summary": "St Helena lay on the sea routes to and from India: from the Cape the steady wind carried a ship there in sixteen days. Portuguese India fleets used it without settling it, the Dutch preyed on them there, and from the 1650s the EIC held it as 'The Company's Island', discouraging even other English ships from trading.",
+   "evidence": "explicit",
+   "pages": [
+    "p.755-757"
+   ],
+   "quotes": [
+    {
+     "text": "heading out across the Atlantic from the Cape of Good Hope ‘the wind is very constant and carries you in sixteen days into St Helen’s road’",
+     "page": "p.755"
+    },
+    {
+     "text": "‘a halfway house in the midst of a great ocean’, as a French traveller described it in 1610",
+     "page": "p.756"
+    }
+   ]
+  },
+  {
+   "key": "ch42_witte_leeuw_1613",
+   "name": "Loss of the Witte Leeuw off St Helena (1613)",
+   "route_kind": "military",
+   "waypoints": [
+    "cape_of_good_hope",
+    "st_helena"
+   ],
+   "legs": [
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": "homeward track of a laden Indiaman, implied by her cargo"
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "pepper"
+    ],
+    "other": [
+     "Chinese porcelain"
+    ]
+   },
+   "carriers": [
+    "Dutch"
+   ],
+   "vessels": [
+    "East Indiaman"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1613",
+   "period_start": 1613,
+   "period_end": 1613,
+   "summary": "The Dutch East Indiaman Witte Leeuw attacked Portuguese ships off St Helena in 1613; a cannon burst and the powder room exploded, sinking a hundred tons of pepper and a cargo of fine Chinese porcelain.",
+   "evidence": "implied",
+   "pages": [
+    "p.756"
+   ],
+   "quotes": [
+    {
+     "text": "leading to the loss of a hundred tons of pepper and a large cargo of fine Chinese porcelain",
+     "page": "p.756"
+    }
+   ]
+  },
+  {
+   "key": "ch42_cape_verde_to_st_helena",
+   "name": "Plants and slaves from the Cape Verde Islands to St Helena",
+   "route_kind": "diffusion",
+   "waypoints": [
+    "cape_verde_islands",
+    "st_helena"
+   ],
+   "legs": [
+    {
+     "from": "cape_verde_islands",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "cassava",
+     "potatoes",
+     "oranges and lemons",
+     "plantains",
+     "rice",
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1660s-1670s",
+   "period_start": 1659,
+   "period_end": 1680,
+   "summary": "The EIC turned St Helena into a garden island using plants brought from the Cape Verde Islands: cassava and potatoes from the Americas, oranges and lemons from Europe, plantains from Africa, rice from India. Male and female slaves were also regularly brought from the Cape Verde Islands.",
+   "evidence": "explicit",
+   "pages": [
+    "p.756-757"
+   ],
+   "quotes": [
+    {
+     "text": "Using plants brought from the Cape Verde Islands, St Helena became a garden island where fruits and roots from across the world were cultivated",
+     "page": "p.756"
+    }
+   ]
+  },
+  {
+   "key": "ch42_society_tristan_1684",
+   "name": "The Society's survey voyage to Tristan da Cunha (1684)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "london",
+    "tristan_da_cunha"
+   ],
+   "legs": [
+    {
+     "from": "london",
+     "to": "tristan_da_cunha",
+     "mode": "sea_open",
+     "note": "port of departure not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [
+    "Society"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1684",
+   "period_start": 1684,
+   "period_end": 1684,
+   "summary": "In 1684 the EIC sent the ship Society to survey Tristan da Cunha's harbours and to leave a boar, two sows and a letter in a bottle there or on other empty islands as a claim. The aim was control of the routes into the Indian Ocean and towards Brazil; Britain occupied the island only in 1816.",
+   "evidence": "explicit",
+   "pages": [
+    "p.758"
+   ],
+   "quotes": [
+    {
+     "text": "the first attempt to colonize the island took place in 1684, when the English ship Society was despatched there with orders to conduct a survey",
+     "page": "p.758"
+    }
+   ]
+  },
+  {
+   "key": "ch42_madagascar_east_africa",
+   "name": "Madagascar's pre-European links with east Africa",
+   "route_kind": "trade",
+   "waypoints": [
+    "mombasa",
+    "madagascar"
+   ],
+   "legs": [
+    {
+     "from": "mombasa",
+     "to": "madagascar",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rice"
+    ]
+   },
+   "carriers": [
+    "east African / Muslim traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "c. 1500",
+   "period_start": 1400,
+   "period_end": 1506,
+   "summary": "The Portuguese, arriving in 1500, found Madagascar already connected to the outside world through east African ports such as Mombasa, contacts that brought Islam as well as goods. A Portuguese raid on a Malagasy port in 1506 found no gold or ivory but rice enough to fill twenty ships.",
+   "evidence": "explicit",
+   "pages": [
+    "p.759"
+   ],
+   "quotes": [
+    {
+     "text": "They also found that it was already well connected with the outside world through major east African ports such as Mombasa.",
+     "page": "p.759"
+    }
+   ]
+  },
+  {
+   "key": "ch42_malagasy_slaves_atlantic",
+   "name": "Malagasy slaves to Barbados and the English Atlantic via the Cape and St Helena",
+   "route_kind": "trade",
+   "waypoints": [
+    "madagascar",
+    "cape_of_good_hope",
+    "st_helena",
+    "barbados",
+    "jamaica"
+   ],
+   "legs": [
+    {
+     "from": "madagascar",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_helena",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "st_helena",
+     "to": "barbados",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "barbados",
+     "to": "jamaica",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "English"
+   ],
+   "vessels": [
+    "relatively small slave ships (average 69 slaves in the 18th c.)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slaves bought from warring Malagasy kings for textiles and cattle",
+   "period_label": "1628-18th c.",
+   "period_start": 1628,
+   "period_end": 1722,
+   "summary": "English ships carried Malagasy slaves, prized as skilled artisans, into the Atlantic, often by way of a holding station on St Helena and with supplies loaded in Madagascar, at the Cape or St Helena. Three ships delivered 700 to Barbados in 1678, and by 1700 about 16,000 slaves there, roughly half, were Malagasy; others went to Jamaica, Virginia, the Carolinas and New York.",
+   "evidence": "explicit",
+   "pages": [
+    "p.757",
+    "p.760-762"
+   ],
+   "quotes": [
+    {
+     "text": "But the Atlantic also received increasing numbers, often via a holding station on St Helena.",
+     "page": "p.761"
+    },
+    {
+     "text": "In 1678 three ships out of Madagascar delivered 700",
+     "page": "p.761"
+    }
+   ]
+  },
+  {
+   "key": "ch42_new_york_st_marys_pirate_supply",
+   "name": "New York - St Mary's Island pirate supply trade",
+   "route_kind": "trade",
+   "waypoints": [
+    "new_york",
+    "cape_of_good_hope",
+    "st_marys_island"
+   ],
+   "legs": [
+    {
+     "from": "new_york",
+     "to": "cape_of_good_hope",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "cape_of_good_hope",
+     "to": "st_marys_island",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "arms",
+     "rum and beer",
+     "bibles",
+     "slaves (return)"
+    ]
+   },
+   "carriers": [
+    "New York merchants",
+    "pirates"
+   ],
+   "vessels": [
+    "Margaret"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Supplies sold to pirates at a mark-up in exchange for slaves",
+   "period_label": "1690s",
+   "period_start": 1690,
+   "period_end": 1700,
+   "summary": "Frederick Philipse of New York sent arms, rum, beer and even bibles to the pirate Adam Baldridge on St Mary's Island in return for Malagasy slaves, despite the objections of the East India Company and Royal African Company; by the end of the century slave ships from Madagascar regularly reached New York. The base collapsed in the Malagasy revolt of 1697.",
+   "evidence": "explicit",
+   "pages": [
+    "p.760-761"
+   ],
+   "quotes": [
+    {
+     "text": "Casks of beer and spirits were sent all the way from America, despite the objections of the East India Company and the Royal African Company in London.",
+     "page": "p.760"
+    }
+   ]
+  },
+  {
+   "key": "ch42_st_marys_mascarenes_slaves",
+   "name": "Malagasy captives from St Mary's to Mauritius and Réunion",
+   "route_kind": "trade",
+   "waypoints": [
+    "st_marys_island",
+    "reunion",
+    "mauritius"
+   ],
+   "legs": [
+    {
+     "from": "st_marys_island",
+     "to": "reunion",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "reunion",
+     "to": "mauritius",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "pirates"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "1690s",
+   "period_start": 1690,
+   "period_end": 1697,
+   "summary": "According to William Kidd, Baldridge lured men, women and children aboard his ship and sold them as slaves to the Dutch in Mauritius and the French in Réunion (Île Bourbon), then being colonised.",
+   "evidence": "explicit",
+   "pages": [
+    "p.761"
+   ],
+   "quotes": [
+    {
+     "text": "selling them as slaves to the Dutch in Mauritius and the French in Réunion (then known as Île Bourbon)",
+     "page": "p.761"
+    }
+   ]
+  },
+  {
+   "key": "ch42_malagasy_slaves_bencoolen",
+   "name": "Malagasy slave labour to the EIC pepper factory at Bencoolen",
+   "route_kind": "trade",
+   "waypoints": [
+    "madagascar",
+    "bengkulu"
+   ],
+   "legs": [
+    {
+     "from": "madagascar",
+     "to": "bengkulu",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "slaves"
+    ]
+   },
+   "carriers": [
+    "English East India Company"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "late 17th c.",
+   "period_start": 1685,
+   "period_end": 1700,
+   "summary": "The East India Company shipped Malagasy labourers to build the fort at its pepper factory at Bencoolen in Sumatra towards the end of the seventeenth century; many escaped into the jungle, helped by the kinship of Malagasy and Malay.",
+   "evidence": "explicit",
+   "pages": [
+    "p.761"
+   ],
+   "quotes": [
+    {
+     "text": "The English East India Company made use of Malagasy labour when it built a fort at its pepper factory in Sumatra, at Bencoolen, towards the end of the seventeenth century.",
+     "page": "p.761"
+    }
+   ]
+  }
+ ]
+}

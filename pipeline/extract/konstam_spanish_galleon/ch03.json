@@ -1,0 +1,553 @@
+{
+  "book_id": "konstam_spanish_galleon",
+  "chapter": {
+    "number": 3,
+    "label": "Colour Plate Commentary",
+    "title": "Colour Plate Commentary",
+    "pdf_pages": [
+      46,
+      49
+    ],
+    "printed_pages": "44-47",
+    "summary": "Notes to seven colour plates, each built round one ship. Those with route content are: the San Esteban of the 1554 New Spain flota, which left Vera Cruz for Havana, met a hurricane in the Gulf of Mexico and was wrecked with two consorts off Padre Island, Texas, with some 2 million silver pesos; the San Mateo in the Spanish fleet sent to the Azores, which beat Strozzi's French fleet south of Sao Miguel on 26 July 1582; the San Juan Bautista, which sailed from Lisbon with the 1588 Armada, fought up the English Channel and off Gravelines and limped home; the Havana-built Nuestra Senora de Atocha, sunk in a hurricane in September 1622 with a million pesos and 20 tons of silver ingots on the Florida Keys; and the Santa Teresa, burnt by Dutch fireships at the Downs on 21 October 1639. The Nuestra Senora de la Concepcion, guardship of the Indies flota, was lost in a hurricane off Hispaniola in 1641, and a Lierganes gun went down in a wreck off the Bahamas in 1656; for these two the text gives only the place of loss, so they are recorded as places, not routes.",
+    "period_label": "1554-1656",
+    "period_start": 1554,
+    "period_end": 1656
+  },
+  "places": [
+    {
+      "key": "veracruz",
+      "name": "Veracruz",
+      "historical_names": [
+        "Vera Cruz"
+      ],
+      "modern_location": "Veracruz, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Port in Mexico from which the New Spain flota of 1554 sailed for Havana.",
+      "spices": [],
+      "pages": [
+        "p.44"
+      ],
+      "quote": {
+        "text": "After leaving Vera Cruz in Mexico bound for Havana",
+        "page": "p.44"
+      }
+    },
+    {
+      "key": "padre_island",
+      "name": "Padre Island",
+      "historical_names": [],
+      "modern_location": "Texas, USA",
+      "type": "island",
+      "lat": 26.57,
+      "lon": -97.28,
+      "coord_confidence": "exact",
+      "role": "Three 16th-century wrecks found here in the late 1960s were tentatively identified as the San Esteban, Santa Maria de Yciar and Espirito Santo of the 1554 flota.",
+      "spices": [],
+      "pages": [
+        "p.44",
+        "p.45"
+      ],
+      "quote": {
+        "text": "three Spanish 16th-century shipwrecks were discovered off Padre Island in Texas",
+        "page": "p.44"
+      }
+    },
+    {
+      "key": "havana",
+      "name": "Havana",
+      "historical_names": [],
+      "modern_location": "Cuba",
+      "type": "port",
+      "lat": 23.14,
+      "lon": -82.36,
+      "coord_confidence": "exact",
+      "role": "Intended next port of the 1554 flota; building place of the Atocha (1618) and of the Concepcion (1620), both for the Indies flotas.",
+      "spices": [],
+      "pages": [
+        "p.44",
+        "p.46",
+        "p.47"
+      ],
+      "quote": {
+        "text": "The galleon Nuestra Senora de Atocha was built in Havana in 1618, for use in the Indies flotas",
+        "page": "p.46"
+      }
+    },
+    {
+      "key": "florida_keys",
+      "name": "Florida Keys",
+      "historical_names": [],
+      "modern_location": "Florida, USA",
+      "type": "island",
+      "lat": 24.55,
+      "lon": -82.1,
+      "coord_confidence": "exact",
+      "role": "Where the Atocha was driven onto a reef in the hurricane of September 1622; her cargo of a million silver pesos, 20 tons of silver ingots, gold and emeralds stayed on the seabed until 1985.",
+      "spices": [],
+      "pages": [
+        "p.46"
+      ],
+      "quote": {
+        "text": "the bulk of her cargo remained on the seabed of the Florida Keys",
+        "page": "p.46"
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Port from which the San Juan Bautista sailed with the Armada in 1588.",
+      "spices": [],
+      "pages": [
+        "p.45"
+      ],
+      "quote": {
+        "text": "Before she sailed from Lisbon in 1588",
+        "page": "p.45"
+      }
+    },
+    {
+      "key": "english_channel",
+      "name": "English Channel",
+      "historical_names": [],
+      "modern_location": "English Channel",
+      "type": "strait",
+      "lat": 50.0,
+      "lon": -2.0,
+      "coord_confidence": "region",
+      "role": "The Armada's passage up the Channel in 1588, the San Juan Bautista serving in the 'fire brigade' of the strongest ships; scene of the 1639 campaign.",
+      "spices": [],
+      "pages": [
+        "p.45",
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "gravelines",
+      "name": "Gravelines",
+      "historical_names": [],
+      "modern_location": "Nord, France",
+      "type": "port",
+      "lat": 50.99,
+      "lon": 2.13,
+      "coord_confidence": "exact",
+      "role": "Fighting of 8-9 August 1588, where the San Juan Bautista supported the flagship San Martin.",
+      "spices": [],
+      "pages": [
+        "p.45"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "azores",
+      "name": "Azores",
+      "historical_names": [],
+      "modern_location": "Azores, Portugal",
+      "type": "island",
+      "lat": 38.5,
+      "lon": -28.0,
+      "coord_confidence": "region",
+      "role": "The only part of the Portuguese empire to resist Spain after 1580; French and Spanish fleets were sent there, and Spanish troops took the islands the year after the 1582 battle.",
+      "spices": [],
+      "pages": [
+        "p.44-45"
+      ],
+      "quote": {
+        "text": "the only portion of the Portuguese overseas empire to resist the Spanish was the Azores",
+        "page": "p.44"
+      }
+    },
+    {
+      "key": "sao_miguel",
+      "name": "São Miguel (Ponta Delgada)",
+      "historical_names": [
+        "Sao Miguel",
+        "Punta Delgada"
+      ],
+      "modern_location": "Azores, Portugal",
+      "type": "island",
+      "lat": 37.74,
+      "lon": -25.67,
+      "coord_confidence": "exact",
+      "role": "The fleets of Bazan and Strozzi met some 18 miles south of the island on 26 July 1582 (battle also named after its port, 'Punta Delgada').",
+      "spices": [],
+      "pages": [
+        "p.44"
+      ],
+      "quote": {
+        "text": "The two fleets met some 18 miles south of the island of Sao Miguel on 26 July",
+        "page": "p.44"
+      }
+    },
+    {
+      "key": "the_downs",
+      "name": "The Downs",
+      "historical_names": [],
+      "modern_location": "anchorage off Deal, Kent, England",
+      "type": "port",
+      "lat": 51.22,
+      "lon": 1.45,
+      "coord_confidence": "exact",
+      "role": "Second phase of the Battle of the Downs, 21 October 1639: most Spanish ships ran aground on the friendly English coast; the Santa Teresa was burnt by a fireship.",
+      "spices": [],
+      "pages": [
+        "p.46-47"
+      ],
+      "quote": {
+        "text": "Most of the Spanish ships either deliberately or accidentally ran aground on the friendly English coast",
+        "page": "p.46"
+      }
+    },
+    {
+      "key": "la_coruna",
+      "name": "La Coruña",
+      "historical_names": [
+        "La Coruna"
+      ],
+      "modern_location": "Galicia, Spain",
+      "type": "port",
+      "lat": 43.37,
+      "lon": -8.4,
+      "coord_confidence": "exact",
+      "role": "Home of the squadron of La Coruna (eight warships, four galleons) under Don Lope de Hoces in Oquendo's armada of 1639.",
+      "spices": [],
+      "pages": [
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hispaniola",
+      "name": "Hispaniola",
+      "historical_names": [],
+      "modern_location": "Dominican Republic / Haiti",
+      "type": "island",
+      "lat": 19.0,
+      "lon": -71.0,
+      "coord_confidence": "region",
+      "role": "The Nuestra Senora de la Concepcion, guardship of the Indies flota, was lost in a hurricane off the island in 1641; an English salvor later recovered much of her silver and gold.",
+      "spices": [],
+      "pages": [
+        "p.47"
+      ],
+      "quote": {
+        "text": "continued to serve in the Indies flotas until she was lost in a hurricane off the island of Hispaniola",
+        "page": "p.47"
+      }
+    },
+    {
+      "key": "bahamas",
+      "name": "Bahamas",
+      "historical_names": [],
+      "modern_location": "Bahamas",
+      "type": "island",
+      "lat": 24.0,
+      "lon": -74.5,
+      "coord_confidence": "region",
+      "role": "Site of a 1656 shipwreck in which a Lierganes-cast 24-pounder was lost (ship not named).",
+      "spices": [],
+      "pages": [
+        "p.47"
+      ],
+      "quote": {
+        "text": "subsequently lost in a shipwreck off the Bahamas in 1656",
+        "page": "p.47"
+      }
+    },
+    {
+      "key": "caribbean",
+      "name": "Caribbean / the Indies",
+      "historical_names": [
+        "the Indies",
+        "New World"
+      ],
+      "modern_location": "Caribbean Sea",
+      "type": "region",
+      "lat": 21.0,
+      "lon": -74.0,
+      "coord_confidence": "region",
+      "role": "The San Felipe (1629) sailed to the Caribbean as part of the Indies flota before serving in the Armada del Mar Oceano.",
+      "spices": [],
+      "pages": [
+        "p.46"
+      ],
+      "quote": {
+        "text": "During her career she sailed to the Caribbean as part of the Indies flota",
+        "page": "p.46"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch03_1554_new_spain_flota",
+      "name": "New Spain flota of 1554: Vera Cruz towards Havana, wrecked off Padre Island",
+      "route_kind": "voyage",
+      "waypoints": [
+        "veracruz",
+        "padre_island"
+      ],
+      "legs": [
+        {
+          "from": "veracruz",
+          "to": "padre_island",
+          "mode": "sea_open",
+          "note": "bound for Havana; caught by a hurricane in the Gulf of Mexico"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver pesos (some 2 million on the San Esteban)"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon (San Esteban)",
+        "nao (Santa Maria de Yciar, Espirito Santo)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Homeward New Spain flota.",
+      "period_label": "1554",
+      "period_start": 1554,
+      "period_end": 1554,
+      "summary": "After leaving Vera Cruz for Havana the New Spain flota of 1554 met a hurricane in the Gulf of Mexico and lost several ships, among them the galleon San Esteban with some 2 million silver pesos; almost all the survivors died trying to reach the nearest Spanish settlement. Three wrecks found off Padre Island, Texas, were tentatively identified as ships of this flota.",
+      "evidence": "explicit",
+      "pages": [
+        "p.44"
+      ],
+      "quotes": [
+        {
+          "text": "After leaving Vera Cruz in Mexico bound for Havana, the New Spain flota of 1554 encountered a hurricane in the Gulf of Mexico, and several ships were lost",
+          "page": "p.44"
+        }
+      ]
+    },
+    {
+      "key": "ch03_1582_spanish_fleet_azores",
+      "name": "Santa Cruz's fleet to the Azores and the battle off Sao Miguel, 1582",
+      "route_kind": "military",
+      "waypoints": [
+        "lisbon",
+        "sao_miguel"
+      ],
+      "legs": [
+        {
+          "from": "lisbon",
+          "to": "sao_miguel",
+          "mode": "sea_open",
+          "note": "port of departure not given; Lisbon is assumed only because Spain had just taken Portugal and the San Mateo was Portuguese-built"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "troops"
+        ]
+      },
+      "carriers": [
+        "Spanish (Don Alvaro de Bazan, Marquis of Santa Cruz)",
+        "French (Filipo Strozzi)"
+      ],
+      "vessels": [
+        "galleon (San Mateo, 750 toneladas)",
+        "transports"
+      ],
+      "seasonality": "26 July 1582",
+      "duration": "",
+      "method": "Fleet action decided by boarding.",
+      "period_label": "1580-1583",
+      "period_start": 1580,
+      "period_end": 1583,
+      "summary": "When Spain conquered Portugal in 1580 only the Azores resisted; France sent a fleet under Strozzi to defend the islands and Spain sent its own under Santa Cruz. They met some 18 miles south of Sao Miguel on 26 July 1582: Bazan, with 21 warships against 40, captured ten French ships, the San Mateo bearing the brunt, and Spanish troops took the islands the next year. The text dates the French fleet's dispatch to 1580 while describing the 1582 campaign.",
+      "evidence": "implied",
+      "pages": [
+        "p.44-45"
+      ],
+      "quotes": [
+        {
+          "text": "This action resulted in the Spanish sending their own fleet to the Azores",
+          "page": "p.44"
+        },
+        {
+          "text": "The two fleets met some 18 miles south of the island of Sao Miguel on 26 July",
+          "page": "p.44"
+        }
+      ]
+    },
+    {
+      "key": "ch03_1588_armada_san_juan_bautista",
+      "name": "The Armada of 1588: Lisbon - English Channel - Gravelines",
+      "route_kind": "military",
+      "waypoints": [
+        "lisbon",
+        "english_channel",
+        "gravelines"
+      ],
+      "legs": [
+        {
+          "from": "lisbon",
+          "to": "english_channel",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "english_channel",
+          "to": "gravelines",
+          "mode": "sea_coastal",
+          "note": "fighting off Gravelines 8-9 August"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon (San Juan Bautista, 750 toneladas; San Martin)"
+      ],
+      "seasonality": "8-9 August 1588 (Gravelines)",
+      "duration": "",
+      "method": "Fleet campaign.",
+      "period_label": "1588",
+      "period_start": 1588,
+      "period_end": 1588,
+      "summary": "The San Juan Bautista, almiranta of the Squadron of Castile and a galleon built for the Indies flotas, sailed from Lisbon in 1588, served in the ad hoc 'fire brigade' that shielded the Armada on its way up the English Channel, and was badly battered supporting the flagship San Martin off Gravelines before limping home to Spain (return route not given).",
+      "evidence": "explicit",
+      "pages": [
+        "p.45"
+      ],
+      "quotes": [
+        {
+          "text": "During the fighting off Gravelines (8-9 August) she was one of the four galleons which supported the fleet flagship San Martin",
+          "page": "p.45"
+        },
+        {
+          "text": "Before she sailed from Lisbon in 1588, her regular armament was augmented by the embarkation of a dozen versos of various sizes",
+          "page": "p.45"
+        }
+      ]
+    },
+    {
+      "key": "ch03_1622_atocha_loss",
+      "name": "Nuestra Senora de Atocha lost on the Florida Keys, September 1622",
+      "route_kind": "voyage",
+      "waypoints": [
+        "havana",
+        "florida_keys"
+      ],
+      "legs": [
+        {
+          "from": "havana",
+          "to": "florida_keys",
+          "mode": "sea_open",
+          "note": "this section names Havana only as her building place; the departure from Havana is stated on p.34"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver pesos (one million)",
+          "silver ingots (20 tons)",
+          "gold",
+          "emeralds"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon (Nuestra Senora de Atocha, Santa Margarita)"
+      ],
+      "seasonality": "September 1622 (hurricane)",
+      "duration": "",
+      "method": "Treasure galleon of the Indies flota.",
+      "period_label": "1622",
+      "period_start": 1622,
+      "period_end": 1622,
+      "summary": "The Havana-built Atocha, a galleon of a little over 500 toneladas, was one of three galleons sunk in a hurricane in September 1622; driven onto a submerged reef, she lost all 50 passengers and all but four of her crew. Most of her cargo, including a million silver pesos, 20 tons of silver ingots, gold and emeralds, stayed on the seabed of the Florida Keys until Mel Fisher found her and her consort Santa Margarita in 1985.",
+      "evidence": "implied",
+      "pages": [
+        "p.46"
+      ],
+      "quotes": [
+        {
+          "text": "She was one of three galleons which sank during a hurricane in September 1622",
+          "page": "p.46"
+        },
+        {
+          "text": "the bulk of her cargo remained on the seabed of the Florida Keys",
+          "page": "p.46"
+        }
+      ]
+    },
+    {
+      "key": "ch03_1639_downs_santa_teresa",
+      "name": "Oquendo's armada and the Santa Teresa at the Downs, 1639",
+      "route_kind": "military",
+      "waypoints": [
+        "english_channel",
+        "the_downs"
+      ],
+      "legs": [
+        {
+          "from": "english_channel",
+          "to": "the_downs",
+          "mode": "sea_coastal",
+          "note": "armada 'sailed against the Dutch in September 1639'; port of departure not given"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (Don Antonio de Oquendo, Don Lope de Hoces)",
+        "Dutch"
+      ],
+      "vessels": [
+        "galleon (Santa Teresa, 1,100 toneladas; San Felipe)"
+      ],
+      "seasonality": "September-21 October 1639",
+      "duration": "",
+      "method": "Fleet action; fireship attack.",
+      "period_label": "1639",
+      "period_start": 1639,
+      "period_end": 1639,
+      "summary": "Oquendo's armada of 67 warships in seven squadrons sailed against the Dutch in September 1639. In the second phase, on 21 October, the Dutch attacked in heavy fog; most Spanish ships ran aground on the friendly English coast, while the Santa Teresa, capitana of the La Coruna squadron under Don Lope de Hoces, was cut off by eight Dutch ships and burnt by a fireship with over 500 of her 600 men.",
+      "evidence": "explicit",
+      "pages": [
+        "p.46-47"
+      ],
+      "quotes": [
+        {
+          "text": "When it sailed against the Dutch in September 1639, the Spanish armada of Don Antonio de Oquendo consisted of 67 warships of various sizes, divided into seven squadrons",
+          "page": "p.46"
+        }
+      ]
+    }
+  ]
+}

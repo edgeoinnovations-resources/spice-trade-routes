@@ -1,0 +1,1507 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 10,
+  "label": "Chapter 10",
+  "title": "The Rising and the Setting Sun",
+  "pdf_pages": [
+   196,
+   218
+  ],
+  "printed_pages": "189-211",
+  "summary": "Abulafia traces Japan's sea links with Korea and Tang China from early raids and migrations to the ninth century. Korean kingdoms (Silla, Paekche, Koguryo, Parhae) sent embassies across the strait via Tsushima to the Korokan reception lodge on Hakata Bay and on by the Inland Sea to Naniwa and Nara; alongside the 'tribute' went a side-trade in East Asian luxuries, including frankincense, camphor, aloeswood, musk and cinnamon listed in a register of 752. Japanese embassies to the Tang (twelve between 630 and 837) sailed from Osaka Bay through the Inland Sea, at first along the Korean coast and later directly to the Yangtze mouth and Yangzhou, a collection point for goods from Canton and the Silk Road, then inland to Chang'an. Ennin's diary (836-847) shows how poor Japanese shipbuilding and navigation were and how Korean sailors and shipowners, including the Wando-based merchant-warlord Chang Pogo, actually ran the private trade between Yangzhou, Shandong, Silla and Kyushu. After 838 the embassies stopped and private (largely Chinese) merchants took over.",
+  "period_label": "1st c. BCE - 10th c. CE (mainly 7th-9th c.)",
+  "period_start": -50,
+  "period_end": 926
+ },
+ "places": [
+  {
+   "key": "naniwa",
+   "name": "Naniwa (Osaka)",
+   "historical_names": [
+    "Naniwa",
+    "bay of Osaka"
+   ],
+   "modern_location": "Osaka, Japan",
+   "type": "port",
+   "lat": 34.65,
+   "lon": 135.43,
+   "coord_confidence": "exact",
+   "role": "Port on Osaka Bay near Nara; starting point of the embassies to China through the Inland Sea, and where Prince T'aeryom stayed on his way back to Hakata.",
+   "spices": [],
+   "pages": [
+    "p.195",
+    "p.196",
+    "p.199",
+    "p.204"
+   ],
+   "quote": {
+    "text": "The four ships set out from Naniwa, not far from Nara, and sailed down the Inland Sea, reaching the coast of Kyushu after four days.",
+    "page": "p.204"
+   }
+  },
+  {
+   "key": "nara",
+   "name": "Nara (Heijo-kyo)",
+   "historical_names": [
+    "Heijō-kyō"
+   ],
+   "modern_location": "Nara, Japan",
+   "type": "inland_city",
+   "lat": 34.69,
+   "lon": 135.8,
+   "coord_confidence": "exact",
+   "role": "Imperial capital of the 'Nara period', goal of Korean embassies; the Shoso-in treasury at the Todaiji preserves imported objects and the petitions of nobles to buy Korean goods.",
+   "spices": [],
+   "pages": [
+    "p.194",
+    "p.196",
+    "p.202"
+   ],
+   "quote": {
+    "text": "No one knows what route T’aeryŏm followed towards Nara (Heijō-kyō), the imperial capital",
+    "page": "p.196"
+   }
+  },
+  {
+   "key": "hakata",
+   "name": "Hakata (Fukuoka)",
+   "historical_names": [
+    "Hakata Bay",
+    "Kōrokan",
+    "Fukoaka (as printed)"
+   ],
+   "modern_location": "Fukuoka, Kyushu, Japan",
+   "type": "port",
+   "lat": 33.6,
+   "lon": 130.4,
+   "coord_confidence": "exact",
+   "role": "Hakata Bay held the Korokan, the isolated reception compound for foreign visitors (late 7th-11th c., with masses of Chinese ceramics), supervised from Dazaifu; Ennin returned here in 847.",
+   "spices": [],
+   "pages": [
+    "p.196-197",
+    "p.209"
+   ],
+   "quote": {
+    "text": "the Japanese court to set up a reception centre for foreign visitors in Hakata Bay",
+    "page": "p.196"
+   }
+  },
+  {
+   "key": "dazaifu",
+   "name": "Dazaifu",
+   "historical_names": [],
+   "modern_location": "Fukuoka Prefecture, Japan",
+   "type": "inland_city",
+   "lat": 33.52,
+   "lon": 130.52,
+   "coord_confidence": "exact",
+   "role": "Administrative and defence command centre of Kyushu, thirteen kilometres inland, from which the Korokan was supervised and where envoys were feasted.",
+   "spices": [],
+   "pages": [
+    "p.197"
+   ],
+   "quote": {
+    "text": "supervise the Kōrokan from their administrative centre thirteen kilometres inland, at Dazaifu",
+    "page": "p.197"
+   }
+  },
+  {
+   "key": "tsushima",
+   "name": "Tsushima",
+   "historical_names": [],
+   "modern_location": "Nagasaki Prefecture, Japan",
+   "type": "island",
+   "lat": 34.4,
+   "lon": 129.3,
+   "coord_confidence": "exact",
+   "role": "Island halfway to Korea, regarded as the outer boundary of the Japanese empire; base of 4th-century sea raids on Korea, garrisoned by sakimori, and where survivors of the 836 wreck were washed up.",
+   "spices": [],
+   "pages": [
+    "p.191",
+    "p.195",
+    "p.204"
+   ],
+   "quote": {
+    "text": "Tsushima provided a base from which Japanese sea raiders repeatedly attacked the coast of Korea during the fourth century.",
+    "page": "p.191"
+   }
+  },
+  {
+   "key": "okinoshima",
+   "name": "Okinoshima",
+   "historical_names": [],
+   "modern_location": "Fukuoka Prefecture, Japan",
+   "type": "island",
+   "lat": 34.245,
+   "lon": 130.105,
+   "coord_confidence": "exact",
+   "role": "Small island cult centre off northern Kyushu visited by sailors; finds include artefacts from Korea and even the Middle East.",
+   "spices": [],
+   "pages": [
+    "p.191"
+   ],
+   "quote": {
+    "text": "Archaeological finds from the island include artefacts from Korea and even the Middle East",
+    "page": "p.191"
+   }
+  },
+  {
+   "key": "southern_korea",
+   "name": "Southern coast of Korea",
+   "historical_names": [
+    "Mimana"
+   ],
+   "modern_location": "South Gyeongsang coast, South Korea",
+   "type": "region",
+   "lat": 34.9,
+   "lon": 128.5,
+   "coord_confidence": "region",
+   "role": "The Korean side of the strait (the claimed territory of 'Mimana'): source of migrants to Japan, target of Japanese raids, and the coast along which early embassies to China sailed.",
+   "spices": [],
+   "pages": [
+    "p.191-192",
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "silla",
+   "name": "Silla",
+   "historical_names": [],
+   "modern_location": "South-east coast of South Korea (Ulsan/Gyeongju area)",
+   "type": "region",
+   "lat": 35.48,
+   "lon": 129.42,
+   "coord_confidence": "region",
+   "role": "Korean kingdom close to Kyushu; sent 23 embassies to Japan in 668-700 and T'aeryom's 700-man mission in 752, bringing metals, Buddhist statuettes and spices obtained from further south and west; its sailors linked Tang China and Japan.",
+   "spices": [],
+   "pages": [
+    "p.191-194",
+    "p.198",
+    "p.211"
+   ],
+   "quote": {
+    "text": "between 668 and 700 twenty-three embassies arrived in Japan from Silla",
+    "page": "p.192"
+   }
+  },
+  {
+   "key": "paekche",
+   "name": "Paekche",
+   "historical_names": [],
+   "modern_location": "South-west Korea (Geum River estuary area)",
+   "type": "region",
+   "lat": 36.0,
+   "lon": 126.65,
+   "coord_confidence": "region",
+   "role": "South-western Korean kingdom allied to Japan; its embassies of 599 and 602 brought exotic animals, books and the monk Kwalluk; suppressed by Silla and Tang after 663.",
+   "spices": [],
+   "pages": [
+    "p.192",
+    "p.194"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "parhae",
+   "name": "Parhae (Balhae)",
+   "historical_names": [],
+   "modern_location": "North-east Korea / Posyet Bay, Russian-Chinese-Korean borderlands",
+   "type": "region",
+   "lat": 42.65,
+   "lon": 130.8,
+   "coord_confidence": "region",
+   "role": "Northern kingdom stretching towards modern Vladivostok, in regular official contact with Japan until its fall in 926; sent tiger-skins and furs rather than silk or spices.",
+   "spices": [],
+   "pages": [
+    "p.194",
+    "p.197-198"
+   ],
+   "quote": {
+    "text": "sent tiger-skins and other rare pelts to Japan",
+    "page": "p.194"
+   }
+  },
+  {
+   "key": "yangtze_mouth",
+   "name": "Mouth of the Yangtze",
+   "historical_names": [],
+   "modern_location": "Shanghai/Jiangsu, China",
+   "type": "region",
+   "lat": 31.4,
+   "lon": 121.95,
+   "coord_confidence": "region",
+   "role": "Landfall of the direct sea route from Japan, close to Yangzhou; Ennin's ship was wrecked on a shoal off this coast in 838.",
+   "spices": [],
+   "pages": [
+    "p.199",
+    "p.205"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "yangzhou",
+   "name": "Yangzhou",
+   "historical_names": [],
+   "modern_location": "Jiangsu, China",
+   "type": "emporium",
+   "lat": 32.39,
+   "lon": 119.43,
+   "coord_confidence": "exact",
+   "role": "Great commercial city and 'China's gateway to the open ocean': collection point for goods from Canton and the Silk Road, first city reached by the Japanese embassies, where ships and Korean sailors were hired in 839.",
+   "spices": [
+    "spices (unspecified)",
+    "incense"
+   ],
+   "pages": [
+    "p.199",
+    "p.205-207",
+    "p.209"
+   ],
+   "quote": {
+    "text": "Yangzhou, the great commercial city that was China’s gateway to the open ocean",
+    "page": "p.206"
+   }
+  },
+  {
+   "key": "chang_an",
+   "name": "Chang'an (Xi'an)",
+   "historical_names": [
+    "Changan"
+   ],
+   "modern_location": "Xi'an, Shaanxi, China",
+   "type": "inland_city",
+   "lat": 34.27,
+   "lon": 108.94,
+   "coord_confidence": "exact",
+   "role": "Tang imperial capital to which part of each Japanese delegation travelled on from Yangzhou.",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (Canton)",
+   "historical_names": [
+    "Canton"
+   ],
+   "modern_location": "Guangdong, China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "exact",
+   "role": "Source of Indian Ocean luxury goods that came overland or along the coast to Yangzhou.",
+   "spices": [],
+   "pages": [
+    "p.199"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "chishan_shandong",
+   "name": "Mount Chi (Chishan), Shandong peninsula",
+   "historical_names": [
+    "Mount Chi",
+    "Shantung coast"
+   ],
+   "modern_location": "Shidao, Rongcheng, Shandong, China",
+   "type": "port",
+   "lat": 36.89,
+   "lon": 122.43,
+   "coord_confidence": "exact",
+   "role": "Coast of the Shandong peninsula where the 839 fleet waited for winds and Ennin slipped ashore; site of the Korean monastery founded by Chang Pogo, which housed his commercial agent.",
+   "spices": [],
+   "pages": [
+    "p.207-208",
+    "p.210"
+   ],
+   "quote": {
+    "text": "So Ennin conspired with Korean merchants to be left on the shore of the Shandong peninsula, which sticks out of China to the west of Korea.",
+    "page": "p.207"
+   }
+  },
+  {
+   "key": "wando",
+   "name": "Wando (Ch'onghae-jin)",
+   "historical_names": [
+    "Ch’ŏnghae-jin"
+   ],
+   "modern_location": "Wando, South Jeolla, South Korea",
+   "type": "island",
+   "lat": 34.31,
+   "lon": 126.75,
+   "coord_confidence": "exact",
+   "role": "Island garrison and command post off south-west Korea beside the sea routes linking Silla and Tang China; base of Chang Pogo's sea power, 828-841/846.",
+   "spices": [],
+   "pages": [
+    "p.209-211"
+   ],
+   "quote": {
+    "text": "important command post off south-western Korea that lay alongside the sea routes linking Silla to Tang China",
+    "page": "p.210"
+   }
+  },
+  {
+   "key": "central_kyushu",
+   "name": "Northern and central Kyushu",
+   "historical_names": [],
+   "modern_location": "Kyushu (Mount Aso area), Japan",
+   "type": "production_region",
+   "lat": 32.88,
+   "lon": 131.08,
+   "coord_confidence": "region",
+   "role": "Supplied fish, rice and venison to the Korokan, as shown by wooden shipment tags.",
+   "spices": [],
+   "pages": [
+    "p.196"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "taiwan",
+   "name": "Taiwan",
+   "historical_names": [],
+   "modern_location": "Taiwan",
+   "type": "island",
+   "lat": 23.7,
+   "lon": 121.0,
+   "coord_confidence": "region",
+   "role": "The dismasted ninth ship of the 839 return fleet may have drifted as far south as here, 'the region of the southern brigands'.",
+   "spices": [],
+   "pages": [
+    "p.208"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch10_korea_japan_migration",
+   "name": "Korean migrants and skills cross the strait to Japan",
+   "route_kind": "migration",
+   "waypoints": [
+    "southern_korea",
+    "tsushima",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "southern_korea",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tsushima",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "sericulture",
+     "weaving",
+     "metalworking",
+     "Chinese writing"
+    ]
+   },
+   "carriers": [
+    "Korean refugees"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "migration of skilled refugees",
+   "period_label": "4th-5th c. CE",
+   "period_start": 300,
+   "period_end": 500,
+   "summary": "Migration from Korea was the easiest way into Japan, across a relatively narrow stretch of water. A wave of refugees in the fourth and fifth centuries was welcomed by the Japanese court because they brought silk cultivation, weaving, metalworking and writing, making Korea a filter for Chinese civilization. The text names no ports; the crossing by Tsushima to northern Kyushu is the strait route it describes elsewhere.",
+   "evidence": "implied",
+   "pages": [
+    "p.191"
+   ],
+   "quotes": [
+    {
+     "text": "Migration from Korea was easiest, across a relatively narrow stretch of water, and a wave of refugees arrived from Korea in the fourth and fifth centuries AD",
+     "page": "p.191"
+    }
+   ]
+  },
+  {
+   "key": "ch10_wa_raids_korea",
+   "name": "Japanese (Wa) sea raids on the Korean coast from Tsushima",
+   "route_kind": "military",
+   "waypoints": [
+    "hakata",
+    "tsushima",
+    "southern_korea"
+   ],
+   "legs": [
+    {
+     "from": "hakata",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": "Kyushu origin implied; the text names only Tsushima as the base"
+    },
+    {
+     "from": "tsushima",
+     "to": "southern_korea",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Japanese (Wa) raiders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "raiding",
+   "period_label": "1st c. BCE - 4th c. CE",
+   "period_start": -50,
+   "period_end": 400,
+   "summary": "Korean chronicles record Japanese raids across the sea from 50 BC, and in the fourth century Tsushima was the base from which raiders repeatedly attacked the Korean coast. After the Chinese naval victory at Hakusuki in 663 Japanese aggression in these waters was limited to pirate raids.",
+   "evidence": "explicit",
+   "pages": [
+    "p.190",
+    "p.191",
+    "p.192"
+   ],
+   "quotes": [
+    {
+     "text": "Tsushima provided a base from which Japanese sea raiders repeatedly attacked the coast of Korea during the fourth century.",
+     "page": "p.191"
+    }
+   ]
+  },
+  {
+   "key": "ch10_paekche_embassies_japan",
+   "name": "Paekche embassies to Japan (599, 602)",
+   "route_kind": "tribute",
+   "waypoints": [
+    "paekche",
+    "southern_korea",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "paekche",
+     "to": "southern_korea",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "southern_korea",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": "landing place in Japan not named; northern Kyushu assumed"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "camel",
+     "donkey",
+     "goats",
+     "white pheasant",
+     "books on exorcism, astronomy and the calendar",
+     "ink-, paper- and pigment-making, watermill technology"
+    ]
+   },
+   "carriers": [
+    "Paekche envoys",
+    "Buddhist monks"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "diplomatic gifts; transfer of books and skills by monks",
+   "period_label": "599-602",
+   "period_start": 599,
+   "period_end": 663,
+   "summary": "Paekche envoys presented a camel, a donkey, goats and a white pheasant in 599; the embassy of 602 brought the monk Kwalluk with books on exorcism, astronomy and the calendar, followed by other Korean monks with technical knowledge. The landing place is not named for these early missions.",
+   "evidence": "explicit",
+   "pages": [
+    "p.194"
+   ],
+   "quotes": [
+    {
+     "text": "in 599, Korean envoys presented a camel, a donkey, goats and a white pheasant from the kingdom of Paekche",
+     "page": "p.194"
+    }
+   ]
+  },
+  {
+   "key": "ch10_silla_embassies_japan",
+   "name": "Silla embassies to the Japanese court (Hakata - Naniwa - Nara)",
+   "route_kind": "tribute",
+   "waypoints": [
+    "silla",
+    "tsushima",
+    "hakata",
+    "naniwa",
+    "nara"
+   ],
+   "legs": [
+    {
+     "from": "silla",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": "via the strait; Tsushima was the boundary island on this crossing"
+    },
+    {
+     "from": "tsushima",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hakata",
+     "to": "naniwa",
+     "mode": "sea_coastal",
+     "note": "through the Inland Sea"
+    },
+    {
+     "from": "naniwa",
+     "to": "nara",
+     "mode": "land",
+     "note": "Naniwa to the capital"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold",
+     "silver",
+     "copper",
+     "iron",
+     "bronze Buddha statuettes",
+     "return gifts: silk, hemp cloth, furs, axes, knives"
+    ]
+   },
+   "carriers": [
+    "Silla envoys"
+   ],
+   "vessels": [
+    "seven ships (752)"
+   ],
+   "seasonality": "",
+   "duration": "T'aeryom's visit took many months; embassies could wait months or years",
+   "method": "embassy bringing gifts, read by Japan as tribute; guests isolated at the Korokan",
+   "period_label": "668-752 (to end of 8th c.)",
+   "period_start": 668,
+   "period_end": 800,
+   "summary": "Twenty-three Sillan embassies reached Japan between 668 and 700, and in 752 Prince T'aeryom came with seven ships and 700 men; Japan treated their gifts as tribute, which Silla rejected by the end of the eighth century. Visitors were penned in the Korokan on Hakata Bay while protocol officers went to and from Nara; T'aeryom's stay at Naniwa suggests the journey to the capital was mainly by sea. The Japanese court answered with silk, hemp cloth, furs, axes and knives.",
+   "evidence": "explicit",
+   "pages": [
+    "p.192-196",
+    "p.197"
+   ],
+   "quotes": [
+    {
+     "text": "the Sillan prince T’aeryŏm turned up with seven ships and 700 men",
+     "page": "p.193"
+    },
+    {
+     "text": "the fact that he stayed at Naniwa, on the site of modern Ōsaka, while returning to Hakata strongly suggests he travelled mainly by sea",
+     "page": "p.196"
+    }
+   ]
+  },
+  {
+   "key": "ch10_korean_side_trade_752",
+   "name": "Side-trade in East Asian luxuries brought by Korean envoys (register of 752)",
+   "route_kind": "trade",
+   "waypoints": [
+    "silla",
+    "tsushima",
+    "hakata",
+    "naniwa",
+    "nara"
+   ],
+   "legs": [
+    {
+     "from": "silla",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tsushima",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "hakata",
+     "to": "naniwa",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "naniwa",
+     "to": "nara",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "frankincense",
+     "camphor",
+     "aloeswood",
+     "musk",
+     "cinnamon"
+    ],
+    "other": [
+     "gold",
+     "rhubarb",
+     "ginseng",
+     "liquorice",
+     "honey",
+     "lapis lazuli",
+     "dyestuffs",
+     "mirrors",
+     "folding screens",
+     "candelabra",
+     "bowls and basins",
+     "white lead"
+    ]
+   },
+   "carriers": [
+    "Silla envoys and merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "private purchases from embassy staff, licensed by court petition; Korea as relay for goods from further afield",
+   "period_label": "752",
+   "period_start": 752,
+   "period_end": 800,
+   "summary": "Much of the trade with Korea took place outside the official exchange: a 'register of products purchased from the Koreans' of 752 lists goods from all over East Asia, and Japanese nobles petitioned the court for leave to buy from the envoys who came with T'aeryom. Silla had obtained its spices 'from further south and west', so Korea acted as a relay for aromatics reaching Japan.",
+   "evidence": "explicit",
+   "pages": [
+    "p.194",
+    "p.198"
+   ],
+   "quotes": [
+    {
+     "text": "gold, frankincense, camphor, aloe wood, musk, rhubarb, ginseng, liquorice, honey, cinnamon, lapis lazuli, dyestuffs, mirrors, folding screens, candelabra, bowls and basins",
+     "page": "p.194"
+    },
+    {
+     "text": "none of the spices that Silla had obtained from further south and west",
+     "page": "p.198"
+    }
+   ]
+  },
+  {
+   "key": "ch10_japan_envoys_silla",
+   "name": "Japanese envoys and protocol officers to Silla",
+   "route_kind": "tribute",
+   "waypoints": [
+    "hakata",
+    "tsushima",
+    "silla"
+   ],
+   "legs": [
+    {
+     "from": "hakata",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": "port of departure not named; Kyushu assumed"
+    },
+    {
+     "from": "tsushima",
+     "to": "silla",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gold"
+    ]
+   },
+   "carriers": [
+    "Japanese envoys"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "diplomatic missions",
+   "period_label": "753-836",
+   "period_start": 753,
+   "period_end": 836,
+   "summary": "Japanese protocol officers accompanied Sillan embassies home; the envoy of 753 was turned away for arrogance, relations improved after an agreement of 803 when Japan presented large amounts of gold, and in 836 the envoy Ki no Misu was sent to ask safe passage for the China embassy and was rebuffed.",
+   "evidence": "explicit",
+   "pages": [
+    "p.193",
+    "p.204"
+   ],
+   "quotes": [
+    {
+     "text": "An envoy arrived from Japan. As he was arrogant with no propriety, the king did not receive him, so he returned home.",
+     "page": "p.193"
+    }
+   ]
+  },
+  {
+   "key": "ch10_parhae_embassies_japan",
+   "name": "Parhae embassies across the Sea of Japan",
+   "route_kind": "tribute",
+   "waypoints": [
+    "parhae",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "parhae",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": "landing place not named in the text; drawn to the Hakata reception centre"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tiger-skins",
+     "rare pelts and furs",
+     "tortoiseshell sake cups from the 'South Seas' (877)"
+    ]
+   },
+   "carriers": [
+    "Parhae envoys"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "embassy trade under court-imposed intervals",
+   "period_label": "8th c. - 926",
+   "period_start": 700,
+   "period_end": 926,
+   "summary": "Parhae remained in regular official contact with Japan until 926, bringing furs rather than silk and none of Silla's spices. The court limited missions to one every six and then every twelve years because they brought more than it wanted, and in 877 sent an unwelcome embassy back with its goods, including two tortoiseshell cups carved in the 'South Seas'. The landing place in Japan is not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.194",
+    "p.197-198"
+   ],
+   "quotes": [
+    {
+     "text": "in the ninth century a mission from Parhae was only allowed to visit every six years, an interval which was soon increased to every twelve years",
+     "page": "p.198"
+    }
+   ]
+  },
+  {
+   "key": "ch10_tang_embassy_korean_coast_route",
+   "name": "Japanese embassies to Tang China: earlier route along the Korean coast",
+   "route_kind": "tribute",
+   "waypoints": [
+    "naniwa",
+    "hakata",
+    "tsushima",
+    "southern_korea",
+    "yangtze_mouth",
+    "yangzhou",
+    "chang_an"
+   ],
+   "legs": [
+    {
+     "from": "naniwa",
+     "to": "hakata",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hakata",
+     "to": "tsushima",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "tsushima",
+     "to": "southern_korea",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "southern_korea",
+     "to": "yangtze_mouth",
+     "mode": "sea_coastal",
+     "note": "along the Korean coast and across the Yellow Sea; the Chinese landfall on this older route is not specified"
+    },
+    {
+     "from": "yangtze_mouth",
+     "to": "yangzhou",
+     "mode": "river",
+     "note": "by canal and the Yangtze"
+    },
+    {
+     "from": "yangzhou",
+     "to": "chang_an",
+     "mode": "land",
+     "note": "inland to the Tang capital"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk",
+     "silver",
+     "Japanese paper",
+     "return: armour, books, luxury goods"
+    ]
+   },
+   "carriers": [
+    "Japanese envoys"
+   ],
+   "vessels": [
+    "four ships of c.150 people each"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "tributary embassy; envoys financed the trip by selling their silk allowances in Chinese ports and cities",
+   "period_label": "630 - 8th c.",
+   "period_start": 630,
+   "period_end": 780,
+   "summary": "The embassy route began in Osaka Bay, ran through the Inland Sea and then along the Korean coast; sailing past Korea was risky when rulers such as the king of Silla were hostile, so it gave way to a direct crossing. From Yangzhou part of each delegation went on inland to Chang'an. Twelve embassies are known between 630 and 837.",
+   "evidence": "explicit",
+   "pages": [
+    "p.198-199",
+    "p.201"
+   ],
+   "quotes": [
+    {
+     "text": "The route started in the bay of Ōsaka, through Japan’s Inland Sea, and along the Korean coast, though a direct route to the mouth of the Yangtze (close to the trading city of Yangzhou) became common as navigators gained greater experience",
+     "page": "p.199"
+    }
+   ]
+  },
+  {
+   "key": "ch10_tang_embassy_direct_route",
+   "name": "Japanese embassies to Tang China: direct route to the Yangtze mouth",
+   "route_kind": "tribute",
+   "waypoints": [
+    "naniwa",
+    "hakata",
+    "yangtze_mouth",
+    "yangzhou",
+    "chang_an"
+   ],
+   "legs": [
+    {
+     "from": "naniwa",
+     "to": "hakata",
+     "mode": "sea_coastal",
+     "note": "through the Inland Sea"
+    },
+    {
+     "from": "hakata",
+     "to": "yangtze_mouth",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "yangtze_mouth",
+     "to": "yangzhou",
+     "mode": "river",
+     "note": "by canal and the Yangtze"
+    },
+    {
+     "from": "yangzhou",
+     "to": "chang_an",
+     "mode": "land",
+     "note": "inland to the Tang capital"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silk",
+     "silver",
+     "Japanese paper",
+     "medicines (rhinoceros-horn pills etc.) carried aboard",
+     "return: armour, books, court ceremonial handbook"
+    ]
+   },
+   "carriers": [
+    "Japanese envoys"
+   ],
+   "vessels": [
+    "four ships of c.150 people each"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "tributary embassy at long intervals",
+   "period_label": "8th c. - 838",
+   "period_start": 700,
+   "period_end": 838,
+   "summary": "As navigators gained experience the embassies sailed directly from Kyushu across the open sea to the mouth of the Yangtze, avoiding the mildly hostile shores of Korea, then went up to Yangzhou and inland to Chang'an. Every embassy but one met serious danger; after 838 no more were sent, and the mission planned for 894 was cancelled.",
+   "evidence": "explicit",
+   "pages": [
+    "p.198-201",
+    "p.205"
+   ],
+   "quotes": [
+    {
+     "text": "cutting across the open sea so that the Japanese ships did not have to coast along the mildly hostile shores of Korea",
+     "page": "p.205"
+    },
+    {
+     "text": "after 838 no more embassies were sent to Tang China",
+     "page": "p.200"
+    }
+   ]
+  },
+  {
+   "key": "ch10_canton_yangzhou_supply",
+   "name": "Indian Ocean goods from Canton to Yangzhou",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "yangtze_mouth",
+    "yangzhou"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "yangtze_mouth",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "yangtze_mouth",
+     "to": "yangzhou",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "luxury goods of the Indian Ocean route",
+     "Silk Road goods (arriving overland)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "coastal (or overland) forwarding to a northern emporium",
+   "period_label": "Tang period, 7th-9th c.",
+   "period_start": 630,
+   "period_end": 900,
+   "summary": "Yangzhou was a collection point for goods that came overland or along the coast from Canton, so Japanese envoys there could choose from the luxuries of the Indian Ocean route as well as those arriving by the Silk Road.",
+   "evidence": "explicit",
+   "pages": [
+    "p.199"
+   ],
+   "quotes": [
+    {
+     "text": "Yangzhou was a collection point for goods that came overland or along the coast from Canton (Guangzhou), so there they could choose from the luxury goods of the Indian Ocean route and from those that arrived along the Silk Road",
+     "page": "p.199"
+    }
+   ]
+  },
+  {
+   "key": "ch10_ennin_outward_836_838",
+   "name": "Ennin's embassy voyage to China (three attempts, 836-838)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "naniwa",
+    "hakata",
+    "yangtze_mouth",
+    "yangzhou"
+   ],
+   "legs": [
+    {
+     "from": "naniwa",
+     "to": "hakata",
+     "mode": "sea_coastal",
+     "note": "down the Inland Sea"
+    },
+    {
+     "from": "hakata",
+     "to": "yangtze_mouth",
+     "mode": "sea_open",
+     "note": "direct open-sea crossing; wrecked on a shoal off the coast"
+    },
+    {
+     "from": "yangtze_mouth",
+     "to": "yangzhou",
+     "mode": "river",
+     "note": "by canal and river to Yangzhou"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "'national tribute articles' for the Tang emperor",
+     "silk"
+    ]
+   },
+   "carriers": [
+    "Japanese embassy of Fujiwara no Tsunetsugu",
+    "monk Ennin"
+   ],
+   "vessels": [
+    "four ships carrying 651 people"
+   ],
+   "seasonality": "first attempt on the eve of the typhoon season (August 836)",
+   "duration": "Naniwa to Kyushu four days",
+   "method": "state embassy fleet",
+   "period_label": "836-838",
+   "period_start": 836,
+   "period_end": 838,
+   "summary": "The four embassy ships left Naniwa in mid-836 and reached Kyushu in four days; setting out for China on 17 August 836 they were beaten back, one ship breaking up with survivors rafting to Tsushima, and a second attempt in 837 also failed. On the third voyage they cut across the open sea, but Ennin's ship lost its rudder on a shoal off the Chinese coast near the canal leading to the Yangtze and Yangzhou; the tribute was passed to a Chinese cargo boat and the party went upriver. Abulafia takes the disasters as proof that the Japanese had not mastered shipbuilding or open-sea navigation.",
+   "evidence": "explicit",
+   "pages": [
+    "p.203-206"
+   ],
+   "quotes": [
+    {
+     "text": "Problems began to mount when they set off from Kyushu for the coast of China, on 17 August 836.",
+     "page": "p.204"
+    }
+   ]
+  },
+  {
+   "key": "ch10_embassy_return_839",
+   "name": "Return of the Japanese embassy in hired Korean ships (839)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "yangzhou",
+    "yangtze_mouth",
+    "chishan_shandong",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "yangzhou",
+     "to": "yangtze_mouth",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "yangtze_mouth",
+     "to": "chishan_shandong",
+     "mode": "sea_coastal",
+     "note": "north along the coast to the Shandong peninsula"
+    },
+    {
+     "from": "chishan_shandong",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": "landing place on Kyushu not named; drawn to Hakata Bay"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "gifts",
+     "private purchases (possibly medicines, spices, incense)",
+     "Buddhist scriptures"
+    ]
+   },
+   "carriers": [
+    "Korean sailors",
+    "Japanese embassy"
+   ],
+   "vessels": [
+    "nine Korean ships"
+   ],
+   "seasonality": "",
+   "duration": "about three weeks from Shandong to Kyushu; nine months for the ninth ship",
+   "method": "chartered Korean ships and crews",
+   "period_label": "839",
+   "period_start": 839,
+   "period_end": 840,
+   "summary": "Only one ship survived the outward journey, so nine Korean ships and more than sixty Korean sailors 'familiar with the sea-routes' were hired at Yangzhou. The fleet coasted north, sheltering off the Shandong coast where Ennin stayed behind, then crossed to Japan: seven ships reached Kyushu in about three weeks, while the all-Japanese ninth ship, dismasted, wandered for nine months and may have drifted as far as Taiwan.",
+   "evidence": "explicit",
+   "pages": [
+    "p.206-208"
+   ],
+   "quotes": [
+    {
+     "text": "more than sixty Korean sailors were hired, along with nine Korean ships",
+     "page": "p.206"
+    },
+    {
+     "text": "seven reached Kyushu within three weeks or so, though those aboard the ninth ship took nine months to find Japan",
+     "page": "p.208"
+    }
+   ]
+  },
+  {
+   "key": "ch10_ennin_return_847",
+   "name": "Ennin's return to Japan past Korea (847)",
+   "route_kind": "voyage",
+   "waypoints": [
+    "chishan_shandong",
+    "wando",
+    "southern_korea",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "chishan_shandong",
+     "to": "wando",
+     "mode": "sea_open",
+     "note": "port of departure not named in the text"
+    },
+    {
+     "from": "wando",
+     "to": "southern_korea",
+     "mode": "sea_coastal",
+     "note": "past the Korean coast"
+    },
+    {
+     "from": "southern_korea",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Buddhist scriptures"
+    ]
+   },
+   "carriers": [
+    "Korean shipowner",
+    "monk Ennin"
+   ],
+   "vessels": [
+    "Korean-owned ship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "passage on a Korean merchant ship",
+   "period_label": "847",
+   "period_start": 847,
+   "period_end": 848,
+   "summary": "After nine years in China Ennin left in 847 and sailed uneventfully past Korea to Hakata Bay in a Korean-owned ship, reaching the imperial court the next year. The chapter does not name his Chinese port of departure; the Shandong coast, where his Korean contacts were, is assumed here.",
+   "evidence": "explicit",
+   "pages": [
+    "p.209"
+   ],
+   "quotes": [
+    {
+     "text": "His return voyage past Korea to Hakata Bay was uneventful compared to the trials experienced on the way to China, and, predictably, the ship in which he sailed was under Korean ownership.",
+     "page": "p.209"
+    }
+   ]
+  },
+  {
+   "key": "ch10_korean_tramp_trade",
+   "name": "Korean private shipping between Yangzhou, northern China, Silla and Kyushu",
+   "route_kind": "trade",
+   "waypoints": [
+    "yangzhou",
+    "yangtze_mouth",
+    "chishan_shandong",
+    "wando",
+    "silla",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "yangzhou",
+     "to": "yangtze_mouth",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "yangtze_mouth",
+     "to": "chishan_shandong",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "chishan_shandong",
+     "to": "wando",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "wando",
+     "to": "silla",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "silla",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "unspecified private trade goods",
+     "powdered tea and pine nuts (Korean gift to Ennin)"
+    ]
+   },
+   "carriers": [
+    "Korean (Silla) sailors and shipowners"
+   ],
+   "vessels": [
+    "Korean ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "private tramping trade; piracy when trade failed",
+   "period_label": "9th c.",
+   "period_start": 800,
+   "period_end": 900,
+   "summary": "Ennin's diary shows the waters between the two empires populated with shipping, much of it run by Korean sailors for private trade, tramping up and down the coast between Yangzhou or other northern Chinese towns and the coasts of Silla and Kyushu. The Koreans knew the north China coast and the best routes to Japan; many shipowners turned pirate when trade failed to pay.",
+   "evidence": "explicit",
+   "pages": [
+    "p.206",
+    "p.209",
+    "p.211"
+   ],
+   "quotes": [
+    {
+     "text": "These boats tramped up and down the coast between Yangzhou or other towns in northern China and the coasts of Silla and Kyushu.",
+     "page": "p.209"
+    }
+   ]
+  },
+  {
+   "key": "ch10_chang_pogo_triangular_trade",
+   "name": "Chang Pogo's triangular trade: China - Korea - Japan",
+   "route_kind": "trade",
+   "waypoints": [
+    "chishan_shandong",
+    "wando",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "chishan_shandong",
+     "to": "wando",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "wando",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "unspecified goods sold in China by his agent"
+    ]
+   },
+   "carriers": [
+    "Chang Pogo's merchants (Korean)"
+   ],
+   "vessels": [
+    "Korean ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "merchant-warlord's network with resident agent; rebuffed by Japan",
+   "period_label": "828-841/846",
+   "period_start": 828,
+   "period_end": 846,
+   "summary": "From his garrison at Ch'onghae-jin on Wando, Chang Pogo tried to set up a triangular trade linking China, Korea and Japan. He kept a commercial agent, Ch'oe, at his monastery on Mount Chi in Shandong to sell goods in China, but his merchants were refused permission to trade in Japan in 841. He was assassinated in 841 or 846 (the book gives both dates).",
+   "evidence": "explicit",
+   "pages": [
+    "p.209-211"
+   ],
+   "quotes": [
+    {
+     "text": "he tried to set up a triangular trade linking China, Korea and Japan, but an attempt to interest the Japanese court in 841 was rebuffed",
+     "page": "p.210"
+    }
+   ]
+  },
+  {
+   "key": "ch10_korean_slave_trade_china",
+   "name": "Korean slaves shipped to Tang China",
+   "route_kind": "trade",
+   "waypoints": [
+    "silla",
+    "wando",
+    "chishan_shandong"
+   ],
+   "legs": [
+    {
+     "from": "silla",
+     "to": "wando",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "wando",
+     "to": "chishan_shandong",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Korean slaves"
+    ]
+   },
+   "carriers": [
+    "Chinese traders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "slaving, suppressed by a Silla crown commissioner",
+   "period_label": "early 9th c. (suppressed from 828)",
+   "period_start": 800,
+   "period_end": 841,
+   "summary": "While in Tang service Chang Pogo saw the wholesale import of Korean slaves by Chinese traders; with the king of Silla's approval he used Wando, beside the sea routes linking Silla and Tang China, as a base for attacking the slavers. The exact ports are not named.",
+   "evidence": "implied",
+   "pages": [
+    "p.210"
+   ],
+   "quotes": [
+    {
+     "text": "he had witnessed the wholesale import of Korean slaves by Chinese traders, and, with the approval of the king of Silla, he used Wando as a base for attacking the slavers",
+     "page": "p.210"
+    }
+   ]
+  },
+  {
+   "key": "ch10_chinese_private_merchants_japan",
+   "name": "Chinese private merchants to Japan after the end of the embassies",
+   "route_kind": "trade",
+   "waypoints": [
+    "yangzhou",
+    "yangtze_mouth",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "yangzhou",
+     "to": "yangtze_mouth",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "yangtze_mouth",
+     "to": "hakata",
+     "mode": "sea_open",
+     "note": "Chinese port of departure not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Chinese ceramics",
+     "letters and news"
+    ]
+   },
+   "carriers": [
+    "Chinese merchants (e.g. Wang No)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "private merchant voyages replacing tributary embassies",
+   "period_label": "late 9th - 11th c.",
+   "period_start": 838,
+   "period_end": 1100,
+   "summary": "By the 890s private traders, mostly or all Chinese, were crossing with ever greater frequency, bringing letters and news such as Wang No's report of Tang decline; the cancellation of the 894 embassy reflected the fact that huge formal embassies were no longer cost-effective. Chinese ceramics at the Korokan run on to the eleventh century. The ports of departure are not named.",
+   "evidence": "implied",
+   "pages": [
+    "p.196",
+    "p.201"
+   ],
+   "quotes": [
+    {
+     "text": "Private traders were coming and going with ever greater frequency and, to judge from Wang No’s name, many or most or even all were Chinese.",
+     "page": "p.201"
+    }
+   ]
+  },
+  {
+   "key": "ch10_kyushu_supplies_korokan",
+   "name": "Food shipments from northern and central Kyushu to the Korokan",
+   "route_kind": "trade",
+   "waypoints": [
+    "central_kyushu",
+    "hakata"
+   ],
+   "legs": [
+    {
+     "from": "central_kyushu",
+     "to": "hakata",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "fish",
+     "rice",
+     "venison"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "provisioning of the state guest-lodge",
+   "period_label": "8th-9th c.",
+   "period_start": 700,
+   "period_end": 900,
+   "summary": "Wooden tags attached to food shipments show that fish, rice and venison were carried to the Korokan foreigners' lodge from northern and central Kyushu.",
+   "evidence": "explicit",
+   "pages": [
+    "p.196"
+   ],
+   "quotes": [
+    {
+     "text": "fish, rice and venison were carried to the Kōrokan from northern and central Kyushu",
+     "page": "p.196"
+    }
+   ]
+  }
+ ]
+}

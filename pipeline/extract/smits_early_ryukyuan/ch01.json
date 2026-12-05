@@ -1,0 +1,738 @@
+{
+  "book_id": "smits_early_ryukyuan",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter 1",
+    "title": "A New Model of Early Ryukyuan History",
+    "pdf_pages": [
+      34,
+      64
+    ],
+    "printed_pages": "21-51",
+    "summary": "A historiographic chapter comparing the 'ancient branch' model (1920s-1970s), the 'internal development' model (from c. 1980) and the author's proposed 'external agents' model, in which trading and raiding by outsiders, not agricultural surplus, drove state formation. Route content is incidental: the finds at Gusuku on Kikaijima and the Tokunoshima kamuiyaki kilns show the northern Ryukyus were tied into regional networks from the eleventh century, with kamuiyaki reaching western Kyushu and all the Ryukyus, soapstone cauldrons arriving from the Nagasaki area and Chinese and Korean ceramics circulating. Kikaijima and Hakata were the major centres of regional trade in the 11th-12th centuries; from the fourteenth century Nakijin, Katsuren and Urasoe in Okinawa overtook the northern harbors. The chapter also reports Higa Shunchō's port-to-port trade with Kyushu harbors (palm fronds) and the gusuku-era migration from Kyushu and Amami.",
+    "period_label": "11th - early 16th c. (historiography written 1920s - present)",
+    "period_start": 1000,
+    "period_end": 1530
+  },
+  "places": [
+    {
+      "key": "kikaijima",
+      "name": "Kikaijima (Gusuku site)",
+      "historical_names": [
+        "Gusuku Isekigun"
+      ],
+      "modern_location": "Kagoshima Prefecture, Japan",
+      "type": "island",
+      "lat": 28.32,
+      "lon": 129.94,
+      "coord_confidence": "exact",
+      "role": "Site of the Gusuku Site Group, a thriving international trade centre in the eleventh century; with Hakata one of the major centres of regional trade and technology diffusion in the 11th-12th centuries. The author places the geographic origin of Ryukyuan history here.",
+      "spices": [],
+      "pages": [
+        "p.21",
+        "p.42",
+        "p.46"
+      ],
+      "quote": {
+        "text": "The production of kamuiyaki dates from the eleventh century, a time when Gusuku was a thriving international trade center.",
+        "page": "p.42"
+      }
+    },
+    {
+      "key": "tokunoshima",
+      "name": "Tokunoshima",
+      "historical_names": [],
+      "modern_location": "Kagoshima Prefecture, Japan",
+      "type": "island",
+      "lat": 27.77,
+      "lon": 128.97,
+      "coord_confidence": "exact",
+      "role": "Kamuiyaki (gray stoneware, Korean-derived technology) kilns discovered from 1983; over one hundred found by 2008.",
+      "spices": [],
+      "pages": [
+        "p.42"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hakata",
+      "name": "Hakata",
+      "historical_names": [
+        "Hakata Bay"
+      ],
+      "modern_location": "Fukuoka, Japan",
+      "type": "port",
+      "lat": 33.6,
+      "lon": 130.4,
+      "coord_confidence": "exact",
+      "role": "With Kikaijima, a major centre of regional trade and technology diffusion in the 11th-12th centuries.",
+      "spices": [],
+      "pages": [
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nishisonogi",
+      "name": "Nishisonogi Peninsula",
+      "historical_names": [
+        "Nagasaki area"
+      ],
+      "modern_location": "Nagasaki Prefecture, Japan",
+      "type": "production_region",
+      "lat": 32.93,
+      "lon": 129.68,
+      "coord_confidence": "approx",
+      "role": "The 'Nagasaki area' where soapstone (steatite) cauldrons found in the Ryukyus were produced.",
+      "spices": [],
+      "pages": [
+        "p.42"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "western_kyushu",
+      "name": "Western Kyushu coast",
+      "historical_names": [],
+      "modern_location": "Nagasaki / Kumamoto / Kagoshima Prefectures, Japan",
+      "type": "region",
+      "lat": 32.75,
+      "lon": 129.85,
+      "coord_confidence": "region",
+      "role": "Kamuiyaki has been excavated here; migrants from Korea and Japan often moved through western Kyushu on their way to the Ryukyus; Kyushu harbors traded with Ryukyu Islanders.",
+      "spices": [],
+      "pages": [
+        "p.34",
+        "p.41",
+        "p.42",
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "korea_south_coast",
+      "name": "Southern coast of Korea",
+      "historical_names": [],
+      "modern_location": "South Korea",
+      "type": "region",
+      "lat": 34.75,
+      "lon": 127.9,
+      "coord_confidence": "region",
+      "role": "Korean Peninsula as source of migrants, of kamuiyaki kiln technology and of trade ceramics.",
+      "spices": [],
+      "pages": [
+        "p.42",
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "amami_oshima",
+      "name": "Amami-Ōshima",
+      "historical_names": [],
+      "modern_location": "Kagoshima Prefecture, Japan",
+      "type": "island",
+      "lat": 28.33,
+      "lon": 129.45,
+      "coord_confidence": "exact",
+      "role": "Amami islands, named with Kyushu as a source of gusuku-era migrants into Okinawa.",
+      "spices": [],
+      "pages": [
+        "p.21",
+        "p.41"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "okinawa",
+      "name": "Okinawa Island",
+      "historical_names": [],
+      "modern_location": "Okinawa Prefecture, Japan",
+      "type": "island",
+      "lat": 26.45,
+      "lon": 127.95,
+      "coord_confidence": "exact",
+      "role": "Less advanced than the northern islands in the 11th-12th centuries; large fortresses from the start of the fourteenth century mark its rise through regional trade, legal and otherwise.",
+      "spices": [],
+      "pages": [
+        "p.41",
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nakijin",
+      "name": "Nakijin",
+      "historical_names": [],
+      "modern_location": "Okinawa Prefecture, Japan",
+      "type": "port",
+      "lat": 26.7,
+      "lon": 127.93,
+      "coord_confidence": "exact",
+      "role": "Okinawan power centre that began to outpace northern harbors in wealth from the fourteenth century.",
+      "spices": [],
+      "pages": [
+        "p.35",
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "katsuren",
+      "name": "Katsuren",
+      "historical_names": [],
+      "modern_location": "Uruma, Okinawa Prefecture, Japan",
+      "type": "port",
+      "lat": 26.33,
+      "lon": 127.88,
+      "coord_confidence": "exact",
+      "role": "Okinawan power centre that began to outpace northern harbors in wealth from the fourteenth century.",
+      "spices": [],
+      "pages": [
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "urasoe",
+      "name": "Urasoe",
+      "historical_names": [],
+      "modern_location": "Okinawa Prefecture, Japan",
+      "type": "inland_city",
+      "lat": 26.26,
+      "lon": 127.71,
+      "coord_confidence": "exact",
+      "role": "Okinawan power centre from the fourteenth century; Eiso's base according to Nakahara.",
+      "spices": [],
+      "pages": [
+        "p.30",
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "naha",
+      "name": "Naha",
+      "historical_names": [],
+      "modern_location": "Okinawa Prefecture, Japan",
+      "type": "port",
+      "lat": 26.21,
+      "lon": 127.68,
+      "coord_confidence": "exact",
+      "role": "Chinese merchant-officials at Kumemura in Naha produced the trade and diplomatic correspondence (Rekidai hōan) of the tribute trade.",
+      "spices": [],
+      "pages": [
+        "p.22"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "shuri",
+      "name": "Shuri",
+      "historical_names": [],
+      "modern_location": "Naha, Okinawa Prefecture, Japan",
+      "type": "inland_city",
+      "lat": 26.217,
+      "lon": 127.719,
+      "coord_confidence": "exact",
+      "role": "Became the dominant power centre only between c. 1458 and the late 1520s.",
+      "spices": [],
+      "pages": [
+        "p.22",
+        "p.46"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "miyako",
+      "name": "Miyako Island",
+      "historical_names": [
+        "Mìyágǔ",
+        "Bora",
+        "Bora Miyako"
+      ],
+      "modern_location": "Okinawa Prefecture, Japan",
+      "type": "island",
+      "lat": 24.8,
+      "lon": 125.28,
+      "coord_confidence": "exact",
+      "role": "Southern Ryukyus, used here to mark the southward reach of kamuiyaki ('throughout all the Ryukyu Islands').",
+      "spices": [],
+      "pages": [
+        "p.42"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "fujian",
+      "name": "Fujian coast",
+      "historical_names": [
+        "Fújiàn"
+      ],
+      "modern_location": "Fujian, China",
+      "type": "region",
+      "lat": 25.5,
+      "lon": 118.8,
+      "coord_confidence": "region",
+      "role": "Representative point for the Chinese end of the tribute trade; the chapter names no Chinese port.",
+      "spices": [],
+      "pages": [
+        "p.30",
+        "p.35"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_kamuiyaki_north",
+      "name": "Kamuiyaki stoneware from Tokunoshima to western Kyushu",
+      "route_kind": "trade",
+      "waypoints": [
+        "tokunoshima",
+        "amami_oshima",
+        "western_kyushu"
+      ],
+      "legs": [
+        {
+          "from": "tokunoshima",
+          "to": "amami_oshima",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "amami_oshima",
+          "to": "western_kyushu",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "kamuiyaki (gray stoneware)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Distribution known only from excavated finds",
+      "period_label": "from the 11th c.",
+      "period_start": 1000,
+      "period_end": 1300,
+      "summary": "Kamuiyaki, a gray stoneware made on Tokunoshima with Korean-derived technology from the eleventh century, has been excavated at sites in western Kyushu. The author uses it as early evidence that Ryukyuan history did not begin in Okinawa and that the northern islands were tied into regional networks. No shipping route is described; the line only joins kiln island and find region.",
+      "evidence": "implied",
+      "pages": [
+        "p.42"
+      ],
+      "quotes": [
+        {
+          "text": "By 2008, over one hundred kilns had been discovered in Tokunoshima, and kamuiyaki had been excavated from sites in western Kyushu and throughout all the Ryukyu Islands.",
+          "page": "p.42"
+        }
+      ]
+    },
+    {
+      "key": "ch01_kamuiyaki_south",
+      "name": "Kamuiyaki stoneware from Tokunoshima through the Ryukyu Islands",
+      "route_kind": "trade",
+      "waypoints": [
+        "tokunoshima",
+        "okinawa",
+        "miyako"
+      ],
+      "legs": [
+        {
+          "from": "tokunoshima",
+          "to": "okinawa",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "okinawa",
+          "to": "miyako",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "kamuiyaki (gray stoneware)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Distribution known only from excavated finds",
+      "period_label": "from the 11th c.",
+      "period_start": 1000,
+      "period_end": 1300,
+      "summary": "The same Tokunoshima stoneware has been excavated throughout all the Ryukyu Islands. Okinawa and Miyako stand for that southward spread; the chapter names no individual find sites.",
+      "evidence": "implied",
+      "pages": [
+        "p.42"
+      ],
+      "quotes": [
+        {
+          "text": "By 2008, over one hundred kilns had been discovered in Tokunoshima, and kamuiyaki had been excavated from sites in western Kyushu and throughout all the Ryukyu Islands.",
+          "page": "p.42"
+        }
+      ]
+    },
+    {
+      "key": "ch01_soapstone_cauldrons",
+      "name": "Soapstone cauldrons from the Nagasaki area to the northern Ryukyus",
+      "route_kind": "trade",
+      "waypoints": [
+        "nishisonogi",
+        "western_kyushu",
+        "kikaijima"
+      ],
+      "legs": [
+        {
+          "from": "nishisonogi",
+          "to": "western_kyushu",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "western_kyushu",
+          "to": "kikaijima",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "soapstone (steatite) cauldrons",
+          "Chinese trade ceramics",
+          "Korean trade ceramics"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Known from excavated finds",
+      "period_label": "11th - 12th c.",
+      "period_start": 1000,
+      "period_end": 1200,
+      "summary": "Soapstone cauldrons produced in the Nagasaki area, together with Chinese and Korean trade ceramics, show that the Ryukyu Islands, especially the northern ones, were linked into regional and international networks centuries before a kingdom emerged in Okinawa. The chapter gives no route; Kikaijima (Gusuku) is used as the northern Ryukyu end.",
+      "evidence": "implied",
+      "pages": [
+        "p.42-43",
+        "p.50"
+      ],
+      "quotes": [
+        {
+          "text": "Soapstone (steatite) cauldrons (kasseki-sei ishinabe) produced in the Nagasaki area, Chinese and Korean trade ceramics, and much other physical evidence began to show that the Ryukyu Islands",
+          "page": "p.42"
+        }
+      ]
+    },
+    {
+      "key": "ch01_kikaijima_hakata",
+      "name": "Hakata - Kikaijima axis of regional trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "hakata",
+        "western_kyushu",
+        "kikaijima"
+      ],
+      "legs": [
+        {
+          "from": "hakata",
+          "to": "western_kyushu",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "western_kyushu",
+          "to": "kikaijima",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese and Korean trade ceramics",
+          "iron imported from Japan"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Two trade centres linking the northern Ryukyus to regional exchange",
+      "period_label": "11th - 12th c.",
+      "period_start": 1000,
+      "period_end": 1200,
+      "summary": "In the external agents model the centres of power shifted over time: during the eleventh and twelfth centuries Kikaijima and Hakata were the major centres of regional trade and technology diffusion, and the northern Ryukyus were materially ahead of Okinawa. The link between the two centres is implied here and worked out in chapter 5. Internal-development historians themselves stress iron imported from Japan.",
+      "evidence": "implied",
+      "pages": [
+        "p.44",
+        "p.46"
+      ],
+      "quotes": [
+        {
+          "text": "During the eleventh and twelfth centuries, Kikaijima and Hakata in northwest Kyushu were the major centers of regional trade and technology diffusion.",
+          "page": "p.46"
+        }
+      ]
+    },
+    {
+      "key": "ch01_gusuku_migration",
+      "name": "Gusuku-era migration from Kyushu and the Amami islands into Okinawa",
+      "route_kind": "migration",
+      "waypoints": [
+        "western_kyushu",
+        "amami_oshima",
+        "okinawa"
+      ],
+      "legs": [
+        {
+          "from": "western_kyushu",
+          "to": "amami_oshima",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "amami_oshima",
+          "to": "okinawa",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "migrants from Kyushu and the Amami islands"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Mass migration, especially in the first century or so of the gusuku era",
+      "period_label": "11th - 12th c. (late Heian onward)",
+      "period_start": 1000,
+      "period_end": 1300,
+      "summary": "Archaeological and other evidence accumulated since the 1990s shows massive migration into the Ryukyu Islands in the gusuku era. Even a 2010 Okinawan high-school textbook written within the internal development model concedes, minimally, that many people came into Okinawa from Kyushu and the Amami islands. Nakahara Zenchū had already noted that many people crossed from Japan around the twelfth century.",
+      "evidence": "explicit",
+      "pages": [
+        "p.30",
+        "p.41",
+        "p.51"
+      ],
+      "quotes": [
+        {
+          "text": "it is thought that many people migrated [into Okinawa] from the areas of Kyushu and the Amami islands",
+          "page": "p.41"
+        }
+      ]
+    },
+    {
+      "key": "ch01_korea_japan_via_west_kyushu",
+      "name": "Migrants from Korea and Japan moving through western Kyushu to the Ryukyus",
+      "route_kind": "migration",
+      "waypoints": [
+        "korea_south_coast",
+        "western_kyushu",
+        "okinawa"
+      ],
+      "legs": [
+        {
+          "from": "korea_south_coast",
+          "to": "western_kyushu",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "western_kyushu",
+          "to": "okinawa",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "migrants from the Korean Peninsula and Japanese Islands",
+        "wakō"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Repeated influxes in pursuit of economic benefit or in flight from political upheaval",
+      "period_label": "11th - 15th c.",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "In the external agents model new groups repeatedly swept into the Ryukyu Islands; those from the Korean Peninsula and the Japanese Islands, often moving through western Kyushu, were the ones most deeply connected with early Ryukyuan history. The trade kings Satto and Shō Hashi are given as new arrivals from Korea and Japan respectively. Wakō, Japanese and Korean raiders and traders, settled the harbors.",
+      "evidence": "explicit",
+      "pages": [
+        "p.44",
+        "p.46",
+        "p.51"
+      ],
+      "quotes": [
+        {
+          "text": "Korean Peninsula and the Japanese Islands, often moving through western Kyushu, were inextricably and deeply connected with early Ryukyuan history.",
+          "page": "p.46"
+        }
+      ]
+    },
+    {
+      "key": "ch01_higa_kyushu_harbor_trade",
+      "name": "Port-to-port trade between Ryukyu harbors and Kyushu (Higa Shunchō)",
+      "route_kind": "trade",
+      "waypoints": [
+        "okinawa",
+        "amami_oshima",
+        "western_kyushu"
+      ],
+      "legs": [
+        {
+          "from": "okinawa",
+          "to": "amami_oshima",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "amami_oshima",
+          "to": "western_kyushu",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "palm fronds (birō / kuba)",
+          "unusual items and new technologies (return)"
+        ]
+      },
+      "carriers": [
+        "Ryukyu seafarers under the aji"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Island-to-island and port-to-port exchange between harbor-fortress pairs and Kyushu harbors",
+      "period_label": "aji era (c. 12th - 15th c.)",
+      "period_start": 1100,
+      "period_end": 1450,
+      "summary": "Reporting Higa Shunchō's History of Okinawa, the author notes Higa's view that trade with Japan became common in the aji era, conducted island to island and port to port between Ryukyu Islanders and Kyushu harbors, with the palm-frond trade as one example. Higa listed many harbor-fortress pairs. This is Higa's proposal, relayed without specific harbors.",
+      "evidence": "explicit",
+      "pages": [
+        "p.34-35"
+      ],
+      "quotes": [
+        {
+          "text": "Higa proposed island-to-island and port-to-port exchanges between Ryukyu Islanders and harbors in Kyushu.",
+          "page": "p.34"
+        },
+        {
+          "text": "The trade in palm fronds (birō or kuba) was one example.",
+          "page": "p.34"
+        }
+      ]
+    },
+    {
+      "key": "ch01_china_tribute_trade",
+      "name": "Tribute trade between Okinawa and China",
+      "route_kind": "tribute",
+      "waypoints": [
+        "naha",
+        "fujian"
+      ],
+      "legs": [
+        {
+          "from": "naha",
+          "to": "fujian",
+          "mode": "sea_open",
+          "note": "Chinese port not named in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "goods imported from China"
+        ]
+      },
+      "carriers": [
+        "Okinawan trade kings",
+        "Chinese merchant-officials of Kumemura, Naha"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Tribute trade documented in the Rekidai hōan correspondence",
+      "period_label": "1370s - 15th c.",
+      "period_start": 1372,
+      "period_end": 1500,
+      "summary": "The tribute trade with China appears as background in every model: Nakahara and Higa saw it as intensifying or fuelling the warfare of the Three Principalities era. Chinese merchant-officials living at Naha produced its correspondence. The author treats China as a source of wealth rather than of migrants.",
+      "evidence": "explicit",
+      "pages": [
+        "p.22",
+        "p.30",
+        "p.35",
+        "p.51"
+      ],
+      "quotes": [
+        {
+          "text": "Moreover, it was the tribute trade with China that fueled the warfare of the Three Principalities era",
+          "page": "p.35"
+        }
+      ]
+    }
+  ]
+}

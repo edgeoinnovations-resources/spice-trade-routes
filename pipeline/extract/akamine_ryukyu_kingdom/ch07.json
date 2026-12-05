@@ -1,0 +1,559 @@
+{
+  "book_id": "akamine_ryukyu_kingdom",
+  "chapter": {
+    "number": 7,
+    "label": "Chapter 7",
+    "title": "The Imperial Investiture System and the Ryukyu Kingdom",
+    "pdf_pages": [
+      142,
+      156
+    ],
+    "printed_pages": "127-141",
+    "summary": "The chapter explains investiture: the regalia (crown, robes, seal), the title 'King of Chūzan', and twenty-three investitures between 1404 and 1866, always performed by Chinese envoys sent to Ryukyu. It follows an embassy from appointment in Beijing to Fuzhou, the early-summer crossing in two 'crown ships' with four to six hundred people, the reception at Naha and the ceremony at Shuri, and the return on the north-east winds in the Ninth to Eleventh Months. The embassies were also trading ventures: members carried Fuzhou merchants' goods (tortoiseshell, musk, camphor, cinnamon) that the royal government had to assess and buy for silver, and took home kelp, sea cucumber and abalone that the bakufu restricted. The cost was met with silver borrowed from Satsuma and repaid by growing and selling sugar.",
+    "period_label": "1404-1866",
+    "period_start": 1403,
+    "period_end": 1866
+  },
+  "places": [
+    {
+      "key": "beijing",
+      "name": "Beijing",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "inland_city",
+      "lat": 39.9,
+      "lon": 116.4,
+      "coord_confidence": "exact",
+      "role": "Seat of the emperor who appointed the investiture envoys (low-ranking officials temporarily raised to first rank) and to which they returned to report; Ryukyu sent envoys there to announce a king's death, request investiture and give thanks.",
+      "spices": [],
+      "pages": [
+        "p.131-133",
+        "p.140"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "fuzhou",
+      "name": "Fuzhou",
+      "historical_names": [
+        "Rongcheng",
+        "Min"
+      ],
+      "modern_location": "Fujian, China",
+      "type": "port",
+      "lat": 26.07,
+      "lon": 119.3,
+      "coord_confidence": "exact",
+      "role": "Port of departure of the 'crown ships': Ming envoys' ships were built on the Min; under the Qing merchant ships were hired from 1719. Fuzhou merchants consigned goods with embassy members for sale in Ryukyu.",
+      "spices": [],
+      "pages": [
+        "p.132-133",
+        "p.138-140"
+      ],
+      "quote": {
+        "text": "made contracts with Fuzhou merchants to carry merchandise in addition to their own personal baggage",
+        "page": "p.138"
+      }
+    },
+    {
+      "key": "kume_island",
+      "name": "Kume Island",
+      "historical_names": [
+        "Kumejima"
+      ],
+      "modern_location": "Kumejima, Okinawa Prefecture, Japan",
+      "type": "island",
+      "lat": 26.34,
+      "lon": 126.8,
+      "coord_confidence": "exact",
+      "role": "First island to light signal fires when the crown ships were sighted.",
+      "spices": [],
+      "pages": [
+        "p.133"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "naha",
+      "name": "Naha",
+      "historical_names": [],
+      "modern_location": "Okinawa, Japan",
+      "type": "port",
+      "lat": 26.21,
+      "lon": 127.68,
+      "coord_confidence": "exact",
+      "role": "The crown ships moored in the China Ship Channel off Miegusuku; the envoys lodged at the Tenshikan, where the 'assessment' trade in their goods was negotiated.",
+      "spices": [],
+      "pages": [
+        "p.133-135",
+        "p.138-140"
+      ],
+      "quote": {
+        "text": "The assessment negotiations began at the Tenshikan shortly after the crown ships’ arrival in port.",
+        "page": "p.139"
+      }
+    },
+    {
+      "key": "shuri",
+      "name": "Shuri",
+      "historical_names": [],
+      "modern_location": "Naha, Okinawa, Japan",
+      "type": "inland_city",
+      "lat": 26.217,
+      "lon": 127.719,
+      "coord_confidence": "exact",
+      "role": "Castle where the investiture ceremony was held and the imperial edict kept as a treasure of the kingdom.",
+      "spices": [],
+      "pages": [
+        "p.130",
+        "p.135-138"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "okinawa",
+      "name": "Okinawa Island",
+      "historical_names": [
+        "Ryukyu",
+        "Chūzan"
+      ],
+      "modern_location": "Okinawa, Japan",
+      "type": "island",
+      "lat": 26.45,
+      "lon": 127.95,
+      "coord_confidence": "exact",
+      "role": "The kingdom, which had to grow and sell ever more sugar to repay silver borrowed from Satsuma for investiture and tribute costs.",
+      "spices": [],
+      "pages": [
+        "p.140"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kagoshima",
+      "name": "Kagoshima (Satsuma)",
+      "historical_names": [
+        "Satsuma"
+      ],
+      "modern_location": "Kagoshima, Japan",
+      "type": "port",
+      "lat": 31.6,
+      "lon": 130.56,
+      "coord_confidence": "exact",
+      "role": "Satsuma: lender of the silver that paid for hosting the embassies and for the assessment purchases, and the holder of a secret silver allotment for private trade on the tribute missions.",
+      "spices": [],
+      "pages": [
+        "p.140"
+      ],
+      "quote": {
+        "text": "Its only recourse for repaying the silver borrowed from Satsuma was by the cultivation and sale of ever more sugar.",
+        "page": "p.140"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch07_ryukyu_investiture_request_missions",
+      "name": "Ryukyuan missions to China announcing a king's death, requesting investiture and giving thanks",
+      "route_kind": "tribute",
+      "waypoints": [
+        "naha",
+        "fuzhou",
+        "beijing"
+      ],
+      "legs": [
+        {
+          "from": "naha",
+          "to": "fuzhou",
+          "mode": "sea_open",
+          "note": "by tribute ship (see Chapter 6)"
+        },
+        {
+          "from": "fuzhou",
+          "to": "beijing",
+          "mode": "unknown",
+          "note": "to the court"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ryukyuan envoys"
+      ],
+      "vessels": [
+        "tribute ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic missions framing each investiture; escorts and interpreters were also sent to Fuzhou to meet the Chinese envoys.",
+      "period_label": "1404-1866",
+      "period_start": 1404,
+      "period_end": 1866,
+      "summary": "After a king's death his successor sent an envoy to notify China, and, once ready to host an embassy, another with the formal request for investiture. Ryukyuan emissaries waited in Fuzhou to escort the Chinese envoys, and after the ceremony a further emissary carried thanks to the court. China granted twenty-three investitures, fifteen Ming and eight Qing.",
+      "evidence": "explicit",
+      "pages": [
+        "p.130-131",
+        "p.133",
+        "p.140"
+      ],
+      "quotes": [
+        {
+          "text": "the royal government sent an envoy bearing a formal request for a patent of investiture to the Chinese court.",
+          "page": "p.131"
+        },
+        {
+          "text": "Ryukyu sent an emissary to the court bearing thanks for the grant of the patent of investiture.",
+          "page": "p.140"
+        }
+      ]
+    },
+    {
+      "key": "ch07_investiture_embassy_outbound",
+      "name": "Chinese investiture embassy: Beijing to Fuzhou and by crown ship to Naha and Shuri",
+      "route_kind": "tribute",
+      "waypoints": [
+        "beijing",
+        "fuzhou",
+        "kume_island",
+        "naha",
+        "shuri"
+      ],
+      "legs": [
+        {
+          "from": "beijing",
+          "to": "fuzhou",
+          "mode": "unknown",
+          "note": "envoys appointed at court travel to Fujian (the vice envoy first); route not described"
+        },
+        {
+          "from": "fuzhou",
+          "to": "kume_island",
+          "mode": "sea_open",
+          "note": "down the Min River and across the sea on the south-west winds; signal fires first lit on Kume Island"
+        },
+        {
+          "from": "kume_island",
+          "to": "naha",
+          "mode": "sea_coastal",
+          "note": "moored in the China Ship Channel off Miegusuku; envoys and edict ferried ashore to the Geion-tei and the Tenshikan"
+        },
+        {
+          "from": "naha",
+          "to": "shuri",
+          "mode": "land",
+          "note": "procession from the Tenshikan to Shuri Castle for the investiture"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "imperial edict and rescript",
+          "investiture gifts from the emperor",
+          "crown and robes (Ming period)",
+          "royal seal"
+        ]
+      },
+      "carriers": [
+        "Chinese chief and vice envoys with staffs of twenty and fifteen",
+        "soldiers, craftsmen, priests and crews from Fujian",
+        "Ryukyuan escorts and interpreters"
+      ],
+      "vessels": [
+        "crown ships (fēngzhōu / okansen): two ships, purpose-built in the Ming, hired merchant ships from 1719 (about 33 m long, 9 m wide)"
+      ],
+      "seasonality": "Sailed from Fuzhou about the Fifth or Sixth Month on the south-west winds",
+      "duration": "",
+      "method": "Imperial embassy carrying the patent of investiture; four or five hundred people aboard (over six hundred in 1719); prayer to Mazu ordered by the emperor before sailing (at Guangshi near the Min mouth in the Ming, at Fuzhou in the Qing).",
+      "period_label": "1404-1866 (detail 1719, 1756, 1799)",
+      "period_start": 1404,
+      "period_end": 1866,
+      "summary": "In Ryukyu's case China always sent its envoy to the kingdom. The envoys received their documents in Beijing, went to Fuzhou, and sailed in two 'crown ships' in early summer; beacons from Kume announced them, and they were received at Naha and lodged in the Tenshikan before the ceremony at Shuri. The book gives the first investiture (of Bunei) as 1403 on p.127 and 1404 on p.129.",
+      "evidence": "explicit",
+      "pages": [
+        "p.129-136"
+      ],
+      "quotes": [
+        {
+          "text": "the investiture embassy, accompanied by their Ryukyuan hosts, would sail down the Min River from Fuzhou, and taking advantage of the seasonal winds out of the southwest, would set off across the ocean.",
+          "page": "p.133"
+        }
+      ]
+    },
+    {
+      "key": "ch07_crown_ship_assessment_trade",
+      "name": "Crown-ship 'assessment' trade: Fuzhou merchandise sold to the royal government at Naha",
+      "route_kind": "trade",
+      "waypoints": [
+        "fuzhou",
+        "naha"
+      ],
+      "legs": [
+        {
+          "from": "fuzhou",
+          "to": "naha",
+          "mode": "sea_open",
+          "note": "carried as ballast and personal cargo on the crown ships"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "musk",
+          "camphor",
+          "cinnamon"
+        ],
+        "other": [
+          "tortoiseshell",
+          "tortoise claws",
+          "other Chinese luxury goods"
+        ]
+      },
+      "carriers": [
+        "embassy attendants and soldiers from Fujian",
+        "Fuzhou merchants (by contract)",
+        "crown-ship captains"
+      ],
+      "vessels": [
+        "crown ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Private trade under cover of the embassy: the ship's captain submitted a list, a temporary Ryukyuan Office of Assessment set prices, and the royal government bought for silver after negotiation ('open house' at the Tenshikan). Personal cargo was nominally limited to 100 kin a head.",
+      "period_label": "Ming-Qing (detail 1719)",
+      "period_start": 1404,
+      "period_end": 1866,
+      "summary": "Embassy members carried goods, often on contract for Fuzhou merchants, to sell at the best price. Ryukyu, short of silver, repeatedly asked them to bring less and cheaper goods, but costly items such as tortoiseshell, musk, camphor and cinnamon kept coming and the government assessed and bought them. In 1719 a dispute over values left much unsold and kept the ships in port eight and a half months instead of about five.",
+      "evidence": "explicit",
+      "pages": [
+        "p.138-139"
+      ],
+      "quotes": [
+        {
+          "text": "Representative of such were tortoiseshell, tortoise claws, musk, camphor, and cinnamon",
+          "page": "p.139"
+        },
+        {
+          "text": "the ships stayed in port for eight and a half months.",
+          "page": "p.139"
+        }
+      ]
+    },
+    {
+      "key": "ch07_investiture_embassy_return",
+      "name": "Return of the investiture embassy: Naha to Fuzhou and Beijing, with marine products",
+      "route_kind": "tribute",
+      "waypoints": [
+        "naha",
+        "fuzhou",
+        "beijing"
+      ],
+      "legs": [
+        {
+          "from": "naha",
+          "to": "fuzhou",
+          "mode": "sea_open",
+          "note": "out of Naha on the north-east winds; thanksgiving at Mazu's shrine on arrival in Fujian"
+        },
+        {
+          "from": "fuzhou",
+          "to": "beijing",
+          "mode": "unknown",
+          "note": "chief and vice envoys continue to Beijing to report"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "kelp",
+          "sea cucumber",
+          "abalone",
+          "unsold Chinese goods (1719)"
+        ]
+      },
+      "carriers": [
+        "Chinese envoys and embassy members"
+      ],
+      "vessels": [
+        "crown ships"
+      ],
+      "seasonality": "Departure on a propitious day between the Ninth and Eleventh Months (usually the Tenth) on the north-east winds",
+      "duration": "stay in Ryukyu normally four or five months",
+      "method": "Return voyage after the assessment trade; embassy members bought dried marine products at prices below those of Fuzhou.",
+      "period_label": "Ming-Qing (detail 1719, 1799)",
+      "period_start": 1404,
+      "period_end": 1866,
+      "summary": "Once trade was settled and a farewell banquet given, the crown ships sailed with the north-east monsoon. Embassy members always bought large quantities of kelp, sea cucumber and abalone to take home, but these 'straw-wrapped goods' were controlled by the bakufu and could not be had in the quantities wanted. The 1799 envoy Zhao Wenjie met rough seas and a pirate attack on his return.",
+      "evidence": "explicit",
+      "pages": [
+        "p.131-132",
+        "p.139-140"
+      ],
+      "quotes": [
+        {
+          "text": "invariably bought large quantities of things like kelp, sea cucumber, and abalone to bring home with them",
+          "page": "p.139"
+        },
+        {
+          "text": "rode the seasonal northeast winds out of Naha Harbor.",
+          "page": "p.140"
+        }
+      ]
+    },
+    {
+      "key": "ch07_bakufu_marine_products_supply",
+      "name": "Bakufu-regulated straw-wrapped marine products reaching Ryukyu from Japan",
+      "route_kind": "trade",
+      "waypoints": [
+        "kagoshima",
+        "naha"
+      ],
+      "legs": [
+        {
+          "from": "kagoshima",
+          "to": "naha",
+          "mode": "sea_open",
+          "note": "supply from Japan through Satsuma is implied, not described"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "sea cucumber",
+          "abalone",
+          "other straw-wrapped goods (tawara-mono)",
+          "kelp"
+        ]
+      },
+      "carriers": [
+        "Satsuma"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Restricted export goods of the Japanese bakufu, available to Ryukyu only in limited quantities.",
+      "period_label": "Qing period",
+      "period_start": 1644,
+      "period_end": 1866,
+      "summary": "The sea cucumber, abalone and similar goods the Chinese wanted were products strictly regulated by the Japanese bakufu, so Ryukyu could not supply them in quantity. That they came to Ryukyu from Japan (through Satsuma) is implied; the book names no ports or route here.",
+      "evidence": "implied",
+      "pages": [
+        "p.139"
+      ],
+      "quotes": [
+        {
+          "text": "were among the commercial products strictly regulated by the Japanese bakufu and were not available in the quantities desired by the Chinese.",
+          "page": "p.139"
+        }
+      ]
+    },
+    {
+      "key": "ch07_satsuma_silver_loans",
+      "name": "Silver from Satsuma to Ryukyu for investiture costs and tribute-mission trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "kagoshima",
+        "naha",
+        "fuzhou"
+      ],
+      "legs": [
+        {
+          "from": "kagoshima",
+          "to": "naha",
+          "mode": "sea_open",
+          "note": "silver lent to the royal government; a further allotment held secretly for Satsuma's private trade"
+        },
+        {
+          "from": "naha",
+          "to": "fuzhou",
+          "mode": "sea_open",
+          "note": "the trade allotment carried on the tribute missions"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver"
+        ]
+      },
+      "carriers": [
+        "Satsuma han",
+        "Ryukyu royal government"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Loans to cover embassy hospitality and assessment purchases, and a concealed Satsuma silver allotment traded through the tribute missions.",
+      "period_label": "17th-19th c.",
+      "period_start": 1609,
+      "period_end": 1866,
+      "summary": "Hosting an embassy for four or five months and buying its goods forced the kingdom to borrow silver from Satsuma. The royal government also secretly held a silver allotment on Satsuma's behalf for private trade during the tribute missions, while bearing the costs of ships, ceremonies, interpreters, gifts and the Ryukyu House in Fuzhou.",
+      "evidence": "explicit",
+      "pages": [
+        "p.138-140"
+      ],
+      "quotes": [
+        {
+          "text": "repayment of the silver borrowed from Satsuma to cover these expenses.",
+          "page": "p.140"
+        }
+      ]
+    },
+    {
+      "key": "ch07_sugar_to_repay_satsuma",
+      "name": "Ryukyuan sugar sold to repay Satsuma silver",
+      "route_kind": "trade",
+      "waypoints": [
+        "okinawa",
+        "kagoshima"
+      ],
+      "legs": [
+        {
+          "from": "okinawa",
+          "to": "kagoshima",
+          "mode": "sea_open",
+          "note": "destination of the sugar is not stated; sale through Satsuma is implied by the debt"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "sugar"
+        ]
+      },
+      "carriers": [
+        "Ryukyu royal government"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cash-crop cultivation and sale to service silver debts.",
+      "period_label": "17th-19th c.",
+      "period_start": 1609,
+      "period_end": 1866,
+      "summary": "The kingdom's only means of repaying the silver borrowed from Satsuma was to cultivate and sell more and more sugar. The book states the sale but not the market or the route.",
+      "evidence": "implied",
+      "pages": [
+        "p.140"
+      ],
+      "quotes": [
+        {
+          "text": "Its only recourse for repaying the silver borrowed from Satsuma was by the cultivation and sale of ever more sugar.",
+          "page": "p.140"
+        }
+      ]
+    }
+  ]
+}

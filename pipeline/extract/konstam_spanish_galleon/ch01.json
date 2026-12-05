@@ -1,0 +1,419 @@
+{
+  "book_id": "konstam_spanish_galleon",
+  "chapter": {
+    "number": 1,
+    "label": "Introduction and Design",
+    "title": "Introduction; Design: The development of the galleon, Shipbuilding, Armament",
+    "pdf_pages": [
+      5,
+      18
+    ],
+    "printed_pages": "3-16",
+    "summary": "Konstam introduces the Spanish galleon as the workhorse of Spain's maritime empire, tied to the Indies: silver from Peru and Mexico and gold, emeralds and pearls from the Spanish Main had to reach the royal coffers, and galleons made sure they did. A convoy system between Spain and the New World had run for three decades by 1556, escorted first by one armed nao and from 1536 by small galleons; after 1588 the king's share of the specie (20 per cent of American production plus 20 per cent of private wealth, about 80 per cent of it silver) moved from merchant ships into the escort galleons, and Philip III ordered all specie into royal galleons. The rest of the section is ship design, shipbuilding (the Basque coast and Bilbao, Andalusia, Lisbon after 1580, Havana and Cartagena from about 1610, with masts, pitch, cordage and canvas coming to the Basque yards from northern Europe) and armament. Wrecks are mentioned only as evidence: the San Esteban lost off Texas in 1554 and the Havana-built Nuestra Senora de Atocha, sunk in a hurricane in 1622. Galleons sent to Flanders in 1558 and the 1588 Armada appear only as tonnage statistics, so no routes are drawn for them here.",
+    "period_label": "c. 1517-1650",
+    "period_start": 1517,
+    "period_end": 1650
+  },
+  "places": [
+    {
+      "key": "seville",
+      "name": "Seville",
+      "historical_names": [
+        "Sevilla"
+      ],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 37.39,
+      "lon": -5.99,
+      "coord_confidence": "exact",
+      "role": "Named here as one of the busy ports of the Andalusian shipbuilding coast and (from 1611) seat of a royal bronze gun foundry; it is the Spanish terminal of the Indies convoys (named as such only in the Operation section).",
+      "spices": [],
+      "pages": [
+        "p.9",
+        "p.14"
+      ],
+      "quote": {
+        "text": "the southern Andalucian coastline, with its busy ports of Cadiz and Seville",
+        "page": "p.9"
+      }
+    },
+    {
+      "key": "caribbean",
+      "name": "Caribbean / the Indies",
+      "historical_names": [
+        "the Indies",
+        "New World"
+      ],
+      "modern_location": "Caribbean Sea",
+      "type": "region",
+      "lat": 21.0,
+      "lon": -74.0,
+      "coord_confidence": "region",
+      "role": "The 'Indies' (the Spanish term for their American colonies): destination of the escorted convoys and source of the specie carried home; hulls bound there were lead-sheathed against teredo worm.",
+      "spices": [],
+      "pages": [
+        "p.4",
+        "p.6",
+        "p.8",
+        "p.12"
+      ],
+      "quote": {
+        "text": "it eventually became closely associated with the Indies, the Spanish term for their American colonies",
+        "page": "p.4"
+      }
+    },
+    {
+      "key": "peru",
+      "name": "Peru",
+      "historical_names": [],
+      "modern_location": "Peru (point placed on the central coast)",
+      "type": "production_region",
+      "lat": -12.05,
+      "lon": -77.05,
+      "coord_confidence": "region",
+      "role": "Source of silver essential to Spain's position as a world power.",
+      "spices": [],
+      "pages": [
+        "p.4"
+      ],
+      "quote": {
+        "text": "Silver from Peru and Mexico, plus gold, emeralds and pearls from the northern coast of South America",
+        "page": "p.4"
+      }
+    },
+    {
+      "key": "mexico",
+      "name": "Mexico (New Spain)",
+      "historical_names": [
+        "New Spain"
+      ],
+      "modern_location": "Mexico",
+      "type": "production_region",
+      "lat": 19.4,
+      "lon": -99.1,
+      "coord_confidence": "region",
+      "role": "Source of silver, with Peru.",
+      "spices": [],
+      "pages": [
+        "p.4"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "spanish_main",
+      "name": "Spanish Main (Tierra Firme)",
+      "historical_names": [
+        "Tierra Firme",
+        "The Spanish Main"
+      ],
+      "modern_location": "Caribbean coast of Venezuela and Colombia",
+      "type": "production_region",
+      "lat": 10.6,
+      "lon": -66.9,
+      "coord_confidence": "region",
+      "role": "Northern coast of South America, source of gold, emeralds and pearls shipped to Spain.",
+      "spices": [],
+      "pages": [
+        "p.4"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "havana",
+      "name": "Havana",
+      "historical_names": [],
+      "modern_location": "Cuba",
+      "type": "port",
+      "lat": 23.14,
+      "lon": -82.36,
+      "coord_confidence": "exact",
+      "role": "Biggest shipyard in the New World from about 1610; Cuban shipwrights built mahogany galleons for the Indies convoys, among them the Nuestra Senora de Atocha.",
+      "spices": [],
+      "pages": [
+        "p.10",
+        "p.12"
+      ],
+      "quote": {
+        "text": "The biggest shipyard in the New World was in Havana, and Cuban shipwrights produced a string of galleons for use in the Indies convoys",
+        "page": "p.10"
+      }
+    },
+    {
+      "key": "cartagena_de_indias",
+      "name": "Cartagena de Indias",
+      "historical_names": [
+        "Cartagena"
+      ],
+      "modern_location": "Colombia",
+      "type": "port",
+      "lat": 10.42,
+      "lon": -75.55,
+      "coord_confidence": "exact",
+      "role": "Port on the Spanish Main with a shipbuilding capacity, used mostly for small patrol vessels and the repair of visiting galleons and merchantmen.",
+      "spices": [],
+      "pages": [
+        "p.10"
+      ],
+      "quote": {
+        "text": "The port of Cartagena on the Spanish Main also had a shipbuilding capacity",
+        "page": "p.10"
+      }
+    },
+    {
+      "key": "bilbao",
+      "name": "Bilbao",
+      "historical_names": [],
+      "modern_location": "Basque Country, Spain",
+      "type": "port",
+      "lat": 43.33,
+      "lon": -3.03,
+      "coord_confidence": "exact",
+      "role": "Most highly regarded shipbuilding centre, with superior oak, a Basque iron and artillery industry and trading links with northern Europe that supplied mast timber and naval stores.",
+      "spices": [],
+      "pages": [
+        "p.10"
+      ],
+      "quote": {
+        "text": "Of all these shipbuilding regions, the most highly regarded area was in northern Spain, in and around the port of Bilbao",
+        "page": "p.10"
+      }
+    },
+    {
+      "key": "northern_europe",
+      "name": "Northern Europe (naval-stores suppliers)",
+      "historical_names": [],
+      "modern_location": "North Sea / Baltic lands (point placed in the German Bight)",
+      "type": "region",
+      "lat": 54.0,
+      "lon": 8.0,
+      "coord_confidence": "region",
+      "role": "Source of long timbers (pine for masts), pitch, cordage and canvas for the Basque shipyards; guns were also bought from Flanders, central Germany and northern Italy.",
+      "spices": [],
+      "pages": [
+        "p.10",
+        "p.14"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "From 1580 the Spanish could build ships in Portugal, mainly in the mouth of the Tagus near Lisbon.",
+      "spices": [],
+      "pages": [
+        "p.10"
+      ],
+      "quote": {
+        "text": "mainly in the mouth of the River Tagus near Lisbon",
+        "page": "p.10"
+      }
+    },
+    {
+      "key": "santander",
+      "name": "Santander",
+      "historical_names": [],
+      "modern_location": "Cantabria, Spain",
+      "type": "port",
+      "lat": 43.46,
+      "lon": -3.8,
+      "coord_confidence": "exact",
+      "role": "Eastern end of the northern shipbuilding coast as Konstam defines it ('from La Coruna to Santander'); the Lierganes cast-iron gun foundry (1622) lay nearby.",
+      "spices": [],
+      "pages": [
+        "p.9",
+        "p.14"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "padre_island",
+      "name": "Padre Island",
+      "historical_names": [],
+      "modern_location": "Texas, USA",
+      "type": "island",
+      "lat": 26.57,
+      "lon": -97.28,
+      "coord_confidence": "exact",
+      "role": "Three 'galleons' of the 1554 Indies flota, including the San Esteban, were lost here; the wreck gives hard evidence on construction and provisioning.",
+      "spices": [],
+      "pages": [
+        "p.6",
+        "p.16"
+      ],
+      "quote": {
+        "text": "lost off the coast of modern-day Texas in 1554",
+        "page": "p.6"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_indies_convoy_escorts",
+      "name": "Escorted Indies convoys, Spain to the New World (1520s-1550s)",
+      "route_kind": "trade",
+      "waypoints": [
+        "seville",
+        "caribbean"
+      ],
+      "legs": [
+        {
+          "from": "seville",
+          "to": "caribbean",
+          "mode": "sea_open",
+          "note": "Konstam says only 'between Spain and the New World'; Seville is named as the convoy port in the Operation section (p.18)"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "nao",
+        "small galleon (escort)",
+        "merchantmen"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Crown-run convoy system: merchant ships sailing together under an armed escort regulated by ordinances (1536, 1543).",
+      "period_label": "c. 1526-1556",
+      "period_start": 1526,
+      "period_end": 1556,
+      "summary": "By Philip II's accession (1556) the Spanish government had run a convoy system between Spain and the New World for three decades. Convoys were first escorted by a single armed nao; in 1536 the term galleon appears and small galleons became the escort of choice, their numbers growing as European interlopers increased in Spanish American waters. The ports are not named in this section, so the line is drawn Seville to the Caribbean as a generic corridor.",
+      "evidence": "explicit",
+      "pages": [
+        "p.6"
+      ],
+      "quotes": [
+        {
+          "text": "the Spanish government had been running a convoy system between Spain and the New World for three decades",
+          "page": "p.6"
+        },
+        {
+          "text": "in 1536 the term galleon appears and, from that point on, small galleons were the escort vessel of choice",
+          "page": "p.6"
+        }
+      ]
+    },
+    {
+      "key": "ch01_royal_specie_in_galleons",
+      "name": "American specie shipped home in the royal escort galleons (after 1588)",
+      "route_kind": "trade",
+      "waypoints": [
+        "caribbean",
+        "seville"
+      ],
+      "legs": [
+        {
+          "from": "caribbean",
+          "to": "seville",
+          "mode": "sea_open",
+          "note": "'from the New World to Spain'; ports not named in this section"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver ingots",
+          "silver coin",
+          "gold bars",
+          "pearls",
+          "emeralds"
+        ]
+      },
+      "carriers": [
+        "Spanish crown"
+      ],
+      "vessels": [
+        "galleon (treasure carrier)"
+      ],
+      "seasonality": "annual convoys",
+      "duration": "",
+      "method": "Royal monopoly of transatlantic shipment: the king's fifth and, under Philip III, all specie carried in the hold of royal galleons rather than merchant ships.",
+      "period_label": "c. 1588-1650",
+      "period_start": 1588,
+      "period_end": 1650,
+      "summary": "After 1588 the king's share of the specie increasingly travelled in the convoy's escort galleons rather than in merchantmen, and Philip III (1598-1621) ordered all New World specie into his royal galleons. The royal share was 20 per cent of American specie production plus 20 per cent of private wealth shipped home; about 80 per cent of the specie in the annual convoys was silver (mostly large ingots, a fifth as coin), the rest gold in bars, with some pearls and emeralds. Treasure galleons were therefore smaller and less well armed than those of the European fleet.",
+      "evidence": "explicit",
+      "pages": [
+        "p.4",
+        "p.8-9"
+      ],
+      "quotes": [
+        {
+          "text": "Increasingly, the king's share of the specie cargo was shipped in the convoy's escort galleons rather than in merchant ships",
+          "page": "p.8"
+        },
+        {
+          "text": "some 80 per cent of the specie shipped in the annual convoys was silver, the remaining fifth being gold",
+          "page": "p.8"
+        }
+      ]
+    },
+    {
+      "key": "ch01_northern_naval_stores_bilbao",
+      "name": "Mast timber and naval stores from northern Europe to the Basque shipyards",
+      "route_kind": "trade",
+      "waypoints": [
+        "northern_europe",
+        "bilbao"
+      ],
+      "legs": [
+        {
+          "from": "northern_europe",
+          "to": "bilbao",
+          "mode": "sea_open",
+          "note": "supplying region given only as 'northern Europe'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "long timbers (pine for masts)",
+          "pitch",
+          "cordage",
+          "canvas"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Ordinary commercial trade of the Basque ports, which kept the galleon yards supplied.",
+      "period_label": "16th-early 17th c.",
+      "period_start": 1550,
+      "period_end": 1650,
+      "summary": "The Basque region around Bilbao was the most highly regarded shipbuilding area: besides local oak and iron it had extensive trading links with northern Europe, which ensured a steady influx of long timbers such as pine for masts, and of pitch, cordage and canvas.",
+      "evidence": "explicit",
+      "pages": [
+        "p.10"
+      ],
+      "quotes": [
+        {
+          "text": "its extensive trading links with northern Europe, ensuring a steady influx of long timbers such as pine for masts, and such materials as pitch, cordage and canvas",
+          "page": "p.10"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 12,
+    "label": "Chapter 12",
+    "title": "Galvez and the Commerce",
+    "pdf_pages": [
+      489,
+      522
+    ],
+    "printed_pages": "scan 489-522",
+    "summary": "An administrative chapter on the visita of Jose de Galvez to the Acapulco end of the trade (1766-1772): the secret inquiries, the evidence of systematic bribery of the port officials by the Manila shippers and of the officials' own trading, the suspension of the whole port staff in November 1766, the new regime of officials sent down from the capital, and the long trials ending in a general pardon. Route detail is limited to the Acapulco-Mexico mule road and its customs, the landing of excess cargo and the return of excess silver to Manila, and the collapse of the trade after the English took Manila and the Santisima Trinidad.",
+    "period_label": "1763-1772",
+    "period_start": 1763,
+    "period_end": 1772
+  },
+  "places": [
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "Port whose officials (castellan, treasurer, auditor, chief of guards, notary) were bribed by the Manila shippers and themselves traded; Galvez suspended the whole body on 26 November 1766 and replaced it with officials sent down from the capital.",
+      "spices": [],
+      "pages": [
+        "scan 489-507",
+        "scan 519"
+      ],
+      "quote": {
+        "text": "announcement of the suspension of the body of Acapulco officials.",
+        "page": "scan 503"
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [
+        "Mexico",
+        "the Capital"
+      ],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "The capital, where the galleon goods and silver-laden mules passed the customs unquestioned when they belonged to officials, and where the port officials spent nine idle months a year.",
+      "spices": [],
+      "pages": [
+        "scan 491-493",
+        "scan 501-505"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "veracruz",
+      "name": "Veracruz",
+      "historical_names": [
+        "Vera Cruz"
+      ],
+      "modern_location": "Veracruz, Mexico",
+      "type": "port",
+      "lat": 19.2,
+      "lon": -96.13,
+      "coord_confidence": "exact",
+      "role": "Where Galvez landed as Visitador-General and from where he first directed secret inquiries into the Acapulco trade.",
+      "spices": [],
+      "pages": [
+        "scan 489"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Source of the galleon cargoes and of the 'gratifications' paid at Acapulco; its merchant capital was crippled by the English occupation and the loss of the Santisima Trinidad.",
+      "spices": [],
+      "pages": [
+        "scan 497-501",
+        "scan 519"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch12_acapulco_road_smuggling",
+      "name": "The Acapulco road: mule trains and contraband into Mexico City",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Asian goods from the galleon (silks)",
+          "proceeds of the Acapulco sales"
+        ]
+      },
+      "carriers": [
+        "mule drivers",
+        "port and customs officials"
+      ],
+      "vessels": [
+        "mule trains"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Mule trains under official licences (guias); contraband passed by collusion and oral 'confidence' dealings.",
+      "period_label": "1766-1772 (practice of 'two centuries')",
+      "period_start": 1766,
+      "period_end": 1772,
+      "summary": "In February 1766 Galvez set the chief customs guard Cubas to watch the transport of the proceeds of the galleon of that year; although Cubas posted men at intervals along the Acapulco road, goods were smuggled into Mexico with the connivance of officials there and at the port. Consignments understood to belong to an official passed the custom houses unexamined, and the licensed guides of the mule trains were dependants of the authorities.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 491-493",
+        "scan 501"
+      ],
+      "quotes": [
+        {
+          "text": "who stationed men at intervals on the Acapulco road, some goods were smuggled into Mexico through the connivance of officials in that city with the Castellan",
+          "page": "scan 493"
+        }
+      ]
+    },
+    {
+      "key": "ch12_officials_private_orders",
+      "name": "Port officials' private orders filled at Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Asian merchandise ordered by Acapulco officials"
+        ]
+      },
+      "carriers": [
+        "Manila shippers",
+        "Acapulco officials"
+      ],
+      "vessels": [
+        "galleon",
+        "mule trains"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Fictitious consignees in the galleon's register; bribes of 1000 pesos to leading officials and fixed fees per seaman's chest.",
+      "period_label": "to 1766",
+      "period_start": 1750,
+      "period_end": 1766,
+      "summary": "The Acapulco officials used their contact with the Manila agents to invest: their orders were filled in Manila, the goods came on the next year's galleon, were entered at Acapulco under another name and sent to the capital for sale. Parts of the excess lading were also bought on board in port at prices the officials dictated.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 499-501"
+      ],
+      "quotes": [
+        {
+          "text": "in Manila, the goods brought across on the next year's galleon, entered at Acapulco under another name than that of the real consignee, and then forwarded to the capital to be disposed of.",
+          "page": "scan 501"
+        }
+      ]
+    },
+    {
+      "key": "ch12_excess_silver_return",
+      "name": "Excess silver returned to Manila past the bribed officials",
+      "route_kind": "trade",
+      "waypoints": [
+        "acapulco",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver above the one million pesos allowed"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Bribery ('gratification') of the Acapulco officials.",
+      "period_label": "under the permiso of 1734, to 1766",
+      "period_start": 1734,
+      "period_end": 1766,
+      "summary": "The evidence taken for Galvez was uniform that the Manila agents paid 10 per cent on the silver returned above the one million pesos permitted, besides round sums to the officials; in exchange the excess cargo was landed and the excess silver embarked with almost no risk of confiscation.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 497-499"
+      ],
+      "quotes": [
+        {
+          "text": "rale for the payment of 10 percent on the excess silver returned over the one million",
+          "page": "scan 497"
+        }
+      ]
+    },
+    {
+      "key": "ch12_ovalle_1763",
+      "name": "Alonso de Ovalle carries the royal papers to Manila and trades on the way, 1763",
+      "route_kind": "voyage",
+      "waypoints": [
+        "acapulco",
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver outward",
+          "Asian goods homeward"
+        ]
+      },
+      "carriers": [],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Official mission used as cover for private trade.",
+      "period_label": "1763-c. 1765",
+      "period_start": 1763,
+      "period_end": 1765,
+      "summary": "Ovalle, who carried the royal papers for the re-establishment of Spanish rule when the English evacuated Manila in 1763, was said to have shipped large quantities of silver to invest at Manila and on his return to Acapulco to have landed and hidden the proceeds by night.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 501"
+      ],
+      "quotes": [
+        {
+          "text": "de Ovalle, who carried the royal papers for the re-establishment of Spanish rule on the evacuation of Manila by the English in 1763, was said to have embarked large quantities of silver for investment in Manila",
+          "page": "scan 501"
+        }
+      ]
+    },
+    {
+      "key": "ch12_galvez_veracruz",
+      "name": "Galvez lands at Vera Cruz as Visitador-General",
+      "route_kind": "voyage",
+      "waypoints": [
+        "veracruz",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "veracruz",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1765-1766",
+      "period_start": 1765,
+      "period_end": 1766,
+      "summary": "Jose de Galvez (commission of 25 March 1765) landed at Vera Cruz and while still examining that port began secret measures about the Mexican end of the Oriental trade; he directed the Acapulco visita from the capital and the north and never went to Acapulco himself. His journey inland is implied.",
+      "evidence": "implied",
+      "pages": [
+        "scan 489",
+        "scan 517"
+      ],
+      "quotes": [
+        {
+          "text": "José de Galvez landed at Vera Cruz, empowered as Visitador-",
+          "page": "scan 489"
+        }
+      ]
+    },
+    {
+      "key": "ch12_capital_officials_to_port",
+      "name": "Galvez's plan: treasury officials sent from the capital to Acapulco for each galleon",
+      "route_kind": "trade",
+      "waypoints": [
+        "mexico_city",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "mexico_city",
+          "to": "acapulco",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Administrative reform of the port for the three months of the galleon's stay.",
+      "period_label": "1766-1772",
+      "period_start": 1766,
+      "period_end": 1772,
+      "summary": "After suspending the seven port officials Galvez proposed that, with the castellan, two 'Contadores Ordenadores' from the Bureau of Accounts and the chief customs guard with four men should go down from the capital to receive and despatch each galleon and direct the fair, instead of a separate port staff idle nine months a year. The Council finally pardoned and restored the old officials in December 1772.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 503-507",
+        "scan 515"
+      ],
+      "quotes": [
+        {
+          "text": "be sent to the coast to receive and despatch the galleons, and direct the fair",
+          "page": "scan 505"
+        }
+      ]
+    },
+    {
+      "key": "ch12_trade_suspended_1762",
+      "name": "Capture of the Santisima Trinidad and suspension of the American trade",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "place of capture not stated in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "galleon cargo"
+        ]
+      },
+      "carriers": [
+        "Spanish",
+        "English"
+      ],
+      "vessels": [
+        "galleon Santisima Trinidad"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1762-1766",
+      "period_start": 1762,
+      "period_end": 1766,
+      "summary": "Frauds at Acapulco were probably smaller in 1766 than ten years earlier, because the English occupation of the islands, the capture of the Santisima Trinidad and the entire suspension of the American trade had cut the merchants' capital. The treasurer Ramirez said only three small ships, with 1854 piezas in all (less than half one permiso of 4000), had reached Acapulco in his term.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 519"
+      ],
+      "quotes": [
+        {
+          "text": "of the Santissima Trinidad, and the entire suspension of the American trade,",
+          "page": "scan 519"
+        },
+        {
+          "text": "Ramirez declared that but three small ships had arrived at Acapulco during his term of office carrying total cargoes of 1854 piezas less than half the amount of",
+          "page": "scan 519"
+        }
+      ]
+    }
+  ]
+}

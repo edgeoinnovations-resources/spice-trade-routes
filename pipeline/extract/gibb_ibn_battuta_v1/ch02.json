@@ -1,0 +1,1852 @@
+{
+  "book_id": "gibb_ibn_battuta_v1",
+  "chapter": {
+    "number": 2,
+    "label": "Chapter II",
+    "title": "Syria",
+    "pdf_pages": [
+      95,
+      181
+    ],
+    "printed_pages": "71-157",
+    "summary": "Ibn Battuta leaves Cairo in July 1326 by the guarded post-road through Bilbais and the customs station of Qatya to Gaza, visits Hebron and Jerusalem, and then (in a sequence Gibb shows to combine later journeys, probably of 1330) describes Ascalon, Nablus, Acre, Tyre, Sidon, Beirut, Tripoli, Hims, Hamah, Aleppo, Antioch, the Armenian frontier, the Isma'ili castles, Latakia and Baalbek before reaching Damascus on 9 Ramadan 726. Trade notices are regional rather than long-distance: olive oil, carob products, soap, figs, pistachios, raisins, fruit and iron go from the Syrian towns to Damascus and Egypt, Baalbek supplies Damascus by caravan, Qatya taxes and searches merchants, and the sultan's couriers link Cairo and Aleppo. The second half is a description of Damascus, its Umayyad Mosque and surrounding bazaars, endowments and scholars, much of it adapted from Ibn Jubair. No spices are named, though aromatics for burial and a Chinese porcelain dish at Damascus appear in anecdotes.",
+    "period_label": "1326 (with visits of c. 1330 and 1348 worked in)",
+    "period_start": 1326,
+    "period_end": 1348
+  },
+  "places": [
+    {
+      "key": "cairo",
+      "name": "Cairo",
+      "historical_names": [
+        "Misr"
+      ],
+      "modern_location": "Egypt",
+      "type": "inland_city",
+      "lat": 30.04,
+      "lon": 31.24,
+      "coord_confidence": "exact",
+      "role": "Starting point in mid-July 1326; market for Syrian oil, soap, fruit and iron, and the seat from which the sultan's couriers ride to Syria.",
+      "spices": [],
+      "pages": [
+        "p.71",
+        "p.82",
+        "p.93",
+        "p.105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bilbais",
+      "name": "Bilbais",
+      "historical_names": [
+        "Balbais"
+      ],
+      "modern_location": "Sharqia, Egypt",
+      "type": "inland_city",
+      "lat": 30.42,
+      "lon": 31.56,
+      "coord_confidence": "exact",
+      "role": "Large town with many fruit-gardens on the edge of the Delta, first stage towards Syria; capital of Sharqiya and a military headquarters (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.71"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "salihiya",
+      "name": "al-Salihiya",
+      "historical_names": [],
+      "modern_location": "Sharqia, Egypt",
+      "type": "inland_city",
+      "lat": 30.78,
+      "lon": 31.99,
+      "coord_confidence": "approx",
+      "role": "Ayyubid frontier fortress on the newer road to Syria, after which the traveller enters 'the sands' (al-Jifar).",
+      "spices": [],
+      "pages": [
+        "p.71"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "qatya",
+      "name": "Qatya",
+      "historical_names": [
+        "Qatia"
+      ],
+      "modern_location": "North Sinai, Egypt",
+      "type": "inland_city",
+      "lat": 30.95,
+      "lon": 32.75,
+      "coord_confidence": "approx",
+      "role": "Customs and passport station on the Egypt-Syria road: zakat is taken from merchants, goods and baggage are searched, and the daily revenue is 1,000 gold dinars. The sand is smoothed nightly and bedouin trackers pursue anyone who slips past. Gibb: the highest-yielding and most harassing point of entry.",
+      "spices": [],
+      "pages": [
+        "p.72-73"
+      ],
+      "quote": {
+        "text": "their goods are examined, and their baggage most rigorously searched",
+        "page": "p.72"
+      }
+    },
+    {
+      "key": "al_arish",
+      "name": "al-'Arish",
+      "historical_names": [],
+      "modern_location": "North Sinai, Egypt",
+      "type": "port",
+      "lat": 31.13,
+      "lon": 33.8,
+      "coord_confidence": "exact",
+      "role": "One of the post-stations in the sands, each with a khan, a public watering-place and a shop for travellers.",
+      "spices": [],
+      "pages": [
+        "p.71"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "gaza",
+      "name": "Gaza",
+      "historical_names": [
+        "Ghazza"
+      ],
+      "modern_location": "Palestine",
+      "type": "port",
+      "lat": 31.5,
+      "lon": 34.47,
+      "coord_confidence": "exact",
+      "role": "First town of Syria on the borders of Egypt, large and populous with fine bazaars and no wall.",
+      "spices": [],
+      "pages": [
+        "p.73"
+      ],
+      "quote": {
+        "text": "From there we went on to the town of Ghazza (Gaza), which is the first of the towns of Syria on the borders of Egypt",
+        "page": "p.73"
+      }
+    },
+    {
+      "key": "hebron",
+      "name": "Hebron",
+      "historical_names": [
+        "al-Khalil"
+      ],
+      "modern_location": "Palestine",
+      "type": "inland_city",
+      "lat": 31.53,
+      "lon": 35.1,
+      "coord_confidence": "exact",
+      "role": "Small town of high distinction with the tombs of Abraham, Isaac and Jacob.",
+      "spices": [],
+      "pages": [
+        "p.73-76"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bethlehem",
+      "name": "Bethlehem",
+      "historical_names": [
+        "Bait Lahm"
+      ],
+      "modern_location": "Palestine",
+      "type": "inland_city",
+      "lat": 31.705,
+      "lon": 35.2,
+      "coord_confidence": "exact",
+      "role": "Birthplace of Jesus, visited on the way to Jerusalem; the Christians entertain all who alight there.",
+      "spices": [],
+      "pages": [
+        "p.77"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "jerusalem",
+      "name": "Jerusalem",
+      "historical_names": [
+        "al-Quds",
+        "Bait al-Muqaddas"
+      ],
+      "modern_location": "Jerusalem",
+      "type": "inland_city",
+      "lat": 31.78,
+      "lon": 35.23,
+      "coord_confidence": "exact",
+      "role": "Third holiest city; Christian pilgrims coming to the Church of the Holy Sepulchre pay a stipulated tax to the Muslims.",
+      "spices": [],
+      "pages": [
+        "p.77-80"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ascalon",
+      "name": "Ascalon",
+      "historical_names": [
+        "'Asqalan"
+      ],
+      "modern_location": "Ashkelon, Israel",
+      "type": "port",
+      "lat": 31.665,
+      "lon": 34.547,
+      "coord_confidence": "exact",
+      "role": "Ruined frontier fortress that once combined 'the resources of both land and sea'.",
+      "spices": [],
+      "pages": [
+        "p.81-82"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ramla",
+      "name": "al-Ramla",
+      "historical_names": [
+        "Filastin"
+      ],
+      "modern_location": "Israel",
+      "type": "inland_city",
+      "lat": 31.93,
+      "lon": 34.87,
+      "coord_confidence": "exact",
+      "role": "Large town well stocked with good things and with fine bazaars.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nablus",
+      "name": "Nablus",
+      "historical_names": [
+        "Nabulus"
+      ],
+      "modern_location": "Palestine",
+      "type": "inland_city",
+      "lat": 32.22,
+      "lon": 35.26,
+      "coord_confidence": "exact",
+      "role": "One of the richest places in Syria for olives: olive oil goes to Egypt and Damascus, a carob sweet to Damascus, carob juice to Egypt and the rest of Syria; also noted for melons (and, per Gibb, soap).",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "one of the richest places in Syria for olives, and from which olive oil is exported to Egypt and Damascus",
+        "page": "p.82"
+      }
+    },
+    {
+      "key": "ajlun",
+      "name": "'Ajlun",
+      "historical_names": [],
+      "modern_location": "Jordan",
+      "type": "inland_city",
+      "lat": 32.33,
+      "lon": 35.75,
+      "coord_confidence": "exact",
+      "role": "Fine town with many bazaars and an imposing castle.",
+      "spices": [],
+      "pages": [
+        "p.82"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acre",
+      "name": "Acre",
+      "historical_names": [
+        "'Akka"
+      ],
+      "modern_location": "Israel",
+      "type": "port",
+      "lat": 32.92,
+      "lon": 35.07,
+      "coord_confidence": "exact",
+      "role": "Former capital and harbour of the Franks in Syria, 'resembling the great city of Constantinople', now in ruins (destroyed 1291, per Gibb).",
+      "spices": [],
+      "pages": [
+        "p.83-84"
+      ],
+      "quote": {
+        "text": "I then journeyed along the coast to the town of ‘Akka [Acre], which is lying in ruins.",
+        "page": "p.83"
+      }
+    },
+    {
+      "key": "tyre",
+      "name": "Tyre",
+      "historical_names": [
+        "Sur"
+      ],
+      "modern_location": "Lebanon",
+      "type": "port",
+      "lat": 33.27,
+      "lon": 35.2,
+      "coord_confidence": "exact",
+      "role": "Ruined city proverbial for its fortification, with a chained sea-gate between two towers under which ships entered; the description is taken from Ibn Jubair (Gibb).",
+      "spices": [],
+      "pages": [
+        "p.83-84"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sidon",
+      "name": "Sidon",
+      "historical_names": [
+        "Saida"
+      ],
+      "modern_location": "Lebanon",
+      "type": "port",
+      "lat": 33.56,
+      "lon": 35.37,
+      "coord_confidence": "exact",
+      "role": "Pleasant coastal town rich in fruits, exporting figs, raisins and olive oil to the cities of Egypt; Gibb calls it the chief port for Damascus at this period.",
+      "spices": [],
+      "pages": [
+        "p.84"
+      ],
+      "quote": {
+        "text": "Sidon was the chief port for Damascus at this period.",
+        "page": "p.84"
+      }
+    },
+    {
+      "key": "tiberias",
+      "name": "Tiberias",
+      "historical_names": [
+        "Tabariya"
+      ],
+      "modern_location": "Israel",
+      "type": "inland_city",
+      "lat": 32.79,
+      "lon": 35.53,
+      "coord_confidence": "exact",
+      "role": "Once a large city, now vestiges, with hot baths and the lake.",
+      "spices": [],
+      "pages": [
+        "p.84-85"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "beirut",
+      "name": "Beirut",
+      "historical_names": [
+        "Bairut"
+      ],
+      "modern_location": "Lebanon",
+      "type": "port",
+      "lat": 33.9,
+      "lon": 35.5,
+      "coord_confidence": "exact",
+      "role": "Small place with fine bazaars; fruit and iron are exported from it to Egypt. Gibb notes iron mines in the adjacent mountains.",
+      "spices": [],
+      "pages": [
+        "p.85"
+      ],
+      "quote": {
+        "text": "Fruit and iron are exported from there to Egypt.",
+        "page": "p.85"
+      }
+    },
+    {
+      "key": "tripoli_syria",
+      "name": "Tripoli (Syria)",
+      "historical_names": [
+        "Atrabulus",
+        "Tarabulus"
+      ],
+      "modern_location": "Lebanon",
+      "type": "port",
+      "lat": 34.44,
+      "lon": 35.85,
+      "coord_confidence": "exact",
+      "role": "One of the capitals of Syria with admirable bazaars, rebuilt two miles inland after its recapture from the Crusaders; seat of some forty Mamluk amirs.",
+      "spices": [],
+      "pages": [
+        "p.88-89"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hisn_al_akrad",
+      "name": "Hisn al-Akrad (Crac des Chevaliers)",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 34.757,
+      "lon": 36.294,
+      "coord_confidence": "exact",
+      "role": "Small hilltop town and former Crusader castle.",
+      "spices": [],
+      "pages": [
+        "p.90"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hims",
+      "name": "Hims (Homs)",
+      "historical_names": [
+        "Emesa"
+      ],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 34.73,
+      "lon": 36.71,
+      "coord_confidence": "exact",
+      "role": "Attractive town with wide bazaars and the tomb of Khalid b. al-Walid.",
+      "spices": [],
+      "pages": [
+        "p.90-91"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hamah",
+      "name": "Hamah",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 35.13,
+      "lon": 36.75,
+      "coord_confidence": "exact",
+      "role": "City on the Orontes with water-wheels and busy markets in its al-Mansuriya suburb; produces much fruit, notably the almond apricot.",
+      "spices": [],
+      "pages": [
+        "p.91-92"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "maarra",
+      "name": "Ma'arrat al-Nu'man",
+      "historical_names": [
+        "al-Ma'arra"
+      ],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 35.64,
+      "lon": 36.67,
+      "coord_confidence": "exact",
+      "role": "Small town whose fig and pistachio orchards supply Cairo and Damascus.",
+      "spices": [],
+      "pages": [
+        "p.92-93"
+      ],
+      "quote": {
+        "text": "orchards are mostly of fig and pistachio, and the fruit is exported thence to Cairo and Damascus",
+        "page": "p.93"
+      }
+    },
+    {
+      "key": "sarmin",
+      "name": "Sarmin",
+      "historical_names": [],
+      "modern_location": "Idlib, Syria",
+      "type": "inland_city",
+      "lat": 35.9,
+      "lon": 36.72,
+      "coord_confidence": "exact",
+      "role": "Olive-growing town making brick soap exported to Cairo and Damascus, perfumed hand soap dyed red and yellow, and fine cotton fabrics known by its name; goods are auctioned by brokers in its bazaars.",
+      "spices": [],
+      "pages": [
+        "p.93-94"
+      ],
+      "quote": {
+        "text": "Brick soap is manufactured there and exported to Cairo and Damascus",
+        "page": "p.93"
+      }
+    },
+    {
+      "key": "aleppo",
+      "name": "Aleppo",
+      "historical_names": [
+        "Halab"
+      ],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 36.2,
+      "lon": 37.16,
+      "coord_confidence": "exact",
+      "role": "Metropolis with spacious wood-roofed bazaars and an unrivalled qaisariya (market hall) encircling the chief mosque; residence of the sultan's viceroy and northern end of the Cairo courier road.",
+      "spices": [],
+      "pages": [
+        "p.94-103",
+        "p.105"
+      ],
+      "quote": {
+        "text": "We journeyed thereafter to the city of Halab [Aleppo], that city of the first magnitude and vast metropolis.",
+        "page": "p.94"
+      }
+    },
+    {
+      "key": "tizin",
+      "name": "Tizin",
+      "historical_names": [],
+      "modern_location": "Idlib, Syria",
+      "type": "inland_city",
+      "lat": 36.18,
+      "lon": 36.7,
+      "coord_confidence": "approx",
+      "role": "Recent town occupied by Turkmens with good bazaars; Gibb corrects the statement that it lies on the Qinnasrin road.",
+      "spices": [],
+      "pages": [
+        "p.103"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "antioch",
+      "name": "Antioch",
+      "historical_names": [
+        "Antakiya"
+      ],
+      "modern_location": "Antakya, Turkey",
+      "type": "inland_city",
+      "lat": 36.2,
+      "lon": 36.16,
+      "coord_confidence": "exact",
+      "role": "Great, densely populated city on the Orontes whose wall Baibars pulled down.",
+      "spices": [],
+      "pages": [
+        "p.103-104"
+      ],
+      "quote": {
+        "text": "I then travelled to the town of Antakiya [Antioch], which is a great and eminent city.",
+        "page": "p.103"
+      }
+    },
+    {
+      "key": "baghras",
+      "name": "Baghras",
+      "historical_names": [
+        "Bughras",
+        "Pagrae"
+      ],
+      "modern_location": "Hatay, Turkey",
+      "type": "inland_city",
+      "lat": 36.425,
+      "lon": 36.225,
+      "coord_confidence": "exact",
+      "role": "Impregnable fortress at the entrance to the land of Sis; its governor's nephew guards the road to the country of the Armenians.",
+      "spices": [],
+      "pages": [
+        "p.104-105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sis",
+      "name": "Sis (Little Armenia)",
+      "historical_names": [
+        "Cilician Armenia"
+      ],
+      "modern_location": "Kozan, Turkey",
+      "type": "region",
+      "lat": 37.44,
+      "lon": 35.81,
+      "coord_confidence": "region",
+      "role": "Country of the Armenians, subjects of al-Malik al-Nasir who pay him tribute; their pure silver dirhams are called baghlis and they manufacture a fabric whose name is corrupt in the manuscripts.",
+      "spices": [],
+      "pages": [
+        "p.104"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "qusair_antioch",
+      "name": "al-Qusair (Cursat)",
+      "historical_names": [
+        "Qal'at al-Zaw"
+      ],
+      "modern_location": "Hatay, Turkey",
+      "type": "inland_city",
+      "lat": 36.07,
+      "lon": 36.18,
+      "coord_confidence": "approx",
+      "role": "Fine fortress south of Antioch.",
+      "spices": [],
+      "pages": [
+        "p.105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "shughr_bakas",
+      "name": "al-Shughr-Bakas",
+      "historical_names": [],
+      "modern_location": "near Jisr al-Shughur, Syria",
+      "type": "inland_city",
+      "lat": 35.83,
+      "lon": 36.3,
+      "coord_confidence": "approx",
+      "role": "Double fortress on a lofty hill above the Orontes.",
+      "spices": [],
+      "pages": [
+        "p.105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sahyun",
+      "name": "Sahyun (Saone)",
+      "historical_names": [],
+      "modern_location": "Latakia governorate, Syria",
+      "type": "inland_city",
+      "lat": 35.596,
+      "lon": 36.057,
+      "coord_confidence": "exact",
+      "role": "Fine town with an excellent citadel.",
+      "spices": [],
+      "pages": [
+        "p.105-106"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "qadmus",
+      "name": "al-Qadmus",
+      "historical_names": [],
+      "modern_location": "Tartus governorate, Syria",
+      "type": "inland_city",
+      "lat": 35.1,
+      "lon": 36.16,
+      "coord_confidence": "exact",
+      "role": "First named of the Isma'ili (Fidawi) castles that Ibn Battuta passed, with al-Mainaqa, al-'Ullaiqa, Masyaf and al-Kahf.",
+      "spices": [],
+      "pages": [
+        "p.106"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "jabala",
+      "name": "Jabala",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "port",
+      "lat": 35.36,
+      "lon": 35.93,
+      "coord_confidence": "exact",
+      "role": "Coastal town with the tomb of Ibrahim b. Ad'ham; at mid-Sha'ban people come from all parts of Syria and a great fair is held outside the town 'in which there is something of every kind'.",
+      "spices": [],
+      "pages": [
+        "p.109-112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "latakia",
+      "name": "Latakia",
+      "historical_names": [
+        "al-Ladhiqiya"
+      ],
+      "modern_location": "Syria",
+      "type": "port",
+      "lat": 35.52,
+      "lon": 35.78,
+      "coord_confidence": "exact",
+      "role": "Ancient town on the sea coast whose harbour, closed by a chain between two towers, is one of the best anchorages in Syria.",
+      "spices": [],
+      "pages": [
+        "p.113-115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "marqab",
+      "name": "al-Marqab (Margat)",
+      "historical_names": [],
+      "modern_location": "near Baniyas, Syria",
+      "type": "inland_city",
+      "lat": 35.15,
+      "lon": 35.95,
+      "coord_confidence": "exact",
+      "role": "Mighty fortress with a suburb where strangers stop but may not enter the citadel.",
+      "spices": [],
+      "pages": [
+        "p.115"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lebanon_mountains",
+      "name": "Mount Lebanon",
+      "historical_names": [
+        "Jabal Lubnan"
+      ],
+      "modern_location": "Lebanon",
+      "type": "region",
+      "lat": 34.2,
+      "lon": 36.0,
+      "coord_confidence": "region",
+      "role": "Fertile range with all manner of fruits, the haunt of recluses.",
+      "spices": [],
+      "pages": [
+        "p.115-116"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "baalbek",
+      "name": "Baalbek",
+      "historical_names": [
+        "Ba'labakk"
+      ],
+      "modern_location": "Lebanon",
+      "type": "inland_city",
+      "lat": 34.006,
+      "lon": 36.21,
+      "coord_confidence": "exact",
+      "role": "Ancient city making dibs (grape paste) and sweetmeats, textiles such as ihrams, nested wooden dishes and spoons, and milk preparations exported to Damascus, one hasty day's journey away.",
+      "spices": [],
+      "pages": [
+        "p.116-117"
+      ],
+      "quote": {
+        "text": "which are exported from it to Damascus",
+        "page": "p.117"
+      }
+    },
+    {
+      "key": "zabdani",
+      "name": "al-Zabdani",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 33.72,
+      "lon": 36.1,
+      "coord_confidence": "exact",
+      "role": "Small village with many fruit-trees where caravans from Baalbek spend the night before reaching Damascus next morning.",
+      "spices": [],
+      "pages": [
+        "p.117"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "damascus",
+      "name": "Damascus",
+      "historical_names": [
+        "Dimashq al-Sham"
+      ],
+      "modern_location": "Syria",
+      "type": "inland_city",
+      "lat": 33.51,
+      "lon": 36.29,
+      "coord_confidence": "exact",
+      "role": "Reached 9 Ramadan 726 (August 1326). Its Umayyad Mosque is ringed by bazaars of coppersmiths, cloth-merchants, jewellers, booksellers, glass-makers, stationers, candle-makers and fruit-sellers; a verse says 'all the world is brought to her bazaars', and an anecdote turns on a broken Chinese porcelain dish. The main highway to the Hijaz, Jerusalem and Egypt leaves it to the south.",
+      "spices": [],
+      "pages": [
+        "p.117-157"
+      ],
+      "quote": {
+        "text": "fallen a Chinese porcelain dish",
+        "page": "p.149"
+      }
+    },
+    {
+      "key": "alexandria",
+      "name": "Alexandria",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "port",
+      "lat": 31.2,
+      "lon": 29.92,
+      "coord_confidence": "exact",
+      "role": "Used here only as the representative Egyptian landing for Sidon's and Beirut's exports to 'the cities of Egypt'; the chapter names no Egyptian port.",
+      "spices": [],
+      "pages": [
+        "p.84-85"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch02_ib_cairo_gaza",
+      "name": "Ibn Battuta: Cairo across the sands to Gaza",
+      "route_kind": "voyage",
+      "waypoints": [
+        "cairo",
+        "bilbais",
+        "salihiya",
+        "qatya",
+        "al_arish",
+        "gaza"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "bilbais",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "bilbais",
+          "to": "salihiya",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "salihiya",
+          "to": "qatya",
+          "mode": "land",
+          "note": "entered the sands; post-stations with khans"
+        },
+        {
+          "from": "qatya",
+          "to": "al_arish",
+          "mode": "land",
+          "note": "stations al-Mutailib, al-Sawada, al-Warrada (order per Gibb)"
+        },
+        {
+          "from": "al_arish",
+          "to": "gaza",
+          "mode": "land",
+          "note": "by al-Kharruba on the frontier near Rafah"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [],
+      "seasonality": "Left Cairo mid-Sha'ban 726 (about 17 July 1326)",
+      "duration": "",
+      "method": "Overland along the Mamluk post-road, lodging at the khan of each station.",
+      "period_label": "July 1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "After one night in Cairo Ibn Battuta set out for Syria by Bilbais and al-Salihiya, crossed the sands by the post-stations and passed the customs post of Qatya, where Maghribis went through without hindrance, to reach Gaza. He lists the stations as al-Sawada, al-Warrada, al-Mutailib, al-'Arish and al-Kharruba and mentions Qatya afterwards; Gibb gives the correct order as Qatya, al-Mutailib, al-Sawada, al-Warrada, al-'Arish, al-Kharruba.",
+      "evidence": "explicit",
+      "pages": [
+        "p.71-73"
+      ],
+      "quotes": [
+        {
+          "text": "From there we went on to the town of Ghazza (Gaza), which is the first of the towns of Syria on the borders of Egypt",
+          "page": "p.73"
+        },
+        {
+          "text": "The old route from Bilbais direct to al-Farama (Pelusium) was superseded at this time by the route here described.",
+          "page": "p.71"
+        }
+      ]
+    },
+    {
+      "key": "ch02_ib_gaza_jerusalem",
+      "name": "Ibn Battuta: Gaza to Hebron, Bethlehem and Jerusalem",
+      "route_kind": "voyage",
+      "waypoints": [
+        "gaza",
+        "hebron",
+        "bethlehem",
+        "jerusalem"
+      ],
+      "legs": [
+        {
+          "from": "gaza",
+          "to": "hebron",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "hebron",
+          "to": "bethlehem",
+          "mode": "land",
+          "note": "by the tomb of Jonah (Halhul, per Gibb)"
+        },
+        {
+          "from": "bethlehem",
+          "to": "jerusalem",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [],
+      "seasonality": "July 1326",
+      "duration": "",
+      "method": "Overland visitation of the sanctuaries of Palestine.",
+      "period_label": "July 1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "From Gaza he travelled to Hebron and its tombs of the Patriarchs, then by the tomb of Jonah and Bethlehem to Jerusalem, where he describes the Sacred Mosque and the Dome of the Rock.",
+      "evidence": "explicit",
+      "pages": [
+        "p.73-80"
+      ],
+      "quotes": [
+        {
+          "text": "I visited also Bait Lahm [Bethlehem], the birthplace of Jesus",
+          "page": "p.77"
+        }
+      ]
+    },
+    {
+      "key": "ch02_ib_palestine_coast",
+      "name": "Ibn Battuta: Jerusalem by Ascalon, Nablus and the coast towns to Tripoli",
+      "route_kind": "voyage",
+      "waypoints": [
+        "jerusalem",
+        "ascalon",
+        "ramla",
+        "nablus",
+        "ajlun",
+        "acre",
+        "tyre",
+        "sidon",
+        "tiberias",
+        "beirut",
+        "tripoli_syria"
+      ],
+      "legs": [
+        {
+          "from": "jerusalem",
+          "to": "ascalon",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "ascalon",
+          "to": "ramla",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "ramla",
+          "to": "nablus",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "nablus",
+          "to": "ajlun",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "ajlun",
+          "to": "acre",
+          "mode": "land",
+          "note": "through the Ghawr and al-Qusair, then along the coast"
+        },
+        {
+          "from": "acre",
+          "to": "tyre",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "tyre",
+          "to": "sidon",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sidon",
+          "to": "tiberias",
+          "mode": "land",
+          "note": "order as printed, doubling back inland from Sidon"
+        },
+        {
+          "from": "tiberias",
+          "to": "beirut",
+          "mode": "land",
+          "note": "with an excursion to Karak Nuh in the Biqa'"
+        },
+        {
+          "from": "beirut",
+          "to": "tripoli_syria",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland; the sequence is a literary arrangement rather than one continuous journey.",
+      "period_label": "narrated under 1326; probably visited c. 1330",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "The narrative takes him from Jerusalem to ruined Ascalon, al-Ramla, Nablus and 'Ajlun, down through the Ghawr to the ruins of Acre and Tyre, then Sidon, Tiberias, Beirut and Tripoli. The order (Sidon, then Tiberias, then Beirut) is kept as printed although it zigzags. Gibb notes that the 'divagations' begin here: in 1326 he must have gone almost directly to Damascus, and these towns were visited later, probably in 1330.",
+      "evidence": "explicit",
+      "pages": [
+        "p.80-88"
+      ],
+      "quotes": [
+        {
+          "text": "I then journeyed along the coast to the town of ‘Akka [Acre], which is lying in ruins.",
+          "page": "p.83"
+        },
+        {
+          "text": "it is clear that he must on this occasion have taken almost a direct route to Damascus, and that his visits to other towns in Palestine and Syria which lay off the direct route took place in later years, probably in 1330",
+          "page": "p.81"
+        }
+      ]
+    },
+    {
+      "key": "ch02_ib_tripoli_aleppo",
+      "name": "Ibn Battuta: Tripoli by Hims, Hamah and Sarmin to Aleppo",
+      "route_kind": "voyage",
+      "waypoints": [
+        "tripoli_syria",
+        "hisn_al_akrad",
+        "hims",
+        "hamah",
+        "maarra",
+        "sarmin",
+        "aleppo"
+      ],
+      "legs": [
+        {
+          "from": "tripoli_syria",
+          "to": "hisn_al_akrad",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "hisn_al_akrad",
+          "to": "hims",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "hims",
+          "to": "hamah",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "hamah",
+          "to": "maarra",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "maarra",
+          "to": "sarmin",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sarmin",
+          "to": "aleppo",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland through the inland towns of northern Syria.",
+      "period_label": "narrated under 1326; probably visited c. 1330",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "From Tripoli he went up to Hisn al-Akrad and on by Hims, Hamah on the Orontes, al-Ma'arra and Sarmin to Aleppo, whose citadel and bazaars are described partly in Ibn Jubair's words. Gibb points out that the governor he names at Aleppo took office only in December 1326, when Ibn Battuta was in Arabia.",
+      "evidence": "explicit",
+      "pages": [
+        "p.90-103"
+      ],
+      "quotes": [
+        {
+          "text": "We journeyed thereafter to the city of Halab [Aleppo], that city of the first magnitude and vast metropolis.",
+          "page": "p.94"
+        }
+      ]
+    },
+    {
+      "key": "ch02_ib_aleppo_latakia",
+      "name": "Ibn Battuta: Aleppo to Antioch, the Armenian frontier and the coast at Latakia",
+      "route_kind": "voyage",
+      "waypoints": [
+        "aleppo",
+        "tizin",
+        "antioch",
+        "baghras",
+        "qusair_antioch",
+        "shughr_bakas",
+        "sahyun",
+        "qadmus",
+        "jabala",
+        "latakia"
+      ],
+      "legs": [
+        {
+          "from": "aleppo",
+          "to": "tizin",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "tizin",
+          "to": "antioch",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "antioch",
+          "to": "baghras",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "baghras",
+          "to": "qusair_antioch",
+          "mode": "land",
+          "note": "by al-'Amq, the plain of Antioch"
+        },
+        {
+          "from": "qusair_antioch",
+          "to": "shughr_bakas",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "shughr_bakas",
+          "to": "sahyun",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "sahyun",
+          "to": "qadmus",
+          "mode": "land",
+          "note": "passing the Isma'ili castles al-Qadmus, al-Mainaqa, al-'Ullaiqa, Masyaf and al-Kahf"
+        },
+        {
+          "from": "qadmus",
+          "to": "jabala",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "jabala",
+          "to": "latakia",
+          "mode": "land",
+          "note": "order as printed; Jabala lies south of Latakia"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Overland between fortresses and coastal towns.",
+      "period_label": "narrated under 1326; probably visited c. 1330",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "From Aleppo he travelled by Tizin to Antioch and the castle of Baghras at the gate of Armenian Sis, then south by the castles of al-Qusair, al-Shughr-Bakas and Sahyun, past the strongholds of the Isma'ili Fidawis, to Jabala and Latakia. Gibb remarks that he can hardly have made the journey in the order described.",
+      "evidence": "explicit",
+      "pages": [
+        "p.103-113"
+      ],
+      "quotes": [
+        {
+          "text": "I then travelled to the town of Antakiya [Antioch], which is a great and eminent city.",
+          "page": "p.103"
+        }
+      ]
+    },
+    {
+      "key": "ch02_ib_latakia_damascus",
+      "name": "Ibn Battuta: Latakia by al-Marqab, Mount Lebanon and Baalbek to Damascus",
+      "route_kind": "voyage",
+      "waypoints": [
+        "latakia",
+        "marqab",
+        "lebanon_mountains",
+        "baalbek",
+        "damascus"
+      ],
+      "legs": [
+        {
+          "from": "latakia",
+          "to": "marqab",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "marqab",
+          "to": "lebanon_mountains",
+          "mode": "land",
+          "note": "the text inserts al-Jabal al-Aqra' (north of Latakia) here, which Gibb calls impossible"
+        },
+        {
+          "from": "lebanon_mountains",
+          "to": "baalbek",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "baalbek",
+          "to": "damascus",
+          "mode": "land",
+          "note": "left Baalbek early the next day"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Ibn Battuta"
+      ],
+      "vessels": [],
+      "seasonality": "Arrived Damascus Thursday 9 Ramadan 726 (Gibb: about 7-9 August 1326)",
+      "duration": "",
+      "method": "Overland; one hasty day from Baalbek to Damascus.",
+      "period_label": "August 1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "The narrative runs from Latakia to the castle of al-Marqab, then al-Jabal al-Aqra', Mount Lebanon and Baalbek, which he entered at nightfall and left next morning to reach Damascus on 9 Ramadan 726. Gibb notes that travelling from Latakia to Lebanon via Mons Casius is impossible and that the stated weekday does not fit the calendar.",
+      "evidence": "explicit",
+      "pages": [
+        "p.115-118"
+      ],
+      "quotes": [
+        {
+          "text": "When I entered Ba‘labakk night was already falling, but I left it early the following day, because of my eager desire to reach Damascus",
+          "page": "p.117"
+        }
+      ]
+    },
+    {
+      "key": "ch02_egypt_syria_road",
+      "name": "Egypt-Syria caravan and post road through Qatya",
+      "route_kind": "trade",
+      "waypoints": [
+        "cairo",
+        "bilbais",
+        "salihiya",
+        "qatya",
+        "al_arish",
+        "gaza"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "bilbais",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "bilbais",
+          "to": "salihiya",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "salihiya",
+          "to": "qatya",
+          "mode": "land",
+          "note": "customs, passport control and search of merchants"
+        },
+        {
+          "from": "qatya",
+          "to": "al_arish",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "al_arish",
+          "to": "gaza",
+          "mode": "land",
+          "note": "frontier at al-Kharruba near Rafah"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "merchants' gold and silver (taxed at 5%, per Gibb)",
+          "merchandise of all kinds",
+          "snow carried to Egypt by the post (Gibb)"
+        ]
+      },
+      "carriers": [
+        "merchants",
+        "Mamluk post couriers",
+        "bedouin road-guards"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Guarded road with a khan, watering-place and shop at every station; zakat and customs levied at Qatya, passports required in both directions, bedouins made responsible for security.",
+      "period_label": "1326 (post system reorganized by Baibars, 1260-77)",
+      "period_start": 1260,
+      "period_end": 1326,
+      "summary": "The road from Cairo to Syria ran by Bilbais and al-Salihiya across the sands of al-Jifar, replacing the older route by al-Farama. At Qatya merchants paid zakat, had their goods examined and baggage searched, yielding 1,000 gold dinars a day; nobody passed either way without a passport, as a precaution against spies from Iraq. Gibb adds that the Mamluk post along it also carried snow to Egypt.",
+      "evidence": "explicit",
+      "pages": [
+        "p.71-73"
+      ],
+      "quotes": [
+        {
+          "text": "their goods are examined, and their baggage most rigorously searched",
+          "page": "p.72"
+        },
+        {
+          "text": "producing the largest yield of all points of entry, and the most harassing for the merchants",
+          "page": "p.72"
+        }
+      ]
+    },
+    {
+      "key": "ch02_nablus_egypt",
+      "name": "Nablus olive oil and carob juice to Egypt",
+      "route_kind": "trade",
+      "waypoints": [
+        "nablus",
+        "gaza",
+        "qatya",
+        "cairo"
+      ],
+      "legs": [
+        {
+          "from": "nablus",
+          "to": "gaza",
+          "mode": "land",
+          "note": "road not stated; drawn along the Gaza-Qatya road described earlier in the chapter"
+        },
+        {
+          "from": "gaza",
+          "to": "qatya",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "qatya",
+          "to": "cairo",
+          "mode": "land",
+          "note": "'Egypt'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "olive oil",
+          "carob juice"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Export of pressed oil and carob juice from the hill country of Palestine.",
+      "period_label": "c. 1326-30",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "Nablus is one of the richest places in Syria for olives and exports olive oil to Egypt and Damascus; the juice pressed from cooked carobs is also exported to Egypt and other parts of Syria. The text gives origin and destination only.",
+      "evidence": "explicit",
+      "pages": [
+        "p.82"
+      ],
+      "quotes": [
+        {
+          "text": "one of the richest places in Syria for olives, and from which olive oil is exported to Egypt and Damascus",
+          "page": "p.82"
+        },
+        {
+          "text": "The juice itself is also exported to Egypt and other parts of Syria.",
+          "page": "p.82"
+        }
+      ]
+    },
+    {
+      "key": "ch02_nablus_damascus",
+      "name": "Nablus olive oil and carob sweet to Damascus",
+      "route_kind": "trade",
+      "waypoints": [
+        "nablus",
+        "damascus"
+      ],
+      "legs": [
+        {
+          "from": "nablus",
+          "to": "damascus",
+          "mode": "land",
+          "note": "road not stated"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "olive oil",
+          "carob sweet"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Regional trade in oil and a sweet made from carob juice.",
+      "period_label": "c. 1326-30",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "Nablus sends its olive oil to Damascus as well as Egypt, and the carob-sweet manufactured there is carried to Damascus and elsewhere.",
+      "evidence": "explicit",
+      "pages": [
+        "p.82"
+      ],
+      "quotes": [
+        {
+          "text": "it too is carried to Damascus and elsewhere",
+          "page": "p.82"
+        }
+      ]
+    },
+    {
+      "key": "ch02_sidon_egypt",
+      "name": "Damascus's port of Sidon: figs, raisins and olive oil to Egypt",
+      "route_kind": "trade",
+      "waypoints": [
+        "damascus",
+        "sidon",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "damascus",
+          "to": "sidon",
+          "mode": "land",
+          "note": "Sidon as chief port for Damascus (Gibb's note)"
+        },
+        {
+          "from": "sidon",
+          "to": "alexandria",
+          "mode": "sea_coastal",
+          "note": "'the cities of Egypt'; no Egyptian port is named, Alexandria is used to draw the line"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "figs",
+          "raisins",
+          "olive oil"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Coastal export of dried fruit and oil by sea to Egypt.",
+      "period_label": "c. 1326-30",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "Sidon on the coast is rich in fruits, and figs, raisins and olive oil are exported from it to the cities of Egypt. Gibb adds that Sidon was the chief port for Damascus at this period. Carriage by sea and the Egyptian landing place are inferred.",
+      "evidence": "explicit",
+      "pages": [
+        "p.84"
+      ],
+      "quotes": [
+        {
+          "text": "figs, raisins and olive oil are exported from it to the cities of Egypt.",
+          "page": "p.84"
+        },
+        {
+          "text": "Sidon was the chief port for Damascus at this period.",
+          "page": "p.84"
+        }
+      ]
+    },
+    {
+      "key": "ch02_beirut_egypt",
+      "name": "Beirut fruit and iron to Egypt",
+      "route_kind": "trade",
+      "waypoints": [
+        "beirut",
+        "alexandria"
+      ],
+      "legs": [
+        {
+          "from": "beirut",
+          "to": "alexandria",
+          "mode": "sea_coastal",
+          "note": "'Egypt'; no port is named, Alexandria is used to draw the line"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "fruit",
+          "iron"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Export from a small port backed by iron mines and pine forest (Gibb).",
+      "period_label": "c. 1326-30",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "Fruit and iron are exported from Beirut to Egypt; Gibb notes the iron mines in the adjacent mountains mentioned by Qalqashandi. Carriage by sea and the Egyptian landing place are inferred.",
+      "evidence": "explicit",
+      "pages": [
+        "p.85"
+      ],
+      "quotes": [
+        {
+          "text": "Fruit and iron are exported from there to Egypt.",
+          "page": "p.85"
+        }
+      ]
+    },
+    {
+      "key": "ch02_north_syria_soap_fruit",
+      "name": "North Syrian soap, figs and pistachios to Damascus and Cairo",
+      "route_kind": "trade",
+      "waypoints": [
+        "sarmin",
+        "maarra",
+        "damascus",
+        "cairo"
+      ],
+      "legs": [
+        {
+          "from": "sarmin",
+          "to": "maarra",
+          "mode": "land",
+          "note": "al-Ma'arra's figs and pistachios join"
+        },
+        {
+          "from": "maarra",
+          "to": "damascus",
+          "mode": "land",
+          "note": "road not stated"
+        },
+        {
+          "from": "damascus",
+          "to": "cairo",
+          "mode": "land",
+          "note": "both Damascus and Cairo are named as markets; drawn through Damascus"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "brick soap",
+          "figs",
+          "pistachios"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Export of olive-oil soap and orchard fruit from the uplands of northern Syria.",
+      "period_label": "c. 1326-30",
+      "period_start": 1326,
+      "period_end": 1330,
+      "summary": "At Sarmin brick soap is manufactured and exported to Cairo and Damascus, alongside perfumed hand soap and fine cotton fabrics; al-Ma'arra's fig and pistachio crop is likewise exported to Cairo and Damascus. Only the markets are named.",
+      "evidence": "explicit",
+      "pages": [
+        "p.93-94"
+      ],
+      "quotes": [
+        {
+          "text": "Brick soap is manufactured there and exported to Cairo and Damascus",
+          "page": "p.93"
+        },
+        {
+          "text": "orchards are mostly of fig and pistachio, and the fruit is exported thence to Cairo and Damascus",
+          "page": "p.93"
+        }
+      ]
+    },
+    {
+      "key": "ch02_baalbek_damascus",
+      "name": "Baalbek caravans to Damascus by al-Zabdani",
+      "route_kind": "trade",
+      "waypoints": [
+        "baalbek",
+        "zabdani",
+        "damascus"
+      ],
+      "legs": [
+        {
+          "from": "baalbek",
+          "to": "zabdani",
+          "mode": "land",
+          "note": "caravans spend the night here"
+        },
+        {
+          "from": "zabdani",
+          "to": "damascus",
+          "mode": "land",
+          "note": "reached the following morning"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "milk preparations",
+          "dibs (grape paste) and sweetmeats",
+          "textiles (ihrams)",
+          "wooden dishes and spoons"
+        ]
+      },
+      "carriers": [
+        "caravans"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "one day if one makes haste; caravans take a night and a morning",
+      "method": "Short-haul caravan supply of a capital from a neighbouring manufacturing town.",
+      "period_label": "1326",
+      "period_start": 1326,
+      "period_end": 1326,
+      "summary": "Baalbek produces many preparations of milk which are exported to Damascus, a day's journey off; caravans break the journey at the village of al-Zabdani. The town also makes dibs and a sweetmeat from it, textiles such as ihrams, and nested wooden vessels and spoons 'that have no equal in the world' (their market is not stated).",
+      "evidence": "explicit",
+      "pages": [
+        "p.116-117"
+      ],
+      "quotes": [
+        {
+          "text": "caravans on leaving Ba‘labakk spend the night at a small village",
+          "page": "p.117"
+        },
+        {
+          "text": "which are exported from it to Damascus",
+          "page": "p.117"
+        }
+      ]
+    },
+    {
+      "key": "ch02_cairo_aleppo_post",
+      "name": "Royal courier road, Cairo to Aleppo",
+      "route_kind": "trade",
+      "waypoints": [
+        "cairo",
+        "gaza",
+        "damascus",
+        "aleppo"
+      ],
+      "legs": [
+        {
+          "from": "cairo",
+          "to": "gaza",
+          "mode": "land",
+          "note": "stages are not named in the anecdote; drawn by the post-road through Gaza"
+        },
+        {
+          "from": "gaza",
+          "to": "damascus",
+          "mode": "land",
+          "note": "implied"
+        },
+        {
+          "from": "damascus",
+          "to": "aleppo",
+          "mode": "land",
+          "note": "five nights by the sultan's courier"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "official despatches"
+        ]
+      },
+      "carriers": [
+        "sultan's couriers (barid)",
+        "pigeon-post"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "five nights by express courier against a month in the usual way",
+      "method": "Mamluk state post with relays; orders and prisoners (Qarasunqur's children) also moved by it, and pigeons carried urgent news to the sultan.",
+      "period_label": "reign of al-Malik al-Nasir",
+      "period_start": 1310,
+      "period_end": 1341,
+      "summary": "In an anecdote about the amir Husam al-Din, al-Malik al-Nasir's courier al-Aqush rides from Cairo to Aleppo in five nights although it is ordinarily a month's journey. Elsewhere the chapter mentions children sent to Cairo 'by the post-service' and news sent by pigeon-post from the Syrian coast. The intermediate stages are not given.",
+      "evidence": "explicit",
+      "pages": [
+        "p.105",
+        "p.108",
+        "p.113"
+      ],
+      "quotes": [
+        {
+          "text": "to Aleppo in five nights",
+          "page": "p.105"
+        }
+      ]
+    },
+    {
+      "key": "ch02_sis_tribute",
+      "name": "Tribute of Armenian Sis to the Mamluk sultan",
+      "route_kind": "tribute",
+      "waypoints": [
+        "sis",
+        "baghras",
+        "aleppo"
+      ],
+      "legs": [
+        {
+          "from": "sis",
+          "to": "baghras",
+          "mode": "land",
+          "note": "the guarded road into the country of the Armenians"
+        },
+        {
+          "from": "baghras",
+          "to": "aleppo",
+          "mode": "land",
+          "note": "seat of the sultan's viceroy; the tribute is owed to al-Malik al-Nasir in Cairo"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "tribute (silver baghli dirhams are the local coin)"
+        ]
+      },
+      "carriers": [
+        "Armenians of Sis"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Tributary relationship enforced by frontier garrisons after repeated Mamluk campaigns (Gibb).",
+      "period_label": "early 14th c.",
+      "period_start": 1300,
+      "period_end": 1330,
+      "summary": "The Armenians of Sis are subjects of al-Malik al-Nasir and pay him tribute; the castle of Baghras stands at the entrance to their land and a Mamluk amir guards the road. The path the tribute took is not described, so the line is implied.",
+      "evidence": "implied",
+      "pages": [
+        "p.104-105"
+      ],
+      "quotes": [
+        {
+          "text": "These are subjects of al-Malik al-Nasir, paying him a tribute, and their dirhams, of pure silver, are known by the name of baghlis",
+          "page": "p.104"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,768 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 4,
+    "label": "Chapter 4",
+    "title": "The Japanese",
+    "pdf_pages": [
+      191,
+      216
+    ],
+    "printed_pages": "scan 191-216",
+    "summary": "Schurz traces the short and troubled trade between Manila and Japan, from the 1580s to its end in 1634. Politics dominate: Hideyoshi's threats, the seizure of the galleon San Felipe at 'Hurando' in 1596, Ieyasu's wish for shipwrights and direct trade with New Spain, Vizcaino's 1611 embassy, Dutch and English rivalry at Hirado, and the persecutions that closed Japan. The trade itself ran both ways: Japanese junks came to Manila at the end of March and of October, free of duties and the pancada, with food, arsenal supplies and luxury silks, screens, lacquer, porcelain and metalwork, much of which went on to America in the galleons; a royal ship and three or four private ones went yearly to the Spanish factory at Nagasaki, and Japan bought Chinese raw silk, dye-woods, deerskins and civet-cats at Manila. After 1634 Japanese goods reached Manila only through Chinese smugglers.",
+    "period_label": "c. 1580-1634 (aftermath to 1667)",
+    "period_start": 1580,
+    "period_end": 1667
+  },
+  "places": [
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Terminus of the Japan trade: Japanese junks came twice a year, free of duties and of the pancada; Chinese raw silk and island products were bought here for Japan; a resident Japanese colony of some two thousand (over three thousand by a 1620 cédula) alarmed the Spaniards.",
+      "spices": [],
+      "pages": [
+        "scan 211",
+        "scan 213",
+        "scan 215"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "nagasaki",
+      "name": "Nagasaki",
+      "historical_names": [],
+      "modern_location": "Japan",
+      "type": "port",
+      "lat": 32.74,
+      "lon": 129.87,
+      "coord_confidence": "exact",
+      "role": "Centre of the Spanish trade in Japan, where according to Kaempfer the Spaniards had a large and flourishing factory; a Manila supply ship was detained here in 1616; friars were crucified nearby in 1596.",
+      "spices": [],
+      "pages": [
+        "scan 193",
+        "scan 205",
+        "scan 211"
+      ],
+      "quote": {
+        "text": "The trade centered at Nagasaki",
+        "page": "scan 211"
+      }
+    },
+    {
+      "key": "hirado",
+      "name": "Hirado (Firando)",
+      "historical_names": [
+        "Firando"
+      ],
+      "modern_location": "Nagasaki Prefecture, Japan",
+      "type": "port",
+      "lat": 33.37,
+      "lon": 129.55,
+      "coord_confidence": "exact",
+      "role": "Port where the Dutch were established before 1600 (other dates cited: 1609, 1611) and which the English reached in 1613; their hostile influence helped end the Spanish trade.",
+      "spices": [],
+      "pages": [
+        "scan 201"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "urado",
+      "name": "Urado (Tosa)",
+      "historical_names": [
+        "Hurando"
+      ],
+      "modern_location": "Kochi Prefecture, Shikoku, Japan",
+      "type": "port",
+      "lat": 33.5,
+      "lon": 133.57,
+      "coord_confidence": "exact",
+      "role": "Japanese port ('Hurando' in the text) where the storm-driven Manila galleon San Felipe took refuge in 1596 and had her cargo confiscated.",
+      "spices": [],
+      "pages": [
+        "scan 193"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kanto",
+      "name": "Kanto ('Quanto')",
+      "historical_names": [
+        "Quanto"
+      ],
+      "modern_location": "Uraga, Kanagawa Prefecture, Japan (representative point)",
+      "type": "region",
+      "lat": 35.24,
+      "lon": 139.72,
+      "coord_confidence": "region",
+      "role": "Port of 'Quanto' offered by Ieyasu to the Spaniards as the site of a factory; used here as the representative point for the east-coast harbours Vizcaino sounded and for the Japanese ships that crossed to New Spain (their port is not named).",
+      "spices": [],
+      "pages": [
+        "scan 197",
+        "scan 203"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "taiwan",
+      "name": "Taiwan (Formosa)",
+      "historical_names": [
+        "Formosa"
+      ],
+      "modern_location": "Taiwan",
+      "type": "island",
+      "lat": 23.7,
+      "lon": 121.0,
+      "coord_confidence": "region",
+      "role": "'The strategical point in that entire region': the governor sent a force to prepare its occupation after the San Felipe affair; the Japanese were said to want it as a way station for conquering Luzon.",
+      "spices": [],
+      "pages": [
+        "scan 195",
+        "scan 197"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "macau",
+      "name": "Macau",
+      "historical_names": [
+        "Macao"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 22.19,
+      "lon": 113.54,
+      "coord_confidence": "exact",
+      "role": "Home port of a Portuguese galleon plundered by the Japanese, which hurt Japan's silk supply.",
+      "spices": [],
+      "pages": [
+        "scan 205"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "New Spain port reached by a Japanese ship in 1611 and by a second some years later, whose cargo was sold before the viceroy's prohibition arrived; departure point of Vizcaino's 1611 embassy; destination of Japanese wares sent on the galleons.",
+      "spices": [],
+      "pages": [
+        "scan 199",
+        "scan 203",
+        "scan 213"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "san_bernardino_strait",
+      "name": "San Bernardino Strait (Embocadero)",
+      "historical_names": [],
+      "modern_location": "between Luzon and Samar, Philippines",
+      "type": "strait",
+      "lat": 12.55,
+      "lon": 124.2,
+      "coord_confidence": "exact",
+      "role": "Galleon exit from the Philippines to the Pacific (added for routing; not named in this chapter).",
+      "spices": [],
+      "pages": [
+        "scan 213"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch04_japan_junks_manila",
+      "name": "Japanese junks to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "nagasaki",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "finely woven silks (kimonos and patterned goods)",
+          "painted screens",
+          "lacquered and japanned articles",
+          "porcelain",
+          "wrought metal goods",
+          "food products",
+          "supplies for the Manila arsenal"
+        ]
+      },
+      "carriers": [
+        "Japanese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "Junks arrived at the end of March and again at the end of October with the favourable monsoons; most Japanese went home after a few weeks.",
+      "duration": "",
+      "method": "Private junk trade; exempt from import duties and from the pancada imposed on the Chinese.",
+      "period_label": "c. 1590-1634 (when not interrupted)",
+      "period_start": 1586,
+      "period_end": 1634,
+      "summary": "Whenever relations were not broken off, Japanese junks came to Manila twice a year with the monsoons. They brought food and arsenal supplies for the colony and luxury silks, screens, lacquer, porcelain and metalwork, and traded more freely than the Chinese or Indian-coast traders: no duties, no pancada. The 1609 law in theory forbade them to come at all. Nagasaki is given as the centre of the trade; the junks' home ports are not otherwise named.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 211",
+        "scan 213"
+      ],
+      "quotes": [
+        {
+          "text": "Japanese trading junks came to Manila at the end of March and again at the end of October of each year with the favorable monsoons",
+          "page": "scan 211"
+        },
+        {
+          "text": "japanned articles porcelain and skilfully wrought metal goods, a luxurious and very profitable merchandise which the Spaniards were most reluctant to",
+          "page": "scan 213"
+        }
+      ]
+    },
+    {
+      "key": "ch04_manila_ships_nagasaki",
+      "name": "Spanish ships from Manila to Nagasaki",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "nagasaki"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "nagasaki",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese raw silk (re-exported from Manila)",
+          "dye-woods",
+          "deerskins",
+          "civet-cats"
+        ]
+      },
+      "carriers": [
+        "Spanish (one royal ship, three or four private vessels a year)",
+        "Japanese junks on the return voyage"
+      ],
+      "vessels": [
+        "ship",
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "One ship a year at the cost of the royal treasury plus private ventures; Spanish factory at Nagasaki. Japan bought Chinese raw silk at Manila because China forbade its own subjects to trade with Japan.",
+      "period_label": "c. 1600-1634",
+      "period_start": 1600,
+      "period_end": 1634,
+      "summary": "A royal ship usually went from Manila to Japan each year, with three or four private vessels, and the trade centred on a Spanish factory at Nagasaki. Goods going to Japan (in these ships and in the returning junks) were Chinese raw silk bought at Manila and island products: dye-woods, deerskins and civet-cats. Relations were uncertain: a ship sent to Nagasaki for supplies in 1616 was detained and came back empty, and the 1624 embassy was refused.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 205",
+        "scan 211",
+        "scan 213"
+      ],
+      "quotes": [
+        {
+          "text": "A ship was usually sent each year to Japan at the expense of the royal treasury, while three or four privately-owned vessels made",
+          "page": "scan 211"
+        },
+        {
+          "text": "Japanese purchases consisted of raw silk that had been carried to Manila by the Chinese and such insular products as",
+          "page": "scan 213"
+        }
+      ]
+    },
+    {
+      "key": "ch04_japanese_wares_acapulco",
+      "name": "Japanese wares re-exported on the Manila galleon",
+      "route_kind": "trade",
+      "waypoints": [
+        "nagasaki",
+        "manila",
+        "san_bernardino_strait",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "san_bernardino_strait",
+          "mode": "sea_coastal",
+          "note": "galleon track out of the Philippines; strait not named in this chapter"
+        },
+        {
+          "from": "san_bernardino_strait",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Japanese silks",
+          "screens",
+          "lacquer ware",
+          "porcelain",
+          "metal goods"
+        ]
+      },
+      "carriers": [
+        "Japanese (to Manila)",
+        "Spanish (galleon)"
+      ],
+      "vessels": [
+        "junk",
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Transshipment at Manila into the Acapulco galleon.",
+      "period_label": "c. 1600-1634",
+      "period_start": 1600,
+      "period_end": 1634,
+      "summary": "The food brought from Japan was eaten in Manila, but large quantities of the fine Japanese manufactures went on to America in the galleons.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 213"
+      ],
+      "quotes": [
+        {
+          "text": "large quantities of the fine, typically Japanese wares were sent to America on the galleons",
+          "page": "scan 213"
+        }
+      ]
+    },
+    {
+      "key": "ch04_macau_japan_silk",
+      "name": "Portuguese silk galleon from Macao to Japan",
+      "route_kind": "trade",
+      "waypoints": [
+        "macau",
+        "nagasaki"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "nagasaki",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk"
+        ]
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Portuguese carrying trade; the text notes only that plundering one such galleon cost Japan its silk supply.",
+      "period_label": "before 1609",
+      "period_start": 1590,
+      "period_end": 1609,
+      "summary": "The Japanese hesitated to attack the Manila galleon Santa Ana in 1609 because plundering a Portuguese galleon from Macao had hurt their own business and left them short of silk. The Japanese port is not named; Nagasaki is used as the destination.",
+      "evidence": "implied",
+      "pages": [
+        "scan 205"
+      ],
+      "quotes": [
+        {
+          "text": "a result which had followed their plundering of a Portuguese galleon from Macao.",
+          "page": "scan 205"
+        },
+        {
+          "text": "with this country and suffer lack of silk.",
+          "page": "scan 205"
+        }
+      ]
+    },
+    {
+      "key": "ch04_san_felipe_1596",
+      "name": "The galleon San Felipe driven to Japan, 1596",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "urado"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "urado",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "rich galleon cargo (confiscated)"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "Driven off course by a series of storms.",
+      "duration": "",
+      "method": "Acapulco-bound galleon forced into a Japanese port; cargo landed under assurances and then seized under a Japanese law giving wrecked or stranded cargoes to the ruler.",
+      "period_label": "1596",
+      "period_start": 1596,
+      "period_end": 1596,
+      "summary": "The Manila galleon San Felipe was driven by storms into the Japanese port of 'Hurando' (Urado), where her cargo was confiscated, apparently on Hideyoshi's orders; friars were crucified near Nagasaki at the same time. The goods were never restored. In 1602 the galleon Espiritu Santo escaped the same fate only by fighting her way out of a harbour she had entered in distress, and in 1609 the Japanese hesitated to attack the Santa Ana.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 193",
+        "scan 195",
+        "scan 205"
+      ],
+      "quotes": [
+        {
+          "text": "one of the Manila galleons, was driven by a series of storms to take refuge in the Japanese port of Hurando.",
+          "page": "scan 193"
+        }
+      ]
+    },
+    {
+      "key": "ch04_formosa_expedition",
+      "name": "Spanish force sent to prepare the occupation of Formosa",
+      "route_kind": "military",
+      "waypoints": [
+        "manila",
+        "taiwan"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "taiwan",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Military expedition sent while an envoy went to Japan after the San Felipe seizure.",
+      "period_label": "c. 1597",
+      "period_start": 1597,
+      "period_end": 1597,
+      "summary": "At the time Navarrete went as envoy to Japan, the governor of the Philippines sent a force to prepare the occupation of Formosa, regarded as the strategic point of the whole region and as the stepping stone the Japanese wanted for an attack on Luzon.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 195",
+        "scan 197"
+      ],
+      "quotes": [
+        {
+          "text": "despatched a force to prepare the occupation of Formosa,the strategical point",
+          "page": "scan 195"
+        }
+      ]
+    },
+    {
+      "key": "ch04_japanese_ships_new_spain",
+      "name": "Japanese ships to New Spain, 1611 and c. 1616-17",
+      "route_kind": "voyage",
+      "waypoints": [
+        "kanto",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "kanto",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "Japanese port of departure not named in the text"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "cargo of Japanese goods (sold at Acapulco)"
+        ]
+      },
+      "carriers": [
+        "Japanese"
+      ],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct Japanese voyages across the Pacific, which the Spaniards refused to allow to become a regular trade.",
+      "period_label": "1611-1617",
+      "period_start": 1611,
+      "period_end": 1617,
+      "summary": "A Japanese ship reached Mexico in 1611 and was bought by the Spaniards for Vizcaino's expedition; Vizcaino then let the Japanese send another, a privilege the King disowned. A second ship did reach Acapulco a few years later and sold its cargo before the viceroy's prohibition arrived. The Japanese were warned on pain of death never to return except by way of the Philippines. The port of departure in Japan is not named; 'Quanto' is used as a stand-in.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 199",
+        "scan 201"
+      ],
+      "quotes": [
+        {
+          "text": "A Japanese ship did nevertheless go to Mexico in 1611 where it was purchased by the Spaniards for use by Sebastian Vizcaino on his expedition to",
+          "page": "scan 199"
+        },
+        {
+          "text": "A second ship actually came to Acapulco a few years later with a cargo of",
+          "page": "scan 199"
+        }
+      ]
+    },
+    {
+      "key": "ch04_vizcaino_embassy_1611",
+      "name": "Vizcaino's embassy from New Spain to Japan, 1611",
+      "route_kind": "voyage",
+      "waypoints": [
+        "acapulco",
+        "kanto"
+      ],
+      "legs": [
+        {
+          "from": "acapulco",
+          "to": "kanto",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "ship (a purchased Japanese vessel)"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Direct voyage from Acapulco decided by a junta in Mexico; embassy combined with a survey of harbours for the use of galleons in distress.",
+      "period_label": "1611",
+      "period_start": 1611,
+      "period_end": 1611,
+      "summary": "Sebastian Vizcaino sailed direct from Acapulco to Japan in 1611 as special envoy. He was to sound the bays and harbours of the east coast as far as 'Cape Sestos' to give the Manila galleons charts of ports of refuge, and asked that galleons bound for Acapulco might enter Japanese ports without seizure or confiscatory duties. The Japanese, prompted by William Adams, read the survey as the prelude to an attack from America and the request was not granted.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 203",
+        "scan 205"
+      ],
+      "quotes": [
+        {
+          "text": "Vizcaino was commissioned to sound the bays and harbors along the east coasts of the Archipelago as far as Cape Sestos.",
+          "page": "scan 203"
+        }
+      ]
+    },
+    {
+      "key": "ch04_law_1609_japanese_excluded",
+      "name": "Law of 1609: Japan trade confined to Spanish ships",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "nagasaki",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Japanese (forbidden)",
+        "Spanish (permitted)"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal law; not enforced, since junks kept coming whenever relations allowed.",
+      "period_label": "1609",
+      "period_start": 1609,
+      "period_end": 1609,
+      "summary": "The Spanish law of 1609 ordered that the Japanese be kept from coming to Manila to trade and that the traffic be carried only in Spanish ships, the Japanese being thought proud, restless and incorrigible. In practice Japanese junks went on visiting Manila with considerable regularity.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 211"
+      ],
+      "quotes": [
+        {
+          "text": "The Spanish law of 1609 expressly ordered that the Japanese be prevented from coming to Manila to trade but confined the operations of the traffic to",
+          "page": "scan 211"
+        }
+      ]
+    },
+    {
+      "key": "ch04_japan_trade_closed_1634",
+      "name": "End of the Japan-Manila trade",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "nagasaki",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Japanese",
+        "Spanish"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Trade suspended by the shogun (1624 embassy refused), reopened by 1632, then closed with the prohibition of trade with Europeans.",
+      "period_label": "1624-1634",
+      "period_start": 1624,
+      "period_end": 1634,
+      "summary": "Schurz dates the abrupt end of the Japan trade to 1634. Hidetada refused a Manila embassy in 1624 and trade was suspended; the seizure of a Japanese junk off Siam (c. 1628) interrupted it again; in 1632 the governor of Nagasaki declared it open once more. In 1634, by Schurz's account, the missionaries were swept away in a massacre following the Shimabara rebellion and further trade with Europeans was forbidden; he sees an anti-foreign return to isolation rather than Dutch incitement. As printed, the text places the post-Shimabara massacre in 1634.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 191",
+        "scan 205",
+        "scan 207",
+        "scan 209"
+      ],
+      "quotes": [
+        {
+          "text": "Farther trade with Europeans was forbidden.",
+          "page": "scan 207"
+        },
+        {
+          "text": "the year 634 the trade of the Filipinas was suppressed by the efforts of the Dutch.",
+          "page": "scan 207"
+        }
+      ]
+    },
+    {
+      "key": "ch04_japanese_goods_via_chinese",
+      "name": "Japanese goods reaching Manila through Chinese smugglers",
+      "route_kind": "trade",
+      "waypoints": [
+        "nagasaki",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "nagasaki",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "indirect, in Chinese vessels; intermediate Chinese ports not named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Japanese goods"
+        ]
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Contraband: after the closing of Japan the Chinese carried on all the illegal trade with Japan and brought its goods to Manila.",
+      "period_label": "after 1634 (e.g. 1667)",
+      "period_start": 1634,
+      "period_end": 1700,
+      "summary": "After the expulsion, isolation was not absolute: some contraband went on, and whatever Japanese goods the Spaniards afterwards imported came by way of the Chinese. A 1667 letter of Governor Salcedo says the Spaniards turned to trade with the Japanese when the China trade was interrupted. The Chinese ports used are not named.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 209"
+      ],
+      "quotes": [
+        {
+          "text": "imported reached them by way of the Chinese who carried on all illegal trade with Japan.",
+          "page": "scan 209"
+        }
+      ]
+    }
+  ]
+}

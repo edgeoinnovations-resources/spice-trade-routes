@@ -1,0 +1,1825 @@
+{
+  "book_id": "villamar_portuguese_merchants",
+  "chapter": {
+    "number": 6,
+    "label": "Chapter 6",
+    "title": "An evolving merchant network",
+    "pdf_pages": [
+      112,
+      130
+    ],
+    "printed_pages": "95-113",
+    "summary": "Villamar reconstructs the Portuguese merchant network that linked Macao and Manila in the 1580s-90s around two heads: Bartolomeu Vaz Landeiro, shipowner of Macao rooted in the Canton-Nagasaki trade, and Diogo Fernandes Vitoria (Diego Hernandez Victoria), merchant and alderman of Manila. A power of attorney of 1580, a letter from Canton of 1584 and the cargo list of the galleon San Martin (1586) show how the partners moved goods: Indian jewels, textiles and slaves via Melaka, spices from Maluku and Ambon, Canton-fair silk through Macao, and Asian goods and gold to Acapulco against American silver. The chapter also sets out Chinese junk traffic from Fujian to Manila, Boyajian's estimates of New Christian capital in the Cape, intra-Asian and Manila trades, Landeiro's part in the 1584 Manila expedition to Maluku, and Pedro de Brito's 1591 voyage from Manila to Macao. Landeiro is also said to have kept agents in Vietnam, Cambodia and Siam, but no route is described for them.",
+    "period_label": "c. 1558-1597 (mainly 1580-1591)",
+    "period_start": 1558,
+    "period_end": 1597
+  },
+  "places": [
+    {
+      "key": "macau",
+      "name": "Macau",
+      "historical_names": [
+        "Macao",
+        "Macan",
+        "Amacon"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 22.19,
+      "lon": 113.54,
+      "coord_confidence": "exact",
+      "role": "Base of Bartolomeu Vaz Landeiro and his 13 partners (power of attorney, 1580); hub for Portuguese ships from India, Melaka and Maluku, for the Canton fair purchases and for the voyages to Japan and the informal trade to Manila.",
+      "spices": [],
+      "pages": [
+        "p.95-97",
+        "p.99-103",
+        "p.108-109"
+      ],
+      "quote": {
+        "text": "Macao continued to be the hub for the arrival of merchant ships commanded by Portuguese from different ports in India, Melaka, and Maluku",
+        "page": "p.100"
+      }
+    },
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Base of Diego Hernandez Victoria; received silk from Macao and Fujian, spices from Maluku and Ambon, Indian goods via Melaka, 20-30 Chinese junks a season, and shipped Asian goods to Acapulco for silver.",
+      "spices": [],
+      "pages": [
+        "p.95-96",
+        "p.100-105",
+        "p.107-108"
+      ],
+      "quote": {
+        "text": "Silk arrived in Manila from various routes, but mainly from Macao and Fujian, to be transported to Acapulco every year",
+        "page": "p.101"
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "Guangzhou (Canton)",
+      "historical_names": [
+        "Canton"
+      ],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "exact",
+      "role": "Canton: seat of the annual fair attended by elected representatives of the Macao merchants (Landeiro among them); Joao Oliveira wrote from here in November 1584 about goods bought at the fair for New Spain and Japan.",
+      "spices": [],
+      "pages": [
+        "p.96",
+        "p.101-102"
+      ],
+      "quote": {
+        "text": "Every year, the Canton Fair (in Guangzhou or Canton city) attracted merchants interested in Chinese products",
+        "page": "p.101"
+      }
+    },
+    {
+      "key": "nagasaki",
+      "name": "Nagasaki",
+      "historical_names": [],
+      "modern_location": "Japan",
+      "type": "port",
+      "lat": 32.74,
+      "lon": 129.87,
+      "coord_confidence": "exact",
+      "role": "Japanese terminus of the Canton/Macao-Japan trade in which Landeiro had been active since the 1570s.",
+      "spices": [],
+      "pages": [
+        "p.96",
+        "p.103"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "kuchinotsu",
+      "name": "Kuchinotsu",
+      "historical_names": [
+        "Kochinotsu"
+      ],
+      "modern_location": "Minamishimabara, Nagasaki Prefecture, Japan",
+      "type": "port",
+      "lat": 32.61,
+      "lon": 130.19,
+      "coord_confidence": "exact",
+      "role": "Japanese port reached by Antonio Garces as captain-major of the Macao voyage in 1582 (spelled Kuchinotsu in the text, Kochinotsu in Table 6.1 and the notes).",
+      "spices": [],
+      "pages": [
+        "p.97-98",
+        "p.111"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "fujian",
+      "name": "Fujian coast",
+      "historical_names": [
+        "Fukien"
+      ],
+      "modern_location": "Fujian, China",
+      "type": "region",
+      "lat": 25.5,
+      "lon": 118.8,
+      "coord_confidence": "region",
+      "role": "Home province of most of the Chinese merchants who rushed to the Manila market; 'natural partners' of the Spaniards as Guangdong was of the Portuguese.",
+      "spices": [],
+      "pages": [
+        "p.100-101"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "india_west_coast",
+      "name": "India (west coast)",
+      "historical_names": [
+        "India"
+      ],
+      "modern_location": "India",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 73.0,
+      "coord_confidence": "region",
+      "role": "'India': origin of Portuguese ships arriving at Macao and of the cotton, slaves, jewels and textiles sent to Hernandez Victoria; proposed destination for Maluku clove in 1583-84; where Landeiro arrived c. 1558.",
+      "spices": [],
+      "pages": [
+        "p.97",
+        "p.100-101",
+        "p.107"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "coromandel",
+      "name": "Coromandel Coast",
+      "historical_names": [],
+      "modern_location": "Tamil Nadu / Andhra Pradesh, India",
+      "type": "region",
+      "lat": 12.0,
+      "lon": 79.9,
+      "coord_confidence": "region",
+      "role": "The notes (after Boyajian) say Garces, Oliveira and other New Christians based in Melaka had connections in the Bengal and Coromandel ports and probably supplied the bulk of Hernandez Victoria's Indian merchandise.",
+      "spices": [],
+      "pages": [
+        "p.111-112"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [
+        "Malacca"
+      ],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Relay through which Indian goods reached Manila (Antonio Garces) and one end of Thome Nieto's Maluku-Melaka link; terminus of the Goa-Cochin-Melaka voyage of the carreira merchants; base of Joao Oliveira.",
+      "spices": [],
+      "pages": [
+        "p.97",
+        "p.100-103",
+        "p.111"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [
+        "Maluco",
+        "Maluku",
+        "Spice Islands"
+      ],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "Maluku / Spice Islands: source of the spices Hernandez Victoria received; scene of the 1584 Manila expedition in which Landeiro and Rodriguez de Figueroa took part.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.100-101",
+        "p.106-108"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ambon",
+      "name": "Ambon",
+      "historical_names": [
+        "Amboina"
+      ],
+      "modern_location": "Maluku, Indonesia",
+      "type": "island",
+      "lat": -3.7,
+      "lon": 128.18,
+      "coord_confidence": "exact",
+      "role": "Island in Maluku whose correspondents sent cargoes of spices to Hernandez Victoria in Manila; he sometimes went to collect them himself.",
+      "spices": [],
+      "pages": [
+        "p.101"
+      ],
+      "quote": {
+        "text": "Other correspondents in Maluku, in particular in the Ambon island, sent cargoes of spices to Hernández Victoria in Manila, who occasionally went in person to collect the products",
+        "page": "p.101"
+      }
+    },
+    {
+      "key": "ternate",
+      "name": "Ternate",
+      "historical_names": [
+        "Terrenate"
+      ],
+      "modern_location": "North Maluku, Indonesia",
+      "type": "production_region",
+      "lat": 0.79,
+      "lon": 127.37,
+      "coord_confidence": "exact",
+      "role": "Its king had seized the main Portuguese stronghold; object of the 're-conquest' expedition from Manila in 1584.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "p.106-107"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "brunei",
+      "name": "Brunei",
+      "historical_names": [
+        "Borneo"
+      ],
+      "modern_location": "Bandar Seri Begawan, Brunei",
+      "type": "port",
+      "lat": 4.94,
+      "lon": 114.95,
+      "coord_confidence": "exact",
+      "role": "A note cites Meilink-Roelofsz for a Melaka-Philippines trade route passing through Borneo, and Jacques de Coutre's 1597 crossing from Melaka to Brunei in a Chinese junk.",
+      "spices": [],
+      "pages": [
+        "p.111"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Guerrero, Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "New Spain terminus of the Manila galleon; the San Martin arrived in December 1586 and was inspected for fraud; Joao de Guzmao received goods here.",
+      "spices": [],
+      "pages": [
+        "p.100-101",
+        "p.103-104"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [
+        "Mexico"
+      ],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "Home of Hernandez Victoria's correspondents (the clerics Diego Caballero Bazan and Francisco de Paz, Francisco Lopez and others); silk from Manila undercut local and European fabric at 'the Mexican end'.",
+      "spices": [],
+      "pages": [
+        "p.101",
+        "p.103-105"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "goa",
+      "name": "Goa",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "port",
+      "lat": 15.5,
+      "lon": 73.83,
+      "coord_confidence": "exact",
+      "role": "Seat of the Estado da India; its merchants invested 1.5 million cruzados in the carreira trade; start of the Goa-Cochin-Melaka voyage.",
+      "spices": [],
+      "pages": [
+        "p.101-102"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "cochin",
+      "name": "Cochin (Kochi)",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "port",
+      "lat": 9.96,
+      "lon": 76.24,
+      "coord_confidence": "exact",
+      "role": "Intermediate port on the carreira merchants' voyage between Goa and Melaka.",
+      "spices": [],
+      "pages": [
+        "p.102"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Landeiro was born in its vicinity; implied European end of the Cape trade.",
+      "spices": [],
+      "pages": [
+        "p.97",
+        "p.102"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "panama_city",
+      "name": "Panama City",
+      "historical_names": [
+        "Panama"
+      ],
+      "modern_location": "Panama",
+      "type": "port",
+      "lat": 8.95,
+      "lon": -79.53,
+      "coord_confidence": "exact",
+      "role": "A ship from Panama arrived at Macao in 1591, causing a controversy that Pedro de Brito was sent from Manila to resolve.",
+      "spices": [],
+      "pages": [
+        "p.108"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch06_canton_nagasaki_landeiro",
+      "name": "Canton-Nagasaki trade of Vaz Landeiro",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "macau",
+        "nagasaki"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "macau",
+          "mode": "river",
+          "note": "Canton fair goods brought down to Macao"
+        },
+        {
+          "from": "macau",
+          "to": "nagasaki",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese merchandise (bought at the Canton fair)"
+        ]
+      },
+      "carriers": [
+        "Portuguese of Macao (Bartolomeu Vaz Landeiro)"
+      ],
+      "vessels": [
+        "ships",
+        "non-official carrier"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Purchase at the Canton fair by the elected representatives of Macao, shipment to Japan under the umbrella of the Estado da India; Landeiro also ran a non-official carrier to the Japanese ports and sent ships only where the Jesuits were welcome",
+      "period_label": "1570s-1580s",
+      "period_start": 1570,
+      "period_end": 1586,
+      "summary": "Landeiro's fortune rested on the Canton-Nagasaki trade, in which he had been active since the 1570s, and he owned a non-official carrier between Macao and the Japanese ports. He once avoided a Japanese port where the Jesuits were not welcome, losing up to 30,000 ducats in merchandise. The 1584 letter of Joao Oliveira lists goods bought at the Canton fair ready to go from Macao to Japan the following year.",
+      "evidence": "explicit",
+      "pages": [
+        "p.96",
+        "p.99-100",
+        "p.102-103"
+      ],
+      "quotes": [
+        {
+          "text": "He had been active since the previous decade in the Canton-​Nagasaki route, and had lent a vessel to help the return of father Alonso Sánchez to Manila in 1583",
+          "page": "p.96"
+        },
+        {
+          "text": "He owned a non-​official carrier between Macao and the Japanese ports, probably in alliance with captains such as António Garcês",
+          "page": "p.99"
+        }
+      ]
+    },
+    {
+      "key": "ch06_macau_kuchinotsu_1582",
+      "name": "Macao-Kuchinotsu voyage of captain-major Antonio Garces (1582)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "macau",
+        "kuchinotsu"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "kuchinotsu",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese (Antonio Garces, captain-major)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Official Japan voyage under a captain-major",
+      "period_label": "1582",
+      "period_start": 1582,
+      "period_end": 1582,
+      "summary": "Antonio Garces, the most important of Landeiro's partners in the 1580 power of attorney and also an associate of Hernandez Victoria, was captain-major of the Macao-Kuchinotsu route in 1582. The text spells the port Kuchinotsu on p.97 and Kochinotsu in Table 6.1 and the notes.",
+      "evidence": "explicit",
+      "pages": [
+        "p.97-98",
+        "p.111"
+      ],
+      "quotes": [
+        {
+          "text": "who in 1582 was captain major of the route Macao–​Kuchinotsu, and also associate of Diego Hernández Victoria",
+          "page": "p.97"
+        }
+      ]
+    },
+    {
+      "key": "ch06_sanchez_macau_manila_1583",
+      "name": "Landeiro's ship carries Alonso Sanchez from Macao to Manila (1583)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "macau",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese merchandise (the author's speculation)"
+        ]
+      },
+      "carriers": [
+        "Portuguese of Macao (captain Sebastiao Jorge Moxar for Vaz Landeiro)"
+      ],
+      "vessels": [
+        "ship (called a junk in Governor Ronquillo's letter)"
+      ],
+      "seasonality": "Departed Macao in February 1583",
+      "duration": "",
+      "method": "Vessel lent by Landeiro to return the Jesuit envoy; the captain carried a power of attorney and letters from Valignano and the captain-major of Macao",
+      "period_label": "1583",
+      "period_start": 1583,
+      "period_end": 1583,
+      "summary": "Landeiro lent a vessel, commanded by his nephew Bastiao Jorge, to take Father Alonso Sanchez back to Manila in 1583 after Chinese hostility forced him out of Macao. Villamar treats the voyage as the implicit inauguration of the informal Macao-Manila trade and speculates that the captain also brought Chinese goods to sell.",
+      "evidence": "explicit",
+      "pages": [
+        "p.96-97",
+        "p.99",
+        "p.109"
+      ],
+      "quotes": [
+        {
+          "text": "This voyage can be considered as the implicit inauguration of the informal trade between Macao and Manila",
+          "page": "p.96"
+        },
+        {
+          "text": "It is possible to speculate that he also brought Chinese merchandises to sell in Manila",
+          "page": "p.97"
+        }
+      ]
+    },
+    {
+      "key": "ch06_landeiro_frigate_1584",
+      "name": "Landeiro's frigate between Macao and Manila (1584)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "macau",
+        "manila",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese of Macao (Bartolomeu Vaz Landeiro)"
+      ],
+      "vessels": [
+        "frigate"
+      ],
+      "seasonality": "The frigate reached Macao on 2 May 1584",
+      "duration": "",
+      "method": "Private shipowner carrying Spanish officials; opening for trade",
+      "period_label": "1584",
+      "period_start": 1584,
+      "period_end": 1584,
+      "summary": "In 1584 Landeiro made his first known trip to Manila, bringing Captain Francisco de Mercado of the detained galleon San Juan Bautista, and returned to China on his frigate with Alonso Sanchez and the royal factor Juan Bautista Roman, sent to negotiate the galleon's release. The book dates this trip 'two years later, in 1584' immediately after discussing the 1583 voyage, and elsewhere calls the 1582-1584 trade 'official' although it has just called it informal.",
+      "evidence": "explicit",
+      "pages": [
+        "p.99",
+        "p.102-103"
+      ],
+      "quotes": [
+        {
+          "text": "Landeiro returned on his frigate to China in 1584 with Alonso Sánchez and Bautista Román",
+          "page": "p.103"
+        }
+      ]
+    },
+    {
+      "key": "ch06_fujian_junks_manila",
+      "name": "Chinese junks from Fujian to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "fujian",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "fujian",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk",
+          "Chinese merchandise",
+          "American silver (return)"
+        ]
+      },
+      "carriers": [
+        "Chinese merchants, mainly of Fujian"
+      ],
+      "vessels": [
+        "Chinese vessels of 25 to 350 tons (note)"
+      ],
+      "seasonality": "Every season",
+      "duration": "",
+      "method": "Private Chinese trade drawn by American silver, with the tacit approval of the regional Chinese authorities",
+      "period_label": "1580s-1590s",
+      "period_start": 1567,
+      "period_end": 1600,
+      "summary": "While the Portuguese kept their privileged relations with Guangdong, the merchants of Fujian became the natural partners of the Spaniards at Manila, drawn by American silver. Contemporary sources, including Dutch ones, put the traffic at 20 to 30 Chinese vessels a season; a note dates the opening to the partial lifting of the maritime ban under the Longqing emperor (1567-1572).",
+      "evidence": "explicit",
+      "pages": [
+        "p.100-101",
+        "p.110"
+      ],
+      "quotes": [
+        {
+          "text": "indicate that between 20 and 30 Chinese vessels arrived at Manila every season",
+          "page": "p.100"
+        },
+        {
+          "text": "the merchants of Fujian evolved to be the natural partners of the Spaniards in Manila",
+          "page": "p.100"
+        }
+      ]
+    },
+    {
+      "key": "ch06_india_melaka_macau_ships",
+      "name": "Portuguese ships from India and Melaka to Macao",
+      "route_kind": "trade",
+      "waypoints": [
+        "india_west_coast",
+        "cape_comorin",
+        "strait_of_malacca",
+        "melaka",
+        "singapore_strait",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "india_west_coast",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [
+        "merchant ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Estado da India shipping converging on Macao",
+      "period_label": "1580s-1590s",
+      "period_start": 1580,
+      "period_end": 1600,
+      "summary": "Macao remained the hub at which Portuguese-commanded merchant ships arrived from different ports in India and from Melaka. The text names only the origins, not the intermediate course, which is inferred here.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100"
+      ],
+      "quotes": [
+        {
+          "text": "Macao continued to be the hub for the arrival of merchant ships commanded by Portuguese from different ports in India, Melaka, and Maluku",
+          "page": "p.100"
+        }
+      ]
+    },
+    {
+      "key": "ch06_maluku_macau_ships",
+      "name": "Portuguese ships from Maluku to Macao",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [
+        "merchant ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1580s-1590s",
+      "period_start": 1580,
+      "period_end": 1600,
+      "summary": "The same sentence lists Maluku among the places from which Portuguese-commanded ships arrived at Macao. No cargo is specified.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100"
+      ],
+      "quotes": [
+        {
+          "text": "Macao continued to be the hub for the arrival of merchant ships commanded by Portuguese from different ports in India, Melaka, and Maluku",
+          "page": "p.100"
+        }
+      ]
+    },
+    {
+      "key": "ch06_canton_silk_macau_manila_acapulco",
+      "name": "Canton-fair silk via Macao and Manila to Acapulco",
+      "route_kind": "trade",
+      "waypoints": [
+        "guangzhou",
+        "macau",
+        "manila",
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "macau",
+          "mode": "river",
+          "note": ""
+        },
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": "Manila galleon"
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silk (raw silk and silken cloth)"
+        ]
+      },
+      "carriers": [
+        "Portuguese of Macao",
+        "Manila galleon"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "Canton fair every year; galleon to Acapulco every year",
+      "duration": "",
+      "method": "Elected Macao representatives buy at the Canton fair with pooled capital; silk is transshipped at Manila onto the galleon",
+      "period_label": "1580s-1590s",
+      "period_start": 1580,
+      "period_end": 1600,
+      "summary": "Macao merchants elected representatives (Landeiro among the 'eleitos de Cantao') to buy at the annual Canton fair. Silk reached Manila mainly from Macao and Fujian and went on every year to Acapulco, where its low price crowded out Mexican silk and European fabrics.",
+      "evidence": "explicit",
+      "pages": [
+        "p.101"
+      ],
+      "quotes": [
+        {
+          "text": "Silk arrived in Manila from various routes, but mainly from Macao and Fujian, to be transported to Acapulco every year",
+          "page": "p.101"
+        },
+        {
+          "text": "At the Mexican end, the low price of silk crowded out the local production of the fabric and reduced the competitiveness of the product sold from Europe to the colonies",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_india_melaka_manila_garces",
+      "name": "Indian jewels, textiles and slaves to Manila via Melaka (Antonio Garces)",
+      "route_kind": "trade",
+      "waypoints": [
+        "coromandel",
+        "strait_of_malacca",
+        "melaka",
+        "singapore_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "coromandel",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "from 'different parts of India' (Bengal and Coromandel connections per the notes)"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "diamonds",
+          "rubies",
+          "seed pearl",
+          "earrings",
+          "carpets",
+          "slaves",
+          "cotton"
+        ]
+      },
+      "carriers": [
+        "Portuguese New Christians (Antonio Garces, Joao Oliveira and partners at Melaka)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Consignment between partners holding mutual powers of attorney",
+      "period_label": "1580s-1590s",
+      "period_start": 1580,
+      "period_end": 1597,
+      "summary": "Hernandez Victoria dealt in high-value goods - diamonds, rubies, seed pearl, earrings, carpets, slaves and cotton from different parts of India - sent to him via Melaka by captain-major Antonio Garces. The text says only 'different parts of India'; a note adds that the Melaka partners had connections in the Bengal and Coromandel ports, which is why the Coromandel coast is used as the starting point here.",
+      "evidence": "explicit",
+      "pages": [
+        "p.101",
+        "p.111-112"
+      ],
+      "quotes": [
+        {
+          "text": "such as diamonds, rubies, and seed pearl, earrings, carpets, slaves and cotton from different parts of India, sent to him via Melaka",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_melaka_maluku_manila_nieto",
+      "name": "Maluku-Melaka link of Thome Nieto feeding Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "melaka",
+        "singapore_strait",
+        "moluccas",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "moluccas",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "moluccas",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "spices (not specified)",
+          "textiles from India",
+          "gold",
+          "jewels",
+          "slaves"
+        ]
+      },
+      "carriers": [
+        "Portuguese (Thome Nieto)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Correspondent operating the Maluku-Melaka link forwards spices and Indian goods to a partner at Manila",
+      "period_label": "1580s-1590s",
+      "period_start": 1580,
+      "period_end": 1597,
+      "summary": "Hernandez Victoria received spices via Maluku and also Indian textiles, gold, jewels and slaves thanks to Thome Nieto, who operated the Maluku-Melaka link. The text does not say how the goods travelled on to Manila; the order of waypoints (Indian goods from Melaka to Maluku, then to Manila) is an inference.",
+      "evidence": "implied",
+      "pages": [
+        "p.101",
+        "p.111"
+      ],
+      "quotes": [
+        {
+          "text": "Alternatively, he received spices via Maluku, but also products from India, such as textiles, gold and jewels, and slaves, thanks to Thomé Nieto, who operated the link Maluku",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_melaka_borneo_philippines",
+      "name": "Melaka-Borneo-Philippines route (Meilink-Roelofsz, in a note)",
+      "route_kind": "trade",
+      "waypoints": [
+        "melaka",
+        "singapore_strait",
+        "brunei",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "brunei",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "brunei",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "products of Borneo and the Philippines taken to the Melaka market"
+        ]
+      },
+      "carriers": [
+        "inhabitants of Borneo",
+        "'Philippinos'",
+        "Chinese junk (de Coutre, 1597)"
+      ],
+      "vessels": [
+        "junk"
+      ],
+      "seasonality": "Voyages out and back timed to the appropriate monsoon winds",
+      "duration": "",
+      "method": "Local traders carrying their products to the Melaka market",
+      "period_label": "16th c. (crossing attested 1597)",
+      "period_start": 1500,
+      "period_end": 1597,
+      "summary": "A note cites Meilink-Roelofsz for a trade route between Melaka and the Philippines passing through Borneo, used by the people of Borneo and the pre-Spanish Filipinos to carry their products to the Melaka market with the monsoons. Jacques de Coutre's 1597 passage from Melaka to Brunei in a Chinese junk is given as confirmation.",
+      "evidence": "explicit",
+      "pages": [
+        "p.111"
+      ],
+      "quotes": [
+        {
+          "text": "Jacques de Coutre travelled in 1597 from Melaka to what is now Bandar Seri Begawan, Brunei, in a Chinese junk",
+          "page": "p.111"
+        }
+      ]
+    },
+    {
+      "key": "ch06_ambon_manila_spices",
+      "name": "Spice cargoes from Ambon to Manila",
+      "route_kind": "trade",
+      "waypoints": [
+        "ambon",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "ambon",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "spices (not specified; clove is named among Hernandez Victoria's main lines of business)"
+        ]
+      },
+      "carriers": [
+        "Portuguese correspondents in Maluku",
+        "Diego Hernandez Victoria in person"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Consignment by correspondents; sometimes collected in person",
+      "period_label": "1580s-1590s",
+      "period_start": 1580,
+      "period_end": 1597,
+      "summary": "Correspondents in Maluku, particularly on Ambon, sent cargoes of spices to Hernandez Victoria in Manila, and he occasionally went in person to collect them. The spices are not named here, though Boyajian ranks clove third in his business after raw silk and silken cloth.",
+      "evidence": "explicit",
+      "pages": [
+        "p.101"
+      ],
+      "quotes": [
+        {
+          "text": "Other correspondents in Maluku, in particular in the Ambon island, sent cargoes of spices to Hernández Victoria in Manila, who occasionally went in person to collect the products",
+          "page": "p.101"
+        },
+        {
+          "text": "The bulk of his business was basically raw silk and silken cloth, followed by clove, slaves, and cotton cloth",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_manila_macau_hv_dealings",
+      "name": "Hernandez Victoria's dealings between Manila and Macao",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves"
+        ],
+        "other": [
+          "pesos (silver)",
+          "Chinese and Japanese products (return)",
+          "gold (return, if cheap)"
+        ]
+      },
+      "carriers": [
+        "Portuguese (Hernandez Victoria, Jorge Moxar, Antonio Pereira, Joao Oliveira)"
+      ],
+      "vessels": [
+        "frigates"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Partners buy at Macao on Hernandez Victoria's account; clove and pesos advanced from Manila; gold bought in China and the proceeds remitted on to Melaka",
+      "period_label": "1580s-1597",
+      "period_start": 1580,
+      "period_end": 1597,
+      "summary": "Via Macao Hernandez Victoria dealt in Chinese and Japanese products with Landeiro and others. His account book recorded four bushels of clove and 100 pesos handed to Bastiao Jorge Moxar to buy merchandise in Macao, and Oliveira's 1584 letter asks him to send gold to China on one of his frigates and to forward money to Melaka by any ship going there.",
+      "evidence": "explicit",
+      "pages": [
+        "p.101",
+        "p.103-104",
+        "p.110"
+      ],
+      "quotes": [
+        {
+          "text": "for four bushels of clove and 100 pesos given by Hernández Victoria to Jorge Moxar for buying merchandise in Macao",
+          "page": "p.110"
+        },
+        {
+          "text": "Via Macao, he was in contact with the traders of Chinese and Japanese products, in connection with several partners, particularly Bartolomeu Vaz Landeiro",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_hv_galleon_asian_goods",
+      "name": "Hernandez Victoria's shipments on the Manila galleon",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves"
+        ],
+        "other": [
+          "raw silk",
+          "silken cloth",
+          "slaves",
+          "cotton cloth"
+        ]
+      },
+      "carriers": [
+        "Portuguese New Christians of Manila (Diego Hernandez Victoria)",
+        "Manila galleon"
+      ],
+      "vessels": [
+        "galleons"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Asian goods sent to partners in New Spain against silver; part-ownership of galleons",
+      "period_label": "1580s-1597",
+      "period_start": 1580,
+      "period_end": 1597,
+      "summary": "Hernandez Victoria was an active shipper on the galleon to New Spain and owned some of the galleons, sending Asian products in exchange for silver. Boyajian estimates that he and other New Christians put 450,000 cruzados of silver a year into the Manila trade (at least 30 per cent of it), the bulk in raw silk and silken cloth, then clove, slaves and cotton cloth.",
+      "evidence": "explicit",
+      "pages": [
+        "p.101-102"
+      ],
+      "quotes": [
+        {
+          "text": "he was an active participant in the cargo of the Manila Galleon to New Spain, owning some of the galleons that made voyages across the Pacific, and sending Asian products in exchange for silver",
+          "page": "p.101"
+        }
+      ]
+    },
+    {
+      "key": "ch06_silver_new_spain_manila",
+      "name": "American silver to Manila financing intra-Asian trade",
+      "route_kind": "trade",
+      "waypoints": [
+        "mexico_city",
+        "acapulco",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "mexico_city",
+          "to": "acapulco",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver"
+        ]
+      },
+      "carriers": [
+        "Manila galleon",
+        "Portuguese New Christian investors"
+      ],
+      "vessels": [
+        "galleons"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Returns in silver reinvested in intra-Asian business; arbitrage of silver against gold",
+      "period_label": "1580s-1597",
+      "period_start": 1580,
+      "period_end": 1597,
+      "summary": "Silver from New Spain was the key to the Chinese rush to Manila and the capital Hernandez Victoria used to finance his intra-Asian trade. Viceroy Villamanrique (1587) urged stricter regulation of the silver going to Asia because it would hurt trade with Spain. The text names New Spain; Mexico City and Acapulco are the points it gives for his partners.",
+      "evidence": "explicit",
+      "pages": [
+        "p.100-102",
+        "p.104"
+      ],
+      "quotes": [
+        {
+          "text": "The key to this human and commercial flow was indeed American silver",
+          "page": "p.100"
+        },
+        {
+          "text": "The viceroy recommended a stricter regulation of the trade and the silver going to Asia because this would affect the trade with Spain",
+          "page": "p.104"
+        }
+      ]
+    },
+    {
+      "key": "ch06_san_juan_bautista_cargo",
+      "name": "Hernandez Victoria's cargo on the San Juan Bautista: Manila, Macao, Acapulco",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "macau",
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "macau",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "white incense"
+        ],
+        "other": [
+          "garments (ropa)",
+          "merchandise bought at the Canton fair"
+        ]
+      },
+      "carriers": [
+        "Spanish galleon San Juan Bautista",
+        "Portuguese shippers (Hernandez Victoria, Oliveira)"
+      ],
+      "vessels": [
+        "galleon"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Consignment to partners in Acapulco and Mexico City, accompanied by a supercargo (Antonio Pereira); damaged bales inventoried before a notary",
+      "period_label": "1583-1585",
+      "period_start": 1583,
+      "period_end": 1585,
+      "summary": "The galleon carrying Hernandez Victoria's goods to New Spain ran aground on the Chinese coast, was partly looted and was held at Macao from 1583; after months of dispute over jurisdiction it was allowed to proceed. Oliveira recovered two bales of garments and a box of white incense, and his letter lists merchandise bought at the Canton fair ready to be sent from Macao to New Spain; the consignees were Diego Caballero Bazan, Joao de Guzmao at Acapulco and Francisco Lopez in Mexico City.",
+      "evidence": "explicit",
+      "pages": [
+        "p.102-104"
+      ],
+      "quotes": [
+        {
+          "text": "The merchandise shipped by Diego Hernández Victoria to Acapulco was destined for Diogo Cavaleiro Baçao (Diego Caballero Bazán) and other partners",
+          "page": "p.103"
+        },
+        {
+          "text": "Oliveira recovered two bales with garments (the generic ropa) and a box with white incense given to him by Diogo Desamudio (de Çamudio or Zamudio)",
+          "page": "p.103"
+        }
+      ]
+    },
+    {
+      "key": "ch06_san_martin_1586",
+      "name": "Galleon San Martin, Manila to Acapulco (1586)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "white incense"
+        ],
+        "other": [
+          "boxes of spices (unspecified, restricted for New Spain)",
+          "clothes (ropa, mantas)",
+          "silks",
+          "wax",
+          "gold ingots (tejos, taels)",
+          "a live civet cat",
+          "unregistered ducats"
+        ]
+      },
+      "carriers": [
+        "Manila merchants (Diego Hernandez Victoria, Pedro de Brito and others)"
+      ],
+      "vessels": [
+        "galleon San Martin"
+      ],
+      "seasonality": "Arrived at Acapulco in December 1586",
+      "duration": "",
+      "method": "Prior agreements, personal or by proxy, with consignees; gold-for-silver arbitrage; inspection by the viceroy for customs fraud",
+      "period_label": "1586-1587",
+      "period_start": 1586,
+      "period_end": 1587,
+      "summary": "The San Martin reached Acapulco in December 1586 with 194 packages, 24 of them (over 10 per cent by value) sent by Hernandez Victoria to the clerics Diego Caballero Bazan and Francisco de Paz and other Mexican partners. The viceroy's inspection found more than 25,000 unregistered ducats and boxes of spices whose shipment to New Spain was restricted, and led him to recommend stricter rules, a step towards the Permission of 1593.",
+      "evidence": "explicit",
+      "pages": [
+        "p.104-105"
+      ],
+      "quotes": [
+        {
+          "text": "Among the 194 packages carried by the galleon, Hernández Victoria sent 24 bundles, representing more than 10 per cent of the ship’s total cargo by value",
+          "page": "p.104"
+        },
+        {
+          "text": "The inspection found more than 25,000 unregistered ducats and boxes of spices that had restrictions on being shipped to New Spain",
+          "page": "p.104"
+        }
+      ]
+    },
+    {
+      "key": "ch06_goa_cochin_melaka_carreira",
+      "name": "Voyage between Goa, Cochin and Melaka",
+      "route_kind": "trade",
+      "waypoints": [
+        "goa",
+        "cochin",
+        "cape_comorin",
+        "strait_of_malacca",
+        "melaka"
+      ],
+      "legs": [
+        {
+          "from": "goa",
+          "to": "cochin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cochin",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "melaka",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese New Christian carreira merchants (Joao Oliveira and his brother, Duarte Gomes Solis and others)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1580s",
+      "period_start": 1580,
+      "period_end": 1600,
+      "summary": "Citing Boyajian, the chapter says Joao Oliveira lived in Goa from the 1580s and then moved to Melaka, and that he and his brother were associated with prominent carreira merchants in the voyage between Goa, Cochin and Melaka. No cargo is given.",
+      "evidence": "explicit",
+      "pages": [
+        "p.102"
+      ],
+      "quotes": [
+        {
+          "text": "other prominent carreira merchants” in the voyage between Goa, Cochin and Melaka",
+          "page": "p.102"
+        }
+      ]
+    },
+    {
+      "key": "ch06_cape_trade_new_christians",
+      "name": "Cape trade (carreira) financed by New Christians",
+      "route_kind": "trade",
+      "waypoints": [
+        "goa",
+        "cape_of_good_hope",
+        "lisbon"
+      ],
+      "legs": [
+        {
+          "from": "goa",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "lisbon",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese New Christian merchants of Goa"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Investment of circulating capital: 1.5 of 2.0 million cruzados in the Cape trade",
+      "period_label": "1580-1640 (Boyajian)",
+      "period_start": 1580,
+      "period_end": 1640,
+      "summary": "According to Boyajian, New Christians controlled 75 per cent of the Cape trade (1.5 of 2.0 million cruzados) and at least 30 per cent of the Manila trade, the Cape route, intra-Asian trade and the Manila galleon being interdependent enterprises. The text names Goa's merchants and 'the route of Cape' but not the European terminus, so Lisbon is implied. The book's own arithmetic is loose: it calls the 1.5 million the Goa merchants' investment 'in the Estado da India' and gives 1.9 million as the Asian total.",
+      "evidence": "implied",
+      "pages": [
+        "p.101-102"
+      ],
+      "quotes": [
+        {
+          "text": "Christians controlled “75 percent of the Cape Trade (1.5 million out of 2.0 million cruzados)",
+          "page": "p.102"
+        }
+      ]
+    },
+    {
+      "key": "ch06_maluku_expedition_1584",
+      "name": "Manila expedition to Maluku with Vaz Landeiro (1584)",
+      "route_kind": "military",
+      "waypoints": [
+        "macau",
+        "manila",
+        "ternate"
+      ],
+      "legs": [
+        {
+          "from": "macau",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "ternate",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "rice, gunpowder, ropes, nails, planks and other supplies"
+        ]
+      },
+      "carriers": [
+        "Castilians of Manila",
+        "Bartolomeu Vaz Landeiro (two armed ships)",
+        "Esteban Rodriguez de Figueroa"
+      ],
+      "vessels": [
+        "frigates",
+        "ships"
+      ],
+      "seasonality": "The Portuguese captain could hold out until the end of October or November",
+      "duration": "",
+      "method": "Relief force requested by the Portuguese captain of Maluku; Landeiro paid for a ship and maintained soldiers at his own cost",
+      "period_label": "1583-1584",
+      "period_start": 1583,
+      "period_end": 1584,
+      "summary": "With the king of Ternate holding the main stronghold, the Portuguese captain Diego Azambuja asked Manila for 1,000 men; the governor sent 100 soldiers with five frigates, and Landeiro, who had come from Macao with two well-armed ships, took part in (and was proposed to command) the 1584 campaign, which he later said ruined him. Hernandez Victoria supplied 120 bushels of rice for the shipyard workers. The text is inconsistent on the force (100 soldiers and five frigates; a planned 400 men and 1,000 'friendly Indians') and dates Santiago de Vera's term 1584-1589 here but 1584-1590 in chapter 7.",
+      "evidence": "explicit",
+      "pages": [
+        "p.99-100",
+        "p.106-108"
+      ],
+      "quotes": [
+        {
+          "text": "The governor sent 100 soldiers with five frigates",
+          "page": "p.107"
+        },
+        {
+          "text": "who came here from Macan through the agency of Governor Diego Ronquillo and remained here to protect this land with two ships, well equipped with artillery",
+          "page": "p.108"
+        }
+      ]
+    },
+    {
+      "key": "ch06_maluku_clove_india_proposal",
+      "name": "Proposed clove shipments from Maluku to India for Manila's account",
+      "route_kind": "trade",
+      "waypoints": [
+        "ternate",
+        "strait_of_malacca",
+        "cape_comorin",
+        "india_west_coast"
+      ],
+      "legs": [
+        {
+          "from": "ternate",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "cape_comorin",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "india_west_coast",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "people of Manila (proposed)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Proposal by the Portuguese captain of Maluku to open the clove trade to India as a business of the people of Manila",
+      "period_label": "1583-1584",
+      "period_start": 1583,
+      "period_end": 1584,
+      "summary": "Besides asking for troops, Captain Azambuja proposed commercial measures such as sending clove from Maluku to India as a business of the people of Manila. It is a proposal only; the course between Maluku and India is not described and is inferred here.",
+      "evidence": "explicit",
+      "pages": [
+        "p.107"
+      ],
+      "quotes": [
+        {
+          "text": "he proposed commercial actions such as sending clove from the Maluku to India, as a business of the people of Manila",
+          "page": "p.107"
+        }
+      ]
+    },
+    {
+      "key": "ch06_brito_manila_macau_1591",
+      "name": "Pedro de Brito's voyage from Manila to Macao (1591)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (Pedro de Brito, alderman of Manila)"
+      ],
+      "vessels": [
+        "galleon Nuestra Senora de la Concepcion"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Official mission ordered by Governor Gomez Perez Dasmarinas",
+      "period_label": "1591",
+      "period_start": 1591,
+      "period_end": 1591,
+      "summary": "Pedro de Brito stated that in 1591 he went from Manila to Macao as captain of the galleon Nuestra Senora de la Concepcion, on the governor's orders, to settle a controversy over a ship that had arrived at Macao from Panama. Macao merchants including Antonio Garces and Francisco Vaz supported his account.",
+      "evidence": "explicit",
+      "pages": [
+        "p.108-109"
+      ],
+      "quotes": [
+        {
+          "text": "Pedro de Brito declared that he went that year from Manila to Macao as captain of the galleon, Nuestra Señora de la Concepción, ordered by the governor, Gomez Perez Dasmariñas",
+          "page": "p.108"
+        }
+      ]
+    },
+    {
+      "key": "ch06_panama_macau_ship_1591",
+      "name": "Ship from Panama to Macao (1591)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "panama_city",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "panama_city",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Unauthorised trans-Pacific arrival that caused a controversy",
+      "period_label": "1591",
+      "period_start": 1591,
+      "period_end": 1591,
+      "summary": "The chapter mentions in passing a ship that arrived at Macao from Panama, the cause of the controversy Pedro de Brito helped to solve in 1591. Nothing is said of its cargo or course.",
+      "evidence": "explicit",
+      "pages": [
+        "p.108"
+      ],
+      "quotes": [
+        {
+          "text": "contribution, back in 1591, to solve a controversy with a ship that arrived at Macao from Panama",
+          "page": "p.108"
+        }
+      ]
+    },
+    {
+      "key": "ch06_landeiro_lisbon_macau",
+      "name": "Vaz Landeiro's passage from Lisbon to India and Macao",
+      "route_kind": "migration",
+      "waypoints": [
+        "lisbon",
+        "cape_of_good_hope",
+        "india_west_coast",
+        "cape_comorin",
+        "strait_of_malacca",
+        "singapore_strait",
+        "macau"
+      ],
+      "legs": [
+        {
+          "from": "lisbon",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "india_west_coast",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "india_west_coast",
+          "to": "cape_comorin",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_comorin",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "macau",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese (Bartolomeu Vaz Landeiro)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Individual migration of a merchant who became one of the first European residents of Macao",
+      "period_label": "c. 1558-1560",
+      "period_start": 1558,
+      "period_end": 1560,
+      "summary": "From his own testimony, Landeiro was born near Lisbon, reached India about 1558 with the crew of viceroy Aires de Saldanha, wandered in the region, probably in Cambodia, and settled in Macao about 1560. The sea route itself is not described.",
+      "evidence": "implied",
+      "pages": [
+        "p.97",
+        "p.99"
+      ],
+      "quotes": [
+        {
+          "text": "Bartolomeu Vaz Landeiro was born in the vicinity of Lisbon, and his arrival to India can be dated to around 1558",
+          "page": "p.97"
+        }
+      ]
+    }
+  ]
+}

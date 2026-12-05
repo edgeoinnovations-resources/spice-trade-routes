@@ -1,0 +1,1733 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 22,
+  "label": "Chapter 22",
+  "title": "From Russia with Profit",
+  "pdf_pages": [
+   406,
+   420
+  ],
+  "printed_pages": "415-431",
+  "summary": "Abulafia describes the rise of the German Hansa in the 'Mediterranean of the North' (Baltic and North Sea) between about 1100 and 1400, on the back of the northern crusades and the foundation of Lübeck, Riga, Tallinn, Stockholm and other towns. Russian furs and wax came from Novgorod by river through Lake Ladoga and the Neva to Gotland (Visby) and on to Lübeck, Cologne, Flanders and England; Lübeck reached the North Sea first by the short overland road to Hamburg and, from the fourteenth century, by the Øresund. Spices, silk, ginger, sugar and cloves reached northern Germany from the Levant by way of Bruges, by the Mediterranean galley route, or overland from the Fondaco dei Tedeschi in Venice across the Alps; but the Hansa's fortune rested on bulk goods: Skania herring, Lüneburg and later Bourgneuf and Portuguese salt, Prussian rye and wind-dried cod. By the fifteenth century Hansards carried Baltic grain to Portugal and to Portuguese Ceuta.",
+  "period_label": "c. 1100-1415 (with earlier Varangian background)",
+  "period_start": 950,
+  "period_end": 1456
+ },
+ "places": [
+  {
+   "key": "lubeck",
+   "name": "Lübeck",
+   "historical_names": [
+    "Liubice",
+    "Alt-Lübeck"
+   ],
+   "modern_location": "Schleswig-Holstein, Germany",
+   "type": "port",
+   "lat": 53.87,
+   "lon": 10.69,
+   "coord_confidence": "exact",
+   "role": "Head of the Hansa (Caput Hanse): founded 1143, refounded by Henry the Lion in 1159, free imperial city 1226. Linked the Baltic to the interior and, via Hamburg or the Sound, to the North Sea; received up to 250 herring ships (1368) and attracted ginger, sugar, cloves and almonds.",
+   "spices": [
+    "ginger",
+    "cloves"
+   ],
+   "pages": [
+    "p.418",
+    "p.423-426",
+    "p.429-431"
+   ],
+   "quote": {
+    "text": "before Niederegger the city attracted ginger, sugar and cloves as well as almonds",
+    "page": "p.429"
+   }
+  },
+  {
+   "key": "hamburg",
+   "name": "Hamburg",
+   "historical_names": [],
+   "modern_location": "Germany",
+   "type": "port",
+   "lat": 53.55,
+   "lon": 9.99,
+   "coord_confidence": "exact",
+   "role": "North Sea outlet for Lübeck by a short overland route, guaranteed by an agreement between the towns in 1241.",
+   "spices": [],
+   "pages": [
+    "p.424"
+   ],
+   "quote": {
+    "text": "Westwards, a short overland route connected the new city to Hamburg, giving access to the North Sea",
+    "page": "p.424"
+   }
+  },
+  {
+   "key": "visby",
+   "name": "Visby (Gotland)",
+   "historical_names": [
+    "Gotland"
+   ],
+   "modern_location": "Gotland, Sweden",
+   "type": "emporium",
+   "lat": 57.64,
+   "lon": 18.29,
+   "coord_confidence": "exact",
+   "role": "Chief town of Gotland and, in the early Hansa, more influential than Lübeck: the emporium in the middle of the Baltic where Russian furs and wax were received; seat of the German 'merchants of the Roman Empire visiting Gotland'. Attacked by Valdemar IV in 1361.",
+   "spices": [],
+   "pages": [
+    "p.418",
+    "p.423-427"
+   ],
+   "quote": {
+    "text": "For Gotland was the great emporium where Russian goods such as furs and wax were received",
+    "page": "p.427"
+   }
+  },
+  {
+   "key": "novgorod",
+   "name": "Novgorod",
+   "historical_names": [
+    "New City"
+   ],
+   "modern_location": "Veliky Novgorod, Russia",
+   "type": "emporium",
+   "lat": 58.52,
+   "lon": 31.27,
+   "coord_confidence": "exact",
+   "role": "Inland Russian city (no older than c. 950) and one of the three great Hansa counters: Gotlanders had their 'Gothic Court' by c. 1080 and the Germans their Peterhof; source of furs, wax and luxury goods arriving circuitously from the Black Sea.",
+   "spices": [],
+   "pages": [
+    "p.419",
+    "p.423",
+    "p.427-428"
+   ],
+   "quote": {
+    "text": "the twelfth-century Russian merchants came from Novgorod rather than Kiev, selling furs and pelts from the edges of the Arctic that had filtered down to Novgorod itself",
+    "page": "p.423"
+   }
+  },
+  {
+   "key": "lake_ladoga",
+   "name": "Lake Ladoga",
+   "historical_names": [],
+   "modern_location": "Leningrad Oblast, Russia",
+   "type": "region",
+   "lat": 59.95,
+   "lon": 31.25,
+   "coord_confidence": "region",
+   "role": "Lake on the river route by which Russian goods travelled from Novgorod towards the Baltic.",
+   "spices": [],
+   "pages": [
+    "p.427"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "neva_mouth",
+   "name": "Mouth of the Neva",
+   "historical_names": [],
+   "modern_location": "St Petersburg, Russia",
+   "type": "port",
+   "lat": 59.94,
+   "lon": 30.2,
+   "coord_confidence": "exact",
+   "role": "Where the river route from Novgorod through Lake Ladoga and the Neva entered the Baltic.",
+   "spices": [],
+   "pages": [
+    "p.427"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bruges",
+   "name": "Bruges",
+   "historical_names": [],
+   "modern_location": "West Flanders, Belgium",
+   "type": "port",
+   "lat": 51.21,
+   "lon": 3.22,
+   "coord_confidence": "exact",
+   "role": "The channel through which Levant spices reached the Hansa; western end of the arc of Hanseatic brick towns 'from Bruges to Tallinn'.",
+   "spices": [
+    "spices (unspecified)"
+   ],
+   "pages": [
+    "p.420",
+    "p.426"
+   ],
+   "quote": {
+    "text": "furs from Russia, spices from the Levant (by way of Bruges) and amber from the Baltic",
+    "page": "p.420"
+   }
+  },
+  {
+   "key": "cologne",
+   "name": "Cologne",
+   "historical_names": [],
+   "modern_location": "North Rhine-Westphalia, Germany",
+   "type": "inland_city",
+   "lat": 50.94,
+   "lon": 6.96,
+   "coord_confidence": "exact",
+   "role": "Leader of the inland (Westphalian/Rhineland) Hansa towns in trade with England; absorbed many Russian goods before they were sold on to Flemish and English businessmen, and a source of capital for early Hansa ventures.",
+   "spices": [],
+   "pages": [
+    "p.415",
+    "p.419",
+    "p.427-428"
+   ],
+   "quote": {
+    "text": "Cologne absorbed many of these Russian goods before they were sold on to Flemish and English businessmen",
+    "page": "p.427"
+   }
+  },
+  {
+   "key": "bergen",
+   "name": "Bergen",
+   "historical_names": [],
+   "modern_location": "Norway",
+   "type": "emporium",
+   "lat": 60.39,
+   "lon": 5.32,
+   "coord_confidence": "exact",
+   "role": "One of the three major Hansa counters, reachable only by sea; the gateway through which Arctic luxuries were fed into the Baltic and North Sea networks.",
+   "spices": [],
+   "pages": [
+    "p.415",
+    "p.418-419"
+   ],
+   "quote": {
+    "text": "into which, by way of Bergen, the Arctic luxuries discussed in the previous chapter were fed",
+    "page": "p.415"
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England, UK",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "One of the three major Hansa trading counters outside the Hanseatic towns, accessible only by sea.",
+   "spices": [],
+   "pages": [
+    "p.419"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "riga",
+   "name": "Riga",
+   "historical_names": [],
+   "modern_location": "Latvia",
+   "type": "port",
+   "lat": 56.95,
+   "lon": 24.1,
+   "coord_confidence": "exact",
+   "role": "Trading centre established in 1201 by Albert von Buxhövden, who arrived in Latvia with 23 ships and 500 crusaders; base of the Sword Brethren.",
+   "spices": [],
+   "pages": [
+    "p.420-421"
+   ],
+   "quote": {
+    "text": "so he established a trading centre at Riga in 1201",
+    "page": "p.420"
+   }
+  },
+  {
+   "key": "tallinn",
+   "name": "Tallinn (Reval)",
+   "historical_names": [
+    "Reval"
+   ],
+   "modern_location": "Estonia",
+   "type": "port",
+   "lat": 59.44,
+   "lon": 24.75,
+   "coord_confidence": "exact",
+   "role": "Trading city created by the Danes in Estonia (Reval); eastern end of the arc of Hanseatic towns.",
+   "spices": [],
+   "pages": [
+    "p.421",
+    "p.426"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "stockholm",
+   "name": "Stockholm",
+   "historical_names": [],
+   "modern_location": "Sweden",
+   "type": "port",
+   "lat": 59.33,
+   "lon": 18.07,
+   "coord_confidence": "exact",
+   "role": "Island city founded around 1252 where German merchants were made welcome; destination of Lübeck altarpieces carried on cogs.",
+   "spices": [],
+   "pages": [
+    "p.418",
+    "p.421",
+    "p.426"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "danzig",
+   "name": "Danzig (Gdańsk)",
+   "historical_names": [],
+   "modern_location": "Gdańsk, Poland",
+   "type": "port",
+   "lat": 54.35,
+   "lon": 18.66,
+   "coord_confidence": "exact",
+   "role": "Lübeck-law satellite town on the southern Baltic; in the fifteenth century its burghers were prominent in the grain-for-salt trade with Portugal.",
+   "spices": [],
+   "pages": [
+    "p.425",
+    "p.431"
+   ],
+   "quote": {
+    "text": "Hansards interested in Portugal included prominent burghers of Danzig experienced in trade with Scotland, England, Flanders and France",
+    "page": "p.431"
+   }
+  },
+  {
+   "key": "danish_sound",
+   "name": "Danish Sound (Øresund)",
+   "historical_names": [
+    "Øresund",
+    "the Sound"
+   ],
+   "modern_location": "Denmark/Sweden",
+   "type": "strait",
+   "lat": 55.9,
+   "lon": 12.7,
+   "coord_confidence": "exact",
+   "role": "Narrow passage between Denmark and southern Sweden that by the fourteenth century took priority over the Lübeck-Hamburg land route; after the Peace of Stralsund (1370) the Danes ceded Helsingborg, Malmö and other towns controlling it to the Hansa.",
+   "spices": [],
+   "pages": [
+    "p.424-425"
+   ],
+   "quote": {
+    "text": "the Danes were forced to cede to the Hansa the towns that controlled traffic through the narrow passage of the Øresund",
+    "page": "p.425"
+   }
+  },
+  {
+   "key": "skania_fairs",
+   "name": "Skania herring fairs (Skanör-Falsterbo)",
+   "historical_names": [
+    "Skania"
+   ],
+   "modern_location": "Skåne, Sweden",
+   "type": "emporium",
+   "lat": 55.41,
+   "lon": 12.85,
+   "coord_confidence": "exact",
+   "role": "Shores of Skania (generally under Danish rule) where herring spawned in vast shoals; site of the great herring fairs visited from northern France, England and even Iceland, until the herring moved north in the fifteenth century.",
+   "spices": [],
+   "pages": [
+    "p.430"
+   ],
+   "quote": {
+    "text": "Nothing, though, compared to the quantities of herring to be found in the Baltic when the fish spawned off the coast of Skania",
+    "page": "p.430"
+   }
+  },
+  {
+   "key": "luneburg",
+   "name": "Lüneburg",
+   "historical_names": [],
+   "modern_location": "Lower Saxony, Germany",
+   "type": "inland_city",
+   "lat": 53.25,
+   "lon": 10.41,
+   "coord_confidence": "exact",
+   "role": "Brine springs near Lüneburg Heath that supplied the salt for Lübeck's herring trade; fell into decline when cheaper western French salt flooded the market in the early fifteenth century.",
+   "spices": [],
+   "pages": [
+    "p.431"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bay_of_bourgneuf",
+   "name": "Bay of Bourgneuf",
+   "historical_names": [],
+   "modern_location": "Loire-Atlantique, France",
+   "type": "production_region",
+   "lat": 47.05,
+   "lon": -2.1,
+   "coord_confidence": "exact",
+   "role": "Source of cheap western French sea salt (sometimes half the price of Lüneburg salt) to which Hansa ships ranged from the early fifteenth century.",
+   "spices": [],
+   "pages": [
+    "p.431"
+   ],
+   "quote": {
+    "text": "Hansa merchants proved happy to range much further afield, all the way to the Bay of Bourgneuf or even Iberia",
+    "page": "p.431"
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Portugal, recognised by fifteenth-century Hansards as another source of salt (including the flat lands around Lisbon) and as a market short of grain.",
+   "spices": [],
+   "pages": [
+    "p.431"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "ceuta",
+   "name": "Ceuta",
+   "historical_names": [],
+   "modern_location": "Spanish enclave, North Africa",
+   "type": "port",
+   "lat": 35.89,
+   "lon": -5.32,
+   "coord_confidence": "exact",
+   "role": "Moroccan port captured by Portugal in 1415; cut off from Muslim grain fields, it was supplied with grain by German ships.",
+   "spices": [],
+   "pages": [
+    "p.431"
+   ],
+   "quote": {
+    "text": "German ships began to bring grain as far south as Ceuta itself",
+    "page": "p.431"
+   }
+  },
+  {
+   "key": "venice",
+   "name": "Venice",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "emporium",
+   "lat": 45.44,
+   "lon": 12.33,
+   "coord_confidence": "exact",
+   "role": "Site of the Fondaco dei Tedeschi, from which silk and spices were carried overland to Germany; also a starting point of the galley route to the north.",
+   "spices": [
+    "spices (unspecified)"
+   ],
+   "pages": [
+    "p.429"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "bolzano",
+   "name": "Bolzano",
+   "historical_names": [],
+   "modern_location": "South Tyrol, Italy",
+   "type": "inland_city",
+   "lat": 46.5,
+   "lon": 11.35,
+   "coord_confidence": "exact",
+   "role": "Stage on the overland route from Venice to the Alpine passes.",
+   "spices": [],
+   "pages": [
+    "p.429"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nuremberg",
+   "name": "Nuremberg",
+   "historical_names": [],
+   "modern_location": "Bavaria, Germany",
+   "type": "inland_city",
+   "lat": 49.45,
+   "lon": 11.08,
+   "coord_confidence": "exact",
+   "role": "One of the rich south German cities through which goods from Venice passed on their way north to Lübeck.",
+   "spices": [],
+   "pages": [
+    "p.429"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "augsburg",
+   "name": "Augsburg",
+   "historical_names": [],
+   "modern_location": "Bavaria, Germany",
+   "type": "inland_city",
+   "lat": 48.37,
+   "lon": 10.9,
+   "coord_confidence": "exact",
+   "role": "One of the rich south German cities through which goods from Venice passed on their way north to Lübeck.",
+   "spices": [],
+   "pages": [
+    "p.429"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "regensburg",
+   "name": "Regensburg",
+   "historical_names": [],
+   "modern_location": "Bavaria, Germany",
+   "type": "inland_city",
+   "lat": 49.02,
+   "lon": 12.1,
+   "coord_confidence": "exact",
+   "role": "One of the rich south German cities through which goods from Venice passed on their way north to Lübeck.",
+   "spices": [],
+   "pages": [
+    "p.429"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "schleswig",
+   "name": "Schleswig",
+   "historical_names": [],
+   "modern_location": "Schleswig-Holstein, Germany",
+   "type": "port",
+   "lat": 54.52,
+   "lon": 9.57,
+   "coord_confidence": "exact",
+   "role": "Reached by Russian merchants in 1157.",
+   "spices": [],
+   "pages": [
+    "p.423"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sigtuna",
+   "name": "Sigtuna",
+   "historical_names": [],
+   "modern_location": "Lake Mälaren, Sweden",
+   "type": "port",
+   "lat": 59.62,
+   "lon": 17.72,
+   "coord_confidence": "exact",
+   "role": "Important trading base on Lake Mälaren, sacked by Estonian raiders in 1187.",
+   "spices": [],
+   "pages": [
+    "p.422"
+   ],
+   "quote": {
+    "text": "in 1187 Estonian raiders reached as far as the important trading base of Sigtuna, on Lake Mälaren, which they sacked",
+    "page": "p.422"
+   }
+  },
+  {
+   "key": "estonia_coast",
+   "name": "Estonia (coast)",
+   "historical_names": [],
+   "modern_location": "Estonia",
+   "type": "region",
+   "lat": 59.0,
+   "lon": 23.5,
+   "coord_confidence": "region",
+   "role": "Home of the pagan Estonian sea-raiders; later Danish and then Teutonic Order territory.",
+   "spices": [],
+   "pages": [
+    "p.421-422"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "central_sweden",
+   "name": "Sweden (Mälaren region)",
+   "historical_names": [],
+   "modern_location": "Sweden",
+   "type": "region",
+   "lat": 59.35,
+   "lon": 18.4,
+   "coord_confidence": "region",
+   "role": "Home of the Varangian merchants who used the Russian river routes.",
+   "spices": [],
+   "pages": [
+    "p.423"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kiev",
+   "name": "Kiev",
+   "historical_names": [],
+   "modern_location": "Kyiv, Ukraine",
+   "type": "inland_city",
+   "lat": 50.45,
+   "lon": 30.52,
+   "coord_confidence": "exact",
+   "role": "Seat of the Scandinavian princes whose rule lay behind the old links between the Baltic and Russia.",
+   "spices": [],
+   "pages": [
+    "p.423"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dnieper_mouth",
+   "name": "Black Sea (mouth of the Dnieper)",
+   "historical_names": [],
+   "modern_location": "Ukraine",
+   "type": "region",
+   "lat": 46.5,
+   "lon": 32.2,
+   "coord_confidence": "region",
+   "role": "Southern end of the Varangian river routes through Ukraine; later the origin of luxury goods reaching Novgorod 'circuitously'.",
+   "spices": [],
+   "pages": [
+    "p.423",
+    "p.427"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "prussia",
+   "name": "Prussia (Teutonic Order lands)",
+   "historical_names": [],
+   "modern_location": "Kaliningrad Oblast / northern Poland",
+   "type": "production_region",
+   "lat": 54.7,
+   "lon": 20.5,
+   "coord_confidence": "region",
+   "role": "Lands of the Teutonic Knights, whose estates produced the rye carried by the Hansa; the Grand Master sat in the Hansa Diet.",
+   "spices": [],
+   "pages": [
+    "p.420",
+    "p.428"
+   ],
+   "quote": {
+    "text": "the rye produced along the shores of the Baltic on the lands of the Teutonic Knights",
+    "page": "p.420"
+   }
+  },
+  {
+   "key": "flanders_coast",
+   "name": "Flanders (coast)",
+   "historical_names": [],
+   "modern_location": "Belgium",
+   "type": "region",
+   "lat": 51.33,
+   "lon": 3.2,
+   "coord_confidence": "region",
+   "role": "Flanders and Holland, cities for which Baltic rye became a lifeline; herring pickling was adopted in Flanders c. 1390.",
+   "spices": [],
+   "pages": [
+    "p.428",
+    "p.430"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rostock",
+   "name": "Rostock",
+   "historical_names": [],
+   "modern_location": "Mecklenburg-Vorpommern, Germany",
+   "type": "port",
+   "lat": 54.09,
+   "lon": 12.14,
+   "coord_confidence": "exact",
+   "role": "Small Slav settlement refounded at the start of the thirteenth century as a Lübeck-law satellite town; university founded 1419.",
+   "spices": [],
+   "pages": [
+    "p.423",
+    "p.425-426"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "viborg",
+   "name": "Viborg (Vyborg)",
+   "historical_names": [],
+   "modern_location": "Leningrad Oblast, Russia",
+   "type": "port",
+   "lat": 60.71,
+   "lon": 28.75,
+   "coord_confidence": "exact",
+   "role": "Castle built by King Birger of Sweden (reported to the Hansa in 1295), from which he proposed to watch trade towards Russia and gain a stake in the fur trade.",
+   "spices": [],
+   "pages": [
+    "p.422"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "middelburg",
+   "name": "Middelburg",
+   "historical_names": [],
+   "modern_location": "Zeeland, Netherlands",
+   "type": "port",
+   "lat": 51.5,
+   "lon": 3.61,
+   "coord_confidence": "exact",
+   "role": "Base of the Portuguese in Flanders, where Hansards might meet them.",
+   "spices": [],
+   "pages": [
+    "p.431"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch22_novgorod_gotland_furs",
+   "name": "Russian furs and wax from Novgorod to Gotland",
+   "route_kind": "trade",
+   "waypoints": [
+    "novgorod",
+    "lake_ladoga",
+    "neva_mouth",
+    "visby"
+   ],
+   "legs": [
+    {
+     "from": "novgorod",
+     "to": "lake_ladoga",
+     "mode": "river",
+     "note": "River Volkhov (implied)"
+    },
+    {
+     "from": "lake_ladoga",
+     "to": "neva_mouth",
+     "mode": "river",
+     "note": "River Neva"
+    },
+    {
+     "from": "neva_mouth",
+     "to": "visby",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "furs (squirrel, rabbit, pine marten, fox, ermine)",
+     "wax",
+     "luxury goods from the Black Sea"
+    ]
+   },
+   "carriers": [
+    "Gotlanders",
+    "Germans",
+    "Russians"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Goods bought at the Gotlanders' 'Gothic Court' and the German Peterhof in Novgorod and shipped to the Gotland emporium under treaties with the princes of Novgorod (1191/2 and later).",
+   "period_label": "c. 1080-14th c.",
+   "period_start": 1080,
+   "period_end": 1400,
+   "summary": "Gotland was the emporium where Russian furs and wax arrived, travelling part of the way by river through Lake Ladoga and the Neva and then across dangerous waters. Gotlanders had a trading colony at Novgorod by about 1080; the Germans at first 'rode on the backs of the Gotlanders'.",
+   "evidence": "explicit",
+   "pages": [
+    "p.427-428"
+   ],
+   "quotes": [
+    {
+     "text": "having travelled part of the way by river, through Lake Ladoga and up the Neva into the Baltic, and then across what could be dangerous waters to Gotland itself",
+     "page": "p.427"
+    }
+   ]
+  },
+  {
+   "key": "ch22_peterhof_seasonal",
+   "name": "German merchants' seasonal journeys between Visby and the Peterhof at Novgorod",
+   "route_kind": "trade",
+   "waypoints": [
+    "visby",
+    "neva_mouth",
+    "lake_ladoga",
+    "novgorod"
+   ],
+   "legs": [
+    {
+     "from": "visby",
+     "to": "neva_mouth",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "neva_mouth",
+     "to": "lake_ladoga",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "lake_ladoga",
+     "to": "novgorod",
+     "mode": "river",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "ermine and other Arctic goods (winter)",
+     "wax (summer)",
+     "luxury goods from the Black Sea (summer)",
+     "the community's money chest"
+    ]
+   },
+   "carriers": [
+    "German Hansa merchants"
+   ],
+   "vessels": [],
+   "seasonality": "Winter season (ermine and Arctic goods) and summer season (wax, Black Sea luxuries); return to Visby at the end of each winter.",
+   "duration": "",
+   "method": "Two trading seasons at the Peterhof, with the community chest carried back to Visby between them.",
+   "period_label": "early 13th c. onwards",
+   "period_start": 1200,
+   "period_end": 1400,
+   "summary": "Winter traders dealt briskly in ermine and Arctic goods and went back to Visby at the end of each winter with the community's chest; summer traders collected wax and luxury goods arriving circuitously from the Black Sea. Between the two seasons the Germans were absent from Novgorod.",
+   "evidence": "explicit",
+   "pages": [
+    "p.427"
+   ],
+   "quotes": [
+    {
+     "text": "Then they would go back to Visby at the end of each winter, carrying the chest containing the funds of the community until their return in the summer.",
+     "page": "p.427"
+    }
+   ]
+  },
+  {
+   "key": "ch22_russians_to_schleswig",
+   "name": "Novgorod merchants to Gotland and Schleswig",
+   "route_kind": "trade",
+   "waypoints": [
+    "novgorod",
+    "neva_mouth",
+    "visby",
+    "schleswig"
+   ],
+   "legs": [
+    {
+     "from": "novgorod",
+     "to": "neva_mouth",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "neva_mouth",
+     "to": "visby",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "visby",
+     "to": "schleswig",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "furs and pelts from the edges of the Arctic"
+    ]
+   },
+   "carriers": [
+    "Russian merchants of Novgorod"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Russian merchants themselves sailing the Baltic to sell furs.",
+   "period_label": "12th c. (Schleswig reached 1157)",
+   "period_start": 1100,
+   "period_end": 1200,
+   "summary": "Russian merchants were arriving in Gotland and reached Schleswig in 1157, and Abulafia thinks they came much earlier; in the twelfth century they came from Novgorod rather than Kiev, selling Arctic furs and pelts.",
+   "evidence": "explicit",
+   "pages": [
+    "p.423"
+   ],
+   "quotes": [
+    {
+     "text": "which was also visited by Russian merchants, who were arriving in Gotland off Sweden, and reaching Schleswig in 1157",
+     "page": "p.423"
+    }
+   ]
+  },
+  {
+   "key": "ch22_varangian_rivers",
+   "name": "Varangian river routes from Sweden to the Black Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "central_sweden",
+    "kiev",
+    "dnieper_mouth"
+   ],
+   "legs": [
+    {
+     "from": "central_sweden",
+     "to": "kiev",
+     "mode": "unknown",
+     "note": "across the Baltic and by the Russian rivers; stages not named"
+    },
+    {
+     "from": "kiev",
+     "to": "dnieper_mouth",
+     "mode": "river",
+     "note": "'with a short hop overland'"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Varangian merchants from Sweden"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "River travel with a short portage.",
+   "period_label": "Viking age to 11th c.",
+   "period_start": 950,
+   "period_end": 1100,
+   "summary": "As background to the Baltic-Russian link, Abulafia recalls that Varangian merchants from Sweden had long known the river routes running far to the south through Ukraine and, with a short overland hop, to the Black Sea. The intermediate stages are not named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.423"
+   ],
+   "quotes": [
+    {
+     "text": "Varangian merchants from Sweden had long been familiar with the river routes that extended far to the south, through Ukraine and, with a short hop overland, to the Black Sea",
+     "page": "p.423"
+    }
+   ]
+  },
+  {
+   "key": "ch22_gotland_lubeck",
+   "name": "Gotland-Lübeck link opened by Henry the Lion",
+   "route_kind": "trade",
+   "waypoints": [
+    "visby",
+    "lubeck"
+   ],
+   "legs": [
+    {
+     "from": "visby",
+     "to": "lubeck",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Russian furs",
+     "wax"
+    ]
+   },
+   "carriers": [
+    "Gotlanders",
+    "Lübeckers"
+   ],
+   "vessels": [
+    "cog"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Reciprocal toll freedom: Gotlanders free of tolls at Lübeck from 1163.",
+   "period_label": "from 1159-63",
+   "period_start": 1159,
+   "period_end": 1400,
+   "summary": "Henry the Lion offered the northern lands free access through Lübeck and was especially keen to attract merchants from Visby, seeing that a network joining Gotland in the middle of the Baltic to Lübeck with its access to the interior would be very profitable.",
+   "evidence": "explicit",
+   "pages": [
+    "p.424",
+    "p.427"
+   ],
+   "quotes": [
+    {
+     "text": "From 1163, Gotlanders were allowed to come to Lübeck free of tolls, though Henry expected reciprocal rights for Lübeckers visiting Gotland.",
+     "page": "p.424"
+    }
+   ]
+  },
+  {
+   "key": "ch22_lubeck_hamburg_road",
+   "name": "Lübeck-Hamburg overland link to the North Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "lubeck",
+    "hamburg"
+   ],
+   "legs": [
+    {
+     "from": "lubeck",
+     "to": "hamburg",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Lübeckers",
+    "Hamburgers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Short isthmus road, guaranteed by a formal agreement between the two towns in 1241.",
+   "period_label": "13th c.",
+   "period_start": 1159,
+   "period_end": 1370,
+   "summary": "Lübeck looked two ways: westwards a short overland route joined it to Hamburg and so to the North Sea, an arrangement guaranteed in 1241. By the fourteenth century the sea passage through the Sound took priority.",
+   "evidence": "explicit",
+   "pages": [
+    "p.424"
+   ],
+   "quotes": [
+    {
+     "text": "this was guaranteed by a formal agreement between the towns in 1241",
+     "page": "p.424"
+    }
+   ]
+  },
+  {
+   "key": "ch22_sound_route",
+   "name": "Sea passage through the Øresund between the Baltic and the North Sea",
+   "route_kind": "trade",
+   "waypoints": [
+    "lubeck",
+    "danish_sound",
+    "bruges"
+   ],
+   "legs": [
+    {
+     "from": "lubeck",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "danish_sound",
+     "to": "bruges",
+     "mode": "sea_coastal",
+     "note": "western terminus implied (arc 'from Bruges to Tallinn')"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rye",
+     "herring"
+    ]
+   },
+   "carriers": [
+    "Hansa merchants"
+   ],
+   "vessels": [
+    "cog",
+    "hulk"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "All-sea route dependent on the approval of the king of Denmark; secured in 1370 when the Hansa obtained Helsingborg, Malmö and other Sound towns.",
+   "period_label": "14th c.",
+   "period_start": 1300,
+   "period_end": 1400,
+   "summary": "By the fourteenth century the narrow passage of the Sound took priority over the Hamburg road as Lübeck's way west. Its use depended on Denmark until the Peace of Stralsund (1370) handed the towns controlling the passage to the Hansa. The chapter does not name the western terminus here; Bruges is supplied from its description of the Hanseatic arc 'from Bruges to Tallinn'.",
+   "evidence": "implied",
+   "pages": [
+    "p.424-426"
+   ],
+   "quotes": [
+    {
+     "text": "by the fourteenth century, the narrow sea passage through the Øresund, or Sound, between Denmark and what is now southern Sweden, took priority",
+     "page": "p.424"
+    }
+   ]
+  },
+  {
+   "key": "ch22_russian_goods_cologne",
+   "name": "Russian goods through Cologne to Flemish and English buyers",
+   "route_kind": "trade",
+   "waypoints": [
+    "lubeck",
+    "cologne",
+    "bruges",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "lubeck",
+     "to": "cologne",
+     "mode": "land",
+     "note": "route to Cologne not specified"
+    },
+    {
+     "from": "cologne",
+     "to": "bruges",
+     "mode": "land",
+     "note": "to Flemish buyers"
+    },
+    {
+     "from": "bruges",
+     "to": "london",
+     "mode": "sea_coastal",
+     "note": "to English buyers"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Russian furs",
+     "wax"
+    ]
+   },
+   "carriers": [
+    "Hansa merchants of Cologne"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Inland redistribution by the Rhineland Hansa towns led by Cologne.",
+   "period_label": "12th-14th c.",
+   "period_start": 1150,
+   "period_end": 1400,
+   "summary": "The sea was only part of the story: Cologne absorbed many of the Russian goods before they were sold on to Flemish and English businessmen. The path between the Baltic and Cologne is not specified.",
+   "evidence": "implied",
+   "pages": [
+    "p.419",
+    "p.427"
+   ],
+   "quotes": [
+    {
+     "text": "Once again, the sea is only part of a bigger story, since Cologne absorbed many of these Russian goods before they were sold on to Flemish and English businessmen.",
+     "page": "p.427"
+    }
+   ]
+  },
+  {
+   "key": "ch22_levant_spices_bruges",
+   "name": "Levant spices to the Hansa by way of Bruges and the galley route",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "strait_of_gibraltar",
+    "bruges",
+    "lubeck"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": "Venice stands for the Mediterranean galley ports"
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "bruges",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bruges",
+     "to": "lubeck",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "cloves",
+     "spices (unspecified)"
+    ],
+    "other": [
+     "silk",
+     "sugar",
+     "almonds"
+    ]
+   },
+   "carriers": [
+    "Venetians",
+    "Catalans",
+    "Florentines",
+    "Hansa merchants"
+   ],
+   "vessels": [
+    "galley",
+    "cog"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Mediterranean galleys brought eastern goods to Flanders; the Hansa picked them up at Bruges.",
+   "period_label": "late Middle Ages (14th-15th c.)",
+   "period_start": 1300,
+   "period_end": 1500,
+   "summary": "The Hansa supplied luxury goods including 'spices from the Levant (by way of Bruges)'. Silk and spices reached north German ports either down the long sea routes used by Venetian, Catalan and Florentine galleys or overland from Venice; Lübeck attracted ginger, sugar and cloves, used for sweetmeats and spiced sausages.",
+   "evidence": "explicit",
+   "pages": [
+    "p.420",
+    "p.429"
+   ],
+   "quotes": [
+    {
+     "text": "silk and spices certainly reached the ports of northern Germany, whether they had been carried all the way from the Mediterranean down elongated sea routes favoured by the Venetian, Catalan and Florentine galleys of the late Middle Ages",
+     "page": "p.429"
+    },
+    {
+     "text": "spices from the Levant (by way of Bruges)",
+     "page": "p.420"
+    }
+   ]
+  },
+  {
+   "key": "ch22_venice_alps_lubeck",
+   "name": "Overland spice and silk road from Venice across the Alps to Lübeck",
+   "route_kind": "trade",
+   "waypoints": [
+    "venice",
+    "bolzano",
+    "augsburg",
+    "nuremberg",
+    "lubeck"
+   ],
+   "legs": [
+    {
+     "from": "venice",
+     "to": "bolzano",
+     "mode": "land",
+     "note": "over the Alpine passes"
+    },
+    {
+     "from": "bolzano",
+     "to": "augsburg",
+     "mode": "land",
+     "note": "Nuremberg, Augsburg and Regensburg are named together, not as a sequence"
+    },
+    {
+     "from": "augsburg",
+     "to": "nuremberg",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "nuremberg",
+     "to": "lubeck",
+     "mode": "land",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [
+     "ginger",
+     "cloves",
+     "spices (unspecified)"
+    ],
+    "other": [
+     "silk",
+     "sugar",
+     "almonds"
+    ]
+   },
+   "carriers": [
+    "German merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Carried ('humped') overland from the Fondaco dei Tedeschi over the Alpine passes to the south German cities and then north.",
+   "period_label": "late Middle Ages (14th-15th c.)",
+   "period_start": 1300,
+   "period_end": 1500,
+   "summary": "The alternative to the sea route: goods from the warehouse of the Germans in Venice went past Bolzano and over the Alpine passes to Nuremberg, Augsburg and Regensburg, and then on to Lübeck and its neighbours.",
+   "evidence": "explicit",
+   "pages": [
+    "p.429"
+   ],
+   "quotes": [
+    {
+     "text": "humped overland from the warehouse of the Germans (Fondaco dei Tedeschi) in Venice, past Bolzano and over the Alpine passes until they reached the rich cities of southern Germany",
+     "page": "p.429"
+    }
+   ]
+  },
+  {
+   "key": "ch22_skania_herring",
+   "name": "Skania herring to Lübeck",
+   "route_kind": "trade",
+   "waypoints": [
+    "skania_fairs",
+    "lubeck"
+   ],
+   "legs": [
+    {
+     "from": "skania_fairs",
+     "to": "lubeck",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "salted herring in barrels"
+    ]
+   },
+   "carriers": [
+    "Hansa merchants"
+   ],
+   "vessels": [
+    "cog"
+   ],
+   "seasonality": "When the herring spawned off Skania (fair season).",
+   "duration": "",
+   "method": "Herring caught, gutted and salted in barrels at the Skania fairs and shipped out; 250 herring ships entered Lübeck in 1368, perhaps 70,000 barrels a year.",
+   "period_label": "13th c.-early 15th c.",
+   "period_start": 1200,
+   "period_end": 1450,
+   "summary": "Herring spawning off Skania fed great fairs with temporary shacks for thousands of workers; it was not unusual for 250 herring-laden ships to enter Lübeck alone, as in 1368. In the fifteenth century the shoals moved north and the fairs' glory days ended.",
+   "evidence": "explicit",
+   "pages": [
+    "p.429-430"
+   ],
+   "quotes": [
+    {
+     "text": "it was not unusual for 250 ships all loaded with herring to come into port at Lübeck alone, as happened in 1368",
+     "page": "p.430"
+    }
+   ]
+  },
+  {
+   "key": "ch22_luneburg_salt",
+   "name": "Lüneburg salt to Lübeck and the herring fairs",
+   "route_kind": "trade",
+   "waypoints": [
+    "luneburg",
+    "lubeck",
+    "skania_fairs"
+   ],
+   "legs": [
+    {
+     "from": "luneburg",
+     "to": "lubeck",
+     "mode": "land",
+     "note": ""
+    },
+    {
+     "from": "lubeck",
+     "to": "skania_fairs",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "salt"
+    ]
+   },
+   "carriers": [
+    "Lübeckers"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Brine boiled down near Lüneburg Heath; the salt preserved the herring catch.",
+   "period_label": "13th c.-early 15th c.",
+   "period_start": 1200,
+   "period_end": 1420,
+   "summary": "Lübeck's great advantage was the salt of nearby Lüneburg, without which the herring harvest could not have been preserved. The onward leg to Skania is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.430-431"
+   ],
+   "quotes": [
+    {
+     "text": "Yet none of this could have happened without the availability of salt to preserve the silver harvest of herrings",
+     "page": "p.430"
+    }
+   ]
+  },
+  {
+   "key": "ch22_bourgneuf_salt",
+   "name": "Bay salt from western France and Portugal to the Baltic",
+   "route_kind": "trade",
+   "waypoints": [
+    "lisbon",
+    "bay_of_bourgneuf",
+    "danish_sound",
+    "lubeck"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "bay_of_bourgneuf",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "bay_of_bourgneuf",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "passage of the Sound implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "lubeck",
+     "mode": "sea_coastal",
+     "note": "destination implied"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "salt"
+    ]
+   },
+   "carriers": [
+    "Hansa merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Cheap sea salt fetched in bulk by Hansa ships, undercutting Lüneburg.",
+   "period_label": "early 15th c.",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "When western French producers flooded the market with salt at sometimes half the price even after long-distance transport, Lüneburg declined and Hansa ships ranged to the Bay of Bourgneuf and to Iberia, recognising Portugal as another source of salt. The Baltic destination and the passage of the Sound are implied.",
+   "evidence": "explicit",
+   "pages": [
+    "p.431"
+   ],
+   "quotes": [
+    {
+     "text": "It has been seen that the search for cheap salt took German ships all the way to western France.",
+     "page": "p.431"
+    }
+   ]
+  },
+  {
+   "key": "ch22_baltic_grain_portugal",
+   "name": "Baltic grain to Portugal and Ceuta",
+   "route_kind": "trade",
+   "waypoints": [
+    "danzig",
+    "danish_sound",
+    "lisbon",
+    "ceuta"
+   ],
+   "legs": [
+    {
+     "from": "danzig",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": "passage of the Sound implied"
+    },
+    {
+     "from": "danish_sound",
+     "to": "lisbon",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "lisbon",
+     "to": "ceuta",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "grain",
+     "beer",
+     "beetroots",
+     "salted fish"
+    ]
+   },
+   "carriers": [
+    "Hansards (burghers of Danzig)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Grain and foodstuffs out, salt back.",
+   "period_label": "15th c. (Ceuta after 1415)",
+   "period_start": 1400,
+   "period_end": 1500,
+   "summary": "By the fifteenth century Hansards reached Portugal itself, short of grain which they could supply from the Baltic, along with beer, beetroots and even salted fish. After the Portuguese took Ceuta in 1415, German ships carried grain as far as Ceuta, which was cut off from its Muslim hinterland.",
+   "evidence": "explicit",
+   "pages": [
+    "p.431"
+   ],
+   "quotes": [
+    {
+     "text": "they also recognized that Portugal was short of grain, which they could easily supply from the rich reserves of the Baltic",
+     "page": "p.431"
+    }
+   ]
+  },
+  {
+   "key": "ch22_prussian_rye",
+   "name": "Prussian rye to Flanders and Holland",
+   "route_kind": "trade",
+   "waypoints": [
+    "prussia",
+    "danish_sound",
+    "flanders_coast"
+   ],
+   "legs": [
+    {
+     "from": "prussia",
+     "to": "danish_sound",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "danish_sound",
+     "to": "flanders_coast",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rye",
+     "other grain"
+    ]
+   },
+   "carriers": [
+    "Hansa merchants"
+   ],
+   "vessels": [
+    "cog"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Rye grown on Teutonic Order estates by subject Prussians and Estonians and shipped by the Hansa.",
+   "period_label": "13th-15th c.",
+   "period_start": 1250,
+   "period_end": 1500,
+   "summary": "The Hansa carried the rye produced on the lands of the Teutonic Knights; the grain trade became the lifeline of cities as far afield as Flanders and Holland. The route through the Sound is implied.",
+   "evidence": "implied",
+   "pages": [
+    "p.420",
+    "p.428"
+   ],
+   "quotes": [
+    {
+     "text": "Trade in grain, principally rye, became the lifeline of cities as far afield as Flanders and Holland",
+     "page": "p.428"
+    }
+   ]
+  },
+  {
+   "key": "ch22_lubeck_stockholm",
+   "name": "Lübeck cogs to Stockholm",
+   "route_kind": "trade",
+   "waypoints": [
+    "lubeck",
+    "stockholm"
+   ],
+   "legs": [
+    {
+     "from": "lubeck",
+     "to": "stockholm",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "rye",
+     "herring",
+     "carved altarpieces"
+    ]
+   },
+   "carriers": [
+    "Lübeckers"
+   ],
+   "vessels": [
+    "cog"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "15th c.",
+   "period_start": 1252,
+   "period_end": 1500,
+   "summary": "Lübeck artists such as Bernt Notke and Hermen Rode were in demand as far as central Sweden, so cogs sometimes carried wrapped masterpieces for the churches of Stockholm as well as rye and herring.",
+   "evidence": "explicit",
+   "pages": [
+    "p.426"
+   ],
+   "quotes": [
+    {
+     "text": "so that cogs sometimes carried not just rye and herrings but carefully wrapped masterpieces destined for the churches of Stockholm and elsewhere",
+     "page": "p.426"
+    }
+   ]
+  },
+  {
+   "key": "ch22_crusade_supply_riga",
+   "name": "Hansa supply of the Livonian crusade",
+   "route_kind": "military",
+   "waypoints": [
+    "lubeck",
+    "riga"
+   ],
+   "legs": [
+    {
+     "from": "lubeck",
+     "to": "riga",
+     "mode": "sea_open",
+     "note": "departure port not named"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "weaponry",
+     "crusaders"
+    ]
+   },
+   "carriers": [
+    "Hansa ships",
+    "Sword Brethren"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Shipping of crusaders and arms across the Baltic.",
+   "period_label": "1201-1237",
+   "period_start": 1201,
+   "period_end": 1237,
+   "summary": "Albert von Buxhövden arrived in Latvia with 23 ships and 500 crusaders and founded Riga in 1201; the campaigns depended on constant supplies of weaponry brought across the Baltic on Hansa ships. The port of departure is not named (Lübeck is assumed).",
+   "evidence": "implied",
+   "pages": [
+    "p.420"
+   ],
+   "quotes": [
+    {
+     "text": "Without constant supplies of state-of-the-art weaponry brought across the Baltic on Hansa ships, these campaigns against wily, well-trained, obstinate native peoples had little chance of success",
+     "page": "p.420"
+    }
+   ]
+  },
+  {
+   "key": "ch22_estonian_raid_sigtuna",
+   "name": "Estonian raid on Sigtuna, 1187",
+   "route_kind": "military",
+   "waypoints": [
+    "estonia_coast",
+    "sigtuna"
+   ],
+   "legs": [
+    {
+     "from": "estonia_coast",
+     "to": "sigtuna",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Estonian raiders"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Viking-style sea raid.",
+   "period_label": "1187",
+   "period_start": 1187,
+   "period_end": 1187,
+   "summary": "Pagan Baltic peoples launched their own Viking-style raids; in 1187 Estonian raiders outwitted the Swedish defences and sacked the trading base of Sigtuna on Lake Mälaren.",
+   "evidence": "explicit",
+   "pages": [
+    "p.422"
+   ],
+   "quotes": [
+    {
+     "text": "in 1187 Estonian raiders reached as far as the important trading base of Sigtuna, on Lake Mälaren, which they sacked",
+     "page": "p.422"
+    }
+   ]
+  }
+ ]
+}

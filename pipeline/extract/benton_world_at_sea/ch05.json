@@ -1,0 +1,388 @@
+{
+  "book_id": "benton_world_at_sea",
+  "chapter": {
+    "number": 5,
+    "label": "Chapter 5",
+    "title": "Sailors, States, and the Creation of Nautical Knowledge (Margaret Schotte)",
+    "pdf_pages": [
+      92,
+      110
+    ],
+    "printed_pages": "89-107",
+    "summary": "Schotte argues that early modern navigation became a state-backed science built from sailors' practice as much as from theory, comparing how France, England, the Netherlands and Russia found experts, funded research (the longitude contests) and trained navigators. Movements between named places are few: the wreck of the Speedwell off Vlissingen in 1624, Peter the Great's tour of Zaandam, Amsterdam and Deptford in 1697-98 and his recruitment of English teachers, eighteen VOC ships bound for Batavia via the Cape in 1693 used as a floating experiment, and the Seville pilot school as the model copied in north-western Europe. The chapter also mentions Dutch traffic along the North Sea coast, the Channel and the Baltic, the Grand Banks fishery as a French nursery of seamen, and Royal Society requests for observations from ships' masters, without routes. No cargoes or spices are discussed.",
+    "period_label": "1545-1800",
+    "period_start": 1545,
+    "period_end": 1800
+  },
+  "places": [
+    {
+      "key": "zaandam",
+      "name": "Zaandam",
+      "historical_names": [
+        "Zandaam (as printed)"
+      ],
+      "modern_location": "North Holland, Netherlands",
+      "type": "port",
+      "lat": 52.44,
+      "lon": 4.83,
+      "coord_confidence": "exact",
+      "role": "Small town outside Amsterdam where Czar Peter, incognito, apprenticed himself to a Dutch shipwright in 1697.",
+      "spices": [],
+      "pages": [
+        "p.96"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "amsterdam",
+      "name": "Amsterdam",
+      "historical_names": [],
+      "modern_location": "Netherlands",
+      "type": "port",
+      "lat": 52.37,
+      "lon": 4.9,
+      "coord_confidence": "exact",
+      "role": "Site of the VOC shipyard where Peter the Great worked and took navigation lessons from Jan Albertsz. van Dam; home of private navigation schools from the 1580s, of Waghenaer's chart-making and of the naval Kweekschool (1785).",
+      "spices": [],
+      "pages": [
+        "p.96",
+        "p.99",
+        "p.103-104"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "deptford",
+      "name": "Deptford",
+      "historical_names": [],
+      "modern_location": "London, England",
+      "type": "port",
+      "lat": 51.48,
+      "lon": -0.03,
+      "coord_confidence": "exact",
+      "role": "Peter the Great stayed at John Evelyn's estate here in 1698 and studied the Royal Navy's shipyard and procedures.",
+      "spices": [],
+      "pages": [
+        "p.96"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "london",
+      "name": "London",
+      "historical_names": [],
+      "modern_location": "England",
+      "type": "port",
+      "lat": 51.51,
+      "lon": -0.09,
+      "coord_confidence": "exact",
+      "role": "Seat of the Royal Mathematical School (founded 1673 at Christ's Hospital) and of independent teachers of navigation; its graduates were recruited to Russia.",
+      "spices": [],
+      "pages": [
+        "p.96",
+        "p.102"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "st_petersburg",
+      "name": "St. Petersburg",
+      "historical_names": [],
+      "modern_location": "Russia",
+      "type": "port",
+      "lat": 59.94,
+      "lon": 30.3,
+      "coord_confidence": "exact",
+      "role": "Where, according to the chapter, Peter the Great set graduates of England's Royal Mathematical School to teach in his new School of Mathematics and Navigation.",
+      "spices": [],
+      "pages": [
+        "p.96"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "seville",
+      "name": "Seville",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 37.39,
+      "lon": -5.99,
+      "coord_confidence": "exact",
+      "role": "Home of the Casa de la Contratacion's pilot school, the model that inspired navigation schools in north-western Europe.",
+      "spices": [],
+      "pages": [
+        "p.97",
+        "p.100-101"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "batavia",
+      "name": "Batavia",
+      "historical_names": [],
+      "modern_location": "Jakarta, Indonesia",
+      "type": "port",
+      "lat": -6.13,
+      "lon": 106.81,
+      "coord_confidence": "exact",
+      "role": "Destination of the eighteen VOC ships of 1693 that tested a method of water desalination on the way out.",
+      "spices": [],
+      "pages": [
+        "p.99"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "vlissingen",
+      "name": "Vlissingen",
+      "historical_names": [
+        "Flushing"
+      ],
+      "modern_location": "Zeeland, Netherlands",
+      "type": "port",
+      "lat": 51.44,
+      "lon": 3.57,
+      "coord_confidence": "exact",
+      "role": "Port from which the English galleon Speedwell sailed on 1 November 1624 with a Dutch pilot, only to be wrecked on a sandbar just off the coast with the loss of more than 150 men.",
+      "spices": [],
+      "pages": [
+        "p.89"
+      ],
+      "quote": {
+        "text": "had scarcely set sail from Vlissingen, a port in southwestern Netherlands, when it was stranded on a sandbar just off the coast",
+        "page": "p.89"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch05_peter_the_great_training_tour",
+      "name": "Peter the Great's training tour: Zaandam, Amsterdam, Deptford",
+      "route_kind": "diffusion",
+      "waypoints": [
+        "zaandam",
+        "amsterdam",
+        "deptford"
+      ],
+      "legs": [
+        {
+          "from": "zaandam",
+          "to": "amsterdam",
+          "mode": "land",
+          "note": "from the shipwright's house to the VOC shipyard"
+        },
+        {
+          "from": "amsterdam",
+          "to": "deptford",
+          "mode": "sea_open",
+          "note": "across the Channel to England"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "shipbuilding and navigational knowledge"
+        ]
+      },
+      "carriers": [
+        "Czar Peter I and his retinue"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Apprenticeship and private lessons with shipwrights, a navigation teacher and an instrument maker.",
+      "period_label": "1697-98",
+      "period_start": 1697,
+      "period_end": 1698,
+      "summary": "On his Grand Embassy Peter the Great apprenticed with a shipwright at Zaandam (printed 'Zandaam'), moved to the VOC shipyard in Amsterdam where he took navigation lessons from Jan Albertsz. van Dam and others, then crossed to Deptford to study the Royal Navy's yard and procedures before founding a navy at home. Schotte treats this as nautical knowledge passing from Dutch and English practitioners to the Russian state; his journey to and from Russia is not described.",
+      "evidence": "explicit",
+      "pages": [
+        "p.96",
+        "p.104"
+      ],
+      "quotes": [
+        {
+          "text": "traveled incognito to the small town of Zandaam on the outskirts of Amsterdam and apprenticed to a Dutch shipwright",
+          "page": "p.96"
+        },
+        {
+          "text": "He and his exuberant retinue took up residence at John Evelyn’s handsome estate in Deptford",
+          "page": "p.96"
+        }
+      ]
+    },
+    {
+      "key": "ch05_rms_graduates_to_st_petersburg",
+      "name": "English navigation teachers recruited to St. Petersburg",
+      "route_kind": "diffusion",
+      "waypoints": [
+        "london",
+        "st_petersburg"
+      ],
+      "legs": [
+        {
+          "from": "london",
+          "to": "st_petersburg",
+          "mode": "sea_open",
+          "note": "route not described; by sea through the Baltic is assumed"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "mathematical and navigational teaching"
+        ]
+      },
+      "carriers": [
+        "graduates of the Royal Mathematical School"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Recruitment of foreign-trained teachers for a state navigation school.",
+      "period_label": "after 1698",
+      "period_start": 1698,
+      "period_end": 1725,
+      "summary": "After his return Peter recruited young graduates of England's Royal Mathematical School to teach in his new School of Mathematics and Navigation, which the chapter places in St. Petersburg. The end date is not given in the text.",
+      "evidence": "explicit",
+      "pages": [
+        "p.96"
+      ],
+      "quotes": [
+        {
+          "text": "He recruited young graduates of England’s Royal Mathematical School to St. Petersburg to teach in the new School of Mathematics and Navigation.",
+          "page": "p.96"
+        }
+      ]
+    },
+    {
+      "key": "ch05_voc_fleet_1693_desalination",
+      "name": "VOC ships to Batavia via the Cape, 1693",
+      "route_kind": "voyage",
+      "waypoints": [
+        "amsterdam",
+        "cape_of_good_hope",
+        "sunda_strait",
+        "batavia"
+      ],
+      "legs": [
+        {
+          "from": "amsterdam",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "port of departure not named; Amsterdam stands for the Netherlands"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "sunda_strait",
+          "mode": "sea_open",
+          "note": "across the Indian Ocean; Sunda Strait added for geography"
+        },
+        {
+          "from": "sunda_strait",
+          "to": "batavia",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Dutch East India Company (VOC)"
+      ],
+      "vessels": [
+        "eighteen East Indiamen"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Outward company voyages used as a research network: crews filled in printed forms on a desalination method, and later logged lunar observations for longitude.",
+      "period_label": "1693",
+      "period_start": 1693,
+      "period_end": 1693,
+      "summary": "In 1693 the VOC gave eighteen ships bound for Batavia via the Cape of Good Hope preprinted forms on which to record statistics about a new method of water desalination, one of Schotte's examples of sailors generating science at sea. Cargoes and ports of departure are not given.",
+      "evidence": "explicit",
+      "pages": [
+        "p.98-99"
+      ],
+      "quotes": [
+        {
+          "text": "Eighteen ships bound for Batavia via the Cape of Good Hope were given preprinted forms upon which to record statistics about a new method of water desalination.",
+          "page": "p.99"
+        }
+      ]
+    },
+    {
+      "key": "ch05_seville_school_model_to_england",
+      "name": "The Seville pilot-school model carried to England",
+      "route_kind": "diffusion",
+      "waypoints": [
+        "seville",
+        "london"
+      ],
+      "legs": [
+        {
+          "from": "seville",
+          "to": "london",
+          "mode": "unknown",
+          "note": "a transfer of an institutional model, not a voyage"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "model of state navigation schooling and examination"
+        ]
+      },
+      "carriers": [
+        "Captain Stephen Borough"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Imitation of the Casa de la Contratacion's school; Borough's 1558 proposal was declined, and schools followed in the later seventeenth century.",
+      "period_label": "1558-1673",
+      "period_start": 1558,
+      "period_end": 1673,
+      "summary": "Schotte says the navigation schools of north-western Europe were directly inspired by the pioneering Iberian schools, above all that of the Casa de la Contratacion in Seville: Stephen Borough proposed an academy on the Seville model in 1558, which Queen Elizabeth declined, and England founded the Royal Mathematical School in 1673. The English in turn admired the French and the French the Dutch.",
+      "evidence": "explicit",
+      "pages": [
+        "p.97",
+        "p.100-102"
+      ],
+      "quotes": [
+        {
+          "text": "Captain Stephen Borough proposed an “academy in the model of Seville,” which Queen Elizabeth declined to pursue",
+          "page": "p.97"
+        },
+        {
+          "text": "The polities in northwestern Europe were directly inspired by the pioneering schools in Iberia, particularly that of the Casa de la Contratación in Seville.",
+          "page": "p.100"
+        }
+      ]
+    }
+  ]
+}

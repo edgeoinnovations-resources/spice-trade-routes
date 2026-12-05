@@ -1,0 +1,1662 @@
+{
+ "book_id": "abulafia_boundless_sea",
+ "chapter": {
+  "number": 19,
+  "label": "Chapter 19",
+  "title": "‘This iron-studded dragon’",
+  "pdf_pages": [
+   353,
+   365
+  ],
+  "printed_pages": "357-371",
+  "summary": "Abulafia surveys the Viking age from the first raids on England (789, Lindisfarne 793) to the eleventh century, asking whether the raids had economic motives. He sets the raiding (England, Frisia, Ireland, even Seville in 844) beside the trading world that grew up at the same time: Varangians carrying Islamic silver and Russian furs up the east European rivers to Staraya Ladoga, Birka and Gotland, and the Danish entrepôt of Haithabu (Hedeby), founded c.810 to funnel traffic between the North Sea and the Baltic, with Wolin as a later link to the interior. Rhineland wine, tin, mercury, amber and furs moved through these towns. The last section describes the ships (Oseberg, Gokstad, Skuldelev, the cargo-carrying knǫrr) and navigation that made voyages possible out beyond Scotland to Orkney, Shetland, the Faroes and Iceland. No spices are mentioned.",
+  "period_label": "c. 789-1100 CE (Viking age; picture stones from c. 400)",
+  "period_start": 789,
+  "period_end": 1100
+ },
+ "places": [
+  {
+   "key": "baghdad",
+   "name": "Baghdad",
+   "historical_names": [],
+   "modern_location": "Iraq",
+   "type": "inland_city",
+   "lat": 33.31,
+   "lon": 44.36,
+   "coord_confidence": "exact",
+   "role": "Stands for the Abbasid empire in Iraq, to which the Caspian and northern Iran (with its silver mines) gave access; source of the silver dirhams that flowed north.",
+   "spices": [],
+   "pages": [
+    "p.364"
+   ],
+   "quote": {
+    "text": "The Caspian gave access to northern Iran, with its silver mines, and beyond that to the Abbasid empire in Iraq.",
+    "page": "p.364"
+   }
+  },
+  {
+   "key": "caspian_sea",
+   "name": "Caspian Sea (northern shore)",
+   "historical_names": [],
+   "modern_location": "Volga delta region, Russia",
+   "type": "region",
+   "lat": 45.5,
+   "lon": 48.5,
+   "coord_confidence": "region",
+   "role": "Varangian merchants reached as far as its shores; it gave access to northern Iran's silver mines and the Abbasid empire.",
+   "spices": [],
+   "pages": [
+    "p.364"
+   ],
+   "quote": {
+    "text": "Varangian merchants reached as far as the shores of the Caspian Sea",
+    "page": "p.364"
+   }
+  },
+  {
+   "key": "staraya_ladoga",
+   "name": "Staraya Ladoga",
+   "historical_names": [],
+   "modern_location": "Leningrad Oblast, Russia",
+   "type": "emporium",
+   "lat": 60.0,
+   "lon": 32.3,
+   "coord_confidence": "exact",
+   "role": "Place where Russian furs and Oriental silver were accessible to Scandinavians, a little way down the rivers leading towards Kiev.",
+   "spices": [],
+   "pages": [
+    "p.365",
+    "p.367"
+   ],
+   "quote": {
+    "text": "furs from Russia and the silver of the Orient, accessible in such places at Staraya Ladoga",
+    "page": "p.365"
+   }
+  },
+  {
+   "key": "gotland",
+   "name": "Gotland (Paviken)",
+   "historical_names": [
+    "Paviken"
+   ],
+   "modern_location": "Gotland, Sweden",
+   "type": "island",
+   "lat": 57.47,
+   "lon": 18.21,
+   "coord_confidence": "exact",
+   "role": "Baltic island with easy access to all shores of the Baltic; Abbasid dirhams found at Paviken, one of many Gotlandic trading centres; hoards of German and other coins; picture stones showing ships and plaited sails.",
+   "spices": [],
+   "pages": [
+    "p.366",
+    "p.368"
+   ],
+   "quote": {
+    "text": "Silver dirhams from the Abbasid caliphate have been found at Paviken on Gotland",
+    "page": "p.366"
+   }
+  },
+  {
+   "key": "birka",
+   "name": "Birka",
+   "historical_names": [],
+   "modern_location": "Björkö, Lake Mälaren, Sweden",
+   "type": "emporium",
+   "lat": 59.335,
+   "lon": 17.545,
+   "coord_confidence": "exact",
+   "role": "Sweden's oldest town, on an island in Lake Mälaren (then a saltwater arm of the Baltic), under royal protection; by the tenth century about a thousand boat-builders, artisans, sailors and merchants. Its decline brought Gotland to the fore.",
+   "spices": [],
+   "pages": [
+    "p.364-365",
+    "p.366-367"
+   ],
+   "quote": {
+    "text": "By the tenth century, Birka was home to about a thousand people, boat-builders, artisans, sailors and merchants",
+    "page": "p.365"
+   }
+  },
+  {
+   "key": "novgorod",
+   "name": "Novgorod",
+   "historical_names": [],
+   "modern_location": "Veliky Novgorod, Russia",
+   "type": "inland_city",
+   "lat": 58.52,
+   "lon": 31.27,
+   "coord_confidence": "exact",
+   "role": "With Staraya Ladoga, the goal of Scandinavian merchants who pioneered the routes into the fur-rich interior, later important to the German Hansa.",
+   "spices": [],
+   "pages": [
+    "p.367"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kiev",
+   "name": "Kiev",
+   "historical_names": [
+    "Rus"
+   ],
+   "modern_location": "Kyiv, Ukraine",
+   "type": "inland_city",
+   "lat": 50.45,
+   "lon": 30.52,
+   "coord_confidence": "exact",
+   "role": "Seat of the Varangian-ruled principality of Rus, whose creation made the river connections to the Muslim world possible.",
+   "spices": [],
+   "pages": [
+    "p.365",
+    "p.367"
+   ],
+   "quote": {
+    "text": "the creation of a Varangian-ruled polity based at Kiev, the principality of Rus",
+    "page": "p.367"
+   }
+  },
+  {
+   "key": "constantinople",
+   "name": "Constantinople",
+   "historical_names": [
+    "Mikelgarð"
+   ],
+   "modern_location": "Istanbul, Turkey",
+   "type": "port",
+   "lat": 41.01,
+   "lon": 28.98,
+   "coord_confidence": "exact",
+   "role": "Mikelgarð, 'the Great City', reached by Swedish Vikings (Varangians) down the river systems of eastern Europe; Varangians served as mercenaries in the Byzantine army.",
+   "spices": [],
+   "pages": [
+    "p.362"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "obodrite_port",
+   "name": "Obodrite port near Lübeck",
+   "historical_names": [],
+   "modern_location": "Bay of Lübeck, Germany",
+   "type": "port",
+   "lat": 53.95,
+   "lon": 10.87,
+   "coord_confidence": "approximate",
+   "role": "Slav (Obodrite) port close to present-day Lübeck that supplied Frisian merchants with Baltic furs and amber; raided by Godfred c.810 and its merchants deported to Haithabu.",
+   "spices": [],
+   "pages": [
+    "p.365"
+   ],
+   "quote": {
+    "text": "Godfred raided a port established by the Slav people known as the Obodrites close to present-day Lübeck",
+    "page": "p.365"
+   }
+  },
+  {
+   "key": "frisia",
+   "name": "Frisia",
+   "historical_names": [],
+   "modern_location": "Friesland coast, Netherlands",
+   "type": "region",
+   "lat": 53.2,
+   "lon": 5.5,
+   "coord_confidence": "region",
+   "role": "Home of the Frisian merchants of the North Sea who bought Baltic goods; one of the most prosperous provinces of Charlemagne's empire, invaded by Godfred with 200 ships in 810.",
+   "spices": [],
+   "pages": [
+    "p.360",
+    "p.365",
+    "p.371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "northern_france",
+   "name": "Northern France (Channel coast)",
+   "historical_names": [],
+   "modern_location": "Picardy/Normandy coast, France",
+   "type": "region",
+   "lat": 50.1,
+   "lon": 1.6,
+   "coord_confidence": "region",
+   "role": "Home of the Frisians' customers for Baltic furs and amber; its little ports and the Seine were targets of Viking raiders.",
+   "spices": [],
+   "pages": [
+    "p.365",
+    "p.369",
+    "p.371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hedeby",
+   "name": "Haithabu (Hedeby)",
+   "historical_names": [
+    "Hedeby",
+    "Haithabu"
+   ],
+   "modern_location": "Near Schleswig, Germany",
+   "type": "emporium",
+   "lat": 54.49,
+   "lon": 9.57,
+   "coord_confidence": "exact",
+   "role": "Haithabu, founded c.810 by King Godfred of Denmark on the Baltic side of Schleswig as an entrepôt between Baltic and North Sea; flourished c.850-980; amber crafting; mixed Scandinavian, Slav and Frisian population; received tin and mercury; yielded a trading ship of up to sixty tons.",
+   "spices": [],
+   "pages": [
+    "p.365-367",
+    "p.371"
+   ],
+   "quote": {
+    "text": "Godfred’s idea was, then, to create a Danish entrepôt that would dominate traffic between the Baltic and the North Sea.",
+    "page": "p.365"
+   }
+  },
+  {
+   "key": "schleswig_west_coast",
+   "name": "North Sea coast of Schleswig (western flank of Jutland)",
+   "historical_names": [],
+   "modern_location": "Schleswig-Holstein, Germany",
+   "type": "region",
+   "lat": 54.3,
+   "lon": 8.85,
+   "coord_confidence": "approximate",
+   "role": "The North Sea side of the Jutland neck: goods unloaded here could be funnelled across to Haithabu (unnamed landing place; representative point).",
+   "spices": [],
+   "pages": [
+    "p.366"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rhineland",
+   "name": "Rhineland",
+   "historical_names": [],
+   "modern_location": "Cologne area, Germany",
+   "type": "region",
+   "lat": 50.94,
+   "lon": 6.96,
+   "coord_confidence": "region",
+   "role": "Source of the wines for which European coin was sent back to Germany from Scandinavia; fragments of Rhenish wine jugs are common in Scandinavia.",
+   "spices": [],
+   "pages": [
+    "p.367"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "wolin",
+   "name": "Wolin",
+   "historical_names": [],
+   "modern_location": "West Pomerania, Poland",
+   "type": "emporium",
+   "lat": 53.84,
+   "lon": 14.62,
+   "coord_confidence": "exact",
+   "role": "Town near the present German-Polish border, flourishing tenth to twelfth century, linking the Baltic to the Eurasian interior; potteries, amber workshops and glass-makers; Adam of Bremen called it the largest city in Europe.",
+   "spices": [],
+   "pages": [
+    "p.367"
+   ],
+   "quote": {
+    "text": "One important town that linked the Baltic to the Eurasian landmass was Wolin",
+    "page": "p.367"
+   }
+  },
+  {
+   "key": "baltic",
+   "name": "Baltic",
+   "historical_names": [],
+   "modern_location": "Baltic Sea",
+   "type": "region",
+   "lat": 55.0,
+   "lon": 15.0,
+   "coord_confidence": "region",
+   "role": "Sea 'coming alive' in the Viking age, its island chains (Åland, Gotland) fostering traffic; linked to the North Sea through Haithabu.",
+   "spices": [],
+   "pages": [
+    "p.366"
+   ],
+   "quote": {
+    "text": "The Baltic was coming alive.",
+    "page": "p.366"
+   }
+  },
+  {
+   "key": "norway",
+   "name": "Norway (west coast fjords)",
+   "historical_names": [
+    "the Northern Road"
+   ],
+   "modern_location": "Western Norway",
+   "type": "region",
+   "lat": 61.0,
+   "lon": 4.9,
+   "coord_confidence": "region",
+   "role": "'The Northern Road'; home of raiders acting as individual enterprises, and of the Oseberg and Gokstad ships; cargo ships found at Skuldelev were built in western Norway.",
+   "spices": [],
+   "pages": [
+    "p.357",
+    "p.361",
+    "p.369",
+    "p.371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lindisfarne",
+   "name": "Lindisfarne",
+   "historical_names": [],
+   "modern_location": "Northumberland, England",
+   "type": "island",
+   "lat": 55.68,
+   "lon": -1.8,
+   "coord_confidence": "exact",
+   "role": "Northumbrian monastery laid waste by heathen raiders in 793.",
+   "spices": [],
+   "pages": [
+    "p.360",
+    "p.364"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jarrow",
+   "name": "Jarrow",
+   "historical_names": [],
+   "modern_location": "Tyne and Wear, England",
+   "type": "port",
+   "lat": 54.98,
+   "lon": -1.49,
+   "coord_confidence": "exact",
+   "role": "Monastery attacked the year after Lindisfarne (794); some Danish ships were wrecked.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "denmark",
+   "name": "Denmark",
+   "historical_names": [],
+   "modern_location": "Denmark",
+   "type": "region",
+   "lat": 56.0,
+   "lon": 8.1,
+   "coord_confidence": "region",
+   "role": "Home of raiding fleets and of King Godfred, who could mobilise 200 ships; ships scuttled at Skuldelev near Roskilde show cargo vessels as well as longships.",
+   "spices": [],
+   "pages": [
+    "p.360-361",
+    "p.370-371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sheppey",
+   "name": "Isle of Sheppey",
+   "historical_names": [],
+   "modern_location": "Kent, England",
+   "type": "island",
+   "lat": 51.4,
+   "lon": 0.83,
+   "coord_confidence": "exact",
+   "role": "Island off Kent raided in 835; Vikings wintered there in 855.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "london",
+   "name": "London",
+   "historical_names": [],
+   "modern_location": "England",
+   "type": "port",
+   "lat": 51.51,
+   "lon": -0.08,
+   "coord_confidence": "exact",
+   "role": "Ravaged in 851 by a fleet said to number 350 ships that penetrated the Thames.",
+   "spices": [],
+   "pages": [
+    "p.360"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lisbon",
+   "name": "Lisbon",
+   "historical_names": [],
+   "modern_location": "Portugal",
+   "type": "port",
+   "lat": 38.71,
+   "lon": -9.14,
+   "coord_confidence": "exact",
+   "role": "Passed by the Viking fleet of 844 on its way to Seville.",
+   "spices": [],
+   "pages": [
+    "p.370"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cape_st_vincent",
+   "name": "Cape St Vincent",
+   "historical_names": [],
+   "modern_location": "Algarve, Portugal",
+   "type": "cape",
+   "lat": 37.02,
+   "lon": -8.99,
+   "coord_confidence": "exact",
+   "role": "Cape rounded between Lisbon and Cádiz (not named in the text; added for the line of the route).",
+   "spices": [],
+   "pages": [
+    "p.370"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "cadiz",
+   "name": "Cádiz",
+   "historical_names": [],
+   "modern_location": "Andalusia, Spain",
+   "type": "port",
+   "lat": 36.53,
+   "lon": -6.29,
+   "coord_confidence": "exact",
+   "role": "Passed by the Viking fleet of 844 on its way to the Guadalquivir.",
+   "spices": [],
+   "pages": [
+    "p.370"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sanlucar_de_barrameda",
+   "name": "Mouth of the Guadalquivir",
+   "historical_names": [
+    "Mouth of the Guadalquivir"
+   ],
+   "modern_location": "Sanlúcar de Barrameda, Spain",
+   "type": "port",
+   "lat": 36.78,
+   "lon": -6.35,
+   "coord_confidence": "exact",
+   "role": "River mouth entered by the Viking fleet of 844.",
+   "spices": [],
+   "pages": [
+    "p.370"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "seville",
+   "name": "Seville",
+   "historical_names": [],
+   "modern_location": "Spain",
+   "type": "port",
+   "lat": 37.39,
+   "lon": -5.99,
+   "coord_confidence": "exact",
+   "role": "Reached by ship up the Guadalquivir in 844 and said to have been looted for a week.",
+   "spices": [],
+   "pages": [
+    "p.370"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "orkney",
+   "name": "Orkney Islands",
+   "historical_names": [],
+   "modern_location": "Orkney, Scotland",
+   "type": "island",
+   "lat": 59.0,
+   "lon": -3.0,
+   "coord_confidence": "exact",
+   "role": "Winter base of the Viking Svein Asleifarson, who raided each spring and autumn; home of Earl Rognvald the pilgrim.",
+   "spices": [],
+   "pages": [
+    "p.363-364",
+    "p.371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hebrides",
+   "name": "Hebrides",
+   "historical_names": [
+    "Western Isles"
+   ],
+   "modern_location": "Western Scotland",
+   "type": "island",
+   "lat": 57.5,
+   "lon": -7.3,
+   "coord_confidence": "region",
+   "role": "Target of Svein Asleifarson's seasonal raids from Orkney.",
+   "spices": [],
+   "pages": [
+    "p.363"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "isle_of_man",
+   "name": "Isle of Man",
+   "historical_names": [
+    "Man"
+   ],
+   "modern_location": "Isle of Man",
+   "type": "island",
+   "lat": 54.23,
+   "lon": -4.55,
+   "coord_confidence": "exact",
+   "role": "Target of Svein Asleifarson's seasonal raids from Orkney.",
+   "spices": [],
+   "pages": [
+    "p.363"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "dublin",
+   "name": "Dublin",
+   "historical_names": [
+    "Duibhlinn",
+    "Inispatrick nearby"
+   ],
+   "modern_location": "Ireland",
+   "type": "emporium",
+   "lat": 53.35,
+   "lon": -6.26,
+   "coord_confidence": "exact",
+   "role": "Area of long-term Viking settlement in Ireland; here the representative point for the Irish coast raided from Orkney and the Irish Sea where English cloth ships were seized.",
+   "spices": [],
+   "pages": [
+    "p.361",
+    "p.363"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "jerusalem",
+   "name": "Jerusalem",
+   "historical_names": [],
+   "modern_location": "Jerusalem",
+   "type": "inland_city",
+   "lat": 31.78,
+   "lon": 35.23,
+   "coord_confidence": "exact",
+   "role": "Goal of the pilgrimage by sea of the twelfth-century earl of Orkney, Rognvald.",
+   "spices": [],
+   "pages": [
+    "p.364"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "rome",
+   "name": "Rome",
+   "historical_names": [],
+   "modern_location": "Italy",
+   "type": "port",
+   "lat": 41.75,
+   "lon": 12.29,
+   "coord_confidence": "exact",
+   "role": "Rognvald of Orkney returned home from Jerusalem by way of Rome.",
+   "spices": [],
+   "pages": [
+    "p.364"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "shetland",
+   "name": "Shetland Islands",
+   "historical_names": [
+    "Jarlshof"
+   ],
+   "modern_location": "Shetland, Scotland",
+   "type": "island",
+   "lat": 60.15,
+   "lon": -1.15,
+   "coord_confidence": "exact",
+   "role": "One of the island groups reached by Scandinavian ships sailing out of the North Sea over the top of Scotland.",
+   "spices": [],
+   "pages": [
+    "p.371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "faroes",
+   "name": "Faroe Islands (Tórshavn)",
+   "historical_names": [
+    "Færeyjar",
+    "Torshavn"
+   ],
+   "modern_location": "Faroe Islands",
+   "type": "island",
+   "lat": 62.01,
+   "lon": -6.77,
+   "coord_confidence": "exact",
+   "role": "Reached by increasingly ambitious Scandinavian voyages out of the North Sea.",
+   "spices": [],
+   "pages": [
+    "p.371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "iceland_east_coast",
+   "name": "Iceland (east coast)",
+   "historical_names": [
+    "Papey nearby"
+   ],
+   "modern_location": "Eastern Iceland",
+   "type": "region",
+   "lat": 64.66,
+   "lon": -14.28,
+   "coord_confidence": "region",
+   "role": "Iceland, destination of ocean-going knǫrrs carrying colonists, cattle and household furniture (representative landfall).",
+   "spices": [],
+   "pages": [
+    "p.362-363",
+    "p.371"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "kaupang",
+   "name": "Kaupang",
+   "historical_names": [],
+   "modern_location": "Near Larvik, Vestfold, Norway",
+   "type": "emporium",
+   "lat": 59.03,
+   "lon": 10.25,
+   "coord_confidence": "exact",
+   "role": "Nameless trading centre near modern Oslo looking out to the North Sea, the first town to emerge in Norway.",
+   "spices": [],
+   "pages": [
+    "p.365"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch19_abbasid_silver_north",
+   "name": "Islamic silver northwards by the east European rivers to the Baltic",
+   "route_kind": "trade",
+   "waypoints": [
+    "baghdad",
+    "caspian_sea",
+    "staraya_ladoga",
+    "gotland",
+    "birka"
+   ],
+   "legs": [
+    {
+     "from": "baghdad",
+     "to": "caspian_sea",
+     "mode": "land",
+     "note": "Abbasid Iraq and northern Iran's silver mines to the Caspian shore; route not detailed"
+    },
+    {
+     "from": "caspian_sea",
+     "to": "staraya_ladoga",
+     "mode": "river",
+     "note": "up the river systems of eastern Europe"
+    },
+    {
+     "from": "staraya_ladoga",
+     "to": "gotland",
+     "mode": "sea_coastal",
+     "note": "across the Baltic"
+    },
+    {
+     "from": "gotland",
+     "to": "birka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver dirhams",
+     "silver bullion and hack silver",
+     "exotic luxuries (a Kashmiri Buddha)"
+    ]
+   },
+   "carriers": [
+    "Varangians (Swedish Vikings)"
+   ],
+   "vessels": [
+    "river boats"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Trading (and raiding) by Varangian merchants along the rivers; silver hoarded, melted down or used in gift exchange.",
+   "period_label": "9th-10th c.",
+   "period_start": 800,
+   "period_end": 1000,
+   "summary": "While the routes across the Baltic and down the river systems stayed open, Varangians reached urbanised societies in the Steppes and the shores of the Caspian, which gave access to northern Iran's silver mines and the Abbasid empire, and carried large quantities of silver north as coin, bullion and hack silver. More than 100,000 Islamic coins have been found in Scandinavia; dirhams turn up at Paviken on Gotland, and most were melted down. Exotic luxuries sometimes came with the silver, such as a small Buddha cast in Kashmir found in central Sweden.",
+   "evidence": "explicit",
+   "pages": [
+    "p.364-366"
+   ],
+   "quotes": [
+    {
+     "text": "conveyed large quantities of silver northwards, either in the form of coin or as silver bullion",
+     "page": "p.364"
+    },
+    {
+     "text": "More than 100,000 Islamic coins have been unearthed in Scandinavia, and the number of finds is still growing.",
+     "page": "p.364"
+    }
+   ]
+  },
+  {
+   "key": "ch19_russian_furs_baltic",
+   "name": "Russian furs from Novgorod and Staraya Ladoga across the Baltic to Birka",
+   "route_kind": "trade",
+   "waypoints": [
+    "novgorod",
+    "staraya_ladoga",
+    "birka"
+   ],
+   "legs": [
+    {
+     "from": "novgorod",
+     "to": "staraya_ladoga",
+     "mode": "river",
+     "note": ""
+    },
+    {
+     "from": "staraya_ladoga",
+     "to": "birka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "furs",
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Scandinavian merchants of Birka"
+   ],
+   "vessels": [
+    "boats of the Stockholm archipelago",
+    "larger trading ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Sea crossing of the Baltic under royal protection, then river travel into the interior.",
+   "period_label": "9th-10th c.",
+   "period_start": 800,
+   "period_end": 1000,
+   "summary": "Scandinavian merchants trading towards Staraya Ladoga and Novgorod pioneered routes into the interior that gave access to seemingly limitless furs, routes that became important again under the German Hansa. For Birka's merchants, sailing under the protection of the king of central Sweden through pirate-infested archipelagos, a safe crossing of the Baltic gave access to these furs and to Oriental silver.",
+   "evidence": "explicit",
+   "pages": [
+    "p.365",
+    "p.367"
+   ],
+   "quotes": [
+    {
+     "text": "Scandinavian merchants trading towards Staraya Ladoga and Novgorod pioneered routes into the interior that gave access to seemingly limitless supplies of furs",
+     "page": "p.367"
+    },
+    {
+     "text": "furs from Russia and the silver of the Orient, accessible in such places at Staraya Ladoga only a little distance down the rivers that led towards the principality of Kiev",
+     "page": "p.365"
+    }
+   ]
+  },
+  {
+   "key": "ch19_varangians_constantinople",
+   "name": "Varangian river route to Mikelgarð (Constantinople)",
+   "route_kind": "trade",
+   "waypoints": [
+    "birka",
+    "staraya_ladoga",
+    "kiev",
+    "constantinople"
+   ],
+   "legs": [
+    {
+     "from": "birka",
+     "to": "staraya_ladoga",
+     "mode": "sea_coastal",
+     "note": "across the Baltic"
+    },
+    {
+     "from": "staraya_ladoga",
+     "to": "kiev",
+     "mode": "river",
+     "note": "down the rivers towards Kiev"
+    },
+    {
+     "from": "kiev",
+     "to": "constantinople",
+     "mode": "river",
+     "note": "to the Black Sea and Constantinople"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Varangians (Swedish Vikings)"
+   ],
+   "vessels": [
+    "ships taken down the rivers"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Raiding, trading and mercenary service along the river systems.",
+   "period_label": "9th-11th c.",
+   "period_start": 800,
+   "period_end": 1100,
+   "summary": "Swedish Vikings, known as Varangians, raided the southern Baltic coasts and sent their ships down the river systems of eastern Europe to reach Constantinople, where Scandinavians (and Anglo-Saxons) were valued as mercenaries in the Byzantine army. The connection rested on the Varangian-ruled principality of Rus at Kiev. The text does not list the stages; Birka and Staraya Ladoga are taken from the adjoining discussion.",
+   "evidence": "explicit",
+   "pages": [
+    "p.362",
+    "p.367"
+   ],
+   "quotes": [
+    {
+     "text": "sent their ships down the river systems of eastern Europe, to reach Mikelgarð, ‘the Great City’ (Constantinople)",
+     "page": "p.362"
+    }
+   ]
+  },
+  {
+   "key": "ch19_obodrite_frisian_trade",
+   "name": "Baltic furs and amber via the Obodrite port to Frisian merchants and northern France",
+   "route_kind": "trade",
+   "waypoints": [
+    "obodrite_port",
+    "frisia",
+    "northern_france"
+   ],
+   "legs": [
+    {
+     "from": "obodrite_port",
+     "to": "frisia",
+     "mode": "unknown",
+     "note": "Baltic to North Sea crossing not described"
+    },
+    {
+     "from": "frisia",
+     "to": "northern_france",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "furs",
+     "amber"
+    ]
+   },
+   "carriers": [
+    "Obodrite Slavs",
+    "Frisian merchants"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Slav port supplying Frisian middlemen.",
+   "period_label": "before c. 810",
+   "period_start": 780,
+   "period_end": 810,
+   "summary": "Before c.810 a port of the Slav Obodrites near present-day Lübeck supplied the Frisian merchants of the North Sea, and their customers in northern France, with goods that came through the Baltic, above all furs and amber. How the goods crossed from the Baltic to the North Sea is not stated.",
+   "evidence": "explicit",
+   "pages": [
+    "p.365"
+   ],
+   "quotes": [
+    {
+     "text": "The Obodrites had obligingly provided the Frisian merchants from the North Sea, and their customers in northern France, with goods that came through the Baltic, most importantly furs and amber.",
+     "page": "p.365"
+    }
+   ]
+  },
+  {
+   "key": "ch19_godfred_diverts_to_haithabu",
+   "name": "Godfred deports the Obodrite port's merchants to Haithabu",
+   "route_kind": "ban_or_diversion",
+   "waypoints": [
+    "obodrite_port",
+    "hedeby"
+   ],
+   "legs": [
+    {
+     "from": "obodrite_port",
+     "to": "hedeby",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "furs",
+     "amber"
+    ]
+   },
+   "carriers": [
+    "Danes under King Godfred"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Forced relocation of a merchant community to a royal entrepôt.",
+   "period_label": "c. 810",
+   "period_start": 808,
+   "period_end": 810,
+   "summary": "Around 810, campaigning against Charlemagne's allies, King Godfred of Denmark raided the Obodrite port and deported its merchants to his own new town of Haithabu, intending a Danish entrepôt that would dominate traffic between the Baltic and the North Sea. Charlemagne treated this as intolerable interference and marched against him; Godfred was murdered, but Haithabu survived.",
+   "evidence": "explicit",
+   "pages": [
+    "p.365"
+   ],
+   "quotes": [
+    {
+     "text": "deported its merchants to his own new town of Haithabu",
+     "page": "p.365"
+    },
+    {
+     "text": "Godfred’s idea was, then, to create a Danish entrepôt that would dominate traffic between the Baltic and the North Sea.",
+     "page": "p.365"
+    }
+   ]
+  },
+  {
+   "key": "ch19_north_sea_baltic_via_haithabu",
+   "name": "North Sea to Baltic traffic funnelled through Haithabu",
+   "route_kind": "trade",
+   "waypoints": [
+    "frisia",
+    "schleswig_west_coast",
+    "hedeby",
+    "gotland",
+    "birka"
+   ],
+   "legs": [
+    {
+     "from": "frisia",
+     "to": "schleswig_west_coast",
+     "mode": "sea_coastal",
+     "note": "along the Frisian and Danish coasts"
+    },
+    {
+     "from": "schleswig_west_coast",
+     "to": "hedeby",
+     "mode": "land",
+     "note": "short overland transfer across the Jutland neck (landing place not named)"
+    },
+    {
+     "from": "hedeby",
+     "to": "gotland",
+     "mode": "sea_coastal",
+     "note": "across the Baltic"
+    },
+    {
+     "from": "gotland",
+     "to": "birka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "tin",
+     "mercury",
+     "amber",
+     "furs",
+     "silver"
+    ]
+   },
+   "carriers": [
+    "Frisians",
+    "Scandinavians",
+    "Slavs"
+   ],
+   "vessels": [
+    "knǫrr-type cargo ships",
+    "shallow-draught coasters"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Transshipment across the neck of Jutland between a North Sea landing and the Baltic inlet of Haithabu.",
+   "period_label": "c. 810-980",
+   "period_start": 810,
+   "period_end": 980,
+   "summary": "Haithabu lay on an inlet as close as possible to the western flank of Jutland, so goods unloaded in the North Sea could be funnelled across to it, as at two-facing Corinth. Flourishing c.850-980 with Scandinavian, Slav and Frisian inhabitants, it received tin and mercury perhaps from Spain or England, worked amber, and began the commercial networks linking the North Sea and the Baltic; the merchants of Haithabu, Birka and Gotland served demand reaching England, France and beyond. Cargo ships of 25 to 60 tons used its jetties.",
+   "evidence": "explicit",
+   "pages": [
+    "p.366-367",
+    "p.371"
+   ],
+   "quotes": [
+    {
+     "text": "goods unloaded in the North Sea could be funnelled through to Haithabu very easily",
+     "page": "p.366"
+    },
+    {
+     "text": "Among goods that reached this port were tin and mercury that may have originated in Spain or England.",
+     "page": "p.366"
+    }
+   ]
+  },
+  {
+   "key": "ch19_rhineland_wine_scandinavia",
+   "name": "Rhineland wine to Scandinavia, paid for in coin",
+   "route_kind": "trade",
+   "waypoints": [
+    "rhineland",
+    "frisia",
+    "schleswig_west_coast",
+    "hedeby",
+    "birka"
+   ],
+   "legs": [
+    {
+     "from": "rhineland",
+     "to": "frisia",
+     "mode": "river",
+     "note": "down the Rhine (inferred)"
+    },
+    {
+     "from": "frisia",
+     "to": "schleswig_west_coast",
+     "mode": "sea_coastal",
+     "note": "inferred"
+    },
+    {
+     "from": "schleswig_west_coast",
+     "to": "hedeby",
+     "mode": "land",
+     "note": "inferred"
+    },
+    {
+     "from": "hedeby",
+     "to": "birka",
+     "mode": "sea_coastal",
+     "note": "inferred"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "Rhineland wine",
+     "wine jugs",
+     "silver coin (in payment)"
+    ]
+   },
+   "carriers": [],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Purchase with coin.",
+   "period_label": "9th-10th c.",
+   "period_start": 800,
+   "period_end": 1000,
+   "summary": "European coins hoarded in the north were often sent back to Germany as payment for Rhineland wines; masses of Rhenish wine-jug fragments are found in Scandinavia. The text names only the Rhineland and Scandinavia; the path through Frisia and Haithabu is inferred from the surrounding account of North Sea-Baltic traffic.",
+   "evidence": "implied",
+   "pages": [
+    "p.367"
+   ],
+   "quotes": [
+    {
+     "text": "Often too European coins were sent back to Germany as payment for Rhineland wines",
+     "page": "p.367"
+    }
+   ]
+  },
+  {
+   "key": "ch19_wolin_interior_baltic",
+   "name": "Wolin: goods of the interior into the Baltic and back",
+   "route_kind": "trade",
+   "waypoints": [
+    "wolin",
+    "baltic"
+   ],
+   "legs": [
+    {
+     "from": "wolin",
+     "to": "baltic",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "goods from the interior",
+     "pottery",
+     "amber",
+     "glass"
+    ]
+   },
+   "carriers": [
+    "people of Wolin (Adam of Bremen says even Greeks lived there)"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "",
+   "period_label": "10th-12th c.",
+   "period_start": 900,
+   "period_end": 1200,
+   "summary": "From the tenth to the twelfth century Wolin supplied the Baltic and areas beyond with goods from the Eurasian interior, and the interior with Baltic goods, besides its own pottery, amber and glass. No destinations are named.",
+   "evidence": "implied",
+   "pages": [
+    "p.367"
+   ],
+   "quotes": [
+    {
+     "text": "Wolin supplied the Baltic and areas beyond with goods from the interior, and vice versa",
+     "page": "p.367"
+    }
+   ]
+  },
+  {
+   "key": "ch19_raids_northumbria",
+   "name": "First raids on Northumbria: Lindisfarne and Jarrow",
+   "route_kind": "military",
+   "waypoints": [
+    "norway",
+    "lindisfarne",
+    "jarrow"
+   ],
+   "legs": [
+    {
+     "from": "norway",
+     "to": "lindisfarne",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "lindisfarne",
+     "to": "jarrow",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "monastic treasure in gold and silver (plunder)"
+    ]
+   },
+   "carriers": [
+    "Norwegian or Danish Vikings"
+   ],
+   "vessels": [
+    "longships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Lightning raids from the sea on monasteries.",
+   "period_label": "793-794",
+   "period_start": 793,
+   "period_end": 794,
+   "summary": "After a first small Norwegian or Danish raid on Portland in 789, heathens laid waste the monastery of Lindisfarne in 793 and attacked Jarrow the next year, where some ships were wrecked. Light longships suited these hit-and-run strikes on rich monasteries. (Chapter 20 adds that the raiders of 793 may have come from the Scottish isles rather than Norway.)",
+   "evidence": "explicit",
+   "pages": [
+    "p.360",
+    "p.371"
+   ],
+   "quotes": [
+    {
+     "text": "heathens came and laid waste the monastery at Lindisfarne on the coast of Northumbria",
+     "page": "p.360"
+    }
+   ]
+  },
+  {
+   "key": "ch19_thames_fleet_851",
+   "name": "Danish fleet into the Thames, 851",
+   "route_kind": "military",
+   "waypoints": [
+    "denmark",
+    "sheppey",
+    "london"
+   ],
+   "legs": [
+    {
+     "from": "denmark",
+     "to": "sheppey",
+     "mode": "sea_open",
+     "note": "across the North Sea to Kent"
+    },
+    {
+     "from": "sheppey",
+     "to": "london",
+     "mode": "river",
+     "note": "up the Thames"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "booty",
+     "protection money"
+    ]
+   },
+   "carriers": [
+    "Danes"
+   ],
+   "vessels": [
+    "longships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Fleet raid up a river.",
+   "period_label": "835-855",
+   "period_start": 835,
+   "period_end": 855,
+   "summary": "Raids intensified from the 830s: Sheppey off Kent was hit in 835 and Vikings wintered there in 855. In 851 a fleet said to be 350 ships penetrated the Thames, ravaged London and marched inland before being defeated. The book calls this 'exactly ten times as many ships as were recorded in 843', although the thirty-five ships it has just mentioned belong to the year before 838.",
+   "evidence": "explicit",
+   "pages": [
+    "p.360"
+   ],
+   "quotes": [
+    {
+     "text": "350 Viking ships penetrated the Thames, ravaging London and then marching inland",
+     "page": "p.360"
+    }
+   ]
+  },
+  {
+   "key": "ch19_godfred_frisia_810",
+   "name": "King Godfred's fleet against Frisia, 810",
+   "route_kind": "military",
+   "waypoints": [
+    "denmark",
+    "frisia"
+   ],
+   "legs": [
+    {
+     "from": "denmark",
+     "to": "frisia",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "silver (tribute)"
+    ]
+   },
+   "carriers": [
+    "Danes under King Godfred"
+   ],
+   "vessels": [
+    "200 ships"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Royal fleet exacting tribute.",
+   "period_label": "810",
+   "period_start": 810,
+   "period_end": 810,
+   "summary": "In 810 the Danish king Godfred invaded neighbouring Frisia, one of the richest provinces of Charlemagne's empire, with 200 ships and carried off 200 pounds of silver as tribute, a pound a ship.",
+   "evidence": "explicit",
+   "pages": [
+    "p.360-361"
+   ],
+   "quotes": [
+    {
+     "text": "invaded Frisia, nearby, with 200 ships and carried off 200 pounds of silver as tribute",
+     "page": "p.360"
+    }
+   ]
+  },
+  {
+   "key": "ch19_vikings_seville_844",
+   "name": "Viking fleet to Seville, 844",
+   "route_kind": "military",
+   "waypoints": [
+    "lisbon",
+    "cape_st_vincent",
+    "cadiz",
+    "sanlucar_de_barrameda",
+    "seville"
+   ],
+   "legs": [
+    {
+     "from": "lisbon",
+     "to": "cape_st_vincent",
+     "mode": "sea_coastal",
+     "note": "down the Atlantic coast of Iberia"
+    },
+    {
+     "from": "cape_st_vincent",
+     "to": "cadiz",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "cadiz",
+     "to": "sanlucar_de_barrameda",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "sanlucar_de_barrameda",
+     "to": "seville",
+     "mode": "river",
+     "note": "up the Guadalquivir"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "loot",
+     "captives"
+    ]
+   },
+   "carriers": [
+    "Vikings (majūs)"
+   ],
+   "vessels": [
+    "longships (qarāqīr)"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Seaborne raid and river penetration.",
+   "period_label": "844",
+   "period_start": 844,
+   "period_end": 844,
+   "summary": "The sturdiest Viking warships reached Spain and later the Mediterranean. In 844 a fleet sailed by Lisbon and Cádiz to the mouth of the Guadalquivir and upriver to Seville, said to have been looted for a week. Az-Zuhrī remembered fleets of forty to a hundred square-sailed qarāqīr appearing every six or seven years.",
+   "evidence": "explicit",
+   "pages": [
+    "p.369-370"
+   ],
+   "quotes": [
+    {
+     "text": "In 844 they sailed by way of Lisbon and Cádiz to the mouth of the Guadalquivir River, and then made their way, still aboard their ships, to Seville",
+     "page": "p.370"
+    }
+   ]
+  },
+  {
+   "key": "ch19_svein_asleifarson_raids",
+   "name": "Svein Asleifarson's seasonal raids from Orkney",
+   "route_kind": "military",
+   "waypoints": [
+    "orkney",
+    "hebrides",
+    "isle_of_man",
+    "dublin"
+   ],
+   "legs": [
+    {
+     "from": "orkney",
+     "to": "hebrides",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "hebrides",
+     "to": "isle_of_man",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "isle_of_man",
+     "to": "dublin",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "fine cloths (seized from English merchant ships)",
+     "plunder"
+    ]
+   },
+   "carriers": [
+    "Orkney Vikings"
+   ],
+   "vessels": [
+    "longships"
+   ],
+   "seasonality": "Late spring and again in autumn, between sowing and harvest.",
+   "duration": "",
+   "method": "Piracy and coastal raiding funding an aristocratic household.",
+   "period_label": "the book says 11th c.",
+   "period_start": 1000,
+   "period_end": 1100,
+   "summary": "The Orkney Saga's Svein Asleifarson wintered in Orkney feasting eighty men, sowed in spring, then raided in late spring and again in autumn as far as the Hebrides, Man and Ireland. He also took merchant ships, such as two English vessels crossing the Irish Sea with fine cloths. Dublin stands here for the Irish coast.",
+   "evidence": "explicit",
+   "pages": [
+    "p.363"
+   ],
+   "quotes": [
+    {
+     "text": "he would go off raiding, once in late spring and again in the autumn, reaching the Hebrides, the Isle of Man and Ireland",
+     "page": "p.363"
+    }
+   ]
+  },
+  {
+   "key": "ch19_rognvald_pilgrimage",
+   "name": "Earl Rognvald of Orkney's pilgrimage to Jerusalem",
+   "route_kind": "voyage",
+   "waypoints": [
+    "orkney",
+    "strait_of_gibraltar",
+    "jerusalem",
+    "rome"
+   ],
+   "legs": [
+    {
+     "from": "orkney",
+     "to": "strait_of_gibraltar",
+     "mode": "sea_open",
+     "note": "by sea; route not described"
+    },
+    {
+     "from": "strait_of_gibraltar",
+     "to": "jerusalem",
+     "mode": "sea_open",
+     "note": "landing place in the Holy Land not named"
+    },
+    {
+     "from": "jerusalem",
+     "to": "rome",
+     "mode": "unknown",
+     "note": "return by way of Rome"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Earl Rognvald of Orkney"
+   ],
+   "vessels": [],
+   "seasonality": "",
+   "duration": "",
+   "method": "Pilgrimage by sea.",
+   "period_label": "12th c.",
+   "period_start": 1100,
+   "period_end": 1200,
+   "summary": "The twelfth-century earl of Orkney, Rognvald, went on pilgrimage to Jerusalem by sea and came home by way of Rome. No ports are named.",
+   "evidence": "explicit",
+   "pages": [
+    "p.364"
+   ],
+   "quotes": [
+    {
+     "text": "went on pilgrimage to Jerusalem, travelling out by sea, and returning home by way of Rome",
+     "page": "p.364"
+    }
+   ]
+  },
+  {
+   "key": "ch19_out_of_north_sea",
+   "name": "Scandinavian voyages over the top of Scotland to the Atlantic islands",
+   "route_kind": "navigation",
+   "waypoints": [
+    "norway",
+    "orkney",
+    "shetland",
+    "faroes",
+    "iceland_east_coast"
+   ],
+   "legs": [
+    {
+     "from": "norway",
+     "to": "orkney",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "orkney",
+     "to": "shetland",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "shetland",
+     "to": "faroes",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "faroes",
+     "to": "iceland_east_coast",
+     "mode": "sea_open",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "colonists",
+     "cattle",
+     "household furniture"
+    ]
+   },
+   "carriers": [
+    "Scandinavians"
+   ],
+   "vessels": [
+    "knǫrr",
+    "longship"
+   ],
+   "seasonality": "",
+   "duration": "",
+   "method": "Open-sea sailing aided by the Pole Star and perhaps the sun-stone.",
+   "period_label": "9th-11th c.",
+   "period_start": 800,
+   "period_end": 1100,
+   "summary": "With the growth of Haithabu and a trading network, longships and tubby cargo boats alike made ever more ambitious voyages over the top of Scotland and out of the North Sea, to Orkney, Shetland, the Faroes, Iceland and beyond. The deep-draught knǫrr carried colonists, cattle and household furniture to Iceland.",
+   "evidence": "explicit",
+   "pages": [
+    "p.371"
+   ],
+   "quotes": [
+    {
+     "text": "carrying them over the top of Scotland and out of the North Sea, towards Orkney, Shetland, the Faroes, Iceland, and far beyond",
+     "page": "p.371"
+    }
+   ]
+  }
+ ]
+}

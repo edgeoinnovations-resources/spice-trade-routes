@@ -1,0 +1,205 @@
+{
+  "book_id": "benton_world_at_sea",
+  "chapter": {
+    "number": 3,
+    "label": "Chapter 3",
+    "title": "“The Law Is the Lord of the Sea”: Maritime Law as Global Maritime History (Matthew Taylor Raffety)",
+    "pdf_pages": [
+      58,
+      76
+    ],
+    "printed_pages": "53-71",
+    "summary": "Raffety's essay is legal historiography: the roots of European maritime law (Rhodes, Rome, the Hanse, the Roles d'Oleron, the Black Book of Admiralty, Grotius against Selden), the international strands of piracy, prize and anti-slave-trade law, sailors' custom and venue shopping, company law under the Dutch and British East India Companies, and hybrid regimes such as the Ottoman capitulations. Places figure as jurisdictions, not as stages of routes. Only two movements between named regions are given: Oman's seventeenth- and eighteenth-century expansion to the Swahili coast and the Hadhrami traders crossing the Dutch empire in Asia. The chapter also notes that the Islamic Middle East straddled the Indian Ocean and Mediterranean commercial systems joined by the Red Sea, and that slaving voyages from Havana in the 1830s switched between American and Portuguese flags, without naming ports of call.",
+    "period_label": "c. 320 BCE-20th c. (mainly 1500-1900)",
+    "period_start": -320,
+    "period_end": 1900
+  },
+  "places": [
+    {
+      "key": "muscat",
+      "name": "Oman (Muscat)",
+      "historical_names": [
+        "Oman"
+      ],
+      "modern_location": "Muscat, Oman (representative port; the chapter says only 'Oman')",
+      "type": "port",
+      "lat": 23.61,
+      "lon": 58.59,
+      "coord_confidence": "approximate",
+      "role": "Oman turned in the seventeenth and eighteenth centuries from an inland-facing religious state into a raiding maritime state and then the dominant commercial power of the region; Omani-flagged dhows remained numerous, and British ships used the neutral Omani flag during the Napoleonic Wars.",
+      "spices": [],
+      "pages": [
+        "p.65",
+        "p.67-68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "swahili_coast",
+      "name": "Swahili coast",
+      "historical_names": [],
+      "modern_location": "coast of Kenya and Tanzania (representative point)",
+      "type": "region",
+      "lat": -5.0,
+      "lon": 39.5,
+      "coord_confidence": "region",
+      "role": "Subjugated by Oman, which displaced Portuguese and Dutch interests; smaller sultanates along the coast kept negotiating their own agreements on maritime labour and trade into the nineteenth century.",
+      "spices": [],
+      "pages": [
+        "p.68"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "hadhramaut",
+      "name": "Hadhramaut",
+      "historical_names": [],
+      "modern_location": "eastern Yemen (representative point)",
+      "type": "region",
+      "lat": 15.5,
+      "lon": 49.0,
+      "coord_confidence": "region",
+      "role": "Homeland of the Hadhrami maritime traders who crisscrossed the Dutch empire in Asia.",
+      "spices": [],
+      "pages": [
+        "p.64-65"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "indonesia",
+      "name": "Dutch East Indies",
+      "historical_names": [],
+      "modern_location": "Indonesia (representative point in the Java Sea)",
+      "type": "region",
+      "lat": -5.0,
+      "lon": 110.0,
+      "coord_confidence": "region",
+      "role": "The Dutch empire in Asia, where an 1866 law classed Hadhrami traders as 'foreign Orientals', distinct from Europeans and from indigenous people.",
+      "spices": [],
+      "pages": [
+        "p.64-65"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "havana",
+      "name": "Havana",
+      "historical_names": [],
+      "modern_location": "Cuba",
+      "type": "port",
+      "lat": 23.14,
+      "lon": -82.36,
+      "coord_confidence": "exact",
+      "role": "Port where foreign merchants in the 1830s switched American ships to Portuguese registry for illicit slaving voyages and back again on their return ('flag foolery'); the chapter names no African destination.",
+      "spices": [],
+      "pages": [
+        "p.64-65"
+      ],
+      "quote": {
+        "text": "it became easy for investors to purchase American ships, switch them to Portuguese registry at Havana, and then switch back again once they returned with their illicit cargo",
+        "page": "p.65"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch03_oman_swahili_coast",
+      "name": "Omani expansion to the Swahili coast",
+      "route_kind": "military",
+      "waypoints": [
+        "muscat",
+        "swahili_coast"
+      ],
+      "legs": [
+        {
+          "from": "muscat",
+          "to": "swahili_coast",
+          "mode": "sea_open",
+          "note": "no ports are named; Muscat stands for Oman"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Omanis"
+      ],
+      "vessels": [
+        "dhow"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Maritime raiding followed by conquest and commercial dominance, displacing Portuguese and Dutch interests.",
+      "period_label": "17th-18th c.",
+      "period_start": 1600,
+      "period_end": 1815,
+      "summary": "Raffety cites Omani control of the Swahili coast as an understudied case of a non-Atlantic state displacing a European power: Oman became a raiding maritime state and then the region's dominant commercial power, brushing aside Portuguese and Dutch interests and subjugating the Swahili region, before becoming a British client by the end of the Napoleonic Wars. No ports, cargoes or dates of campaigns are given.",
+      "evidence": "explicit",
+      "pages": [
+        "p.68"
+      ],
+      "quotes": [
+        {
+          "text": "brushing aside Portuguese and Dutch interests and subjugating the Swahili region",
+          "page": "p.68"
+        }
+      ]
+    },
+    {
+      "key": "ch03_hadhrami_traders_dutch_indies",
+      "name": "Hadhrami traders in the Dutch East Indies",
+      "route_kind": "trade",
+      "waypoints": [
+        "hadhramaut",
+        "indonesia"
+      ],
+      "legs": [
+        {
+          "from": "hadhramaut",
+          "to": "indonesia",
+          "mode": "sea_open",
+          "note": "schematic: the text speaks only of Hadhrami traders crisscrossing the Dutch empire"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Hadhrami traders"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Long-established diaspora trade, restricted from 1866 by the Dutch legal category of 'foreign Orientals'.",
+      "period_label": "to 1866 and after",
+      "period_start": 1800,
+      "period_end": 1900,
+      "summary": "The Hadhrami are mentioned as maritime traders who crisscrossed the Dutch empire along ancient trading routes; an 1866 Dutch law labelled them 'vreemde oosterlegen' (foreign Orientals), which complicated and undermined those routes and conventions. The route from Hadhramaut is implied by their name, not described.",
+      "evidence": "implied",
+      "pages": [
+        "p.64-65"
+      ],
+      "quotes": [
+        {
+          "text": "which complicated and undermined the ancient trading routes and maritime conventions of the Hadhrami",
+          "page": "p.65"
+        }
+      ]
+    }
+  ]
+}

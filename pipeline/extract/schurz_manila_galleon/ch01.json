@@ -1,0 +1,1399 @@
+{
+  "book_id": "schurz_manila_galleon",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter 1",
+    "title": "The Beginnings of the Commerce",
+    "pdf_pages": [
+      15,
+      42
+    ],
+    "printed_pages": "scan 15-42",
+    "summary": "Schurz traces how Spain's search for the Moluccas turned into the Manila-Acapulco trade. The Portuguese held the Spice Islands from 1511 with a factory on Ternate; Magellan's squadron (1519) sought them by the south-west passage and brought home cloves from Tidore, after which Loaysa (1525), Saavedra from New Spain, and Cabot all failed, and Charles V sold his claim by the Treaty of Saragossa (1529) for 350,000 ducats. Attention shifted to the Philippines: Villalobos (1542) and then Legazpi (1564) sailed from New Spain, and the return of the San Pedro under Urdaneta in 1565 opened the commerce with New Spain. Gold and spices disappointed (only Mindanao cinnamon was found), Moro traders supplied the first cargoes, and the move from Cebu to Manila in 1571 brought in the Chinese junk trade, so that by 1576 silks bought with Mexican and Peruvian silver were the staple of the naos. Restrictive laws obtained by the Andalusian merchants from 1593 (generally applied only after 1604) limited the field of the trade, the galleons and the cargo.",
+    "period_label": "1511-1604",
+    "period_start": 1511,
+    "period_end": 1604
+  },
+  "places": [
+    {
+      "key": "moluccas",
+      "name": "Moluccas (Maluku)",
+      "historical_names": [],
+      "modern_location": "Maluku, Indonesia",
+      "type": "region",
+      "lat": -1.5,
+      "lon": 128.0,
+      "coord_confidence": "region",
+      "role": "The Spice Islands, first object of Spanish enterprise in the East Indies; claimed for Portugal by 1511, contested by Spain until Charles V renounced his claim at Saragossa in 1529. Loaysa's and Saavedra's expeditions failed there and the remnant of Villalobos's dissolved among them.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "scan 15",
+        "scan 19",
+        "scan 25"
+      ],
+      "quote": {
+        "text": "first object of Spanish enterprise in the East Indies",
+        "page": "scan 15"
+      }
+    },
+    {
+      "key": "ternate",
+      "name": "Ternate",
+      "historical_names": [],
+      "modern_location": "North Maluku, Indonesia",
+      "type": "production_region",
+      "lat": 0.79,
+      "lon": 127.37,
+      "coord_confidence": "exact",
+      "role": "Site of the Portuguese factory that quickly became the centre of Portuguese trade for the region east of Malacca.",
+      "spices": [],
+      "pages": [
+        "scan 15"
+      ],
+      "quote": {
+        "text": "The factory established on Ternate quickly became the center of Portuguese trading activity for the region east of Malacca",
+        "page": "scan 15"
+      }
+    },
+    {
+      "key": "tidore",
+      "name": "Tidore",
+      "historical_names": [],
+      "modern_location": "North Maluku, Indonesia",
+      "type": "production_region",
+      "lat": 0.68,
+      "lon": 127.4,
+      "coord_confidence": "exact",
+      "role": "Where Magellan's ships laded a cargo of cloves, Spain's first share in the commerce of the East Indies; a house was built as a factory and a few men left behind.",
+      "spices": [
+        "cloves"
+      ],
+      "pages": [
+        "scan 17"
+      ],
+      "quote": {
+        "text": "and ginger from Mindanao and a cargo of cloves laden at Tidore of the",
+        "page": "scan 17"
+      }
+    },
+    {
+      "key": "melaka",
+      "name": "Melaka (Malacca)",
+      "historical_names": [
+        "Malacca",
+        "Malocca"
+      ],
+      "modern_location": "Malaysia",
+      "type": "port",
+      "lat": 2.19,
+      "lon": 102.25,
+      "coord_confidence": "exact",
+      "role": "Portuguese base; their vessels touched at Mindanao on the voyage between Malacca and the Moluccas. Moro craft traded as far as Malacca, and Manila later traded with it.",
+      "spices": [],
+      "pages": [
+        "scan 15",
+        "scan 29",
+        "scan 31",
+        "scan 39"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sanlucar_de_barrameda",
+      "name": "Sanlúcar de Barrameda",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "port",
+      "lat": 36.78,
+      "lon": -6.35,
+      "coord_confidence": "exact",
+      "role": "Used here as the Spanish departure point of Magellan's and Loaysa's squadrons; the text itself only says they were sent from Spain by Charles V.",
+      "spices": [],
+      "pages": [
+        "scan 15",
+        "scan 19"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "samar",
+      "name": "Samar",
+      "historical_names": [],
+      "modern_location": "Samar, Philippines (south-east coast)",
+      "type": "island",
+      "lat": 11.03,
+      "lon": 125.72,
+      "coord_confidence": "region",
+      "role": "First island of the Philippines discovered by Magellan's expedition, March 1521.",
+      "spices": [],
+      "pages": [
+        "scan 21"
+      ],
+      "quote": {
+        "text": "Magellan had discovered Samar in March 1521 and had explored the group",
+        "page": "scan 21"
+      }
+    },
+    {
+      "key": "mindanao",
+      "name": "Mindanao",
+      "historical_names": [
+        "Bendenao"
+      ],
+      "modern_location": "Mindanao, Philippines (point on the south coast)",
+      "type": "island",
+      "lat": 6.1,
+      "lon": 125.2,
+      "coord_confidence": "region",
+      "role": "Yielded gold and ginger to Magellan's ships and cinnamon to Legazpi; reported by Urdaneta to receive two Chinese junks a year; Portuguese ships touched there between Malacca and the Moluccas and ordered Villalobos to leave. Legazpi hoped its spice trade would rival the Moluccas.",
+      "spices": [
+        "cinnamon",
+        "ginger"
+      ],
+      "pages": [
+        "scan 17",
+        "scan 21",
+        "scan 25",
+        "scan 29"
+      ],
+      "quote": {
+        "text": "Legazpi secured a load of cinnamon in Mindanao for the ship that was to return to New Spain the",
+        "page": "scan 29"
+      }
+    },
+    {
+      "key": "cebu",
+      "name": "Cebu",
+      "historical_names": [],
+      "modern_location": "Cebu, Philippines",
+      "type": "port",
+      "lat": 10.32,
+      "lon": 123.89,
+      "coord_confidence": "exact",
+      "role": "First centre of Spanish activity in the Visayas and seat of government until 1571; cinnamon was brought there by Moros; said to have gold for which the Chinese came every year.",
+      "spices": [
+        "cinnamon"
+      ],
+      "pages": [
+        "scan 21",
+        "scan 29",
+        "scan 35"
+      ],
+      "quote": {
+        "text": "brought to Cebu by Moros was found among the Visayas which were the",
+        "page": "scan 29"
+      }
+    },
+    {
+      "key": "manila",
+      "name": "Manila",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "port",
+      "lat": 14.59,
+      "lon": 120.97,
+      "coord_confidence": "exact",
+      "role": "Seat of government from 1571, nearer China and long frequented by Chinese champans; by c.1600 the foremost city of the Eastern Indies and entrepot for trade with China, the Archipelago, Malacca, Japan and Siam.",
+      "spices": [],
+      "pages": [
+        "scan 35",
+        "scan 37",
+        "scan 39"
+      ],
+      "quote": {
+        "text": "of government from Cebu to Manila in 1571, nearer China and long frequented by the champans",
+        "page": "scan 35"
+      }
+    },
+    {
+      "key": "new_spain_pacific",
+      "name": "New Spain, Pacific coast (port not named in the text)",
+      "historical_names": [
+        "Nueva Espana",
+        "New Spain"
+      ],
+      "modern_location": "Pacific coast of Mexico",
+      "type": "region",
+      "lat": 17.64,
+      "lon": -101.55,
+      "coord_confidence": "region",
+      "role": "New Spain as starting point of Saavedra's, Villalobos's and Legazpi's expeditions and destination of the San Pedro in 1565; the chapter names no port.",
+      "spices": [],
+      "pages": [
+        "scan 19",
+        "scan 23",
+        "scan 31"
+      ],
+      "quote": {
+        "text": "voyage had also shown the feasibility of New Spain as a starting point for future operations.",
+        "page": "scan 23"
+      }
+    },
+    {
+      "key": "acapulco",
+      "name": "Acapulco",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "port",
+      "lat": 16.85,
+      "lon": -99.89,
+      "coord_confidence": "exact",
+      "role": "American terminus of the 'Manila Acapulco Naos'.",
+      "spices": [],
+      "pages": [
+        "scan 19",
+        "scan 39"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mexico_city",
+      "name": "Mexico City",
+      "historical_names": [],
+      "modern_location": "Mexico",
+      "type": "inland_city",
+      "lat": 19.43,
+      "lon": -99.13,
+      "coord_confidence": "exact",
+      "role": "Seat of the viceroy and Audiencia that equipped Legazpi's fleet, and of the merchants who exchanged silver for Chinese silks.",
+      "spices": [],
+      "pages": [
+        "scan 27",
+        "scan 37"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "brunei",
+      "name": "Borneo (Brunei)",
+      "historical_names": [
+        "Borneo"
+      ],
+      "modern_location": "Brunei",
+      "type": "port",
+      "lat": 4.94,
+      "lon": 114.95,
+      "coord_confidence": "region",
+      "role": "Stands for 'Borneo', one of the places to which Moro craft from the Philippines traded and raided.",
+      "spices": [],
+      "pages": [
+        "scan 31"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "china_coast",
+      "name": "China (coast; port not named)",
+      "historical_names": [
+        "Great China",
+        "the mainland"
+      ],
+      "modern_location": "South China coast",
+      "type": "region",
+      "lat": 23.1,
+      "lon": 113.3,
+      "coord_confidence": "region",
+      "role": "Home of the junks that had come to Luzon and the Visayas from very early times and of the silk trade established at Manila by 1576; the chapter names no Chinese port.",
+      "spices": [],
+      "pages": [
+        "scan 21",
+        "scan 35",
+        "scan 37"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "seville",
+      "name": "Seville",
+      "historical_names": [],
+      "modern_location": "Spain",
+      "type": "port",
+      "lat": 37.39,
+      "lon": -5.99,
+      "coord_confidence": "exact",
+      "role": "Andalusia, whose merchants feared the competition of Chinese silks in America and secured the restrictive laws from 1593.",
+      "spices": [],
+      "pages": [
+        "scan 39"
+      ],
+      "quote": {
+        "text": "The Andalusian interests secured the passage of a series of laws beginning in 1593",
+        "page": "scan 39"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_portuguese_malacca_ternate",
+      "name": "Portuguese run between Malacca and the Moluccas, touching at Mindanao",
+      "route_kind": "trade",
+      "waypoints": [
+        "melaka",
+        "mindanao",
+        "ternate"
+      ],
+      "legs": [
+        {
+          "from": "melaka",
+          "to": "mindanao",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "mindanao",
+          "to": "ternate",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Factory trade centred on Ternate; vessels touched at Mindanao, which the Portuguese treated as their territory.",
+      "period_label": "1511-1570s",
+      "period_start": 1511,
+      "period_end": 1575,
+      "summary": "The Portuguese claimed the Moluccas by 1511 and their factory on Ternate became the centre of their trade east of Malacca. Their vessels often touched at Mindanao on the voyage between Malacca and the Moluccas, and from there they threatened Legazpi's Spaniards. The text names no spices for this run beyond calling the islands the Spice Islands.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 15",
+        "scan 29"
+      ],
+      "quotes": [
+        {
+          "text": "The factory established on Ternate quickly became the center of Portuguese trading activity for the region east of Malacca",
+          "page": "scan 15"
+        },
+        {
+          "text": "whose vessels often touched here on the voyage between Malacca and the Moluccas and who considered the island their territory",
+          "page": "scan 29"
+        }
+      ]
+    },
+    {
+      "key": "ch01_magellan_outward",
+      "name": "Magellan's squadron to the Philippines and Tidore by the south-west passage",
+      "route_kind": "voyage",
+      "waypoints": [
+        "sanlucar_de_barrameda",
+        "strait_of_magellan",
+        "samar",
+        "mindanao",
+        "tidore"
+      ],
+      "legs": [
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "strait_of_magellan",
+          "mode": "sea_open",
+          "note": "Spanish port not named in the text"
+        },
+        {
+          "from": "strait_of_magellan",
+          "to": "samar",
+          "mode": "sea_open",
+          "note": "'south-west around the American Continent'"
+        },
+        {
+          "from": "samar",
+          "to": "mindanao",
+          "mode": "sea_coastal",
+          "note": "explored the group from the Visayas south to Mindanao"
+        },
+        {
+          "from": "mindanao",
+          "to": "tidore",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "ginger"
+        ],
+        "other": [
+          "gold"
+        ]
+      },
+      "carriers": [
+        "Spanish (Magellan, Elcano)"
+      ],
+      "vessels": [
+        "ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal exploring squadron seeking a western route to the Spice Islands; barter for gold and ginger, a cargo of cloves, and a factory house left at Tidore.",
+      "period_label": "1519-1521",
+      "period_start": 1519,
+      "period_end": 1521,
+      "summary": "Magellan persuaded Charles V that the Spice Islands could be reached by sailing south-west around America and the spices carried to Spain more cheaply than round Africa; the squadron was despatched in 1519. It discovered Samar in March 1521, explored from the Visayas south to Mindanao, took gold and ginger at Mindanao and a cargo of cloves at Tidore, and left a factory house and a few men. The great width of the Pacific largely invalidated the argument of cheapness, but Spain founded her claims on the voyage.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 15",
+        "scan 17",
+        "scan 21"
+      ],
+      "quotes": [
+        {
+          "text": "that by such a route the spices could be carried to Spain more cheaply than around Africa a route that was clearly a Portuguese monopoly.",
+          "page": "scan 17"
+        },
+        {
+          "text": "and ginger from Mindanao and a cargo of cloves laden at Tidore of the",
+          "page": "scan 17"
+        }
+      ]
+    },
+    {
+      "key": "ch01_elcano_cloves_home",
+      "name": "Elcano's return to Spain with the Tidore cloves",
+      "route_kind": "voyage",
+      "waypoints": [
+        "tidore",
+        "cape_of_good_hope",
+        "sanlucar_de_barrameda"
+      ],
+      "legs": [
+        {
+          "from": "tidore",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "route home not described in the text"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "sanlucar_de_barrameda",
+          "mode": "sea_open",
+          "note": "Spanish port not named in the text"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cloves",
+          "ginger"
+        ],
+        "other": [
+          "gold"
+        ]
+      },
+      "carriers": [
+        "Spanish (Elcano's small force)"
+      ],
+      "vessels": [
+        "ship"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Return of the surviving ship with the first Spanish spice cargo.",
+      "period_label": "1521-1522",
+      "period_start": 1521,
+      "period_end": 1522,
+      "summary": "The text does not describe the homeward track; it says only that the gold and ginger of Mindanao and the cloves laden at Tidore were Spain's first share in the commerce of the East Indies and mentions Elcano's small force. The return by the Cape is therefore implied, not stated.",
+      "evidence": "implied",
+      "pages": [
+        "scan 17"
+      ],
+      "quotes": [
+        {
+          "text": "and ginger from Mindanao and a cargo of cloves laden at Tidore of the",
+          "page": "scan 17"
+        }
+      ]
+    },
+    {
+      "key": "ch01_loaysa_1525",
+      "name": "Loaysa's expedition to the Moluccas by Magellan's path",
+      "route_kind": "voyage",
+      "waypoints": [
+        "sanlucar_de_barrameda",
+        "strait_of_magellan",
+        "moluccas"
+      ],
+      "legs": [
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "strait_of_magellan",
+          "mode": "sea_open",
+          "note": "Spanish port not named in the text"
+        },
+        {
+          "from": "strait_of_magellan",
+          "to": "moluccas",
+          "mode": "sea_open",
+          "note": "'around South America'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (Garcia Jofre de Loaysa; Urdaneta aboard)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal expedition to secure the Spanish hold in the disputed islands; a disastrous failure.",
+      "period_label": "1525",
+      "period_start": 1525,
+      "period_end": 1527,
+      "summary": "The year after the Junta of Badajoz (1524) the Emperor sent Loaysa to follow Magellan's path around South America and secure the Spanish hold in the disputed islands. The expedition was a disastrous failure and only intensified the dispute. The port of departure is not named.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 19"
+      ],
+      "quotes": [
+        {
+          "text": "The following year the Emperor sent Garcia Jofre de Loaysa to follow the path of Magellan around South America to further secure the Spanish",
+          "page": "scan 19"
+        }
+      ]
+    },
+    {
+      "key": "ch01_saavedra_new_spain_moluccas",
+      "name": "Saavedra's relief voyage from New Spain to the Philippines and Moluccas",
+      "route_kind": "voyage",
+      "waypoints": [
+        "new_spain_pacific",
+        "cebu",
+        "moluccas"
+      ],
+      "legs": [
+        {
+          "from": "new_spain_pacific",
+          "to": "cebu",
+          "mode": "sea_open",
+          "note": "port of departure not named"
+        },
+        {
+          "from": "cebu",
+          "to": "moluccas",
+          "mode": "sea_coastal",
+          "note": "ships 'sailed among the group'; Moluccas as the goal of the relief"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (Alvaro de Saavedra, sent by Cortes)"
+      ],
+      "vessels": [
+        "ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Relief squadron sent by Cortes to follow up Loaysa and succour his survivors; carried a letter from Cortes to the King of Cebu.",
+      "period_label": "c. 1527",
+      "period_start": 1527,
+      "period_end": 1529,
+      "summary": "Cortes sent Saavedra from Mexico to follow up Loaysa; the issue was as calamitous, but his starting point was New Spain and his route to the Indies was approximately that later followed by the Acapulco galleons, showing New Spain to be a feasible base. His ships sailed among the Philippines and he carried a letter from Cortes to the King of Cebu. A similar squadron under Sebastian Cabot ended in a fiasco on the Plata. (The date 1527 is given in the next chapter, scan 103.)",
+      "evidence": "explicit",
+      "pages": [
+        "scan 19",
+        "scan 21",
+        "scan 23"
+      ],
+      "quotes": [
+        {
+          "text": "was that Saavedra's point of departure was New Spain, and that his route thence to the Indies was approximately that followed later by the Acapulco galleons.",
+          "page": "scan 19"
+        }
+      ]
+    },
+    {
+      "key": "ch01_saragossa_moluccas_renounced",
+      "name": "Treaty of Saragossa: Spain renounces the Moluccas and the western approach",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "sanlucar_de_barrameda",
+        "strait_of_magellan",
+        "moluccas"
+      ],
+      "legs": [
+        {
+          "from": "sanlucar_de_barrameda",
+          "to": "strait_of_magellan",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_magellan",
+          "to": "moluccas",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (barred)",
+        "Portuguese (confirmed)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Treaty sale of the Spanish claim for 350,000 ducats, with a demarcation line east of the Moluccas.",
+      "period_label": "1529",
+      "period_start": 1529,
+      "period_end": 1565,
+      "summary": "After the failures of Loaysa, Saavedra and Cabot, and wishing to conciliate Portugal, Charles V in 1529 sold his right to the Spice Isles to Portugal for 350,000 ducats. The treaty line, drawn east of the Moluccas (the typescript reads '17 east'), put the Philippines too within the Portuguese sphere, and strict observance would have barred Spain from the commerce of the East Indies; Spain evaded it by treating the Philippines as outside it. Some Spaniards later proposed breaking the agreement since the sum 'could be gained in two ships'.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 19",
+        "scan 21",
+        "scan 31"
+      ],
+      "quotes": [
+        {
+          "text": "By the Treaty of Saragossa he \" sold and made a gift\" to the crown of Portugal for the sum of 350,000 ducats",
+          "page": "scan 19"
+        },
+        {
+          "text": "also established by this Treaty, the vigorous observance of whose terms would have forever barred to Spain the profitable commerce of the East",
+          "page": "scan 19"
+        }
+      ]
+    },
+    {
+      "key": "ch01_villalobos_1542",
+      "name": "Villalobos's expedition from New Spain to the 'Western Islands'",
+      "route_kind": "voyage",
+      "waypoints": [
+        "new_spain_pacific",
+        "mindanao",
+        "moluccas"
+      ],
+      "legs": [
+        {
+          "from": "new_spain_pacific",
+          "to": "mindanao",
+          "mode": "sea_open",
+          "note": "port of departure not named"
+        },
+        {
+          "from": "mindanao",
+          "to": "moluccas",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (Ruy Lopez de Villalobos, for Alvarado and Viceroy Mendoza)"
+      ],
+      "vessels": [
+        "flotilla"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Expedition of discovery, conquest and colonisation; ordered to investigate the islands' products (spices and gold expected); failed return attempt to New Spain.",
+      "period_label": "1542",
+      "period_start": 1542,
+      "period_end": 1546,
+      "summary": "Promoted by Alvarado and Viceroy Mendoza, the expedition was directed to the 'Western Islands' (Philippines), not the Moluccas, and was to respect the demarcation treaties. It met mutinies and Portuguese who ordered it to leave Mindanao; after a futile attempt to return to New Spain the remnant dissolved among the Moluccas. As printed, the text gives 1542 both for the despatch and for the dissolution.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 23",
+        "scan 25"
+      ],
+      "quotes": [
+        {
+          "text": "The expedition which was dispatched in 1542 under Ruy Lopez de Villalobos is significant as being directed to the \" Testern Islands",
+          "page": "scan 23"
+        },
+        {
+          "text": "After a futile attempt to return to New Spain the remnant of the expedition dissolved among the Moluccas in 1542.",
+          "page": "scan 25"
+        }
+      ]
+    },
+    {
+      "key": "ch01_legazpi_1564",
+      "name": "Legazpi's expedition from New Spain to the Philippines",
+      "route_kind": "voyage",
+      "waypoints": [
+        "new_spain_pacific",
+        "cebu"
+      ],
+      "legs": [
+        {
+          "from": "new_spain_pacific",
+          "to": "cebu",
+          "mode": "sea_open",
+          "note": "port of departure not named; Cebu as first seat"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish (Legazpi, with Urdaneta)"
+      ],
+      "vessels": [
+        "ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Fleet equipped by Viceroy Velasco and sailed under the Audiencia's instructions; to take possession, evangelise, ascertain the products and discover the return route.",
+      "period_label": "1564-1565",
+      "period_start": 1564,
+      "period_end": 1565,
+      "summary": "Ordered by Philip II in 1559, the ships sailed in 1564 after Velasco's death; Legazpi opened orders at sea directing him to the Philippines (Urdaneta had proposed New Guinea). Cebu in the Visayas was the first centre of Spanish activity. With this conquest Schurz begins the history of Spain's empire in the Eastern Indies and of trans-Pacific commerce.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 25",
+        "scan 27",
+        "scan 29"
+      ],
+      "quotes": [
+        {
+          "text": "equipped the necessary ships which sailed under the instructions of the Audiencia after the viceroy's death in 1564.",
+          "page": "scan 27"
+        }
+      ]
+    },
+    {
+      "key": "ch01_san_pedro_return_1565",
+      "name": "Return of the San Pedro to New Spain: first of the naos",
+      "route_kind": "voyage",
+      "waypoints": [
+        "mindanao",
+        "cebu",
+        "new_spain_pacific"
+      ],
+      "legs": [
+        {
+          "from": "mindanao",
+          "to": "cebu",
+          "mode": "sea_coastal",
+          "note": "cinnamon loaded in Mindanao for the returning ship"
+        },
+        {
+          "from": "cebu",
+          "to": "new_spain_pacific",
+          "mode": "sea_open",
+          "note": "return route; landfall port not named"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon"
+        ],
+        "other": [
+          "gold",
+          "wax"
+        ]
+      },
+      "carriers": [
+        "Spanish (Francisco de Salcedo and Fray Urdaneta, as printed)"
+      ],
+      "vessels": [
+        "nao San Pedro"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Discovery of the return route; cargo of cinnamon obtained in Mindanao, with some gold and wax.",
+      "period_label": "1565",
+      "period_start": 1565,
+      "period_end": 1565,
+      "summary": "The commerce with New Spain began in 1565 with the return of the San Pedro, laden with some spices, gold and wax; Legazpi had secured a load of Mindanao cinnamon for the ship returning that year. It was the first of the naos that followed this course for nearly 250 years. The text does not describe the track of the return passage.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 29",
+        "scan 31",
+        "scan 33"
+      ],
+      "quotes": [
+        {
+          "text": "The commerce with New Spain began in 1565 with the return of the San Pedro under Francisco de Salcedo and Fray Urdaneta",
+          "page": "scan 31"
+        },
+        {
+          "text": "Legazpi secured a load of cinnamon in Mindanao for the ship that was to return to New Spain the",
+          "page": "scan 29"
+        }
+      ]
+    },
+    {
+      "key": "ch01_moro_cinnamon_cebu",
+      "name": "Moro traders bring Mindanao cinnamon to Cebu",
+      "route_kind": "trade",
+      "waypoints": [
+        "mindanao",
+        "cebu"
+      ],
+      "legs": [
+        {
+          "from": "mindanao",
+          "to": "cebu",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon"
+        ],
+        "other": []
+      },
+      "carriers": [
+        "Moros"
+      ],
+      "vessels": [
+        "Moro vessels"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Barter: the Spaniards bartered with Moro traders for their first cargoes.",
+      "period_label": "1565-1570s",
+      "period_start": 1565,
+      "period_end": 1575,
+      "summary": "Little spice was found in the Visayas save cinnamon brought to Cebu by Moros; the Spaniards found Moro vessels trading throughout the Archipelago and bartered with them for their first cargoes. Legazpi wrote in 1569 that cinnamon was the only article of profit. His plan to develop a Mindanao spice trade rivalling the Moluccas was cut short by the Chinese silk trade.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 29",
+        "scan 31",
+        "scan 33"
+      ],
+      "quotes": [
+        {
+          "text": "brought to Cebu by Moros was found among the Visayas which were the",
+          "page": "scan 29"
+        },
+        {
+          "text": "They found Moro vessels trading throughout the Archipelago and",
+          "page": "scan 31"
+        }
+      ]
+    },
+    {
+      "key": "ch01_moro_network",
+      "name": "Moro trade and piracy from the Philippines to Borneo, the Moluccas and Malacca",
+      "route_kind": "trade",
+      "waypoints": [
+        "moluccas",
+        "mindanao",
+        "cebu",
+        "brunei",
+        "melaka"
+      ],
+      "legs": [
+        {
+          "from": "moluccas",
+          "to": "mindanao",
+          "mode": "sea_coastal",
+          "note": "schematic"
+        },
+        {
+          "from": "mindanao",
+          "to": "cebu",
+          "mode": "sea_coastal",
+          "note": "schematic"
+        },
+        {
+          "from": "cebu",
+          "to": "brunei",
+          "mode": "sea_open",
+          "note": "'Borneo' in the text"
+        },
+        {
+          "from": "brunei",
+          "to": "melaka",
+          "mode": "sea_open",
+          "note": "schematic"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Moros"
+      ],
+      "vessels": [
+        "Moro craft"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Long-standing indigenous trade and piracy, which the Spaniards 'had but to assume and develop with New Spain as the outlet'.",
+      "period_label": "before 1565-1570s",
+      "period_start": 1500,
+      "period_end": 1575,
+      "summary": "Moro craft had long practised trade and piracy as far as Borneo, the Moluccas, Malacca, Siam and China, and from them the Spaniards learned the possibilities of commerce beyond the Philippines. The waypoint chain is only a schematic of the places named (Siam and China are also named); the text gives no itinerary.",
+      "evidence": "implied",
+      "pages": [
+        "scan 31"
+      ],
+      "quotes": [
+        {
+          "text": "practiced trade and piracy as far as Borneo the Moluccas , Malocca, Siam and China",
+          "page": "scan 31"
+        }
+      ]
+    },
+    {
+      "key": "ch01_early_cargoes_new_spain",
+      "name": "Early yearly cargoes Cebu to New Spain and supply ships back",
+      "route_kind": "trade",
+      "waypoints": [
+        "cebu",
+        "new_spain_pacific"
+      ],
+      "legs": [
+        {
+          "from": "cebu",
+          "to": "new_spain_pacific",
+          "mode": "sea_open",
+          "note": "port in New Spain not named"
+        }
+      ],
+      "commodities": {
+        "spices": [
+          "cinnamon"
+        ],
+        "other": [
+          "gold",
+          "wax",
+          "supplies and barter goods (return)"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "naos"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Cargoes bartered from Moros or natives sent each year; returning vessels freighted with supplies for the colony and material for barter.",
+      "period_label": "1565-c.1575",
+      "period_start": 1565,
+      "period_end": 1575,
+      "summary": "For about ten years there was little order in Spanish trading: several cargoes bartered for with Moros or natives went each year to New Spain, and the ships came back with supplies and barter goods. The merchants of New Spain would risk little for such returns until trade with China was established.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 33",
+        "scan 35"
+      ],
+      "quotes": [
+        {
+          "text": "Several cargoes bartered for with Moros or natives were dispatched with considerable regularity each year to New Spain.",
+          "page": "scan 33"
+        }
+      ]
+    },
+    {
+      "key": "ch01_chinese_junks_early",
+      "name": "Chinese junks to Luzon, the Visayas and Mindanao before the Spaniards",
+      "route_kind": "trade",
+      "waypoints": [
+        "china_coast",
+        "manila",
+        "cebu",
+        "mindanao"
+      ],
+      "legs": [
+        {
+          "from": "china_coast",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "Chinese port not named"
+        },
+        {
+          "from": "manila",
+          "to": "cebu",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cebu",
+          "to": "mindanao",
+          "mode": "sea_coastal",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "gold (sought by the Chinese)",
+          "goods from the mainland"
+        ]
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junks",
+        "champans"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Annual junk voyages; Urdaneta's relation reports two junks a year to Mindanao and yearly visits to Cebu for gold.",
+      "period_label": "c.1280-1570",
+      "period_start": 1280,
+      "period_end": 1570,
+      "summary": "Chinese junks had come to Luzon and the Visayas to trade from very early times (Schurz cites Chao Ju Kua, c.1280); Magellan's men and later explorers met them, and Manila was long frequented by the champans. Urdaneta's relation, quoted in a note, says two junks came from China every year to Mindanao, where there was cinnamon and much gold, and that the Chinese came yearly to Cebu for gold.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 21",
+        "scan 35"
+      ],
+      "quotes": [
+        {
+          "text": "junks had come to Luzon and the isayas to trade from very early times.",
+          "page": "scan 35"
+        },
+        {
+          "text": "were informed that two junks from China every year to this island for the purpose of trade.",
+          "page": "scan 21"
+        }
+      ]
+    },
+    {
+      "key": "ch01_china_manila_silk_junks",
+      "name": "Chinese junk trade to Manila established",
+      "route_kind": "trade",
+      "waypoints": [
+        "china_coast",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "china_coast",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": "Chinese port not named in this chapter"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silks",
+          "damasks",
+          "satins",
+          "taffetas",
+          "porcelain",
+          "silver (return)"
+        ]
+      },
+      "carriers": [
+        "Chinese"
+      ],
+      "vessels": [
+        "junks"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Junks bring silks and porcelain for sale against American silver; half a dozen junks in 1574, twelve or fifteen the next year, about twenty in 1582.",
+      "period_label": "1570-1582",
+      "period_start": 1570,
+      "period_end": 1582,
+      "summary": "The move of the seat to Manila in 1571, the rescue of a wrecked junk in 1570 (off Mindoro, per the note) and Spanish solicitation started the trade; the rescued Chinese returned in 1572 with rich merchandise and by 1576 the traffic was firmly established. Schurz calls this decisive for the whole Philippine-American trade. A note quotes Grau y Monfalcon dating the introduction of the China trade to 1576 under Lavezaris.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 35",
+        "scan 37"
+      ],
+      "quotes": [
+        {
+          "text": "By 1576 the traffic was firmly established. The Chinese were coming to Manila in rapidly increasing numbers each year.",
+          "page": "scan 37"
+        }
+      ]
+    },
+    {
+      "key": "ch01_embassies_manila_china",
+      "name": "Legazpi's embassy to China and the exchange of embassies",
+      "route_kind": "voyage",
+      "waypoints": [
+        "manila",
+        "china_coast"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "china_coast",
+          "mode": "sea_open",
+          "note": "destination in China not named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Spanish envoys",
+        "Chinese envoys"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Diplomatic missions soliciting trade.",
+      "period_label": "1571-1575",
+      "period_start": 1571,
+      "period_end": 1575,
+      "summary": "The year after the junk rescue Legazpi sent an embassy to China to solicit trade, and an exchange of embassies in 1575 produced 'the most satisfactory results'.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 37"
+      ],
+      "quotes": [
+        {
+          "text": "The next year Legaspi sent an embassy to China with",
+          "page": "scan 37"
+        }
+      ]
+    },
+    {
+      "key": "ch01_manila_acapulco_naos",
+      "name": "Manila-Acapulco naos: Chinese silks to Spanish America",
+      "route_kind": "trade",
+      "waypoints": [
+        "manila",
+        "acapulco",
+        "mexico_city"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "mexico_city",
+          "mode": "land",
+          "note": "merchants of Mexico"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "naos",
+        "galleons"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Annual galleon carrying Chinese silks bought at Manila; unrestrained until the laws of 1593 were applied after 1604.",
+      "period_label": "c.1576-1604",
+      "period_start": 1576,
+      "period_end": 1604,
+      "summary": "Silks quickly became the staple of the rich cargoes of the Manila-Acapulco naos, and the commerce enjoyed a few years of liberty and prosperity that probably peaked in the first decade of the seventeenth century. Spaniards in America took all the silk the galleons could carry.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 37",
+        "scan 39"
+      ],
+      "quotes": [
+        {
+          "text": "of the Manila Acapulco Naos. The commerce enjoyed a few years of exuberant liberty and unrestrained prosperity that probably reached its height in",
+          "page": "scan 39"
+        }
+      ]
+    },
+    {
+      "key": "ch01_american_silver_to_manila",
+      "name": "Silver of Mexico and Peru to Manila for Chinese silks",
+      "route_kind": "trade",
+      "waypoints": [
+        "mexico_city",
+        "acapulco",
+        "manila",
+        "china_coast"
+      ],
+      "legs": [
+        {
+          "from": "mexico_city",
+          "to": "acapulco",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "acapulco",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "manila",
+          "to": "china_coast",
+          "mode": "sea_open",
+          "note": "implied: payment to the Chinese sellers"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver"
+        ]
+      },
+      "carriers": [
+        "Spanish (merchants of Mexico and Peru)",
+        "Chinese"
+      ],
+      "vessels": [
+        "naos"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Silver exchanged for silks: the return cargo of the naos.",
+      "period_label": "c.1576-1604",
+      "period_start": 1576,
+      "period_end": 1604,
+      "summary": "The demand for luxuries in Spanish America and the willingness of the merchants of Mexico and Peru to exchange their silver for the best Chinese silks assured the success of the traffic. The onward passage of the silver to China is implied here and stated in chapter 3.",
+      "evidence": "implied",
+      "pages": [
+        "scan 37",
+        "scan 39"
+      ],
+      "quotes": [
+        {
+          "text": "and the consequent willingness of the merchants of Mexico and Peru to exchange their silver for the best of Chinese silks assured the success",
+          "page": "scan 37"
+        }
+      ]
+    },
+    {
+      "key": "ch01_manila_entrepot_malacca",
+      "name": "Manila as entrepot: trade with Malacca, Siam, Japan and the Archipelago",
+      "route_kind": "trade",
+      "waypoints": [
+        "melaka",
+        "singapore_strait",
+        "manila"
+      ],
+      "legs": [
+        {
+          "from": "melaka",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "manila",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Entrepot trade converging on Manila.",
+      "period_label": "c.1590-1610",
+      "period_start": 1590,
+      "period_end": 1610,
+      "summary": "At its height Manila was the foremost city of the Eastern Indies and the entrepot for trade with China, the whole Archipelago, Malacca, Japan and Siam (citing Chirino). Only the Malacca link is drawn here; the text gives no routes or cargoes for these branches in this chapter.",
+      "evidence": "implied",
+      "pages": [
+        "scan 39"
+      ],
+      "quotes": [
+        {
+          "text": "the foremost city of the Eastern Indies the entrepôt for trade not only with China but with the whole Archipelago",
+          "page": "scan 39"
+        }
+      ]
+    },
+    {
+      "key": "ch01_laws_1593_restriction",
+      "name": "Laws of 1593 restricting the Manila-Acapulco trade",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "manila",
+        "acapulco"
+      ],
+      "legs": [
+        {
+          "from": "manila",
+          "to": "acapulco",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "Chinese silks"
+        ]
+      },
+      "carriers": [
+        "Spanish"
+      ],
+      "vessels": [
+        "galleons"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Royal laws (Recopilacion, lib. IX, tit. 45) limiting the field of the trade, the number and size of galleons and the amount of merchandise.",
+      "period_label": "1593-1604",
+      "period_start": 1593,
+      "period_end": 1604,
+      "summary": "The merchants of Andalusia, fearing Chinese silks in America, secured a series of laws from 1593 that restricted while formally organising the commerce: they limited the field of the trade, the number and size of the galleons and the amount of merchandise for New Spain. The islanders postponed them and they were not generally in operation until after 1604.",
+      "evidence": "explicit",
+      "pages": [
+        "scan 39"
+      ],
+      "quotes": [
+        {
+          "text": "The Andalusian interests secured the passage of a series of laws beginning in 1593",
+          "page": "scan 39"
+        },
+        {
+          "text": "These laws limited the field of the trade the mumber and size of the",
+          "page": "scan 39"
+        }
+      ]
+    }
+  ]
+}

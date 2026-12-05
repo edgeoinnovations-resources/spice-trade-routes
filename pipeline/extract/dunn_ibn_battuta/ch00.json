@@ -1,0 +1,1631 @@
+{
+  "book_id": "dunn_ibn_battuta",
+  "chapter": {
+    "number": null,
+    "label": "Introduction",
+    "title": "Introduction",
+    "pdf_pages": [
+      16,
+      27
+    ],
+    "printed_pages": "1-12",
+    "summary": "Dunn's Introduction gives a one-paragraph-per-phase outline of Ibn Battuta's whole career (1325-1355): the first hajj from Tangier across North Africa, Egypt, Palestine and Syria; tours of Iraq and Persia; a sea voyage down East Africa and back by Oman and the Gulf; the roundabout northern journey to India via Asia Minor, the Black Sea, the steppe, Constantinople and Transoxiana; the wrecked Delhi embassy, South India, Ceylon and the Maldives; the sea passage by Bengal, Burma and Sumatra to Canton; and the return home, with last trips to Granada and Mali - about 73,000 miles in all. The rest places him in the Afro-Eurasian 'intercommunicating zone' and argues that Islam's Middle Period expansion was carried by Turkish steppe warriors and by Muslim merchants moving into the lands around the Indian Ocean, Central Asia and West Africa, followed by scholars, and eased by the Pax Mongolica. No commodities or spices are named; routes here are overview-level and are detailed in later chapters.",
+    "period_label": "1325-1355 (with background from the 7th c. and the Mongol conquests of 1219-1258)",
+    "period_start": 1000,
+    "period_end": 1368
+  },
+  "places": [
+    {
+      "key": "tangier",
+      "name": "Tangier",
+      "historical_names": [],
+      "modern_location": "Morocco",
+      "type": "port",
+      "lat": 35.77,
+      "lon": -5.8,
+      "coord_confidence": "exact",
+      "role": "Ibn Battuta's birthplace (1304) and the starting point of his first journey in 1325.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "He was born into a family of Muslim legal scholars in Tangier, Morocco, in 1304",
+        "page": "p.1"
+      }
+    },
+    {
+      "key": "fez",
+      "name": "Fez",
+      "historical_names": [],
+      "modern_location": "Morocco",
+      "type": "inland_city",
+      "lat": 34.03,
+      "lon": -5.0,
+      "coord_confidence": "exact",
+      "role": "Capital of Marinid Morocco, where Ibn Battuta arrived home late in 1349 and from which the Rihla was commissioned.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "ifriqiya",
+      "name": "North Africa (Maghrib / Ifriqiya)",
+      "historical_names": [],
+      "modern_location": "Tunisia / Algeria",
+      "type": "region",
+      "lat": 35.7,
+      "lon": 10.1,
+      "coord_confidence": "region",
+      "role": "'North Africa', crossed on the way to the first hajj (representative point; the stages are in ch.2).",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "egypt",
+      "name": "Egypt",
+      "historical_names": [],
+      "modern_location": "Egypt",
+      "type": "region",
+      "lat": 27.0,
+      "lon": 31.0,
+      "coord_confidence": "region",
+      "role": "Crossed on the first hajj (1325-26), again on the northward journey of 1330/32 and on the return of 1346-49.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "palestine",
+      "name": "Palestine",
+      "historical_names": [],
+      "modern_location": "Israel / Palestine",
+      "type": "region",
+      "lat": 31.8,
+      "lon": 35.0,
+      "coord_confidence": "region",
+      "role": "Visited on the way to the first hajj.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "syria",
+      "name": "Syria",
+      "historical_names": [],
+      "modern_location": "Syria",
+      "type": "region",
+      "lat": 34.8,
+      "lon": 37.0,
+      "coord_confidence": "region",
+      "role": "Visited on the first hajj, on the way north to Asia Minor, and on the 1346-47 return to Mecca.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mecca",
+      "name": "Mecca",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "inland_city",
+      "lat": 21.42,
+      "lon": 39.83,
+      "coord_confidence": "exact",
+      "role": "Goal of the hajj; Ibn Battuta reached it first in 1326 and returned repeatedly, using it as the hub of his early journeys.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3",
+        "p.11"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "jeddah",
+      "name": "Jeddah",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "port",
+      "lat": 21.49,
+      "lon": 39.19,
+      "coord_confidence": "exact",
+      "role": "Port of Mecca; not named in the Introduction - added only so the sea voyage starts at the coast (the embarkation is described in ch.6).",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "iraq",
+      "name": "Iraq",
+      "historical_names": [],
+      "modern_location": "Iraq",
+      "type": "region",
+      "lat": 33.0,
+      "lon": 44.4,
+      "coord_confidence": "region",
+      "role": "Toured after the first hajj of 1326.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "persia",
+      "name": "Persia",
+      "historical_names": [],
+      "modern_location": "Iran",
+      "type": "region",
+      "lat": 32.5,
+      "lon": 53.7,
+      "coord_confidence": "region",
+      "role": "Toured after the first hajj; conquered by the Mongols between 1219 and 1258.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.11"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "east_africa",
+      "name": "East African coast",
+      "historical_names": [],
+      "modern_location": "Kenya / Tanzania coast",
+      "type": "region",
+      "lat": -3.0,
+      "lon": 40.0,
+      "coord_confidence": "region",
+      "role": "Ibn Battuta sailed down the eastern coast of Africa as far as the region of modern Tanzania (1328 or 1330); also one of the Indian Ocean rim lands into which Muslim merchants moved.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "qalhat",
+      "name": "Oman (coast; Qalhat as representative point)",
+      "historical_names": [],
+      "modern_location": "Oman",
+      "type": "port",
+      "lat": 22.69,
+      "lon": 59.37,
+      "coord_confidence": "approximate",
+      "role": "The Introduction says only 'Oman', visited on the return voyage from East Africa; Qalhat (his landing place per ch.6) is used as the coastal point.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "persian_gulf",
+      "name": "Persian Gulf",
+      "historical_names": [],
+      "modern_location": "Persian Gulf",
+      "type": "region",
+      "lat": 27.0,
+      "lon": 51.5,
+      "coord_confidence": "region",
+      "role": "Visited on the return from East Africa and again on the 1346-47 return from China.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "arabian_sea",
+      "name": "Arabian Sea",
+      "historical_names": [],
+      "modern_location": "Arabian Sea",
+      "type": "region",
+      "lat": 16.0,
+      "lon": 62.0,
+      "coord_confidence": "region",
+      "role": "The 'normal ocean route' to western India crossed it; Ibn Battuta chose not to take it in 1330/32.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "india_west_coast",
+      "name": "Western coast of India",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "region",
+      "lat": 20.0,
+      "lon": 73.0,
+      "coord_confidence": "region",
+      "role": "Destination of the normal ocean route from Arabia; India is also listed among the Indian Ocean rim lands entered by Muslim merchants.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "anatolia",
+      "name": "Asia Minor",
+      "historical_names": [],
+      "modern_location": "Turkey",
+      "type": "region",
+      "lat": 39.0,
+      "lon": 32.0,
+      "coord_confidence": "region",
+      "role": "Toured on the way north (1330s); earlier the westward target of Turkish cavalry armies.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "black_sea",
+      "name": "Black Sea",
+      "historical_names": [],
+      "modern_location": "Black Sea",
+      "type": "region",
+      "lat": 43.0,
+      "lon": 34.0,
+      "coord_confidence": "region",
+      "role": "Crossed from Asia Minor to the plains of West Central Asia.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pontic_steppe",
+      "name": "Plains of West Central Asia (Kipchak steppe)",
+      "historical_names": [],
+      "modern_location": "Ukraine / southern Russia",
+      "type": "region",
+      "lat": 47.5,
+      "lon": 35.0,
+      "coord_confidence": "region",
+      "role": "The 'plains of West Central Asia' reached across the Black Sea, from which he made the detour to Constantinople and to which he returned.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "constantinople",
+      "name": "Constantinople",
+      "historical_names": [],
+      "modern_location": "Istanbul, Turkey",
+      "type": "port",
+      "lat": 41.01,
+      "lon": 28.98,
+      "coord_confidence": "exact",
+      "role": "Capital of the Byzantine Empire, visited on a westward detour in the company of a Turkish princess.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "transoxiana",
+      "name": "Transoxiana",
+      "historical_names": [],
+      "modern_location": "Uzbekistan",
+      "type": "region",
+      "lat": 38.5,
+      "lon": 66.0,
+      "coord_confidence": "region",
+      "role": "Crossed eastward from the steppe on the way to India.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "khurasan",
+      "name": "Khurasan",
+      "historical_names": [],
+      "modern_location": "north-east Iran",
+      "type": "region",
+      "lat": 36.3,
+      "lon": 59.6,
+      "coord_confidence": "region",
+      "role": "Crossed on the way to India.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "afghanistan",
+      "name": "Afghanistan",
+      "historical_names": [],
+      "modern_location": "Afghanistan",
+      "type": "region",
+      "lat": 36.7,
+      "lon": 70.8,
+      "coord_confidence": "region",
+      "role": "Crossed on the way to the Indus.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "indus_crossing_ib",
+      "name": "Indus River (Ibn Battuta's arrival point, uncertain)",
+      "historical_names": [],
+      "modern_location": "Pakistan",
+      "type": "region",
+      "lat": 31.8,
+      "lon": 70.9,
+      "coord_confidence": "region",
+      "role": "Ibn Battuta arrived at the banks of the Indus in September 1333 (or 1335).",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "arriving at the banks of the Indus River in September 1333 (or 1335)",
+        "page": "p.3"
+      }
+    },
+    {
+      "key": "delhi",
+      "name": "Delhi",
+      "historical_names": [],
+      "modern_location": "India",
+      "type": "inland_city",
+      "lat": 28.65,
+      "lon": 77.23,
+      "coord_confidence": "exact",
+      "role": "Capital of Muhammad Tughluq, where Ibn Battuta served as qadi for most of eight years and from which he was sent as envoy to China in 1341.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "malabar",
+      "name": "South-western coast of India (Malabar)",
+      "historical_names": [],
+      "modern_location": "Kerala, India",
+      "type": "production_region",
+      "lat": 10.8,
+      "lon": 76.1,
+      "coord_confidence": "region",
+      "role": "The embassy to China ended in shipwreck off the southwestern coast of India; 'South India' was also on his way back in 1346-47.",
+      "spices": [],
+      "pages": [
+        "p.3",
+        "p.5"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Ceylon",
+      "historical_names": [],
+      "modern_location": "Sri Lanka",
+      "type": "island",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "region",
+      "role": "Visited during the two years of wandering after the shipwreck.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "maldives",
+      "name": "Maldive Islands",
+      "historical_names": [],
+      "modern_location": "Maldives",
+      "type": "island",
+      "lat": 4.17,
+      "lon": 73.51,
+      "coord_confidence": "exact",
+      "role": "Ibn Battuta served about eight months as qadi under the local Muslim dynasty.",
+      "spices": [],
+      "pages": [
+        "p.3",
+        "p.5"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "bengal_satgaon",
+      "name": "Bengal",
+      "historical_names": [],
+      "modern_location": "West Bengal, India / Bangladesh",
+      "type": "port",
+      "lat": 22.95,
+      "lon": 88.38,
+      "coord_confidence": "region",
+      "role": "Visited by sea in 1345 on the way to China (the Introduction names only 'Bengal').",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "burma",
+      "name": "Coast of Burma",
+      "historical_names": [],
+      "modern_location": "Myanmar",
+      "type": "region",
+      "lat": 17.0,
+      "lon": 96.5,
+      "coord_confidence": "region",
+      "role": "Visited by sea on the way to China.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "pasai",
+      "name": "Sumatra (Samudra-Pasai as representative point)",
+      "historical_names": [],
+      "modern_location": "Aceh, Sumatra, Indonesia",
+      "type": "port",
+      "lat": 5.15,
+      "lon": 97.25,
+      "coord_confidence": "approximate",
+      "role": "The Introduction says 'the island of Sumatra', visited before continuing to Canton.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "guangzhou",
+      "name": "Canton (Guangzhou)",
+      "historical_names": [],
+      "modern_location": "China",
+      "type": "port",
+      "lat": 23.13,
+      "lon": 113.26,
+      "coord_confidence": "exact",
+      "role": "End point of the sea journey; his visit to China was probably limited to the southern coastal region.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "granada",
+      "name": "Granada",
+      "historical_names": [],
+      "modern_location": "Andalusia, Spain",
+      "type": "inland_city",
+      "lat": 37.18,
+      "lon": -3.6,
+      "coord_confidence": "exact",
+      "role": "Muslim kingdom visited in a brief trip across the Strait of Gibraltar in 1350.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mali",
+      "name": "Kingdom of Mali",
+      "historical_names": [],
+      "modern_location": "Mali / Guinea",
+      "type": "region",
+      "lat": 12.6,
+      "lon": -8.0,
+      "coord_confidence": "region",
+      "role": "Goal of his last journey, by camel caravan across the Sahara, 1353-55.",
+      "spices": [],
+      "pages": [
+        "p.3"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "central_asia",
+      "name": "Central Asia",
+      "historical_names": [],
+      "modern_location": "Central Asia",
+      "type": "region",
+      "lat": 39.0,
+      "lon": 66.0,
+      "coord_confidence": "region",
+      "role": "Source of the Turkish-speaking herding peoples and of the Mongol conquests; also entered by Muslim merchants.",
+      "spices": [],
+      "pages": [
+        "p.8",
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "southeast_asia",
+      "name": "Southeast Asia",
+      "historical_names": [],
+      "modern_location": "Malaysia / Indonesia",
+      "type": "region",
+      "lat": 3.0,
+      "lon": 101.0,
+      "coord_confidence": "region",
+      "role": "One of the Indian Ocean rim lands into which Muslim merchants gradually moved.",
+      "spices": [],
+      "pages": [
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "south_china_coast",
+      "name": "China (southern coast)",
+      "historical_names": [],
+      "modern_location": "Guangdong, China",
+      "type": "region",
+      "lat": 22.5,
+      "lon": 113.5,
+      "coord_confidence": "region",
+      "role": "Listed among the lands rimming the Indian Ocean reached by Muslim merchants; minority Muslim communities lived in Chinese towns.",
+      "spices": [],
+      "pages": [
+        "p.7",
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "western_sudan",
+      "name": "West Africa south of the Sahara",
+      "historical_names": [],
+      "modern_location": "Mali / Sahel",
+      "type": "region",
+      "lat": 15.0,
+      "lon": -4.0,
+      "coord_confidence": "region",
+      "role": "Entered by Muslim merchants in the Middle Period; not on a route in this chapter.",
+      "spices": [],
+      "pages": [
+        "p.10"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch00_ib_first_hajj",
+      "name": "Ibn Battuta's first hajj: Tangier to Mecca (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "tangier",
+        "ifriqiya",
+        "egypt",
+        "palestine",
+        "syria",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "tangier",
+          "to": "ifriqiya",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "ifriqiya",
+          "to": "egypt",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "egypt",
+          "to": "palestine",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "palestine",
+          "to": "syria",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "syria",
+          "to": "mecca",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "a year and a half",
+      "method": "overland pilgrimage journey",
+      "period_label": "1325-1326",
+      "period_start": 1325,
+      "period_end": 1326,
+      "summary": "In 1325 Ibn Battuta left Tangier for the pilgrimage and took a year and a half to reach Mecca, passing through North Africa, Egypt, Palestine and Syria; he completed his first hajj in 1326. The Introduction gives only this outline; the stages are in chapters 2-4.",
+      "evidence": "explicit",
+      "pages": [
+        "p.1"
+      ],
+      "quotes": [
+        {
+          "text": "He took a year and a half to reach his destination, visiting North Africa, Egypt, Palestine, and Syria along the way.",
+          "page": "p.1"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_iraq_persia",
+      "name": "Ibn Battuta's tour of Iraq and Persia (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "mecca",
+        "iraq",
+        "persia",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "mecca",
+          "to": "iraq",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "iraq",
+          "to": "persia",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "persia",
+          "to": "mecca",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1326-1327",
+      "period_start": 1326,
+      "period_end": 1327,
+      "summary": "After the first hajj he toured Iraq and Persia and then returned to Mecca. Only the regions are named here.",
+      "evidence": "explicit",
+      "pages": [
+        "p.1"
+      ],
+      "quotes": [
+        {
+          "text": "After completing his first hajj in 1326, he toured Iraq and Persia, then returned to Mecca.",
+          "page": "p.1"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_east_africa_gulf",
+      "name": "Ibn Battuta's voyage down East Africa and return by Oman and the Gulf (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "mecca",
+        "jeddah",
+        "bab_el_mandeb",
+        "cape_guardafui",
+        "east_africa",
+        "qalhat",
+        "strait_of_hormuz",
+        "persian_gulf",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "mecca",
+          "to": "jeddah",
+          "mode": "land",
+          "note": "port not named in the Introduction"
+        },
+        {
+          "from": "jeddah",
+          "to": "bab_el_mandeb",
+          "mode": "sea_coastal",
+          "note": "Red Sea"
+        },
+        {
+          "from": "bab_el_mandeb",
+          "to": "cape_guardafui",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "cape_guardafui",
+          "to": "east_africa",
+          "mode": "sea_coastal",
+          "note": "down the East African coast"
+        },
+        {
+          "from": "east_africa",
+          "to": "qalhat",
+          "mode": "sea_open",
+          "note": "return voyage to Oman"
+        },
+        {
+          "from": "qalhat",
+          "to": "strait_of_hormuz",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "persian_gulf",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "persian_gulf",
+          "to": "mecca",
+          "mode": "land",
+          "note": "overland route across central Arabia"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1328 (or 1330) onward",
+      "period_start": 1328,
+      "period_end": 1332,
+      "summary": "In 1328 (or 1330) he sailed down the eastern coast of Africa as far south as the region of modern Tanzania; on the way back he visited Oman and the Persian Gulf and returned to Mecca overland across central Arabia. The Introduction gives two alternative dates and names no ports.",
+      "evidence": "explicit",
+      "pages": [
+        "p.1"
+      ],
+      "quotes": [
+        {
+          "text": "embarked upon a sea voyage that took him down the eastern coast of Africa as far south as the region of modern Tanzania",
+          "page": "p.1"
+        },
+        {
+          "text": "On his return voyage he visited Oman and the Persian Gulf and returned to Mecca again by the overland route across central Arabia.",
+          "page": "p.1"
+        }
+      ]
+    },
+    {
+      "key": "ch00_arabian_sea_normal_route",
+      "name": "The normal ocean route from Arabia to western India",
+      "route_kind": "trade",
+      "waypoints": [
+        "mecca",
+        "arabian_sea",
+        "india_west_coast"
+      ],
+      "legs": [
+        {
+          "from": "mecca",
+          "to": "arabian_sea",
+          "mode": "unknown",
+          "note": "starting point implied by Ibn Battuta's being at Mecca"
+        },
+        {
+          "from": "arabian_sea",
+          "to": "india_west_coast",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "early 14th c.",
+      "period_start": 1300,
+      "period_end": 1350,
+      "summary": "Dunn notes in passing that the usual way from Arabia to India was the ocean route across the Arabian Sea to India's western coast - the route Ibn Battuta did not take in 1330/32. No ports, goods or seasons are given here.",
+      "evidence": "implied",
+      "pages": [
+        "p.1"
+      ],
+      "quotes": [
+        {
+          "text": "Rather than taking the normal ocean route across the Arabian Sea to the western coast of India",
+          "page": "p.1"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_northern_route_to_india",
+      "name": "Ibn Battuta's northern route to India via Asia Minor, the steppe and Transoxiana (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "mecca",
+        "egypt",
+        "syria",
+        "anatolia",
+        "black_sea",
+        "pontic_steppe",
+        "constantinople",
+        "pontic_steppe",
+        "transoxiana",
+        "khurasan",
+        "afghanistan",
+        "indus_crossing_ib"
+      ],
+      "legs": [
+        {
+          "from": "mecca",
+          "to": "egypt",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "egypt",
+          "to": "syria",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "syria",
+          "to": "anatolia",
+          "mode": "unknown",
+          "note": "mode not stated here"
+        },
+        {
+          "from": "anatolia",
+          "to": "black_sea",
+          "mode": "sea_open",
+          "note": "crossed the Black Sea"
+        },
+        {
+          "from": "black_sea",
+          "to": "pontic_steppe",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "pontic_steppe",
+          "to": "constantinople",
+          "mode": "land",
+          "note": "westward detour with a Turkish princess"
+        },
+        {
+          "from": "constantinople",
+          "to": "pontic_steppe",
+          "mode": "land",
+          "note": "returning to the Asian steppes"
+        },
+        {
+          "from": "pontic_steppe",
+          "to": "transoxiana",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "transoxiana",
+          "to": "khurasan",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "khurasan",
+          "to": "afghanistan",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "afghanistan",
+          "to": "indus_crossing_ib",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1330 (or 1332) - 1333 (or 1335)",
+      "period_start": 1330,
+      "period_end": 1335,
+      "summary": "Setting out in 1330 (or 1332) to seek employment at Delhi, he went north through Egypt and Syria to Asia Minor, crossed the Black Sea to the plains of West Central Asia, made a westward detour to Constantinople with a Turkish princess, then travelled east through Transoxiana, Khurasan and Afghanistan to reach the Indus in September 1333 (or 1335). Dunn gives both dating alternatives.",
+      "evidence": "explicit",
+      "pages": [
+        "p.1",
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "he traveled north through Egypt and Syria to Asia Minor. After touring that region, he crossed the Black Sea to the plains of West Central Asia.",
+          "page": "p.1"
+        },
+        {
+          "text": "he traveled eastward through Transoxiana, Khurasan, and Afghanistan, arriving at the banks of the Indus River in September 1333 (or 1335)",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_delhi_embassy_south_india",
+      "name": "Delhi embassy, shipwreck and wanderings in South India, Ceylon and the Maldives (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "delhi",
+        "malabar",
+        "sri_lanka",
+        "maldives"
+      ],
+      "legs": [
+        {
+          "from": "delhi",
+          "to": "malabar",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "malabar",
+          "to": "sri_lanka",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "sri_lanka",
+          "to": "maldives",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "diplomatic mission (failed), then private travel",
+      "period_label": "1341-1345",
+      "period_start": 1341,
+      "period_end": 1345,
+      "summary": "In 1341 Muhammad Tughluq appointed him to lead a diplomatic mission to the Mongol emperor of China; it ended in shipwreck off the southwestern coast of India. For a little more than two years he travelled about southern India, Ceylon and the Maldives, serving about eight months as qadi in the islands. The order of the three regions is as the text lists them, not a strict itinerary.",
+      "evidence": "explicit",
+      "pages": [
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "The expedition ended disastrously in shipwreck off the southwestern coast of India, leaving Ibn Battuta without employment or resources.",
+          "page": "p.3"
+        },
+        {
+          "text": "For a little more than two years he traveled about southern India, Ceylon, and the Maldive Islands",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_sea_route_to_china",
+      "name": "Ibn Battuta's sea journey to China by Bengal, Burma and Sumatra (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "maldives",
+        "bengal_satgaon",
+        "burma",
+        "strait_of_malacca",
+        "pasai",
+        "singapore_strait",
+        "guangzhou"
+      ],
+      "legs": [
+        {
+          "from": "maldives",
+          "to": "bengal_satgaon",
+          "mode": "sea_open",
+          "note": "starting point implied"
+        },
+        {
+          "from": "bengal_satgaon",
+          "to": "burma",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "burma",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "pasai",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "pasai",
+          "to": "singapore_strait",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "guangzhou",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1345-1346",
+      "period_start": 1345,
+      "period_end": 1346,
+      "summary": "In 1345 he resolved to go to China on his own and, travelling by sea, visited Bengal, the coast of Burma and Sumatra before continuing to Canton; Dunn thinks his visit to China was probably limited to the southern coastal region. The starting point is not stated in the Introduction (the Maldives are implied by the preceding sentence).",
+      "evidence": "explicit",
+      "pages": [
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "Traveling by sea, he visited Bengal, the coast of Burma, and the island of Sumatra, then continued on to Canton.",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_return_to_mecca",
+      "name": "Ibn Battuta's return from China to Mecca (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "guangzhou",
+        "singapore_strait",
+        "strait_of_malacca",
+        "malabar",
+        "strait_of_hormuz",
+        "persian_gulf",
+        "syria",
+        "egypt",
+        "mecca"
+      ],
+      "legs": [
+        {
+          "from": "guangzhou",
+          "to": "singapore_strait",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "singapore_strait",
+          "to": "strait_of_malacca",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "malabar",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "malabar",
+          "to": "strait_of_hormuz",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_hormuz",
+          "to": "persian_gulf",
+          "mode": "sea_coastal",
+          "note": ""
+        },
+        {
+          "from": "persian_gulf",
+          "to": "syria",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "syria",
+          "to": "egypt",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "egypt",
+          "to": "mecca",
+          "mode": "unknown",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1346-1347",
+      "period_start": 1346,
+      "period_end": 1348,
+      "summary": "In 1346-47 he returned to Mecca by way of South India, the Persian Gulf, Syria and Egypt, and performed the hajj one last time.",
+      "evidence": "explicit",
+      "pages": [
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "In 1346-47 he returned to Mecca by way of South India, the Persian Gulf, Syria, and Egypt.",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_mecca_to_fez",
+      "name": "Ibn Battuta's journey home from Mecca to Fez (overview)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "mecca",
+        "egypt",
+        "fez"
+      ],
+      "legs": [
+        {
+          "from": "mecca",
+          "to": "egypt",
+          "mode": "unknown",
+          "note": ""
+        },
+        {
+          "from": "egypt",
+          "to": "fez",
+          "mode": "unknown",
+          "note": "by both land and sea"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1348-1349",
+      "period_start": 1348,
+      "period_end": 1349,
+      "summary": "After his last hajj he set a course for home and, travelling by both land and sea, reached Fez late in 1349. No intermediate stops are named in the Introduction.",
+      "evidence": "explicit",
+      "pages": [
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "Traveling by both land and sea, he arrived in Fez, the capital of Morocco, late in 1349.",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_granada",
+      "name": "Ibn Battuta's trip to Granada",
+      "route_kind": "voyage",
+      "waypoints": [
+        "fez",
+        "strait_of_gibraltar",
+        "granada"
+      ],
+      "legs": [
+        {
+          "from": "fez",
+          "to": "strait_of_gibraltar",
+          "mode": "land",
+          "note": "to the strait"
+        },
+        {
+          "from": "strait_of_gibraltar",
+          "to": "granada",
+          "mode": "land",
+          "note": "short sea crossing of the strait, then overland"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1350",
+      "period_start": 1350,
+      "period_end": 1350,
+      "summary": "In 1350 he made a brief trip across the Strait of Gibraltar to the Muslim kingdom of Granada.",
+      "evidence": "explicit",
+      "pages": [
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "The following year he made a brief trip across the Strait of Gibraltar to the Muslim kingdom of Granada.",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch00_ib_mali",
+      "name": "Ibn Battuta's caravan journey to Mali",
+      "route_kind": "voyage",
+      "waypoints": [
+        "fez",
+        "mali"
+      ],
+      "legs": [
+        {
+          "from": "fez",
+          "to": "mali",
+          "mode": "land",
+          "note": "across the Sahara Desert"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "camel caravan"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1353-1355",
+      "period_start": 1353,
+      "period_end": 1355,
+      "summary": "In 1353 he undertook his final journey, by camel caravan across the Sahara to the Kingdom of Mali in the West African Sudan, returning to Morocco in 1355.",
+      "evidence": "explicit",
+      "pages": [
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "a journey by camel caravan across the Sahara Desert to the Kingdom of Mali in the West African Sudan",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch00_muslim_merchants_indian_ocean_rim",
+      "name": "Movement of Muslim merchants into the lands rimming the Indian Ocean",
+      "route_kind": "migration",
+      "waypoints": [
+        "east_africa",
+        "arabian_sea",
+        "india_west_coast",
+        "southeast_asia",
+        "south_china_coast"
+      ],
+      "legs": [
+        {
+          "from": "east_africa",
+          "to": "arabian_sea",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "arabian_sea",
+          "to": "india_west_coast",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "india_west_coast",
+          "to": "southeast_asia",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "southeast_asia",
+          "to": "south_china_coast",
+          "mode": "sea_open",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Muslim merchants"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "merchant diaspora communities, followed by religious and legal scholars",
+      "period_label": "Islamic Middle Period, 1000-1500",
+      "period_start": 1000,
+      "period_end": 1500,
+      "summary": "Dunn names the gradual, persistent movement of Muslim merchants from the Middle Eastern core into East Africa, India, Southeast Asia and China (and also Central Asia and West Africa) as one of the two forces spreading Islam in the Middle Period; scholars, Sufis and craftsmen followed them. The waypoints are simply the rim lands in the order the text lists them, not one sailing track; no goods are named.",
+      "evidence": "implied",
+      "pages": [
+        "p.10"
+      ],
+      "quotes": [
+        {
+          "text": "movement of Muslim merchants into the lands rimming the Indian Ocean, that is, East Africa, India, Southeast Asia, and China, as well as into Central Asia and West Africa south of the Sahara",
+          "page": "p.10"
+        }
+      ]
+    },
+    {
+      "key": "ch00_turkish_expansion",
+      "name": "Advance of Turkish herding peoples from Central Asia",
+      "route_kind": "migration",
+      "waypoints": [
+        "central_asia",
+        "anatolia"
+      ],
+      "legs": [
+        {
+          "from": "central_asia",
+          "to": "anatolia",
+          "mode": "land",
+          "note": "through the Middle East"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Seljuk and other Turkish cavalry armies"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "11th-14th c.",
+      "period_start": 1000,
+      "period_end": 1350,
+      "summary": "The other force was the advance of Turkish-speaking Muslim herding peoples from Central Asia into the Middle East, beginning on a large scale with the Seljuk conquests of the eleventh century; over 300 years Turkish cavalry pushed west into Asia Minor and southern Russia and east into India.",
+      "evidence": "explicit",
+      "pages": [
+        "p.9-10"
+      ],
+      "quotes": [
+        {
+          "text": "In the ensuing 300 years Turkish cavalry armies pushed westward into Asia Minor and southern Russia and eastward into India.",
+          "page": "p.10"
+        }
+      ]
+    },
+    {
+      "key": "ch00_mongol_conquests",
+      "name": "Mongol conquests out of Central Asia into Persia and Syria",
+      "route_kind": "military",
+      "waypoints": [
+        "central_asia",
+        "persia",
+        "syria"
+      ],
+      "legs": [
+        {
+          "from": "central_asia",
+          "to": "persia",
+          "mode": "land",
+          "note": ""
+        },
+        {
+          "from": "persia",
+          "to": "syria",
+          "mode": "land",
+          "note": ""
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Mongols and Turkish-speaking allies"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "",
+      "period_label": "1219-1258",
+      "period_start": 1219,
+      "period_end": 1258,
+      "summary": "In the thirteenth century the Mongols and their Turkish-speaking allies erupted from Central Asia and conquered China, Russia and most of the Middle East; the conquests of Persia and Syria fell between 1219 and 1258. Dunn argues that the resulting Pax Mongolica, with its policy of letting merchants of all origins travel, gave freer play than ever to Muslims moving across Eurasia.",
+      "evidence": "explicit",
+      "pages": [
+        "p.6",
+        "p.8",
+        "p.11"
+      ],
+      "quotes": [
+        {
+          "text": "when the Mongols and their Turkish-speaking allies erupted out of Central Asia and conquered China, Russia, and most of the Middle East",
+          "page": "p.8"
+        }
+      ]
+    }
+  ]
+}

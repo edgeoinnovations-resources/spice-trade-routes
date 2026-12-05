@@ -1,0 +1,796 @@
+{
+ "book_id": "suryadinata_zheng_he",
+ "chapter": {
+  "number": 9,
+  "label": "Chapter 9",
+  "title": "Longyamen is Singapore: The Final Proof? (Chung Chee Kit)",
+  "pdf_pages": [
+   160,
+   186
+  ],
+  "printed_pages": "142-168",
+  "summary": "Chung Chee Kit, a naval architect, argues that the Longyamen (Dragon's Tooth Gate) on the Zheng He Navigation Chart's sailing route between China and the Western Oceans is Keppel Harbour, Singapore. He reviews earlier identifications (Lingga, Johor Lama, the Singapore Main Strait, Keppel Harbour) and Lin Wo Ling's 1999 proposal of a detour through Selat Durian and Selat Riau, and refutes Lin from the sailing directions (Karimun as a landmark, Long Waist Island, Pedra Blanca) and from junk speeds worked out from the pilots' directories (average 3.8 knots; ten watches from Karimun to Pedra Blanca). A long middle section describes Chinese maritime technology: junk hulls, sails, rudders, sculls, the compass, dead reckoning by 'geng', sounding, star-tethering boards and the pilot books. He also remarks on Persian ships and Buddhist pilgrims in early Asian seas, the Ming ban on voyages, and the year-long monsoon round trip of trading junks until steam displaced them. No cargoes are named.",
+  "period_label": "15th century (Zheng He's charts), with Song-Yuan and 19th-century asides",
+  "period_start": 1405,
+  "period_end": 1433
+ },
+ "places": [
+  {
+   "key": "longyamen",
+   "name": "Longyamen (Keppel Harbour)",
+   "historical_names": [
+    "Longyamen",
+    "Dragon's Tooth Gate",
+    "Batu Berlayer (Lot's Wife)"
+   ],
+   "modern_location": "Keppel Harbour, Singapore",
+   "type": "strait",
+   "lat": 1.263,
+   "lon": 103.81,
+   "coord_confidence": "approximate",
+   "role": "The landmark passage on the Zheng He Navigation Chart's route between China and the Western Oceans. Chung concludes that it is Keppel Harbour, site of the Batu Berlayer rock, rather than the Main Strait, Johor Lama, Lingga or Selat Riau; the pilot book forbids passing it at night.",
+   "spices": [],
+   "pages": [
+    "p.144",
+    "p.147",
+    "p.162",
+    "p.166"
+   ],
+   "quote": {
+    "text": "That Longyamen is Singapore there is no longer any doubt.",
+    "page": "p.166"
+   }
+  },
+  {
+   "key": "singapore",
+   "name": "Singapore (Temasek)",
+   "historical_names": [
+    "Temasek",
+    "Tumasik",
+    "Tan-ma-hsi",
+    "Long Waist Island (Chang Yao Yu)",
+    "Pulo Panjang"
+   ],
+   "modern_location": "Singapore",
+   "type": "island",
+   "lat": 1.29,
+   "lon": 103.85,
+   "coord_confidence": "exact",
+   "role": "Temasek, placed by Chinese texts next to Longyamen. Chung identifies the 'Long Waist Island' of the sailing directions with the Singapore mainland as seen from the sea. There is no record of Zheng He landing here; the fleet sailed past.",
+   "spices": [],
+   "pages": [
+    "p.144-145",
+    "p.162"
+   ],
+   "quote": {
+    "text": "There is no record of Zheng He ever landing here.",
+    "page": "p.144"
+   }
+  },
+  {
+   "key": "karimun",
+   "name": "Karimun",
+   "historical_names": [
+    "Karimum"
+   ],
+   "modern_location": "Great Karimun, Riau Islands, Indonesia",
+   "type": "island",
+   "lat": 1.05,
+   "lon": 103.37,
+   "coord_confidence": "approximate",
+   "role": "Landmark at the southern end of the Strait of Malacca from which the chart gives the bearing and five watches to Longyamen. Chung stresses the ship did not go to Karimun but sailed until it was sighted.",
+   "spices": [],
+   "pages": [
+    "p.159",
+    "p.162-163"
+   ],
+   "quote": {
+    "text": "The vessel did not reach Karimun, only sail till Karimun is sighted.",
+    "page": "p.162"
+   }
+  },
+  {
+   "key": "pedra_branca",
+   "name": "Pedra Branca",
+   "historical_names": [
+    "Pedra Blanca",
+    "Bai Jiao"
+   ],
+   "modern_location": "eastern entrance of the Singapore Strait",
+   "type": "island",
+   "lat": 1.33,
+   "lon": 104.41,
+   "coord_confidence": "exact",
+   "role": "Rock at the eastern exit towards the South China Sea; bearings taken from it in both the chart and Shun Feng Xiang Song point to Keppel Harbour. Five watches beyond Longyamen.",
+   "spices": [],
+   "pages": [
+    "p.159-160",
+    "p.162-163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "melaka",
+   "name": "Melaka (Malacca)",
+   "historical_names": [
+    "Malacca"
+   ],
+   "modern_location": "Malaysia",
+   "type": "port",
+   "lat": 2.19,
+   "lon": 102.25,
+   "coord_confidence": "exact",
+   "role": "Western end of the pilot directory's 'Directions from Guangdong to Malacca' and a port clearly linked to Zheng He's voyages.",
+   "spices": [],
+   "pages": [
+    "p.144",
+    "p.162",
+    "p.163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "guangzhou",
+   "name": "Guangzhou (Canton)",
+   "historical_names": [
+    "Guangdong"
+   ],
+   "modern_location": "Guangdong, China",
+   "type": "port",
+   "lat": 23.13,
+   "lon": 113.26,
+   "coord_confidence": "approximate",
+   "role": "Stands for the 'Guangdong' from which the Shun Feng Xiang Song sailing directions to Malacca start; the text names the province, not a port.",
+   "spices": [],
+   "pages": [
+    "p.162"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "selat_durian",
+   "name": "Selat Durian",
+   "historical_names": [],
+   "modern_location": "Riau Islands, Indonesia",
+   "type": "strait",
+   "lat": 0.7,
+   "lon": 103.7,
+   "coord_confidence": "approximate",
+   "role": "Channel south-east of Karimun down which Lin Wo Ling's proposed route ran; the chart's 112.5-degree bearing from Karimun points to its entrance.",
+   "spices": [],
+   "pages": [
+    "p.161",
+    "p.163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "pulau_galang",
+   "name": "Pulau Galang",
+   "historical_names": [],
+   "modern_location": "Riau Islands, Indonesia",
+   "type": "island",
+   "lat": 0.68,
+   "lon": 104.28,
+   "coord_confidence": "approximate",
+   "role": "Island in the Riau group that Lin's proposed route rounded before turning north up Selat Riau.",
+   "spices": [],
+   "pages": [
+    "p.163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "selat_riau",
+   "name": "Selat Riau (northern entrance)",
+   "historical_names": [],
+   "modern_location": "between Batam and Bintan, Riau Islands, Indonesia",
+   "type": "strait",
+   "lat": 1.1,
+   "lon": 104.22,
+   "coord_confidence": "approximate",
+   "role": "Lin Wo Ling's site for the Ming-Qing Longyamen (northern entrance, between Batam and Bintan), with his Temasek at the southern end. Chung rejects it.",
+   "spices": [],
+   "pages": [
+    "p.160-161",
+    "p.163"
+   ],
+   "quote": {
+    "text": "Longyamen is at the northern entrance of Selat Riau (between",
+    "page": "p.160"
+   }
+  },
+  {
+   "key": "bintan",
+   "name": "Bintan",
+   "historical_names": [],
+   "modern_location": "Riau Islands, Indonesia",
+   "type": "island",
+   "lat": 1.07,
+   "lon": 104.5,
+   "coord_confidence": "approximate",
+   "role": "Lin's candidate for Long Waist Island, on account of its shape; Chung finds the claim unsupported.",
+   "spices": [],
+   "pages": [
+    "p.161",
+    "p.162-163"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "lingga",
+   "name": "Lingga Island (Lingga Peak)",
+   "historical_names": [
+    "Longya Dashan",
+    "Ling-ya-mon"
+   ],
+   "modern_location": "Lingga Islands, Indonesia",
+   "type": "island",
+   "lat": -0.2,
+   "lon": 104.6,
+   "coord_confidence": "approximate",
+   "role": "The 'other' Longyamen of the Song and Yuan texts (Groeneveldt's 'Lingga Straits'; Lin: the south-east cape of Lingga Island), which Chung accepts as probably valid.",
+   "spices": [],
+   "pages": [
+    "p.146",
+    "p.160",
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "johor_lama",
+   "name": "Johor Lama",
+   "historical_names": [],
+   "modern_location": "Johor River, Malaysia",
+   "type": "port",
+   "lat": 1.58,
+   "lon": 104.0,
+   "coord_confidence": "approximate",
+   "role": "Han Wai Toon's candidate (1940s) for Longyamen, at the eastern end of the Johore Straits, prompted by pre-Song ceramics on the Johore River; regarded as demolished.",
+   "spices": [],
+   "pages": [
+    "p.146-147",
+    "p.160",
+    "p.166"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "nanjing",
+   "name": "Nanjing",
+   "historical_names": [],
+   "modern_location": "Jiangsu, China",
+   "type": "inland_city",
+   "lat": 32.06,
+   "lon": 118.78,
+   "coord_confidence": "exact",
+   "role": "One of the places 'clearly linked to Zheng He's voyages'.",
+   "spices": [],
+   "pages": [
+    "p.144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "quanzhou",
+   "name": "Quanzhou",
+   "historical_names": [],
+   "modern_location": "Fujian, China",
+   "type": "port",
+   "lat": 24.87,
+   "lon": 118.68,
+   "coord_confidence": "exact",
+   "role": "One of the ports 'clearly linked to Zheng He's voyages'.",
+   "spices": [],
+   "pages": [
+    "p.144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aceh",
+   "name": "Aceh",
+   "historical_names": [],
+   "modern_location": "Banda Aceh, Sumatra, Indonesia",
+   "type": "port",
+   "lat": 5.55,
+   "lon": 95.32,
+   "coord_confidence": "exact",
+   "role": "One of the ports 'clearly linked to Zheng He's voyages'.",
+   "spices": [],
+   "pages": [
+    "p.144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "semarang",
+   "name": "Semarang",
+   "historical_names": [],
+   "modern_location": "Central Java, Indonesia",
+   "type": "port",
+   "lat": -6.97,
+   "lon": 110.42,
+   "coord_confidence": "exact",
+   "role": "One of the ports 'clearly linked to Zheng He's voyages'; not on the Longyamen line.",
+   "spices": [],
+   "pages": [
+    "p.144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "sri_lanka",
+   "name": "Sri Lanka (Ceylon)",
+   "historical_names": [],
+   "modern_location": "Sri Lanka",
+   "type": "island",
+   "lat": 7.8,
+   "lon": 80.7,
+   "coord_confidence": "region",
+   "role": "One of the places 'clearly linked to Zheng He's voyages'.",
+   "spices": [],
+   "pages": [
+    "p.144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "hormuz",
+   "name": "Hormuz",
+   "historical_names": [],
+   "modern_location": "Iran",
+   "type": "port",
+   "lat": 27.1,
+   "lon": 56.45,
+   "coord_confidence": "exact",
+   "role": "One of the ports 'clearly linked to Zheng He's voyages'.",
+   "spices": [],
+   "pages": [
+    "p.144"
+   ],
+   "quote": {
+    "text": "",
+    "page": ""
+   }
+  },
+  {
+   "key": "aden",
+   "name": "Aden",
+   "historical_names": [
+    "A-dan"
+   ],
+   "modern_location": "Yemen",
+   "type": "port",
+   "lat": 12.79,
+   "lon": 45.03,
+   "coord_confidence": "exact",
+   "role": "Recorded on the Zheng He Navigation Charts by star altitude: '5 digits by the Beichen (Pole) Star', which Chung equates with a latitude of 12° 52'.",
+   "spices": [],
+   "pages": [
+    "p.156"
+   ],
+   "quote": {
+    "text": "was recorded as being “5 digits by the Beichen (Pole) Star.”",
+    "page": "p.156"
+   }
+  }
+ ],
+ "routes": [
+  {
+   "key": "ch09_chart_karimun_longyamen_pedra_branca",
+   "name": "Zheng He Navigation Chart: Karimun, Long Waist Island, Longyamen (Keppel Harbour), Pedra Blanca",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "karimun",
+    "longyamen",
+    "pedra_branca"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "from Malacca towards China"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "karimun",
+     "mode": "sea_coastal",
+     "note": "sail until Karimun is sighted; it is a landmark, not a call"
+    },
+    {
+     "from": "karimun",
+     "to": "longyamen",
+     "mode": "sea_coastal",
+     "note": "five watches on 112.5 and 120 degrees as the chart has it; in practice sailed by sight among the islands, sighting Long Waist Island (Singapore) before the gate"
+    },
+    {
+     "from": "longyamen",
+     "to": "pedra_branca",
+     "mode": "sea_coastal",
+     "note": "five watches; bearings from Pedra Blanca point to Keppel Harbour"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ming treasure fleet",
+    "Chinese junks"
+   ],
+   "vessels": [
+    "junk",
+    "treasure ship (Baochuan)"
+   ],
+   "seasonality": "Longyamen was not to be transited at night (Shun Feng Xiang Song)",
+   "duration": "10 watches (24 hours) from the turning point off Karimun via Longyamen to Pedra Blanca, at a standard junk speed Chung works out as 3.8 knots (range 2.8-5.3)",
+   "method": "sailing directions: compass bearings and watches (geng) between landmarks, with pilotage by sight through the islands",
+   "period_label": "early 15th century (Zheng He Navigation Chart)",
+   "period_start": 1405,
+   "period_end": 1433,
+   "summary": "The chart's instruction, sailing west to east, is: from Karimun five watches on 112.5 and 120 degrees, take Long Waist Island, exit Longyamen; then five more watches to Pedra Blanca. Chung argues that Karimun is only a landmark to be sighted, that this island-strewn leg was sailed by sight rather than compass, that Long Waist Island is the Singapore mainland and Longyamen is Keppel Harbour, so the route is the direct one south of Singapore. He checks this against junk speeds derived from the pilot directories. Lin Wo Ling had objected that these bearings lead to Batam and that the treasure ships were too big for the channel.",
+   "evidence": "explicit",
+   "pages": [
+    "p.144",
+    "p.159",
+    "p.162-164",
+    "p.166"
+   ],
+   "quotes": [
+    {
+     "text": "“From Karimun, sailing for ﬁve watches, vessel using 112.5 deg and 120 degree, reaches26 Long Waisted Island (长腰屿), exit Longyamen.”",
+     "page": "p.159"
+    },
+    {
+     "text": "In both cases, the bearing (or back bearing) taken from Pedra Blanca indicates that Longyamen is Keppel Harbour.",
+     "page": "p.162"
+    }
+   ]
+  },
+  {
+   "key": "ch09_sfxs_guangdong_malacca",
+   "name": "Shun Feng Xiang Song: directions from Guangdong to Malacca through Longyamen",
+   "route_kind": "navigation",
+   "waypoints": [
+    "guangzhou",
+    "pedra_branca",
+    "longyamen",
+    "karimun",
+    "strait_of_malacca",
+    "melaka"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "pedra_branca",
+     "mode": "sea_open",
+     "note": "no stages between Guangdong and Pedra Blanca are given in this chapter"
+    },
+    {
+     "from": "pedra_branca",
+     "to": "longyamen",
+     "mode": "sea_coastal",
+     "note": "back bearing from Pedra Blanca to Longyamen; not to be passed at night"
+    },
+    {
+     "from": "longyamen",
+     "to": "karimun",
+     "mode": "sea_coastal",
+     "note": "after passing Longyamen sail parallel to Long Waist Island (Singapore)"
+    },
+    {
+     "from": "karimun",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Chinese junks"
+   ],
+   "vessels": [
+    "junk"
+   ],
+   "seasonality": "No night passage of Longyamen: the directory warns of a reef on the south side",
+   "duration": "Karimun-Longyamen-Pedra Blanca: 10 watches (24 hours), the same time as on the Zheng He chart",
+   "method": "pilots' directory (rutter): bearings, watches and paired landmarks",
+   "period_label": "Ming pilot directory (15th-16th c.)",
+   "period_start": 1400,
+   "period_end": 1600,
+   "summary": "The pilot book Shun Feng Xiang Song has a set of 'Directions from Guangdong to Malacca' which Chung treats, with the Zheng He chart, as the most authoritative evidence for Longyamen. Coming from the east the sailor takes his bearing from Pedra Blanca, passes Longyamen (never at night) and then sails parallel to Long Waist Island, which fits Keppel Harbour and the Singapore mainland. It reaffirms the ten watches between Pedra Blanca and Karimun. The chapter gives nothing on the stages between Guangdong and Pedra Blanca.",
+   "evidence": "explicit",
+   "pages": [
+    "p.162-163",
+    "p.168"
+   ],
+   "quotes": [
+    {
+     "text": "In “Shun Feng Xiang Song”, the sailor was instructed to pass Longyamen and then sail parallel to Long Waist Island.",
+     "page": "p.162"
+    }
+   ]
+  },
+  {
+   "key": "ch09_lin_selat_durian_riau_detour",
+   "name": "Lin Wo Ling's proposed route: Karimun, Selat Durian, Pulau Galang, Selat Riau, Pedra Blanca (rejected)",
+   "route_kind": "navigation",
+   "waypoints": [
+    "melaka",
+    "strait_of_malacca",
+    "karimun",
+    "selat_durian",
+    "pulau_galang",
+    "selat_riau",
+    "pedra_branca"
+   ],
+   "legs": [
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": "Malacca to China"
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "karimun",
+     "mode": "sea_coastal",
+     "note": "past Karimun"
+    },
+    {
+     "from": "karimun",
+     "to": "selat_durian",
+     "mode": "sea_coastal",
+     "note": "down Selat Durian"
+    },
+    {
+     "from": "selat_durian",
+     "to": "pulau_galang",
+     "mode": "sea_coastal",
+     "note": "round Pulau Galang"
+    },
+    {
+     "from": "pulau_galang",
+     "to": "selat_riau",
+     "mode": "sea_coastal",
+     "note": "up Selat Riau past Lin's Temasek to his Longyamen at the northern entrance"
+    },
+    {
+     "from": "selat_riau",
+     "to": "pedra_branca",
+     "mode": "sea_coastal",
+     "note": "towards Pedra Blanca"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Chinese junks (as Lin supposed)"
+   ],
+   "vessels": [
+    "junk"
+   ],
+   "seasonality": "",
+   "duration": "280 km (151 nautical miles), which in the ten watches of the directories would need 6.3 knots",
+   "method": "proposed reading of the sailing directions, tested against ship speed",
+   "period_label": "early 15th century (as proposed in 1999)",
+   "period_start": 1405,
+   "period_end": 1433,
+   "summary": "Lin Wo Ling (1999) held that ships from Malacca to China avoided the treacherous channels south of Singapore, went past Karimun, down Selat Durian, round Pulau Galang and up Selat Riau, with Longyamen at its northern entrance between Batam and Bintan, then out to Pedra Blanca. Chung rejects it: the 280 km would need 6.3 knots, almost twice the average junk speed in the pilot books, the U-shaped course would mean running, reaching and tacking on one wind, and the directories record no such turns. Recorded as a route the book discusses and dismisses.",
+   "evidence": "explicit",
+   "pages": [
+    "p.159-161",
+    "p.163-164"
+   ],
+   "quotes": [
+    {
+     "text": "vessels from Malacca to China went pass Karimun, through the Selat Durian, round Pulau Galang in the Riau group, up Selat Riau (passing his proposed site for Temasek), exit the north entrance of Selat Riau towards Pedra Blanca.",
+     "page": "p.163"
+    }
+   ]
+  },
+  {
+   "key": "ch09_treasure_fleet_past_longyamen",
+   "name": "Treasure Fleet's route between China and the Western Oceans past Longyamen",
+   "route_kind": "voyage",
+   "waypoints": [
+    "nanjing",
+    "quanzhou",
+    "pedra_branca",
+    "longyamen",
+    "melaka",
+    "strait_of_malacca",
+    "aceh",
+    "sri_lanka",
+    "strait_of_hormuz",
+    "hormuz"
+   ],
+   "legs": [
+    {
+     "from": "nanjing",
+     "to": "quanzhou",
+     "mode": "sea_coastal",
+     "note": "schematic: the chapter only lists the places"
+    },
+    {
+     "from": "quanzhou",
+     "to": "pedra_branca",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "pedra_branca",
+     "to": "longyamen",
+     "mode": "sea_coastal",
+     "note": "past Singapore without landing"
+    },
+    {
+     "from": "longyamen",
+     "to": "melaka",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "melaka",
+     "to": "strait_of_malacca",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "strait_of_malacca",
+     "to": "aceh",
+     "mode": "sea_coastal",
+     "note": ""
+    },
+    {
+     "from": "aceh",
+     "to": "sri_lanka",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "sri_lanka",
+     "to": "strait_of_hormuz",
+     "mode": "sea_open",
+     "note": ""
+    },
+    {
+     "from": "strait_of_hormuz",
+     "to": "hormuz",
+     "mode": "sea_coastal",
+     "note": ""
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": []
+   },
+   "carriers": [
+    "Ming treasure fleet (Zheng He)"
+   ],
+   "vessels": [
+    "treasure ship (Baochuan, nine masts)",
+    "junk"
+   ],
+   "seasonality": "The first voyage began in the summer of 1405",
+   "duration": "",
+   "method": "imperial expeditions following the charted sailing route",
+   "period_label": "1405-1433",
+   "period_start": 1405,
+   "period_end": 1433,
+   "summary": "Chung lists Nanjing, Quanzhou, Malacca, Aceh, Semarang, Sri Lanka and Hormuz as places clearly linked to Zheng He's voyages, and says the Navigation Chart's route between China and the Western Oceans went by Longyamen, so that if Longyamen is Singapore the fleet sailed past its shores without landing. He gives no itinerary; the line joins the listed places in geographical order through Longyamen (Semarang, off this line, is left out). The chapter dates the start of the first voyage to 'the summer of 1405'.",
+   "evidence": "implied",
+   "pages": [
+    "p.144"
+   ],
+   "quotes": [
+    {
+     "text": "marked an important sailing route between China and the Western Oceans, and it went by a place called Longyamen.",
+     "page": "p.144"
+    }
+   ]
+  },
+  {
+   "key": "ch09_junk_trade_china_southeast_asia",
+   "name": "Monsoon junk trade between China and Southeast Asia, and its displacement by steamships",
+   "route_kind": "trade",
+   "waypoints": [
+    "guangzhou",
+    "singapore"
+   ],
+   "legs": [
+    {
+     "from": "guangzhou",
+     "to": "singapore",
+     "mode": "sea_open",
+     "note": "schematic: the text says only 'between China and Southeast Asia'; the end points stand for the two regions"
+    }
+   ],
+   "commodities": {
+    "spices": [],
+    "other": [
+     "local cargoes (unspecified)"
+    ]
+   },
+   "carriers": [
+    "Chinese junk traders"
+   ],
+   "vessels": [
+    "junk",
+    "steamship (later)"
+   ],
+   "seasonality": "Junks sailed with the monsoons",
+   "duration": "A typical round trip lasted a year; steamships could make half a dozen round trips in a year",
+   "method": "seasonal trading voyages with long stays in local waters collecting and distributing cargo",
+   "period_label": "to the 19th century",
+   "period_start": 1400,
+   "period_end": 1900,
+   "summary": "Chung says that until the early nineteenth century Chinese junks could compete with European sailing ships in trade. Because they sailed with the monsoons a round trip took a year, much of it spent in local waters collecting and distributing local cargoes; steamships, not waiting for the wind, made half a dozen round trips between China and Southeast Asia in a year and upset the economics of junk trading. No ports or goods are named.",
+   "evidence": "implied",
+   "pages": [
+    "p.158"
+   ],
+   "quotes": [
+    {
+     "text": "Because junks sailed with the monsoons, the typical round trip lasted a year. It was a leisurely affair, with much time spent in local waters to collect and distribute local cargoes.",
+     "page": "p.158"
+    }
+   ]
+  }
+ ]
+}
