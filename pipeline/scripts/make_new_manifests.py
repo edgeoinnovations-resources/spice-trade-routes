@@ -19,6 +19,7 @@ NEW_BOOKS = [
  {"book_id": "villamar_portuguese_merchants", "title": "Portuguese Merchants in the Manila Galleon System, 1565-1600", "author": "Cuauhtémoc Villamar", "year": 2021, "publisher": "Routledge", "file": "Portuguese Merchants in the Manila Galleon System, 1565-1600.pdf"},
  {"book_id": "smits_early_ryukyuan", "title": "Early Ryukyuan History: A New Model", "author": "Gregory Smits", "year": 2024, "publisher": "University of Hawai‘i Press", "file": "Early Ryukyuan History - A New Model.pdf"},
  {"book_id": "giraldez_age_of_trade", "title": "The Age of Trade: The Manila Galleons and the Dawn of the Global Economy", "author": "Arturo Giraldez", "year": 2015, "publisher": "Rowman & Littlefield (Exploring World History)", "file": "The Age of Trade - The Manila Galleons and the Dawn of the Global Economy.pdf"},   # 13th book, added later the same day
+ {"book_id": "dreyer_zheng_he", "title": "Zheng He: China and the Oceans in the Early Ming Dynasty, 1405-1433", "author": "Edward L. Dreyer", "year": 2007, "publisher": "Pearson Longman (The Library of World Biography)", "file": "Zheng He - China and the Oceans in the Early Ming Dynasty, 1405-1433.pdf"},   # 14th book, added 2026-12-06
 ]
 
 def ch(stem, label, number, title, a, b, note=""):
@@ -139,6 +140,19 @@ M["giraldez_age_of_trade"] = [
     ch("ch05", "Chapter 5", 5, "The Galleons", 132, 157),
     ch("ch06", "Chapter 6", 6, "The Economy of the Line", 158, 181),
     ch("ch07", "Chapter 7", 7, "The Eighteenth Century and the Galleon Line", 182, 205),
+]
+
+M["dreyer_zheng_he"] = [     # added 2026-12-06; the book numbers its chapters I-VIII
+    ch("ch00", "Author's Preface", None, "Author's Preface", 13, 16),
+    ch("ch01", "Chapter I", 1, "The Enigma of Zheng He", 19, 27),
+    ch("ch02", "Chapter II", 2, "Zheng He's Early Life and His Patron, Emperor Yongle", 29, 44),
+    ch("ch03", "Chapter III", 3, "China and the Asian Maritime World in the Time of Zheng He", 45, 65),
+    ch("ch04", "Chapter IV", 4, "Sailing to India: Zheng He's First, Second, and Third Voyages", 67, 91),
+    ch("ch05", "Chapter V", 5, "Sailing to Africa: Zheng He's Fourth, Fifth, and Sixth Voyages", 93, 115),
+    ch("ch06", "Chapter VI", 6, "The Ships and Men of Zheng He's Fleets", 117, 152),
+    ch("ch07", "Chapter VII", 7, "Zheng He's Career after 1424 and His Final Voyage", 153, 181),
+    ch("ch08", "Chapter VIII", 8, "The Legacy of Zheng He", 183, 204),
+    ch("ch99", "Appendix", None, "Translations of Primary Sources", 205, 217),
 ]
 
 for bid, rows in M.items():

@@ -82,6 +82,9 @@ PDFS = [  # book_id, file, labelling
     ("villamar_portuguese_merchants", "Portuguese Merchants in the Manila Galleon System, 1565-1600.pdf", ("label",)),
     ("konstam_spanish_galleon", "Spanish Galleon 1530-1690.pdf", ("offset", 3, 2, 50)),
     ("giraldez_age_of_trade", "The Age of Trade - The Manila Galleons and the Dawn of the Global Economy.pdf", ("label",)),   # added later on 2026-12-05
+    # added 2026-12-06: archive.org scan with OCR text layer; labels give printed pages 1-242, the
+    # Author's Preface (PDF 13-16) has no labels and is numbered xi-xiv by hand
+    ("dreyer_zheng_he", "Zheng He - China and the Oceans in the Early Ming Dynasty, 1405-1433.pdf", ("label", {13: "xi", 14: "xii", 15: "xiii", 16: "xiv"})),
 ]
 
 
@@ -93,6 +96,9 @@ def do_pdfs(only=None):
         pages = pdf_pages(path)
         labs = by_label(path, pages) if rule[0] == "label" else by_offset(len(pages), *rule[1:])
         labs = (labs + ["printed unnumbered"] * len(pages))[:len(pages)]
+        if rule[0] == "label" and len(rule) > 1:          # hand-set labels {pdf page: printed}
+            for n, lab in rule[1].items():
+                labs[n - 1] = f"printed p.{lab}"
         write(bid, list(zip(labs, pages)), "PDF")
 
 

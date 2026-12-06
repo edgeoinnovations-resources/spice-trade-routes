@@ -1,0 +1,649 @@
+{
+  "book_id": "dreyer_zheng_he",
+  "chapter": {
+    "number": 1,
+    "label": "Chapter I",
+    "title": "The Enigma of Zheng He",
+    "pdf_pages": [
+      19,
+      27
+    ],
+    "printed_pages": "1-9",
+    "summary": "An introductory chapter that gives the voyages only in outline: seven voyages from 1405 to 1433 across the South China Sea and the Indian Ocean as far as the Arabian peninsula and the east coast of Africa, with battles on Sumatra and Ceylon, by a fleet of over two hundred ships and more than 27,000 men. Dreyer argues from the Mingshi that the aim was to enforce the Chinese tributary system by displaying power, not exploration, conquest or trade: Hongwu had forbidden Chinese merchants to trade abroad and Yongle kept the ban. The voyages were suspended after the 1421 crisis over costs and ended when imperial interest ended. The chapter introduces the sources (Mingshi, Ma Huan, Fei Xin, Gong Zhen, the novel Xiyang Ji), noting that their locations and sailing directions are accurate enough to identify almost every place, and that Arabic was the lingua franca of seafarers from South China to the African coast. For contrast it sketches the Portuguese and Dutch control of Indian Ocean trade and the flow of American silver to China, which imported spices but little else. No individual spice or port of call is named.",
+    "period_label": "1405-1433 (with background 1368-1402 and comparison to 1497-1805)",
+    "period_start": 1368,
+    "period_end": 1805
+  },
+  "places": [
+    {
+      "key": "nanjing",
+      "name": "Nanjing",
+      "historical_names": [],
+      "modern_location": "Jiangsu, China",
+      "type": "inland_city",
+      "lat": 32.06,
+      "lon": 118.78,
+      "coord_confidence": "exact",
+      "role": "Ming capital in Zheng He's time: Yongle took it in 1402, and the Xuande emperor grew up there watching the tribute missions from the Indian Ocean countries arrive. The chapter does not name the fleet's port of departure.",
+      "spices": [],
+      "pages": [
+        "p.4",
+        "p.6"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "liujiagang",
+      "name": "Liujiagang (Taicang)",
+      "historical_names": [],
+      "modern_location": "Taicang, Jiangsu, China",
+      "type": "port",
+      "lat": 31.45,
+      "lon": 121.1,
+      "coord_confidence": "exact",
+      "role": "Not named in this chapter; used here only as the coastal waypoint between Nanjing and the sea (the Yangtze assembly point described in the book's later chapters).",
+      "spices": [],
+      "pages": [],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "beijing",
+      "name": "Beijing",
+      "historical_names": [
+        "Beiping"
+      ],
+      "modern_location": "China",
+      "type": "inland_city",
+      "lat": 39.9,
+      "lon": 116.4,
+      "coord_confidence": "exact",
+      "role": "Then called Beiping; Yongle's princely fief from 1380, where the young eunuch Zheng He was sent, and later made the Ming capital. Emperors residing there had no interest in the Indian Ocean countries.",
+      "spices": [],
+      "pages": [
+        "p.4",
+        "p.5",
+        "p.6"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "yunnan",
+      "name": "Yunnan",
+      "historical_names": [],
+      "modern_location": "Yunnan, China",
+      "type": "region",
+      "lat": 25.0,
+      "lon": 101.0,
+      "coord_confidence": "region",
+      "role": "Zheng He's birthplace, home of a Muslim community; conquered by Ming armies in 1381, after which he was castrated and given to the future Yongle emperor.",
+      "spices": [],
+      "pages": [
+        "p.5"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "mecca",
+      "name": "Mecca",
+      "historical_names": [],
+      "modern_location": "Saudi Arabia",
+      "type": "inland_city",
+      "lat": 21.42,
+      "lon": 39.83,
+      "coord_confidence": "exact",
+      "role": "Zheng He's father and grandfather were both named Hajji, suggesting they had made the pilgrimage to Mecca.",
+      "spices": [],
+      "pages": [
+        "p.5"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sumatra",
+      "name": "Sumatra",
+      "historical_names": [],
+      "modern_location": "Indonesia",
+      "type": "island",
+      "lat": -0.5,
+      "lon": 101.5,
+      "coord_confidence": "region",
+      "role": "One of the two places where Zheng He fought and won major battles against those who refused to be overawed (no port is named in this chapter).",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "sri_lanka",
+      "name": "Ceylon",
+      "historical_names": [
+        "Ceylon"
+      ],
+      "modern_location": "Sri Lanka",
+      "type": "island",
+      "lat": 7.8,
+      "lon": 80.7,
+      "coord_confidence": "region",
+      "role": "The other place where Zheng He fought and won a major battle.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "south_arabia",
+      "name": "Arabian peninsula (south coast)",
+      "historical_names": [],
+      "modern_location": "Yemen / Oman",
+      "type": "region",
+      "lat": 16.5,
+      "lon": 50.0,
+      "coord_confidence": "region",
+      "role": "The chapter says only that the fleet sailed 'as far as the Arabian peninsula'; a point on its south coast is used to place the route.",
+      "spices": [],
+      "pages": [
+        "p.1"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "east_africa",
+      "name": "Eastern coast of Africa",
+      "historical_names": [],
+      "modern_location": "Somalia / Kenya coast",
+      "type": "region",
+      "lat": -3.0,
+      "lon": 40.0,
+      "coord_confidence": "region",
+      "role": "Farthest reach of the voyages named in this chapter ('the eastern coast of Africa'); also the western end of the seafarers' world whose lingua franca was Arabic.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "south_china_coast",
+      "name": "China (south coast)",
+      "historical_names": [],
+      "modern_location": "Guangdong / Fujian, China",
+      "type": "region",
+      "lat": 22.5,
+      "lon": 113.5,
+      "coord_confidence": "region",
+      "role": "Coast from which Chinese merchants were forbidden to trade abroad under the Hongwu prohibition; eastern end of the Arabic-speaking seafaring world 'from South China to the African coast'.",
+      "spices": [],
+      "pages": [
+        "p.3",
+        "p.7"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "southeast_asia",
+      "name": "Southeast Asia",
+      "historical_names": [],
+      "modern_location": "Maritime Southeast Asia",
+      "type": "region",
+      "lat": 3.0,
+      "lon": 101.0,
+      "coord_confidence": "region",
+      "role": "With the Indian Ocean, the region of states reachable only by sea that Yongle wished to bring into the tributary system; later drew the Western powers by the wealth of its seaborne trade.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.8"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "lisbon",
+      "name": "Lisbon (Portugal)",
+      "historical_names": [],
+      "modern_location": "Portugal",
+      "type": "port",
+      "lat": 38.71,
+      "lon": -9.14,
+      "coord_confidence": "exact",
+      "role": "Stands for Portugal: the chapter names only 'the Portuguese' and the voyages of Vasco da Gama (1497-99) and Pedro Cabral (1500-01), not a port.",
+      "spices": [],
+      "pages": [
+        "p.7-8"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "indian_ocean",
+      "name": "Indian Ocean (Western Ocean)",
+      "historical_names": [
+        "Xiyang",
+        "Western Ocean"
+      ],
+      "modern_location": "Indian Ocean",
+      "type": "region",
+      "lat": 5.0,
+      "lon": 75.0,
+      "coord_confidence": "region",
+      "role": "The sea whose countries Zheng He's fleet was sent to bring into the tributary system, and whose oceangoing trade the Portuguese and then the Dutch later ruled by force. Representative point only.",
+      "spices": [],
+      "pages": [
+        "p.1",
+        "p.3",
+        "p.8"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "spanish_americas",
+      "name": "The Americas (Spanish conquests)",
+      "historical_names": [],
+      "modern_location": "Spanish America",
+      "type": "region",
+      "lat": 15.0,
+      "lon": -90.0,
+      "coord_confidence": "region",
+      "role": "Source of the silver that flooded the world market and largely ended up in China in payment for Chinese goods. No mine, port or route is named.",
+      "spices": [],
+      "pages": [
+        "p.8"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "china",
+      "name": "China",
+      "historical_names": [
+        "Ming China",
+        "Middle Kingdom"
+      ],
+      "modern_location": "China",
+      "type": "region",
+      "lat": 34.0,
+      "lon": 110.0,
+      "coord_confidence": "region",
+      "role": "Destination of the world's silver and seller of silk, tea, jade and porcelain; it imported spices but little else. 1393 census: 10,652,789 households, 60,545,812 individuals.",
+      "spices": [],
+      "pages": [
+        "p.8-9"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    },
+    {
+      "key": "philippines",
+      "name": "Philippines",
+      "historical_names": [],
+      "modern_location": "Philippines",
+      "type": "region",
+      "lat": 12.0,
+      "lon": 122.5,
+      "coord_confidence": "region",
+      "role": "The Spanish there, like the later French and British, aimed to promote and protect their trade with naval power.",
+      "spices": [],
+      "pages": [
+        "p.8"
+      ],
+      "quote": {
+        "text": "",
+        "page": ""
+      }
+    }
+  ],
+  "routes": [
+    {
+      "key": "ch01_seven_voyages_overview",
+      "name": "Zheng He's seven voyages, in outline (1405-1433)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "nanjing",
+        "liujiagang",
+        "strait_of_malacca",
+        "sumatra",
+        "sri_lanka",
+        "south_arabia",
+        "east_africa"
+      ],
+      "legs": [
+        {
+          "from": "nanjing",
+          "to": "liujiagang",
+          "mode": "river",
+          "note": "Departure port not named in this chapter; Nanjing was the capital and Liujiagang is the assembly point given in later chapters"
+        },
+        {
+          "from": "liujiagang",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": "across the South China Sea; strait added as the geography requires"
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "sumatra",
+          "mode": "sea_coastal",
+          "note": "battle on Sumatra (place not named here)"
+        },
+        {
+          "from": "sumatra",
+          "to": "sri_lanka",
+          "mode": "sea_open",
+          "note": "across the Indian Ocean; battle on Ceylon"
+        },
+        {
+          "from": "sri_lanka",
+          "to": "south_arabia",
+          "mode": "sea_open",
+          "note": "'as far as the Arabian peninsula'"
+        },
+        {
+          "from": "south_arabia",
+          "to": "east_africa",
+          "mode": "sea_coastal",
+          "note": "'and the eastern coast of Africa'"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "tribute items",
+          "'goods and treasures without name'",
+          "imperial gifts of paper money and silk"
+        ]
+      },
+      "carriers": [
+        "Ming imperial fleet under Zheng He",
+        "professional soldiers (most of the 27,000+ crew)"
+      ],
+      "vessels": [
+        "treasure ships (the largest wooden ships ever built)",
+        "fleet of over two hundred ships"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "State expedition of power projection: troops ferried round the Indian Ocean to impress or overpower local rulers into the tributary system; no attempt to channel or control trade.",
+      "period_label": "1405-1433",
+      "period_start": 1405,
+      "period_end": 1433,
+      "summary": "Yongle ordered a fleet including the largest wooden ships ever built and in 1405 sent it on the first of seven voyages across the South China Sea and the Indian Ocean under the eunuch Zheng He; the last (1431-33) was sent by Xuande. With over two hundred ships and more than 27,000 men, mostly soldiers, the fleet reached the Arabian peninsula and the eastern coast of Africa, brought back ambassadors and tribute, and fought major battles on Sumatra and Ceylon. Dreyer argues the aim was neither exploration, conquest nor trade but enforcing the tributary system by a display of power; the great ships were troop ferries meant to awe. The chapter gives only this outline: no ports or dates of individual voyages, and the stops shown are the regions named, in geographical order. Disputed: older Western scholars doubted the ship dimensions and read the voyages as exploration or sea power; Dreyer holds the dimensions are essentially accurate.",
+      "evidence": "explicit",
+      "pages": [
+        "p.1-4",
+        "p.8"
+      ],
+      "quotes": [
+        {
+          "text": "Zheng He sailed as far as the Arabian peninsula and the eastern coast of Africa, spreading awe of China and bringing back ambassadors and tribute items from the countries he",
+          "page": "p.1"
+        },
+        {
+          "text": "On Sumatra and Ceylon he fought and won major battles against recalcitrant elements who refused to be overawed.",
+          "page": "p.1"
+        }
+      ]
+    },
+    {
+      "key": "ch01_tribute_missions_to_nanjing",
+      "name": "Tribute missions from the Indian Ocean countries to the Ming court",
+      "route_kind": "tribute",
+      "waypoints": [
+        "east_africa",
+        "south_arabia",
+        "strait_of_malacca",
+        "liujiagang",
+        "nanjing"
+      ],
+      "legs": [
+        {
+          "from": "east_africa",
+          "to": "south_arabia",
+          "mode": "sea_coastal",
+          "note": "no individual country is named in this chapter"
+        },
+        {
+          "from": "south_arabia",
+          "to": "strait_of_malacca",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "strait_of_malacca",
+          "to": "liujiagang",
+          "mode": "sea_open",
+          "note": ""
+        },
+        {
+          "from": "liujiagang",
+          "to": "nanjing",
+          "mode": "river",
+          "note": "court at Nanjing, where Xuande saw the missions as a boy"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "tribute in local products",
+          "paper money and silk (imperial gifts in return)",
+          "Chinese calendar (given in return)"
+        ]
+      },
+      "carriers": [
+        "foreign rulers and ambassadors",
+        "Zheng He's fleet (carrying envoys)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Tribute: local products presented at court in exchange for recognition, gifts and the calendar.",
+      "period_label": "1405-1433",
+      "period_start": 1405,
+      "period_end": 1433,
+      "summary": "Under the tributary system foreign rulers or their ambassadors came to China and presented local products to the emperor, acknowledging him as Son of Heaven; in return they received recognition, imperial gifts (mostly paper money and silk in Zheng He's time) and a Chinese calendar. Zheng He's fleet brought such ambassadors and tribute back from the countries it visited. The missions stopped coming after the voyages were suspended, and Xuande sent the last voyage (1431-33) because the colourful missions he remembered from his boyhood in Nanjing had ceased. No country, port or tribute good is named here; the waypoints are only the farthest regions the chapter mentions.",
+      "evidence": "implied",
+      "pages": [
+        "p.1",
+        "p.3-4"
+      ],
+      "quotes": [
+        {
+          "text": "foreign rulers or their ambassadors would come to China and present tribute in local products to the Chinese emperor",
+          "page": "p.3"
+        },
+        {
+          "text": "sent out the last voyage (1431-33) because the colorful tribute missions from the Indian Ocean countries, which he remembered seeing while growing up in Nanjing, had ceased",
+          "page": "p.4"
+        }
+      ]
+    },
+    {
+      "key": "ch01_hongwu_trade_prohibition",
+      "name": "Ming prohibition of private overseas trade",
+      "route_kind": "ban_or_diversion",
+      "waypoints": [
+        "south_china_coast",
+        "southeast_asia"
+      ],
+      "legs": [
+        {
+          "from": "south_china_coast",
+          "to": "southeast_asia",
+          "mode": "unknown",
+          "note": "the foreign trade forbidden to Chinese merchants; no ports or destinations are named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Chinese merchants (forbidden)"
+      ],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Imperial prohibition of private foreign trade.",
+      "period_label": "from Hongwu (1368-98) through Zheng He's time",
+      "period_start": 1368,
+      "period_end": 1433,
+      "summary": "The first Ming emperor, Hongwu (r. 1368-98), prohibited Chinese merchants from engaging in foreign trade, and Yongle and his successors kept the prohibition in force even while sending Zheng He abroad. Dreyer uses this to show that the voyages were not meant to promote trade, and adds that the fleet never tried to force trade into controlled channels as the Portuguese and Dutch later did. The chapter names no ports; the line stands for Chinese private trade overseas in general.",
+      "evidence": "explicit",
+      "pages": [
+        "p.3"
+      ],
+      "quotes": [
+        {
+          "text": "had prohibited Chinese merchants from engaging in foreign trade, and Yongle and his successors maintained that prohibition even as they were sending Zheng He on his voyages.",
+          "page": "p.3"
+        }
+      ]
+    },
+    {
+      "key": "ch01_portuguese_into_indian_ocean",
+      "name": "Portuguese entry into the Indian Ocean (da Gama, Cabral)",
+      "route_kind": "voyage",
+      "waypoints": [
+        "lisbon",
+        "cape_of_good_hope",
+        "indian_ocean"
+      ],
+      "legs": [
+        {
+          "from": "lisbon",
+          "to": "cape_of_good_hope",
+          "mode": "sea_open",
+          "note": "Portugal; no port named. Cape added as the geography requires"
+        },
+        {
+          "from": "cape_of_good_hope",
+          "to": "indian_ocean",
+          "mode": "sea_open",
+          "note": "no destination port named"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": []
+      },
+      "carriers": [
+        "Portuguese",
+        "Dutch (successors)"
+      ],
+      "vessels": [
+        "a few ships crewed by a few hundred men"
+      ],
+      "seasonality": "",
+      "duration": "",
+      "method": "Armed control of seaborne trade.",
+      "period_label": "1497-1501 and after",
+      "period_start": 1497,
+      "period_end": 1600,
+      "summary": "Dreyer dates a new era in Asia from the voyages of Vasco da Gama (1497-99) and Pedro Cabral (1500-01). By force the Portuguese set up a system of rule over the oceangoing trade of the Indian Ocean, until ousted by the stronger Dutch; the Spanish in the Philippines and later the French and British likewise protected their trade with naval power. What drew them was the wealth to be gained by controlling the region's seaborne trade. Their voyages of exploration were typically a few ships with a few hundred men, against Zheng He's two hundred ships and 27,000 men. No ports are named.",
+      "evidence": "implied",
+      "pages": [
+        "p.7-8"
+      ],
+      "quotes": [
+        {
+          "text": "means the Portuguese established a system of rule over the oceangoing trade in the Indian Ocean that lasted until they were ousted by the even stronger Dutch.",
+          "page": "p.8"
+        }
+      ]
+    },
+    {
+      "key": "ch01_american_silver_to_china",
+      "name": "American silver to China for silk, tea, jade and porcelain",
+      "route_kind": "trade",
+      "waypoints": [
+        "spanish_americas",
+        "china"
+      ],
+      "legs": [
+        {
+          "from": "spanish_americas",
+          "to": "china",
+          "mode": "unknown",
+          "note": "no route or carrier is given"
+        }
+      ],
+      "commodities": {
+        "spices": [],
+        "other": [
+          "silver (to China)",
+          "silk",
+          "tea",
+          "jade",
+          "porcelain ('china')",
+          "spices (unspecified; imported by China)"
+        ]
+      },
+      "carriers": [],
+      "vessels": [],
+      "seasonality": "",
+      "duration": "",
+      "method": "Silver paid for Chinese exports; China imported little but spices.",
+      "period_label": "Ming period after the Spanish conquests (16th-17th c.)",
+      "period_start": 1520,
+      "period_end": 1644,
+      "summary": "The Ming economy was so strong that much of the silver released onto the world market by the Spanish conquests in the Americas ended up in China, paying for Chinese silk, tea, jade, 'china' and other goods. Like Europe, China imported spices but not much else, so the balance of trade stayed strongly in its favour. The text names no route, port or carrier (the Spanish in the Philippines are mentioned separately), and no individual spice.",
+      "evidence": "explicit",
+      "pages": [
+        "p.8-9"
+      ],
+      "quotes": [
+        {
+          "text": "much of the silver that flooded the world market as a consequence of the Spanish conquests in the Americas ended up in China, in payment for Chinese silk, tea, jade,",
+          "page": "p.8"
+        },
+        {
+          "text": "Like Europe, China imported spices but not much else, and the balance of trade remained strongly in its favor.",
+          "page": "p.9"
+        }
+      ]
+    }
+  ]
+}

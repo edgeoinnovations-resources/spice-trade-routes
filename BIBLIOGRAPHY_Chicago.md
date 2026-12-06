@@ -1,4 +1,4 @@
-# Spice Routes Atlas — Bibliography of the 25 books
+# Spice Routes Atlas — Bibliography of the 26 books
 
 Chicago Manual of Style, notes-and-bibliography system. Part 1 gives the **full note** for each book (the form for a first footnote or endnote; add the page number before the final full stop, e.g. "…, 2015), 132."). Part 2 gives the matching **bibliography entries** in alphabetical order. Part 3 lists which copy is in the folder where that matters for citing.
 
@@ -23,16 +23,17 @@ In the order the atlas lists the books (by year).
 13. Angus Konstam, *Spanish Galleon 1530–1690*, illus. Tony Bryan, New Vanguard 96 (Oxford: Osprey Publishing, 2004).
 14. Leo Suryadinata, ed., *Admiral Zheng He and Southeast Asia* (Singapore: Institute of Southeast Asian Studies; International Zheng He Society, 2005).
 15. John Keay, *The Spice Route: A History* (Berkeley: University of California Press, 2006).
-16. Paul Freedman, *Out of the East: Spices and the Medieval Imagination* (New Haven, CT: Yale University Press, 2008).
-17. Arturo Giraldez, *The Age of Trade: The Manila Galleons and the Dawn of the Global Economy*, Exploring World History (Lanham, MD: Rowman & Littlefield, 2015).
-18. Mamoru Akamine, *The Ryukyu Kingdom: Cornerstone of East Asia*, trans. Lina Terrell, ed. Robert Huey (Honolulu: University of Hawai‘i Press, 2017).
-19. Philippe Beaujard, *The Worlds of the Indian Ocean: A Global History*, vol. 1, *From the Fourth Millennium BCE to the Sixth Century CE*, translation ed. Tamara Loring, Frances Meadows, and Andromeda Tait (Cambridge: Cambridge University Press, 2019).
-20. Philippe Beaujard, *The Worlds of the Indian Ocean: A Global History*, vol. 2, *From the Seventh Century to the Fifteenth Century CE*, translation ed. Tamara Loring, Frances Meadows, and Andromeda Tait (Cambridge: Cambridge University Press, 2019).
-21. David Abulafia, *The Boundless Sea: A Human History of the Oceans* (London: Allen Lane, 2019), EPUB.
-22. Lauren Benton and Nathan Perl-Rosenthal, eds., *A World at Sea: Maritime Practices and Global History*, The Early Modern Americas (Philadelphia: University of Pennsylvania Press, 2020), EPUB.
-23. Cuauhtémoc Villamar, *Portuguese Merchants in the Manila Galleon System, 1565–1600*, Routledge Studies in the Maritime History of Asia (Abingdon, UK: Routledge, 2021).
-24. Ian Anderson, *The History and Natural History of Spices* (Cheltenham, UK: The History Press, 2023).
-25. Gregory Smits, *Early Ryukyuan History: A New Model* (Honolulu: University of Hawai‘i Press, 2024).
+16. Edward L. Dreyer, *Zheng He: China and the Oceans in the Early Ming Dynasty, 1405–1433*, Library of World Biography (New York: Pearson Longman, 2007).
+17. Paul Freedman, *Out of the East: Spices and the Medieval Imagination* (New Haven, CT: Yale University Press, 2008).
+18. Arturo Giraldez, *The Age of Trade: The Manila Galleons and the Dawn of the Global Economy*, Exploring World History (Lanham, MD: Rowman & Littlefield, 2015).
+19. Mamoru Akamine, *The Ryukyu Kingdom: Cornerstone of East Asia*, trans. Lina Terrell, ed. Robert Huey (Honolulu: University of Hawai‘i Press, 2017).
+20. Philippe Beaujard, *The Worlds of the Indian Ocean: A Global History*, vol. 1, *From the Fourth Millennium BCE to the Sixth Century CE*, translation ed. Tamara Loring, Frances Meadows, and Andromeda Tait (Cambridge: Cambridge University Press, 2019).
+21. Philippe Beaujard, *The Worlds of the Indian Ocean: A Global History*, vol. 2, *From the Seventh Century to the Fifteenth Century CE*, translation ed. Tamara Loring, Frances Meadows, and Andromeda Tait (Cambridge: Cambridge University Press, 2019).
+22. David Abulafia, *The Boundless Sea: A Human History of the Oceans* (London: Allen Lane, 2019), EPUB.
+23. Lauren Benton and Nathan Perl-Rosenthal, eds., *A World at Sea: Maritime Practices and Global History*, The Early Modern Americas (Philadelphia: University of Pennsylvania Press, 2020), EPUB.
+24. Cuauhtémoc Villamar, *Portuguese Merchants in the Manila Galleon System, 1565–1600*, Routledge Studies in the Maritime History of Asia (Abingdon, UK: Routledge, 2021).
+25. Ian Anderson, *The History and Natural History of Spices* (Cheltenham, UK: The History Press, 2023).
+26. Gregory Smits, *Early Ryukyuan History: A New Model* (Honolulu: University of Hawai‘i Press, 2024).
 
 ### Citing a chapter in one of the edited volumes
 
@@ -61,6 +62,8 @@ Bruijn, J. R., F. S. Gaastra, and I. Schöffer, eds. *Dutch-Asiatic Shipping in 
 Casson, Lionel. *The Periplus Maris Erythraei: Text with Introduction, Translation, and Commentary*. Princeton, NJ: Princeton University Press, 1989.
 
 Chaudhuri, K. N. *Trade and Civilisation in the Indian Ocean: An Economic History from the Rise of Islam to 1750*. Cambridge: Cambridge University Press, 1985.
+
+Dreyer, Edward L. *Zheng He: China and the Oceans in the Early Ming Dynasty, 1405–1433*. Library of World Biography. New York: Pearson Longman, 2007.
 
 Dunn, Ross E. *The Adventures of Ibn Battuta: A Muslim Traveler of the 14th Century*. London: Croom Helm, 1986.
 
@@ -107,3 +110,4 @@ These affect how a careful reader should cite, or explain a difference from the 
 - **Benjamin of Tudela.** Volume 1 only (Hebrew text, bibliography and English translation). Volume 2, Asher's notes and essays, appeared in 1841 and is not in the folder.
 - **Beaujard.** Translated and updated from *Les mondes de l'océan Indien* (Paris: Armand Colin, 2012). The atlas uses volume 1 and volume 2 as two books.
 - **Giraldez.** The name is printed without an accent on the title page and is given that way here; library catalogues also list the author as Arturo Giráldez.
+- **Dreyer.** The copy is a scan (from the Internet Archive) of the 2007 Pearson Longman edition (copyright page: "Copyright © 2007 by Pearson Education, Inc."; ISBN 0-321-08443-8; the Library of Congress data on the same page is dated 2006). The title page gives the series as "The Library of World Biography, Series Editor: Peter N. Stearns" and lists New York first among the publisher's cities. Not to be confused with the other Zheng He book in the atlas, the collection edited by Suryadinata (2005).
